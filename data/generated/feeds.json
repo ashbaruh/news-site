@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-11-28T15:17:15+00:00",
-  "fetched_at": "2026-11-28T15:17:15+00:00"
+  "checked_at": "2026-11-28T16:17:15+00:00",
+  "fetched_at": "2026-11-28T16:17:15+00:00"
  },
  "animals": {
   "data": [
@@ -42,8 +42,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T15:17:25+00:00",
-  "fetched_at": "2026-11-28T15:17:25+00:00"
+  "checked_at": "2026-11-28T16:17:30+00:00",
+  "fetched_at": "2026-11-28T16:17:30+00:00"
  },
  "av_en": {
   "data": [
@@ -77,27 +77,32 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T15:17:25+00:00",
-  "fetched_at": "2026-11-28T15:17:25+00:00"
+  "checked_at": "2026-11-28T16:17:31+00:00",
+  "fetched_at": "2026-11-28T16:17:31+00:00"
  },
- "generated_at": "2026-11-28T15:17:25+00:00",
+ "generated_at": "2026-11-28T16:17:31+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "חמשת הכללים של צבי סטפק להשקעה בזמן טלטלות - ועוד 4 כתבות על המצב בשווקים",
+     "title": "האנליסט שמסמן שלוש מניות מבטיחות בת\"א - ועוד 4 כתבות על המצב בשווקים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565112",
      "date": "2026-11-28T14:00:00+00:00"
     },
     {
-     "title": "בלי שחמאס התפרק מנשקו: ישראל בדרך לאשר את התוכנית לעזה",
+     "title": "באיראן מאותתים: \"נערכים לפריצת המצור הימי\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565325",
-     "date": "2026-11-28T14:33:00+00:00"
+     "date": "2026-11-28T16:13:00+00:00"
     }
    ],
    "market": [
     {
-     "title": "חמשת הכללים של צבי סטפק להשקעה בזמן טלטלות - ועוד 4 כתבות על המצב בשווקים",
+     "title": "אור ירוק לנאוויטס: בית הדין הבינלאומי סירב להקפיא את הקידוחים בפוקלנד",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565326",
+     "date": "2026-11-28T15:20:00+00:00"
+    },
+    {
+     "title": "האנליסט שמסמן שלוש מניות מבטיחות בת\"א - ועוד 4 כתבות על המצב בשווקים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565112",
      "date": "2026-11-28T14:00:00+00:00"
     },
@@ -207,16 +212,6 @@
      "date": "2026-11-26T09:25:00+00:00"
     },
     {
-     "title": "היא כיהנה כמנכ\"לית 11 ימים בלבד. כעת כולם תוהים מה יעלה בגורלה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565071",
-     "date": "2026-11-26T06:02:00+00:00"
-    },
-    {
-     "title": "הדולר זינק תוך יומיים לרמתו הגבוהה ביותר זה יותר משנה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565032",
-     "date": "2026-11-26T03:32:00+00:00"
-    },
-    {
      "title": "צבי סטפק מציג: חמישה כללים למשקיע שחושש מהטלטלות בוול סטריט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565057",
      "date": "2026-11-26T03:27:00+00:00"
@@ -224,8 +219,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-28T15:17:16+00:00",
-  "fetched_at": "2026-11-28T15:17:16+00:00"
+  "checked_at": "2026-11-28T16:17:16+00:00",
+  "fetched_at": "2026-11-28T16:17:16+00:00"
  },
  "ifa": {
   "data": [
@@ -870,11 +865,11 @@
    },
    {
     "date": "2026-11-28",
-    "time": "15:01",
+    "time": "15:00",
     "home": "בני סכנין",
     "away": "מכבי חיפה",
     "round": "מחזור 11",
-    "score": "",
+    "score": "1-0",
     "link": "https://www.one.co.il/Soccer/League/1"
    },
    {
@@ -1869,8 +1864,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T15:17:16+00:00",
-  "fetched_at": "2026-11-28T15:17:16+00:00"
+  "checked_at": "2026-11-28T16:17:17+00:00",
+  "fetched_at": "2026-11-28T16:17:17+00:00"
  },
  "tv": {
   "data": [
@@ -3031,8 +3026,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T15:17:19+00:00",
-  "fetched_at": "2026-11-28T15:17:19+00:00"
+  "checked_at": "2026-11-28T16:17:19+00:00",
+  "fetched_at": "2026-11-28T16:17:19+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3144,6 +3139,15 @@
      "round": "מחזור 11",
      "score": "2-0",
      "link": "https://www.one.co.il/Soccer/League/1"
+    },
+    {
+     "date": "2026-11-28",
+     "time": "15:00",
+     "home": "בני סכנין",
+     "away": "מכבי חיפה",
+     "round": "מחזור 11",
+     "score": "1-0",
+     "link": "https://www.one.co.il/Soccer/League/1"
     }
    ],
    "results_available": true,
@@ -3165,8 +3169,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-28T15:17:19+00:00",
-  "fetched_at": "2026-11-28T15:17:19+00:00"
+  "checked_at": "2026-11-28T16:17:19+00:00",
+  "fetched_at": "2026-11-28T16:17:19+00:00"
  },
  "ai": {
   "data": {
@@ -3188,21 +3192,21 @@
      "title": "pi-H3",
      "desc_en": "Minimax H3 Video in 2–4 Steps Without a VAE Decoder",
      "desc_he": "סרטון Minimax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 213,
+     "likes": 214,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 394,
+     "likes": 395,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 215,
+     "likes": 216,
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
@@ -3244,7 +3248,7 @@
      "title": "PyBot",
      "desc_en": "Can Python be a chatbot?",
      "desc_he": "האם Python יכול להיות צ'אטבוט?",
-     "likes": 109,
+     "likes": 110,
      "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
     },
     {
@@ -3257,8 +3261,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-28T15:17:25+00:00",
-  "fetched_at": "2026-11-28T15:17:25+00:00"
+  "checked_at": "2026-11-28T16:17:28+00:00",
+  "fetched_at": "2026-11-28T16:17:28+00:00"
  },
  "abroad": {
   "data": {
@@ -3354,16 +3358,6 @@
      ]
     },
     {
-     "title": "5 נקודות לדני וולף ו-4 לבן שרף בהפסד ברוקלין",
-     "link": "https://www.one.co.il/Article/540070.html?ref=rss",
-     "date": "2026-11-28T04:00:00+00:00",
-     "source": "ONE",
-     "players": [
-      "בן שרף",
-      "דני וולף"
-     ]
-    },
-    {
      "title": "צפו: דניאל פרץ הצטיין בנקמה המתוקה של סאות'המפטון",
      "link": "https://sports.walla.co.il/item/3877834",
      "date": "2026-11-27T22:51:00+00:00",
@@ -3397,6 +3391,15 @@
      "source": "וואלה",
      "players": [
       "מוחמד אבו פאני"
+     ]
+    },
+    {
+     "title": "\"דני אבדיה הוא הספורטאי הישראלי הכי גדול אי פעם\"",
+     "link": "https://sports.walla.co.il/item/3877807",
+     "date": "2026-11-27T08:03:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3597,24 +3600,19 @@
      "club": "אשטרלה אמדורה (משנה)"
     }
    ],
-   "europe": [
-    {
-     "title": "הפערים, ההחמצות והטעויות: הקשיים של הפועל ב\"ש באירופה",
-     "link": "https://sports.walla.co.il/item/3877801",
-     "date": "2026-11-27T07:05:00+00:00",
-     "source": "וואלה",
-     "clubs": [
-      "הפועל ב\"ש"
-     ]
-    }
-   ]
+   "europe": []
   },
   "ok": true,
-  "checked_at": "2026-11-28T15:17:22+00:00",
-  "fetched_at": "2026-11-28T15:17:22+00:00"
+  "checked_at": "2026-11-28T16:17:23+00:00",
+  "fetched_at": "2026-11-28T16:17:23+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "התראות שלא טופלו, אבטחה שלא סופקה: גילויים חדשים על הכשלים בפיקוד המרכז",
+    "link": "https://www.walla.co.il/news/military/383963461",
+    "date": "2026-11-28T15:51:42+00:00"
+   },
    {
     "title": "התיאום עם ארה\"ב בשיא: בצה\"ל נערכים לאפשרות של מתקפת מנע באיראן",
     "link": "https://www.walla.co.il/news/military/383963430",
@@ -3634,107 +3632,101 @@
     "title": "דיווח: בנו האחרון של חליל אל-חיה היה יעד לתקיפה בעזה",
     "link": "https://www.walla.co.il/news/military/383963390",
     "date": "2026-11-27T10:02:20+00:00"
-   },
-   {
-    "title": "סוכל פיגוע נגד ישראלים: שלושה מחבלים נעצרו בתום מרדף בבנימין",
-    "link": "https://www.walla.co.il/news/military/383963385",
-    "date": "2026-11-27T09:32:47+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-28T15:17:22+00:00",
-  "fetched_at": "2026-11-28T13:17:37+00:00"
+  "ok": true,
+  "checked_at": "2026-11-28T16:17:24+00:00",
+  "fetched_at": "2026-11-28T16:17:24+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-11-28T14:33:00+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "newest": "2026-11-28T16:13:00+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-11-28T14:00:00+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "newest": "2026-11-28T15:20:00+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-11-28T14:00:00+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "newest": "2026-11-28T15:20:00+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-28T09:25:00+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-11-28T14:42:00+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "newest": "2026-11-28T16:56:00+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-11-28T16:12:00+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "newest": "2026-11-28T17:00:00+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-11-28T15:11:00+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "newest": "2026-11-28T16:09:00+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-11-28T09:51:01+00:00",
-    "seen_at": "2026-11-28T13:17:37+00:00",
+    "newest": "2026-11-28T15:51:42+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-11-24T13:07:53+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-24T16:00:00+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-11-28T11:12:45+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-21T17:30:30+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-11-28T12:12:40+00:00",
-    "seen_at": "2026-11-28T15:17:25+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-11-27T13:59:14+00:00",
-    "seen_at": "2026-11-28T14:17:27+00:00",
+    "seen_at": "2026-11-28T16:17:31+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-11-28T15:17:25+00:00"
+  "checked_at": "2026-11-28T16:17:31+00:00"
  },
  "health_news": {
   "data": [
@@ -3889,9 +3881,8 @@
     "date": "2026-11-08T10:26:28+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-28T15:17:22+00:00",
-  "fetched_at": "2026-11-28T14:17:20+00:00"
+  "ok": true,
+  "checked_at": "2026-11-28T16:17:24+00:00",
+  "fetched_at": "2026-11-28T16:17:24+00:00"
  }
 }
