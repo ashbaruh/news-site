@@ -1,0 +1,476 @@
+{
+ "status": "draft",
+ "received_sha256_12": "280af73bfada",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "initial": 5,
+   "shared_root": 3,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-11-28T18:44:08+00:00",
+  "window": {
+   "from": "2026-11-27T18:44:08+00:00",
+   "to": "2026-11-28T18:44:08+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202611281844"
+  },
+  "summary": "בגזרה הצפונית נמשכת פעילות צבאית התקפית של צה\"ל בדרום לבנון ובדרום-מערב סוריה באמצעות תקיפות אוויר, ארטילריה ופיצוצים. בלבנון מתמודד השלטון עם מחלוקת עמוקה סביב עתיד מנדט כוח יוניפי\"ל ופיקוח על נשק חיזבאללה תחת לחץ אמריקני וישראלי, לצד מתח דיפלומטי מול מדינות המפרץ. במקביל, בסוריה מנסה הממשל החדש לבסס שליטה ולשקם את צבאו באמצעות סיוע מסעודיה, על רקע מתקפות מקומיות של חמושים נגד כוחות הביטחון בא-סווידא ובדיר א-זור.",
+  "fronts": [
+   {
+    "name": "חזית דרום לבנון - גבול ישראל",
+    "status": "פעילות אש והפגזות ישראליות ממושכות, אחיזה בחמישה מוצבים ומחלוקת על הסדרי הביטחון"
+   },
+   {
+    "name": "חזית דרום-מערב סוריה (דרעא)",
+    "status": "ירי ארטילרי ישראלי נקודתי לעבר שטחים חקלאיים"
+   },
+   {
+    "name": "הזירה הפנים-סורית (א-סווידא ודיר א-זור)",
+    "status": "אי-יציבות ביטחונית ומתקפות רחפנים ומקלעים של קבוצות חמושות נגד מנגנוני הביטחון"
+   },
+   {
+    "name": "הזירה הדיפלומטית לבנון - ארצות הברית/מפרץ",
+    "status": "לחץ בינלאומי לפירוק נשק חיזבאללה ומשבר דיפלומטי מול בחריין"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-11281844-01",
+    "title": "תקיפות והפגזות של צה\"ל במספר מוקדים בדרום לבנון",
+    "summary": "כוחות ישראליים ביצעו תקיפות אוויריות, הפגזות ארטילריות ופיצוצים בעיירות וכפרים בדרום לבנון, כולל תקיפות אוויריות באזור כפר תבנית וירי ארטילרי באזורי ברעשית, עינאתא והר עלי א-טאהר.",
+    "axis": "חזית ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-28T17:46:57+00:00",
+    "last_update_at": "2026-11-28T17:46:57+00:00",
+    "what_is_not_verified": "היקף הנפגעים והנזקים המדויק מפעולות צה\"ל לא צוין בדיווח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/156547/",
+      "published_at": "2026-11-28T17:46:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בינת ג'בייל, לבנון",
+      "lat": 33.1195,
+      "lon": 35.4328
+     },
+     {
+      "name": "ברעשית, לבנון",
+      "lat": 33.1785,
+      "lon": 35.4372
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11281844-02",
+    "title": "ירי ארטילרי ישראלי לעבר שטחים חקלאיים בדרום-מערב סוריה",
+    "summary": "ארטילריה ישראלית ביצעה ירי לעבר שטחים חקלאיים באזור ואדי א-רקאד ממערב לדרעא בדרום-מערב סוריה.",
+    "axis": "חזית ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-27T17:32:37+00:00",
+    "last_update_at": "2026-11-27T18:44:08+00:00",
+    "what_is_not_verified": "קיומם של נפגעים או מטרות ספציפיות שהותקפו מעבר לשטחים חקלאיים",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israel-shells-farmland-in-southwestern-syria-in-new-violation/4140826",
+      "published_at": "2026-11-27T17:32:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרעא, סוריה",
+      "lat": 32.6228,
+      "lon": 36.1068
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11281844-03",
+    "title": "מתקפות חמושות ופגיעה באנשי כוחות הביטחון של סוריה בא-סווידא ובדיר א-זור",
+    "summary": "חמושים ביצעו מתקפות באמצעות רחפנים ומקלעים כבדים באזור רימה חאזם בא-סווידא ופצעו ארבעה אנשי ביטחון סורים, ובמקביל נהרגו שני אנשי ביטחון נוספים במארב ירי על סיור פנימי בדיר א-זור.",
+    "axis": "הזירה הפנים-סורית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-27T17:36:45+00:00",
+    "last_update_at": "2026-11-27T20:53:30+00:00",
+    "what_is_not_verified": "זהות הקבוצות החמושות שביצעו את המתקפות",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/2-syrian-security-personnel-killed-several-injured-in-armed-attack-in-deir-ez-zor/4140980",
+      "published_at": "2026-11-27T20:53:30+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/4-syrian-security-personnel-injured-in-drone-attack-in-suwayda-2nd-incident-this-week/4140831",
+      "published_at": "2026-11-27T17:36:45+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "א-סווידא, סוריה",
+      "lat": 32.7094,
+      "lon": 36.5687
+     },
+     {
+      "name": "דיר א-זור, סוריה",
+      "lat": 35.3333,
+      "lon": 40.15
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11281844-04",
+    "title": "משבר דיפלומטי בין בחריין ללבנון בעקבות כנס אנשי דת בביירות",
+    "summary": "בחריין זימנה את שגריר לבנון ומסרה לו איגרת מחאה רשמית על קיום כינוס של אנשי דת שיעים בביירות שגינה גזרי דין של בתי משפט בבחריין; משרד החוץ של לבנון גינה את הדברים והבהיר כי הכנס אינו מייצג את המדינה.",
+    "axis": "יחסי חוץ לבנון - מדינות ערב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-28T13:09:31+00:00",
+    "last_update_at": "2026-11-28T17:41:10+00:00",
+    "what_is_not_verified": "האם לבנון תנקוט צעדים מעשיים נגד מארגני הכנס כפי שדרשה מנאמה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_bna",
+      "url": "https://www.newarab.com/news/bahrain-summons-lebanon-envoy-over-meeting-jailed-scholars",
+      "published_at": "2026-11-28T17:41:10+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_bna",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21950726",
+      "published_at": "2026-11-28T16:11:45+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_bna",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/970051/lebanese-foreign-ministry-condemns-remarks-targeting-bahrain-at-beirut/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970051",
+      "published_at": "2026-11-28T13:09:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "מנאמה, בחריין",
+      "lat": 26.2235,
+      "lon": 50.5822
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11281844-05",
+    "title": "יוזמות דיפלומטיות להארכת משימת יוניפי\"ל בדרום לבנון",
+    "summary": "צרפת מקדמת הצעת החלטה במועצת הביטחון שתאפשר לכוח יוניפי\"ל להמשיך בחלק מפעולותיו בדרום לבנון לתקופת מעבר חרף מועד פקיעת המנדט בסוף השנה, נוכח מחלוקות עזות בין לבנון לבין ישראל וארצות הברית לגבי מנגנון הביטחון החלופי.",
+    "axis": "הסדרי הביטחון בדרום לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-27T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-27T17:48:20+00:00",
+    "last_update_at": "2026-11-28T00:02:30+00:00",
+    "what_is_not_verified": "האם ארצות הברית וישראל יסכימו לנוסח הצרפתי להמשך פעילות הכוח",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hji0zkpjxe",
+      "published_at": "2026-11-28T00:02:30+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/lebanon-says-proposal-underway-have-un-peacekeepers-stay",
+      "published_at": "2026-11-27T19:04:06+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/resolution-1701-vs-framework-deal-what-changes-lebanon",
+      "published_at": "2026-11-27T17:48:20+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11281844-06",
+    "title": "לחץ אמריקני על ממשלת לבנון לפעול נגד חיזבאללה",
+    "summary": "שגריר ארצות הברית בביירות קרא לבכירים לבנונים לנקוט צעדים נגד חיזבאללה, בעוד מקורבים לארגון מסרו כי הוא מעכב צעדים וממתין להתפתחויות במרחב האזורי.",
+    "axis": "הזירה הפנים-לבנונית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-28T13:38:43+00:00",
+    "last_update_at": "2026-11-28T13:38:43+00:00",
+    "what_is_not_verified": "פרטי הפעולות המדויקות שאותן דורשת ארצות הברית לבצע באופן מיידי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21949552",
+      "published_at": "2026-11-28T13:38:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11281844-07",
+    "title": "הסכם צבאי בין סוריה לסעודיה ושיקום מנגנוני הביטחון הסוריים",
+    "summary": "סוריה חתמה על הסכם צבאי עם סעודיה שנועד לסייע בשיקום צבאה לאחר חילופי השלטון, ובמקביל השלימו מאות אנשי ביטחון קורס נגדים ראשון בפרברי דמשק.",
+    "axis": "שיקום המערכת הצבאית בסוריה",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-27T23:08:18+00:00",
+    "last_update_at": "2026-11-28T17:42:38+00:00",
+    "what_is_not_verified": "פרטי ההסכם הצבאי הסעודי-סורי והאם הוא חורג מייעוץ בלבד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/11/syrias-military-deal-with-saudi-arabia-raises-yemen-questions/",
+      "published_at": "2026-11-28T17:42:38+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/732-syrian-security-personnel-graduate-from-1st-post-liberation-noncommissioned-officer-course/4141082",
+      "published_at": "2026-11-27T23:08:18+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "פרברי דמשק, סוריה",
+      "lat": 33.5593,
+      "lon": 36.1618
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11281844-08",
+    "title": "פיצוץ מוקש שהותיר משטר אסד בצפון סוריה",
+    "summary": "מוקש שהושאר על ידי המשטר הקודם התפוצץ ליד עיירה במחוז חלב, הביא למותו של ילד ולפציעת אביו.",
+    "axis": "הזירה הפנים-סורית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T13:55:47+00:00",
+    "last_update_at": "2026-11-28T13:55:47+00:00",
+    "what_is_not_verified": "סך נפגעי המוקשים באזור זה בתקופה האחרונה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/child-killed-father-wounded-in-landmine-blast-in-northern-syria/4141446",
+      "published_at": "2026-11-28T13:55:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חיאן, סוריה",
+      "lat": 34.6019,
+      "lon": 37.8995
+     },
+     {
+      "name": "חלב, סוריה",
+      "lat": 36.1992,
+      "lon": 37.1637
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11281844-09",
+    "title": "סערה בלבנון עקב הימצאות מוצרי שוקולד בעלי כיתוב עברי",
+    "summary": "הפצת חפיסות שוקולד קינדר הנושאות כיתוב בעברית ברשת מרכולים בסן אל-פיל עוררה מחאה ציבורית ופתיחת בדיקה ממשלתית עקב חוק החרם על מוצרים מישראל.",
+    "axis": "הזירה הפנים-לבנונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T17:30:32+00:00",
+    "last_update_at": "2026-11-28T17:30:32+00:00",
+    "what_is_not_verified": "נתיב ההברחה המדויק שדרכו נכנסו המוצרים מחוץ לארץ למרכולים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/kinder-bars-hebrew-writing-lebanon-spark-online-stir",
+      "published_at": "2026-11-28T17:30:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סן אל-פיל, לבנון",
+      "lat": 33.8779,
+      "lon": 35.5377
+     },
+     {
+      "name": "טריפולי, לבנון",
+      "lat": 34.4374,
+      "lon": 35.8349
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות על אפשרות לשליחת כוחות סוריים להילחם בתימן במסגרת ההסכם עם סעודיה (הוכחשו רשמית)",
+   "מידת ההסכמה הישראלית והאמריקנית ליוזמה הצרפתית להארכת מנדט יוניפי\"ל",
+   "זהות המבצעים של תקיפות הרחפנים והמארבים נגד כוחות הביטחון הסוריים בא-סווידא ובדיר א-זור"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3094,
+    "unit": "ILS",
+    "change_pct": -0.54,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-27T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת התעצמות מחודשת של חיזבאללה בדרום לבנון ושמירה על חופש פעולה ביטחוני",
+     "סיום מנדט יוניפי\"ל והחלפתו בתיאום ישיר והסדרים ביטחוניים נוקשים"
+    ],
+    "inferred": [
+     "הפעלת לחץ צבאי רציף באש כדי להרחיק איומים מהגבול ולמנוע חזרת מחבלים",
+     "יצירת חיץ ביטחוני בדרום לבנון ובגולן הסורי מול איומים מתפתחים"
+    ],
+    "forecast": [
+     "המשך תקיפות נקודתיות וירי ארטילרי בדרום לבנון ובדרום סוריה לסיכול התבססות חמושים"
+    ]
+   },
+   {
+    "actor": "חיזבאללה והפלגים בלבנון",
+    "declared": [
+     "סירוב למסירת הנשק או לפירוק היכולות הצבאיות של הארגון",
+     "תמיכה בהתנגדות ודחיית תכתיבים זרים על ריבונות לבנון"
+    ],
+    "inferred": [
+     "המתנה להתפתחויות אזוריות ודחיית עימותים פנימיים מול ממשלת לבנון",
+     "שמירה על השפעה פוליטית וחופש פעולה חרף הלחץ הצבאי והמדיני"
+    ],
+    "forecast": [
+     "המשך מתיחות פנימית בלבנון ועיכוב צעדים מעשיים לפירוק הנשק"
+    ]
+   },
+   {
+    "actor": "הממשל החדש בסוריה",
+    "declared": [
+     "שיקום הצבא והמערך הביטחוני של המדינה לאחר נפילת משטר אסד",
+     "בניית קשרים הדוקים ושיתופי פעולה ביטחוניים ומדיניים עם סעודיה ומדינות ערב"
+    ],
+    "inferred": [
+     "השגת לגיטימציה בינלאומית וסיוע כלכלי לשיקום תשתיות המדינה וקליטת פליטים",
+     "בלימת ניסיונות של גורמים חמושים מקומיים לערער את המשילות במחוזות הדרום והמזרח"
+    ],
+    "forecast": [
+     "המשך מיקוד בבניית כוחות ביטחון ממוסדים והתמודדות עם מוקדי מרידה מקומיים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/156547/",
+    "accessed_at": "2026-11-28T18:44:08+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/child-killed-father-wounded-in-landmine-blast-in-northern-syria/4141446",
+    "accessed_at": "2026-11-28T18:44:08+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/11/syrias-military-deal-with-saudi-arabia-raises-yemen-questions/",
+    "accessed_at": "2026-11-28T18:44:08+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21949552",
+    "accessed_at": "2026-11-28T18:44:08+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/970051/lebanese-foreign-ministry-condemns-remarks-targeting-bahrain-at-beirut/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970051",
+    "accessed_at": "2026-11-28T18:44:08+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/kinder-bars-hebrew-writing-lebanon-spark-online-stir",
+    "accessed_at": "2026-11-28T18:44:08+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/hji0zkpjxe",
+    "accessed_at": "2026-11-28T18:44:08+00:00"
+   }
+  ]
+ }
+}
