@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-11-28T17:17:25+00:00",
-  "fetched_at": "2026-11-28T17:17:25+00:00"
+  "checked_at": "2026-11-28T18:17:14+00:00",
+  "fetched_at": "2026-11-28T18:17:14+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T17:17:35+00:00",
-  "fetched_at": "2026-11-28T17:17:35+00:00"
+  "checked_at": "2026-11-28T18:17:24+00:00",
+  "fetched_at": "2026-11-28T18:17:24+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T17:17:35+00:00",
-  "fetched_at": "2026-11-28T17:17:35+00:00"
+  "checked_at": "2026-11-28T18:17:25+00:00",
+  "fetched_at": "2026-11-28T18:17:25+00:00"
  },
- "generated_at": "2026-11-28T17:17:35+00:00",
+ "generated_at": "2026-11-28T18:17:25+00:00",
  "globes": {
   "data": {
    "top": [
@@ -98,6 +98,16 @@ window.DB.generated = {
     }
    ],
    "market": [
+    {
+     "title": "ממפולת לראלי: שלושה מבחנים מחכים לשווקים השבוע",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565329",
+     "date": "2026-11-28T17:35:00+00:00"
+    },
+    {
+     "title": "איך קים ג'ונג און ממשיך לפתח נשק גרעיני, להתעלם מטראמפ ולחמוק מההשלכות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001564761",
+     "date": "2026-11-28T17:15:00+00:00"
+    },
     {
      "title": "ספרד בנתה מיליוני דירות שישבו ריקות - עכשיו היא הולכת לבחירות בגלל מחסור בבתים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565178",
@@ -202,27 +212,12 @@ window.DB.generated = {
      "title": "דיווחים: זה המועמד שייבחר היום לתפקיד נשיא הבנק המרכזי האירופי",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565204",
      "date": "2026-11-26T14:45:00+00:00"
-    },
-    {
-     "title": "5 דיווחים דרמטיים, מסר אחד: עופר ינאי מאותת לשוק ההון שהוא יכול להסתדר בלעדיו",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565203",
-     "date": "2026-11-26T14:16:00+00:00"
-    },
-    {
-     "title": "\"רוב יצירת הערך היום היא בשווקים הפרטיים. מי שלא חשוף יפספס הזדמנויות\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565034",
-     "date": "2026-11-26T09:25:00+00:00"
-    },
-    {
-     "title": "צבי סטפק מציג: חמישה כללים למשקיע שחושש מהטלטלות בוול סטריט",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565057",
-     "date": "2026-11-26T03:27:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-28T17:17:26+00:00",
-  "fetched_at": "2026-11-28T17:17:26+00:00"
+  "checked_at": "2026-11-28T18:17:15+00:00",
+  "fetched_at": "2026-11-28T18:17:15+00:00"
  },
  "ifa": {
   "data": [
@@ -880,7 +875,7 @@ window.DB.generated = {
     "home": "הפועל ר\"ג",
     "away": "עירוני ק\"ש",
     "round": "מחזור 11",
-    "score": "",
+    "score": "1-0",
     "link": "https://www.one.co.il/Soccer/League/1"
    },
    {
@@ -889,7 +884,7 @@ window.DB.generated = {
     "home": "הפועל חיפה",
     "away": "עירוני טבריה",
     "round": "מחזור 11",
-    "score": "",
+    "score": "1-1",
     "link": "https://www.one.co.il/Soccer/League/1"
    },
    {
@@ -1866,8 +1861,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T17:17:27+00:00",
-  "fetched_at": "2026-11-28T17:17:27+00:00"
+  "checked_at": "2026-11-28T18:17:15+00:00",
+  "fetched_at": "2026-11-28T18:17:15+00:00"
  },
  "tv": {
   "data": [
@@ -3028,8 +3023,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T17:17:28+00:00",
-  "fetched_at": "2026-11-28T17:17:28+00:00"
+  "checked_at": "2026-11-28T18:17:16+00:00",
+  "fetched_at": "2026-11-28T18:17:16+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3150,6 +3145,24 @@ window.DB.generated = {
      "round": "מחזור 11",
      "score": "1-0",
      "link": "https://www.one.co.il/Soccer/League/1"
+    },
+    {
+     "date": "2026-11-28",
+     "time": "17:30",
+     "home": "הפועל ר\"ג",
+     "away": "עירוני ק\"ש",
+     "round": "מחזור 11",
+     "score": "1-0",
+     "link": "https://www.one.co.il/Soccer/League/1"
+    },
+    {
+     "date": "2026-11-28",
+     "time": "18:00",
+     "home": "הפועל חיפה",
+     "away": "עירוני טבריה",
+     "round": "מחזור 11",
+     "score": "1-1",
+     "link": "https://www.one.co.il/Soccer/League/1"
     }
    ],
    "results_available": true,
@@ -3171,8 +3184,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-28T17:17:28+00:00",
-  "fetched_at": "2026-11-28T17:17:28+00:00"
+  "checked_at": "2026-11-28T18:17:16+00:00",
+  "fetched_at": "2026-11-28T18:17:16+00:00"
  },
  "ai": {
   "data": {
@@ -3187,8 +3200,7 @@ window.DB.generated = {
    ],
    "candidates": 1,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind"
+    "Anthropic"
    ],
    "tools": [
     {
@@ -3202,7 +3214,7 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 395,
+     "likes": 397,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -3264,12 +3276,31 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-28T17:17:35+00:00",
-  "fetched_at": "2026-11-28T17:17:35+00:00"
+  "checked_at": "2026-11-28T18:17:22+00:00",
+  "fetched_at": "2026-11-28T18:17:22+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "חי: רוי רביבו בהרכב, אלצ'ה - אתלטיקו מדריד 3:1 (מחצית 1)",
+     "link": "https://sports.walla.co.il/item/3877882",
+     "date": "2026-11-28T19:13:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "רועי רביבו"
+     ]
+    },
+    {
+     "title": "צפו בבישולים של דיא סבע וליאל עבדה. עוד ניצחון לברק יצחקי",
+     "link": "https://sports.walla.co.il/item/3877904",
+     "date": "2026-11-28T18:15:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דיא סבע",
+      "ליאל עבדה"
+     ]
+    },
     {
      "title": "שני צהובים בתשע דקות: עיסאת הורחק כמחליף, סולומון לא שותף",
      "link": "https://sports.walla.co.il/item/3877897",
@@ -3277,24 +3308,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "מנור סולומון"
-     ]
-    },
-    {
-     "title": "יכבוש גם נגד סימאונה? רביבו בהרכב אלצ'ה מול אתלטיקו",
-     "link": "https://sports.walla.co.il/item/3877882",
-     "date": "2026-11-28T17:27:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "רועי רביבו"
-     ]
-    },
-    {
-     "title": "רוי רביבו בהרכב אלצ'ה למשחק מול אתלטיקו מדריד",
-     "link": "https://www.one.co.il/Article/540052.html?ref=rss",
-     "date": "2026-11-28T16:26:00+00:00",
-     "source": "ONE",
-     "players": [
-      "רועי רביבו"
      ]
     },
     {
@@ -3329,24 +3342,6 @@ window.DB.generated = {
      "link": "https://sports.walla.co.il/item/3877817",
      "date": "2026-11-28T09:25:00+00:00",
      "source": "וואלה",
-     "players": [
-      "דני אבדיה"
-     ]
-    },
-    {
-     "title": "זהבי, המרוקאים באייאקס והמאמן: גלוך בראיון",
-     "link": "https://www.one.co.il/Article/540088.html?ref=rss",
-     "date": "2026-11-28T08:05:00+00:00",
-     "source": "ONE",
-     "players": [
-      "אוסקר גלוך"
-     ]
-    },
-    {
-     "title": "הבונוס הכספי שקיבל אבדיה בעקבות העפלת פורטלנד",
-     "link": "https://www.one.co.il/Article/540082.html?ref=rss",
-     "date": "2026-11-28T06:27:00+00:00",
-     "source": "ONE",
      "players": [
       "דני אבדיה"
      ]
@@ -3403,6 +3398,24 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "מוחמד אבו פאני"
+     ]
+    },
+    {
+     "title": "\"דני אבדיה הוא הספורטאי הישראלי הכי גדול אי פעם\"",
+     "link": "https://sports.walla.co.il/item/3877807",
+     "date": "2026-11-27T08:03:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
+    {
+     "title": "דני אבדיה לא עוצר, ובארה\"ב תוהים: \"האם פורטלנד הטובה במערב?\"",
+     "link": "https://sports.walla.co.il/item/3877711",
+     "date": "2026-11-26T10:42:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3606,8 +3619,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-11-28T17:17:31+00:00",
-  "fetched_at": "2026-11-28T17:17:31+00:00"
+  "checked_at": "2026-11-28T18:17:19+00:00",
+  "fetched_at": "2026-11-28T18:17:19+00:00"
  },
  "idf": {
   "data": [
@@ -3639,7 +3652,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-28T17:17:31+00:00",
+  "checked_at": "2026-11-28T18:17:19+00:00",
   "fetched_at": "2026-11-28T16:17:24+00:00"
  },
  "feed_health": {
@@ -3647,44 +3660,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-11-28T17:00:00+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "newest": "2026-11-28T18:02:00+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-11-28T15:20:00+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "newest": "2026-11-28T17:35:00+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-11-28T17:00:00+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "newest": "2026-11-28T17:35:00+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-28T09:25:00+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-11-28T17:59:00+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "newest": "2026-11-28T19:13:00+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-11-28T18:02:00+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "newest": "2026-11-28T18:52:00+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-11-28T17:09:00+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "newest": "2026-11-28T18:15:00+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3696,41 +3709,41 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-11-24T13:07:53+00:00",
-    "seen_at": "2026-11-28T16:17:31+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-24T16:00:00+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-11-28T17:00:58+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-21T17:30:30+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-11-28T12:12:40+00:00",
-    "seen_at": "2026-11-28T17:17:35+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-11-27T13:59:14+00:00",
-    "seen_at": "2026-11-28T16:17:31+00:00",
+    "seen_at": "2026-11-28T18:17:25+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-11-28T17:17:35+00:00"
+  "checked_at": "2026-11-28T18:17:25+00:00"
  },
  "health_news": {
   "data": [
@@ -3885,9 +3898,8 @@ window.DB.generated = {
     "date": "2026-11-08T10:26:28+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-28T17:17:31+00:00",
-  "fetched_at": "2026-11-28T16:17:24+00:00"
+  "ok": true,
+  "checked_at": "2026-11-28T18:17:19+00:00",
+  "fetched_at": "2026-11-28T18:17:19+00:00"
  }
 };
