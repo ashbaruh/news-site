@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-11-28T14:15:54+00:00",
-  "fetched_at": "2026-11-28T14:15:54+00:00"
+  "checked_at": "2026-11-28T14:17:11+00:00",
+  "fetched_at": "2026-11-28T14:17:11+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T14:16:04+00:00",
-  "fetched_at": "2026-11-28T14:16:04+00:00"
+  "checked_at": "2026-11-28T14:17:26+00:00",
+  "fetched_at": "2026-11-28T14:17:26+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T14:16:04+00:00",
-  "fetched_at": "2026-11-28T14:16:04+00:00"
+  "checked_at": "2026-11-28T14:17:27+00:00",
+  "fetched_at": "2026-11-28T14:17:27+00:00"
  },
- "generated_at": "2026-11-28T14:16:04+00:00",
+ "generated_at": "2026-11-28T14:17:27+00:00",
  "globes": {
   "data": {
    "top": [
@@ -98,6 +98,11 @@ window.DB.generated = {
     }
    ],
    "market": [
+    {
+     "title": "חמשת הכללים של צבי סטפק להשקעה בזמן טלטלות - ועוד 4 כתבות על המצב בשווקים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565112",
+     "date": "2026-11-28T14:00:00+00:00"
+    },
     {
      "title": "״אל תגיעו לשדה״: שתי חברות תעופה השעו את טיסותיהן בתוך שבוע",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565324",
@@ -214,11 +219,6 @@ window.DB.generated = {
      "date": "2026-11-26T06:02:00+00:00"
     },
     {
-     "title": "סוכנות הדירוג S&P באזהרה חריגה: דירוג האשראי של אנבידיה עלול להיחתך",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565068",
-     "date": "2026-11-26T05:36:00+00:00"
-    },
-    {
      "title": "הדולר זינק תוך יומיים לרמתו הגבוהה ביותר זה יותר משנה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565032",
      "date": "2026-11-26T03:32:00+00:00"
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-28T14:15:55+00:00",
-  "fetched_at": "2026-11-28T14:15:55+00:00"
+  "checked_at": "2026-11-28T14:17:12+00:00",
+  "fetched_at": "2026-11-28T14:17:12+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T14:15:55+00:00",
-  "fetched_at": "2026-11-28T14:15:55+00:00"
+  "checked_at": "2026-11-28T14:17:14+00:00",
+  "fetched_at": "2026-11-28T14:17:14+00:00"
  },
  "tv": {
   "data": [
@@ -3033,8 +3033,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-28T14:15:56+00:00",
-  "fetched_at": "2026-11-28T14:15:56+00:00"
+  "checked_at": "2026-11-28T14:17:15+00:00",
+  "fetched_at": "2026-11-28T14:17:15+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3167,8 +3167,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-28T14:15:56+00:00",
-  "fetched_at": "2026-11-28T14:15:56+00:00"
+  "checked_at": "2026-11-28T14:17:15+00:00",
+  "fetched_at": "2026-11-28T14:17:15+00:00"
  },
  "ai": {
   "data": {
@@ -3260,8 +3260,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-28T14:16:02+00:00",
-  "fetched_at": "2026-11-28T14:16:02+00:00"
+  "checked_at": "2026-11-28T14:17:25+00:00",
+  "fetched_at": "2026-11-28T14:17:25+00:00"
  },
  "abroad": {
   "data": {
@@ -3613,8 +3613,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-28T14:15:59+00:00",
-  "fetched_at": "2026-11-28T14:15:59+00:00"
+  "checked_at": "2026-11-28T14:17:19+00:00",
+  "fetched_at": "2026-11-28T14:17:19+00:00"
  },
  "idf": {
   "data": [
@@ -3646,7 +3646,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-28T14:15:59+00:00",
+  "checked_at": "2026-11-28T14:17:19+00:00",
   "fetched_at": "2026-11-28T13:17:37+00:00"
  },
  "feed_health": {
@@ -3655,43 +3655,43 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-11-28T14:09:00+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-11-27T18:00:00+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-11-28T06:09:00+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "newest": "2026-11-28T14:00:00+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-28T09:25:00+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-11-28T14:42:00+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-11-28T15:05:00+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2026-11-28T14:08:00+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3709,35 +3709,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-24T16:00:00+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-11-28T11:12:45+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-21T17:30:30+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-11-28T12:12:40+00:00",
-    "seen_at": "2026-11-28T14:16:04+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-11-27T13:59:14+00:00",
-    "seen_at": "2026-11-28T12:17:29+00:00",
+    "seen_at": "2026-11-28T14:17:27+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-11-28T14:16:04+00:00"
+  "checked_at": "2026-11-28T14:17:27+00:00"
  },
  "health_news": {
   "data": [
@@ -3892,9 +3892,8 @@ window.DB.generated = {
     "date": "2026-11-08T10:26:28+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-28T14:15:59+00:00",
-  "fetched_at": "2026-11-28T12:17:24+00:00"
+  "ok": true,
+  "checked_at": "2026-11-28T14:17:20+00:00",
+  "fetched_at": "2026-11-28T14:17:20+00:00"
  }
 };
