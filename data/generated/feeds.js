@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-11-29T11:17:16+00:00",
-  "fetched_at": "2026-11-29T11:17:16+00:00"
+  "checked_at": "2026-11-29T12:17:26+00:00",
+  "fetched_at": "2026-11-29T12:17:26+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T11:17:28+00:00",
-  "fetched_at": "2026-11-29T11:17:28+00:00"
+  "checked_at": "2026-11-29T12:17:39+00:00",
+  "fetched_at": "2026-11-29T12:17:39+00:00"
  },
  "av_en": {
   "data": [
@@ -79,25 +79,30 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T11:17:29+00:00",
-  "fetched_at": "2026-11-29T11:17:29+00:00"
+  "checked_at": "2026-11-29T12:17:39+00:00",
+  "fetched_at": "2026-11-29T12:17:39+00:00"
  },
- "generated_at": "2026-11-29T11:17:29+00:00",
+ "generated_at": "2026-11-29T12:17:39+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "רשות המסים בצעד מפתיע: מתנגדת לביטול הפטור ממס על קרנות השתלמות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565355",
-     "date": "2026-11-29T09:47:00+00:00"
+     "title": "\"המדינה תסתדר בלי הסיוע מארה\"ב. אולי זה יועיל לתעשיות הביטחוניות\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565252",
+     "date": "2026-11-29T12:01:00+00:00"
     },
     {
      "title": "הפילוג בצמרת האיראנית: הבכיר הביטחוני שמקים \"ממשלה בתוך ממשלה\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565331",
-     "date": "2026-11-29T11:01:00+00:00"
+     "date": "2026-11-29T11:45:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "כפי שנחשף בגלובס: היבואנית של דרימי פרסמה תשקיף לקראת הנפקה. זה השווי המבוקש",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565361",
+     "date": "2026-11-29T11:26:00+00:00"
+    },
     {
      "title": "ישראכרט: נחתום על מזכר הבנות לרכישת וואן זירו בשבועות הקרובים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565336",
@@ -209,11 +214,6 @@ window.DB.generated = {
      "date": "2026-11-27T12:03:00+00:00"
     },
     {
-     "title": "הבורסה ננעלה בעליות חדות; ת\"א 35 הוסיף כ-4% בראלי של יומיים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565247",
-     "date": "2026-11-27T11:53:00+00:00"
-    },
-    {
      "title": "הספר שביל אקמן ממליץ לקרוא כדי להבין איך עושים כסף בוול סטריט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565318",
      "date": "2026-11-27T08:26:00+00:00"
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T11:17:17+00:00",
-  "fetched_at": "2026-11-29T11:17:17+00:00"
+  "checked_at": "2026-11-29T12:17:27+00:00",
+  "fetched_at": "2026-11-29T12:17:27+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T11:17:18+00:00",
-  "fetched_at": "2026-11-29T11:17:18+00:00"
+  "checked_at": "2026-11-29T12:17:28+00:00",
+  "fetched_at": "2026-11-29T12:17:28+00:00"
  },
  "tv": {
   "data": [
@@ -2928,8 +2928,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T11:17:19+00:00",
-  "fetched_at": "2026-11-29T11:17:19+00:00"
+  "checked_at": "2026-11-29T12:17:29+00:00",
+  "fetched_at": "2026-11-29T12:17:29+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3083,8 +3083,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-11-29T11:17:19+00:00",
-  "fetched_at": "2026-11-29T11:17:19+00:00"
+  "checked_at": "2026-11-29T12:17:29+00:00",
+  "fetched_at": "2026-11-29T12:17:29+00:00"
  },
  "ai": {
   "data": {
@@ -3106,28 +3106,28 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 406,
+     "likes": 408,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "pi-H3",
      "desc_en": "Minimax H3 Video in 2–4 Steps Without a VAE Decoder",
      "desc_he": "סרטון Minimax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 221,
+     "likes": 222,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 86,
+     "likes": 91,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "Looped transformers: thinking twice with the same weights",
      "desc_en": "How looped transformers work, tested on tiny models",
      "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 75,
+     "likes": 77,
      "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
     },
     {
@@ -3162,7 +3162,7 @@ window.DB.generated = {
      "title": "PyBot",
      "desc_en": "Can Python be a chatbot?",
      "desc_he": "האם Python יכול להיות צ'אטבוט?",
-     "likes": 118,
+     "likes": 119,
      "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
     },
     {
@@ -3175,8 +3175,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T11:17:27+00:00",
-  "fetched_at": "2026-11-29T11:17:27+00:00"
+  "checked_at": "2026-11-29T12:17:38+00:00",
+  "fetched_at": "2026-11-29T12:17:38+00:00"
  },
  "abroad": {
   "data": {
@@ -3529,8 +3529,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T11:17:23+00:00",
-  "fetched_at": "2026-11-29T11:17:23+00:00"
+  "checked_at": "2026-11-29T12:17:34+00:00",
+  "fetched_at": "2026-11-29T12:17:34+00:00"
  },
  "idf": {
   "data": [
@@ -3562,7 +3562,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-29T11:17:23+00:00",
+  "checked_at": "2026-11-29T12:17:34+00:00",
   "fetched_at": "2026-11-29T11:02:57+00:00"
  },
  "feed_health": {
@@ -3570,44 +3570,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-11-29T11:08:00+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "newest": "2026-11-29T12:01:00+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-11-29T11:01:00+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "newest": "2026-11-29T11:26:00+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-11-29T10:18:00+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-29T05:22:00+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-11-29T12:00:00+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-11-29T11:38:00+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "newest": "2026-11-29T12:25:00+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-11-29T11:13:00+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "newest": "2026-11-29T11:59:00+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3619,44 +3619,49 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-11-24T13:07:53+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-24T16:00:00+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-11-29T10:08:40+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-21T17:30:30+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-11-29T11:03:35+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "newest": "2026-11-29T11:59:22+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-11-29T11:07:10+00:00",
-    "seen_at": "2026-11-29T11:17:29+00:00",
+    "newest": "2026-11-29T11:37:28+00:00",
+    "seen_at": "2026-11-29T12:17:39+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-11-29T11:17:29+00:00"
+  "checked_at": "2026-11-29T12:17:39+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "הפסקת הנשמה באמצעות טיימר: המחלוקת סביב הצעת משרד הבריאות",
+    "link": "https://www.walla.co.il/healthy/health-news/383963604",
+    "date": "2026-11-29T11:37:28+00:00"
+   },
    {
     "title": "\"שלושה מקרים במשמרת\": החדר שמקבל נפגעים של פגיעה מינית",
     "link": "https://www.walla.co.il/healthy/health-news/383963457",
@@ -3801,15 +3806,10 @@ window.DB.generated = {
     "title": "מ־AI בפענוח בדיקות ועד צנתורים: כנס הקרדיולוגיה ICI ייערך בתל אביב",
     "link": "https://www.walla.co.il/healthy/health-news/383960855",
     "date": "2026-11-10T14:32:16+00:00"
-   },
-   {
-    "title": "אובדן ראייה פתאומי: ה־FDA מוסיף אזהרה לזריקות ההרזיה",
-    "link": "https://www.walla.co.il/healthy/health-news/383960828",
-    "date": "2026-11-10T11:32:40+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T11:17:24+00:00",
-  "fetched_at": "2026-11-29T11:17:24+00:00"
+  "checked_at": "2026-11-29T12:17:34+00:00",
+  "fetched_at": "2026-11-29T12:17:34+00:00"
  }
 };
