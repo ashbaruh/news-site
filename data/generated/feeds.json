@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-11-29T12:17:26+00:00",
-  "fetched_at": "2026-11-29T12:17:26+00:00"
+  "checked_at": "2026-11-29T13:17:15+00:00",
+  "fetched_at": "2026-11-29T13:17:15+00:00"
  },
  "animals": {
   "data": [
@@ -42,8 +42,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T12:17:39+00:00",
-  "fetched_at": "2026-11-29T12:17:39+00:00"
+  "checked_at": "2026-11-29T13:17:26+00:00",
+  "fetched_at": "2026-11-29T13:17:26+00:00"
  },
  "av_en": {
   "data": [
@@ -77,10 +77,10 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T12:17:39+00:00",
-  "fetched_at": "2026-11-29T12:17:39+00:00"
+  "checked_at": "2026-11-29T13:17:26+00:00",
+  "fetched_at": "2026-11-29T13:17:26+00:00"
  },
- "generated_at": "2026-11-29T12:17:39+00:00",
+ "generated_at": "2026-11-29T13:17:26+00:00",
  "globes": {
   "data": {
    "top": [
@@ -92,7 +92,7 @@
     {
      "title": "הפילוג בצמרת האיראנית: הבכיר הביטחוני שמקים \"ממשלה בתוך ממשלה\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565331",
-     "date": "2026-11-29T11:45:00+00:00"
+     "date": "2026-11-29T12:28:00+00:00"
     }
    ],
    "market": [
@@ -197,7 +197,7 @@
      "date": "2026-11-28T14:00:00+00:00"
     },
     {
-     "title": "״אל תגיעו לשדה״: שתי חברות תעופה השעו את טיסותיהן בתוך שבוע",
+     "title": "\"אל תגיעו לשדה\": שתי חברות תעופה השעו את טיסותיהן בתוך שבוע",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565324",
      "date": "2026-11-28T06:09:00+00:00"
     },
@@ -224,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T12:17:27+00:00",
-  "fetched_at": "2026-11-29T12:17:27+00:00"
+  "checked_at": "2026-11-29T13:17:16+00:00",
+  "fetched_at": "2026-11-29T13:17:16+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T12:17:28+00:00",
-  "fetched_at": "2026-11-29T12:17:28+00:00"
+  "checked_at": "2026-11-29T13:17:17+00:00",
+  "fetched_at": "2026-11-29T13:17:17+00:00"
  },
  "tv": {
   "data": [
@@ -2926,8 +2926,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T12:17:29+00:00",
-  "fetched_at": "2026-11-29T12:17:29+00:00"
+  "checked_at": "2026-11-29T13:17:18+00:00",
+  "fetched_at": "2026-11-29T13:17:18+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3081,8 +3081,8 @@
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-11-29T12:17:29+00:00",
-  "fetched_at": "2026-11-29T12:17:29+00:00"
+  "checked_at": "2026-11-29T13:17:18+00:00",
+  "fetched_at": "2026-11-29T13:17:18+00:00"
  },
  "ai": {
   "data": {
@@ -3118,14 +3118,14 @@
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 91,
+     "likes": 93,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "Looped transformers: thinking twice with the same weights",
      "desc_en": "How looped transformers work, tested on tiny models",
      "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 77,
+     "likes": 78,
      "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
     },
     {
@@ -3146,8 +3146,15 @@
      "title": "The Ultimate MoE Training Handbook",
      "desc_en": "A hands-on guide to training Mixture-of-Experts models",
      "desc_he": "מדריך מעשי להכשרת דגמי Mixture-of-Experts",
-     "likes": 884,
+     "likes": 885,
      "link": "https://huggingface.co/spaces/huggingface/moe-blogpost"
+    },
+    {
+     "title": "PyBot",
+     "desc_en": "Can Python be a chatbot?",
+     "desc_he": "האם Python יכול להיות צ'אטבוט?",
+     "likes": 121,
+     "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
     },
     {
      "title": "Scaling swarms to thousands of agents",
@@ -3155,13 +3162,6 @@
      "desc_he": "דוח שטח מבניית PyBot",
      "likes": 58,
      "link": "https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms"
-    },
-    {
-     "title": "PyBot",
-     "desc_en": "Can Python be a chatbot?",
-     "desc_he": "האם Python יכול להיות צ'אטבוט?",
-     "likes": 119,
-     "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
@@ -3173,12 +3173,39 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T12:17:38+00:00",
-  "fetched_at": "2026-11-29T12:17:38+00:00"
+  "checked_at": "2026-11-29T13:17:26+00:00",
+  "fetched_at": "2026-11-29T13:17:26+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "15:30, חי בספורט4: אוסקר גלוך בהרכב אייאקס בקלאסיקר",
+     "link": "https://sports.walla.co.il/item/3877939",
+     "date": "2026-11-29T13:15:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "אוסקר גלוך"
+     ]
+    },
+    {
+     "title": "חלאילי בספסל של קריסטל פאלאס מול האל סיטי",
+     "link": "https://www.one.co.il/Article/540203.html?ref=rss",
+     "date": "2026-11-29T12:54:00+00:00",
+     "source": "ONE",
+     "players": [
+      "ענאן חלאילי"
+     ]
+    },
+    {
+     "title": "אוסקר גלוך יפתח במשחק הקלאסיקר הראשון לעונה",
+     "link": "https://www.one.co.il/Article/540184.html?ref=rss",
+     "date": "2026-11-29T12:17:00+00:00",
+     "source": "ONE",
+     "players": [
+      "אוסקר גלוך"
+     ]
+    },
     {
      "title": "חלאילי: \"המאמן אמר לי: 'ענאן, תרוץ. אף אחד לא יעצור אותך בפרמיירליג'\"",
      "link": "https://sports.walla.co.il/item/3877941",
@@ -3287,33 +3314,6 @@
       "דיא סבע",
       "ליאל עבדה",
       "עידן טוקלומטי"
-     ]
-    },
-    {
-     "title": "שני צהובים בתשע דקות: עיסאת הורחק כמחליף, סולומון לא שותף",
-     "link": "https://sports.walla.co.il/item/3877897",
-     "date": "2026-11-28T17:59:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "מנור סולומון"
-     ]
-    },
-    {
-     "title": "יקבל דקות ראשונות? אוריין גורן בסגל של ברצלונה בלה קורוניה",
-     "link": "https://sports.walla.co.il/item/3877884",
-     "date": "2026-11-28T14:03:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוריין גורן"
-     ]
-    },
-    {
-     "title": "האולטימטום לאוסקר גלוך: \"אם לא אעשה הגנה, לא אשחק\"",
-     "link": "https://sports.walla.co.il/item/3877873",
-     "date": "2026-11-28T09:58:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוסקר גלוך"
      ]
     }
    ],
@@ -3527,8 +3527,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T12:17:34+00:00",
-  "fetched_at": "2026-11-29T12:17:34+00:00"
+  "checked_at": "2026-11-29T13:17:22+00:00",
+  "fetched_at": "2026-11-29T13:17:22+00:00"
  },
  "idf": {
   "data": [
@@ -3560,7 +3560,7 @@
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-29T12:17:34+00:00",
+  "checked_at": "2026-11-29T13:17:22+00:00",
   "fetched_at": "2026-11-29T11:02:57+00:00"
  },
  "feed_health": {
@@ -3568,44 +3568,44 @@
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-11-29T12:01:00+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "newest": "2026-11-29T12:59:00+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-11-29T11:26:00+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-11-29T10:18:00+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-29T05:22:00+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-11-29T12:00:00+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "newest": "2026-11-29T13:50:00+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-11-29T12:25:00+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-11-29T11:59:00+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "newest": "2026-11-29T13:12:00+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3617,41 +3617,41 @@
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-11-24T13:07:53+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-24T16:00:00+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-11-29T10:08:40+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-21T17:30:30+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-11-29T11:59:22+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "newest": "2026-11-29T13:06:04+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-11-29T11:37:28+00:00",
-    "seen_at": "2026-11-29T12:17:39+00:00",
+    "seen_at": "2026-11-29T13:17:26+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-11-29T12:17:39+00:00"
+  "checked_at": "2026-11-29T13:17:26+00:00"
  },
  "health_news": {
   "data": [
@@ -3807,7 +3807,7 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T12:17:34+00:00",
-  "fetched_at": "2026-11-29T12:17:34+00:00"
+  "checked_at": "2026-11-29T13:17:23+00:00",
+  "fetched_at": "2026-11-29T13:17:23+00:00"
  }
 }
