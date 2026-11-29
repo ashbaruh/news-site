@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-11-29T21:17:32+00:00",
-  "fetched_at": "2026-11-29T21:17:32+00:00"
+  "checked_at": "2026-11-29T22:17:27+00:00",
+  "fetched_at": "2026-11-29T22:17:27+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T21:17:41+00:00",
-  "fetched_at": "2026-11-29T21:17:41+00:00"
+  "checked_at": "2026-11-29T22:17:38+00:00",
+  "fetched_at": "2026-11-29T22:17:38+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T21:17:42+00:00",
-  "fetched_at": "2026-11-29T21:17:42+00:00"
+  "checked_at": "2026-11-29T22:17:38+00:00",
+  "fetched_at": "2026-11-29T22:17:38+00:00"
  },
- "generated_at": "2026-11-29T21:17:42+00:00",
+ "generated_at": "2026-11-29T22:17:38+00:00",
  "globes": {
   "data": {
    "top": [
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T21:17:33+00:00",
-  "fetched_at": "2026-11-29T21:17:33+00:00"
+  "checked_at": "2026-11-29T22:17:28+00:00",
+  "fetched_at": "2026-11-29T22:17:28+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,291 +1871,11 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T21:17:34+00:00",
-  "fetched_at": "2026-11-29T21:17:34+00:00"
+  "checked_at": "2026-11-29T22:17:28+00:00",
+  "fetched_at": "2026-11-29T22:17:28+00:00"
  },
  "tv": {
   "data": [
-   {
-    "date": "2026-11-29",
-    "time": "00:00",
-    "channel": "ספורט 5+",
-    "sport": "כדורסל",
-    "title": "וושינגטון וויזארדס - אורלנדו מג'יק"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "01:00",
-    "channel": "ספורט 4",
-    "sport": "כדורגל",
-    "title": "ולז סארספילד - אינדפנדיינטה"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "03:00",
-    "channel": "ספורט 2",
-    "sport": "כדורגל",
-    "title": "אינסטיטוטו דה קורדובה - ריבר פלייט"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "03:30",
-    "channel": "ספורט 5",
-    "sport": "כדורסל",
-    "title": "יוסטון רוקטס - פילדלפיה 76"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "13:30",
-    "channel": "ONE2",
-    "sport": "כדורגל",
-    "title": "אודינזה - פיורנטינה"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "14:00",
-    "channel": "ספורט 1",
-    "sport": "כדורגל",
-    "title": "אברטון - ליברפול"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "14:00",
-    "channel": "ספורט 2",
-    "sport": "כדורגל",
-    "title": "סוונסי - קרדיף"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "14:30",
-    "channel": "ספורט 6",
-    "sport": "כדורגל",
-    "title": "בראונשוויג - וולפסבורג"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "15:00",
-    "channel": "ONE",
-    "sport": "כדורגל",
-    "title": "ולנסיה - אוסאסונה"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "15:00",
-    "channel": "ספורט 5+",
-    "sport": "כדורגל",
-    "title": "סימבה - אורלנדו פייראטס"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "15:00",
-    "channel": "5 גולד",
-    "sport": "כדורגל",
-    "title": "מאניימה יוניון - איהפו"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "15:30",
-    "channel": "ספורט 4",
-    "sport": "כדורגל",
-    "title": "פיינורד - אייאקס"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "16:00",
-    "channel": "ONE2",
-    "sport": "כדורגל",
-    "title": "ססואולו - נאפולי"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "16:00",
-    "channel": "ספורט 5 מקס",
-    "sport": "כדורגל",
-    "title": "אוקזר - מארסיי"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "16:05",
-    "channel": "ספורט 2",
-    "sport": "כדורגל",
-    "title": "סנדרלנד - טוטנהאם"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "16:05",
-    "channel": "ספורט 3",
-    "sport": "כדורגל",
-    "title": "ברייטון - ניוקאסל"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "16:30",
-    "channel": "ספורט 6",
-    "sport": "כדורגל",
-    "title": "פרייבורג - ר.ב לייפציג"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "17:15",
-    "channel": "ONE",
-    "sport": "כדורגל",
-    "title": "דפורטיבו לה קורוניה - ברצלונה"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "18:00",
-    "channel": "ספורט 4",
-    "sport": "כדורגל",
-    "title": "פנרבחצ'ה - ארזורום"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "18:00",
-    "channel": "ספורט 5+",
-    "sport": "כדורסל",
-    "title": "הפועל לב ירושלים - הפועל ראשון לציון"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "18:15",
-    "channel": "5 גולד",
-    "sport": "כדורגל",
-    "title": "טולוז - ראן"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "18:30",
-    "channel": "ספורט 1",
-    "sport": "כדורגל",
-    "title": "ארסנל - מנצ'סטר סיטי"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "18:30",
-    "channel": "ספורט 2",
-    "sport": "כדורגל",
-    "title": "הופנהיים - אוגסבורג"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "19:00",
-    "channel": "ONE2",
-    "sport": "כדורגל",
-    "title": "רומא - מונזה"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "19:00",
-    "channel": "ספורט 5 מקס",
-    "sport": "כדורסל",
-    "title": "ספרד - יוון"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "19:30",
-    "channel": "ONE",
-    "sport": "כדורגל",
-    "title": "סלטה ויגו - ויאריאל"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "20:00",
-    "channel": "ספורט 5",
-    "sport": "כדורסל",
-    "title": "סרביה - איטליה"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "20:30",
-    "channel": "ספורט 2",
-    "sport": "כדורגל",
-    "title": "בורוסיה דורטמונד - באייר לברקוזן"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "20:30",
-    "channel": "ספורט 5+",
-    "sport": "כדורגל",
-    "title": "ארזו - פיזה"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "21:00",
-    "channel": "ספורט 3",
-    "sport": "כדורגל",
-    "title": "ויטוריה - סאנטוס"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "21:00",
-    "channel": "ספורט 6",
-    "sport": "כדורגל",
-    "title": "ניימיכן - טוונטה"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "21:00",
-    "channel": "ספורט 5",
-    "sport": "כדורגל",
-    "title": "אל הילאל אומדורמן - הורויה"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "21:00",
-    "channel": "5 סטארס",
-    "sport": "כדורגל",
-    "title": "USM אלגר - ריאל באמאקו"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "21:45",
-    "channel": "ספורט 4",
-    "sport": "כדורגל",
-    "title": "קומו - יובנטוס"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "21:45",
-    "channel": "ספורט 5 מקס",
-    "sport": "כדורגל",
-    "title": "ליון - מונאקו"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "22:00",
-    "channel": "ONE",
-    "sport": "כדורגל",
-    "title": "ריאל סוסיאדד - סביליה"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "22:00",
-    "channel": "ONE2",
-    "sport": "כדורגל",
-    "title": "אלמריה - ספורטינג גיחון"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "22:30",
-    "channel": "ספורט 2",
-    "sport": "כדורגל",
-    "title": "פורטו - ספורטינג ליסבון"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "23:00",
-    "channel": "ספורט 5+",
-    "sport": "כדורסל",
-    "title": "ממפיס גריזליס - לוס אנג'לס לייקרס"
-   },
-   {
-    "date": "2026-11-29",
-    "time": "23:30",
-    "channel": "ספורט 3",
-    "sport": "כדורגל",
-    "title": "קורינתיאנס - גרמיו"
-   },
    {
     "date": "2026-11-30",
     "time": "01:00",
@@ -2925,11 +2645,39 @@ window.DB.generated = {
     "channel": "ONE",
     "sport": "כדורגל",
     "title": "ברצלונה - סלטה ויגו"
+   },
+   {
+    "date": "2026-12-06",
+    "time": "15:00",
+    "channel": "ONE",
+    "sport": "כדורגל",
+    "title": "אוסאסונה - אלצ'ה"
+   },
+   {
+    "date": "2026-12-06",
+    "time": "17:15",
+    "channel": "ONE",
+    "sport": "כדורגל",
+    "title": "אתלטיק בילבאו - ריאל מדריד"
+   },
+   {
+    "date": "2026-12-06",
+    "time": "19:30",
+    "channel": "ONE",
+    "sport": "כדורגל",
+    "title": "חטאפה - ולנסיה"
+   },
+   {
+    "date": "2026-12-06",
+    "time": "22:00",
+    "channel": "ONE",
+    "sport": "כדורגל",
+    "title": "אתלטיקו מדריד - בטיס"
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T21:17:36+00:00",
-  "fetched_at": "2026-11-29T21:17:36+00:00"
+  "checked_at": "2026-11-29T22:17:29+00:00",
+  "fetched_at": "2026-11-29T22:17:29+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3083,23 +2831,31 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-11-29T21:17:36+00:00",
-  "fetched_at": "2026-11-29T21:17:36+00:00"
+  "checked_at": "2026-11-29T22:17:29+00:00",
+  "fetched_at": "2026-11-29T22:17:29+00:00"
  },
  "ai": {
   "data": {
-   "news": [],
-   "candidates": 0,
+   "news": [
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/ai-impact-israeli-tech-jobs-labor-ministry-report/",
+     "date": "2026-11-29T10:08:40+00:00",
+     "launch": false,
+     "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI"
+    }
+   ],
+   "candidates": 3,
    "failed_sources": [
     "Anthropic",
-    "גיקטיים"
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 118,
+     "likes": 122,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -3134,15 +2890,8 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 582,
+     "likes": 583,
      "link": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
-    },
-    {
-     "title": "The Ultimate MoE Training Handbook",
-     "desc_en": "A hands-on guide to training Mixture-of-Experts models",
-     "desc_he": "מדריך מעשי להכשרת דגמי Mixture-of-Experts",
-     "likes": 887,
-     "link": "https://huggingface.co/spaces/huggingface/moe-blogpost"
     },
     {
      "title": "PyBot",
@@ -3159,6 +2908,13 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms"
     },
     {
+     "title": "The Ultimate MoE Training Handbook",
+     "desc_en": "A hands-on guide to training Mixture-of-Experts models",
+     "desc_he": "מדריך מעשי להכשרת דגמי Mixture-of-Experts",
+     "likes": 887,
+     "link": "https://huggingface.co/spaces/huggingface/moe-blogpost"
+    },
+    {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
@@ -3168,8 +2924,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T21:17:41+00:00",
-  "fetched_at": "2026-11-29T21:17:41+00:00"
+  "checked_at": "2026-11-29T22:17:37+00:00",
+  "fetched_at": "2026-11-29T22:17:37+00:00"
  },
  "abroad": {
   "data": {
@@ -3184,12 +2940,13 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "אוסקר גלוך ואייאקס סיימו ב-1:1 בקלאסיקר, פ.ס.וו הרוויחה",
+     "title": "אוסקר גלוך ואייאקס סיימו ב-1:1 בקלאסיקר, למקין עקף אותו",
      "link": "https://sports.walla.co.il/item/3877939",
      "date": "2026-11-29T16:35:00+00:00",
      "source": "וואלה",
      "players": [
-      "אוסקר גלוך"
+      "אוסקר גלוך",
+      "סתיו למקין"
      ]
     },
     {
@@ -3510,8 +3267,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-11-29T21:17:39+00:00",
-  "fetched_at": "2026-11-29T21:17:39+00:00"
+  "checked_at": "2026-11-29T22:17:33+00:00",
+  "fetched_at": "2026-11-29T22:17:33+00:00"
  },
  "idf": {
   "data": [
@@ -3541,10 +3298,9 @@ window.DB.generated = {
     "date": "2026-11-27T18:48:24+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-29T21:17:39+00:00",
-  "fetched_at": "2026-11-29T19:19:15+00:00"
+  "ok": true,
+  "checked_at": "2026-11-29T22:17:33+00:00",
+  "fetched_at": "2026-11-29T22:17:33+00:00"
  },
  "feed_health": {
   "ok": true,
@@ -3552,49 +3308,49 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-11-29T21:07:00+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-11-29T19:00:00+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-11-29T21:07:00+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-29T05:22:00+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-11-29T22:07:00+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-11-29T19:52:00+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-11-29T21:05:00+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "newest": "2026-11-29T21:12:00+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-11-29T16:17:47+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "newest": "2026-11-29T19:59:46+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3606,35 +3362,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-24T16:00:00+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-11-29T17:15:33+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-21T17:30:30+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-11-29T13:06:04+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-11-29T11:37:28+00:00",
-    "seen_at": "2026-11-29T21:17:42+00:00",
+    "seen_at": "2026-11-29T22:17:38+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-11-29T21:17:42+00:00"
+  "checked_at": "2026-11-29T22:17:38+00:00"
  },
  "health_news": {
   "data": [
@@ -3790,7 +3546,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T21:17:40+00:00",
-  "fetched_at": "2026-11-29T21:17:40+00:00"
+  "checked_at": "2026-11-29T22:17:34+00:00",
+  "fetched_at": "2026-11-29T22:17:34+00:00"
  }
 };
