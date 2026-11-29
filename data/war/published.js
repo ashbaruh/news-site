@@ -2,66 +2,66 @@
 window.DB = window.DB || {};
 window.DB.war_published = {
  "yemen": {
-  "draft": "drafts/yemen/2026-11-28T0826__yemen-202611280826.json",
+  "draft": "drafts/yemen/2026-11-29T0049__yemen-202611290049.json",
   "analysis": {
    "contract_version": 1,
    "arena": "yemen",
-   "generated_at": "2026-11-28T08:26:38+00:00",
+   "generated_at": "2026-11-29T00:49:42+00:00",
    "window": {
-    "from": "2026-11-27T08:26:38+00:00",
-    "to": "2026-11-28T08:26:38+00:00"
+    "from": "2026-11-28T00:49:42+00:00",
+    "to": "2026-11-29T00:49:42+00:00"
    },
    "model": {
     "name": "gemini-3.8-flash",
-    "run_id": "yemen-202611280826"
+    "run_id": "yemen-202611290049"
    },
-   "summary": "העימות בתימן וסביבתה הסלים באופן חד עם חידוש חילופי המהלומות הישירות בין החות'ים לבין סעודיה, לצד התקדמות חות'ית לעבר עדן ואחיזה בקו החוף של באב אל-מנדב. במקביל לתקיפות חות'יות על תשתיות אנרגיה ושיגורים לעבר ריאד, הקואליציה תוקפת בצנעא וביעדים נוספים וכוחות ממשלת תימן מנהלים מערכה נרחבת במוקדים שונים. הזירה הימית שבה למוקד המתיחות עם אירוע השתלטות חמושים על ספינת משא בסמוך לחוף התימני.",
+   "summary": "הלחימה בין הקואליציה בהובלת סעודיה לבין תנועת החות'ים החריפה עם מטחי טילים בליסטיים וטילי שיוט שכוונו לעבר ריאד, המחוז המזרחי ומתקני אנרגיה בדרום סעודיה. במקביל, הקואליציה ביצעה גל תקיפות אוויריות נרחב על מטרות חות'יות בצנעא ובמחוזות שונים בתימן, לצד המשך לחימה קרקעית והפגזות בתעז. בגזרה הימית התרחש אירוע השתלטות פיראטית חולף מדרום לתימן, בעוד המצב ההומניטרי בצפון המדינה ממשיך להידרדר לשפל חמור.",
    "fronts": [
     {
-     "name": "חזית סעודיה - חות'ים",
-     "status": "הסלמה הכוללת שיגורי טילים וכטב\"מים לעבר ריאד וג'אזאן לצד תקיפות אוויריות סעודיות בצנעא ובמחוזות נוספים"
+     "name": "חזית תימן - סעודיה (עומק סעודיה וגבול דרומי)",
+     "status": "הסלמה חדה בירי טילים בליסטיים וטילי שיוט לעבר ערים ותשתיות, מול פעילות יירוט אינטנסיבית של מערכות ההגנה הסעודיות"
     },
     {
-     "name": "פנים תימן (ממשלה מול חות'ים)",
-     "status": "קרבות עצימים ומבצע צבאי נרחב של כוחות הממשלה, לצד התקדמות חות'ית לכיוון עדן ותקיפות במחוז תעז ולחג'"
+     "name": "חזית פנים תימן (צנעא, סעדה ותעז)",
+     "status": "תקיפות אוויריות נרחבות של הקואליציה על עמדות ומשגרים, במקביל לחילופי אש והפגזות באזורי מגורים"
     },
     {
-     "name": "התווך הימי (הים האדום ובאב אל-מנדב)",
-     "status": "מתיחות גוברת עקב שליטת החות'ים ברצועת החוף המערבית ודיווח על חטיפת ספינת משא"
+     "name": "הזירה הימית (מפרץ עדן ודרום הים האדום)",
+     "status": "מתיחות ביטחונית ושיבושי שיט עקב אירועי פיראטיות חמושה סמוך לחופי דרום תימן"
     }
    ],
    "events": [
     {
-     "id": "YEMEN-11280826-01",
-     "title": "יירוט טיל שיוט חות'י ששוגר לעבר ריאד",
-     "summary": "מערכות ההגנה האווירית של סעודיה יירטו והשמידו טיל שיוט ששוגר על ידי הכוחות החות'יים לעבר הבירה ריאד.",
-     "axis": "סעודיה - תימן",
+     "id": "YEMEN-11290049-01",
+     "title": "יירוט טיל בליסטי ששוגר לעבר ריאד",
+     "summary": "מערכות ההגנה האווירית של הקואליציה בהובלת סעודיה יירטו והשמידו טיל בליסטי ששיגרו החות'ים לעבר הבירה ריאד, לאחר שהופעלה התרעה של ההגנה האזרחית.",
+     "axis": "תימן - סעודיה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "occurred_at": "2026-11-29T00:26:15+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-28T03:18:59+00:00",
-     "last_update_at": "2026-11-28T07:58:45+00:00",
-     "what_is_not_verified": "האם נגרם נזק משני כתוצאה משברי היירוט",
+     "first_reported_at": "2026-11-29T00:26:15+00:00",
+     "last_update_at": "2026-11-29T00:46:13+00:00",
+     "what_is_not_verified": "אין אימות עצמאי להשמדת הטיל מעבר להודעת הקואליציה והתרעות ההגנה האזרחית",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_mee",
-       "source_root_id": "fh_63aa6ce91ccbcbd0",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-683",
-       "published_at": "2026-11-28T07:58:45+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_63aa6ce91ccbcbd0",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-defences-destroy-houthi-cruise-missile-over-riyadh",
-       "published_at": "2026-11-28T03:55:53+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-ballistic-missile-fired-towards-riyadh",
+       "published_at": "2026-11-29T00:46:13+00:00"
       },
       {
        "source_id": "src_saba_aden",
-       "source_root_id": "fh_63aa6ce91ccbcbd0",
-       "url": "https://www.sabanew.net/viewstory/156641",
-       "published_at": "2026-11-28T03:18:59+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/156678",
+       "published_at": "2026-11-29T00:44:20+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-authorities-say-danger-passes-riyadh",
+       "published_at": "2026-11-29T00:26:15+00:00"
       }
      ],
      "places": [
@@ -73,30 +73,71 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "YEMEN-11280826-02",
-     "title": "יירוט כלי טיס בלתי מאויש ששוגר לעבר ריאד",
-     "summary": "הקואליציה בראשות סעודיה יירטה והשמידה כלי טיס בלתי מאויש ששיגרו החות'ים בכיוון ריאד.",
-     "axis": "סעודיה - תימן",
+     "id": "YEMEN-11290049-02",
+     "title": "יירוט שני טילים בליסטיים מעל המחוז המזרחי והשמדת משגר בסעדה",
+     "summary": "הקואליציה יירטה שני טילים בליסטיים ששוגרו לעבר המחוז המזרחי בסעודיה, ובהמשך השמידה פלטפורמת שיגור של החות'ים במחוז סעדה שבתימן.",
+     "axis": "תימן - סעודיה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
+     "occurred_at": "2026-11-28T12:27:47+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-27T13:14:04+00:00",
-     "last_update_at": "2026-11-27T16:46:57+00:00",
-     "what_is_not_verified": "דגם כלי הטיס ומיקום היירוט המדויק",
+     "first_reported_at": "2026-11-28T12:27:47+00:00",
+     "last_update_at": "2026-11-29T00:12:50+00:00",
+     "what_is_not_verified": "השמדת כן השיגור בתימן מבוססת על דיווח דובר הקואליציה בלבד",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_newarab",
-       "source_root_id": "fh_d13fb558324231bd",
-       "url": "https://www.newarab.com/news/saudi-strike-kills-11-yemens-taiz",
-       "published_at": "2026-11-27T16:46:57+00:00"
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/coalition-says-two-houthi-missiles-downed-over-eastern-province-yemen",
+       "published_at": "2026-11-29T00:12:50+00:00"
       },
       {
        "source_id": "src_saba_aden",
-       "source_root_id": "fh_d13fb558324231bd",
-       "url": "https://www.sabanew.net/viewstory/156613",
-       "published_at": "2026-11-27T13:14:04+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/156651",
+       "published_at": "2026-11-28T12:27:47+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "סעדה, תימן",
+       "lat": 16.9409,
+       "lon": 43.763
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-11290049-03",
+     "title": "טענות החות'ים לתקיפות נרחבות נגד תשתיות אנרגיה ושדות תעופה בסעודיה",
+     "summary": "החות'ים הכריזו כי תקפו בטווח של 48 שעות את נמל התעופה הבינלאומי בריאד, את בית הזיקוק בג'אזאן ושתי תחנות כוח בדרום-מערב סעודיה.",
+     "axis": "תימן - סעודיה",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T19:52:26+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T19:52:26+00:00",
+     "last_update_at": "2026-11-29T00:26:15+00:00",
+     "what_is_not_verified": "מידת הפגיעה בפועל בשדה התעופה ובתחנות הכוח",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-authorities-say-danger-passes-riyadh",
+       "published_at": "2026-11-29T00:26:15+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/saudi-arabia-intercepts-missiles-houthis-claim-attacks",
+       "published_at": "2026-11-28T22:32:40+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-riyadh-airport-jazan-refinery-and-two-power",
+       "published_at": "2026-11-28T19:52:26+00:00"
       }
      ],
      "places": [
@@ -104,43 +145,7 @@ window.DB.war_published = {
        "name": "ריאד, סעודיה",
        "lat": 24.6389,
        "lon": 46.716
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-11280826-03",
-     "title": "מתקפה חות'ית על בית זיקוק בג'אזאן והשבתתו",
-     "summary": "תקיפה שביצעו החות'ים לעבר מתקן נפט בג'אזאן גרמה לשריפה, למותו של עובד זר ולפציעת אחרים, והובילה לסגירה זמנית של האתר.",
-     "axis": "סעודיה - תימן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-26T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T07:29:58+00:00",
-     "last_update_at": "2026-11-27T16:49:23+00:00",
-     "what_is_not_verified": "היקף הנזק המדויק למתקני הזיקוק",
-     "is_new_in_window": false,
-     "reports": [
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/kuwait-summons-iran-ambassador-saudi-arabia-strikes-sanaa",
-       "published_at": "2026-11-27T16:49:23+00:00"
       },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/saudi-strike-kills-11-yemens-taiz",
-       "published_at": "2026-11-27T16:46:57+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/iran-says-attack-kuwait-suspicious-offers-cooperate",
-       "published_at": "2026-11-27T07:29:58+00:00"
-      }
-     ],
-     "places": [
       {
        "name": "ג'אזאן, סעודיה",
        "lat": 16.8947,
@@ -149,42 +154,95 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "YEMEN-11280826-04",
-     "title": "תקיפות אוויריות של הקואליציה בצנעא ובמחוז אל-בידא",
-     "summary": "מטוסי הקואליציה ביצעו תקיפות אוויריות נגד מטרות בבירה צנעא ופגעו ברשתות תקשורת במספר נפות במחוז אל-בידא.",
-     "axis": "סעודיה - תימן",
+     "id": "YEMEN-11290049-04",
+     "title": "יירוט טיל בליסטי לעבר מתקני התפלה וכוח באל-שוקייק",
+     "summary": "ההגנה האווירית הסעודית יירטה טיל בליסטי שכוון לעבר העיירה אל-שוקייק במחוז ג'אזאן, המשמשת מרכז למתקני התפלה וייצור חשמל, ללא נפגעים בנפש.",
+     "axis": "תימן - סעודיה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
+     "occurred_at": "2026-11-28T09:02:44+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-27T07:29:58+00:00",
-     "last_update_at": "2026-11-28T03:55:53+00:00",
-     "what_is_not_verified": "מספר הנפגעים ומידת הנזק לתשתיות",
-     "is_new_in_window": false,
+     "first_reported_at": "2026-11-28T09:02:44+00:00",
+     "last_update_at": "2026-11-28T22:32:40+00:00",
+     "what_is_not_verified": "אין אימות עצמאי להיקף שברי היירוט",
+     "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
+       "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-defences-destroy-houthi-cruise-missile-over-riyadh",
-       "published_at": "2026-11-28T03:55:53+00:00"
+       "url": "https://www.newarab.com/news/saudi-arabia-intercepts-missiles-houthis-claim-attacks",
+       "published_at": "2026-11-28T22:32:40+00:00"
+      },
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/156661",
+       "published_at": "2026-11-28T15:12:46+00:00"
       },
       {
        "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-says-danger-has-passed-eastern-province-al-kharj",
-       "published_at": "2026-11-28T00:24:08+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-ballistic-missile-fired-towards",
+       "published_at": "2026-11-28T14:30:46+00:00"
+      },
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/156648",
+       "published_at": "2026-11-28T09:40:18+00:00"
       },
       {
        "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/kuwait-summons-iran-ambassador-saudi-arabia-strikes-sanaa",
-       "published_at": "2026-11-27T16:49:23+00:00"
+       "url": "https://www.newarab.com/news/israeli-attack-kills-two-msf-staff-gaza",
+       "published_at": "2026-11-28T09:02:44+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "אל-שוקייק, סעודיה",
+       "lat": 17.7218,
+       "lon": 42.026
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-11290049-05",
+     "title": "מבצע תקיפות אוויריות נרחב של הקואליציה בתימן",
+     "summary": "הקואליציה יצאה למבצע צבאי נגד יעדים חיוניים של החות'ים; דובר צבאי חות'י טען לביצוע 86 תקיפות אוויריות בתוך יממה בצנעא ובמחוזות נוספים שגרמו לנפגעים.",
+     "axis": "פנים תימן / קואליציה - חות'ים",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T09:02:44+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-11-28T09:02:44+00:00",
+     "last_update_at": "2026-11-28T22:32:40+00:00",
+     "what_is_not_verified": "מספר התקיפות המדויק וזהות הנפגעים בצנעא ובמחוזות האחרים",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/saudi-arabia-intercepts-missiles-houthis-claim-attacks",
+       "published_at": "2026-11-28T22:32:40+00:00"
+      },
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/156674",
+       "published_at": "2026-11-28T20:09:36+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-forces-carried-out-86-air-strikes-24-hours-houthis",
+       "published_at": "2026-11-28T18:59:35+00:00"
       },
       {
        "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/iran-says-attack-kuwait-suspicious-offers-cooperate",
-       "published_at": "2026-11-27T07:29:58+00:00"
+       "url": "https://www.newarab.com/news/israeli-attack-kills-two-msf-staff-gaza",
+       "published_at": "2026-11-28T09:02:44+00:00"
       }
      ],
      "places": [
@@ -192,86 +250,81 @@ window.DB.war_published = {
        "name": "צנעא, תימן",
        "lat": 15.3539,
        "lon": 44.2059
-      },
-      {
-       "name": "אל-בידא, תימן",
-       "lat": 13.9881,
-       "lon": 45.5729
       }
      ]
     },
     {
-     "id": "YEMEN-11280826-05",
-     "title": "מבצע 'שחר תימן' של כוחות הממשלה נגד יעדים חות'יים",
-     "summary": "דובר כוחות הממשלה בתימן דיווח על ביצוע מאות תקיפות ארטילריה, גיחות אוויר ושיגורי רקטות, שבהן נפגעו או נהרגו עשרות לוחמים ומפקדים חות'ים ונהרס ציוד צבאי רב.",
-     "axis": "פנים תימן",
-     "claim_type": "data",
+     "id": "YEMEN-11290049-06",
+     "title": "חטיפת ספינת משא מסחרית בידי פיראטים סומלים ושחרורה מול חופי תימן",
+     "summary": "חמושים סומלים שהגיעו מתימן השתלטו על ספינת המשא מרסה וירגו מדרום-מערב לבלחאף במפרץ עדן, אך מאוחר יותר עזבו את כלי השיט והצוות נותר בטוח.",
+     "axis": "מפרץ עדן והים הערבי",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-27T16:48:37+00:00",
-     "last_update_at": "2026-11-28T07:58:45+00:00",
-     "what_is_not_verified": "אמיתות מספרי הנפגעים והכלים שהושמדו, שנמסרו מצד אחד בלבד",
+     "occurred_at": "2026-11-28T06:30:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T09:02:44+00:00",
+     "last_update_at": "2026-11-28T15:12:48+00:00",
+     "what_is_not_verified": "זהותם המלאה של החוטפים והנסיבות המדויקות של נטישת הספינה",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "fh_6c5fc9020f385446",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-683",
-       "published_at": "2026-11-28T07:58:45+00:00"
+       "source_id": "src_gcaptain",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+       "published_at": "2026-11-28T15:12:48+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/somali-pirates-hijack-uae-ship-yemen-security-officials",
+       "published_at": "2026-11-28T14:58:22+00:00"
       },
       {
        "source_id": "src_mee",
-       "source_root_id": "fh_6c5fc9020f385446",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-claim-121-houthi-fighters-killed-726-attacks",
-       "published_at": "2026-11-28T02:26:50+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/armed-group-boards-cargo-ship-yemen-and-takes-control-ukmto-says",
+       "published_at": "2026-11-28T12:49:42+00:00"
       },
       {
-       "source_id": "src_saba_aden",
-       "source_root_id": "fh_6c5fc9020f385446",
-       "url": "https://www.sabanew.net/viewstory/156619",
-       "published_at": "2026-11-27T16:48:37+00:00"
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/israeli-attack-kills-two-msf-staff-gaza",
+       "published_at": "2026-11-28T09:02:44+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "בלחאף, תימן",
+       "lat": 14.0044,
+       "lon": 48.1763
+      }
+     ]
     },
     {
-     "id": "YEMEN-11280826-06",
-     "title": "תקיפות והפגזות חות'יות באזור תעז",
-     "summary": "התקפות באמצעות כטב\"מים, ירי רקטות וצלפים פגעו באזורי מגורים במחוז תעז, וגרמו למותם של אזרחים ולפציעת פעוטה.",
+     "id": "YEMEN-11290049-07",
+     "title": "פציעת אזרחים בהפגזות בתעז",
+     "summary": "ארבעה אזרחים נפצעו בעקבות הפגזת אזורי מגורים בעיר תעז בידי כוחות החות'ים, במקביל לדיווחים על עשרות הפרות באזור.",
      "axis": "פנים תימן",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T14:16:39+00:00",
-     "last_update_at": "2026-11-28T07:58:45+00:00",
-     "what_is_not_verified": "זהות האחראים המדויקת למתקפה הספציפית בעיר א-תורבה, נוכח דיווחים סותרים",
+     "occurred_at": "2026-11-28T10:06:03+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-11-28T10:06:03+00:00",
+     "last_update_at": "2026-11-28T21:18:49+00:00",
+     "what_is_not_verified": "היקף הנפגעים ומספר ההפרות המדויק",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "fh_426d8ceef6f3b196",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-683",
-       "published_at": "2026-11-28T07:58:45+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_426d8ceef6f3b196",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-kill-three-civilians-and-wound-three-others-taiz-report",
-       "published_at": "2026-11-28T03:29:15+00:00"
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/156676",
+       "published_at": "2026-11-28T21:18:49+00:00"
       },
       {
        "source_id": "src_saba_aden",
-       "source_root_id": "fh_426d8ceef6f3b196",
-       "url": "https://www.sabanew.net/viewstory/156632",
-       "published_at": "2026-11-27T21:57:28+00:00"
-      },
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "fh_936e151d572ca5b0",
-       "url": "https://www.sabanew.net/viewstory/156615",
-       "published_at": "2026-11-27T14:16:39+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/156649",
+       "published_at": "2026-11-28T10:06:03+00:00"
       }
      ],
      "places": [
@@ -279,105 +332,57 @@ window.DB.war_published = {
        "name": "תעז, תימן",
        "lat": 13.5752,
        "lon": 44.0215
-      },
-      {
-       "name": "א-תורבה, תימן",
-       "lat": 13.2076,
-       "lon": 44.1177
       }
      ]
     },
     {
-     "id": "YEMEN-11280826-07",
-     "title": "דיווח חות'י על פגיעה קטלנית של חיל האוויר הסעודי בתעז",
-     "summary": "כלי תקשורת המזוהים עם החות'ים טענו כי גיחה של מטוסי קרב סעודיים על מבנה מגורים בא-תורבה הביאה למותם של אזרחים רבים, בהם ילדים, וכן הותקפו מאגרי דלק בצעדָה.",
-     "axis": "סעודיה - תימן",
-     "claim_type": "incident",
+     "id": "YEMEN-11290049-08",
+     "title": "התרעה על החרפת משבר הרעב והמגבלות על סיוע בצפון תימן",
+     "summary": "בכירי ארגוני סיוע בינלאומיים התריעו כי מיליוני אזרחים באזורי שליטת החות'ים סובלים מרעב קשה בעקבות הגבלות תנועה, מעצר עובדי או\"ם ומחסור תקציבי חמור.",
+     "axis": "פנים תימן",
+     "claim_type": "assessment",
      "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T16:46:57+00:00",
-     "last_update_at": "2026-11-27T16:46:57+00:00",
-     "what_is_not_verified": "האם התקיפה בא-תורבה בוצעה על ידי מטוסי סעודיה או שמדובר בירי חות'י",
+     "occurred_at": "2026-11-28T14:30:28+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-11-28T14:30:28+00:00",
+     "last_update_at": "2026-11-28T17:31:25+00:00",
+     "what_is_not_verified": "המספר הכולל המדויק של הנזקקים הסובלים מרעב קיצוני",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/saudi-strike-kills-11-yemens-taiz",
-       "published_at": "2026-11-27T16:46:57+00:00"
+       "url": "https://www.newarab.com/news/millions-starving-yemens-north-ngo-head-says",
+       "published_at": "2026-11-28T17:31:25+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/millions-yemenis-north-being-starved-houthis-ngo",
+       "published_at": "2026-11-28T15:46:10+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/11/millions-starving-yemens-north-ngo-head-tells-afp",
+       "published_at": "2026-11-28T14:30:28+00:00"
       }
      ],
      "places": [
       {
-       "name": "א-תורבה, תימן",
-       "lat": 13.2076,
-       "lon": 44.1177
-      },
-      {
-       "name": "צעדה, תימן",
-       "lat": 16.9409,
-       "lon": 43.763
+       "name": "צנעא, תימן",
+       "lat": 15.3539,
+       "lon": 44.2059
       }
      ]
-    },
-    {
-     "id": "YEMEN-11280826-08",
-     "title": "השתלטות חמושים על אוניית משא סמוך לחופי תימן",
-     "summary": "חמושים ביצעו השתלטות על ספינת משא בעת ששטה בקרבת חופי תימן.",
-     "axis": "הים האדום ומצר באב אל-מנדב",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-28T07:57:23+00:00",
-     "last_update_at": "2026-11-28T07:57:23+00:00",
-     "what_is_not_verified": "זהות החמושים, שמה של האונייה ומצבו של הצוות",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_maariv",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.maariv.co.il/breaking-news/article-1393005",
-       "published_at": "2026-11-28T07:57:23+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "YEMEN-11280826-09",
-     "title": "אשרור הסכם ההגנה המשולש בין טורקיה, סעודיה ופקיסטן",
-     "summary": "טורקיה השלימה את אשרור ברית ההגנה המשותפת שנחתמה במכה, המאפשרת מתן סיוע צבאי לריאד בעקבות הישנות התקיפות החות'יות.",
-     "axis": "סעודיה - תימן",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T08:58:04+00:00",
-     "last_update_at": "2026-11-28T07:58:45+00:00",
-     "what_is_not_verified": "מועד פריסת כוחות צבאיים טורקיים בסעודיה בפועל",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-683",
-       "published_at": "2026-11-28T07:58:45+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/erdogan-completes-turkeys-ratification-mecca-pact",
-       "published_at": "2026-11-27T08:58:04+00:00"
-      }
-     ],
-     "places": []
     }
    ],
    "not_verified": [
-    "זהות האחראים לפגיעה הקטלנית בבניין מגורים בעיר א-תורבה (טענות סותרות בין הצדדים)",
-    "מספר הנפגעים והאבדות המדויק במבצע 'שחר תימן'",
-    "פרטי ספינת המשא שנחטפה וזהות החמושים שעלו עליה"
+    "טענת החות'ים לפגיעה ממשית בשדה התעופה הבינלאומי בריאד",
+    "מספר התקיפות המדויק של מטוסי הקואליציה בצנעא (נטען 86 תקיפות)",
+    "היקף הנפגעים האזרחיים כתוצאה מהתקיפות האוויריות בצנעא",
+    "מידת הנזק המדויקת למתקני האנרגיה והתפלת המים באל-שוקייק ובג'אזאן",
+    "המספר המדויק של נפגעים והפרות צבאיות בתעז במהלך 72 השעות שדווחו"
    ],
    "map": {
     "confidence": "low",
@@ -397,112 +402,110 @@ window.DB.war_published = {
    ],
    "strategic_goals": [
     {
-     "actor": "התנועה החות'ית",
+     "actor": "החות'ים (אנצאר אללה)",
      "declared": [
-      "פגיעה במתקנים חיוניים ובבסיסים בשטח סעודיה בתגובה להפצצות הקואליציה"
+      "פגיעה בנמלי תעופה, בתי זיקוק ותחנות כוח בתוך שטח סעודיה כמענה ללחימה",
+      "המשך המערכה הצבאית נגד כוחות הקואליציה"
      ],
      "inferred": [
-      "הפעלת לחץ כלכלי על סעודיה דרך שיתוק מתקני אנרגיה כדי לכפות הפסקת תקיפות",
-      "הרחבת השליטה הטריטוריאלית לעבר עדן וביסוס אחיזה במצר באב אל-מנדב"
+      "הפעלת לחץ כלכלי ומורלי על סעודיה באמצעות איום על תשתיות לאומיות קריטיות",
+      "שימור כוח ההרתעה והשליטה בשטח בצפון תימן למרות המצוקה האזרחית"
      ],
      "forecast": [
-      "המשך ניסיונות שיגור טילים וכטב\"מים לטווחים ארוכים והגברת הפעילות ההתקפית בדרום תימן"
+      "המשך ניסיונות שיגור של טילים וכלי טיס בלתי מאוישים לעבר יעדים בעומק סעודיה",
+      "החרפת החיכוך המקומי בתימן והמשך פעולות דיכוי והגבלת ארגונים בינלאומיים"
      ]
     },
     {
-     "actor": "ערב הסעודית והקואליציה",
+     "actor": "הקואליציה בהובלת סעודיה וממשלת תימן",
      "declared": [
-      "הגנה על שטח הממלכה ויירוט איומים בליסטיים ורחפנים",
-      "תמיכה במאמצי ההגנה המשותפים במסגרת ברית מכה"
+      "הגנה על שטח סעודיה, תושביה ותשתיותיה האזרחיות מפני תקיפות",
+      "השמדת מקורות ויכולות צבאיות חיוניות של החות'ים כולל מערכי שיגור"
      ],
      "inferred": [
-      "גביית מחיר מהחות'ים באמצעות פגיעה בתשתיות תקשורת ומטרות שלטוניות בצנעא ובמעוזיהם",
-      "חיזוק קשרים ביטחוניים עם שותפות אזוריות להרתעת האיום החות'י"
+      "מניעת הישגים אסטרטגיים מהחות'ים ופגיעה ישירה במאגרי הנשק והפיקוד שלהם בצנעא ובסעדה",
+      "הפחתת הנטל הכלכלי והביטחוני של חידוש האש על פרויקטים לאומיים"
      ],
      "forecast": [
-      "המשך יירוטים והגברת גיחות הפצצה ממוקדות במוקדי שליטה חות'יים"
-     ]
-    },
-    {
-     "actor": "ממשלת תימן המוכרת בינלאומית",
-     "declared": [
-      "פגיעה ביכולות הצבאיות של החות'ים וסיכול פעולותיהם באמצעות מבצע 'שחר תימן'",
-      "גינוי תקיפות של ריכוזי אוכלוסייה אזרחית במחוזות תעז ולחג'"
-     ],
-     "inferred": [
-      "בלימת התקדמות החות'ים במרחב הדרום והגנה על המובלעת הזמנית בעדן"
-     ],
-     "forecast": [
-      "המשך פעולות יבשתיות וארטילריות במאמץ לבלום את לחץ הכוחות החות'יים"
+      "הגברת קצב הסיכולים הממוקדים ותקיפות אוויריות נגד מתקני שיגור ומחסנים בתימן",
+      "תגובות צבאיות תקיפות לכל ניסיון פגיעה בריכוזי אוכלוסין או במתקני אנרגיה"
      ]
     }
    ],
    "sources_cited": [
     {
-     "source_id": "src_maariv",
-     "url": "https://www.maariv.co.il/breaking-news/article-1393005",
-     "accessed_at": "2026-11-28T08:26:38+00:00"
+     "source_id": "src_almonitor",
+     "url": "https://www.al-monitor.com/originals/2026/11/millions-starving-yemens-north-ngo-head-tells-afp",
+     "accessed_at": "2026-11-29T00:49:42+00:00"
+    },
+    {
+     "source_id": "src_gcaptain",
+     "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+     "accessed_at": "2026-11-29T00:49:42+00:00"
     },
     {
      "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-683",
-     "accessed_at": "2026-11-28T08:26:38+00:00"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/millions-yemenis-north-being-starved-houthis-ngo",
+     "accessed_at": "2026-11-29T00:49:42+00:00"
     },
     {
      "source_id": "src_newarab",
-     "url": "https://www.newarab.com/news/erdogan-completes-turkeys-ratification-mecca-pact",
-     "accessed_at": "2026-11-28T08:26:38+00:00"
+     "url": "https://www.newarab.com/news/millions-starving-yemens-north-ngo-head-says",
+     "accessed_at": "2026-11-29T00:49:42+00:00"
     },
     {
      "source_id": "src_saba_aden",
-     "url": "https://www.sabanew.net/viewstory/156615",
-     "accessed_at": "2026-11-28T08:26:38+00:00"
+     "url": "https://www.sabanew.net/viewstory/156649",
+     "accessed_at": "2026-11-29T00:49:42+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-11-27T19:40:29+00:00",
+  "previous_generated_at": "2026-11-28T08:26:38+00:00",
   "changes": {
-   "YEMEN-11280826-01": {
+   "YEMEN-11290049-01": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "יירוט כלי טיס בלתי מאויש ששוגר לעבר ריאד",
+    "score": 1.0
+   },
+   "YEMEN-11290049-02": {
     "kind": "new"
    },
-   "YEMEN-11280826-02": {
+   "YEMEN-11290049-03": {
+    "kind": "new"
+   },
+   "YEMEN-11290049-04": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "יירוט טיל שיוט חות'י ששוגר לעבר ריאד",
+    "score": 0.65
+   },
+   "YEMEN-11290049-05": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "תקיפות אוויריות של הקואליציה בצנעא ובמחוז אל-בידא",
+    "score": 1.0
+   },
+   "YEMEN-11290049-06": {
+    "kind": "same",
+    "from": "initial",
+    "to": "shared_root",
+    "prev": "השתלטות חמושים על אוניית משא סמוך לחופי תימן",
+    "score": 0.65
+   },
+   "YEMEN-11290049-07": {
     "kind": "down",
     "from": "verified",
     "to": "shared_root",
-    "prev": "יירוט כלי טיס בלתי מאויש מעל ריאד",
-    "score": 1.0
+    "prev": "תקיפות והפגזות חות'יות באזור תעז",
+    "score": 0.817
    },
-   "YEMEN-11280826-03": {
-    "kind": "same",
-    "from": "shared_root",
-    "to": "shared_root",
-    "prev": "תקיפה על מתקן זיקוק נפט בסעודיה",
-    "score": 1.0
-   },
-   "YEMEN-11280826-04": {
-    "kind": "same",
-    "from": "shared_root",
-    "to": "shared_root",
-    "prev": "תקיפות אוויריות של סעודיה בתימן",
-    "score": 1.0
-   },
-   "YEMEN-11280826-05": {
+   "YEMEN-11290049-08": {
     "kind": "new"
-   },
-   "YEMEN-11280826-06": {
-    "kind": "new"
-   },
-   "YEMEN-11280826-07": {
-    "kind": "new"
-   },
-   "YEMEN-11280826-08": {
-    "kind": "new"
-   },
-   "YEMEN-11280826-09": {
-    "kind": "possible",
-    "prev": "פגישת ברית הסכמת מכה באיסלאמבאד",
-    "score": 0.4
    }
   }
  },
