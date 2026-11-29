@@ -1,0 +1,312 @@
+{
+ "status": "draft",
+ "received_sha256_12": "0a4ffb6dedce",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "initial": 6,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-11-29T07:58:47+00:00",
+  "window": {
+   "from": "2026-11-28T07:58:47+00:00",
+   "to": "2026-11-29T07:58:47+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "north-202611290758"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת בפעילות צבאית עצימה לצד מתיחות גבולות ישירה בין ישראל לכוחות מקומיים בלבנון ובסוריה. בדרום לבנון נמשכות תקיפות אוויריות והפגזות של צה\"ל, במקביל למאמצי שיקום ולטענות משפטיות של הממשל הלבנוני בדבר פגיעה בתשתיות ובסביבה. בדרום סוריה צה\"ל מבצע חדירות קרקעיות, מקים חסימות בנתיבים חקלאיים ומגביל גישה למקורות מים ואדמות.",
+  "fronts": [
+   {
+    "name": "דרום לבנון - גבול הצפון",
+    "status": "לחימה פעילה, תקיפות אוויריות והפגזות ישראליות"
+   },
+   {
+    "name": "דרום סוריה (קוניטרה ודרעא)",
+    "status": "חדירות צה\"ל וחסימת תשתיות חקלאיות"
+   },
+   {
+    "name": "צפון סוריה (מרחב חלב)",
+    "status": "אי-יציבות ביטחונית ונפגעים מנפלי מוקשים"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-11290758-01",
+    "title": "חסימת הדרך לסכר אל-מנטרה בקוניטרה בידי צה\"ל",
+    "summary": "כוחות צה\"ל חסמו בגדר תיל את הדרך המובילה לסכר אל-מנטרה באזור קוניטרה בסוריה, ובכך מנעו גישה לשטחים חקלאיים ולכפרים באזור.",
+    "axis": "דרום סוריה וישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-28T20:09:06+00:00",
+    "last_update_at": "2026-11-28T20:09:06+00:00",
+    "what_is_not_verified": "האם החסימה נועדה לאבטחת בסיס סמוך והיקף המעצרים שבוצעו במקום.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/11/israeli-army-closes-road-to-al-mantara-dam-in-quneitra/",
+      "published_at": "2026-11-28T20:09:06+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-11290758-02",
+    "title": "חדירה צבאית ישראלית באזור ואדי א-רוקאד",
+    "summary": "שמונה כלי רכב צבאיים של ישראל ביצעו חדירה בפאתי ואדי א-רוקאד באזור הכפרי המערבי של דרעא בדרום סוריה.",
+    "axis": "דרום סוריה וישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T20:09:06+00:00",
+    "last_update_at": "2026-11-28T20:09:06+00:00",
+    "what_is_not_verified": "פרטי הפעילות המדויקים וממדי ההפרות המיוחסות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/11/israeli-army-closes-road-to-al-mantara-dam-in-quneitra/",
+      "published_at": "2026-11-28T20:09:06+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-11290758-03",
+    "title": "תקיפות והפגזות ישראליות בדרום לבנון",
+    "summary": "תקיפות אוויריות, הפגזות ארטילריות ופיצוצים ישראליים פגעו בעיירות שונות בדרום לבנון, כולל כפר תבנית, ברעשית, עינאתא ובנת ג'בייל.",
+    "axis": "לבנון וישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-28T17:46:57+00:00",
+    "last_update_at": "2026-11-28T17:46:57+00:00",
+    "what_is_not_verified": "היקף הנפגעים או הנזק המדויק בכל יעד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/156547/",
+      "published_at": "2026-11-28T17:46:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בנת ג'בייל, לבנון",
+      "lat": 33.1195,
+      "lon": 35.4328
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11290758-04",
+    "title": "האשמת ישראל בפינוי הריסות להעלמת ראיות לפשעי מלחמה",
+    "summary": "השרה לאיכות הסביבה בלבנון טענה כי פינוי הריסות בדרום המדינה על ידי צה\"ל נועד להעלים ראיות המעידות על פשעי מלחמה ישראליים.",
+    "axis": "לבנון וישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T02:31:23+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T02:31:23+00:00",
+    "last_update_at": "2026-11-29T02:31:23+00:00",
+    "what_is_not_verified": "האם פינוי ההריסות נעשה במכוון להעלמת ראיות משפטיות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-minister-says-israel-clearing-rubble-erase-war-crimes-evidence",
+      "published_at": "2026-11-29T02:31:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום לבנון",
+      "lat": 33.2481,
+      "lon": 35.5119
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11290758-05",
+    "title": "היערכות חטיבת הנח\"ל לאפשרות חזרה ללחימה בצפון",
+    "summary": "מפקדים בחטיבת הנח\"ל מסרו על אימונים להתמודדות עם רחפנים וסיורים בבופור כהכנה לאפשרות חידוש הלחימה בצפון לאחר התמרון הקודם בלבנון.",
+    "axis": "לבנון וישראל",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T04:13:04+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T04:13:04+00:00",
+    "last_update_at": "2026-11-29T04:13:04+00:00",
+    "what_is_not_verified": "עיתוי אפשרי לחידוש לחימה בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/yokra14972272",
+      "published_at": "2026-11-29T04:13:04+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הבופור, לבנון",
+      "lat": 33.3243,
+      "lon": 35.5321
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11290758-06",
+    "title": "חשיפת אי-אישור פעולה צבאית נגד מוצב חיזבאללה בהר דב ב-2023",
+    "summary": "גורמים ששירתו באוגדה 91 דיווחו כי בשנת 2023 זוהתה מבעוד מועד תשתית בטון של רדואן בהר דב, אך הדרג המדיני דחה את הדרישה לסלקה בשל חשש מהסלמה.",
+    "axis": "לבנון וישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T04:12:40+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T04:12:40+00:00",
+    "last_update_at": "2026-11-29T04:12:40+00:00",
+    "what_is_not_verified": "אמיתות השיקולים שיוחסו לדרג המדיני בזמן אמת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/yokra14972692",
+      "published_at": "2026-11-29T04:12:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-11290758-07",
+    "title": "פיצוץ מוקש שהותיר משטר אסד בצפון סוריה",
+    "summary": "מוקש ישן שהותיר משטר אסד התפוצץ ליד חיאן במחוז חלב, וגרם למותו של ילד ולפציעת אביו.",
+    "axis": "צפון סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T13:55:47+00:00",
+    "last_update_at": "2026-11-28T13:55:47+00:00",
+    "what_is_not_verified": "פרטי הנפגעים ומיקום מדויק של שדה המוקשים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/child-killed-father-wounded-in-landmine-blast-in-northern-syria/4141446",
+      "published_at": "2026-11-28T13:55:47+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "הטענה שישראל מפנה הריסות בדרום לבנון במטרה מפורשת למחוק ראיות לפשעי מלחמה",
+   "היקף הנפגעים או הנזקים המדויקים בתקיפות בכפר תבנית ובסביבתה",
+   "מספר המעצרים שביצע צה\"ל באזור סכר אל-מנטרה",
+   "הפרטים וההיקף של 11 ההפרות שיוחסו לישראל באזור דרעא"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3094,
+    "unit": "ILS",
+    "change_pct": -0.54,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-27T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "שמירה על אזורי הביטחון בגבולות והגנה מפני חזרת מחבלים ליישובים"
+    ],
+    "inferred": [
+     "מניעת התבססות של גורמים עוינים ליד מוצבי צה\"ל בדרום סוריה",
+     "פגיעה מתמשכת ביכולות חיזבאללה בדרום לבנון לקראת אפשרות להסלמה נוספת"
+    ],
+    "forecast": [
+     "המשך פעולות מנע וחסימות צירים בסוריה במקביל לתקיפות שוטפות בלבנון"
+    ]
+   },
+   {
+    "actor": "לבנון (ממשל רשמי)",
+    "declared": [
+     "אי-שימוש בשטח המדינה כבסיס לפגיעה במדינות אחרות",
+     "הגשת תלונות ותיעוד נזקים ופשעי מלחמה למועצת זכויות האדם"
+    ],
+    "inferred": [
+     "ניסיון לייצר לחץ בינלאומי לעצירת פעולות צה\"ל וקבלת פיצויים",
+     "ייצוב היחסים הדיפלומטיים עם מדינות ערב"
+    ],
+    "forecast": [
+     "הגברת המאמצים הדיפלומטיים והמשפטיים בזירה הבינלאומית מול פעילות צה\"ל"
+    ]
+   },
+   {
+    "actor": "סוריה (השלטון החדש)",
+    "declared": [
+     "שיקום הצבא בסיוע הסכמים אזוריים",
+     "מתן עדיפות לשיקום תשתיות וקליטת פליטים חוזרים"
+    ],
+    "inferred": [
+     "שמירה על מרחק מעימות צבאי ישיר מול צה\"ל בדרום המדינה עקב קשיים פנימיים"
+    ],
+    "forecast": [
+     "התמקדות בביסוס משטר ושיקום אזרחי על אף חיכוכי הגבול עם ישראל"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/156547/",
+    "accessed_at": "2026-11-29T07:58:47+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/child-killed-father-wounded-in-landmine-blast-in-northern-syria/4141446",
+    "accessed_at": "2026-11-29T07:58:47+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/11/israeli-army-closes-road-to-al-mantara-dam-in-quneitra/",
+    "accessed_at": "2026-11-29T07:58:47+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-minister-says-israel-clearing-rubble-erase-war-crimes-evidence",
+    "accessed_at": "2026-11-29T07:58:47+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/yokra14972692",
+    "accessed_at": "2026-11-29T07:58:47+00:00"
+   }
+  ]
+ }
+}

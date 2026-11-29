@@ -1,0 +1,585 @@
+{
+ "status": "draft",
+ "received_sha256_12": "d35b160abdbe",
+ "preview": {
+  "events": 11,
+  "levels": {
+   "shared_root": 6,
+   "verified": 1,
+   "initial": 3,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-11-29T07:53:35+00:00",
+  "window": {
+   "from": "2026-11-28T07:53:35+00:00",
+   "to": "2026-11-29T07:53:35+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "iran-202611290753"
+  },
+  "summary": "העימות בין איראן לבין ארצות הברית וישראל מתמקד בלחץ צבאי וכלכלי גובר הכולל מצור ימי אמריקני ותקריות כטב\"מים ומוקשים בנתיבי השיט. טהרן מתמודדת עם קריסה חסרת תקדים של ערך המטבע והחרפת המשבר הפנימי, לצד ניסיונות לחסום את צעדי עיראק להגבלת הברחות בגבולות. במקביל, ישראל וארצות הברית מהדקות את התיאום הביטחוני ומערכי ההגנה האווירית לקראת אפשרות להסלמה נוספת.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ הפרסי",
+    "status": "מתיחות צבאית גבוהה עקב מצור ימי אמריקני, תקריות מוקשים ושיגורי טילי חוף-ים"
+   },
+   {
+    "name": "הזירה הכלכלית-עיצומי המערב",
+    "status": "לחץ כבד וצניחת הריאל לשפל חסר תקדים המובילים למשבר אספקה ואינפלציה חריפה"
+   },
+   {
+    "name": "הגבול האיראני-עיראקי",
+    "status": "מתיחות פוליטית סביב אכיפת מעברי גבול וסגירת נתיבי הברחת נפט בלחץ אמריקני"
+   },
+   {
+    "name": "חזית המודיעין והכטב\"מים",
+    "status": "יירוט כטב\"מים חשודים בקרבת בסיסים מערביים ושימוש בטכנולוגיות לווייניות לצרכים צבאיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-11290753-01",
+    "title": "פגיעת כטב\"ם בסירת דיג בדרום איראן",
+    "summary": "כטב\"ם פגע בסירת דיג ועליה שלושה אנשים מול חופי סיריק במחוז הורמוזגאן. אדם אחד נעדר ושניים פונו לבית חולים; צבא איראן ייחס את התקיפה לארצות הברית.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T00:00:47+00:00",
+    "last_update_at": "2026-11-29T07:53:08+00:00",
+    "what_is_not_verified": "זהות משגר הכטב\"ם ומידת הדיוק של הטענה כי מדובר בכלי טיס אמריקני.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-684",
+      "published_at": "2026-11-29T07:53:08+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86335318/One-missing-after-US-drone-strike-on-fishing-boat-in-southern",
+      "published_at": "2026-11-29T06:36:35+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-army-says-hostile-drone-strikes-fishing-boat-sirik-owner-missing",
+      "published_at": "2026-11-29T05:59:51+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+      "published_at": "2026-11-29T00:00:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סיריק, איראן",
+      "lat": 26.5177,
+      "lon": 57.1018
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11290753-02",
+    "title": "פגיעת מוקש ימי במכלית נפט במצר הורמוז והפלת כטב\"ם",
+    "summary": "צבא איראן טען כי מכלית נפט שחדרה לאזור אסור ממזרח למצר הורמוז עלתה באש עקב פגיעת מוקש ימי. כמו כן נטען כי הופל כטב\"ם ריגול עוין במרחב המצר.",
+    "axis": "מצר הורמוז והמפרץ הפרסי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T03:00:46+00:00",
+    "last_update_at": "2026-11-29T07:53:08+00:00",
+    "what_is_not_verified": "נסיבות פיצוץ המכלית, שיוך המוקש הימי וזהות כלי הטיס שלכאורה הופל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_press_tv",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-684",
+      "published_at": "2026-11-29T07:53:08+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_press_tv",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-tanker-catches-fire-after-hitting-mine-enemy-drone-downed",
+      "published_at": "2026-11-29T03:00:46+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-11290753-03",
+    "title": "דיווח על שימוש איראני במערכת סטארלינק נגד כוחות אמריקניים",
+    "summary": "תחקיר עיתונאי בארצות הברית חשף כי גורמים איראניים עשו שימוש ברשת הלוויינים סטארלינק לצורך תקיפות נגד כוחות צבא ארצות הברית, דבר שעורר זעם בהנהלת החברה.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T21:19:20+00:00",
+    "last_update_at": "2026-11-29T03:16:51+00:00",
+    "what_is_not_verified": "היקף השימוש הצבאי בפועל ואופן השגת הגישה לטרמינלים על ידי איראן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/h1zbwwy1qe",
+      "published_at": "2026-11-29T03:16:51+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-used-musks-starlink-system-attacks-us-forces-report-says",
+      "published_at": "2026-11-29T01:22:26+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/11/iran-used-starlink-attacks-us-forces-washington-post-reports",
+      "published_at": "2026-11-29T00:46:26+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21952236",
+      "published_at": "2026-11-28T21:19:20+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-11290753-04",
+    "title": "בלימת כטב\"מים בסמוך לבסיס חיל האוויר האמריקני בבריטניה",
+    "summary": "הצבא האמריקני הדף כחצי תריסר כטב\"מים שהתקרבו לבסיס לייקנהית' בבריטניה, כאשר נבדק חשד למעורבות איראנית באירוע.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T06:46:25+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T06:46:25+00:00",
+    "last_update_at": "2026-11-29T03:16:51+00:00",
+    "what_is_not_verified": "שיוך הכטב\"מים לאיראן וסוג הציוד או החימוש שנשאו הכלים שלא אותרו.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/h1zbwwy1qe",
+      "published_at": "2026-11-29T03:16:51+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134380",
+      "published_at": "2026-11-28T15:56:01+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
+      "published_at": "2026-11-28T06:46:25+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "רייף לייקנהית', בריטניה",
+      "lat": 52.4042,
+      "lon": 0.5566
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11290753-05",
+    "title": "קריסת המטבע האיראני והחרפת המשבר הכלכלי",
+    "summary": "שער הריאל האיראני צנח לשפל סביב 3 מיליון ריאל לדולר אמריקני, בצל עיצומים אמריקניים כבדים, מצור ימי ואינפלציה דוהרת של מוצרי יסוד.",
+    "axis": "סנקציות וכלכלת איראן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-28T11:46:52+00:00",
+    "last_update_at": "2026-11-29T04:55:02+00:00",
+    "what_is_not_verified": "רמת היתרות האמיתית של מטבע חוץ שבידי הבנק המרכזי של איראן לעומת טענות המשטר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/yokra14970189",
+      "published_at": "2026-11-29T04:55:02+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202611292989",
+      "published_at": "2026-11-29T00:32:40+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134408",
+      "published_at": "2026-11-28T21:28:43+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
+      "published_at": "2026-11-28T19:33:37+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21951031",
+      "published_at": "2026-11-28T17:18:09+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134369",
+      "published_at": "2026-11-28T11:46:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11290753-06",
+    "title": "שיגור טילי שיוט וקולות נפץ במצר הורמוז",
+    "summary": "דיווחים על פיצוצים עזים במצר הורמוז ושיגור טילי שיוט נגד ספינות על ידי משמרות המהפכה מאזור סיריק והאי קשם.",
+    "axis": "מצר הורמוז והמפרץ הפרסי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T20:28:13+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T20:28:13+00:00",
+    "last_update_at": "2026-11-28T20:28:13+00:00",
+    "what_is_not_verified": "אימות רשמי של שיגורי טילי השיוט, זהות המטרות ותוצאות הירי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/49994",
+      "published_at": "2026-11-28T20:28:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "האי קשם, איראן",
+      "lat": 26.7687,
+      "lon": 55.8477
+     },
+     {
+      "name": "סיריק, איראן",
+      "lat": 26.5177,
+      "lon": 57.1018
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11290753-07",
+    "title": "הצהרות מפקד חיל הים האיראני על כוונות לשבירת המצור",
+    "summary": "מפקד חיל הים האיראני הודיע על תכנון שורת מבצעים צבאיים במטרה לשבור את המצור הימי שהטילה ארצות הברית על נמלי המדינה.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T15:15:40+00:00",
+    "last_update_at": "2026-11-28T15:56:01+00:00",
+    "what_is_not_verified": "אופי הפעולות המתוכננות ומועד יציאתן לפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134380",
+      "published_at": "2026-11-28T15:56:01+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95151",
+      "published_at": "2026-11-28T15:15:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-11290753-08",
+    "title": "תקיפת כלי שיט איראני על ידי פיקוד המרכז של ארה\"ב",
+    "summary": "כוחות פיקוד המרכז של ארה\"ב תקפו כלי שיט מסחרי שניסה לצאת מנמל בנדר עבאס תוך הפרת המצור הימי האמריקני.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T15:15:40+00:00",
+    "last_update_at": "2026-11-28T15:15:40+00:00",
+    "what_is_not_verified": "אישור רשמי של פיקוד המרכז האמריקני או פרטי הנזק שנגרם לכלי השיט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95151",
+      "published_at": "2026-11-28T15:15:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בנדר עבאס, איראן",
+      "lat": 27.1842,
+      "lon": 56.2893
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11290753-09",
+    "title": "דיווחים על פריסת סוללת ת'אאד אמריקנית נוספת בישראל",
+    "summary": "כלי תקשורת איראניים ציטטו מקורות מודיעין גלוי זרים שלפיהם הוצבה סוללת הגנה אווירית אמריקנית נוספת מדגם ת'אאד באזור עפולה.",
+    "axis": "ישראל - ארה\"ב - איראן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T16:12:22+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T16:12:22+00:00",
+    "last_update_at": "2026-11-28T16:12:22+00:00",
+    "what_is_not_verified": "אימות של צבא ארצות הברית או צה\"ל לגבי פריסת הסוללה באזור הנטען.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134381",
+      "published_at": "2026-11-28T16:12:22+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עפולה, ישראל",
+      "lat": 32.6076,
+      "lon": 35.2891
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11290753-10",
+    "title": "הידוק התיאום המבצעי בין צה\"ל לפיקוד המרכז האמריקני",
+    "summary": "ראש אגף המבצעים במטכ\"ל קיים פגישות ושיחות שבועיות שוטפות עם מקבילו בסנטקום, על רקע היערכות צבאית לאפשרות של מתקפת מנע באיראן.",
+    "axis": "ישראל - ארה\"ב - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T09:51:01+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-28T09:51:01+00:00",
+    "last_update_at": "2026-11-28T09:51:01+00:00",
+    "what_is_not_verified": "החלטה קונקרטית על מועד או מתווה מתקפת מנע.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383963430",
+      "published_at": "2026-11-28T09:51:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תל אביב, ישראל",
+      "lat": 32.0853,
+      "lon": 34.7818
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11290753-11",
+    "title": "אזהרות איראן לעיראק מפני כניעה ללחצים אמריקניים בגבול",
+    "summary": "בכירים במשטר האיראני קראו לממשלת עיראק שלא לפעול בשירות הממשל האמריקני ולא לסגור מעברי גבול בלתי רשמיים, צעד הפוגע בסחר ובהברחות נפט.",
+    "axis": "איראן - עיראק - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-28T10:45:18+00:00",
+    "last_update_at": "2026-11-29T06:39:04+00:00",
+    "what_is_not_verified": "מידת ההיענות בפועל של שלטונות עיראק לדרישות האיראניות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86335267/SNSC-secretary-urges-Iran-Iraq-to-guard-ties-from-foreign-interference",
+      "published_at": "2026-11-29T06:39:04+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+      "published_at": "2026-11-28T23:57:47+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202611284978",
+      "published_at": "2026-11-28T16:21:44+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
+      "published_at": "2026-11-28T10:45:18+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת צבא איראן כי כטב\"ם אמריקני הוא שתקף את סירת הדיג בסיריק",
+   "ההודעה האיראנית על הפלת כטב\"ם ריגול עוין מעל מצר הורמוז",
+   "שיוך ששת הכטב\"מים שהתקרבו לבסיס האווירי לייקנהית' בבריטניה לפעילות איראנית ישירה",
+   "דיווחים מבוססי מקורות זרים על פריסת סוללת ת'אאד אמריקנית נוספת בעפולה",
+   "טענות ערוצי טלגרם בדבר שיגור טילי שיוט על ידי משמרות המהפכה מאזור סיריק והאי קשם"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3094,
+    "unit": "ILS",
+    "change_pct": -0.54,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-27T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "שבירת המצור הימי שהוטל על ידי ארצות הברית",
+     "חיזוק התיאום בין זרועות הצי להבטחת הביטחון במצר הורמוז",
+     "מניעת התערבות זרה ביחסי הכלכלה והסחר עם עיראק"
+    ],
+    "inferred": [
+     "הפעלת לחץ צבאי אסימטרי בנתיבי השיט כדי לגבות מחיר על המצור הכלכלי",
+     "עקיפת העיצומים באמצעות מעברים בלתי רשמיים והסכמי אספקת אנרגיה ארוכי טווח"
+    ],
+    "forecast": [
+     "המשך פעולות הטרדה ושיבוש ימיות במצר הורמוז במקביל לניסיונות ייצוב המטבע המקומי"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "הטלת מצור ימי ובלימת תנועת אמצעי לחימה וחומרים מוברחים דרך כוח משימה ייעודי",
+     "תמיכה בצעדי הממשל העיראקי להגבלת הברחות נפט בגבולות"
+    ],
+    "inferred": [
+     "הידוק החנק הכלכלי על טהרן כדי להביא להגבלת פעילותה הצבאית והאזורית",
+     "הרחבת התיאום המבצעי וההגנתי עם בעלות ברית באזור למניעת יוזמות התקפיות איראניות"
+    ],
+    "forecast": [
+     "המשך אכיפה נוקשה של המצור הימי וחיזוק פריסת מערכות ההגנה ברחבי המזרח התיכון"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת איומים קיומיים והתמודדות עם מהלכים בחסות איראן"
+    ],
+    "inferred": [
+     "היערכות צבאית מתקדמת לאפשרות של מתקפת מנע בתיאום הדוק עם פיקוד המרכז האמריקני",
+     "שיפור יכולות ההגנה הרב-שכבתית בשילוב מערכות אמריקניות מתקדמות"
+    ],
+    "forecast": [
+     "שמירה על כוננות גבוהה ותיאום שבועי שוטף עם ארצות הברית לקראת פעולה אפשרית"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202611284978",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86335267/SNSC-secretary-urges-Iran-Iraq-to-guard-ties-from-foreign-interference",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21951031",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134381",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/49994",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95151",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383963430",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/yokra14970189",
+    "accessed_at": "2026-11-29T07:53:35+00:00"
+   }
+  ]
+ }
+}

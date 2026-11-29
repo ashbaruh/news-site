@@ -510,51 +510,331 @@ window.DB.war_published = {
   }
  },
  "iran": {
-  "draft": "drafts/iran/2026-11-28T1824__iran-202611281824.json",
+  "draft": "drafts/iran/2026-11-29T0753__iran-202611290753.json",
   "analysis": {
    "contract_version": 1,
    "arena": "iran",
-   "generated_at": "2026-11-28T18:24:34+00:00",
+   "generated_at": "2026-11-29T07:53:35+00:00",
    "window": {
-    "from": "2026-11-27T18:24:34+00:00",
-    "to": "2026-11-28T18:24:34+00:00"
+    "from": "2026-11-28T07:53:35+00:00",
+    "to": "2026-11-29T07:53:35+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "iran-202611281824"
+    "name": "gemini-3.7-flash",
+    "run_id": "iran-202611290753"
    },
-   "summary": "העימות הצבאי והכלכלי בין ארצות הברית וישראל לבין איראן מחריף בנתיבי השיט, בגבולות היבשתיים ובזירה הכלכלית. כוחות אמריקניים אוכפים מצור ימי ותוקפים כלי שיט במפרץ, בעוד טהראן מגיבה ביירוטי כטב\"מים במצר הורמוז ומאיימת לשבור את ההסגר. במקביל, ישראל וארצות הברית מהדקות את התיאום המבצעי להגנה ולהתקפה על רקע שחיקה כלכלית כבדה ופגיעה בתשתיות באיראן.",
+   "summary": "העימות בין איראן לבין ארצות הברית וישראל מתמקד בלחץ צבאי וכלכלי גובר הכולל מצור ימי אמריקני ותקריות כטב\"מים ומוקשים בנתיבי השיט. טהרן מתמודדת עם קריסה חסרת תקדים של ערך המטבע והחרפת המשבר הפנימי, לצד ניסיונות לחסום את צעדי עיראק להגבלת הברחות בגבולות. במקביל, ישראל וארצות הברית מהדקות את התיאום הביטחוני ומערכי ההגנה האווירית לקראת אפשרות להסלמה נוספת.",
    "fronts": [
     {
-     "name": "מצר הורמוז ומפרץ עומאן",
-     "status": "אכיפת מצור ימי אמריקני על יצוא מאיראן, תקיפת כלי שיט ויירוטי כטב\"מים הדדיים"
+     "name": "מצר הורמוז והמפרץ הפרסי",
+     "status": "מתיחות צבאית גבוהה עקב מצור ימי אמריקני, תקריות מוקשים ושיגורי טילי חוף-ים"
     },
     {
-     "name": "גבול איראן-עיראק",
-     "status": "לחץ אמריקני לחסימת נתיבי סחר והברחות, מלווה באזהרות חריפות מצד טהראן לבגדאד"
+     "name": "הזירה הכלכלית-עיצומי המערב",
+     "status": "לחץ כבד וצניחת הריאל לשפל חסר תקדים המובילים למשבר אספקה ואינפלציה חריפה"
     },
     {
-     "name": "הזירה האווירית וההגנתית בישראל",
-     "status": "תיאום צבאי הדוק עם פיקוד המרכז האמריקני והיערכות לאפשרות של מתקפת מנע ופריסת סוללות הגנה"
+     "name": "הגבול האיראני-עיראקי",
+     "status": "מתיחות פוליטית סביב אכיפת מעברי גבול וסגירת נתיבי הברחת נפט בלחץ אמריקני"
     },
     {
-     "name": "זירת חצי האי ערב והמפרץ",
-     "status": "שיגורי טילים של שלוחות איראניות מתימן לעבר מטרות תשתית סעודיות ויירוטם"
+     "name": "חזית המודיעין והכטב\"מים",
+     "status": "יירוט כטב\"מים חשודים בקרבת בסיסים מערביים ושימוש בטכנולוגיות לווייניות לצרכים צבאיים"
     }
    ],
    "events": [
     {
-     "id": "IRAN-11281824-01",
-     "title": "פגיעה אמריקנית בספינת משא שניסתה לחרוג מהמצור הימי על איראן",
-     "summary": "כוחות צבא ארצות הברית השביתו במפרץ עומאן כלי שיט מסחרי שהפליג תחת דגל פלאו לאחר שיצא מנמל בנדר עבאס, בטענה להפרת המצור הימי.",
-     "axis": "ארה\"ב-איראן",
+     "id": "IRAN-11290753-01",
+     "title": "פגיעת כטב\"ם בסירת דיג בדרום איראן",
+     "summary": "כטב\"ם פגע בסירת דיג ועליה שלושה אנשים מול חופי סיריק במחוז הורמוזגאן. אדם אחד נעדר ושניים פונו לבית חולים; צבא איראן ייחס את התקיפה לארצות הברית.",
+     "axis": "איראן - ארה\"ב",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-26T00:00:00+00:00",
+     "occurred_at": "2026-11-29T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-27T18:36:21+00:00",
+     "first_reported_at": "2026-11-29T00:00:47+00:00",
+     "last_update_at": "2026-11-29T07:53:08+00:00",
+     "what_is_not_verified": "זהות משגר הכטב\"ם ומידת הדיוק של הטענה כי מדובר בכלי טיס אמריקני.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-684",
+       "published_at": "2026-11-29T07:53:08+00:00"
+      },
+      {
+       "source_id": "src_irna",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86335318/One-missing-after-US-drone-strike-on-fishing-boat-in-southern",
+       "published_at": "2026-11-29T06:36:35+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-army-says-hostile-drone-strikes-fishing-boat-sirik-owner-missing",
+       "published_at": "2026-11-29T05:59:51+00:00"
+      },
+      {
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+       "published_at": "2026-11-29T00:00:47+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "סיריק, איראן",
+       "lat": 26.5177,
+       "lon": 57.1018
+      }
+     ]
+    },
+    {
+     "id": "IRAN-11290753-02",
+     "title": "פגיעת מוקש ימי במכלית נפט במצר הורמוז והפלת כטב\"ם",
+     "summary": "צבא איראן טען כי מכלית נפט שחדרה לאזור אסור ממזרח למצר הורמוז עלתה באש עקב פגיעת מוקש ימי. כמו כן נטען כי הופל כטב\"ם ריגול עוין במרחב המצר.",
+     "axis": "מצר הורמוז והמפרץ הפרסי",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-29T03:00:46+00:00",
+     "last_update_at": "2026-11-29T07:53:08+00:00",
+     "what_is_not_verified": "נסיבות פיצוץ המכלית, שיוך המוקש הימי וזהות כלי הטיס שלכאורה הופל.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_press_tv",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-684",
+       "published_at": "2026-11-29T07:53:08+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_press_tv",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-tanker-catches-fire-after-hitting-mine-enemy-drone-downed",
+       "published_at": "2026-11-29T03:00:46+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-11290753-03",
+     "title": "דיווח על שימוש איראני במערכת סטארלינק נגד כוחות אמריקניים",
+     "summary": "תחקיר עיתונאי בארצות הברית חשף כי גורמים איראניים עשו שימוש ברשת הלוויינים סטארלינק לצורך תקיפות נגד כוחות צבא ארצות הברית, דבר שעורר זעם בהנהלת החברה.",
+     "axis": "איראן - ארה\"ב",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T21:19:20+00:00",
+     "last_update_at": "2026-11-29T03:16:51+00:00",
+     "what_is_not_verified": "היקף השימוש הצבאי בפועל ואופן השגת הגישה לטרמינלים על ידי איראן.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ynet",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ynet.co.il/news/article/h1zbwwy1qe",
+       "published_at": "2026-11-29T03:16:51+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-used-musks-starlink-system-attacks-us-forces-report-says",
+       "published_at": "2026-11-29T01:22:26+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/11/iran-used-starlink-attacks-us-forces-washington-post-reports",
+       "published_at": "2026-11-29T00:46:26+00:00"
+      },
+      {
+       "source_id": "src_israelhayom",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21952236",
+       "published_at": "2026-11-28T21:19:20+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-11290753-04",
+     "title": "בלימת כטב\"מים בסמוך לבסיס חיל האוויר האמריקני בבריטניה",
+     "summary": "הצבא האמריקני הדף כחצי תריסר כטב\"מים שהתקרבו לבסיס לייקנהית' בבריטניה, כאשר נבדק חשד למעורבות איראנית באירוע.",
+     "axis": "איראן - ארה\"ב",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T06:46:25+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T06:46:25+00:00",
+     "last_update_at": "2026-11-29T03:16:51+00:00",
+     "what_is_not_verified": "שיוך הכטב\"מים לאיראן וסוג הציוד או החימוש שנשאו הכלים שלא אותרו.",
+     "is_new_in_window": false,
+     "reports": [
+      {
+       "source_id": "src_ynet",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ynet.co.il/news/article/h1zbwwy1qe",
+       "published_at": "2026-11-29T03:16:51+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/134380",
+       "published_at": "2026-11-28T15:56:01+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
+       "published_at": "2026-11-28T06:46:25+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "רייף לייקנהית', בריטניה",
+       "lat": 52.4042,
+       "lon": 0.5566
+      }
+     ]
+    },
+    {
+     "id": "IRAN-11290753-05",
+     "title": "קריסת המטבע האיראני והחרפת המשבר הכלכלי",
+     "summary": "שער הריאל האיראני צנח לשפל סביב 3 מיליון ריאל לדולר אמריקני, בצל עיצומים אמריקניים כבדים, מצור ימי ואינפלציה דוהרת של מוצרי יסוד.",
+     "axis": "סנקציות וכלכלת איראן",
+     "claim_type": "data",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-11-28T11:46:52+00:00",
+     "last_update_at": "2026-11-29T04:55:02+00:00",
+     "what_is_not_verified": "רמת היתרות האמיתית של מטבע חוץ שבידי הבנק המרכזי של איראן לעומת טענות המשטר.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ynet",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ynet.co.il/news/article/yokra14970189",
+       "published_at": "2026-11-29T04:55:02+00:00"
+      },
+      {
+       "source_id": "src_iranintl",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.iranintl.com/en/202611292989",
+       "published_at": "2026-11-29T00:32:40+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/134408",
+       "published_at": "2026-11-28T21:28:43+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
+       "published_at": "2026-11-28T19:33:37+00:00"
+      },
+      {
+       "source_id": "src_israelhayom",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21951031",
+       "published_at": "2026-11-28T17:18:09+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/134369",
+       "published_at": "2026-11-28T11:46:52+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "טהרן, איראן",
+       "lat": 35.6893,
+       "lon": 51.3896
+      }
+     ]
+    },
+    {
+     "id": "IRAN-11290753-06",
+     "title": "שיגור טילי שיוט וקולות נפץ במצר הורמוז",
+     "summary": "דיווחים על פיצוצים עזים במצר הורמוז ושיגור טילי שיוט נגד ספינות על ידי משמרות המהפכה מאזור סיריק והאי קשם.",
+     "axis": "מצר הורמוז והמפרץ הפרסי",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T20:28:13+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T20:28:13+00:00",
+     "last_update_at": "2026-11-28T20:28:13+00:00",
+     "what_is_not_verified": "אימות רשמי של שיגורי טילי השיוט, זהות המטרות ותוצאות הירי.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/49994",
+       "published_at": "2026-11-28T20:28:13+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "האי קשם, איראן",
+       "lat": 26.7687,
+       "lon": 55.8477
+      },
+      {
+       "name": "סיריק, איראן",
+       "lat": 26.5177,
+       "lon": 57.1018
+      }
+     ]
+    },
+    {
+     "id": "IRAN-11290753-07",
+     "title": "הצהרות מפקד חיל הים האיראני על כוונות לשבירת המצור",
+     "summary": "מפקד חיל הים האיראני הודיע על תכנון שורת מבצעים צבאיים במטרה לשבור את המצור הימי שהטילה ארצות הברית על נמלי המדינה.",
+     "axis": "איראן - ארה\"ב",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T15:15:40+00:00",
+     "last_update_at": "2026-11-28T15:56:01+00:00",
+     "what_is_not_verified": "אופי הפעולות המתוכננות ומועד יציאתן לפועל.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/134380",
+       "published_at": "2026-11-28T15:56:01+00:00"
+      },
+      {
+       "source_id": "src_tg_lelotsenzura",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/lelotsenzura/95151",
+       "published_at": "2026-11-28T15:15:40+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-11290753-08",
+     "title": "תקיפת כלי שיט איראני על ידי פיקוד המרכז של ארה\"ב",
+     "summary": "כוחות פיקוד המרכז של ארה\"ב תקפו כלי שיט מסחרי שניסה לצאת מנמל בנדר עבאס תוך הפרת המצור הימי האמריקני.",
+     "axis": "איראן - ארה\"ב",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T15:15:40+00:00",
      "last_update_at": "2026-11-28T15:15:40+00:00",
-     "what_is_not_verified": "מידת הנזק המדויקת שנגרמה לכלי השיט מעבר להשבתתו",
+     "what_is_not_verified": "אישור רשמי של פיקוד המרכז האמריקני או פרטי הנזק שנגרם לכלי השיט.",
      "is_new_in_window": true,
      "reports": [
       {
@@ -562,18 +842,6 @@ window.DB.war_published = {
        "source_root_id": "or_unknown_origin",
        "url": "https://t.me/lelotsenzura/95151",
        "published_at": "2026-11-28T15:15:40+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/11/us-disables-ship-trying-leave-iran-tehran-vows-confront-blockade",
-       "published_at": "2026-11-27T18:46:30+00:00"
-      },
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/49967",
-       "published_at": "2026-11-27T18:36:21+00:00"
       }
      ],
      "places": [
@@ -581,90 +849,21 @@ window.DB.war_published = {
        "name": "בנדר עבאס, איראן",
        "lat": 27.1842,
        "lon": 56.2893
-      },
-      {
-       "name": "מפרץ עומאן",
-       "lat": 24.2138,
-       "lon": 58.9846
       }
      ]
     },
     {
-     "id": "IRAN-11281824-02",
-     "title": "יירוט כלי טיס בלתי מאוישים מעל מצר הורמוז",
-     "summary": "הצבא האיראני הודיע כי מערכות ההגנה האווירית שלו הפילו כלי טיס בלתי מאוישים למטרות סיור מעל מימי מצר הורמוז והמפרץ.",
-     "axis": "איראן-ארה\"ב",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T16:16:39+00:00",
-     "last_update_at": "2026-11-28T16:38:19+00:00",
-     "what_is_not_verified": "זהות המפעיל של כלי הטיס וראיות פיזיות להפלתם",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-shot-down-reconnaissance-drone-over-strait-hormuz",
-       "published_at": "2026-11-28T16:38:19+00:00"
-      },
-      {
-       "source_id": "src_irna",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86335039/Iran-shoots-down-another-drone-over-Strait-of-Hormuz",
-       "published_at": "2026-11-28T16:16:39+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
-      }
-     ]
-    },
-    {
-     "id": "IRAN-11281824-03",
-     "title": "הידוק התיאום המבצעי בין צה\"ל לפיקוד המרכז האמריקני",
-     "summary": "קצינים בכירים מאגף המבצעים במטכ\"ל ומפיקוד המרכז האמריקני קיימו שיחות ועידה ומפגש בחמ\"ל המבצעים בתל אביב לתיאום מהלכים באזור.",
-     "axis": "ישראל-ארה\"ב",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T09:51:01+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-28T09:51:01+00:00",
-     "last_update_at": "2026-11-28T09:51:01+00:00",
-     "what_is_not_verified": "פרטי הפעולות המתוכננות או יעדי מתקפת מנע אפשרית",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_walla",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.walla.co.il/news/military/383963430",
-       "published_at": "2026-11-28T09:51:01+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "תל אביב, ישראל",
-       "lat": 32.0853,
-       "lon": 34.7818
-      }
-     ]
-    },
-    {
-     "id": "IRAN-11281824-04",
-     "title": "דיווחים על פריסת סוללת הגנה אווירית אמריקנית בישראל",
-     "summary": "באיראן פורסמו דיווחים המסתמכים על ניתוח מקורות גלויים ותצלומי לוויין על הצבת סוללת הגנה אווירית אמריקנית נוספת באזור עפולה.",
-     "axis": "ישראל-ארה\"ב",
+     "id": "IRAN-11290753-09",
+     "title": "דיווחים על פריסת סוללת ת'אאד אמריקנית נוספת בישראל",
+     "summary": "כלי תקשורת איראניים ציטטו מקורות מודיעין גלוי זרים שלפיהם הוצבה סוללת הגנה אווירית אמריקנית נוספת מדגם ת'אאד באזור עפולה.",
+     "axis": "ישראל - ארה\"ב - איראן",
      "claim_type": "assessment",
      "lifecycle": "active",
      "occurred_at": "2026-11-28T16:12:22+00:00",
      "is_ongoing": false,
      "first_reported_at": "2026-11-28T16:12:22+00:00",
      "last_update_at": "2026-11-28T16:12:22+00:00",
-     "what_is_not_verified": "אימות רשמי של הפריסה מצד ארצות הברית או ישראל",
+     "what_is_not_verified": "אימות של צבא ארצות הברית או צה\"ל לגבי פריסת הסוללה באזור הנטען.",
      "is_new_in_window": true,
      "reports": [
       {
@@ -683,164 +882,60 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "IRAN-11281824-05",
-     "title": "יירוט רחפנים סמוך לבסיס חיל האוויר בבריטניה בחשד למעורבות איראנית",
-     "summary": "הצבא האמריקני הדף כחצי תריסר רחפנים שהתקרבו לבסיס לייקנהית' בבריטניה, באירוע שנבדק לגביו חשד למעורבות של גורמים איראניים.",
-     "axis": "ארה\"ב-איראן",
-     "claim_type": "incident",
+     "id": "IRAN-11290753-10",
+     "title": "הידוק התיאום המבצעי בין צה\"ל לפיקוד המרכז האמריקני",
+     "summary": "ראש אגף המבצעים במטכ\"ל קיים פגישות ושיחות שבועיות שוטפות עם מקבילו בסנטקום, על רקע היערכות צבאית לאפשרות של מתקפת מנע באיראן.",
+     "axis": "ישראל - ארה\"ב - איראן",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-11-28T06:46:25+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T06:46:25+00:00",
-     "last_update_at": "2026-11-28T07:18:23+00:00",
-     "what_is_not_verified": "מידת המעורבות האיראנית הישירה בשיגור הרחפנים",
+     "occurred_at": "2026-11-28T09:51:01+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-11-28T09:51:01+00:00",
+     "last_update_at": "2026-11-28T09:51:01+00:00",
+     "what_is_not_verified": "החלטה קונקרטית על מועד או מתווה מתקפת מנע.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_israelhayom",
+       "source_id": "src_walla",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21948646",
-       "published_at": "2026-11-28T07:18:23+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
-       "published_at": "2026-11-28T06:46:25+00:00"
+       "url": "https://www.walla.co.il/news/military/383963430",
+       "published_at": "2026-11-28T09:51:01+00:00"
       }
      ],
      "places": [
       {
-       "name": "לייקנהית', בריטניה",
-       "lat": 52.4042,
-       "lon": 0.5566
+       "name": "תל אביב, ישראל",
+       "lat": 32.0853,
+       "lon": 34.7818
       }
      ]
     },
     {
-     "id": "IRAN-11281824-06",
-     "title": "חיבור מחדש של כור בושהר לרשת החשמל האיראנית",
-     "summary": "יחידה מספר אחת בתחנת הכוח הגרעינית בבושהר חוברה מחדש לרשת החשמל הלאומית באיראן לאחר סיום עבודות תחזוקה ובדיקה תקופתיות.",
-     "axis": "איראן-גרעין",
-     "claim_type": "incident",
+     "id": "IRAN-11290753-11",
+     "title": "אזהרות איראן לעיראק מפני כניעה ללחצים אמריקניים בגבול",
+     "summary": "בכירים במשטר האיראני קראו לממשלת עיראק שלא לפעול בשירות הממשל האמריקני ולא לסגור מעברי גבול בלתי רשמיים, צעד הפוגע בסחר ובהברחות נפט.",
+     "axis": "איראן - עיראק - ארה\"ב",
+     "claim_type": "statement",
      "lifecycle": "active",
      "occurred_at": "2026-11-28T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-28T16:18:53+00:00",
-     "last_update_at": "2026-11-28T16:18:53+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-11-28T10:45:18+00:00",
+     "last_update_at": "2026-11-29T06:39:04+00:00",
+     "what_is_not_verified": "מידת ההיענות בפועל של שלטונות עיראק לדרישות האיראניות.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_irna",
        "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86335001/Bushehr-nuclear-energy-plant-reconnected-to-national-power-grid",
-       "published_at": "2026-11-28T16:18:53+00:00"
-      }
-     ],
-     "places": [
+       "url": "https://en.irna.ir/news/86335267/SNSC-secretary-urges-Iran-Iraq-to-guard-ties-from-foreign-interference",
+       "published_at": "2026-11-29T06:39:04+00:00"
+      },
       {
-       "name": "בושהר, איראן",
-       "lat": 28.9311,
-       "lon": 50.8458
-      }
-     ]
-    },
-    {
-     "id": "IRAN-11281824-07",
-     "title": "יירוט טיל בליסטי ששוגר מתימן לעבר שטח ערב הסעודית",
-     "summary": "הקואליציה בהובלת ערב הסעודית יירטה טיל בליסטי ששיגרו החות'ים לעבר מתקני אנרגיה והתפלה בעיירה א-שוקייק שבדרום הממלכה.",
-     "axis": "שלוחות איראן-המפרץ",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T14:30:46+00:00",
-     "last_update_at": "2026-11-28T14:30:46+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
+       "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-ballistic-missile-fired-towards",
-       "published_at": "2026-11-28T14:30:46+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "א-שוקייק, ערב הסעודית",
-       "lat": 17.7218,
-       "lon": 42.026
-      }
-     ]
-    },
-    {
-     "id": "IRAN-11281824-08",
-     "title": "שיקום צנרת גז בשדה דרום פארס לאחר פגיעות מלחמה",
-     "summary": "איראן הודיעה על החזרת שלושה צינורות גז לפעילות בשדה הגז דרום פארס בעקבות נזקים שנגרמו בשבועות הראשונים של הלחימה מול ארה\"ב וישראל.",
-     "axis": "איראן-ארה\"ב-ישראל",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T11:03:43+00:00",
-     "last_update_at": "2026-11-28T11:03:43+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pezeshkian-announces-return-damaged-south-pars-gas-pipelines-production",
-       "published_at": "2026-11-28T11:03:43+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דרום פארס, איראן",
-       "lat": 27.4845,
-       "lon": 52.6595
-      }
-     ]
-    },
-    {
-     "id": "IRAN-11281824-09",
-     "title": "הטלת עיצומים אמריקניים על חברה טורקית עקב קשרים עם תעופה איראנית",
-     "summary": "חברת שירותי קרקע תעופתיים בטורקיה הודיעה על סגירת פעילותה לאחר שארצות הברית הטילה עליה עיצומים בגין מתן שירותים לחברות תעופה מאיראן.",
-     "axis": "ארה\"ב-איראן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T13:44:59+00:00",
-     "last_update_at": "2026-11-28T13:44:59+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_iranintl",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202611281650",
-       "published_at": "2026-11-28T13:44:59+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-11281824-10",
-     "title": "אזהרה איראנית לעיראק מפני שיתוף פעולה עם הלחץ האמריקני",
-     "summary": "יועץ בכיר למנהיג העליון באיראן הזהיר את בגדאד שלא להיענות לדרישות ארצות הברית בנוגע לסגירת מעברי גבול ונתיבי סחר עם איראן.",
-     "axis": "איראן-עיראק-ארה\"ב",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T11:57:06+00:00",
-     "last_update_at": "2026-11-28T16:21:44+00:00",
-     "what_is_not_verified": "היקף סגירת המעברים בפועל על ידי ממשלת עיראק",
-     "is_new_in_window": true,
-     "reports": [
+       "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+       "published_at": "2026-11-28T23:57:47+00:00"
+      },
       {
        "source_id": "src_iranintl",
        "source_root_id": "or_unknown_origin",
@@ -848,20 +943,21 @@ window.DB.war_published = {
        "published_at": "2026-11-28T16:21:44+00:00"
       },
       {
-       "source_id": "src_mee",
+       "source_id": "src_france24",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-official-iraq-must-not-become-tool-trump",
-       "published_at": "2026-11-28T11:57:06+00:00"
+       "url": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
+       "published_at": "2026-11-28T10:45:18+00:00"
       }
      ],
      "places": []
     }
    ],
    "not_verified": [
-    "טענות איראן בדבר יירוט כלי טיס בלתי מאוישים מעל מצר הורמוז",
-    "דיווחים על פריסת סוללת הגנה אווירית מסוג ת'אאד באזור עפולה",
-    "מעורבות איראנית ישירה ברחפנים שהתקרבו לבסיס לייקנהית' בבריטניה",
-    "טענת איטליה וכווית על פגיעת כטב\"ם איראני שהביאה למות אזרחים איטלקים"
+    "טענת צבא איראן כי כטב\"ם אמריקני הוא שתקף את סירת הדיג בסיריק",
+    "ההודעה האיראנית על הפלת כטב\"ם ריגול עוין מעל מצר הורמוז",
+    "שיוך ששת הכטב\"מים שהתקרבו לבסיס האווירי לייקנהית' בבריטניה לפעילות איראנית ישירה",
+    "דיווחים מבוססי מקורות זרים על פריסת סוללת ת'אאד אמריקנית נוספת בעפולה",
+    "טענות ערוצי טלגרם בדבר שיגור טילי שיוט על ידי משמרות המהפכה מאזור סיריק והאי קשם"
    ],
    "map": {
     "confidence": "medium",
@@ -883,128 +979,164 @@ window.DB.war_published = {
     {
      "actor": "איראן",
      "declared": [
-      "שבירת המצור הימי האמריקני באמצעות שורה של מבצעים צבאיים",
-      "שמירה על סגירת מצר הורמוז והגנה על הריבונות במימי המפרץ",
-      "מניעת שיתוף פעולה של עיראק עם הסנקציות ומדיניות הסגר האמריקנית"
+      "שבירת המצור הימי שהוטל על ידי ארצות הברית",
+      "חיזוק התיאום בין זרועות הצי להבטחת הביטחון במצר הורמוז",
+      "מניעת התערבות זרה ביחסי הכלכלה והסחר עם עיראק"
      ],
      "inferred": [
-      "הפחתת הלחץ הכלכלי הפנימי הגובר על ידי פריצת נתיבי סחר",
-      "שיקום מהיר של תשתיות אנרגיה חיוניות שנפגעו בלחימה לקראת החורף"
+      "הפעלת לחץ צבאי אסימטרי בנתיבי השיט כדי לגבות מחיר על המצור הכלכלי",
+      "עקיפת העיצומים באמצעות מעברים בלתי רשמיים והסכמי אספקת אנרגיה ארוכי טווח"
      ],
      "forecast": [
-      "המשך ניסיונות להפעלת כוח ימי או הטרדות במצר הורמוז כדי לאלץ את ארה\"ב להקל בסגר",
-      "הגברת הלחץ הפוליטי והביטחוני על ממשלת עיראק לשמירת הגבולות פתוחים"
+      "המשך פעולות הטרדה ושיבוש ימיות במצר הורמוז במקביל לניסיונות ייצוב המטבע המקומי"
      ]
     },
     {
      "actor": "ארצות הברית",
      "declared": [
-      "אכיפת מצור ימי ועיצומים על תנועת סחורות וכלי שיט מאיראן ואליה",
-      "בלימת הברחות נפט וסחר לא חוקי בגבולות היבשה של עיראק"
+      "הטלת מצור ימי ובלימת תנועת אמצעי לחימה וחומרים מוברחים דרך כוח משימה ייעודי",
+      "תמיכה בצעדי הממשל העיראקי להגבלת הברחות נפט בגבולות"
      ],
      "inferred": [
-      "חניקת הכלכלה האיראנית כדי להגביל את משאבי המשטר והצבא",
-      "חיזוק מערכי ההגנה האווירית של בנות הברית באזור להרתעת טהראן"
+      "הידוק החנק הכלכלי על טהרן כדי להביא להגבלת פעילותה הצבאית והאזורית",
+      "הרחבת התיאום המבצעי וההגנתי עם בעלות ברית באזור למניעת יוזמות התקפיות איראניות"
      ],
      "forecast": [
-      "המשך פגיעה בכלי שיט המפרים את המצור במפרץ עומאן ובמפרץ הפרסי",
-      "העמקת הסנקציות על חברות זרות המשתפות פעולה עם תעשיות איראניות"
+      "המשך אכיפה נוקשה של המצור הימי וחיזוק פריסת מערכות ההגנה ברחבי המזרח התיכון"
      ]
     },
     {
      "actor": "ישראל",
-     "declared": [],
+     "declared": [
+      "מניעת איומים קיומיים והתמודדות עם מהלכים בחסות איראן"
+     ],
      "inferred": [
-      "שמירה על מוכנות צבאית מרבית לאפשרות של הנחתת מתקפת מנע נגד איראן",
-      "תיאום מלא עם פיקוד המרכז של צבא ארה\"ב לצורך מענה מבצעי והגנתי מתואם"
+      "היערכות צבאית מתקדמת לאפשרות של מתקפת מנע בתיאום הדוק עם פיקוד המרכז האמריקני",
+      "שיפור יכולות ההגנה הרב-שכבתית בשילוב מערכות אמריקניות מתקדמות"
      ],
      "forecast": [
-      "המשך היערכות ביטחונית משותפת עם כוחות אמריקניים ועיבוי מערכי ההגנה האווירית"
+      "שמירה על כוננות גבוהה ותיאום שבועי שוטף עם ארצות הברית לקראת פעולה אפשרית"
      ]
     }
    ],
    "sources_cited": [
     {
+     "source_id": "src_aljazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+     "accessed_at": "2026-11-29T07:53:35+00:00"
+    },
+    {
      "source_id": "src_almonitor",
      "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
-     "accessed_at": "2026-11-28T18:24:34+00:00"
+     "accessed_at": "2026-11-29T07:53:35+00:00"
+    },
+    {
+     "source_id": "src_france24",
+     "url": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
+     "accessed_at": "2026-11-29T07:53:35+00:00"
     },
     {
      "source_id": "src_iranintl",
      "url": "https://www.iranintl.com/en/202611284978",
-     "accessed_at": "2026-11-28T18:24:34+00:00"
+     "accessed_at": "2026-11-29T07:53:35+00:00"
     },
     {
      "source_id": "src_irna",
-     "url": "https://en.irna.ir/news/86335001/Bushehr-nuclear-energy-plant-reconnected-to-national-power-grid",
-     "accessed_at": "2026-11-28T18:24:34+00:00"
+     "url": "https://en.irna.ir/news/86335267/SNSC-secretary-urges-Iran-Iraq-to-guard-ties-from-foreign-interference",
+     "accessed_at": "2026-11-29T07:53:35+00:00"
     },
     {
      "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21948646",
-     "accessed_at": "2026-11-28T18:24:34+00:00"
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21951031",
+     "accessed_at": "2026-11-29T07:53:35+00:00"
     },
     {
      "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-official-iraq-must-not-become-tool-trump",
-     "accessed_at": "2026-11-28T18:24:34+00:00"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
+     "accessed_at": "2026-11-29T07:53:35+00:00"
     },
     {
      "source_id": "src_tg_abualiexpress",
      "url": "https://t.me/abualiexpress/134381",
-     "accessed_at": "2026-11-28T18:24:34+00:00"
+     "accessed_at": "2026-11-29T07:53:35+00:00"
     },
     {
      "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/49967",
-     "accessed_at": "2026-11-28T18:24:34+00:00"
+     "url": "https://t.me/alexmehacarmel/49994",
+     "accessed_at": "2026-11-29T07:53:35+00:00"
     },
     {
      "source_id": "src_tg_lelotsenzura",
      "url": "https://t.me/lelotsenzura/95151",
-     "accessed_at": "2026-11-28T18:24:34+00:00"
+     "accessed_at": "2026-11-29T07:53:35+00:00"
     },
     {
      "source_id": "src_walla",
      "url": "https://www.walla.co.il/news/military/383963430",
-     "accessed_at": "2026-11-28T18:24:34+00:00"
+     "accessed_at": "2026-11-29T07:53:35+00:00"
+    },
+    {
+     "source_id": "src_ynet",
+     "url": "https://www.ynet.co.il/news/article/yokra14970189",
+     "accessed_at": "2026-11-29T07:53:35+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-11-28T00:40:19+00:00",
+  "previous_generated_at": "2026-11-28T18:24:34+00:00",
   "changes": {
-   "IRAN-11281824-01": {
+   "IRAN-11290753-01": {
+    "kind": "new"
+   },
+   "IRAN-11290753-02": {
+    "kind": "new"
+   },
+   "IRAN-11290753-03": {
+    "kind": "new"
+   },
+   "IRAN-11290753-04": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "יירוט רחפנים סמוך לבסיס חיל האוויר בבריטניה בחשד למעורבות איראנית",
+    "score": 1.0
+   },
+   "IRAN-11290753-05": {
+    "kind": "new"
+   },
+   "IRAN-11290753-06": {
     "kind": "possible",
-    "prev": "תקיפה והשבתה של אוניית סוחר על ידי צבא ארה\"ב",
+    "prev": "יירוט כלי טיס בלתי מאוישים מעל מצר הורמוז",
+    "score": 0.467
+   },
+   "IRAN-11290753-07": {
+    "kind": "new"
+   },
+   "IRAN-11290753-08": {
+    "kind": "possible",
+    "prev": "פגיעה אמריקנית בספינת משא שניסתה לחרוג מהמצור הימי על איראן",
     "score": 0.4
    },
-   "IRAN-11281824-02": {
-    "kind": "new"
+   "IRAN-11290753-09": {
+    "kind": "same",
+    "from": "assessment",
+    "to": "assessment",
+    "prev": "דיווחים על פריסת סוללת הגנה אווירית אמריקנית בישראל",
+    "score": 1.0
    },
-   "IRAN-11281824-03": {
-    "kind": "new"
+   "IRAN-11290753-10": {
+    "kind": "same",
+    "from": "initial",
+    "to": "initial",
+    "prev": "הידוק התיאום המבצעי בין צה\"ל לפיקוד המרכז האמריקני",
+    "score": 1.0
    },
-   "IRAN-11281824-04": {
-    "kind": "new"
-   },
-   "IRAN-11281824-05": {
-    "kind": "new"
-   },
-   "IRAN-11281824-06": {
-    "kind": "new"
-   },
-   "IRAN-11281824-07": {
-    "kind": "new"
-   },
-   "IRAN-11281824-08": {
-    "kind": "new"
-   },
-   "IRAN-11281824-09": {
-    "kind": "new"
-   },
-   "IRAN-11281824-10": {
-    "kind": "new"
+   "IRAN-11290753-11": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "אזהרה איראנית לעיראק מפני שיתוף פעולה עם הלחץ האמריקני",
+    "score": 1.0
    }
   }
  },
@@ -1549,51 +1681,93 @@ window.DB.war_published = {
   }
  },
  "north": {
-  "draft": "drafts/north/2026-11-28T1844__north-202611281844.json",
+  "draft": "drafts/north/2026-11-29T0758__north-202611290758.json",
   "analysis": {
    "contract_version": 1,
    "arena": "north",
-   "generated_at": "2026-11-28T18:44:08+00:00",
+   "generated_at": "2026-11-29T07:58:47+00:00",
    "window": {
-    "from": "2026-11-27T18:44:08+00:00",
-    "to": "2026-11-28T18:44:08+00:00"
+    "from": "2026-11-28T07:58:47+00:00",
+    "to": "2026-11-29T07:58:47+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "north-202611281844"
+    "name": "gemini-3.7-flash",
+    "run_id": "north-202611290758"
    },
-   "summary": "בגזרה הצפונית נמשכת פעילות צבאית התקפית של צה\"ל בדרום לבנון ובדרום-מערב סוריה באמצעות תקיפות אוויר, ארטילריה ופיצוצים. בלבנון מתמודד השלטון עם מחלוקת עמוקה סביב עתיד מנדט כוח יוניפי\"ל ופיקוח על נשק חיזבאללה תחת לחץ אמריקני וישראלי, לצד מתח דיפלומטי מול מדינות המפרץ. במקביל, בסוריה מנסה הממשל החדש לבסס שליטה ולשקם את צבאו באמצעות סיוע מסעודיה, על רקע מתקפות מקומיות של חמושים נגד כוחות הביטחון בא-סווידא ובדיר א-זור.",
+   "summary": "הגזרה הצפונית מתאפיינת בפעילות צבאית עצימה לצד מתיחות גבולות ישירה בין ישראל לכוחות מקומיים בלבנון ובסוריה. בדרום לבנון נמשכות תקיפות אוויריות והפגזות של צה\"ל, במקביל למאמצי שיקום ולטענות משפטיות של הממשל הלבנוני בדבר פגיעה בתשתיות ובסביבה. בדרום סוריה צה\"ל מבצע חדירות קרקעיות, מקים חסימות בנתיבים חקלאיים ומגביל גישה למקורות מים ואדמות.",
    "fronts": [
     {
-     "name": "חזית דרום לבנון - גבול ישראל",
-     "status": "פעילות אש והפגזות ישראליות ממושכות, אחיזה בחמישה מוצבים ומחלוקת על הסדרי הביטחון"
+     "name": "דרום לבנון - גבול הצפון",
+     "status": "לחימה פעילה, תקיפות אוויריות והפגזות ישראליות"
     },
     {
-     "name": "חזית דרום-מערב סוריה (דרעא)",
-     "status": "ירי ארטילרי ישראלי נקודתי לעבר שטחים חקלאיים"
+     "name": "דרום סוריה (קוניטרה ודרעא)",
+     "status": "חדירות צה\"ל וחסימת תשתיות חקלאיות"
     },
     {
-     "name": "הזירה הפנים-סורית (א-סווידא ודיר א-זור)",
-     "status": "אי-יציבות ביטחונית ומתקפות רחפנים ומקלעים של קבוצות חמושות נגד מנגנוני הביטחון"
-    },
-    {
-     "name": "הזירה הדיפלומטית לבנון - ארצות הברית/מפרץ",
-     "status": "לחץ בינלאומי לפירוק נשק חיזבאללה ומשבר דיפלומטי מול בחריין"
+     "name": "צפון סוריה (מרחב חלב)",
+     "status": "אי-יציבות ביטחונית ונפגעים מנפלי מוקשים"
     }
    ],
    "events": [
     {
-     "id": "NORTH-11281844-01",
-     "title": "תקיפות והפגזות של צה\"ל במספר מוקדים בדרום לבנון",
-     "summary": "כוחות ישראליים ביצעו תקיפות אוויריות, הפגזות ארטילריות ופיצוצים בעיירות וכפרים בדרום לבנון, כולל תקיפות אוויריות באזור כפר תבנית וירי ארטילרי באזורי ברעשית, עינאתא והר עלי א-טאהר.",
-     "axis": "חזית ישראל - לבנון",
+     "id": "NORTH-11290758-01",
+     "title": "חסימת הדרך לסכר אל-מנטרה בקוניטרה בידי צה\"ל",
+     "summary": "כוחות צה\"ל חסמו בגדר תיל את הדרך המובילה לסכר אל-מנטרה באזור קוניטרה בסוריה, ובכך מנעו גישה לשטחים חקלאיים ולכפרים באזור.",
+     "axis": "דרום סוריה וישראל",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-11-28T20:09:06+00:00",
+     "last_update_at": "2026-11-28T20:09:06+00:00",
+     "what_is_not_verified": "האם החסימה נועדה לאבטחת בסיס סמוך והיקף המעצרים שבוצעו במקום.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_enabbaladi",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://english.enabbaladi.net/archives/2026/11/israeli-army-closes-road-to-al-mantara-dam-in-quneitra/",
+       "published_at": "2026-11-28T20:09:06+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "NORTH-11290758-02",
+     "title": "חדירה צבאית ישראלית באזור ואדי א-רוקאד",
+     "summary": "שמונה כלי רכב צבאיים של ישראל ביצעו חדירה בפאתי ואדי א-רוקאד באזור הכפרי המערבי של דרעא בדרום סוריה.",
+     "axis": "דרום סוריה וישראל",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-27T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T20:09:06+00:00",
+     "last_update_at": "2026-11-28T20:09:06+00:00",
+     "what_is_not_verified": "פרטי הפעילות המדויקים וממדי ההפרות המיוחסות.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_enabbaladi",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://english.enabbaladi.net/archives/2026/11/israeli-army-closes-road-to-al-mantara-dam-in-quneitra/",
+       "published_at": "2026-11-28T20:09:06+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "NORTH-11290758-03",
+     "title": "תקיפות והפגזות ישראליות בדרום לבנון",
+     "summary": "תקיפות אוויריות, הפגזות ארטילריות ופיצוצים ישראליים פגעו בעיירות שונות בדרום לבנון, כולל כפר תבנית, ברעשית, עינאתא ובנת ג'בייל.",
+     "axis": "לבנון וישראל",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-11-28T00:00:00+00:00",
      "is_ongoing": true,
      "first_reported_at": "2026-11-28T17:46:57+00:00",
      "last_update_at": "2026-11-28T17:46:57+00:00",
-     "what_is_not_verified": "היקף הנפגעים והנזקים המדויק מפעולות צה\"ל לא צוין בדיווח",
+     "what_is_not_verified": "היקף הנפגעים או הנזק המדויק בכל יעד.",
      "is_new_in_window": true,
      "reports": [
       {
@@ -1605,254 +1779,105 @@ window.DB.war_published = {
      ],
      "places": [
       {
-       "name": "בינת ג'בייל, לבנון",
+       "name": "בנת ג'בייל, לבנון",
        "lat": 33.1195,
        "lon": 35.4328
-      },
-      {
-       "name": "ברעשית, לבנון",
-       "lat": 33.1785,
-       "lon": 35.4372
       }
      ]
     },
     {
-     "id": "NORTH-11281844-02",
-     "title": "ירי ארטילרי ישראלי לעבר שטחים חקלאיים בדרום-מערב סוריה",
-     "summary": "ארטילריה ישראלית ביצעה ירי לעבר שטחים חקלאיים באזור ואדי א-רקאד ממערב לדרעא בדרום-מערב סוריה.",
-     "axis": "חזית ישראל - סוריה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T17:32:37+00:00",
-     "last_update_at": "2026-11-27T18:44:08+00:00",
-     "what_is_not_verified": "קיומם של נפגעים או מטרות ספציפיות שהותקפו מעבר לשטחים חקלאיים",
-     "is_new_in_window": false,
-     "reports": [
-      {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/israel-shells-farmland-in-southwestern-syria-in-new-violation/4140826",
-       "published_at": "2026-11-27T17:32:37+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דרעא, סוריה",
-       "lat": 32.6228,
-       "lon": 36.1068
-      }
-     ]
-    },
-    {
-     "id": "NORTH-11281844-03",
-     "title": "מתקפות חמושות ופגיעה באנשי כוחות הביטחון של סוריה בא-סווידא ובדיר א-זור",
-     "summary": "חמושים ביצעו מתקפות באמצעות רחפנים ומקלעים כבדים באזור רימה חאזם בא-סווידא ופצעו ארבעה אנשי ביטחון סורים, ובמקביל נהרגו שני אנשי ביטחון נוספים במארב ירי על סיור פנימי בדיר א-זור.",
-     "axis": "הזירה הפנים-סורית",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T17:36:45+00:00",
-     "last_update_at": "2026-11-27T20:53:30+00:00",
-     "what_is_not_verified": "זהות הקבוצות החמושות שביצעו את המתקפות",
-     "is_new_in_window": false,
-     "reports": [
-      {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/2-syrian-security-personnel-killed-several-injured-in-armed-attack-in-deir-ez-zor/4140980",
-       "published_at": "2026-11-27T20:53:30+00:00"
-      },
-      {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/4-syrian-security-personnel-injured-in-drone-attack-in-suwayda-2nd-incident-this-week/4140831",
-       "published_at": "2026-11-27T17:36:45+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "א-סווידא, סוריה",
-       "lat": 32.7094,
-       "lon": 36.5687
-      },
-      {
-       "name": "דיר א-זור, סוריה",
-       "lat": 35.3333,
-       "lon": 40.15
-      }
-     ]
-    },
-    {
-     "id": "NORTH-11281844-04",
-     "title": "משבר דיפלומטי בין בחריין ללבנון בעקבות כנס אנשי דת בביירות",
-     "summary": "בחריין זימנה את שגריר לבנון ומסרה לו איגרת מחאה רשמית על קיום כינוס של אנשי דת שיעים בביירות שגינה גזרי דין של בתי משפט בבחריין; משרד החוץ של לבנון גינה את הדברים והבהיר כי הכנס אינו מייצג את המדינה.",
-     "axis": "יחסי חוץ לבנון - מדינות ערב",
+     "id": "NORTH-11290758-04",
+     "title": "האשמת ישראל בפינוי הריסות להעלמת ראיות לפשעי מלחמה",
+     "summary": "השרה לאיכות הסביבה בלבנון טענה כי פינוי הריסות בדרום המדינה על ידי צה\"ל נועד להעלים ראיות המעידות על פשעי מלחמה ישראליים.",
+     "axis": "לבנון וישראל",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-28T13:09:31+00:00",
-     "last_update_at": "2026-11-28T17:41:10+00:00",
-     "what_is_not_verified": "האם לבנון תנקוט צעדים מעשיים נגד מארגני הכנס כפי שדרשה מנאמה",
+     "occurred_at": "2026-11-29T02:31:23+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-29T02:31:23+00:00",
+     "last_update_at": "2026-11-29T02:31:23+00:00",
+     "what_is_not_verified": "האם פינוי ההריסות נעשה במכוון להעלמת ראיות משפטיות.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_newarab",
-       "source_root_id": "or_bna",
-       "url": "https://www.newarab.com/news/bahrain-summons-lebanon-envoy-over-meeting-jailed-scholars",
-       "published_at": "2026-11-28T17:41:10+00:00"
-      },
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_bna",
-       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21950726",
-       "published_at": "2026-11-28T16:11:45+00:00"
-      },
-      {
-       "source_id": "src_lbci",
-       "source_root_id": "or_bna",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/970051/lebanese-foreign-ministry-condemns-remarks-targeting-bahrain-at-beirut/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970051",
-       "published_at": "2026-11-28T13:09:31+00:00"
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-minister-says-israel-clearing-rubble-erase-war-crimes-evidence",
+       "published_at": "2026-11-29T02:31:23+00:00"
       }
      ],
      "places": [
       {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
-      },
-      {
-       "name": "מנאמה, בחריין",
-       "lat": 26.2235,
-       "lon": 50.5822
+       "name": "דרום לבנון",
+       "lat": 33.2481,
+       "lon": 35.5119
       }
      ]
     },
     {
-     "id": "NORTH-11281844-05",
-     "title": "יוזמות דיפלומטיות להארכת משימת יוניפי\"ל בדרום לבנון",
-     "summary": "צרפת מקדמת הצעת החלטה במועצת הביטחון שתאפשר לכוח יוניפי\"ל להמשיך בחלק מפעולותיו בדרום לבנון לתקופת מעבר חרף מועד פקיעת המנדט בסוף השנה, נוכח מחלוקות עזות בין לבנון לבין ישראל וארצות הברית לגבי מנגנון הביטחון החלופי.",
-     "axis": "הסדרי הביטחון בדרום לבנון",
-     "claim_type": "statement",
+     "id": "NORTH-11290758-05",
+     "title": "היערכות חטיבת הנח\"ל לאפשרות חזרה ללחימה בצפון",
+     "summary": "מפקדים בחטיבת הנח\"ל מסרו על אימונים להתמודדות עם רחפנים וסיורים בבופור כהכנה לאפשרות חידוש הלחימה בצפון לאחר התמרון הקודם בלבנון.",
+     "axis": "לבנון וישראל",
+     "claim_type": "assessment",
      "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
+     "occurred_at": "2026-11-29T04:13:04+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-11-27T17:48:20+00:00",
-     "last_update_at": "2026-11-28T00:02:30+00:00",
-     "what_is_not_verified": "האם ארצות הברית וישראל יסכימו לנוסח הצרפתי להמשך פעילות הכוח",
-     "is_new_in_window": false,
+     "first_reported_at": "2026-11-29T04:13:04+00:00",
+     "last_update_at": "2026-11-29T04:13:04+00:00",
+     "what_is_not_verified": "עיתוי אפשרי לחידוש לחימה בפועל.",
+     "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_ynet",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.ynet.co.il/news/article/hji0zkpjxe",
-       "published_at": "2026-11-28T00:02:30+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/lebanon-says-proposal-underway-have-un-peacekeepers-stay",
-       "published_at": "2026-11-27T19:04:06+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/resolution-1701-vs-framework-deal-what-changes-lebanon",
-       "published_at": "2026-11-27T17:48:20+00:00"
+       "url": "https://www.ynet.co.il/news/article/yokra14972272",
+       "published_at": "2026-11-29T04:13:04+00:00"
       }
      ],
      "places": [
       {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
+       "name": "הבופור, לבנון",
+       "lat": 33.3243,
+       "lon": 35.5321
       }
      ]
     },
     {
-     "id": "NORTH-11281844-06",
-     "title": "לחץ אמריקני על ממשלת לבנון לפעול נגד חיזבאללה",
-     "summary": "שגריר ארצות הברית בביירות קרא לבכירים לבנונים לנקוט צעדים נגד חיזבאללה, בעוד מקורבים לארגון מסרו כי הוא מעכב צעדים וממתין להתפתחויות במרחב האזורי.",
-     "axis": "הזירה הפנים-לבנונית",
+     "id": "NORTH-11290758-06",
+     "title": "חשיפת אי-אישור פעולה צבאית נגד מוצב חיזבאללה בהר דב ב-2023",
+     "summary": "גורמים ששירתו באוגדה 91 דיווחו כי בשנת 2023 זוהתה מבעוד מועד תשתית בטון של רדואן בהר דב, אך הדרג המדיני דחה את הדרישה לסלקה בשל חשש מהסלמה.",
+     "axis": "לבנון וישראל",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-28T13:38:43+00:00",
-     "last_update_at": "2026-11-28T13:38:43+00:00",
-     "what_is_not_verified": "פרטי הפעולות המדויקות שאותן דורשת ארצות הברית לבצע באופן מיידי",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21949552",
-       "published_at": "2026-11-28T13:38:43+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
-      }
-     ]
-    },
-    {
-     "id": "NORTH-11281844-07",
-     "title": "הסכם צבאי בין סוריה לסעודיה ושיקום מנגנוני הביטחון הסוריים",
-     "summary": "סוריה חתמה על הסכם צבאי עם סעודיה שנועד לסייע בשיקום צבאה לאחר חילופי השלטון, ובמקביל השלימו מאות אנשי ביטחון קורס נגדים ראשון בפרברי דמשק.",
-     "axis": "שיקום המערכת הצבאית בסוריה",
-     "claim_type": "data",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
+     "occurred_at": "2026-11-29T04:12:40+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-27T23:08:18+00:00",
-     "last_update_at": "2026-11-28T17:42:38+00:00",
-     "what_is_not_verified": "פרטי ההסכם הצבאי הסעודי-סורי והאם הוא חורג מייעוץ בלבד",
+     "first_reported_at": "2026-11-29T04:12:40+00:00",
+     "last_update_at": "2026-11-29T04:12:40+00:00",
+     "what_is_not_verified": "אמיתות השיקולים שיוחסו לדרג המדיני בזמן אמת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_enabbaladi",
+       "source_id": "src_ynet",
        "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/11/syrias-military-deal-with-saudi-arabia-raises-yemen-questions/",
-       "published_at": "2026-11-28T17:42:38+00:00"
-      },
-      {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/732-syrian-security-personnel-graduate-from-1st-post-liberation-noncommissioned-officer-course/4141082",
-       "published_at": "2026-11-27T23:08:18+00:00"
+       "url": "https://www.ynet.co.il/news/article/yokra14972692",
+       "published_at": "2026-11-29T04:12:40+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "ריאד, סעודיה",
-       "lat": 24.6389,
-       "lon": 46.716
-      },
-      {
-       "name": "פרברי דמשק, סוריה",
-       "lat": 33.5593,
-       "lon": 36.1618
-      }
-     ]
+     "places": []
     },
     {
-     "id": "NORTH-11281844-08",
+     "id": "NORTH-11290758-07",
      "title": "פיצוץ מוקש שהותיר משטר אסד בצפון סוריה",
-     "summary": "מוקש שהושאר על ידי המשטר הקודם התפוצץ ליד עיירה במחוז חלב, הביא למותו של ילד ולפציעת אביו.",
-     "axis": "הזירה הפנים-סורית",
+     "summary": "מוקש ישן שהותיר משטר אסד התפוצץ ליד חיאן במחוז חלב, וגרם למותו של ילד ולפציעת אביו.",
+     "axis": "צפון סוריה",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-11-28T00:00:00+00:00",
      "is_ongoing": false,
      "first_reported_at": "2026-11-28T13:55:47+00:00",
      "last_update_at": "2026-11-28T13:55:47+00:00",
-     "what_is_not_verified": "סך נפגעי המוקשים באזור זה בתקופה האחרונה",
+     "what_is_not_verified": "פרטי הנפגעים ומיקום מדויק של שדה המוקשים.",
      "is_new_in_window": true,
      "reports": [
       {
@@ -1862,58 +1887,14 @@ window.DB.war_published = {
        "published_at": "2026-11-28T13:55:47+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "חיאן, סוריה",
-       "lat": 34.6019,
-       "lon": 37.8995
-      },
-      {
-       "name": "חלב, סוריה",
-       "lat": 36.1992,
-       "lon": 37.1637
-      }
-     ]
-    },
-    {
-     "id": "NORTH-11281844-09",
-     "title": "סערה בלבנון עקב הימצאות מוצרי שוקולד בעלי כיתוב עברי",
-     "summary": "הפצת חפיסות שוקולד קינדר הנושאות כיתוב בעברית ברשת מרכולים בסן אל-פיל עוררה מחאה ציבורית ופתיחת בדיקה ממשלתית עקב חוק החרם על מוצרים מישראל.",
-     "axis": "הזירה הפנים-לבנונית",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T17:30:32+00:00",
-     "last_update_at": "2026-11-28T17:30:32+00:00",
-     "what_is_not_verified": "נתיב ההברחה המדויק שדרכו נכנסו המוצרים מחוץ לארץ למרכולים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/kinder-bars-hebrew-writing-lebanon-spark-online-stir",
-       "published_at": "2026-11-28T17:30:32+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "סן אל-פיל, לבנון",
-       "lat": 33.8779,
-       "lon": 35.5377
-      },
-      {
-       "name": "טריפולי, לבנון",
-       "lat": 34.4374,
-       "lon": 35.8349
-      }
-     ]
+     "places": []
     }
    ],
    "not_verified": [
-    "טענות על אפשרות לשליחת כוחות סוריים להילחם בתימן במסגרת ההסכם עם סעודיה (הוכחשו רשמית)",
-    "מידת ההסכמה הישראלית והאמריקנית ליוזמה הצרפתית להארכת מנדט יוניפי\"ל",
-    "זהות המבצעים של תקיפות הרחפנים והמארבים נגד כוחות הביטחון הסוריים בא-סווידא ובדיר א-זור"
+    "הטענה שישראל מפנה הריסות בדרום לבנון במטרה מפורשת למחוק ראיות לפשעי מלחמה",
+    "היקף הנפגעים או הנזקים המדויקים בתקיפות בכפר תבנית ובסביבתה",
+    "מספר המעצרים שביצע צה\"ל באזור סכר אל-מנטרה",
+    "הפרטים וההיקף של 11 ההפרות שיוחסו לישראל באזור דרעא"
    ],
    "map": {
     "confidence": "medium",
@@ -1935,43 +1916,41 @@ window.DB.war_published = {
     {
      "actor": "ישראל",
      "declared": [
-      "מניעת התעצמות מחודשת של חיזבאללה בדרום לבנון ושמירה על חופש פעולה ביטחוני",
-      "סיום מנדט יוניפי\"ל והחלפתו בתיאום ישיר והסדרים ביטחוניים נוקשים"
+      "שמירה על אזורי הביטחון בגבולות והגנה מפני חזרת מחבלים ליישובים"
      ],
      "inferred": [
-      "הפעלת לחץ צבאי רציף באש כדי להרחיק איומים מהגבול ולמנוע חזרת מחבלים",
-      "יצירת חיץ ביטחוני בדרום לבנון ובגולן הסורי מול איומים מתפתחים"
+      "מניעת התבססות של גורמים עוינים ליד מוצבי צה\"ל בדרום סוריה",
+      "פגיעה מתמשכת ביכולות חיזבאללה בדרום לבנון לקראת אפשרות להסלמה נוספת"
      ],
      "forecast": [
-      "המשך תקיפות נקודתיות וירי ארטילרי בדרום לבנון ובדרום סוריה לסיכול התבססות חמושים"
+      "המשך פעולות מנע וחסימות צירים בסוריה במקביל לתקיפות שוטפות בלבנון"
      ]
     },
     {
-     "actor": "חיזבאללה והפלגים בלבנון",
+     "actor": "לבנון (ממשל רשמי)",
      "declared": [
-      "סירוב למסירת הנשק או לפירוק היכולות הצבאיות של הארגון",
-      "תמיכה בהתנגדות ודחיית תכתיבים זרים על ריבונות לבנון"
+      "אי-שימוש בשטח המדינה כבסיס לפגיעה במדינות אחרות",
+      "הגשת תלונות ותיעוד נזקים ופשעי מלחמה למועצת זכויות האדם"
      ],
      "inferred": [
-      "המתנה להתפתחויות אזוריות ודחיית עימותים פנימיים מול ממשלת לבנון",
-      "שמירה על השפעה פוליטית וחופש פעולה חרף הלחץ הצבאי והמדיני"
+      "ניסיון לייצר לחץ בינלאומי לעצירת פעולות צה\"ל וקבלת פיצויים",
+      "ייצוב היחסים הדיפלומטיים עם מדינות ערב"
      ],
      "forecast": [
-      "המשך מתיחות פנימית בלבנון ועיכוב צעדים מעשיים לפירוק הנשק"
+      "הגברת המאמצים הדיפלומטיים והמשפטיים בזירה הבינלאומית מול פעילות צה\"ל"
      ]
     },
     {
-     "actor": "הממשל החדש בסוריה",
+     "actor": "סוריה (השלטון החדש)",
      "declared": [
-      "שיקום הצבא והמערך הביטחוני של המדינה לאחר נפילת משטר אסד",
-      "בניית קשרים הדוקים ושיתופי פעולה ביטחוניים ומדיניים עם סעודיה ומדינות ערב"
+      "שיקום הצבא בסיוע הסכמים אזוריים",
+      "מתן עדיפות לשיקום תשתיות וקליטת פליטים חוזרים"
      ],
      "inferred": [
-      "השגת לגיטימציה בינלאומית וסיוע כלכלי לשיקום תשתיות המדינה וקליטת פליטים",
-      "בלימת ניסיונות של גורמים חמושים מקומיים לערער את המשילות במחוזות הדרום והמזרח"
+      "שמירה על מרחק מעימות צבאי ישיר מול צה\"ל בדרום המדינה עקב קשיים פנימיים"
      ],
      "forecast": [
-      "המשך מיקוד בבניית כוחות ביטחון ממוסדים והתמודדות עם מוקדי מרידה מקומיים"
+      "התמקדות בביסוס משטר ושיקום אזרחי על אף חיכוכי הגבול עם ישראל"
      ]
     }
    ],
@@ -1979,75 +1958,61 @@ window.DB.war_published = {
     {
      "source_id": "src_almanar",
      "url": "https://english.almanar.com.lb/article/156547/",
-     "accessed_at": "2026-11-28T18:44:08+00:00"
+     "accessed_at": "2026-11-29T07:58:47+00:00"
     },
     {
      "source_id": "src_anadolu",
      "url": "https://www.aa.com.tr/en/middle-east/child-killed-father-wounded-in-landmine-blast-in-northern-syria/4141446",
-     "accessed_at": "2026-11-28T18:44:08+00:00"
+     "accessed_at": "2026-11-29T07:58:47+00:00"
     },
     {
      "source_id": "src_enabbaladi",
-     "url": "https://english.enabbaladi.net/archives/2026/11/syrias-military-deal-with-saudi-arabia-raises-yemen-questions/",
-     "accessed_at": "2026-11-28T18:44:08+00:00"
+     "url": "https://english.enabbaladi.net/archives/2026/11/israeli-army-closes-road-to-al-mantara-dam-in-quneitra/",
+     "accessed_at": "2026-11-29T07:58:47+00:00"
     },
     {
-     "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21949552",
-     "accessed_at": "2026-11-28T18:44:08+00:00"
-    },
-    {
-     "source_id": "src_lbci",
-     "url": "https://www.lbcgroup.tv/news/lebanon-news/970051/lebanese-foreign-ministry-condemns-remarks-targeting-bahrain-at-beirut/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970051",
-     "accessed_at": "2026-11-28T18:44:08+00:00"
-    },
-    {
-     "source_id": "src_newarab",
-     "url": "https://www.newarab.com/news/kinder-bars-hebrew-writing-lebanon-spark-online-stir",
-     "accessed_at": "2026-11-28T18:44:08+00:00"
+     "source_id": "src_mee",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-minister-says-israel-clearing-rubble-erase-war-crimes-evidence",
+     "accessed_at": "2026-11-29T07:58:47+00:00"
     },
     {
      "source_id": "src_ynet",
-     "url": "https://www.ynet.co.il/news/article/hji0zkpjxe",
-     "accessed_at": "2026-11-28T18:44:08+00:00"
+     "url": "https://www.ynet.co.il/news/article/yokra14972692",
+     "accessed_at": "2026-11-29T07:58:47+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-11-27T09:15:40+00:00",
+  "previous_generated_at": "2026-11-28T18:44:08+00:00",
   "changes": {
-   "NORTH-11281844-01": {
-    "kind": "down",
-    "from": "verified",
+   "NORTH-11290758-01": {
+    "kind": "new"
+   },
+   "NORTH-11290758-02": {
+    "kind": "new"
+   },
+   "NORTH-11290758-03": {
+    "kind": "same",
+    "from": "initial",
     "to": "initial",
-    "prev": "תקיפות אוויריות ישראליות ופעילות הריסה בדרום לבנון",
-    "score": 0.65
+    "prev": "תקיפות והפגזות של צה\"ל במספר מוקדים בדרום לבנון",
+    "score": 1.0
    },
-   "NORTH-11281844-02": {
+   "NORTH-11290758-04": {
     "kind": "new"
    },
-   "NORTH-11281844-03": {
+   "NORTH-11290758-05": {
     "kind": "new"
    },
-   "NORTH-11281844-04": {
+   "NORTH-11290758-06": {
     "kind": "new"
    },
-   "NORTH-11281844-05": {
-    "kind": "new"
-   },
-   "NORTH-11281844-06": {
-    "kind": "new"
-   },
-   "NORTH-11281844-07": {
-    "kind": "possible",
-    "prev": "שיקום ושדרוג מעברי גבול בינלאומיים ברחבי סוריה",
-    "score": 0.467
-   },
-   "NORTH-11281844-08": {
-    "kind": "new"
-   },
-   "NORTH-11281844-09": {
-    "kind": "new"
+   "NORTH-11290758-07": {
+    "kind": "same",
+    "from": "initial",
+    "to": "initial",
+    "prev": "פיצוץ מוקש שהותיר משטר אסד בצפון סוריה",
+    "score": 1.0
    }
   }
  }
