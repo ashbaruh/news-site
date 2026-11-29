@@ -110,10 +110,12 @@
 34.6008,
 32.9562
 ],
+"al bayda governorate, yemen": null,
 "al bayda, yemen": [
 13.9881,
 45.5729
 ],
+"al jawf governorate, yemen": null,
 "al jawf, yemen": null,
 "al kharj, saudi arabia": [
 23.8304,
@@ -797,6 +799,10 @@
 "caspian sea": [
 41.779,
 50.5608
+],
+"cayeli, turkiye": [
+41.0878,
+40.7237
 ],
 "chabahar, iran": [
 25.2935,
@@ -2682,6 +2688,10 @@
 49.5895
 ],
 "rasm al-haydarah, syria": null,
+"rawalpindi, pakistan": [
+33.5915,
+73.0537
+],
 "razih, yemen": [
 16.1544,
 43.4244

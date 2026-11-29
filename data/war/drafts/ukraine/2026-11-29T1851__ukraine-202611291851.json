@@ -1,0 +1,567 @@
+{
+ "status": "draft",
+ "received_sha256_12": "dee279ebeaa2",
+ "preview": {
+  "events": 14,
+  "levels": {
+   "initial": 6,
+   "shared_root": 6,
+   "verified": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-11-29T18:51:15+00:00",
+  "window": {
+   "from": "2026-11-28T18:51:15+00:00",
+   "to": "2026-11-29T18:51:15+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202611291851"
+  },
+  "summary": "רוסיה ואוקראינה מנהלות לחימה בעצימות גבוהה הכוללת מתקפות הדדיות נרחבות של כטב\"מים וטילים, לצד שימוש רוסי גובר בכטב\"מים מהירים בעלי מנועי סילון. רוסיה ממשיכה לפגוע בערי העורף, בתשתיות אזרחיות ובמתקני תחבורה ואנרגיה באוקראינה, בעוד קייב מתמודדת עם שחיקה בתשתיות ומטילה צנזורה תקשורתית על נזקי הפגיעות. במקביל, בעולם נרשמת השפעה של המלחמה על מדיניות הייצוא הביטחוני כפי שהתבטא במשאל העם בשווייץ, וכן נשמעות קריאות במדינות שכנות כמו פולין להרחבת חופש הפעולה ליירוט איומים אוויריים.",
+  "fronts": [
+   {
+    "name": "חזית זפוריז'יה",
+    "status": "חילופי אש ותקיפות בעומק המערך, כולל פגיעה אוקראינית בבסיס מפעילי כטב\"מים מיוחדים ותקיפות רוסיות על יעדים אזרחיים וצבאיים בעיר ובסביבתה."
+   },
+   {
+    "name": "חזית חרקוב",
+    "status": "המשך ירי ארטילרי והפצצות רוסיות על העיר וסביבתה, פגיעה בריכוזי אוכלוסייה ובמרכזים אזרחיים, ופעילות ביטחון פנים נגד עריקים."
+   },
+   {
+    "name": "מערך העורף והתשתיות באוקראינה",
+    "status": "מתקפות כטב\"מים וטילים רוסיות נרחבות במחוזות אודסה, רובנה, ויניצה, סומי ופולטבה, שגורמות לפגיעה ברשת החשמל, התחבורה ומצבורי התבואה."
+   },
+   {
+    "name": "זירת הים השחור והאגף המערבי",
+    "status": "זליגת פעילות כלי טיס בלתי מאוישים למרחב הים השחור ולמדינות האזור כגון טורקיה, ודריכות ביטחונית גוברת בגבולות נאט\"ו."
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-11291851-01",
+    "title": "הצהרת הקרמלין על נכונות למגעים להסדר",
+    "summary": "דובר הקרמלין דמיטרי פסקוב הצהיר כי רוסיה מעוניינת בשלום והנשיא פוטין פתוח לקיום מגעים במטרה להגיע להסדר, כולל מול מדינות אירופיות.",
+    "axis": "משא ומתן ומדיניות בינלאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T18:41:50+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T18:41:50+00:00",
+    "last_update_at": "2026-11-29T18:41:50+00:00",
+    "what_is_not_verified": "לא פורטו תנאים או ערוצי מגע קונקרטיים מצד רוסיה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50013",
+      "published_at": "2026-11-29T18:41:50+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-11291851-02",
+    "title": "משאל עם בשווייץ על הקלת הגבלות ייצוא אמצעי לחימה",
+    "summary": "אזרחי שווייץ אישרו במשאל עם הקלות בחוקי הניטרליות הנוקשים לייצוא נשק, מה שיאפשר מכירת אמל\"ח לבעלות ברית מערביות ואפשרות העברה לצדדים שלישיים, אם כי לפי אחד המקורות המכירה אינה כוללת ישירות את אוקראינה.",
+    "axis": "סיוע צבאי וחימוש",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T11:45:40+00:00",
+    "last_update_at": "2026-11-29T18:02:14+00:00",
+    "what_is_not_verified": "קיימים פערים בנתוני התוצאות בין הדיווחים (54.3% לעומת 58% בספירה ראשונית) וסוגיית ההעברה הישירה או העקיפה לאוקראינה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+      "published_at": "2026-11-29T18:02:14+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/s1g00l3tymx",
+      "published_at": "2026-11-29T16:01:02+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50000",
+      "published_at": "2026-11-29T11:45:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-11291851-03",
+    "title": "תקיפה אוקראינית על בסיס יחידת כטב\"מים רוסית בזפוריז'יה",
+    "summary": "כוחות אוקראינה פגעו בבסיס של יחידת הרחפנים והכטב\"מים 'רוביקון' של הצבא הרוסי בשטח הכבוש במחוז זפוריז'יה.",
+    "axis": "חזית זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T17:56:34+00:00",
+    "last_update_at": "2026-11-29T17:56:34+00:00",
+    "what_is_not_verified": "היקף הנזק והנפגעים בבסיס הרוסי אינם מפורטים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+      "published_at": "2026-11-29T17:56:34+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז זפוריז'יה, אוקראינה",
+      "lat": 46.4609,
+      "lon": 34.8643
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11291851-04",
+    "title": "צו נשיאותי באוקראינה להגבלת סיקור תקשורתי של פגיעות בתשתיות",
+    "summary": "הנשיא ולדימיר זלנסקי הוציא צו המגביל ומטיל צנזורה על כלי התקשורת בפרסום מידע על נזקים, זמני שיקום ומבני מיגון של מתקני תשתית קריטית שהותקפו.",
+    "axis": "עורף וכלכלה באוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T01:57:49+00:00",
+    "last_update_at": "2026-11-29T17:56:34+00:00",
+    "what_is_not_verified": "אופן אכיפת ההגבלות בערוצי רשת עצמאיים אינו מוסדר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+      "published_at": "2026-11-29T17:56:34+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/nov/29/ukraine-war-briefing-kyiv-restricts-media-reporting-of-damage-to-key-infrastructure-from-russian-strikes",
+      "published_at": "2026-11-29T01:57:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11291851-05",
+    "title": "פגיעות רוסיות בתשתיות ובמצבורי תבואה באודסה",
+    "summary": "מתקפות רוסיות פגעו בתשתיות, במחסנים ובמבני מגורים באודסה, וגרמו להשמדת תבואה, להרוג אחד ולפציעת אזרחים.",
+    "axis": "הגנת העורף וערי הנמל באוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T12:44:26+00:00",
+    "last_update_at": "2026-11-29T17:56:34+00:00",
+    "what_is_not_verified": "כמות התבואה המדויקת שהושמדה לא פורטה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+      "published_at": "2026-11-29T17:56:34+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-attacks-kill-3-injure-25-over-past-day/",
+      "published_at": "2026-11-29T12:44:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אודסה, אוקראינה",
+      "lat": 46.4843,
+      "lon": 30.7323
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11291851-06",
+    "title": "יירוט כטב\"מים אוקראיניים מעל שטח רוסיה",
+    "summary": "משרד ההגנה הרוסי טען כי מערכות ההגנה יירטו והשמידו 19 כטב\"מים אוקראיניים מעל ארבעה מחוזות ברוסיה במהלך היממה.",
+    "axis": "העורף הרוסי",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T17:45:27+00:00",
+    "last_update_at": "2026-11-29T17:45:27+00:00",
+    "what_is_not_verified": "לא פורטו שמות המחוזות המדויקים ונזקים אפשריים בשטח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2226677",
+      "published_at": "2026-11-29T17:45:27+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-11291851-07",
+    "title": "קריאת בכיר ביטחוני פולני להסרת מגבלות הפלת טילים רוסיים",
+    "summary": "ראש המשרד לביטחון לאומי של פולין קרא להסיר מגבלות משפטיות ופרוצדורליות ליירוט טילים וכטב\"מים רוסיים במרחב נאט\"ו ואף ליירטם בשמי אוקראינה.",
+    "axis": "מדיניות נאט\"ו ומדינות שכנות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T17:12:00+00:00",
+    "last_update_at": "2026-11-29T17:12:00+00:00",
+    "what_is_not_verified": "אין החלטה רשמית של ברית נאט\"ו בנושא.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_wirtualna_polska",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065245/",
+      "published_at": "2026-11-29T17:12:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-11291851-08",
+    "title": "התרסקות כטב\"ם בחופי טורקיה",
+    "summary": "כטב\"ם, המוערך כבעל מוצא אוקראיני, התרסק במטע תה בנפת ריזה בטורקיה לחופי הים השחור וגרם לניפוץ חלונות במבנים סמוכים ללא נפגעים.",
+    "axis": "זירת הים השחור",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T15:44:50+00:00",
+    "last_update_at": "2026-11-29T16:37:00+00:00",
+    "what_is_not_verified": "זהות הכטב\"ם והסיבה לנפילתו טרם אומתו סופית מעבר להערכות ראשוניות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065241/",
+      "published_at": "2026-11-29T16:37:00+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2226647",
+      "published_at": "2026-11-29T15:44:50+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צ'אילי, טורקיה",
+      "lat": 41.0878,
+      "lon": 40.7237
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11291851-09",
+    "title": "תקיפות והפגזות רוסיות על מחוז חרקוב",
+    "summary": "הפגזות ותקיפות רוסיות על רובעים שונים בעיר חרקוב ובמחוז פגעו במוקדים אזרחיים, כולל מוקד דואר, וגרמו לפציעת לפחות 13 בני אדם, בהם ילדים וקשיש.",
+    "axis": "חזית חרקוב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T13:07:00+00:00",
+    "last_update_at": "2026-11-29T16:05:13+00:00",
+    "what_is_not_verified": "סוגי החימושים המדויקים בחלק מהפגיעות תוארו כחפצים בלתי מזוהים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/13-injured-as-russia-terrorizes-kharkiv-in-daytime-attacks/",
+      "published_at": "2026-11-29T16:05:13+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4189820-russian-forces-strike-kharkiv-again-casualties-reported.html",
+      "published_at": "2026-11-29T15:28:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4189807-explosion-of-unidentified-object-injures-elderly-man-in-kharkiv-region.html",
+      "published_at": "2026-11-29T13:31:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4189792-russian-strike-on-kharkiv-injures-11-including-two-children.html",
+      "published_at": "2026-11-29T13:07:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     },
+     {
+      "name": "צ'והויב, אוקראינה",
+      "lat": 49.8366,
+      "lon": 36.6899
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11291851-10",
+    "title": "מתקפה רוסית ממושכת על מחוז רובנה",
+    "summary": "כוחות רוסיים תקפו לאורך שעות היום את מחוז רובנה שבמערב אוקראינה, בעיקר בנפת סארני, ופצעו 13 אזרחים, מתוכם חמישה באורח קשה.",
+    "axis": "העורף המערבי של אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T15:34:00+00:00",
+    "last_update_at": "2026-11-29T15:34:00+00:00",
+    "what_is_not_verified": "היקף הנזק לתשתיות או למבנים באזור לא נמסר במלואו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065229/",
+      "published_at": "2026-11-29T15:34:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סארני, אוקראינה",
+      "lat": 51.335,
+      "lon": 26.6171
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11291851-11",
+    "title": "נתוני יירוט כטב\"מים רוסיים בעלי מנוע סילון",
+    "summary": "המטה הכללי של צבא אוקראינה דיווח כי מתוך למעלה מ-1,900 כטב\"מים ששיגרה רוסיה בשבוע האחרון, יורטו או שובשו כ-1,600, בהם מעל 77% מכטב\"מי השאהד בעלי הנעת סילון.",
+    "axis": "הגנה אווירית אוקראינית",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T15:19:00+00:00",
+    "last_update_at": "2026-11-29T15:19:00+00:00",
+    "what_is_not_verified": "הנתונים מתבססים באופן בלעדי על דיווחי צבא אוקראינה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065226/",
+      "published_at": "2026-11-29T15:19:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-11291851-12",
+    "title": "הרוגים במתקפה רוסית במחוז ויניצה",
+    "summary": "מתקפה אווירית רוסית שכללה שימוש בכטב\"ם בעל הנעת סילון על מחוז ויניצה גרמה למותם של גבר ואישה, לפציעת אדם נוסף ולנזק למבני מגורים וכלי רכב.",
+    "axis": "העורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T14:49:00+00:00",
+    "last_update_at": "2026-11-29T14:49:00+00:00",
+    "what_is_not_verified": "היעד המדויק של הפגיעה אינו מאומת מלבד פגיעה במבנה מגורים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065224/",
+      "published_at": "2026-11-29T14:49:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-11291851-13",
+    "title": "פגיעות רוסיות במטרות צבאיות ותעשייתיות במחוזות פולטבה וסומי",
+    "summary": "הצבא הרוסי טען כי תקף מאגר כטב\"מים במחוז סומי וסדנאות ייצור במפעל טבק בקרמנצ'וג שבמחוז פולטבה, וכן השמיד שלושה משגרי טילי נפטון בעשרות אזורי פעולה.",
+    "axis": "התקיפות הרוסיות בעורף",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T06:28:26+00:00",
+    "last_update_at": "2026-11-29T10:19:42+00:00",
+    "what_is_not_verified": "הטענות על השמדת משגרי הטילים ומאגרי הכטב\"מים מבוססות על הודעות הצבא הרוסי בלבד ללא אימות עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2226593",
+      "published_at": "2026-11-29T10:19:42+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2226545",
+      "published_at": "2026-11-29T06:28:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קרמנצ'וג, אוקראינה",
+      "lat": 49.0929,
+      "lon": 33.4308
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11291851-14",
+    "title": "פציעת אזרחים בתקיפה רוסית על זפוריז'יה",
+    "summary": "שני בני אדם נפצעו כתוצאה מתקיפה של כוחות הצבא הרוסי ברובע ווזנסניבסקי בעיר זפוריז'יה.",
+    "axis": "חזית זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T16:28:00+00:00",
+    "last_update_at": "2026-11-29T16:28:00+00:00",
+    "what_is_not_verified": "סוג הנשק שהופעל בתקיפה לא צוין.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_ukrinform",
+      "url": "https://www.ukrinform.net/rubric-ato/4189848-russian-attack-on-zaporizhzhia-injures-two.html",
+      "published_at": "2026-11-29T16:28:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת משרד ההגנה הרוסי בדבר השמדת שלושה משגרי טילי נפטון ומספרי אבדות צבא אוקראינה (כ-1,160 חיילים ביממה).",
+   "זיהויו הוודאי של הכטב\"ם שהתרסק בטורקיה ככלי טיס אוקראיני.",
+   "ההיקף המדויק של אחוזי ההצבעה במשאל העם בשווייץ עקב פערים בדיווחים הראשוניים.",
+   "ההשלכות והנזקים הספציפיים לתשתיות קריטיות באוקראינה עקב הטלת הצנזורה הנשיאותית."
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0957,
+    "unit": "USD",
+    "change_pct": -0.16,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-27T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "הבעת נכונות פומבית למשא ומתן ולמגעים להסדר שלום, כולל פתיחות לשיח מול מדינות אירופה.",
+     "פגיעה בתשתיות צבאיות, מפעלי ייצור אמל\"ח ומאגרי רחפנים של צבא אוקראינה."
+    ],
+    "inferred": [
+     "שחיקת כושר העמידה של העורף האוקראיני לקראת עונת החורף באמצעות פגיעה שיטתית במערכות התחבורה, האנרגיה ושרשראות האספקה.",
+     "שימוש מוגבר בכטב\"מים מהירים מונעי סילון לאתגור מערכות ההגנה האווירית האוקראיניות."
+    ],
+    "forecast": [
+     "המשך גלי התקיפה האוויריים על מוקדי אנרגיה ומסילות ברזל בעומק אוקראינה במטרה להכביד על הלוגיסטיקה הצבאית והאזרחית.",
+     "שימור הלחץ הצבאי במקביל לשידור מסרים פוליטיים על מוכנות להסדר בתנאי מוסקבה."
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "מניעת זליגת מידע מודיעיני לאויב באמצעות איסור גורף על פרסום נזקים לתשתיות קריטיות.",
+     "דרישה לאספקה דחופה של טילי יירוט ומערכות הגנה אווירית ממדינות המערב כדי להתמודד עם גלי הכטב\"מים."
+    ],
+    "inferred": [
+     "ניסיון לפגוע ביכולות האיסוף והתקיפה הרוסיות על ידי תקיפת בסיסי כטב\"מים ייעודיים מעבר לקווי החזית.",
+     "שמירה על יציבות המשק באמצעות תמיכה כלכלית בעסקים לרכישת ציוד אנרגיה חלופי והסדרת ענף התחבורה."
+    ],
+    "forecast": [
+     "החרפת הצנזורה הפנימית והקשחת האכיפה סביב תיעוד פגיעות טילים ורחפנים ברשתות החברתיות.",
+     "המשך ניסיונות לפגוע בעומק המערך הרוסי כדי לשבש את קצב המתקפות האוויריות."
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/29/ukraine-war-briefing-kyiv-restricts-media-reporting-of-damage-to-key-infrastructure-from-russian-strikes",
+    "accessed_at": "2026-11-29T18:51:15+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/13-injured-as-russia-terrorizes-kharkiv-in-daytime-attacks/",
+    "accessed_at": "2026-11-29T18:51:15+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065224/",
+    "accessed_at": "2026-11-29T18:51:15+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/defense/2226545",
+    "accessed_at": "2026-11-29T18:51:15+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50000",
+    "accessed_at": "2026-11-29T18:51:15+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4189848-russian-attack-on-zaporizhzhia-injures-two.html",
+    "accessed_at": "2026-11-29T18:51:15+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/s1g00l3tymx",
+    "accessed_at": "2026-11-29T18:51:15+00:00"
+   }
+  ]
+ }
+}

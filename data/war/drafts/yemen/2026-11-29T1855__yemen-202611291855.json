@@ -1,0 +1,441 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ed597cbbc881",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 6,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-11-29T18:55:49+00:00",
+  "window": {
+   "from": "2026-11-28T18:55:49+00:00",
+   "to": "2026-11-29T18:55:49+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202611291855"
+  },
+  "summary": "הלחימה בתימן מסלימה כאשר החות'ים מגבירים את שיגורי הטילים לעבר ערי סעודיה ומתקני האנרגיה שלה, ומאיימים ישירות על נמלי ים סוף בעקבות תקיפות והתרעות פינוי בנמל ראס עיסא. במקביל, כוחות ממשלת תימן והקואליציה מרכזים מאמץ בלימה מול התקדמות חות'ית לעבר העיר עדן ופועלים להסרת המצור מעל תעז. בתגובה להתרחבות האיומים פרסה פקיסטן כוחות צבאיים בתוך שטח סעודיה כדי לסייע בהגנת הממלכה במסגרת בריתות הגנה אזוריות.",
+  "fronts": [
+   {
+    "name": "חזית תימן–סעודיה",
+    "status": "הסלמה חריפה הכוללת ירי טילים לעבר יעדים בעומק הממלכה ותקיפות הדדיות על נמלים ותשתיות"
+   },
+   {
+    "name": "חזית מחוז עדן ודרום תימן",
+    "status": "התקדמות כוחות חות'יים לעבר בירת הממשלה הזמנית, תוך הצבת קו אדום צבאי מצד הקואליציה"
+   },
+   {
+    "name": "חזית תעז",
+    "status": "מצור חות'י מתמשך וחילופי אש שמובילים לנפגעים בקרב אזרחים"
+   },
+   {
+    "name": "חזית ים סוף ומצר באב אל-מנדב",
+    "status": "מתיחות ואיומים חות'יים לפגיעה בנמלי החוף הסעודיים לצד איומים על נתיבי השיט לאחר נסיגת כוחות ממשלתיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-11291855-01",
+    "title": "התרעת פינוי ותקיפת נמל ראס עיסא לצד איומי חות'ים על נמלי סעודיה",
+    "summary": "הקואליציה בהובלת סעודיה קראה לאזרחים להתפנות מנמל ראס עיסא ולאחר מכן דווח על תקיפתו. בתגובה איימו החות'ים לתקוף נמלים סעודיים לאורך ים סוף ובראשם נמל ג'דה.",
+    "axis": "העימות בין החות'ים לקואליציה הסעודית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T09:42:08+00:00",
+    "last_update_at": "2026-11-29T15:08:11+00:00",
+    "what_is_not_verified": "היקף הנזק או תוצאות התקיפה בנמל ראס עיסא טרם פורטו באופן מאומת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_gcaptain",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
+      "published_at": "2026-11-29T15:08:11+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-coalition-issues-yemen-evacuation-warning",
+      "published_at": "2026-11-29T12:58:54+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134427",
+      "published_at": "2026-11-29T09:42:08+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     },
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11291855-02",
+    "title": "שיגורי טילים לעבר סעודיה ויירוטים מעל ריאד ואזורי החוף",
+    "summary": "מערכות ההגנה של סעודיה יירטו טילים בליסטיים וטילי שיוט ששוגרו לעבר ריאד, המחוז המזרחי ואל-שוקאיק, לאחר שהחות'ים טענו לתקיפת נמל התעופה הבינלאומי בריאד ומתקני אנרגיה בג'אזאן.",
+    "axis": "תקיפות החות'ים נגד סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-28T22:32:40+00:00",
+    "last_update_at": "2026-11-29T12:58:54+00:00",
+    "what_is_not_verified": "מידת הפגיעה המדויקת במתקנים הסעודיים מעבר לדיווח על נפגעים בבית הזיקוק בג'אזאן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-coalition-issues-yemen-evacuation-warning",
+      "published_at": "2026-11-29T12:58:54+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-684",
+      "published_at": "2026-11-29T07:53:08+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-arabia-intercepts-missiles-houthis-claim-attacks",
+      "published_at": "2026-11-28T22:32:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "ג'אזאן, סעודיה",
+      "lat": 16.8947,
+      "lon": 42.558
+     },
+     {
+      "name": "אל-שוקאיק, סעודיה",
+      "lat": 17.7218,
+      "lon": 42.026
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11291855-03",
+    "title": "הצבת כוחות צבא פקיסטניים בשטחי ערב הסעודית",
+    "summary": "פקיסטן הודיעה רשמית על שליחת כוחות צבאיים לשטח ערב הסעודית כדי לסייע בחיזוק מערכי ההגנה של הממלכה מול התקפות המורדים החות'ים, בהתאם להסכמי הגנה הדדיים.",
+    "axis": "הקואליציה להגנת סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T09:27:12+00:00",
+    "last_update_at": "2026-11-29T17:34:13+00:00",
+    "what_is_not_verified": "היקף הכוחות הפקיסטניים ומיקומם המדויק בתוך סעודיה לא פורטו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+      "published_at": "2026-11-29T17:34:13+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+      "published_at": "2026-11-29T16:23:21+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+      "published_at": "2026-11-29T10:27:14+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/pakistan-will-send-troops-saudi-arabia-bolster-defences",
+      "published_at": "2026-11-29T09:27:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "רוואלפינדי, פקיסטן",
+      "lat": 33.5915,
+      "lon": 73.0537
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11291855-04",
+    "title": "הצהרת הקואליציה על קו אדום בעדן ותנאי לסיום הלחימה",
+    "summary": "דובר הקואליציה הצהיר כי המלחמה תוכל להסתיים אם החות'ים יקבלו את מתווה האו\"ם, אך הדגיש כי סעודיה הציבה קו אדום להגנה על בירת הממשלה הזמנית בעדן מול התקדמות החות'ים.",
+    "axis": "המאמץ המדיני והצבאי סביב עדן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T10:46:26+00:00",
+    "last_update_at": "2026-11-29T13:40:35+00:00",
+    "what_is_not_verified": "עמדת החות'ים הרשמית העדכנית ביחס לתנאי מתווה האו\"ם שצוין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+      "published_at": "2026-11-29T13:40:35+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+      "published_at": "2026-11-29T13:12:25+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemen-war-can-end-tomorrow-if-houthis-come-table",
+      "published_at": "2026-11-29T12:30:06+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition",
+      "published_at": "2026-11-29T10:47:11+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
+      "published_at": "2026-11-29T10:46:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עדן, תימן",
+      "lat": 12.7896,
+      "lon": 45.0285
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11291855-05",
+    "title": "מתקפה נרחבת של צבא תימן נגד יעדים חות'יים",
+    "summary": "דובר כוחות הממשלה בתימן הודיע על ביצוע מאות תקיפות נגד עמדות, ביצורים וכוחות תגבורת של החות'ים, וטען לעשרות נפגעים ופגיעה בכלים מבצעיים.",
+    "axis": "הלחימה הפנימית בתימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T15:48:43+00:00",
+    "last_update_at": "2026-11-29T17:09:55+00:00",
+    "what_is_not_verified": "מספר הנפגעים והאבדות בקרב החות'ים מבוסס על הודעת צד אחד בלבד ולא אומת על ידי מקור עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-government-forces-say-killed-123-houthis",
+      "published_at": "2026-11-29T17:09:55+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/156731",
+      "published_at": "2026-11-29T15:48:43+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-11291855-06",
+    "title": "טענות לתקיפות אוויריות במחוזות אל-בידא ואל-ג'וף",
+    "summary": "החות'ים טענו כי מטוסי הקואליציה ביצעו תקיפות אוויריות באזורים הרריים במחוזות אל-בידא ואל-ג'וף, ללא אישור רשמי של הקואליציה לדיווחים אלה.",
+    "axis": "הלחימה הפנימית בתימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T12:16:59+00:00",
+    "last_update_at": "2026-11-29T12:16:59+00:00",
+    "what_is_not_verified": "קיום התקיפות בפועל והיקפן לא אושרו בידי הקואליציה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-air-strikes-struck-multiple-areas-yemen",
+      "published_at": "2026-11-29T12:16:59+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-11291855-07",
+    "title": "פגיעה באזרחים בהפגזה וצליפה בעיר תעז",
+    "summary": "סוכנות הידיעות המזוהה עם ממשלת תימן דיווחה על פציעתם של מספר אזרחים, מרביתם ילדים, כתוצאה מפעילות ירי והפגזות של חות'ים בעיר תעז הנמצאת תחת מצור.",
+    "axis": "הלחימה הפנימית בתימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T12:30:06+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T12:30:06+00:00",
+    "last_update_at": "2026-11-29T18:47:14+00:00",
+    "what_is_not_verified": "פרטי הנפגעים והאירוע המדויקים לא אומתו באופן בלתי תלוי מעבר לכותרת סוכנות הידיעות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/156750",
+      "published_at": "2026-11-29T18:47:14+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemen-war-can-end-tomorrow-if-houthis-come-table",
+      "published_at": "2026-11-29T12:30:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת צבא תימן על הריגת 123 מפקדים ולוחמים חות'יים והשמדת 72 כלים מבצעיים",
+   "טענות החות'ים על תקיפות אוויריות של הקואליציה במחוזות אל-בידא ואל-ג'וף שלא קיבלו אישור מהקואליציה",
+   "מידת הנזק המדויקת שנגרמה בנמל ראס עיסא כתוצאה מתקיפת הקואליציה",
+   "גודל והרכב הכוח הצבאי שפקיסטן שלחה לתוך שטח ערב הסעודית"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3094,
+    "unit": "ILS",
+    "change_pct": -0.54,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-27T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ערב הסעודית והקואליציה",
+    "declared": [
+     "הגנה על הבירה הזמנית עדן ומניעת נפילתה לידי המורדים",
+     "הפעלת לחץ צבאי שיוביל את החות'ים לשולחן המשא ומתן במסגרת מתווה האו\"ם",
+     "שלילת איומים על חופש השיט בדרום ים סוף ובמצר באב אל-מנדב"
+    ],
+    "inferred": [
+     "מניעת פגיעה במעמדה הכלכלי ובמיזמי הפיתוח והאירועים הבינלאומיים המתוכננים בה עקב ירי טילים שבועי",
+     "גיוס בריתות צבאיות אזוריות עם מדינות כפקיסטן לעיבוי ההגנה בשטחה מבלי לשקוע בלחימה יבשתית נרחבת"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות בתשתיות ובנמלים שבשליטת החות'ים לצד תגבור מערכי היירוט האוויריים",
+     "היערכות להמשך הלחימה אל תוך השנה הבאה תוך התמקדות בבלימת התקדמות החות'ים לדרום תימן"
+    ]
+   },
+   {
+    "actor": "התנועה החות'ית",
+    "declared": [
+     "תקיפת כלל הנמלים הסעודיים בים סוף, כולל ג'דה, בתגובה לפגיעה במתקנים בשליטתם",
+     "המשך פגיעה בשדות תעופה, בתי זיקוק ותחנות כוח בעומק סעודיה"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי ישיר על ריאד כדי לכפות עליה הפסקת תקיפות אוויר וויתורים פוליטיים",
+     "מינוף היתרון הטריטוריאלי בתימן לכיבוש מוקדי שלטון מרכזיים בדרום ובראשם עדן"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור של טילים וכטב\"מים לעבר מתקני אנרגיה ונמלים בעומק שטח סעודיה",
+     "החרפת הלחץ הצבאי על פאתי עדן וסביב העיר תעז תוך התעלמות מיוזמות מדיניות של האו\"ם"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן המוכרת בינלאומית",
+    "declared": [
+     "הגנה על הבירה הזמנית עדן והסרת המצור מעל העיר תעז",
+     "פגיעה בריכוזי כוחות, ביצורים וציוד לחימה של החות'ים"
+    ],
+    "inferred": [
+     "בלימת קריסה טוטאלית בדרום המדינה לאחר נסיגות קודמות בסמוך למצר באב אל-מנדב",
+     "תלות מוחלטת בסיוע אווירי וצבאי של סעודיה ובעלות בריתה לשמירה על נכסיה המעטים שנותרו"
+    ],
+    "forecast": [
+     "התמקדות בלחימת מגננה סביב עדן ותעז תוך קושי ממשי להשיב שטחים שאבדו בצפון המדינה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+    "accessed_at": "2026-11-29T18:55:49+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
+    "accessed_at": "2026-11-29T18:55:49+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+    "accessed_at": "2026-11-29T18:55:49+00:00"
+   },
+   {
+    "source_id": "src_gcaptain",
+    "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
+    "accessed_at": "2026-11-29T18:55:49+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-air-strikes-struck-multiple-areas-yemen",
+    "accessed_at": "2026-11-29T18:55:49+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/yemen-war-can-end-tomorrow-if-houthis-come-table",
+    "accessed_at": "2026-11-29T18:55:49+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/156750",
+    "accessed_at": "2026-11-29T18:55:49+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134427",
+    "accessed_at": "2026-11-29T18:55:49+00:00"
+   }
+  ]
+ }
+}
