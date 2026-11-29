@@ -8,8 +8,9 @@ window.DB.generated = {
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
-  "ok": true,
-  "checked_at": "2026-11-29T19:19:05+00:00",
+  "ok": false,
+  "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>",
+  "checked_at": "2026-11-29T20:17:27+00:00",
   "fetched_at": "2026-11-29T19:19:05+00:00"
  },
  "animals": {
@@ -44,8 +45,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T19:19:21+00:00",
-  "fetched_at": "2026-11-29T19:19:21+00:00"
+  "checked_at": "2026-11-29T20:17:34+00:00",
+  "fetched_at": "2026-11-29T20:17:34+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +80,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T19:19:21+00:00",
-  "fetched_at": "2026-11-29T19:19:21+00:00"
+  "checked_at": "2026-11-29T20:17:34+00:00",
+  "fetched_at": "2026-11-29T20:17:34+00:00"
  },
- "generated_at": "2026-11-29T19:19:21+00:00",
+ "generated_at": "2026-11-29T20:17:34+00:00",
  "globes": {
   "data": {
    "top": [
@@ -94,10 +95,15 @@ window.DB.generated = {
     {
      "title": "הפילוג בצמרת האיראנית: הבכיר הביטחוני שמקים \"ממשלה בתוך ממשלה\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565331",
-     "date": "2026-11-29T19:13:00+00:00"
+     "date": "2026-11-29T19:54:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "מדגמים ראשוניים בבחירות בספרד: ראש הממשלה האנטי-ישראלי עשוי לסיים את תפקידו אחרי 8 שנים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565480",
+     "date": "2026-11-29T19:16:00+00:00"
+    },
     {
      "title": "מה יעשו מחר המניות הדואליות, והאנליסט האופטימי שחתך את התחזית ל-S&P 500",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565375",
@@ -217,17 +223,12 @@ window.DB.generated = {
      "title": "איך קים ג'ונג און ממשיך לפתח נשק גרעיני, להתעלם מטראמפ ולחמוק מההשלכות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001564761",
      "date": "2026-11-28T17:15:00+00:00"
-    },
-    {
-     "title": "ספרד בנתה מיליוני דירות שישבו ריקות - עכשיו היא הולכת לבחירות בגלל מחסור בבתים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565178",
-     "date": "2026-11-28T17:00:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T19:19:07+00:00",
-  "fetched_at": "2026-11-29T19:19:07+00:00"
+  "checked_at": "2026-11-29T20:17:28+00:00",
+  "fetched_at": "2026-11-29T20:17:28+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1872,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T19:19:09+00:00",
-  "fetched_at": "2026-11-29T19:19:09+00:00"
+  "checked_at": "2026-11-29T20:17:28+00:00",
+  "fetched_at": "2026-11-29T20:17:28+00:00"
  },
  "tv": {
   "data": [
@@ -2928,8 +2929,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T19:19:11+00:00",
-  "fetched_at": "2026-11-29T19:19:11+00:00"
+  "checked_at": "2026-11-29T20:17:30+00:00",
+  "fetched_at": "2026-11-29T20:17:30+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3083,30 +3084,24 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-11-29T19:19:11+00:00",
-  "fetched_at": "2026-11-29T19:19:11+00:00"
+  "checked_at": "2026-11-29T20:17:30+00:00",
+  "fetched_at": "2026-11-29T20:17:30+00:00"
  },
  "ai": {
   "data": {
-   "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/ai-impact-israeli-tech-jobs-labor-ministry-report/",
-     "date": "2026-11-29T10:08:40+00:00",
-     "launch": false,
-     "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI"
-    }
-   ],
-   "candidates": 3,
+   "news": [],
+   "candidates": 0,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind",
+    "גיקטיים"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 114,
+     "likes": 115,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -3127,21 +3122,21 @@ window.DB.generated = {
      "title": "Looped transformers: thinking twice with the same weights",
      "desc_en": "How looped transformers work, tested on tiny models",
      "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 80,
+     "likes": 81,
      "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
     },
     {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 230,
+     "likes": 232,
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 580,
+     "likes": 581,
      "link": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
     },
     {
@@ -3152,18 +3147,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/huggingface/moe-blogpost"
     },
     {
+     "title": "PyBot",
+     "desc_en": "Can Python be a chatbot?",
+     "desc_he": "האם Python יכול להיות צ'אטבוט?",
+     "likes": 123,
+     "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
+    },
+    {
      "title": "Scaling swarms to thousands of agents",
      "desc_en": "A field report from building PyBot",
      "desc_he": "דוח שטח מבניית PyBot",
      "likes": 59,
      "link": "https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms"
-    },
-    {
-     "title": "PyBot",
-     "desc_en": "Can Python be a chatbot?",
-     "desc_he": "האם Python יכול להיות צ'אטבוט?",
-     "likes": 122,
-     "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
@@ -3175,8 +3170,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T19:19:20+00:00",
-  "fetched_at": "2026-11-29T19:19:20+00:00"
+  "checked_at": "2026-11-29T20:17:33+00:00",
+  "fetched_at": "2026-11-29T20:17:33+00:00"
  },
  "abroad": {
   "data": {
@@ -3517,8 +3512,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-11-29T19:19:14+00:00",
-  "fetched_at": "2026-11-29T19:19:14+00:00"
+  "checked_at": "2026-11-29T20:17:33+00:00",
+  "fetched_at": "2026-11-29T20:17:33+00:00"
  },
  "idf": {
   "data": [
@@ -3548,8 +3543,9 @@ window.DB.generated = {
     "date": "2026-11-27T18:48:24+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-11-29T19:19:15+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-11-29T20:17:33+00:00",
   "fetched_at": "2026-11-29T19:19:15+00:00"
  },
  "feed_health": {
@@ -3557,44 +3553,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-11-29T19:13:00+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "newest": "2026-11-29T19:54:00+00:00",
+    "seen_at": "2026-11-29T20:17:34+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-11-29T19:00:00+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "seen_at": "2026-11-29T20:17:34+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-11-29T19:00:00+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "newest": "2026-11-29T19:16:00+00:00",
+    "seen_at": "2026-11-29T20:17:34+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-29T05:22:00+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "seen_at": "2026-11-29T20:17:34+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-11-29T19:55:00+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "newest": "2026-11-29T20:26:00+00:00",
+    "seen_at": "2026-11-29T20:17:34+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-11-29T19:52:00+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "seen_at": "2026-11-29T20:17:34+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-11-29T18:53:00+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "newest": "2026-11-29T19:45:00+00:00",
+    "seen_at": "2026-11-29T20:17:34+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3612,7 +3608,7 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-24T16:00:00+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "seen_at": "2026-11-29T20:17:34+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3624,13 +3620,13 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-21T17:30:30+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "seen_at": "2026-11-29T20:17:34+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-11-29T13:06:04+00:00",
-    "seen_at": "2026-11-29T19:19:21+00:00",
+    "seen_at": "2026-11-29T20:17:34+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3640,7 +3636,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-11-29T19:19:21+00:00"
+  "checked_at": "2026-11-29T20:17:34+00:00"
  },
  "health_news": {
   "data": [
@@ -3795,8 +3791,9 @@ window.DB.generated = {
     "date": "2026-11-10T14:32:16+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-11-29T19:19:16+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-11-29T20:17:33+00:00",
   "fetched_at": "2026-11-29T19:19:16+00:00"
  }
 };
