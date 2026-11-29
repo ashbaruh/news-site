@@ -1009,409 +1009,388 @@ window.DB.war_published = {
   }
  },
  "ukraine": {
-  "draft": "drafts/ukraine/2026-11-28T0821__ukraine-202611280821.json",
+  "draft": "drafts/ukraine/2026-11-29T0340__ukraine-202611290340.json",
   "analysis": {
    "contract_version": 1,
    "arena": "ukraine",
-   "generated_at": "2026-11-28T08:21:21+00:00",
+   "generated_at": "2026-11-29T03:40:29+00:00",
    "window": {
-    "from": "2026-11-27T08:21:21+00:00",
-    "to": "2026-11-28T08:21:21+00:00"
+    "from": "2026-11-28T03:40:29+00:00",
+    "to": "2026-11-29T03:40:29+00:00"
    },
    "model": {
     "name": "gemini-3.8-flash",
-    "run_id": "ukraine-202611280821"
+    "run_id": "ukraine-202611290340"
    },
-   "summary": "הלחימה בין רוסיה לאוקראינה מתאפיינת בקרבות קרקעיים עזים בעיקר בגזרות קוסטיאנטיניבקה וחוליאיפולה, לצד חילופי מהלומות אוויריות נרחבים. רוסיה ממשיכה לתקוף תשתיות אזרחיות, אנרגיה וערים באוקראינה באמצעות מאות כטב\"מים וטילים, בעוד שאוקראינה מגיבה בתקיפות עומק נגד מתקני אנרגיה ויעדים בתוך רוסיה. במקביל, מתנהלים מגעים מדיניים וחילופי אוכלוסייה מוגבלים, לצד מתיחות גוברת בין קייב לוושינגטון סביב המגעים עם מוסקבה.",
+   "summary": "הלחימה מתאפיינת בחילופי מהלומות אוויריות נרחבות באמצעות כטב\"מים וטילים לעבר תשתיות אנרגיה, גשרים וריכוזי אוכלוסייה בעומק העורף של שני הצדדים. הצבא האוקראיני מתמקד בפגיעה במוקדי פיקוד, בסיסי כטב\"מים ובצירי לוגיסטיקה מרכזיים בקרים ובשטחים שבשליטת רוסיה, בעוד מוסקבה מעמיקה את הפגיעה במערכות האנרגיה לפני עונת החורף. במקביל, קייב מטילה צנזורה על דיווחי נזקים לתשתיות ומפתחת אמצעי יירוט חדשניים להתמודדות עם האיום האווירי הגובר.",
    "fronts": [
     {
-     "name": "ציר קוסטיאנטיניבקה (דונצק)",
-     "status": "קרבות עזים ולחימה אינטנסיבית"
+     "name": "חזית זפורוז'יה וברדיאנסק",
+     "status": "תקיפות אוקראיניות ממוקדות נגד בסיסי יחידות רחפנים רוסיות, במקביל לירי רוסי לעבר מבני מגורים בעיר המחוז"
     },
     {
-     "name": "ציר חוליאיפולה (זפוריז'יה)",
-     "status": "לחימה פעילה ועימותים קרקעיים מרובים"
+     "name": "מרחב קרים ומצר קרץ'",
+     "status": "מאמץ אוקראיני מתמשך לשיבוש מערכי הגנה והשבתה מוחלטת של תנועת הרכבות והציוד הצבאי על גשר קרים"
     },
     {
-     "name": "עורף אוקראינה",
-     "status": "ספיגת מתקפות כטב\"מים וטילים רוסיות על יעדי אנרגיה ומבנים עירוניים"
+     "name": "עורף אוקראינה (קייב, אודסה ופולטבה)",
+     "status": "מתקפות רוסיות אינטנסיביות של כטב\"מים הפוגעות באזורי מגורים, מוסדות אזרחיים ומחסני תבואה"
     },
     {
-     "name": "עורף רוסיה",
-     "status": "יעד לתקיפות כטב\"מים אוקראיניות ממושכות נגד מתקני דלק ותחבורה"
+     "name": "מרחב הגבול ומחוז קורסק",
+     "status": "תקיפות כטב\"מים אוקראיניות נגד יעדי תחבורה ומטרות בשטח רוסיה, לצד פעילות הגנה אווירית רוסית"
     }
    ],
    "events": [
     {
-     "id": "UKRAINE-11280821-01",
-     "title": "תקיפת טילים רוסית בחרקיב",
-     "summary": "כוחות רוסיים שיגרו מתקפת טילים על מחוז אוסנוביאנסקי בעיר חרקיב בבוקר 28 בנובמבר.",
-     "axis": "חרקיב",
+     "id": "UKRAINE-11290340-01",
+     "title": "תקיפה רוסית על זפורוז'יה",
+     "summary": "פגיעה רוסית בבניין מגורים רב-קומות בעיר זפורוז'יה גרמה למותו של אדם אחד ולפציעת שניים נוספים, ביניהם ילד.",
+     "axis": "זפורוז'יה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-28T08:20:00+00:00",
+     "occurred_at": "2026-11-29T02:57:29+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-28T08:20:00+00:00",
-     "last_update_at": "2026-11-28T08:20:00+00:00",
-     "what_is_not_verified": "היקף הנפגעים והנזק המדויק בתקיפה זו",
+     "first_reported_at": "2026-11-29T02:57:29+00:00",
+     "last_update_at": "2026-11-29T02:57:29+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_ukrinform",
-       "url": "https://www.ukrinform.net/rubric-ato/4189500-russian-forces-launch-missile-strike-on-kharkiv.html",
-       "published_at": "2026-11-28T08:20:00+00:00"
+       "source_id": "src_kyivind",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-2-including-child/",
+       "published_at": "2026-11-29T02:57:29+00:00"
       }
      ],
      "places": [
       {
-       "name": "חרקיב, אוקראינה",
-       "lat": 49.9923,
-       "lon": 36.231
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-11280821-02",
-     "title": "סיום פעולות החילוץ בניז'ין לאחר תקיפה קטלנית",
-     "summary": "פעולות החילוץ במפעל בניז'ין הסתיימו; מניין ההרוגים עלה לשבעה ונוספו שבעה פצועים. אדם אחד חולץ מההריסות.",
-     "axis": "צ'רניהיב",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T07:50:00+00:00",
-     "last_update_at": "2026-11-28T07:50:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065082/",
-       "published_at": "2026-11-28T07:50:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ניז'ין, אוקראינה",
-       "lat": 51.0465,
-       "lon": 31.8806
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-11280821-03",
-     "title": "פגיעת כטב\"ם אוקראיני באוטובוס במחוז בריאנסק",
-     "summary": "תשעה בני אדם נפצעו כתוצאה מפגיעת כטב\"ם מתאבד של צבא אוקראינה באוטובוס עובדים במחוז בריאנסק ברוסיה.",
-     "axis": "עורף רוסיה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T07:49:10+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T07:49:10+00:00",
-     "last_update_at": "2026-11-28T07:49:10+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tass",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/emergencies/2226349",
-       "published_at": "2026-11-28T07:49:10+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-11280821-04",
-     "title": "טענה רוסית ליירוט מאסיבי של כטב\"מים אוקראיניים",
-     "summary": "ברוסיה טענו כי יורטו 1,246 כלי טיס בלתי מאוישים אוקראיניים במהלך שעות הלילה.",
-     "axis": "עורף רוסיה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T07:30:11+00:00",
-     "last_update_at": "2026-11-28T07:30:11+00:00",
-     "what_is_not_verified": "אמיתות המספר החריג של כלי הטיס שיורטו לכאורה",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_maariv",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.maariv.co.il/breaking-news/article-1393000",
-       "published_at": "2026-11-28T07:30:11+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-11280821-05",
-     "title": "הסרת איסור כניסה להונגריה למפקד אוקראיני",
-     "summary": "הונגריה הסירה ממאגרי ההגירה את איסור הכניסה שהוטל על המפקד האוקראיני רוברט ברובדי ('מדיאר').",
-     "axis": "דיפלומטיה ויחסי חוץ",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T07:29:00+00:00",
-     "last_update_at": "2026-11-28T07:29:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_magyar_hang",
-       "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065081/",
-       "published_at": "2026-11-28T07:29:00+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-11280821-06",
-     "title": "התנגשויות קרביות בחזית קוסיאנטיניבקה וחוליאיפולה",
-     "summary": "נרשמו 146 עימותים קרביים לאורך החזית ב-27 בנובמבר, כאשר הקרבות הקשים ביותר התנהלו בגזרות אלו.",
-     "axis": "חזית המזרח והדרום",
-     "claim_type": "data",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-28T07:21:00+00:00",
-     "last_update_at": "2026-11-28T07:21:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4189484-war-update-146-clashes-over-past-day-heaviest-fighting-on-kostiantynivka-huliaipole-axes.html",
-       "published_at": "2026-11-28T07:21:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "קוסטיאנטיניבקה, אוקראינה",
-       "lat": 48.5349,
-       "lon": 37.6924
-      },
-      {
-       "name": "חוליאיפולה, אוקראינה",
-       "lat": 47.6655,
-       "lon": 36.2657
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-11280821-07",
-     "title": "נפגעים בתקיפות רוסיות במחוז דונצק",
-     "summary": "ארבעה בני אדם נהרגו ושמונה נפצעו בתקיפות רוסיות בסלוביאנסק, מלוטרניבקה וקרמטורסק.",
-     "axis": "דונצק",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T07:07:00+00:00",
-     "last_update_at": "2026-11-28T07:07:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065080/",
-       "published_at": "2026-11-28T07:07:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "סלוביאנסק, אוקראינה",
-       "lat": 48.8523,
-       "lon": 37.6058
-      },
-      {
-       "name": "קרמטורסק, אוקראינה",
-       "lat": 48.7389,
-       "lon": 37.5844
-      },
-      {
-       "name": "מלוטרניבקה, אוקראינה",
-       "lat": 48.6676,
-       "lon": 37.5135
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-11280821-08",
-     "title": "מתקפת כטב\"מים רוסית נרחבת על אוקראינה",
-     "summary": "רוסיה שיגרה 162 כטב\"מים. ההגנה האווירית יירטה 141 מהם. פגיעות נרשמו ב-13 אתרים ונפילות שברי יירוט בעוד 7 מקומות.",
-     "axis": "העורף האוקראיני",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-28T06:29:00+00:00",
-     "last_update_at": "2026-11-28T07:07:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065080/",
-       "published_at": "2026-11-28T07:07:00+00:00"
-      },
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4189482-air-defenses-down-141-of-162-russian-drones-launched-against-ukraine-overnight.html",
-       "published_at": "2026-11-28T07:00:00+00:00"
-      },
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065077/",
-       "published_at": "2026-11-28T06:29:00+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-11280821-09",
-     "title": "תקיפה רוסית על תחנת כוח במחוז קייב",
-     "summary": "כוחות רוסיים תקפו את תחנת המשנה החשמלית זארצ'יה בעיר בילה צרקווה במחוז קייב.",
-     "axis": "קייב",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T06:44:02+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T06:44:02+00:00",
-     "last_update_at": "2026-11-28T06:44:02+00:00",
-     "what_is_not_verified": "חומרת הנזק שנגרם לתחנת הכוח בפועל",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tass",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/defense/2226341",
-       "published_at": "2026-11-28T06:44:02+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "בילה צרקווה, אוקראינה",
-       "lat": 49.797,
-       "lon": 30.1158
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-11280821-10",
-     "title": "פגיעות ואבידות במחוז זפוריז'יה",
-     "summary": "הכוחות הרוסיים ביצעו 701 תקיפות נגד 49 יישובים במחוז, וכתוצאה מכך אדם אחד נהרג וחמישה נפצעו.",
-     "axis": "זפוריז'יה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T03:19:04+00:00",
-     "last_update_at": "2026-11-28T06:24:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4189470-russians-launch-701-attacks-on-zaporizhzhia-region-in-past-day-one-killed-five-injured.html",
-       "published_at": "2026-11-28T06:24:00+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
-       "published_at": "2026-11-28T03:19:04+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "זפוריז'יה, אוקראינה",
+       "name": "זפורוז'יה, אוקראינה",
        "lat": 47.8508,
        "lon": 35.1183
       }
      ]
     },
     {
-     "id": "UKRAINE-11280821-11",
-     "title": "תקיפת כטב\"מים אוקראינית באופה, בשקורטוסטן",
-     "summary": "כוחות אוקראיניים ביצעו תקיפה באמצעות כטב\"מים לעבר העיר אופה ברפובליקה הבשקירית.",
-     "axis": "עורף רוסיה",
-     "claim_type": "incident",
+     "id": "UKRAINE-11290340-02",
+     "title": "צו נשיאותי באוקראינה להגבלת פרסומים על פגיעה בתשתיות",
+     "summary": "הנשיא זלנסקי חתם על צו האוסר על כלי התקשורת לפרסם מידע על היקף הנזקים לתשתיות קריטיות ועל לוחות הזמנים לתיקונן.",
+     "axis": "קייב",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-11-28T04:48:39+00:00",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-28T04:48:39+00:00",
-     "last_update_at": "2026-11-28T04:48:39+00:00",
-     "what_is_not_verified": "תוצאות התקיפה והמטרות שנפגעו",
+     "first_reported_at": "2026-11-28T17:26:38+00:00",
+     "last_update_at": "2026-11-29T01:57:49+00:00",
+     "what_is_not_verified": "אופן אכיפת ההנחיה לא פורט",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_carmel",
+       "source_id": "src_guardian",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/49973",
-       "published_at": "2026-11-28T04:48:39+00:00"
+       "url": "https://www.theguardian.com/world/2026/nov/29/ukraine-war-briefing-kyiv-restricts-media-reporting-of-damage-to-key-infrastructure-from-russian-strikes",
+       "published_at": "2026-11-29T01:57:49+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065147/",
+       "published_at": "2026-11-28T17:32:00+00:00"
+      },
+      {
+       "source_id": "src_kyivind",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/zelensky-restricts-media-coverage-of-critical-infrastructure-targeted-by-russian-attacks/",
+       "published_at": "2026-11-28T17:26:38+00:00"
       }
      ],
      "places": [
       {
-       "name": "אופה, רוסיה",
-       "lat": 54.7261,
-       "lon": 55.9475
+       "name": "קייב, אוקראינה",
+       "lat": 50.45,
+       "lon": 30.5241
       }
      ]
     },
     {
-     "id": "UKRAINE-11280821-12",
-     "title": "שריפה סמוך לבית זיקוק במחוז רוסטוב",
-     "summary": "מתקפת כטב\"מים אוקראינית פגעה באזור הסמוך לבית הזיקוק בנובושאחטינסק וגרמה לשריפה במקום.",
-     "axis": "עורף רוסיה",
+     "id": "UKRAINE-11290340-03",
+     "title": "הריגת תושב באזור חרסון",
+     "summary": "שרידי גופתו של התושב האחרון בכפר טיאהינקה אותרו בעת הפסקת אש, לאחר שנהרג בידי כוחות רוסיים.",
+     "axis": "חרסון",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-28T04:06:01+00:00",
+     "occurred_at": "2026-11-29T00:28:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-28T04:06:01+00:00",
-     "last_update_at": "2026-11-28T04:06:01+00:00",
-     "what_is_not_verified": "מידת הנזק למתקני הזיקוק עצמם",
+     "first_reported_at": "2026-11-29T00:28:00+00:00",
+     "last_update_at": "2026-11-29T00:28:00+00:00",
+     "what_is_not_verified": "נסיבות ההרג המדויקות",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_ukrinform",
+       "url": "https://www.ukrinform.net/rubric-ato/4189564-russian-forces-kill-last-resident-of-tiahynka-in-kherson-region.html",
+       "published_at": "2026-11-29T00:28:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "טיאהינקה, מחוז חרסון, אוקראינה",
+       "lat": 46.7763,
+       "lon": 33.0592
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-11290340-04",
+     "title": "תקיפות אוקראיניות על גשר קרים באמצעות מערך תקשורת חלופי",
+     "summary": "דיווחים מצביעים על כך שמתקפות אוקראינה נגד גשר קרים נעזרו במערכת תקשורת לוויינית של חברה ישראלית, לצד הנחיה נשיאותית להשבית את הגשר באופן מוחלט.",
+     "axis": "חצי האי קרים",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T10:50:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-11-28T10:50:00+00:00",
+     "last_update_at": "2026-11-28T22:06:31+00:00",
+     "what_is_not_verified": "מידת הפגיעה המדויקת והשימוש הרשמי בטכנולוגיה",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ynet",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ynet.co.il/news/article/h10s5p00yxg",
+       "published_at": "2026-11-28T22:06:31+00:00"
+      },
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/49975",
+       "published_at": "2026-11-28T10:51:37+00:00"
+      },
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/49974",
+       "published_at": "2026-11-28T10:50:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "גשר קרים, קרים",
+       "lat": 45.2786,
+       "lon": 36.5393
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-11290340-05",
+     "title": "פגיעות כטב\"מים רוסיים בעיר קייב ובסביבתה",
+     "summary": "מתקפת כלי טיס בלתי מאוישים פגעה במבני משרדים, בגן ילדים ובמבני מגורים בקייב וביישובים סמוכים, וגרמה להרוגה אחת ולמספר פצועים.",
+     "axis": "קייב",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T19:28:00+00:00",
+     "last_update_at": "2026-11-28T20:33:00+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065135/",
+       "published_at": "2026-11-28T20:33:00+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-ato/4189650-russian-forces-strike-hatne-in-kyiv-region.html",
+       "published_at": "2026-11-28T20:26:00+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-ato/4189649-attack-damages-eight-houses-in-bila-tserkva.html",
+       "published_at": "2026-11-28T19:59:00+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-ato/4189640-death-toll-in-kyiv-attack-rises-to-one-with-five-injured.html",
+       "published_at": "2026-11-28T19:28:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קייב, אוקראינה",
+       "lat": 50.45,
+       "lon": 30.5241
+      },
+      {
+       "name": "האטנה, מחוז קייב, אוקראינה",
+       "lat": 50.3585,
+       "lon": 30.3963
+      },
+      {
+       "name": "בילה צרקווה, מחוז קייב, אוקראינה",
+       "lat": 49.797,
+       "lon": 30.1158
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-11290340-06",
+     "title": "פגיעה במחסן תבואה במחוז אודסה",
+     "summary": "תקיפה רוסית כוונה לעבר תשתית אחסון תבואה במחוז אודסה וגרמה להרס תבואה אוקראינית ביום ציון ההולודומור.",
+     "axis": "אודסה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T20:30:41+00:00",
+     "last_update_at": "2026-11-28T20:30:41+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_kyivind",
+       "source_root_id": "or_kyiv_independent",
+       "url": "https://kyivindependent.com/russia-attacks-odesa-infrastructure-destroying-ukrainian-grain-on-holodomor-remembrance-day/",
+       "published_at": "2026-11-28T20:30:41+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "UKRAINE-11290340-07",
+     "title": "תקיפת כטב\"ם רוסי בקרמנצ'וק",
+     "summary": "פגיעת כלי טיס בלתי מאויש בחצר בית דירות בקרמנצ'וק גרמה למותה של אישה ולפציעת שישה בני אדם נוספים.",
+     "axis": "פולטבה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T18:35:00+00:00",
+     "last_update_at": "2026-11-28T18:35:00+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065153/",
+       "published_at": "2026-11-28T18:35:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קרמנצ'וק, מחוז פולטבה, אוקראינה",
+       "lat": 49.0929,
+       "lon": 33.4308
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-11290340-08",
+     "title": "מתקפה אוקראינית על בסיס יחידת הרחפנים רוביקון בברדיאנסק",
+     "summary": "כוחות הביטחון של אוקראינה ביצעו תקיפה מתואמת נגד בסיס הדרכה ומחסני רחפנים של יחידת 'רוביקון' הרוסית בברדיאנסק הכבושה.",
+     "axis": "זפורוז'יה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T17:23:00+00:00",
+     "last_update_at": "2026-11-28T18:29:30+00:00",
+     "what_is_not_verified": "מספר הנפגעים המדויק מבוסס על הערכות מודיעין בלבד",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_kyivind",
        "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/",
-       "published_at": "2026-11-28T04:06:01+00:00"
+       "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+       "published_at": "2026-11-28T18:29:30+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065149/",
+       "published_at": "2026-11-28T17:23:00+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "UKRAINE-11290340-09",
+     "title": "יירוט כטב\"מים אוקראיניים מעל שטח רוסיה",
+     "summary": "משרד ההגנה הרוסי טען כי מערכות ההגנה יירטו 83 כלי טיס בלתי מאוישים אוקראיניים מעל שישה מחוזות שונים.",
+     "axis": "העורף הרוסי",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T17:55:49+00:00",
+     "last_update_at": "2026-11-28T17:55:49+00:00",
+     "what_is_not_verified": "היקף היירוטים לא אומת על ידי מקורות בלתי תלויים",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tass",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://tass.com/defense/2226441",
+       "published_at": "2026-11-28T17:55:49+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "UKRAINE-11290340-10",
+     "title": "נפגעים בתקיפות אוקראיניות במחוז קורסק ובלוגנסק",
+     "summary": "מושלים מטעם רוסיה דיווחו על הרוגים ופצועים כתוצאה מפגיעות כטב\"מים ותקיפות אוקראיניות באזורי קורסק ולוגנסק.",
+     "axis": "הגבול והשטחים המוחזקים",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-28T17:41:58+00:00",
+     "last_update_at": "2026-11-28T17:50:50+00:00",
+     "what_is_not_verified": "אין אימות עצמאי לפרטי האירועים",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tass",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://tass.com/emergencies/2226439",
+       "published_at": "2026-11-28T17:50:50+00:00"
+      },
+      {
+       "source_id": "src_tass",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://tass.com/emergencies/2226437",
+       "published_at": "2026-11-28T17:41:58+00:00"
       }
      ],
      "places": [
       {
-       "name": "נובושאחטינסק, רוסיה",
-       "lat": 47.7963,
-       "lon": 39.8936
+       "name": "לוגנסק, אוקראינה",
+       "lat": 48.5717,
+       "lon": 39.2973
       }
      ]
     },
     {
-     "id": "UKRAINE-11280821-13",
-     "title": "יירוט מבצעי ראשון באמצעות נשק לייזר אוקראיני",
-     "summary": "מערכת לייזר אוקראינית ניסיונית בשם 'בליסק' יירטה בהצלחה כטב\"ם סילוני רוסי.",
-     "axis": "לוחמה טכנולוגית",
-     "claim_type": "incident",
+     "id": "UKRAINE-11290340-11",
+     "title": "הפלת כטב\"ם סילוני באמצעות מערכת לייזר אוקראינית",
+     "summary": "גורמים רשמיים באוקראינה הודיעו על יירוט ראשון של כטב\"ם רוסי סילוני באמצעות נשק לייזר נסיוני בשם בליסק.",
+     "axis": "הגנה אווירית אוקראינית",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
+     "occurred_at": "2026-11-28T03:19:04+00:00",
      "is_ongoing": false,
      "first_reported_at": "2026-11-28T03:19:04+00:00",
-     "last_update_at": "2026-11-28T03:19:04+00:00",
-     "what_is_not_verified": "מיקום היירוט והיכולת לפריסה מבצעית רחבה",
-     "is_new_in_window": true,
+     "last_update_at": "2026-11-28T03:40:29+00:00",
+     "what_is_not_verified": "מיקום היירוט ויכולת הפריסה המבצעית הרחבה של המערכת",
+     "is_new_in_window": false,
      "reports": [
       {
        "source_id": "src_guardian",
@@ -1421,204 +1400,13 @@ window.DB.war_published = {
       }
      ],
      "places": []
-    },
-    {
-     "id": "UKRAINE-11280821-14",
-     "title": "תקיפה אוקראינית על מתקן אנרגיה בסמרה",
-     "summary": "כוחות אוקראיניים פגעו במתקן אנרגיה במחוז סמרה ברוסיה.",
-     "axis": "עורף רוסיה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:11:23+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-28T00:11:23+00:00",
-     "last_update_at": "2026-11-28T00:11:23+00:00",
-     "what_is_not_verified": "סוג המתקן המדויק ורמת הפגיעה",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/49970",
-       "published_at": "2026-11-28T00:11:23+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "סמרה, רוסיה",
-       "lat": 53.1956,
-       "lon": 50.1015
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-11280821-15",
-     "title": "פגיעה במוסדות חינוך בקרמנצ'וק",
-     "summary": "מתקפת כטב\"מים רוסית פגעה בשני מוסדות חינוך במרכז קרמנצ'וק ופצעה ארבעה בני אדם, בהם שלושה ילדים.",
-     "axis": "פולטבה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T22:13:00+00:00",
-     "last_update_at": "2026-11-27T22:13:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/russian-drone-attack-on-kremenchuk-injures-4-including-3-children/",
-       "published_at": "2026-11-27T22:13:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "קרמנצ'וק, אוקראינה",
-       "lat": 49.0929,
-       "lon": 33.4308
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-11280821-16",
-     "title": "ריינמטאל שוקלת לבטל הקמת מפעל תחמושת באוקראינה",
-     "summary": "מנכ\"ל החברה הגרמנית ריינמטאל ציין כי החברה עלולה לסגת מתוכניתה עקב עיכובים ומכשולים בירוקרטיים.",
-     "axis": "סיוע ותעשיות ביטחוניות",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T19:24:47+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T19:24:47+00:00",
-     "last_update_at": "2026-11-27T19:24:47+00:00",
-     "what_is_not_verified": "ההחלטה הסופית של החברה בעניין הפרויקט",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/rheinmetall-may-drop-plans-to-build-ammunition-plant-in-ukraine-ceo-says/",
-       "published_at": "2026-11-27T19:24:47+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-11280821-17",
-     "title": "ביקורת זלנסקי על התבטאויות טראמפ כלפי פוטין",
-     "summary": "וולודימיר זלנסקי מתח ביקורת על נשיא ארה\"ב דונלד טראמפ שכינה את פוטין 'חבר', והשווה את מנהיג רוסיה לאדולף היטלר.",
-     "axis": "דיפלומטיה ויחסי חוץ",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T10:36:58+00:00",
-     "last_update_at": "2026-11-28T03:19:04+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_bbc",
-       "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
-       "published_at": "2026-11-28T03:19:04+00:00"
-      },
-      {
-       "source_id": "src_bbc",
-       "source_root_id": "or_bbc",
-       "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-11-27T18:00:40+00:00"
-      },
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_bbc",
-       "url": "https://www.israelhayom.co.il/news/world-news/europe/article/21946118",
-       "published_at": "2026-11-27T10:36:58+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-11280821-18",
-     "title": "קידום חקיקה ברוסיה להחמרת ענישה על תיעוד תקיפות",
-     "summary": "סנאטורים ברוסיה הגישו הצעת חוק לקביעת עד חמש שנות מאסר בגין הפצת תמונות וסרטונים של תוצאות פגיעות אוקראיניות.",
-     "axis": "פנים רוסיה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-26T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-27T15:35:14+00:00",
-     "last_update_at": "2026-11-27T15:35:14+00:00",
-     "what_is_not_verified": "מועד אישור החוק בדומה הרוסית",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/feature/2026/11/27/no-reports-no-strikes-russia-s-pro-war-bloggers-slam-proposed-prison-sentences-for-sharing-photos-and-videos-of-ukrainian-attacks",
-       "published_at": "2026-11-27T15:35:14+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מוסקבה, רוסיה",
-       "lat": 55.7505,
-       "lon": 37.6175
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-11280821-19",
-     "title": "טענה להקפאת הסיוע הצבאי מצפון קוריאה לרוסיה",
-     "summary": "המודיעין הצבאי האוקראיני דיווח כי צפון קוריאה עצרה משלוחי טילים, תחמושת ושיגור כוחות נוספים עקב מחלוקת דיפלומטית.",
-     "axis": "יחסים צבאיים בין-לאומיים",
-     "claim_type": "assessment",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T15:09:05+00:00",
-     "last_update_at": "2026-11-27T15:09:05+00:00",
-     "what_is_not_verified": "אישור רשמי ממוסקבה או פיונגיאנג על הקפאת היחסים הצבאיים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_hur",
-       "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia",
-       "published_at": "2026-11-27T15:09:05+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-11280821-20",
-     "title": "ביצוע חילופי אזרחים בין רוסיה לאוקראינה",
-     "summary": "23 אזרחים הוחזרו לאוקראינה ו-20 אזרחים הועברו לרוסיה בחסות הצלב האדום במעבר הגבול נוביה הוטה בבלארוס.",
-     "axis": "הומניטרי",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-27T12:50:12+00:00",
-     "last_update_at": "2026-11-27T12:50:12+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_belta",
-       "url": "https://t.me/alexmehacarmel/49960",
-       "published_at": "2026-11-27T12:50:12+00:00"
-      }
-     ],
-     "places": []
     }
    ],
    "not_verified": [
-    "טענת רוסיה ליירוט של 1,246 כטב\"מים אוקראיניים בלילה אחד",
-    "טענת המודיעין האוקראיני לפיה צפון קוריאה השעתה את משלוחי הטילים והכוחות לרוסיה",
-    "פרטי ומיקום היירוט בלייזר של כטב\"ם סילוני על ידי מערכת בליסק האוקראינית",
-    "היקף הנזק המדויק שנגרם לבית הזיקוק בנובושאחטינסק ולתחנת הכוח בסמרה"
+    "טענות על היקף הנפגעים המדויק בתקיפה על בסיס יחידת רוביקון בברדיאנסק",
+    "מספר כלי הטיס הבלתי מאוישים שיירט צבא רוסיה מעל שטח המדינה",
+    "הדיווחים לגבי זהות הגורמים הטכנולוגיים ששימשו לתקיפת גשר קרים",
+    "ההצעה לשימוש בפסולת רדיואקטיבית מצ'רנוביל לתקיפת ערים ברוסיה"
    ],
    "map": {
     "confidence": "high",
@@ -1640,156 +1428,122 @@ window.DB.war_published = {
     {
      "actor": "אוקראינה",
      "declared": [
-      "בלימת התוקפנות הרוסית ויירוט מתקפות אוויריות נגד ריכוזי אוכלוסין ותשתיות",
-      "הגברת הלחץ הבינלאומי והאמריקאי על מוסקבה ודחיית כל פיוס ללא תנאים"
+      "השמדה מוחלטת והוצאה לצמיתות מכלל שימוש של גשר קרים כדי לקטוע את האספקה הצבאית הרוסית",
+      "איסור פרסום מידע על נזקי תקיפות לתשתיות ואבטחת מתקני האנרגיה לקראת עונת החורף"
      ],
      "inferred": [
-      "פגיעה בשרשראות האספקה ומתקני הנפט ברוסיה כדי לשחוק את יכולת ניהול המלחמה של מוסקבה",
-      "פיתוח מואץ של מערכות נשק טכנולוגיות כגון לייזר כדי להתמודד עם המחסור במיירטים"
+      "שיבוש מערכי הכטב\"מים של הצבא הרוסי באמצעות פגיעה במרכזי ההדרכה והפיקוד שלהם",
+      "הפחתת היתרון האווירי של רוסיה על ידי פיתוח טכנולוגיות יירוט חדשות מבוססות לייזר"
      ],
      "forecast": [
-      "המשך מאמץ ההגנה האווירית לקראת החורף והחרפת המאמץ לפגוע במתקנים אסטרטגיים בעומק רוסיה"
+      "המשך ניסיונות התקיפה הממוקדים נגד נתיבי תחבורה אסטרטגיים ובסיסי שיגור בשטחים המוחזקים",
+      "החמרת האכיפה והפיקוח על המידע המופץ בתקשורת וברשתות החברתיות המקומיות"
      ]
     },
     {
      "actor": "רוסיה",
      "declared": [
-      "השמדת מתקני אנרגיה ודלק של אוקראינה",
-      "סיכול תקיפות טרור וחבלה אוקראיניות בעורף הרוסי"
+      "המשך הפעילות לסיכול מערכי הכטב\"מים האוקראיניים והגנה על שטח הפדרציה הרוסית",
+      "דחיית הניסיונות לקשור בין אירועים היסטוריים להקשרים פוליטיים וצבאיים עכשוויים"
      ],
      "inferred": [
-      "הפעלת לחץ כבד על תושבי אוקראינה והכלכלה שלה באמצעות פגיעה שיטתית במערך החשמל והחימום",
-      "הסתרת פגיעות בעורף באמצעות ענישה פלילית על הפצת תיעודים ברשת"
+      "הפעלת לחץ מוגבר על התשתיות האזרחיות והאנרגטיות של אוקראינה עם התקרבות החורף",
+      "שימור צירי התנועה והאספקה הלוגיסטית לחצי האי קרים למרות הפגיעות החוזרות"
      ],
      "forecast": [
-      "המשך מתקפות הלחץ האוויריות המאסיביות על יעדי אנרגיה לפני ירידת הטמפרטורות"
+      "הסלמה נוספת בתקיפות כטב\"מים וטילים לעבר תשתיות דלק, אנרגיה ותחבורה ברחבי אוקראינה",
+      "תגבור מערכי ההגנה האווירית באזורי הגבול וסביב מתקנים אסטרטגיים בעומק רוסיה"
      ]
     }
    ],
    "sources_cited": [
     {
-     "source_id": "src_bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-     "accessed_at": "2026-11-28T08:21:21+00:00"
-    },
-    {
      "source_id": "src_guardian",
      "url": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
-     "accessed_at": "2026-11-28T08:21:21+00:00"
-    },
-    {
-     "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/21946118",
-     "accessed_at": "2026-11-28T08:21:21+00:00"
+     "accessed_at": "2026-11-29T03:40:29+00:00"
     },
     {
      "source_id": "src_kyivind",
-     "url": "https://kyivindependent.com/rheinmetall-may-drop-plans-to-build-ammunition-plant-in-ukraine-ceo-says/",
-     "accessed_at": "2026-11-28T08:21:21+00:00"
-    },
-    {
-     "source_id": "src_maariv",
-     "url": "https://www.maariv.co.il/breaking-news/article-1393000",
-     "accessed_at": "2026-11-28T08:21:21+00:00"
-    },
-    {
-     "source_id": "src_meduza",
-     "url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia",
-     "accessed_at": "2026-11-28T08:21:21+00:00"
+     "url": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+     "accessed_at": "2026-11-29T03:40:29+00:00"
     },
     {
      "source_id": "src_pravda_ua",
-     "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065077/",
-     "accessed_at": "2026-11-28T08:21:21+00:00"
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065149/",
+     "accessed_at": "2026-11-29T03:40:29+00:00"
     },
     {
      "source_id": "src_tass",
-     "url": "https://tass.com/defense/2226341",
-     "accessed_at": "2026-11-28T08:21:21+00:00"
+     "url": "https://tass.com/emergencies/2226437",
+     "accessed_at": "2026-11-29T03:40:29+00:00"
     },
     {
      "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/49960",
-     "accessed_at": "2026-11-28T08:21:21+00:00"
+     "url": "https://t.me/alexmehacarmel/49974",
+     "accessed_at": "2026-11-29T03:40:29+00:00"
     },
     {
      "source_id": "src_ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4189470-russians-launch-701-attacks-on-zaporizhzhia-region-in-past-day-one-killed-five-injured.html",
-     "accessed_at": "2026-11-28T08:21:21+00:00"
+     "url": "https://www.ukrinform.net/rubric-ato/4189640-death-toll-in-kyiv-attack-rises-to-one-with-five-injured.html",
+     "accessed_at": "2026-11-29T03:40:29+00:00"
+    },
+    {
+     "source_id": "src_ynet",
+     "url": "https://www.ynet.co.il/news/article/h10s5p00yxg",
+     "accessed_at": "2026-11-29T03:40:29+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-11-27T19:37:41+00:00",
+  "previous_generated_at": "2026-11-28T08:21:21+00:00",
   "changes": {
-   "UKRAINE-11280821-01": {
+   "UKRAINE-11290340-01": {
     "kind": "new"
    },
-   "UKRAINE-11280821-02": {
+   "UKRAINE-11290340-02": {
     "kind": "new"
    },
-   "UKRAINE-11280821-03": {
+   "UKRAINE-11290340-03": {
     "kind": "new"
    },
-   "UKRAINE-11280821-04": {
+   "UKRAINE-11290340-04": {
     "kind": "new"
    },
-   "UKRAINE-11280821-05": {
-    "kind": "new"
-   },
-   "UKRAINE-11280821-06": {
-    "kind": "new"
-   },
-   "UKRAINE-11280821-07": {
-    "kind": "new"
-   },
-   "UKRAINE-11280821-08": {
-    "kind": "new"
-   },
-   "UKRAINE-11280821-09": {
+   "UKRAINE-11290340-05": {
     "kind": "possible",
-    "prev": "מתקפה רוסית על פיסוצ'ין במחוז חרקוב",
-    "score": 0.467
+    "prev": "תקיפה רוסית על תחנת כוח במחוז קייב",
+    "score": 0.633
    },
-   "UKRAINE-11280821-10": {
+   "UKRAINE-11290340-06": {
     "kind": "new"
    },
-   "UKRAINE-11280821-11": {
+   "UKRAINE-11290340-07": {
+    "kind": "possible",
+    "prev": "פגיעה במוסדות חינוך בקרמנצ'וק",
+    "score": 0.633
+   },
+   "UKRAINE-11290340-08": {
     "kind": "new"
    },
-   "UKRAINE-11280821-12": {
-    "kind": "new"
-   },
-   "UKRAINE-11280821-13": {
-    "kind": "new"
-   },
-   "UKRAINE-11280821-14": {
+   "UKRAINE-11290340-09": {
     "kind": "same",
     "from": "initial",
     "to": "initial",
-    "prev": "תקיפה אוקראינית במתקן דלק ברוסיה",
+    "prev": "טענה רוסית ליירוט מאסיבי של כטב\"מים אוקראיניים",
     "score": 0.65
    },
-   "UKRAINE-11280821-15": {
-    "kind": "new"
+   "UKRAINE-11290340-10": {
+    "kind": "same",
+    "from": "initial",
+    "to": "shared_root",
+    "prev": "נפגעים בתקיפות רוסיות במחוז דונצק",
+    "score": 0.65
    },
-   "UKRAINE-11280821-16": {
-    "kind": "new"
-   },
-   "UKRAINE-11280821-17": {
-    "kind": "new"
-   },
-   "UKRAINE-11280821-18": {
-    "kind": "new"
-   },
-   "UKRAINE-11280821-19": {
-    "kind": "new"
-   },
-   "UKRAINE-11280821-20": {
+   "UKRAINE-11290340-11": {
     "kind": "same",
     "from": "initial",
     "to": "initial",
-    "prev": "חילופי אזרחים בין רוסיה לאוקראינה",
+    "prev": "יירוט מבצעי ראשון באמצעות נשק לייזר אוקראיני",
     "score": 1.0
    }
   }

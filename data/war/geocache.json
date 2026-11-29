@@ -651,6 +651,7 @@
 46.7557,
 36.7888
 ],
+"berdiansk, zaporizhzhia oblast, ukraine": null,
 "berdyansk, ukraine": [
 46.7557,
 36.7888
@@ -671,6 +672,10 @@
 "bezruky, ukraine": [
 50.0077,
 34.6354
+],
+"bila tserkva, kyiv oblast, ukraine": [
+49.797,
+30.1158
 ],
 "bila tserkva, ukraine": [
 49.797,
@@ -1169,6 +1174,7 @@
 33.8598,
 35.5057
 ],
+"giryi, kursk region, russia": null,
 "gloucester, united kingdom": [
 51.8654,
 -2.2458
@@ -1266,6 +1272,10 @@
 40.747
 ],
 "hasakah, syria": null,
+"hatne, kyiv oblast, ukraine": [
+50.3585,
+30.3963
+],
 "hawsh al-sayyed ali, lebanon": null,
 "hawsh as-sayyid ali, lebanon": null,
 "hawsh bint ismail, lebanon": null,
@@ -1817,6 +1827,10 @@
 "krasnoyarovo, russia": [
 51.458,
 128.4345
+],
+"kremenchuk, poltava oblast, ukraine": [
+49.0929,
+33.4308
 ],
 "kremenchuk, ukraine": [
 49.0929,
@@ -3186,6 +3200,10 @@
 "the pentagon, united states": [
 38.8733,
 -77.0553
+],
+"tiahynka, kherson oblast, ukraine": [
+46.7763,
+33.0592
 ],
 "tolyatti, russia": [
 53.5099,
