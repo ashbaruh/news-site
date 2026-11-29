@@ -4,13 +4,13 @@ window.DB.generated = {
  "boi": {
   "data": {
    "rate": 3.25,
-   "as_of": "2026-11-28",
+   "as_of": "2026-11-29",
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-11-29T14:17:10+00:00",
-  "fetched_at": "2026-11-29T14:17:10+00:00"
+  "checked_at": "2026-11-29T15:17:13+00:00",
+  "fetched_at": "2026-11-29T15:17:13+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T14:17:20+00:00",
-  "fetched_at": "2026-11-29T14:17:20+00:00"
+  "checked_at": "2026-11-29T15:17:21+00:00",
+  "fetched_at": "2026-11-29T15:17:21+00:00"
  },
  "av_en": {
   "data": [
@@ -79,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T14:17:20+00:00",
-  "fetched_at": "2026-11-29T14:17:20+00:00"
+  "checked_at": "2026-11-29T15:17:22+00:00",
+  "fetched_at": "2026-11-29T15:17:22+00:00"
  },
- "generated_at": "2026-11-29T14:17:20+00:00",
+ "generated_at": "2026-11-29T15:17:22+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "בכיר ברפאל: \"אנחנו לא יודעים להתמודד עם מענקי חתימה והמשכורות של אנבידיה\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565252",
-     "date": "2026-11-29T12:01:00+00:00"
+     "title": "\"המחלה הדנית\": מה קרה למדינות שהסתמכו יותר מדי על חברה אחת",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565269",
+     "date": "2026-11-29T14:54:00+00:00"
     },
     {
      "title": "הפילוג בצמרת האיראנית: הבכיר הביטחוני שמקים \"ממשלה בתוך ממשלה\"",
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T14:17:12+00:00",
-  "fetched_at": "2026-11-29T14:17:12+00:00"
+  "checked_at": "2026-11-29T15:17:14+00:00",
+  "fetched_at": "2026-11-29T15:17:14+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T14:17:12+00:00",
-  "fetched_at": "2026-11-29T14:17:12+00:00"
+  "checked_at": "2026-11-29T15:17:15+00:00",
+  "fetched_at": "2026-11-29T15:17:15+00:00"
  },
  "tv": {
   "data": [
@@ -2928,8 +2928,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-29T14:17:14+00:00",
-  "fetched_at": "2026-11-29T14:17:14+00:00"
+  "checked_at": "2026-11-29T15:17:16+00:00",
+  "fetched_at": "2026-11-29T15:17:16+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3083,16 +3083,23 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-11-29T14:17:14+00:00",
-  "fetched_at": "2026-11-29T14:17:14+00:00"
+  "checked_at": "2026-11-29T15:17:16+00:00",
+  "fetched_at": "2026-11-29T15:17:16+00:00"
  },
  "ai": {
   "data": {
-   "news": [],
-   "candidates": 0,
+   "news": [
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/ai-impact-israeli-tech-jobs-labor-ministry-report/",
+     "date": "2026-11-29T10:08:40+00:00",
+     "launch": false,
+     "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI"
+    }
+   ],
+   "candidates": 3,
    "failed_sources": [
-    "Anthropic",
-    "גיקטיים"
+    "Anthropic"
    ],
    "tools": [
     {
@@ -3106,7 +3113,7 @@ window.DB.generated = {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 102,
+     "likes": 104,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -3127,8 +3134,15 @@ window.DB.generated = {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 224,
+     "likes": 226,
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
+    },
+    {
+     "title": "Harness Leaderboard",
+     "desc_en": "Which coding-agent harness should you use for your model?",
+     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
+     "likes": 580,
+     "link": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
     },
     {
      "title": "The Ultimate MoE Training Handbook",
@@ -3138,11 +3152,11 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/huggingface/moe-blogpost"
     },
     {
-     "title": "Harness Leaderboard",
-     "desc_en": "Which coding-agent harness should you use for your model?",
-     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 579,
-     "link": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+     "title": "Scaling swarms to thousands of agents",
+     "desc_en": "A field report from building PyBot",
+     "desc_he": "דוח שטח מבניית PyBot",
+     "likes": 58,
+     "link": "https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms"
     },
     {
      "title": "PyBot",
@@ -3150,13 +3164,6 @@ window.DB.generated = {
      "desc_he": "האם Python יכול להיות צ'אטבוט?",
      "likes": 121,
      "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
-    },
-    {
-     "title": "Scaling swarms to thousands of agents",
-     "desc_en": "A field report from building PyBot",
-     "desc_he": "דוח שטח מבניית PyBot",
-     "likes": 58,
-     "link": "https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
@@ -3168,21 +3175,12 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T14:17:20+00:00",
-  "fetched_at": "2026-11-29T14:17:20+00:00"
+  "checked_at": "2026-11-29T15:17:21+00:00",
+  "fetched_at": "2026-11-29T15:17:21+00:00"
  },
  "abroad": {
   "data": {
    "items": [
-    {
-     "title": "82 דקות ללביא ב-1:4 של מצ'ידה על טוקיו ורדי",
-     "link": "https://www.one.co.il/Article/540227.html?ref=rss",
-     "date": "2026-11-29T13:20:00+00:00",
-     "source": "ONE",
-     "players": [
-      "נטע לביא"
-     ]
-    },
     {
      "title": "חלאילי: \"המאמן אמר לי: 'ענאן, תרוץ. אף אחד לא יעצור אותך בפרמיירליג'\"",
      "link": "https://sports.walla.co.il/item/3877941",
@@ -3285,27 +3283,36 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "יקבל דקות ראשונות? גורן על הספסל, אולמו בהרכב ברצלונה",
-     "link": "https://sports.walla.co.il/item/3877884",
-     "date": "2026-11-28T14:03:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוריין גורן"
-     ]
-    },
-    {
-     "title": "האולטימטום לאוסקר גלוך: \"אם לא אעשה הגנה, לא אשחק\"",
-     "link": "https://sports.walla.co.il/item/3877873",
-     "date": "2026-11-28T09:58:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוסקר גלוך"
-     ]
-    },
-    {
      "title": "שני רק לקיירי אירווינג: הנשק הסודי של דני אבדיה",
      "link": "https://sports.walla.co.il/item/3877817",
      "date": "2026-11-28T09:25:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
+    {
+     "title": "אחרי שבוע ענק: העלייה של דני אבדיה במרוץ לתואר ה-MVP",
+     "link": "https://sports.walla.co.il/item/3877833",
+     "date": "2026-11-27T17:20:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
+    {
+     "title": "\"זה היה השבוע הכי גדול של דני אבדיה בקריירת ה-NBA\"",
+     "link": "https://sports.walla.co.il/item/3877816",
+     "date": "2026-11-27T10:00:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
+    {
+     "title": "\"דני אבדיה הוא הספורטאי הישראלי הכי גדול אי פעם\"",
+     "link": "https://sports.walla.co.il/item/3877807",
+     "date": "2026-11-27T08:03:00+00:00",
      "source": "וואלה",
      "players": [
       "דני אבדיה"
@@ -3522,8 +3529,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-29T14:17:17+00:00",
-  "fetched_at": "2026-11-29T14:17:17+00:00"
+  "checked_at": "2026-11-29T15:17:18+00:00",
+  "fetched_at": "2026-11-29T15:17:18+00:00"
  },
  "idf": {
   "data": [
@@ -3553,8 +3560,9 @@ window.DB.generated = {
     "date": "2026-11-27T18:48:24+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-11-29T14:17:18+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-11-29T15:17:18+00:00",
   "fetched_at": "2026-11-29T14:17:18+00:00"
  },
  "feed_health": {
@@ -3562,44 +3570,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-11-29T14:12:00+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "newest": "2026-11-29T14:54:00+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-11-29T14:02:00+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-11-29T14:04:00+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-29T05:22:00+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-11-29T14:52:00+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "newest": "2026-11-29T16:16:00+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-11-29T12:25:00+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "newest": "2026-11-29T15:42:00+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-11-29T14:10:00+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "newest": "2026-11-29T15:15:00+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3611,31 +3619,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-11-24T13:07:53+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-24T16:00:00+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-11-29T10:08:40+00:00",
-    "seen_at": "2026-11-29T13:17:26+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-21T17:30:30+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-11-29T13:06:04+00:00",
-    "seen_at": "2026-11-29T14:17:20+00:00",
+    "seen_at": "2026-11-29T15:17:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3645,7 +3653,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-11-29T14:17:20+00:00"
+  "checked_at": "2026-11-29T15:17:22+00:00"
  },
  "health_news": {
   "data": [
@@ -3800,8 +3808,9 @@ window.DB.generated = {
     "date": "2026-11-10T14:32:16+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-11-29T14:17:18+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-11-29T15:17:19+00:00",
   "fetched_at": "2026-11-29T14:17:18+00:00"
  }
 };
