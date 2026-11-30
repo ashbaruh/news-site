@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-11-30T20:17:21+00:00",
-  "fetched_at": "2026-11-30T20:17:21+00:00"
+  "checked_at": "2026-11-30T21:17:27+00:00",
+  "fetched_at": "2026-11-30T21:17:27+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T20:17:35+00:00",
-  "fetched_at": "2026-11-30T20:17:35+00:00"
+  "checked_at": "2026-11-30T21:17:40+00:00",
+  "fetched_at": "2026-11-30T21:17:40+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T20:17:35+00:00",
-  "fetched_at": "2026-11-30T20:17:35+00:00"
+  "checked_at": "2026-11-30T21:17:40+00:00",
+  "fetched_at": "2026-11-30T21:17:40+00:00"
  },
- "generated_at": "2026-11-30T20:17:35+00:00",
+ "generated_at": "2026-11-30T21:17:40+00:00",
  "globes": {
   "data": {
    "top": [
@@ -99,14 +99,14 @@ window.DB.generated = {
    ],
    "market": [
     {
+     "title": "עליות בוול סטריט; אנתרופיק מזנקת ב-12%, גוגל ב-6%",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565365",
+     "date": "2026-11-30T20:19:00+00:00"
+    },
+    {
      "title": "הנגיד על הסנקציות: \"אם הן יזלגו למערכת הפיננסית ולמערכת הבנקאית יהיה חמור\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565668",
      "date": "2026-11-30T19:38:00+00:00"
-    },
-    {
-     "title": "עליות בוול סטריט; אנתרופיק מזנקת ב-12%, גוגל ב-6%",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565365",
-     "date": "2026-11-30T19:07:00+00:00"
     },
     {
      "title": "מנכ\"ל נאוויטס: הקידוח בפוקלנד ייצא לדרך, גם אם יידחה בחודשיים",
@@ -221,8 +221,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-30T20:17:23+00:00",
-  "fetched_at": "2026-11-30T20:17:23+00:00"
+  "checked_at": "2026-11-30T21:17:28+00:00",
+  "fetched_at": "2026-11-30T21:17:28+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,8 +1866,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T20:17:25+00:00",
-  "fetched_at": "2026-11-30T20:17:25+00:00"
+  "checked_at": "2026-11-30T21:17:29+00:00",
+  "fetched_at": "2026-11-30T21:17:29+00:00"
  },
  "tv": {
   "data": [
@@ -2867,8 +2867,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T20:17:26+00:00",
-  "fetched_at": "2026-11-30T20:17:26+00:00"
+  "checked_at": "2026-11-30T21:17:31+00:00",
+  "fetched_at": "2026-11-30T21:17:31+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3049,8 +3049,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-11-30T20:17:26+00:00",
-  "fetched_at": "2026-11-30T20:17:26+00:00"
+  "checked_at": "2026-11-30T21:17:31+00:00",
+  "fetched_at": "2026-11-30T21:17:31+00:00"
  },
  "ai": {
   "data": {
@@ -3072,7 +3072,7 @@ window.DB.generated = {
      "title": "מנהל בקרן השתמש ב-AI בכל הדייטים שלו, וזה לא נגמר בטוב"
     }
    ],
-   "candidates": 6,
+   "candidates": 7,
    "failed_sources": [
     "Anthropic"
    ],
@@ -3081,14 +3081,14 @@ window.DB.generated = {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 175,
+     "likes": 178,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "Looped transformers: thinking twice with the same weights",
      "desc_en": "How looped transformers work, tested on tiny models",
      "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 101,
+     "likes": 102,
      "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
     },
     {
@@ -3134,28 +3134,37 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
     },
     {
-     "title": "Voice Isolator",
-     "desc_en": "Remove background noise from speech, from files or live",
-     "desc_he": "הסר רעשי רקע מדיבור, מקבצים או בשידור חי",
-     "likes": 82,
-     "link": "https://huggingface.co/spaces/mrfakename/voice-isolator"
-    },
-    {
      "title": "The Ultimate MoE Training Handbook",
      "desc_en": "A hands-on guide to training Mixture-of-Experts models",
      "desc_he": "מדריך מעשי להכשרת דגמי Mixture-of-Experts",
      "likes": 890,
      "link": "https://huggingface.co/spaces/huggingface/moe-blogpost"
+    },
+    {
+     "title": "Voice Isolator",
+     "desc_en": "Remove background noise from speech, from files or live",
+     "desc_he": "הסר רעשי רקע מדיבור, מקבצים או בשידור חי",
+     "likes": 82,
+     "link": "https://huggingface.co/spaces/mrfakename/voice-isolator"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-30T20:17:35+00:00",
-  "fetched_at": "2026-11-30T20:17:35+00:00"
+  "checked_at": "2026-11-30T21:17:38+00:00",
+  "fetched_at": "2026-11-30T21:17:38+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "מול גאנדלמן: המחווה הפרו-פלסטינית של שחקן אטאלנטה",
+     "link": "https://sports.walla.co.il/item/3878140",
+     "date": "2026-11-30T21:47:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "עומרי גאנדלמן"
+     ]
+    },
     {
      "title": "1:2 לאטאלנטה על לצ'ה וגאנדלמן, ששיחק 27 דקות",
      "link": "https://www.one.co.il/Article/540347.html?ref=rss",
@@ -3278,15 +3287,6 @@ window.DB.generated = {
      "link": "https://sports.walla.co.il/item/3878032",
      "date": "2026-11-30T05:15:00+00:00",
      "source": "וואלה",
-     "players": [
-      "דני אבדיה"
-     ]
-    },
-    {
-     "title": "\"אבדיה ניסה לרוץ במהלך המחצית, אך סבל מכאב\"",
-     "link": "https://www.one.co.il/Article/540270.html?ref=rss",
-     "date": "2026-11-30T04:26:00+00:00",
-     "source": "ONE",
      "players": [
       "דני אבדיה"
      ]
@@ -3491,6 +3491,15 @@ window.DB.generated = {
    ],
    "europe": [
     {
+     "title": "נוער: מכבי ת\"א שבה מאירופה וניצחה שוב בליגה",
+     "link": "https://www.one.co.il/Article/540350.html?ref=rss",
+     "date": "2026-11-30T19:56:00+00:00",
+     "source": "ONE",
+     "clubs": [
+      "מכבי ת\"א"
+     ]
+    },
+    {
      "title": "קני מילר צדק: הנתון שמציב את מכבי תל אביב בצמרת של אירופה",
      "link": "https://sports.walla.co.il/item/3878059",
      "date": "2026-11-30T08:56:00+00:00",
@@ -3502,8 +3511,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-30T20:17:30+00:00",
-  "fetched_at": "2026-11-30T20:17:30+00:00"
+  "checked_at": "2026-11-30T21:17:35+00:00",
+  "fetched_at": "2026-11-30T21:17:35+00:00"
  },
  "idf": {
   "data": [
@@ -3535,7 +3544,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-30T20:17:31+00:00",
+  "checked_at": "2026-11-30T21:17:35+00:00",
   "fetched_at": "2026-11-30T17:17:35+00:00"
  },
  "feed_health": {
@@ -3543,44 +3552,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-11-30T20:05:00+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "newest": "2026-11-30T21:00:00+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-11-30T19:38:00+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "newest": "2026-11-30T20:19:00+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-11-30T19:07:00+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "newest": "2026-11-30T20:19:00+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-30T11:00:00+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-11-30T20:31:00+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "newest": "2026-11-30T21:47:00+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-11-30T21:07:00+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "newest": "2026-11-30T21:50:00+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-11-30T19:58:00+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "newest": "2026-11-30T20:57:00+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3592,41 +3601,41 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-11-24T13:07:53+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
-    "newest": "2026-11-30T15:00:00+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "newest": "2026-11-30T17:00:00+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-11-30T17:00:47+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-30T19:16:36+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-11-30T17:14:38+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-11-30T13:32:21+00:00",
-    "seen_at": "2026-11-30T20:17:35+00:00",
+    "seen_at": "2026-11-30T21:17:40+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-11-30T20:17:35+00:00"
+  "checked_at": "2026-11-30T21:17:40+00:00"
  },
  "health_news": {
   "data": [
@@ -3782,7 +3791,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T20:17:32+00:00",
-  "fetched_at": "2026-11-30T20:17:32+00:00"
+  "checked_at": "2026-11-30T21:17:36+00:00",
+  "fetched_at": "2026-11-30T21:17:36+00:00"
  }
 };
