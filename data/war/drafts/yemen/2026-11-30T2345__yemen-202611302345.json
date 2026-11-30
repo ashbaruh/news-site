@@ -1,0 +1,306 @@
+{
+ "status": "draft",
+ "received_sha256_12": "5a15e3842f51",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 1,
+   "initial": 4,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-11-30T23:45:59+00:00",
+  "window": {
+   "from": "2026-11-29T23:45:59+00:00",
+   "to": "2026-11-30T23:45:59+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202611302345"
+  },
+  "summary": "הלחימה בזירת תימן נמשכת ביתאת עצימות הכוללת חילופי תקיפות הדדיות בין המיליציות החות'יות לבין הקואליציה בהובלת סעודיה, המשלבות תקיפות אוויריות, שיגורי כטב\"מים וטילים לעבר מתקנים בסעודיה ובתוך שטח תימן. במקביל, מתנהלים קרבות קרקעיים והתמודדות עם משבר הומטרני ומצוקת עקירה חמורה במדינה.",
+  "fronts": [
+   {
+    "name": "החזית הפנימית בתימן ועימותי גבול סעודיה",
+    "status": "פעיל"
+   },
+   {
+    "name": "זירת הים האדום ומפרץ עדן",
+    "status": "פעיל"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-11302345-01",
+    "title": "תקיפת מתקן גז בחמיש משיט",
+    "summary": "החות'ים לקחו אחריות על תקיפת מתקן גז פרטי בחמיש משיט באמצעות כטב\"מ, וקואליציית המדינות בהובלת סעודיה אישרה שנגרמה שריפה מוגבלת ללא נפגעים.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T15:29:36+00:00",
+    "last_update_at": "2026-11-30T21:22:13+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק מעבר לדיווח על שריפה מוגבלת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_d84c109dde7a82a5",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia",
+      "published_at": "2026-11-30T21:22:13+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_d84c109dde7a82a5",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-gas-facility-khamis-mushait-attacked-houthis",
+      "published_at": "2026-11-30T19:44:21+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_d84c109dde7a82a5",
+      "url": "https://www.sabanew.net/viewstory/156817",
+      "published_at": "2026-11-30T19:42:57+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_d84c109dde7a82a5",
+      "url": "https://www.newarab.com/news/houthi-says-proposal-sent-oman-intl-force-enter-gaza",
+      "published_at": "2026-11-30T15:29:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חמיש משיט, סעודיה",
+      "lat": 18.3,
+      "lon": 42.7333
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11302345-02",
+    "title": "תקיפות אוויריות נרחבות ברחבי תימן",
+    "summary": "דובר צבא החות'ים דיווח כי הקואליציה בהובלת סעודיה ביצעה עשרות תקיפות אוויריות באזורים שונים בתימן, בהם הבירה צנעא ומספר מחוזות.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T19:19:20+00:00",
+    "last_update_at": "2026-11-30T19:19:20+00:00",
+    "what_is_not_verified": "מספר נפגעים האזרחיים המדויק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-launched-90-air-attacks-across-yemen",
+      "published_at": "2026-11-30T19:19:20+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11302345-03",
+    "title": "השתלטות חמושים על אוניית מכולות במפרץ עדן",
+    "summary": "שישה שודדי ים חמושים עלו על אוניית מכולות והשתלטו עליה בקצרה במפרץ עדן במהלך סוף השבוע, בטרם הצליח הצוות להשתלט מחדש על כלי השיט.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T18:25:51+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T18:25:51+00:00",
+    "last_update_at": "2026-11-30T18:25:51+00:00",
+    "what_is_not_verified": "זהותם המדויקת של שודדי הים והקשר שלהם לכוחות מאורגנים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_gcaptain",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
+      "published_at": "2026-11-30T18:25:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מפרץ עדן",
+      "lat": 12.6147,
+      "lon": 47.5063
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11302345-04",
+    "title": "קריאה להפגנת ענק של מועצת המעבר הדרומית בעדן",
+    "summary": "מועצת המעבר הדרומית בתימן קיימה קריאה לצעדת עונים המונית בעיר הדרומית עדן לרגל ציון יום השנה לעצמאות דרום תימן לשם הפגנת כוח פוליטי.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T14:59:25+00:00",
+    "last_update_at": "2026-11-30T14:59:25+00:00",
+    "what_is_not_verified": "היקף ההשתתפות בפועל בצעדה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-stc-calls-mass-independence-rally-aden",
+      "published_at": "2026-11-30T14:59:25+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עדן, תימן",
+      "lat": 12.7896,
+      "lon": 45.0285
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11302345-05",
+    "title": "פעולות פינוי נשקים וסילוק מוקשים בתימן",
+    "summary": "פרויקט מסאם דיווח על פינוי אלפי מוקשים שהונחו על ידי המיליציות החות'יות במהלך השבוע.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T06:07:17+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T06:07:17+00:00",
+    "last_update_at": "2026-11-30T06:07:17+00:00",
+    "what_is_not_verified": "לא מאומת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/156777",
+      "published_at": "2026-11-30T06:07:17+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-11302345-06",
+    "title": "חילופי תקיפות הדדיות בין החות'ים לקואליציה הסעודית",
+    "summary": "החות'ים והקואליציה בהובלת סעודיה החליפו סדרת תקיפות שכללו ירי טילים וכטב\"מים מצד החות'ים לעבר מטרות בסעודיה ותקיפות אוויריות נגד נמל ראס עיסา בתימן.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T01:02:30+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T01:02:30+00:00",
+    "last_update_at": "2026-11-30T01:02:30+00:00",
+    "what_is_not_verified": "מלוא היקף הפגיעות בכלל המתקנים שהותקפו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings",
+      "published_at": "2026-11-30T01:02:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     },
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     },
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "היקף הנזק המדויק במתקני הגז שהותקפו בסעודיה",
+   "מספר נפגעים האזרחיים המדויק בתקיפות האוויריות בתימן",
+   "זהותם המדויקת של שודדי הים במפרץ עדן והקשר האפשרי שלהם לכוחות חות'יים"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3109,
+    "unit": "ILS",
+    "change_pct": 0.05,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "תגובה על התוקפנות והפשעים של הקואליציה בתימן",
+     "פגיעה במתקנים כלכליים וצבאיים בסעודיה"
+    ],
+    "inferred": [
+     "הפעלת לחץ על סעודיה באמצעות פגיעה בתשתיות אנרגיה כדי להביא להפסקת הלחימה בתנאים שלהם"
+    ],
+    "forecast": [
+     "המשך שיגור כטב\"מים וטילים לעבר מטרות בתוך סעודיה ובמרחב הימי"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה",
+    "declared": [
+     "הגנה על תשתיות אנרגיה ומדינה מפני תקיפות חות'יות",
+     "פגיעה במערכי הטילים והכטב\"מים של החות'ים"
+    ],
+    "inferred": [
+     "בלימת ההתקפות החות'יות על ידי השמדת יכולות צבאיות ונמלים בשליטתם בתימן"
+    ],
+    "forecast": [
+     "המשך תקיפות אוויריות נגד יעדים חות'יים בתימן כתגובה לשיגורים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_gcaptain",
+    "url": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
+    "accessed_at": "2026-11-30T23:45:59+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-launched-90-air-attacks-across-yemen",
+    "accessed_at": "2026-11-30T23:45:59+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings",
+    "accessed_at": "2026-11-30T23:45:59+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/156777",
+    "accessed_at": "2026-11-30T23:45:59+00:00"
+   }
+  ]
+ }
+}

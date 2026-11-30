@@ -1,0 +1,257 @@
+{
+ "status": "draft",
+ "received_sha256_12": "c95a5baba206",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "initial": 5
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-11-30T23:45:25+00:00",
+  "window": {
+   "from": "2026-11-29T23:45:25+00:00",
+   "to": "2026-11-30T23:45:25+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202611302345"
+  },
+  "summary": "המלחמה בין רוסיה לאוקראינה נמשכת ביתר שאת, כאשר רוסיה ממשיכה בתקיפות אוויריות ושל כטב\"מים וטילים נגד תשתיות קריטיות ואזורי מגורים באוקראינה, בעוד אוקראינה הודפת התקפות קרקעיות וממשיכה במאמצי גיוס סיוע בינלאומי וערבויות ביטחוניות. במקביל, רוסיה מעגנת בתקציבה הוצאות צבאיות שיא לשנים הבאות וממשיכה במסעות גיוס חיילים ושכירים.",
+  "fronts": [
+   {
+    "name": "חזית הדרום",
+    "status": "פעילה, כוללת הפגזות ותקיפות כטב\"מים באזור זפוריז'יה ואנרגודאר"
+   },
+   {
+    "name": "חזית הצפון-מזרח",
+    "status": "פעילה, כוללת פגיעות במבנים ובתשתיות בחארקוב ובסביבתה"
+   },
+   {
+    "name": "חזית המרכז",
+    "status": "פעילה, כוללת תקיפות כטב\"מים וטילים מרובים במחוז דניפרופטרובסק"
+   },
+   {
+    "name": "החזית הימית והדרומית",
+    "status": "פעילה, הכוללת לחץ על נמלי הים השחור ואודסה"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-11302345-01",
+    "title": "תקיפות כטב\"מים באנרגודאר",
+    "summary": "נמסר על תקיפות כטב\"מים אוקראיניים באנרגודאר ליד תחנת הכוח הגרעינית בזפוריז'יה במהלך השבוע האחרון.",
+    "axis": "חזית הדרום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T23:09:25+00:00",
+    "last_update_at": "2026-11-30T23:09:25+00:00",
+    "what_is_not_verified": "היקף הנזק המלא והאחריות הבלעדית אינם מאומתים ממקור ניטרלי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_17e801fe12637739",
+      "url": "https://tass.com/society/2227199",
+      "published_at": "2026-11-30T23:09:25+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אנרגודאר, אוקראינה",
+      "lat": 47.4901,
+      "lon": 34.6603
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11302345-02",
+    "title": "תקיפת כטב\"מים בבילנקה",
+    "summary": "אדם נהרג כתוצאה מפגיעת כטב\"ם רוסי בכפר בילנקה שבמחוז זפוריז'יה.",
+    "axis": "חזית הדרום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T21:26:00+00:00",
+    "last_update_at": "2026-11-30T21:26:00+00:00",
+    "what_is_not_verified": "פרטי הפגיעה המדויקים מחוץ לדיווח המקומי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_d60f49b0306aa140",
+      "url": "https://www.ukrinform.net/rubric-ato/4190222-russian-drone-strike-kills-man-in-bilenke-zaporizhzhia-region.html",
+      "published_at": "2026-11-30T21:26:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בילנקה, אוקראינה",
+      "lat": 48.7592,
+      "lon": 37.6178
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11302345-03",
+    "title": "תקיפת מתקן תשתית באזור אודסה",
+    "summary": "כוחות רוסיים תקפו מתקן תשתית באזור אודסה וגרמו לשריפה שכוותה.",
+    "axis": "החזית הימית והדרומית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T20:04:00+00:00",
+    "last_update_at": "2026-11-30T20:04:00+00:00",
+    "what_is_not_verified": "זהות המתקן המדויקת והנזק המלא לא פורטו במלואם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_0cc177dc47125ccf",
+      "url": "https://www.ukrinform.net/rubric-ato/4190215-russian-attack-on-odesa-region-infrastructure-facility-sparks-fire-now-extinguished.html",
+      "published_at": "2026-11-30T20:04:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אודסה, אוקראינה",
+      "lat": 46.4843,
+      "lon": 30.7323
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11302345-04",
+    "title": "פגיעת כטב\"ם בבניין מגורים בחארקוב",
+    "summary": "כטב\"ם רוסי פגע בבניין מגורים בן תשע קומות במחוז סלטיבסקי שבעיר חארקוב.",
+    "axis": "חזית הצפון-מזרח",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T19:28:00+00:00",
+    "last_update_at": "2026-11-30T19:28:00+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק אינו מצוין בדיווח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_372cd974b2e6460c",
+      "url": "https://www.ukrinform.net/rubric-ato/4190213-russian-drone-strikes-ninestorey-apartment-building-in-kharkivs-saltivskyi-district.html",
+      "published_at": "2026-11-30T19:28:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חארקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11302345-05",
+    "title": "תקיפות נרחבות במחוז דניפרופטרובסק",
+    "summary": "כוחות רוסיים ביצעו עשרות תקיפות כטב\"ם על מספר מחוזות וערים בדניפרופטרובסק, מה שהביא לפציעת אזרחים ולנזק לתשתיות ומבנים.",
+    "axis": "חזית המרכז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T17:22:00+00:00",
+    "last_update_at": "2026-11-30T17:22:00+00:00",
+    "what_is_not_verified": "היקף הפגיעה המדויק בכל אתר ואתר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_66e6a073c321dfb3",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065397/",
+      "published_at": "2026-11-30T17:22:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דניפרופטרובסק, אוקראינה",
+      "lat": 48.468,
+      "lon": 35.0418
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות רוסיה בדבר היקף הפגיעות המדויקות שביצעו כוחותיה",
+   "טענות על מעורבות אוקראינה באירועים מחוץ לזירה (כגון בכווית)",
+   "מספר הנפגעים המדויק בכל זירות התקיפה היומיות"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0894,
+    "unit": "USD",
+    "change_pct": -0.57,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "המשך פעילות צבאית להשגת יעדי המבצע המיוחד"
+    ],
+    "inferred": [
+     "פגיעה בתשתיות קריטיות באוקראינה כדי לשחוק את עמידת האזרחים לקראת החורף",
+     "הרחבת תקציב הביטחון והגשת משאבים עצומים למלחמה ממושכת"
+    ],
+    "forecast": [
+     "המשך התקיפות על מתקני אנרגיה ואוכלוסייה אזרחית בתקופת החורף"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "סירוב מוחלט להכרה בשטחים הכבושים כרוסיים",
+     "השגת ערבויות ביטחוניות מוצקות והגנה על אזרחים"
+    ],
+    "inferred": [
+     "הישענות על סיוע מערבי במערכות הגנה אווירית ובתחזוקה צבאית",
+     "הכנת הקרקע למשא ומתן מדיני עתידי מול נציגים אירופאים ובינלאומיים"
+    ],
+    "forecast": [
+     "הגברת הדרישה למיירטים מתקדמים נגד טילים וניסיונות גיבוש הסכמים ביטחוניים רמת-דרג"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065397/",
+    "accessed_at": "2026-11-30T23:45:25+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/society/2227199",
+    "accessed_at": "2026-11-30T23:45:25+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4190213-russian-drone-strikes-ninestorey-apartment-building-in-kharkivs-saltivskyi-district.html",
+    "accessed_at": "2026-11-30T23:45:25+00:00"
+   }
+  ]
+ }
+}

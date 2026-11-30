@@ -1,0 +1,335 @@
+{
+ "status": "draft",
+ "received_sha256_12": "3cf47885dcae",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "initial": 5,
+   "verified": 1,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-11-30T23:38:57+00:00",
+  "window": {
+   "from": "2026-11-29T23:38:57+00:00",
+   "to": "2026-11-30T23:38:57+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "iran-202611302338"
+  },
+  "summary": "הזירה מאופיינת במתיחות צבאית וכלכלית גבוהה סביב תוכנית הגרעין ותשתיות האנרגיה באיראן, לצד לחץ כלכלי כבד וסנקציות מצד ארה\"ב ובריטניה הגורמות לקריסת המטבע האיראני. במקביל, ישראל שוקלת מהלכים צבאיים עצמאיים מול איראן בעוד ממשל טראמפ דורש יציבות פוליטית כתנאי לכל פעולה רחבה ומעדיף בשלב זה לחץ כלכלי והגנה ימית במצר הורמוז.",
+  "fronts": [
+   {
+    "name": "חזית המפרץ ומיצר הורמוז",
+    "status": "פעיל"
+   },
+   {
+    "name": "החזית הכלכלית (סנקציות ומטבע)",
+    "status": "פעיל"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-11302338-01",
+    "title": "קריסת הזרוע הבריטית של בנק ספאה האיראני",
+    "summary": "שר האוצר האמריקאי ציין כי הזרוע הבריטית של בנק ספאה האיראני קרסה בעקבות סנקציות בריטיות ושל האו\"ם.",
+    "axis": "כלכלה וסנקציות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T22:40:28+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T22:40:28+00:00",
+    "last_update_at": "2026-11-30T22:40:28+00:00",
+    "what_is_not_verified": "לא מאומתים פרטים נוספים מעבר להודעת הרשויות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_b4a599041c6f2cb6",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-treasury-secretary-says-irans-bank-sepah-has-collapsed-uk",
+      "published_at": "2026-11-30T22:40:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לונדון, בריטניה",
+      "lat": 51.5074,
+      "lon": -0.1278
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11302338-02",
+    "title": "נפילת שער הריאל האיראני לשפל",
+    "summary": "המטבע האיראני ירד לשער חסר תקדים של מעל שלושה מיליון ריאל לדולר אמריקאי.",
+    "axis": "כלכלה וסנקציות",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T20:29:26+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T20:29:26+00:00",
+    "last_update_at": "2026-11-30T22:28:54+00:00",
+    "what_is_not_verified": "ההשפעות המלאות לאורך זמן אינן מאומתות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_328aeffdf3fbdbbb",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-treasury-blames-irans-irgc-and-politicians-rials-record-low",
+      "published_at": "2026-11-30T22:28:54+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_328aeffdf3fbdbbb",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tehran-faces-fuel-shortages-rial-falls-record-low",
+      "published_at": "2026-11-30T20:29:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11302338-03",
+    "title": "דיווחים על מגעים לתקיפה ישראלית באיראן",
+    "summary": "בכירים אזוריים דיווחו כי ישראל הייתה קרובה לתקוף באיראן בשבוע שעבר אך נבלמה על ידי ממשל טראמפ ומאמצים דיפלומטיים.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T21:30:35+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T21:30:35+00:00",
+    "last_update_at": "2026-11-30T23:07:34+00:00",
+    "what_is_not_verified": "זהות הבכירים המדויקת והפרטים המלאים על השיחות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50059",
+      "published_at": "2026-11-30T23:07:34+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-reportedly-step-away-iran-attack-last-week",
+      "published_at": "2026-11-30T21:30:35+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-11302338-04",
+    "title": "הפסקות חשמל בטהראן",
+    "summary": "חברת החלוקה של טהראן הודיעה על הפסקות חשמל יומיות עקב מחסור חמור בדלק.",
+    "axis": "כלכלה ואנרגיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T20:29:26+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T20:29:26+00:00",
+    "last_update_at": "2026-11-30T20:29:26+00:00",
+    "what_is_not_verified": "היקף הנזק המלא לטווח הארוך.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_mehr_news_agency",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tehran-faces-fuel-shortages-rial-falls-record-low",
+      "published_at": "2026-11-30T20:29:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11302338-05",
+    "title": "שמע קולות פיצוצים בצ'אבאהאר ובג'אסק",
+    "summary": "נשמעו קולות פיצוצים בערים צ'אבאהאר וג'אסק בדרום איראן.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T18:48:41+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T18:48:41+00:00",
+    "last_update_at": "2026-11-30T18:48:41+00:00",
+    "what_is_not_verified": "מקור הפיצוצים אינו ידוע.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_fars_news_agency",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-irans-chabahar-and-jask",
+      "published_at": "2026-11-30T18:48:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צ'אבאהאר, איראן",
+      "lat": 25.2935,
+      "lon": 60.6469
+     },
+     {
+      "name": "ג'אסק, איראן",
+      "lat": 25.6436,
+      "lon": 57.7746
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11302338-06",
+    "title": "תקיפה אמריקאית בדרום איראן",
+    "summary": "בוצעה …",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T18:38:19+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T18:38:19+00:00",
+    "last_update_at": "2026-11-30T18:38:19+00:00",
+    "what_is_not_verified": "פרטים מלאים על תוצאות התקיפה אינם מפורטים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_src_tg_carmel",
+      "url": "https://t.me/alexmehacarmel/50052",
+      "published_at": "2026-11-30T18:38:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום איראן",
+      "lat": 35.7852,
+      "lon": 51.4358
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11302338-07",
+    "title": "תקיפת כלי שיט בלתי מאויש איראני במצר הורמוז",
+    "summary": "פיקוד מרכז של ארה\"ב תקף …",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T06:51:01+00:00",
+    "last_update_at": "2026-11-30T06:51:01+00:00",
+    "what_is_not_verified": "אין פרטים לא מאומתים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134471",
+      "published_at": "2026-11-30T06:51:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מיצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מקור הפיצוצים בצ'אבאהאר ובג'אסק אינו ידוע",
+   "ההודעות שהועברו לכאורה בטעות בוואטסאפ לגבי תכנון תקיפה ישראלית",
+   "הערכות על מידת ההשפעה המדויקת של איומי איראן על הכלכלה האמריקאית"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3109,
+    "unit": "ILS",
+    "change_pct": 0.05,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "הגנה על שלמות הטריטוריה ואיים במפרץ הפרסי",
+     "היערכות להטלת משבר כלכלי משמעותי על ארה\"ב במקרה של תקיפה"
+    ],
+    "inferred": [
+     "שימוש בשליטה במיצר הורמוז כמנוף לחץ",
+     "התמודדות עם קריסה כלכלית פנימית ומחסור בדלק"
+    ],
+    "forecast": [
+     "המשך מחאות פנימיות בשל המשבר הכלכלי",
+     "הגברת האיומים על תשתיות אזוריות"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "בחינת אפשרויות תקיפה נגד תשתיות ומתקני הגרעין באיראן"
+    ],
+    "inferred": [
+     "ניסיון להשיג אור ירוק אמריקאי לתקיפה טרם שינויים פוליטיים בארה\"ב ובקונגרס",
+     "פעילות עצמאית אפשרית למרות הסתייגות אמריקאית"
+    ],
+    "forecast": [
+     "המשך לחץ מדיני מצד הדרג המדיני בישראל לקידום פעולה צבאית"
+    ]
+   },
+   {
+    "actor": "ארה\"ב",
+    "declared": [
+     "המשך הפעלת לחץ כלכלי מקסימלי והטלת סנקציות",
+     "סיכול פעולות ימיות עוינות במצר הורמוז"
+    ],
+    "inferred": [
+     "בלימת יוזמות תקיפה ישראליות מהירות לטובת התייצבות פוליטית ומניעת זינוק במחירי האנרגיה בחורף",
+     "העדפת לחץ כלכלי ממושך על פני עימות צבאי ישיר רחב היקף"
+    ],
+    "forecast": [
+     "המשך עיצומים כלכליים ותפיסת נכסים של גופים איראניים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-irans-chabahar-and-jask",
+    "accessed_at": "2026-11-30T23:38:57+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134471",
+    "accessed_at": "2026-11-30T23:38:57+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50052",
+    "accessed_at": "2026-11-30T23:38:57+00:00"
+   }
+  ]
+ }
+}

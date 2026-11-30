@@ -2,226 +2,155 @@
 window.DB = window.DB || {};
 window.DB.war_published = {
  "yemen": {
-  "draft": "drafts/yemen/2026-11-29T1855__yemen-202611291855.json",
+  "draft": "drafts/yemen/2026-11-30T2345__yemen-202611302345.json",
   "analysis": {
    "contract_version": 1,
    "arena": "yemen",
-   "generated_at": "2026-11-29T18:55:49+00:00",
+   "generated_at": "2026-11-30T23:45:59+00:00",
    "window": {
-    "from": "2026-11-28T18:55:49+00:00",
-    "to": "2026-11-29T18:55:49+00:00"
+    "from": "2026-11-29T23:45:59+00:00",
+    "to": "2026-11-30T23:45:59+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "yemen-202611291855"
+    "name": "gemini-3.5-flash-lite",
+    "run_id": "yemen-202611302345"
    },
-   "summary": "הלחימה בתימן מסלימה כאשר החות'ים מגבירים את שיגורי הטילים לעבר ערי סעודיה ומתקני האנרגיה שלה, ומאיימים ישירות על נמלי ים סוף בעקבות תקיפות והתרעות פינוי בנמל ראס עיסא. במקביל, כוחות ממשלת תימן והקואליציה מרכזים מאמץ בלימה מול התקדמות חות'ית לעבר העיר עדן ופועלים להסרת המצור מעל תעז. בתגובה להתרחבות האיומים פרסה פקיסטן כוחות צבאיים בתוך שטח סעודיה כדי לסייע בהגנת הממלכה במסגרת בריתות הגנה אזוריות.",
+   "summary": "הלחימה בזירת תימן נמשכת ביתאת עצימות הכוללת חילופי תקיפות הדדיות בין המיליציות החות'יות לבין הקואליציה בהובלת סעודיה, המשלבות תקיפות אוויריות, שיגורי כטב\"מים וטילים לעבר מתקנים בסעודיה ובתוך שטח תימן. במקביל, מתנהלים קרבות קרקעיים והתמודדות עם משבר הומטרני ומצוקת עקירה חמורה במדינה.",
    "fronts": [
     {
-     "name": "חזית תימן–סעודיה",
-     "status": "הסלמה חריפה הכוללת ירי טילים לעבר יעדים בעומק הממלכה ותקיפות הדדיות על נמלים ותשתיות"
+     "name": "החזית הפנימית בתימן ועימותי גבול סעודיה",
+     "status": "פעיל"
     },
     {
-     "name": "חזית מחוז עדן ודרום תימן",
-     "status": "התקדמות כוחות חות'יים לעבר בירת הממשלה הזמנית, תוך הצבת קו אדום צבאי מצד הקואליציה"
-    },
-    {
-     "name": "חזית תעז",
-     "status": "מצור חות'י מתמשך וחילופי אש שמובילים לנפגעים בקרב אזרחים"
-    },
-    {
-     "name": "חזית ים סוף ומצר באב אל-מנדב",
-     "status": "מתיחות ואיומים חות'יים לפגיעה בנמלי החוף הסעודיים לצד איומים על נתיבי השיט לאחר נסיגת כוחות ממשלתיים"
+     "name": "זירת הים האדום ומפרץ עדן",
+     "status": "פעיל"
     }
    ],
    "events": [
     {
-     "id": "YEMEN-11291855-01",
-     "title": "התרעת פינוי ותקיפת נמל ראס עיסא לצד איומי חות'ים על נמלי סעודיה",
-     "summary": "הקואליציה בהובלת סעודיה קראה לאזרחים להתפנות מנמל ראס עיסא ולאחר מכן דווח על תקיפתו. בתגובה איימו החות'ים לתקוף נמלים סעודיים לאורך ים סוף ובראשם נמל ג'דה.",
-     "axis": "העימות בין החות'ים לקואליציה הסעודית",
-     "claim_type": "statement",
+     "id": "YEMEN-11302345-01",
+     "title": "תקיפת מתקן גז בחמיש משיט",
+     "summary": "החות'ים לקחו אחריות על תקיפת מתקן גז פרטי בחמיש משיט באמצעות כטב\"מ, וקואליציית המדינות בהובלת סעודיה אישרה שנגרמה שריפה מוגבלת ללא נפגעים.",
+     "axis": "תימן והחות'ים",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-29T00:00:00+00:00",
+     "occurred_at": "2026-11-30T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-30T15:29:36+00:00",
+     "last_update_at": "2026-11-30T21:22:13+00:00",
+     "what_is_not_verified": "היקף הנזק המדויק מעבר לדיווח על שריפה מוגבלת",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "fh_d84c109dde7a82a5",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia",
+       "published_at": "2026-11-30T21:22:13+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "fh_d84c109dde7a82a5",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-gas-facility-khamis-mushait-attacked-houthis",
+       "published_at": "2026-11-30T19:44:21+00:00"
+      },
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "fh_d84c109dde7a82a5",
+       "url": "https://www.sabanew.net/viewstory/156817",
+       "published_at": "2026-11-30T19:42:57+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "fh_d84c109dde7a82a5",
+       "url": "https://www.newarab.com/news/houthi-says-proposal-sent-oman-intl-force-enter-gaza",
+       "published_at": "2026-11-30T15:29:36+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "חמיש משיט, סעודיה",
+       "lat": 18.3,
+       "lon": 42.7333
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-11302345-02",
+     "title": "תקיפות אוויריות נרחבות ברחבי תימן",
+     "summary": "דובר צבא החות'ים דיווח כי הקואליציה בהובלת סעודיה ביצעה עשרות תקיפות אוויריות באזורים שונים בתימן, בהם הבירה צנעא ומספר מחוזות.",
+     "axis": "תימן והחות'ים",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-30T00:00:00+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-11-29T09:42:08+00:00",
-     "last_update_at": "2026-11-29T15:08:11+00:00",
-     "what_is_not_verified": "היקף הנזק או תוצאות התקיפה בנמל ראס עיסא טרם פורטו באופן מאומת",
+     "first_reported_at": "2026-11-30T19:19:20+00:00",
+     "last_update_at": "2026-11-30T19:19:20+00:00",
+     "what_is_not_verified": "מספר נפגעים האזרחיים המדויק",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-launched-90-air-attacks-across-yemen",
+       "published_at": "2026-11-30T19:19:20+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "צנעא, תימן",
+       "lat": 15.3539,
+       "lon": 44.2059
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-11302345-03",
+     "title": "השתלטות חמושים על אוניית מכולות במפרץ עדן",
+     "summary": "שישה שודדי ים חמושים עלו על אוניית מכולות והשתלטו עליה בקצרה במפרץ עדן במהלך סוף השבוע, בטרם הצליח הצוות להשתלט מחדש על כלי השיט.",
+     "axis": "תימן והחות'ים",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-30T18:25:51+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-30T18:25:51+00:00",
+     "last_update_at": "2026-11-30T18:25:51+00:00",
+     "what_is_not_verified": "זהותם המדויקת של שודדי הים והקשר שלהם לכוחות מאורגנים",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_gcaptain",
        "source_root_id": "or_unknown_origin",
-       "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
-       "published_at": "2026-11-29T15:08:11+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/saudi-coalition-issues-yemen-evacuation-warning",
-       "published_at": "2026-11-29T12:58:54+00:00"
-      },
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134427",
-       "published_at": "2026-11-29T09:42:08+00:00"
+       "url": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
+       "published_at": "2026-11-30T18:25:51+00:00"
       }
      ],
      "places": [
       {
-       "name": "ראס עיסא, תימן",
-       "lat": 15.1885,
-       "lon": 42.6625
-      },
-      {
-       "name": "ג'דה, סעודיה",
-       "lat": 21.5504,
-       "lon": 39.1742
+       "name": "מפרץ עדן",
+       "lat": 12.6147,
+       "lon": 47.5063
       }
      ]
     },
     {
-     "id": "YEMEN-11291855-02",
-     "title": "שיגורי טילים לעבר סעודיה ויירוטים מעל ריאד ואזורי החוף",
-     "summary": "מערכות ההגנה של סעודיה יירטו טילים בליסטיים וטילי שיוט ששוגרו לעבר ריאד, המחוז המזרחי ואל-שוקאיק, לאחר שהחות'ים טענו לתקיפת נמל התעופה הבינלאומי בריאד ומתקני אנרגיה בג'אזאן.",
-     "axis": "תקיפות החות'ים נגד סעודיה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-28T22:32:40+00:00",
-     "last_update_at": "2026-11-29T12:58:54+00:00",
-     "what_is_not_verified": "מידת הפגיעה המדויקת במתקנים הסעודיים מעבר לדיווח על נפגעים בבית הזיקוק בג'אזאן",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/saudi-coalition-issues-yemen-evacuation-warning",
-       "published_at": "2026-11-29T12:58:54+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-684",
-       "published_at": "2026-11-29T07:53:08+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/saudi-arabia-intercepts-missiles-houthis-claim-attacks",
-       "published_at": "2026-11-28T22:32:40+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ריאד, סעודיה",
-       "lat": 24.6389,
-       "lon": 46.716
-      },
-      {
-       "name": "ג'אזאן, סעודיה",
-       "lat": 16.8947,
-       "lon": 42.558
-      },
-      {
-       "name": "אל-שוקאיק, סעודיה",
-       "lat": 17.7218,
-       "lon": 42.026
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-11291855-03",
-     "title": "הצבת כוחות צבא פקיסטניים בשטחי ערב הסעודית",
-     "summary": "פקיסטן הודיעה רשמית על שליחת כוחות צבאיים לשטח ערב הסעודית כדי לסייע בחיזוק מערכי ההגנה של הממלכה מול התקפות המורדים החות'ים, בהתאם להסכמי הגנה הדדיים.",
-     "axis": "הקואליציה להגנת סעודיה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-28T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-29T09:27:12+00:00",
-     "last_update_at": "2026-11-29T17:34:13+00:00",
-     "what_is_not_verified": "היקף הכוחות הפקיסטניים ומיקומם המדויק בתוך סעודיה לא פורטו",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_france24",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
-       "published_at": "2026-11-29T17:34:13+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
-       "published_at": "2026-11-29T16:23:21+00:00"
-      },
-      {
-       "source_id": "src_france24",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
-       "published_at": "2026-11-29T10:27:14+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/pakistan-will-send-troops-saudi-arabia-bolster-defences",
-       "published_at": "2026-11-29T09:27:12+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "רוואלפינדי, פקיסטן",
-       "lat": 33.5915,
-       "lon": 73.0537
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-11291855-04",
-     "title": "הצהרת הקואליציה על קו אדום בעדן ותנאי לסיום הלחימה",
-     "summary": "דובר הקואליציה הצהיר כי המלחמה תוכל להסתיים אם החות'ים יקבלו את מתווה האו\"ם, אך הדגיש כי סעודיה הציבה קו אדום להגנה על בירת הממשלה הזמנית בעדן מול התקדמות החות'ים.",
-     "axis": "המאמץ המדיני והצבאי סביב עדן",
+     "id": "YEMEN-11302345-04",
+     "title": "קריאה להפגנת ענק של מועצת המעבר הדרומית בעדן",
+     "summary": "מועצת המעבר הדרומית בתימן קיימה קריאה לצעדת עונים המונית בעיר הדרומית עדן לרגל ציון יום השנה לעצמאות דרום תימן לשם הפגנת כוח פוליטי.",
+     "axis": "תימן והחות'ים",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-11-29T00:00:00+00:00",
+     "occurred_at": "2026-11-30T00:00:00+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-11-29T10:46:26+00:00",
-     "last_update_at": "2026-11-29T13:40:35+00:00",
-     "what_is_not_verified": "עמדת החות'ים הרשמית העדכנית ביחס לתנאי מתווה האו\"ם שצוין",
+     "first_reported_at": "2026-11-30T14:59:25+00:00",
+     "last_update_at": "2026-11-30T14:59:25+00:00",
+     "what_is_not_verified": "היקף ההשתתפות בפועל בצעדה",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-       "published_at": "2026-11-29T13:40:35+00:00"
-      },
-      {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
-       "published_at": "2026-11-29T13:12:25+00:00"
-      },
-      {
        "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/yemen-war-can-end-tomorrow-if-houthis-come-table",
-       "published_at": "2026-11-29T12:30:06+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition",
-       "published_at": "2026-11-29T10:47:11+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
-       "published_at": "2026-11-29T10:46:26+00:00"
+       "url": "https://www.newarab.com/news/yemens-stc-calls-mass-independence-rally-aden",
+       "published_at": "2026-11-30T14:59:25+00:00"
       }
      ],
      "places": [
@@ -233,98 +162,72 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "YEMEN-11291855-05",
-     "title": "מתקפה נרחבת של צבא תימן נגד יעדים חות'יים",
-     "summary": "דובר כוחות הממשלה בתימן הודיע על ביצוע מאות תקיפות נגד עמדות, ביצורים וכוחות תגבורת של החות'ים, וטען לעשרות נפגעים ופגיעה בכלים מבצעיים.",
-     "axis": "הלחימה הפנימית בתימן",
-     "claim_type": "incident",
+     "id": "YEMEN-11302345-05",
+     "title": "פעולות פינוי נשקים וסילוק מוקשים בתימן",
+     "summary": "פרויקט מסאם דיווח על פינוי אלפי מוקשים שהונחו על ידי המיליציות החות'יות במהלך השבוע.",
+     "axis": "תימן והחות'ים",
+     "claim_type": "data",
      "lifecycle": "active",
-     "occurred_at": "2026-11-29T00:00:00+00:00",
+     "occurred_at": "2026-11-30T06:07:17+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-11-29T15:48:43+00:00",
-     "last_update_at": "2026-11-29T17:09:55+00:00",
-     "what_is_not_verified": "מספר הנפגעים והאבדות בקרב החות'ים מבוסס על הודעת צד אחד בלבד ולא אומת על ידי מקור עצמאי",
+     "first_reported_at": "2026-11-30T06:07:17+00:00",
+     "last_update_at": "2026-11-30T06:07:17+00:00",
+     "what_is_not_verified": "לא מאומת",
      "is_new_in_window": true,
      "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-government-forces-say-killed-123-houthis",
-       "published_at": "2026-11-29T17:09:55+00:00"
-      },
       {
        "source_id": "src_saba_aden",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/156731",
-       "published_at": "2026-11-29T15:48:43+00:00"
+       "url": "https://www.sabanew.net/viewstory/156777",
+       "published_at": "2026-11-30T06:07:17+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "YEMEN-11291855-06",
-     "title": "טענות לתקיפות אוויריות במחוזות אל-בידא ואל-ג'וף",
-     "summary": "החות'ים טענו כי מטוסי הקואליציה ביצעו תקיפות אוויריות באזורים הרריים במחוזות אל-בידא ואל-ג'וף, ללא אישור רשמי של הקואליציה לדיווחים אלה.",
-     "axis": "הלחימה הפנימית בתימן",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-29T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-29T12:16:59+00:00",
-     "last_update_at": "2026-11-29T12:16:59+00:00",
-     "what_is_not_verified": "קיום התקיפות בפועל והיקפן לא אושרו בידי הקואליציה",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-air-strikes-struck-multiple-areas-yemen",
-       "published_at": "2026-11-29T12:16:59+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "YEMEN-11291855-07",
-     "title": "פגיעה באזרחים בהפגזה וצליפה בעיר תעז",
-     "summary": "סוכנות הידיעות המזוהה עם ממשלת תימן דיווחה על פציעתם של מספר אזרחים, מרביתם ילדים, כתוצאה מפעילות ירי והפגזות של חות'ים בעיר תעז הנמצאת תחת מצור.",
-     "axis": "הלחימה הפנימית בתימן",
+     "id": "YEMEN-11302345-06",
+     "title": "חילופי תקיפות הדדיות בין החות'ים לקואליציה הסעודית",
+     "summary": "החות'ים והקואליציה בהובלת סעודיה החליפו סדרת תקיפות שכללו ירי טילים וכטב\"מים מצד החות'ים לעבר מטרות בסעודיה ותקיפות אוויריות נגד נמל ראס עיסา בתימן.",
+     "axis": "תימן והחות'ים",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-29T12:30:06+00:00",
+     "occurred_at": "2026-11-30T01:02:30+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-29T12:30:06+00:00",
-     "last_update_at": "2026-11-29T18:47:14+00:00",
-     "what_is_not_verified": "פרטי הנפגעים והאירוע המדויקים לא אומתו באופן בלתי תלוי מעבר לכותרת סוכנות הידיעות",
+     "first_reported_at": "2026-11-30T01:02:30+00:00",
+     "last_update_at": "2026-11-30T01:02:30+00:00",
+     "what_is_not_verified": "מלוא היקף הפגיעות בכלל המתקנים שהותקפו",
      "is_new_in_window": true,
      "reports": [
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/156750",
-       "published_at": "2026-11-29T18:47:14+00:00"
-      },
       {
        "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/yemen-war-can-end-tomorrow-if-houthis-come-table",
-       "published_at": "2026-11-29T12:30:06+00:00"
+       "url": "https://www.newarab.com/news/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings",
+       "published_at": "2026-11-30T01:02:30+00:00"
       }
      ],
      "places": [
       {
-       "name": "תעז, תימן",
-       "lat": 13.5752,
-       "lon": 44.0215
+       "name": "ג'דה, סעודיה",
+       "lat": 21.5504,
+       "lon": 39.1742
+      },
+      {
+       "name": "ראס עיסא, תימן",
+       "lat": 15.1885,
+       "lon": 42.6625
+      },
+      {
+       "name": "ריאד, סעודיה",
+       "lat": 24.6389,
+       "lon": 46.716
       }
      ]
     }
    ],
    "not_verified": [
-    "טענת צבא תימן על הריגת 123 מפקדים ולוחמים חות'יים והשמדת 72 כלים מבצעיים",
-    "טענות החות'ים על תקיפות אוויריות של הקואליציה במחוזות אל-בידא ואל-ג'וף שלא קיבלו אישור מהקואליציה",
-    "מידת הנזק המדויקת שנגרמה בנמל ראס עיסא כתוצאה מתקיפת הקואליציה",
-    "גודל והרכב הכוח הצבאי שפקיסטן שלחה לתוך שטח ערב הסעודית"
+    "היקף הנזק המדויק במתקני הגז שהותקפו בסעודיה",
+    "מספר נפגעים האזרחיים המדויק בתקיפות האוויריות בתימן",
+    "זהותם המדויקת של שודדי הים במפרץ עדן והקשר האפשרי שלהם לכוחות חות'יים"
    ],
    "map": {
     "confidence": "low",
@@ -335,138 +238,90 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.3094,
+     "value": 3.3109,
      "unit": "ILS",
-     "change_pct": -0.54,
+     "change_pct": 0.05,
      "source_id": "src_ecb",
-     "as_of": "2026-11-27T15:00:00+00:00"
+     "as_of": "2026-11-30T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
-     "actor": "ערב הסעודית והקואליציה",
+     "actor": "החות'ים",
      "declared": [
-      "הגנה על הבירה הזמנית עדן ומניעת נפילתה לידי המורדים",
-      "הפעלת לחץ צבאי שיוביל את החות'ים לשולחן המשא ומתן במסגרת מתווה האו\"ם",
-      "שלילת איומים על חופש השיט בדרום ים סוף ובמצר באב אל-מנדב"
+      "תגובה על התוקפנות והפשעים של הקואליציה בתימן",
+      "פגיעה במתקנים כלכליים וצבאיים בסעודיה"
      ],
      "inferred": [
-      "מניעת פגיעה במעמדה הכלכלי ובמיזמי הפיתוח והאירועים הבינלאומיים המתוכננים בה עקב ירי טילים שבועי",
-      "גיוס בריתות צבאיות אזוריות עם מדינות כפקיסטן לעיבוי ההגנה בשטחה מבלי לשקוע בלחימה יבשתית נרחבת"
+      "הפעלת לחץ על סעודיה באמצעות פגיעה בתשתיות אנרגיה כדי להביא להפסקת הלחימה בתנאים שלהם"
      ],
      "forecast": [
-      "המשך תקיפות ממוקדות בתשתיות ובנמלים שבשליטת החות'ים לצד תגבור מערכי היירוט האוויריים",
-      "היערכות להמשך הלחימה אל תוך השנה הבאה תוך התמקדות בבלימת התקדמות החות'ים לדרום תימן"
+      "המשך שיגור כטב\"מים וטילים לעבר מטרות בתוך סעודיה ובמרחב הימי"
      ]
     },
     {
-     "actor": "התנועה החות'ית",
+     "actor": "הקואליציה בהובלת סעודיה",
      "declared": [
-      "תקיפת כלל הנמלים הסעודיים בים סוף, כולל ג'דה, בתגובה לפגיעה במתקנים בשליטתם",
-      "המשך פגיעה בשדות תעופה, בתי זיקוק ותחנות כוח בעומק סעודיה"
+      "הגנה על תשתיות אנרגיה ומדינה מפני תקיפות חות'יות",
+      "פגיעה במערכי הטילים והכטב\"מים של החות'ים"
      ],
      "inferred": [
-      "הפעלת לחץ כלכלי ישיר על ריאד כדי לכפות עליה הפסקת תקיפות אוויר וויתורים פוליטיים",
-      "מינוף היתרון הטריטוריאלי בתימן לכיבוש מוקדי שלטון מרכזיים בדרום ובראשם עדן"
+      "בלימת ההתקפות החות'יות על ידי השמדת יכולות צבאיות ונמלים בשליטתם בתימן"
      ],
      "forecast": [
-      "המשך ניסיונות שיגור של טילים וכטב\"מים לעבר מתקני אנרגיה ונמלים בעומק שטח סעודיה",
-      "החרפת הלחץ הצבאי על פאתי עדן וסביב העיר תעז תוך התעלמות מיוזמות מדיניות של האו\"ם"
-     ]
-    },
-    {
-     "actor": "ממשלת תימן המוכרת בינלאומית",
-     "declared": [
-      "הגנה על הבירה הזמנית עדן והסרת המצור מעל העיר תעז",
-      "פגיעה בריכוזי כוחות, ביצורים וציוד לחימה של החות'ים"
-     ],
-     "inferred": [
-      "בלימת קריסה טוטאלית בדרום המדינה לאחר נסיגות קודמות בסמוך למצר באב אל-מנדב",
-      "תלות מוחלטת בסיוע אווירי וצבאי של סעודיה ובעלות בריתה לשמירה על נכסיה המעטים שנותרו"
-     ],
-     "forecast": [
-      "התמקדות בלחימת מגננה סביב עדן ותעז תוך קושי ממשי להשיב שטחים שאבדו בצפון המדינה"
+      "המשך תקיפות אוויריות נגד יעדים חות'יים בתימן כתגובה לשיגורים"
      ]
     }
    ],
    "sources_cited": [
     {
-     "source_id": "src_aljazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
-     "accessed_at": "2026-11-29T18:55:49+00:00"
-    },
-    {
-     "source_id": "src_almonitor",
-     "url": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
-     "accessed_at": "2026-11-29T18:55:49+00:00"
-    },
-    {
-     "source_id": "src_france24",
-     "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
-     "accessed_at": "2026-11-29T18:55:49+00:00"
-    },
-    {
      "source_id": "src_gcaptain",
-     "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
-     "accessed_at": "2026-11-29T18:55:49+00:00"
+     "url": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
+     "accessed_at": "2026-11-30T23:45:59+00:00"
     },
     {
      "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-air-strikes-struck-multiple-areas-yemen",
-     "accessed_at": "2026-11-29T18:55:49+00:00"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-launched-90-air-attacks-across-yemen",
+     "accessed_at": "2026-11-30T23:45:59+00:00"
     },
     {
      "source_id": "src_newarab",
-     "url": "https://www.newarab.com/news/yemen-war-can-end-tomorrow-if-houthis-come-table",
-     "accessed_at": "2026-11-29T18:55:49+00:00"
+     "url": "https://www.newarab.com/news/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings",
+     "accessed_at": "2026-11-30T23:45:59+00:00"
     },
     {
      "source_id": "src_saba_aden",
-     "url": "https://www.sabanew.net/viewstory/156750",
-     "accessed_at": "2026-11-29T18:55:49+00:00"
-    },
-    {
-     "source_id": "src_tg_abualiexpress",
-     "url": "https://t.me/abualiexpress/134427",
-     "accessed_at": "2026-11-29T18:55:49+00:00"
+     "url": "https://www.sabanew.net/viewstory/156777",
+     "accessed_at": "2026-11-30T23:45:59+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-11-29T00:49:42+00:00",
+  "previous_generated_at": "2026-11-29T18:55:49+00:00",
   "changes": {
-   "YEMEN-11291855-01": {
+   "YEMEN-11302345-01": {
+    "kind": "new"
+   },
+   "YEMEN-11302345-02": {
     "kind": "possible",
-    "prev": "טענות החות'ים לתקיפות נרחבות נגד תשתיות אנרגיה ושדות תעופה בסעודיה",
+    "prev": "טענות לתקיפות אוויריות במחוזות אל-בידא ואל-ג'וף",
     "score": 0.467
    },
-   "YEMEN-11291855-02": {
-    "kind": "same",
-    "from": "shared_root",
-    "to": "shared_root",
-    "prev": "יירוט טיל בליסטי לעבר מתקני התפלה וכוח באל-שוקייק",
-    "score": 1.0
-   },
-   "YEMEN-11291855-03": {
+   "YEMEN-11302345-03": {
     "kind": "new"
    },
-   "YEMEN-11291855-04": {
-    "kind": "new"
-   },
-   "YEMEN-11291855-05": {
-    "kind": "new"
-   },
-   "YEMEN-11291855-06": {
+   "YEMEN-11302345-04": {
     "kind": "possible",
-    "prev": "מבצע תקיפות אוויריות נרחב של הקואליציה בתימן",
-    "score": 0.467
+    "prev": "הצהרת הקואליציה על קו אדום בעדן ותנאי לסיום הלחימה",
+    "score": 0.633
    },
-   "YEMEN-11291855-07": {
-    "kind": "same",
-    "from": "shared_root",
-    "to": "shared_root",
-    "prev": "פציעת אזרחים בהפגזות בתעז",
-    "score": 0.817
+   "YEMEN-11302345-05": {
+    "kind": "new"
+   },
+   "YEMEN-11302345-06": {
+    "kind": "possible",
+    "prev": "התרעת פינוי ותקיפת נמל ראס עיסא לצד איומי חות'ים על נמלי סעודיה",
+    "score": 0.633
    }
   }
  },
@@ -1616,152 +1471,92 @@ window.DB.war_published = {
   }
  },
  "north": {
-  "draft": "drafts/north/2026-11-30T0054__north-202611300054.json",
+  "draft": "drafts/north/2026-11-30T2348__north-202611302348.json",
   "analysis": {
    "contract_version": 1,
    "arena": "north",
-   "generated_at": "2026-11-30T00:54:34+00:00",
+   "generated_at": "2026-11-30T23:48:52+00:00",
    "window": {
-    "from": "2026-11-29T00:54:34+00:00",
-    "to": "2026-11-30T00:54:34+00:00"
+    "from": "2026-11-29T23:48:52+00:00",
+    "to": "2026-11-30T23:48:52+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "north-202611300054"
+    "name": "gemini-3.5-flash-lite",
+    "run_id": "north-202611302348"
    },
-   "summary": "בגזרה הדרומית של לבנון נמשכות תקיפות צה\"ל בארטילריה, מהאוויר ובהריסת מבנים, בעוד התושבים המקומיים וצבא לבנון מנסים לקדם חזרה לכפרים המפונים. במקביל, השלטונות בביירות בוחנים צעדים להגבלת גורמים חות'יים שפעלו בשיתוף חיזבאללה. בסוריה נתקל הממשל הזמני בהתנגדות מצד פלגים זרים חמושים לניסיונות פירוקם ושילובם בצבא סדיר.",
+   "summary": "הזירה הצפונית מתאפיינת בפעילות צבאית נמשכת של ישראל בדרום לבנון ובלב בקעת הלבנון המכוונת נגד תשתיות חיזבאללה, לצד התפתחויות פוליטיות ומשפטיות בלבנון הכוללות מעצר גנרלים סורים לשעבר ודיונים בינלאומיים על עתיד נוכחות יוניפי\"ל והסדרי הביטחון בגבול. במקביל, מתקיימים מהלכי הידוק פיקוח פנימיים בלבנון הכוללים השעיית אישורי נשק.",
    "fronts": [
     {
-     "name": "דרום לבנון - גבול ישראל",
-     "status": "לחימה בעצימות מוגבלת, תקיפות צה\"ל ומאמצי שיבת תושבים לבנונים"
+     "name": "החזית הישראלית-לבנונית",
+     "status": "פעיל - תקיפות אוויריות וארטילריות של צה\"ל מול תשתיות חיזבאללה"
     },
     {
-     "name": "פנים סוריה (אידליב והמרכז)",
-     "status": "מתיחות פנימית ועימותים סביב פירוק פלגים ומיזוגם בצבא המעבר"
-    },
-    {
-     "name": "עורף צפון ישראל",
-     "status": "שיבת תושבים ליישובים ודרישה לביטחון ולשקיפות מול השלטון"
+     "name": "הזירה הפנים-לבנונית",
+     "status": "מתיחות פוליטית ומשפטית, מעצר מבוקשים והגבלות ביטחון פנים"
     }
    ],
    "events": [
     {
-     "id": "NORTH-11300054-01",
-     "title": "פעילות צבאית ותקיפות של צה\"ל בדרום לבנון",
-     "summary": "כוחות צה\"ל ביצעו ירי ארטילרי, תקיפות מהאוויר, פיצוץ כטב\"ם בפאתי נבטיה אל-פוקא, פעולת הריסה בכפר תבנית והטלת פצצות עשן ותאורה באזורים שונים בדרום לבנון.",
-     "axis": "ישראל - לבנון",
+     "id": "NORTH-11302348-01",
+     "title": "מעצר בסאם אל-חסן בביירות",
+     "summary": "כוחות הביטחון בלבנון עצרו את בסאם אל-חסן, יועץ צבאי לשעבר של נשיא סוריה המודח בשאר אל-אסד, בעקבות צו מעצר שissued צרפת בקשר למתקפות נשק כימי בשנת 2013.",
+     "axis": "לבנון-סוריה-צרפת",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-29T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-29T12:55:49+00:00",
-     "last_update_at": "2026-11-29T22:48:02+00:00",
-     "what_is_not_verified": "היקף הנזק או הנפגעים בפעולות צה\"ל לא פורט.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_maariv",
-       "source_root_id": "fh_c346551d645e2baf",
-       "url": "https://www.maariv.co.il/breaking-news/article-1393621",
-       "published_at": "2026-11-29T22:48:02+00:00"
-      },
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "fh_c346551d645e2baf",
-       "url": "https://english.almanar.com.lb/article/156932/",
-       "published_at": "2026-11-29T14:23:26+00:00"
-      },
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "fh_c346551d645e2baf",
-       "url": "https://english.almanar.com.lb/article/156872/",
-       "published_at": "2026-11-29T12:58:07+00:00"
-      },
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "fh_e7fd5b1515fff722",
-       "url": "https://english.almanar.com.lb/article/156862/",
-       "published_at": "2026-11-29T12:56:41+00:00"
-      },
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "fh_38e0ee345765a250",
-       "url": "https://english.almanar.com.lb/article/156852/",
-       "published_at": "2026-11-29T12:55:49+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "נבטיה אל-פוקא, לבנון",
-       "lat": 33.3619,
-       "lon": 35.4987
-      },
-      {
-       "name": "כפר תבנית, לבנון",
-       "lat": 33.3519,
-       "lon": 35.5186
-      }
-     ]
-    },
-    {
-     "id": "NORTH-11300054-02",
-     "title": "התכנסויות תושבים וסיור צבאי לבנוני בדרום לבנון",
-     "summary": "עשרות אזרחים התכנסו בנבטיה אל-פוקא ובכניסה לחדאת'א בדרישה להסיר הגבלות ולשוב לבתיהם, בעוד מפקד צבא לבנון ערך סיור לבחינת סידורי האבטחה להקלת שיבת התושבים.",
-     "axis": "דרום לבנון",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-29T00:00:00+00:00",
+     "occurred_at": "2026-11-30T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-29T11:02:37+00:00",
-     "last_update_at": "2026-11-29T14:23:26+00:00",
-     "what_is_not_verified": "מועד החזרה הקבועה של התושבים לאזור.",
+     "first_reported_at": "2026-11-30T11:24:37+00:00",
+     "last_update_at": "2026-11-30T19:46:33+00:00",
+     "what_is_not_verified": "ההסגרה העתידית לצרפת לא מאומתת באופן סופי.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_almanar",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.almanar.com.lb/article/156932/",
-       "published_at": "2026-11-29T14:23:26+00:00"
+       "source_id": "src_almonitor",
+       "source_root_id": "or_reuters_sources",
+       "url": "https://www.al-monitor.com/originals/2026/11/assad-adviser-wanted-over-2013-chemical-attacks-arrested-beirut-sources-say",
+       "published_at": "2026-11-30T19:46:33+00:00"
+      },
+      {
+       "source_id": "src_bbc",
+       "source_root_id": "or_reuters_sources",
+       "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-11-30T19:37:09+00:00"
+      },
+      {
+       "source_id": "src_anadolu",
+       "source_root_id": "or_reuters_sources",
+       "url": "https://www.aa.com.tr/en/middle-east/lebanon-arrests-syrian-ex-general-ahead-of-deportation-to-syria/4143178",
+       "published_at": "2026-11-30T16:58:51+00:00"
+      },
+      {
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_reuters_sources",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+       "published_at": "2026-11-30T16:49:35+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_reuters_sources",
+       "url": "https://www.newarab.com/news/lebanon-arrests-former-assad-aide-over-2013-chemical-attack",
+       "published_at": "2026-11-30T16:21:51+00:00"
+      },
+      {
+       "source_id": "src_ynet",
+       "source_root_id": "or_reuters_sources",
+       "url": "https://www.ynet.co.il/news/article/bkdysbijmg",
+       "published_at": "2026-11-30T16:17:01+00:00"
+      },
+      {
+       "source_id": "src_israelhayom",
+       "source_root_id": "or_reuters_sources",
+       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21966552",
+       "published_at": "2026-11-30T15:58:33+00:00"
       },
       {
        "source_id": "src_lbci",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/970156/lebanese-army-chief-inspects-security-measures-in-nabatieh-al-fawqa-to/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970156",
-       "published_at": "2026-11-29T11:02:37+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "נבטיה אל-פוקא, לבנון",
-       "lat": 33.3619,
-       "lon": 35.4987
-      },
-      {
-       "name": "חדאת'א, לבנון",
-       "lat": 33.165,
-       "lon": 35.3916
-      }
-     ]
-    },
-    {
-     "id": "NORTH-11300054-03",
-     "title": "בחינת צעדים בלבנון נגד פעילות גורמים חות'יים",
-     "summary": "הרשויות בלבנון בוחנות הטלת חובת אשרות כניסה לאזרחים תימנים והפסקת פעילות משרדי ערוץ אל-מסירה של החות'ים בדרום ביירות, ברקע בדיקת קשרי האימונים והלוגיסטיקה מול חיזבאללה.",
-     "axis": "לבנון פנים וחוץ",
-     "claim_type": "assessment",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-29T17:22:01+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-29T17:22:01+00:00",
-     "last_update_at": "2026-11-29T17:22:01+00:00",
-     "what_is_not_verified": "האם הצעדים אושרו ויושמו בפועל על ידי הממשלה בלבנון.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/lebanon-weighs-yemeni-visa-curbs-al-masirah-tv-closure-report",
-       "published_at": "2026-11-29T17:22:01+00:00"
+       "source_root_id": "or_reuters_sources",
+       "url": "https://www.lbcgroup.tv/news/lebanon-news/970332/lebanon-arrests-syria-ex-general-wanted-by-france-security-official-to/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970332",
+       "published_at": "2026-11-30T11:24:37+00:00"
       }
      ],
      "places": [
@@ -1773,62 +1568,108 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "NORTH-11300054-04",
-     "title": "קשיים באיחוד הפלגים החמושים לצבא סדיר בסוריה",
-     "summary": "ממשלת המעבר בסוריה בראשות אחמד א-שרע פועלת לפרק פלגים חמושים ולמזגם בצבא לאומי, אך נתקלת בהתנגדות ופיצול בקרב יחידות ג'יהאדיסטיות של יוצאי אוזבקיסטן.",
-     "axis": "סוריה פנים",
-     "claim_type": "data",
+     "id": "NORTH-11302348-02",
+     "title": "תקיפות צה\"ל בדרום לבנון",
+     "summary": "כוחות צה\"ל ביצעו תקיפות אוויריות, ירי ארטילרי, הפצצות רחפנים ופעולות הריסה באזורים שונים בדרום לבנון.",
+     "axis": "ישראל-לבנון",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-29T14:03:39+00:00",
+     "occurred_at": "2026-11-30T00:00:00+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-11-29T14:03:39+00:00",
-     "last_update_at": "2026-11-29T14:03:39+00:00",
-     "what_is_not_verified": "מספרם המדויק של הלוחמים הזרים שנותרו בסוריה שנוי במחלוקת בין מקורות שונים.",
+     "first_reported_at": "2026-11-30T13:13:49+00:00",
+     "last_update_at": "2026-11-30T16:00:29+00:00",
+     "what_is_not_verified": "היקף הנזק המלא והנפגעים אינם מפורטים.",
      "is_new_in_window": true,
      "reports": [
       {
+       "source_id": "src_almanar",
+       "source_root_id": "or_al_manar_reporter",
+       "url": "https://english.almanar.com.lb/article/157377/",
+       "published_at": "2026-11-30T16:00:29+00:00"
+      },
+      {
        "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50004",
-       "published_at": "2026-11-29T14:03:39+00:00"
+       "source_root_id": "or_al_manar_reporter",
+       "url": "https://t.me/alexmehacarmel/50042",
+       "published_at": "2026-11-30T13:22:33+00:00"
+      },
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "or_al_manar_reporter",
+       "url": "https://english.almanar.com.lb/article/157342/",
+       "published_at": "2026-11-30T13:13:49+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "NORTH-11302348-03",
+     "title": "השעיית אישורי נשיאת נשק ונסיעה בלבנון",
+     "summary": "משרד ההגנה והצבא בלבנון הודיעו על השעיית אישורי נשיאת נשק ואישורי הקלת נסיעה בכל רחבי המדינה החל מ-1 בדצמבר.",
+     "axis": "לבנון פנים",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-30T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-11-30T09:50:20+00:00",
+     "last_update_at": "2026-11-30T11:32:10+00:00",
+     "what_is_not_verified": "דבר לא מאומת מעבר להודעות הרשמיות.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_lbci",
+       "source_root_id": "fh_3d823311b184d382",
+       "url": "https://www.lbcgroup.tv/news/lebanon-news/970335/lebanese-army-suspends-travel-facilitation-permits-nationwide/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970335",
+       "published_at": "2026-11-30T11:32:10+00:00"
+      },
+      {
+       "source_id": "src_lbci",
+       "source_root_id": "fh_a49ac78b2d0094eb",
+       "url": "https://www.lbcgroup.tv/news/lebanon-news/970319/lebanon-suspends-gun-carrying-permits-nationwide-as-of-december-1/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970319",
+       "published_at": "2026-11-30T09:50:20+00:00"
       }
      ],
      "places": [
       {
-       "name": "אידליב, סוריה",
-       "lat": 35.9302,
-       "lon": 36.6353
+       "name": "לבנון",
+       "lat": 40.3757,
+       "lon": -76.4626
       }
      ]
     },
     {
-     "id": "NORTH-11300054-05",
-     "title": "דרישת תושבי גבול הצפון בישראל להסכם חדש מול המדינה",
-     "summary": "מרבית תושבי גבול הצפון ששבו לבתיהם לאחר הלחימה דורשים שינוי מהותי במערכת היחסים מול מוסדות המדינה ושקיפות מלאה לגבי המצב הביטחוני.",
-     "axis": "ישראל - עורף הצפון",
-     "claim_type": "statement",
+     "id": "NORTH-11302348-04",
+     "title": "תקיפת משגרים של חיזבאללה בעין אל-טינה",
+     "summary": "חיל האוויר הישראלי תקף תשתיות שיגור מוכנות של חיזבאללה באזור עין אל-טינה בבקעת הלבנון המערבית.",
+     "axis": "ישראל-לבנון",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-29T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-29T22:03:00+00:00",
-     "last_update_at": "2026-11-29T22:03:00+00:00",
-     "what_is_not_verified": "שיעור התושבים המדויק שחזר לבתיו לא צוין במספרים.",
+     "occurred_at": "2026-11-26T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-30T07:49:44+00:00",
+     "last_update_at": "2026-11-30T07:49:44+00:00",
+     "what_is_not_verified": "לא צוינו פרטים על נפגעים בצד השני.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ynet",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ynet.co.il/news/article/yokra14973903",
-       "published_at": "2026-11-29T22:03:00+00:00"
+       "source_id": "src_alma",
+       "source_root_id": "or_idf",
+       "url": "https://israel-alma.org/idf-airstrike-on-loaded-hezbollah-rocket-launchers-near-ain-el-tineh-26-november-2026/",
+       "published_at": "2026-11-30T07:49:44+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "עין אל-טינה, לבנון",
+       "lat": 33.5021,
+       "lon": 35.6423
+      }
+     ]
     }
    ],
    "not_verified": [
-    "מספרם האמיתי של לוחמי הג'יהאד הזרים בסוריה (קיים פער בין הערכות שונות)",
-    "מימוש בפועל של סגירת משרדי ערוץ אל-מסירה והטלת האשרות בלבנון",
-    "היקף הנפגעים או הנזקים בפעולות צה\"ל בדרום לבנון"
+    "טענות על קבלת הגנה וסיוע כספי מארה\"ב עבור בסאם אל-חסן בתמורה למידע על עיתונאי אמריקני",
+    "פרטי הניסוח המדויק של החלטת מועצת הביטחון המתגבשת בנוגע לעתיד כוח יוניפי\"ל"
    ],
    "map": {
     "confidence": "medium",
@@ -1839,105 +1680,114 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.3094,
+     "value": 3.3109,
      "unit": "ILS",
-     "change_pct": -0.54,
+     "change_pct": 0.05,
      "source_id": "src_ecb",
-     "as_of": "2026-11-27T15:00:00+00:00"
+     "as_of": "2026-11-30T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
      "actor": "ישראל",
-     "declared": [],
+     "declared": [
+      "מניעת התחמשות ושיקום תשתיות חיזבאללה בלבנון"
+     ],
      "inferred": [
-      "הפעלת לחץ צבאי ושיבוש התבססות של גורמים עוינים סמוך לגבול לבנון",
-      "אכיפת אזורי חיץ ומניעת איומים ישירים על תושבי הצפון"
+      "שמירת חופש פעולה צבאי בגבול לבנון ופגיעה ביכולות השיגור של חיזבאללה"
      ],
      "forecast": [
-      "המשך פעולות ממוקדות בדרום לבנון למניעת התקרבות תשתיות חמושות לגבול"
+      "המשך התקיפות הנקודתיות נגד אתרי שיגור ותשתיות צבאיות בלבנון"
      ]
     },
     {
-     "actor": "הנהגת המעבר בסוריה",
+     "actor": "לבנון",
      "declared": [
-      "פירוק כל הפלגים החמושים העצמאיים והקמת צבא לאומי מאוחד"
+      "שמירה על הביטחון הפנימי ואכיפת חוק דרך החלטות ממשלתיות וצבאיות"
      ],
      "inferred": [
-      "השגת ריבונות וסמכות ביטחונית בלעדית ברחבי המדינה",
-      "ריסון או סילוק קבוצות ג'יהאדיסטיות זרות המאיימות על יציבות המשטר"
+      "ניסיון לנווט בין דרישות בינלאומיות (צרפתיות ואמריקאיות) לבין המציאות הביטחונית המורכבת מול ישראל וחיזבאללה"
      ],
      "forecast": [
-      "חיכוך מתמשך ועימותים מוגבלים מול פלגים שמסרבים להתפרק מנשקם"
-     ]
-    },
-    {
-     "actor": "ממשלת לבנון וצבאה",
-     "declared": [
-      "הקלת השיבה הבטוחה של התושבים לכפרי דרום לבנון",
-      "מניעת שימוש בשטח לבנון כבמה לפגיעה במדינות זרות"
-     ],
-     "inferred": [
-      "הפחתת המתיחות האזורית וצמצום פעילות גורמי ציר זרים בביירות"
-     ],
-     "forecast": [
-      "המשך הגברת נוכחות צבא לבנון בדרום תוך ניסיון להימנע מעימות ישיר עם צה\"ל"
+      "המשך לחץ פנימי וחיצוני סביב סוגיית הסדרת הגבול והנוכחות הבינלאומית"
      ]
     }
    ],
    "sources_cited": [
     {
+     "source_id": "src_aljazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
+    },
+    {
+     "source_id": "src_alma",
+     "url": "https://israel-alma.org/idf-airstrike-on-loaded-hezbollah-rocket-launchers-near-ain-el-tineh-26-november-2026/",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
+    },
+    {
      "source_id": "src_almanar",
-     "url": "https://english.almanar.com.lb/article/156932/",
-     "accessed_at": "2026-11-30T00:54:34+00:00"
+     "url": "https://english.almanar.com.lb/article/157342/",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
+    },
+    {
+     "source_id": "src_almonitor",
+     "url": "https://www.al-monitor.com/originals/2026/11/assad-adviser-wanted-over-2013-chemical-attacks-arrested-beirut-sources-say",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
+    },
+    {
+     "source_id": "src_anadolu",
+     "url": "https://www.aa.com.tr/en/middle-east/lebanon-arrests-syrian-ex-general-ahead-of-deportation-to-syria/4143178",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
+    },
+    {
+     "source_id": "src_bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
+    },
+    {
+     "source_id": "src_israelhayom",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21966552",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
     },
     {
      "source_id": "src_lbci",
-     "url": "https://www.lbcgroup.tv/news/lebanon-news/970156/lebanese-army-chief-inspects-security-measures-in-nabatieh-al-fawqa-to/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970156",
-     "accessed_at": "2026-11-30T00:54:34+00:00"
-    },
-    {
-     "source_id": "src_maariv",
-     "url": "https://www.maariv.co.il/breaking-news/article-1393621",
-     "accessed_at": "2026-11-30T00:54:34+00:00"
+     "url": "https://www.lbcgroup.tv/news/lebanon-news/970319/lebanon-suspends-gun-carrying-permits-nationwide-as-of-december-1/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970319",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
     },
     {
      "source_id": "src_newarab",
-     "url": "https://www.newarab.com/news/lebanon-weighs-yemeni-visa-curbs-al-masirah-tv-closure-report",
-     "accessed_at": "2026-11-30T00:54:34+00:00"
+     "url": "https://www.newarab.com/news/lebanon-arrests-former-assad-aide-over-2013-chemical-attack",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
     },
     {
      "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/50004",
-     "accessed_at": "2026-11-30T00:54:34+00:00"
+     "url": "https://t.me/alexmehacarmel/50042",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
     },
     {
      "source_id": "src_ynet",
-     "url": "https://www.ynet.co.il/news/article/yokra14973903",
-     "accessed_at": "2026-11-30T00:54:34+00:00"
+     "url": "https://www.ynet.co.il/news/article/bkdysbijmg",
+     "accessed_at": "2026-11-30T23:48:52+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-11-29T07:58:47+00:00",
+  "previous_generated_at": "2026-11-30T00:54:34+00:00",
   "changes": {
-   "NORTH-11300054-01": {
-    "kind": "up",
-    "from": "initial",
-    "to": "verified",
-    "prev": "תקיפות והפגזות ישראליות בדרום לבנון",
+   "NORTH-11302348-01": {
+    "kind": "new"
+   },
+   "NORTH-11302348-02": {
+    "kind": "down",
+    "from": "verified",
+    "to": "shared_root",
+    "prev": "פעילות צבאית ותקיפות של צה\"ל בדרום לבנון",
     "score": 0.65
    },
-   "NORTH-11300054-02": {
+   "NORTH-11302348-03": {
     "kind": "new"
    },
-   "NORTH-11300054-03": {
-    "kind": "new"
-   },
-   "NORTH-11300054-04": {
-    "kind": "new"
-   },
-   "NORTH-11300054-05": {
+   "NORTH-11302348-04": {
     "kind": "new"
    }
   }

@@ -1,0 +1,311 @@
+{
+ "status": "draft",
+ "received_sha256_12": "96258e0b1678",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 3,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-11-30T23:48:52+00:00",
+  "window": {
+   "from": "2026-11-29T23:48:52+00:00",
+   "to": "2026-11-30T23:48:52+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202611302348"
+  },
+  "summary": "הזירה הצפונית מתאפיינת בפעילות צבאית נמשכת של ישראל בדרום לבנון ובלב בקעת הלבנון המכוונת נגד תשתיות חיזבאללה, לצד התפתחויות פוליטיות ומשפטיות בלבנון הכוללות מעצר גנרלים סורים לשעבר ודיונים בינלאומיים על עתיד נוכחות יוניפי\"ל והסדרי הביטחון בגבול. במקביל, מתקיימים מהלכי הידוק פיקוח פנימיים בלבנון הכוללים השעיית אישורי נשק.",
+  "fronts": [
+   {
+    "name": "החזית הישראלית-לבנונית",
+    "status": "פעיל - תקיפות אוויריות וארטילריות של צה\"ל מול תשתיות חיזבאללה"
+   },
+   {
+    "name": "הזירה הפנים-לבנונית",
+    "status": "מתיחות פוליטית ומשפטית, מעצר מבוקשים והגבלות ביטחון פנים"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-11302348-01",
+    "title": "מעצר בסאם אל-חסן בביירות",
+    "summary": "כוחות הביטחון בלבנון עצרו את בסאם אל-חסן, יועץ צבאי לשעבר של נשיא סוריה המודח בשאר אל-אסד, בעקבות צו מעצר שissued צרפת בקשר למתקפות נשק כימי בשנת 2013.",
+    "axis": "לבנון-סוריה-צרפת",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T11:24:37+00:00",
+    "last_update_at": "2026-11-30T19:46:33+00:00",
+    "what_is_not_verified": "ההסגרה העתידית לצרפת לא מאומתת באופן סופי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_reuters_sources",
+      "url": "https://www.al-monitor.com/originals/2026/11/assad-adviser-wanted-over-2013-chemical-attacks-arrested-beirut-sources-say",
+      "published_at": "2026-11-30T19:46:33+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_reuters_sources",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T19:37:09+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_reuters_sources",
+      "url": "https://www.aa.com.tr/en/middle-east/lebanon-arrests-syrian-ex-general-ahead-of-deportation-to-syria/4143178",
+      "published_at": "2026-11-30T16:58:51+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_reuters_sources",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+      "published_at": "2026-11-30T16:49:35+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_reuters_sources",
+      "url": "https://www.newarab.com/news/lebanon-arrests-former-assad-aide-over-2013-chemical-attack",
+      "published_at": "2026-11-30T16:21:51+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_reuters_sources",
+      "url": "https://www.ynet.co.il/news/article/bkdysbijmg",
+      "published_at": "2026-11-30T16:17:01+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_reuters_sources",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21966552",
+      "published_at": "2026-11-30T15:58:33+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_reuters_sources",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/970332/lebanon-arrests-syria-ex-general-wanted-by-france-security-official-to/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970332",
+      "published_at": "2026-11-30T11:24:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11302348-02",
+    "title": "תקיפות צה\"ל בדרום לבנון",
+    "summary": "כוחות צה\"ל ביצעו תקיפות אוויריות, ירי ארטילרי, הפצצות רחפנים ופעולות הריסה באזורים שונים בדרום לבנון.",
+    "axis": "ישראל-לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T13:13:49+00:00",
+    "last_update_at": "2026-11-30T16:00:29+00:00",
+    "what_is_not_verified": "היקף הנזק המלא והנפגעים אינם מפורטים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_al_manar_reporter",
+      "url": "https://english.almanar.com.lb/article/157377/",
+      "published_at": "2026-11-30T16:00:29+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_al_manar_reporter",
+      "url": "https://t.me/alexmehacarmel/50042",
+      "published_at": "2026-11-30T13:22:33+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_al_manar_reporter",
+      "url": "https://english.almanar.com.lb/article/157342/",
+      "published_at": "2026-11-30T13:13:49+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-11302348-03",
+    "title": "השעיית אישורי נשיאת נשק ונסיעה בלבנון",
+    "summary": "משרד ההגנה והצבא בלבנון הודיעו על השעיית אישורי נשיאת נשק ואישורי הקלת נסיעה בכל רחבי המדינה החל מ-1 בדצמבר.",
+    "axis": "לבנון פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T09:50:20+00:00",
+    "last_update_at": "2026-11-30T11:32:10+00:00",
+    "what_is_not_verified": "דבר לא מאומת מעבר להודעות הרשמיות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_3d823311b184d382",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/970335/lebanese-army-suspends-travel-facilitation-permits-nationwide/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970335",
+      "published_at": "2026-11-30T11:32:10+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_a49ac78b2d0094eb",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/970319/lebanon-suspends-gun-carrying-permits-nationwide-as-of-december-1/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970319",
+      "published_at": "2026-11-30T09:50:20+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לבנון",
+      "lat": 40.3757,
+      "lon": -76.4626
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11302348-04",
+    "title": "תקיפת משגרים של חיזבאללה בעין אל-טינה",
+    "summary": "חיל האוויר הישראלי תקף תשתיות שיגור מוכנות של חיזבאללה באזור עין אל-טינה בבקעת הלבנון המערבית.",
+    "axis": "ישראל-לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T07:49:44+00:00",
+    "last_update_at": "2026-11-30T07:49:44+00:00",
+    "what_is_not_verified": "לא צוינו פרטים על נפגעים בצד השני.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_alma",
+      "source_root_id": "or_idf",
+      "url": "https://israel-alma.org/idf-airstrike-on-loaded-hezbollah-rocket-launchers-near-ain-el-tineh-26-november-2026/",
+      "published_at": "2026-11-30T07:49:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עין אל-טינה, לבנון",
+      "lat": 33.5021,
+      "lon": 35.6423
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות על קבלת הגנה וסיוע כספי מארה\"ב עבור בסאם אל-חסן בתמורה למידע על עיתונאי אמריקני",
+   "פרטי הניסוח המדויק של החלטת מועצת הביטחון המתגבשת בנוגע לעתיד כוח יוניפי\"ל"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3109,
+    "unit": "ILS",
+    "change_pct": 0.05,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת התחמשות ושיקום תשתיות חיזבאללה בלבנון"
+    ],
+    "inferred": [
+     "שמירת חופש פעולה צבאי בגבול לבנון ופגיעה ביכולות השיגור של חיזבאללה"
+    ],
+    "forecast": [
+     "המשך התקיפות הנקודתיות נגד אתרי שיגור ותשתיות צבאיות בלבנון"
+    ]
+   },
+   {
+    "actor": "לבנון",
+    "declared": [
+     "שמירה על הביטחון הפנימי ואכיפת חוק דרך החלטות ממשלתיות וצבאיות"
+    ],
+    "inferred": [
+     "ניסיון לנווט בין דרישות בינלאומיות (צרפתיות ואמריקאיות) לבין המציאות הביטחונית המורכבת מול ישראל וחיזבאללה"
+    ],
+    "forecast": [
+     "המשך לחץ פנימי וחיצוני סביב סוגיית הסדרת הגבול והנוכחות הבינלאומית"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   },
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/idf-airstrike-on-loaded-hezbollah-rocket-launchers-near-ain-el-tineh-26-november-2026/",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/157342/",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/11/assad-adviser-wanted-over-2013-chemical-attacks-arrested-beirut-sources-say",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/lebanon-arrests-syrian-ex-general-ahead-of-deportation-to-syria/4143178",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21966552",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/970319/lebanon-suspends-gun-carrying-permits-nationwide-as-of-december-1/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970319",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/lebanon-arrests-former-assad-aide-over-2013-chemical-attack",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50042",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/bkdysbijmg",
+    "accessed_at": "2026-11-30T23:48:52+00:00"
+   }
+  ]
+ }
+}
