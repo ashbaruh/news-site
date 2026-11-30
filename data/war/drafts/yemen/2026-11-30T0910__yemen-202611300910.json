@@ -1,0 +1,317 @@
+{
+ "status": "draft",
+ "received_sha256_12": "be7388dfd0d0",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "initial": 1,
+   "shared_root": 1,
+   "verified": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-11-30T09:10:10+00:00",
+  "window": {
+   "from": "2026-11-29T09:10:10+00:00",
+   "to": "2026-11-30T09:10:10+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202611300910"
+  },
+  "summary": "הלחימה בזירת תימן נמשכת בעוצמה גבוהה וכוללת חילופי תקיפות אוויריות וטילי שיוט בין החות'ים לבין הקואליציה בהובלת סעודיה, לצד פעילות קרקעית של כוחות ממשלת תימן. סעודיה נשענת על גיבוי צבאי חיצוני מצד פקיסטן, בעוד החות'ים ממשיכים באיומים ובתקיפות מתקנים כלכליים וממלכתיים בממלכה ובנמלי הים האדום.",
+  "fronts": [
+   {
+    "name": "חזית סעודיה-תימן והים האדום",
+    "status": "פעילה"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-11300910-01",
+    "title": "תקיפה אווירית במוכה",
+    "summary": "דווח על תקיפה אווירית בעיר מוכה לחופי הים האדום.",
+    "axis": "ציר תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T07:22:40+00:00",
+    "last_update_at": "2026-11-30T07:22:40+00:00",
+    "what_is_not_verified": "נזקים מדויקים או תוצאות התקיפה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_al_masirah_tv",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strike-reported-yemens-mocha",
+      "published_at": "2026-11-30T07:22:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוכה, תימן",
+      "lat": 13.3179,
+      "lon": 43.2501
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11300910-02",
+    "title": "חילופי תקיפות בין הקואליציה בראשות סעודיה לחות'ים",
+    "summary": "הקואליציה בראשות סעודיה והחות'ים החליפו תקיפות לאחר אזהרות פינוי סעודיות לנמל ראס עיסא, כאשר החות'ים תקפו יעדים בסעודיה בהם נמל ג'דה.",
+    "axis": "ציר תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T12:58:54+00:00",
+    "last_update_at": "2026-11-30T01:34:53+00:00",
+    "what_is_not_verified": "היקף הנזק המלא בכל יעדי התקיפה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force",
+      "published_at": "2026-11-30T01:34:53+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings",
+      "published_at": "2026-11-30T01:02:30+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-three-cruise-missiles-drone-launched",
+      "published_at": "2026-11-29T22:36:31+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-29T21:25:49+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-coalition-issues-yemen-evacuation-warning",
+      "published_at": "2026-11-29T12:58:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     },
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11300910-03",
+    "title": "יירוט טילים וכטב\"מים על ידי הקואליציה",
+    "summary": "הקואליציה בהובלת סעודיה דיווחה כי יירו מספר טילי שיוט וכטב\"ם שנורו לעבר מערב סעודיה.",
+    "axis": "ציר תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T22:36:31+00:00",
+    "last_update_at": "2026-11-30T01:02:30+00:00",
+    "what_is_not_verified": "פרטים מדויקים על כלל אתרי שיגור הטילים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_48716cab7422a779",
+      "url": "https://www.newarab.com/news/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings",
+      "published_at": "2026-11-30T01:02:30+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_953f2afd93855a3e",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-three-cruise-missiles-drone-launched",
+      "published_at": "2026-11-29T22:36:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11300910-04",
+    "title": "פריסת כוחות פקיסטנים בסעודיה",
+    "summary": "צבא פקיסטן הודיע על שליחת חיילים לסעודיה לחיזוק הגנת הממלכה במסגרת הסכמי הגנה.",
+    "axis": "ציר תימן והחות'ים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T09:27:12+00:00",
+    "last_update_at": "2026-11-29T17:34:13+00:00",
+    "what_is_not_verified": "מספר החיילים המדויק שנפרס בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_0107ff3dd0127058",
+      "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+      "published_at": "2026-11-29T17:34:13+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_0107ff3dd0127058",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+      "published_at": "2026-11-29T16:23:21+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_ac905b6f5c96323a",
+      "url": "https://www.newarab.com/news/pakistan-will-send-troops-saudi-arabia-bolster-defences",
+      "published_at": "2026-11-29T09:27:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "רוואלפינדי, פקיסטן",
+      "lat": 33.5915,
+      "lon": 73.0537
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-11300910-05",
+    "title": "פעולות צבאיות של ממשלת תימן",
+    "summary": "כוחות ממשלת תימן דיווחו על ביצוע מאות תקיפות נגד החות'ים, וכן על פעילות שבה נהרגו עשרות מחבלים חות'ים.",
+    "axis": "ציר תימן והחות'ים",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T15:48:43+00:00",
+    "last_update_at": "2026-11-29T17:09:55+00:00",
+    "what_is_not_verified": "המספרים המדויקים של ההרוגים והנזקים בצד החות'י.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_5227874691bc692a",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-government-forces-say-killed-123-houthis",
+      "published_at": "2026-11-29T17:09:55+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_b2bff5fecf1c8ca2",
+      "url": "https://www.sabanew.net/viewstory/156731",
+      "published_at": "2026-11-29T15:48:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מאריב, תימן",
+      "lat": 15.4579,
+      "lon": 45.323
+     },
+     {
+      "name": "תאיז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות החות'ים על פגיעה מוצלחת בכל היעדים שהוכרזו בסעודיה",
+   "מספר הנפגעים המדויק בצד החות'י כתוצאה מהתקיפות"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3094,
+    "unit": "ILS",
+    "change_pct": -0.54,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-27T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "להגיב על התקיפות של הקואליציה נגד תימן",
+     "לפגוע בנמלים ויעדים כלכליים בסעודיה"
+    ],
+    "inferred": [
+     "לייצר לחץ כלכלי וביטחוני על סעודיה כדי להפסיק את הלחימה",
+     "לשמור על שליטה באזורי מפתח בתימן ובחופים"
+    ],
+    "forecast": [
+     "המשך שיגור כטב\"מים וטילים לעבר סעודיה והים האדום",
+     "ניסיונות לשרוד את גלי התקיפות של הקואליציה"
+    ]
+   },
+   {
+    "actor": "הקואליציה בראשות סעודיה וממשלת תימן",
+    "declared": [
+     "לשстоח את החות'ים עד להכרעתם או כניסתם לתהליך מדיני",
+     "להגן על תשתיות הממלכה ועל העיר עדן"
+    ],
+    "inferred": [
+     "למנוע מהחות'ים להשתלט על נמלים אסטרטגיים בים האדום",
+     "להרתיע את החות'ים באמצעות תקיפות ממוקדמות באזורי שליטתם"
+    ],
+    "forecast": [
+     "המשך לחץ צבאי ואווירי מוגבר עד שהחות'ים יקבלו את תכנית השלום",
+     "הידוק שיתופי הפעולה הביטחוניים עם בעלות ברית כמו פקיסטן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-11-30T09:10:10+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+    "accessed_at": "2026-11-30T09:10:10+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-government-forces-say-killed-123-houthis",
+    "accessed_at": "2026-11-30T09:10:10+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/pakistan-will-send-troops-saudi-arabia-bolster-defences",
+    "accessed_at": "2026-11-30T09:10:10+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/156731",
+    "accessed_at": "2026-11-30T09:10:10+00:00"
+   }
+  ]
+ }
+}

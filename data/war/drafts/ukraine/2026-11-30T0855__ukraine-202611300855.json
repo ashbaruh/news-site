@@ -1,0 +1,360 @@
+{
+ "status": "draft",
+ "received_sha256_12": "3e267d3b2f96",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "initial": 1,
+   "verified": 3,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-11-30T08:55:57+00:00",
+  "window": {
+   "from": "2026-11-29T08:55:57+00:00",
+   "to": "2026-11-30T08:55:57+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202611300855"
+  },
+  "summary": "המלחמה בין רוסיה לאוקראינה נמשכת בעצימות גבוהה עם חילופי תקיפות אוויריות, כטב\"מים ולחימה עצימה לאורך קווי החזית היבשתיים. לצד זאת, מתנהלים מגעים דיפלומטיים עקיפים ושיחות על אפשרות להפסקת אש או הסדר מדיני עתידי בתיווך בינלאומי.",
+  "fronts": [
+   {
+    "name": "חזית פוקרובסק",
+    "status": "פעילה ומרכזית בלחימה הקרקעית"
+   },
+   {
+    "name": "חזית זפורוז'ה",
+    "status": "פעילה עם תקיפות והתנגשויות"
+   },
+   {
+    "name": "חזית דונייצק וקונסטנטינובקה",
+    "status": "פעילה מאוד עם ניסיונות התקדמות רוסיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-11300855-01",
+    "title": "Russian strike on apartment building in Odesa",
+    "summary": "כוחות רוסיים תקפו בניין מגורים באודסה וגרמו לפריצת שריפה.",
+    "axis": "תקיפות אוויריות והפגזות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T08:36:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T08:36:00+00:00",
+    "last_update_at": "2026-11-30T08:36:00+00:00",
+    "what_is_not_verified": "היקף הנפגעים המלא אינו מפורט",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_72bdbb23214656bb",
+      "url": "https://www.ukrinform.net/rubric-ato/4189945-russian-forces-strike-apartment-building-in-odesa-fire-breaks-out.html",
+      "published_at": "2026-11-30T08:36:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אודסה, אוקראינה",
+      "lat": 46.4843,
+      "lon": 30.7323
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11300855-02",
+    "title": "Russian strike on Zaporizhzhia",
+    "summary": "מתקפה רוסית פגעה במחוזות בדניפרובסקי ושבצ'נקיווסקי בזפורוז'ה וגרמה לפצועים ולנזק למבנים.",
+    "axis": "תקיפות אוויריות והפגזות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T04:56:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T04:56:00+00:00",
+    "last_update_at": "2026-11-30T07:50:00+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק עודכן מספר פעמים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_ff57ba2b87a56912",
+      "url": "https://www.ukrinform.net/rubric-ato/4189936-ten-people-injured-in-russian-strike-on-zaporizhzhia-including-children.html",
+      "published_at": "2026-11-30T07:50:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_ff57ba2b87a56912",
+      "url": "https://www.theguardian.com/world/2026/nov/30/ukraine-war-briefing-russian-attacks-kill-five",
+      "published_at": "2026-11-30T06:53:21+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_85090e5c4ddc5cb0",
+      "url": "https://kyivindependent.com/10-injured-in-russian-attack-on-zaporizhzhia/",
+      "published_at": "2026-11-30T05:10:56+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_9e690c603a58433d",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065269/",
+      "published_at": "2026-11-30T04:56:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפורוז'ה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11300855-03",
+    "title": "Ukrainian drone attacks and air defense interceptions across Russian regions",
+    "summary": "אוקראינה ביצעה מתקפת כטב\"מים נרחבת שכללה עשרות כלים, ומערכות ההגנה האווירית ברוסיה ובשטחים שבשליטתה יירטו חלק ניכר מהם.",
+    "axis": "תקיפות כטב\"מים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:33:21+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T00:33:21+00:00",
+    "last_update_at": "2026-11-30T07:51:15+00:00",
+    "what_is_not_verified": "הנזקים המדויקים בכל אתר ואתר אינם מפורטים במלואם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_ministry",
+      "url": "https://tass.com/politics/2226833",
+      "published_at": "2026-11-30T07:51:15+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_ministry",
+      "url": "https://meduza.io/en/news/2026/11/30/ukrainian-drones-strike-industrial-facility-in-russian-city-of-kaluga-killing-one-person-governor-says",
+      "published_at": "2026-11-30T07:09:23+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_ministry",
+      "url": "https://t.me/alexmehacarmel/50033",
+      "published_at": "2026-11-30T00:33:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קאלוגה, רוסיה",
+      "lat": 54.5101,
+      "lon": 36.2598
+     },
+     {
+      "name": "ים אזוב",
+      "lat": 46.1967,
+      "lon": 36.7357
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11300855-04",
+    "title": "Russian drone attack on Ukraine and air defense response",
+    "summary": "רוסיה תקפה את אוקראינה בעשרות כטב\"מים, ומערך ההגנה האווירית האוקראיני יירט חלק ניכר מהם בזמן שדווחו פגיעות במספר מיקומים.",
+    "axis": "תקיפות אוויריות והפגזות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T03:39:11+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T03:39:11+00:00",
+    "last_update_at": "2026-11-30T06:27:00+00:00",
+    "what_is_not_verified": "סיכום הנזקים הסופי טרם הושלם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_915e0a0109065f6b",
+      "url": "https://www.ukrinform.net/rubric-ato/4189909-air-defense-forces-down-104-drones-launched-by-russia-agaist-ukraine-overnight.html",
+      "published_at": "2026-11-30T06:27:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_915e0a0109065f6b",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065283/",
+      "published_at": "2026-11-30T06:12:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_e7119244eff79f0b",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065282/",
+      "published_at": "2026-11-30T06:05:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_915e0a0109065f6b",
+      "url": "https://kyivindependent.com/russian-drone-strike-injures-child-in-western-ukraines-lviv-oblast/",
+      "published_at": "2026-11-30T03:39:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דורוחווסק, פולין",
+      "lat": 51.1608,
+      "lon": 23.8034
+     },
+     {
+      "name": "זביראנקה, אוקראינה",
+      "lat": 49.9026,
+      "lon": 24.0179
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-11300855-05",
+    "title": "Frontline combat engagements",
+    "summary": "מאות עימותים ולחימה קרקעית נרשמו לאורך קו החזית, כאשר המוקדים המרכזיים כללו את גזרת פוקרובסק וגזרות נוספות.",
+    "axis": "חזית יבשתית",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T19:19:37+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T19:19:37+00:00",
+    "last_update_at": "2026-11-30T07:27:00+00:00",
+    "what_is_not_verified": "נתוני האבידות המלאים והמדויקים של שני הצדדים אינם ניתנים לאימות עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_a8c23249aa0f76d8",
+      "url": "https://www.ukrinform.net/rubric-ato/4189934-war-update-145-clashes-on-front-line-over-past-day-heaviest-fighting-in-pokrovsk-sector.html",
+      "published_at": "2026-11-30T07:27:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_81188df43ebe1b8d",
+      "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-656-343-troops-in-ukraine-since-feb-24-2022/",
+      "published_at": "2026-11-30T07:18:59+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_5aad920d2bf8f5d9",
+      "url": "https://www.ukrinform.net/rubric-ato/4189905-russias-war-casualty-toll-in-ukraine-up-by-2878-over-past-day.html",
+      "published_at": "2026-11-30T06:10:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_932f9ff9dd87cfba",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065277/",
+      "published_at": "2026-11-30T04:51:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_a8c23249aa0f76d8",
+      "url": "https://t.me/alexmehacarmel/50014",
+      "published_at": "2026-11-29T19:19:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פוקרובסק, אוקראינה",
+      "lat": 48.2771,
+      "lon": 37.1772
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים המדויק בצד הרוסי והאוקראיני לפי דוחות המטות הכלליים",
+   "היקף הנזקים המלא במתקפות הכטב\"מים ההדדיות",
+   "תוצאות ומועדים ודאיים של מגעים דיפלומטיים סודיים"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0957,
+    "unit": "USD",
+    "change_pct": -0.16,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-27T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "Russia",
+    "declared": [
+     "הבטחת בטחון גבולותיה המערביים של רוסיה",
+     "חיסול האיום מצד משטר קייב ותומכיו המערביים"
+    ],
+    "inferred": [
+     "שחיקת היכולות הצבאיות והכלכליות של אוקראינה",
+     "הרחבת השליטה בשטחים נוספים באוקראינה"
+    ],
+    "forecast": [
+     "המשך לחץ צבאי לאורך החזיתות המרכזיות",
+     "המשך תקיפות אוויריות על תשתיות ומטרות באוקראינה"
+    ]
+   },
+   {
+    "actor": "Ukraine",
+    "declared": [
+     "הגנה על ריבונות המדינה והדפת הכוחות הרוסיים",
+     "נכונות עקרונית להפסקת אש בקו החזית הנוכחי כתנאי למעבר לדיפלומטיה"
+    ],
+    "inferred": [
+     "קבלת סיוע צבאי וכלכלי מתמשך מהמערב לשימור יכולת הלחימה",
+     "מניעת הישגים טריטוריאליים נוספים לרוסיה"
+    ],
+    "forecast": [
+     "המשך פעולות הגנה אווירית ותקיפות נגד מתקנים בשטח רוסיה",
+     "בחינת יושלמות דיפלומטיות בתיווך בינלאומי"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/30/ukraine-war-briefing-russian-attacks-kill-five",
+    "accessed_at": "2026-11-30T08:55:57+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-656-343-troops-in-ukraine-since-feb-24-2022/",
+    "accessed_at": "2026-11-30T08:55:57+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/11/30/ukrainian-drones-strike-industrial-facility-in-russian-city-of-kaluga-killing-one-person-governor-says",
+    "accessed_at": "2026-11-30T08:55:57+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065277/",
+    "accessed_at": "2026-11-30T08:55:57+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2226833",
+    "accessed_at": "2026-11-30T08:55:57+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50014",
+    "accessed_at": "2026-11-30T08:55:57+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4189905-russias-war-casualty-toll-in-ukraine-up-by-2878-over-past-day.html",
+    "accessed_at": "2026-11-30T08:55:57+00:00"
+   }
+  ]
+ }
+}
