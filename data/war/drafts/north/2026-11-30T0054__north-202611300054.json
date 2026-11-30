@@ -1,0 +1,315 @@
+{
+ "status": "draft",
+ "received_sha256_12": "664395b374ae",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 2,
+   "shared_root": 1,
+   "assessment": 1,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-11-30T00:54:34+00:00",
+  "window": {
+   "from": "2026-11-29T00:54:34+00:00",
+   "to": "2026-11-30T00:54:34+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202611300054"
+  },
+  "summary": "בגזרה הדרומית של לבנון נמשכות תקיפות צה\"ל בארטילריה, מהאוויר ובהריסת מבנים, בעוד התושבים המקומיים וצבא לבנון מנסים לקדם חזרה לכפרים המפונים. במקביל, השלטונות בביירות בוחנים צעדים להגבלת גורמים חות'יים שפעלו בשיתוף חיזבאללה. בסוריה נתקל הממשל הזמני בהתנגדות מצד פלגים זרים חמושים לניסיונות פירוקם ושילובם בצבא סדיר.",
+  "fronts": [
+   {
+    "name": "דרום לבנון - גבול ישראל",
+    "status": "לחימה בעצימות מוגבלת, תקיפות צה\"ל ומאמצי שיבת תושבים לבנונים"
+   },
+   {
+    "name": "פנים סוריה (אידליב והמרכז)",
+    "status": "מתיחות פנימית ועימותים סביב פירוק פלגים ומיזוגם בצבא המעבר"
+   },
+   {
+    "name": "עורף צפון ישראל",
+    "status": "שיבת תושבים ליישובים ודרישה לביטחון ולשקיפות מול השלטון"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-11300054-01",
+    "title": "פעילות צבאית ותקיפות של צה\"ל בדרום לבנון",
+    "summary": "כוחות צה\"ל ביצעו ירי ארטילרי, תקיפות מהאוויר, פיצוץ כטב\"ם בפאתי נבטיה אל-פוקא, פעולת הריסה בכפר תבנית והטלת פצצות עשן ותאורה באזורים שונים בדרום לבנון.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T12:55:49+00:00",
+    "last_update_at": "2026-11-29T22:48:02+00:00",
+    "what_is_not_verified": "היקף הנזק או הנפגעים בפעולות צה\"ל לא פורט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "fh_c346551d645e2baf",
+      "url": "https://www.maariv.co.il/breaking-news/article-1393621",
+      "published_at": "2026-11-29T22:48:02+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_c346551d645e2baf",
+      "url": "https://english.almanar.com.lb/article/156932/",
+      "published_at": "2026-11-29T14:23:26+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_c346551d645e2baf",
+      "url": "https://english.almanar.com.lb/article/156872/",
+      "published_at": "2026-11-29T12:58:07+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_e7fd5b1515fff722",
+      "url": "https://english.almanar.com.lb/article/156862/",
+      "published_at": "2026-11-29T12:56:41+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_38e0ee345765a250",
+      "url": "https://english.almanar.com.lb/article/156852/",
+      "published_at": "2026-11-29T12:55:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נבטיה אל-פוקא, לבנון",
+      "lat": 33.3619,
+      "lon": 35.4987
+     },
+     {
+      "name": "כפר תבנית, לבנון",
+      "lat": 33.3519,
+      "lon": 35.5186
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11300054-02",
+    "title": "התכנסויות תושבים וסיור צבאי לבנוני בדרום לבנון",
+    "summary": "עשרות אזרחים התכנסו בנבטיה אל-פוקא ובכניסה לחדאת'א בדרישה להסיר הגבלות ולשוב לבתיהם, בעוד מפקד צבא לבנון ערך סיור לבחינת סידורי האבטחה להקלת שיבת התושבים.",
+    "axis": "דרום לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T11:02:37+00:00",
+    "last_update_at": "2026-11-29T14:23:26+00:00",
+    "what_is_not_verified": "מועד החזרה הקבועה של התושבים לאזור.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/156932/",
+      "published_at": "2026-11-29T14:23:26+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/970156/lebanese-army-chief-inspects-security-measures-in-nabatieh-al-fawqa-to/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970156",
+      "published_at": "2026-11-29T11:02:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נבטיה אל-פוקא, לבנון",
+      "lat": 33.3619,
+      "lon": 35.4987
+     },
+     {
+      "name": "חדאת'א, לבנון",
+      "lat": 33.165,
+      "lon": 35.3916
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11300054-03",
+    "title": "בחינת צעדים בלבנון נגד פעילות גורמים חות'יים",
+    "summary": "הרשויות בלבנון בוחנות הטלת חובת אשרות כניסה לאזרחים תימנים והפסקת פעילות משרדי ערוץ אל-מסירה של החות'ים בדרום ביירות, ברקע בדיקת קשרי האימונים והלוגיסטיקה מול חיזבאללה.",
+    "axis": "לבנון פנים וחוץ",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T17:22:01+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T17:22:01+00:00",
+    "last_update_at": "2026-11-29T17:22:01+00:00",
+    "what_is_not_verified": "האם הצעדים אושרו ויושמו בפועל על ידי הממשלה בלבנון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/lebanon-weighs-yemeni-visa-curbs-al-masirah-tv-closure-report",
+      "published_at": "2026-11-29T17:22:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11300054-04",
+    "title": "קשיים באיחוד הפלגים החמושים לצבא סדיר בסוריה",
+    "summary": "ממשלת המעבר בסוריה בראשות אחמד א-שרע פועלת לפרק פלגים חמושים ולמזגם בצבא לאומי, אך נתקלת בהתנגדות ופיצול בקרב יחידות ג'יהאדיסטיות של יוצאי אוזבקיסטן.",
+    "axis": "סוריה פנים",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T14:03:39+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T14:03:39+00:00",
+    "last_update_at": "2026-11-29T14:03:39+00:00",
+    "what_is_not_verified": "מספרם המדויק של הלוחמים הזרים שנותרו בסוריה שנוי במחלוקת בין מקורות שונים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50004",
+      "published_at": "2026-11-29T14:03:39+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אידליב, סוריה",
+      "lat": 35.9302,
+      "lon": 36.6353
+     }
+    ]
+   },
+   {
+    "id": "NORTH-11300054-05",
+    "title": "דרישת תושבי גבול הצפון בישראל להסכם חדש מול המדינה",
+    "summary": "מרבית תושבי גבול הצפון ששבו לבתיהם לאחר הלחימה דורשים שינוי מהותי במערכת היחסים מול מוסדות המדינה ושקיפות מלאה לגבי המצב הביטחוני.",
+    "axis": "ישראל - עורף הצפון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T22:03:00+00:00",
+    "last_update_at": "2026-11-29T22:03:00+00:00",
+    "what_is_not_verified": "שיעור התושבים המדויק שחזר לבתיו לא צוין במספרים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/yokra14973903",
+      "published_at": "2026-11-29T22:03:00+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספרם האמיתי של לוחמי הג'יהאד הזרים בסוריה (קיים פער בין הערכות שונות)",
+   "מימוש בפועל של סגירת משרדי ערוץ אל-מסירה והטלת האשרות בלבנון",
+   "היקף הנפגעים או הנזקים בפעולות צה\"ל בדרום לבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3094,
+    "unit": "ILS",
+    "change_pct": -0.54,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-27T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [],
+    "inferred": [
+     "הפעלת לחץ צבאי ושיבוש התבססות של גורמים עוינים סמוך לגבול לבנון",
+     "אכיפת אזורי חיץ ומניעת איומים ישירים על תושבי הצפון"
+    ],
+    "forecast": [
+     "המשך פעולות ממוקדות בדרום לבנון למניעת התקרבות תשתיות חמושות לגבול"
+    ]
+   },
+   {
+    "actor": "הנהגת המעבר בסוריה",
+    "declared": [
+     "פירוק כל הפלגים החמושים העצמאיים והקמת צבא לאומי מאוחד"
+    ],
+    "inferred": [
+     "השגת ריבונות וסמכות ביטחונית בלעדית ברחבי המדינה",
+     "ריסון או סילוק קבוצות ג'יהאדיסטיות זרות המאיימות על יציבות המשטר"
+    ],
+    "forecast": [
+     "חיכוך מתמשך ועימותים מוגבלים מול פלגים שמסרבים להתפרק מנשקם"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון וצבאה",
+    "declared": [
+     "הקלת השיבה הבטוחה של התושבים לכפרי דרום לבנון",
+     "מניעת שימוש בשטח לבנון כבמה לפגיעה במדינות זרות"
+    ],
+    "inferred": [
+     "הפחתת המתיחות האזורית וצמצום פעילות גורמי ציר זרים בביירות"
+    ],
+    "forecast": [
+     "המשך הגברת נוכחות צבא לבנון בדרום תוך ניסיון להימנע מעימות ישיר עם צה\"ל"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/156932/",
+    "accessed_at": "2026-11-30T00:54:34+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/970156/lebanese-army-chief-inspects-security-measures-in-nabatieh-al-fawqa-to/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970156",
+    "accessed_at": "2026-11-30T00:54:34+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1393621",
+    "accessed_at": "2026-11-30T00:54:34+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/lebanon-weighs-yemeni-visa-curbs-al-masirah-tv-closure-report",
+    "accessed_at": "2026-11-30T00:54:34+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50004",
+    "accessed_at": "2026-11-30T00:54:34+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/yokra14973903",
+    "accessed_at": "2026-11-30T00:54:34+00:00"
+   }
+  ]
+ }
+}

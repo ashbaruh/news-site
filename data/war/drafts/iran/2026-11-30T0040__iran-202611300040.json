@@ -1,0 +1,479 @@
+{
+ "status": "draft",
+ "received_sha256_12": "3529e8a15ad1",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "shared_root": 5,
+   "initial": 3,
+   "assessment": 1,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-11-30T00:40:38+00:00",
+  "window": {
+   "from": "2026-11-29T00:40:38+00:00",
+   "to": "2026-11-30T00:40:38+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202611300040"
+  },
+  "summary": "העימות בין איראן לבין ארצות הברית וישראל נמשך בצל מתיחות ביטחונית גבוהה בנתיבי השיט במצרי הורמוז, שם נרשמו פגיעות מוקשים במכליות ואיומים הדדיים על חופש השיט. במקביל נמשך הלחץ הישראלי לפעולה צבאית נגד מתקני הגרעין, בעוד איראן מתמודדת עם משבר כלכלי חריף, קריסת המטבע, ושינויים פנימיים בצמרת המודיעין בעקבות פגיעות עבר. במרחב האזורי שלוחותיה החות'יות של איראן ממשיכות לשגר תקיפות לעבר מתקנים ותשתיות בסעודיה, המובילות לצעדי תגבור צבאיים מצד בעלות בריתה.",
+  "fronts": [
+   {
+    "name": "מצרי הורמוז והמפרץ הפרסי",
+    "status": "מתיחות צבאית גבוהה הכוללת פגיעת מוקשים במכליות, אזהרות שיט והצעות איראניות לפתיחת המצר בתנאים מוגדרים"
+   },
+   {
+    "name": "החזית הישראלית-אמריקנית מול איראן",
+    "status": "היערכות ודיונים לפעולה צבאית, התנגדות איראנית לפיקוח גרעיני ללא גינוי תקיפות, ושינויי היערכות מודיעיניים בטהראן"
+   },
+   {
+    "name": "חזית תימן - סעודיה (שלוחות איראן)",
+    "status": "התקפות טילים וכטב\"מים מתמשכות של החות'ים על יעדים בסעודיה לצד שיגור כוחות צבא מפקיסטן לסיוע בהגנה"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-11300040-01",
+    "title": "הכחשת חברת ספייס-אקס לגבי שימוש איראני בסטארלינק",
+    "summary": "חברת ספייס-אקס הכחישה בתוקף דיווח של עיתון וושינגטון פוסט, שלפיו איראן השתמשה בשירותי לוויין סטארלינק כדי לתקוף כוחות של ארצות הברית לאחר תקיפות ישראליות ואמריקניות.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T00:46:26+00:00",
+    "last_update_at": "2026-11-30T00:26:49+00:00",
+    "what_is_not_verified": "האם איראן אכן השתמשה ברשת הלוויינים לצורך פגיעה בכוחות אמריקניים, כפי שפורסם בעיתונות הזרה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202611303129",
+      "published_at": "2026-11-30T00:26:49+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "published_at": "2026-11-29T21:14:23+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/spacex-says-wapo-report-iran-using-starlink-attack-us-false",
+      "published_at": "2026-11-29T17:22:18+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/11/spacex-says-washington-post-reporting-iran-used-starlink-attack-us-forces",
+      "published_at": "2026-11-29T00:46:26+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-11300040-02",
+    "title": "פגיעת מוקשים ימיים במכליות נפט במצרי הורמוז",
+    "summary": "חיל הים של משמרות המהפכה הודיע כי שתי מכליות נפט עלו על מוקשים ימיים במצרי הורמוז, אחת מהן מצפון לנמל ח'סב שבעומאן והשנייה במזרח המצר, ואחת המכליות עלתה באש.",
+    "axis": "איראן - המפרץ / מצרי הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T07:53:08+00:00",
+    "last_update_at": "2026-11-29T10:07:51+00:00",
+    "what_is_not_verified": "מי הניח את המוקשים הימיים ומידת הנזק המדויקת למכליות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz",
+      "published_at": "2026-11-29T10:07:51+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-684",
+      "published_at": "2026-11-29T07:53:08+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ח'סב, עומאן",
+      "lat": 26.1841,
+      "lon": 56.247
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11300040-03",
+    "title": "אזהרת חיל הים האיראני לכלי שיט במצרי הורמוז",
+    "summary": "חיל הים האיראני הזהיר ספינות משיט בנתיבים לא מורשים במצרי הורמוז וציין כי הבטחות אמריקניות אינן מבטיחות מעבר בטוח מפני מוקשים ימיים.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T12:24:12+00:00",
+    "last_update_at": "2026-11-29T12:24:12+00:00",
+    "what_is_not_verified": "אין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-ships-against-using-unauthorised-routes-strait-hormuz",
+      "published_at": "2026-11-29T12:24:12+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-11300040-04",
+    "title": "הצעת איראן לפתיחת מצרי הורמוז והיעדר התקדמות בשיחות",
+    "summary": "שר החוץ של איראן הצהיר כי הצעתה לפתוח את מצרי הורמוז תוך יומיים עומדת בעינה אם ימולאו תנאיה, וציין כי אין התקדמות בשיחות העקיפות מול ארצות הברית.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T17:38:08+00:00",
+    "last_update_at": "2026-11-30T00:00:00+00:00",
+    "what_is_not_verified": "פרטי התנאים האיראניים המלאים לפתיחת המצר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+      "published_at": "2026-11-30T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86336069/Iran-s-two-day-proposal-remains-on-table-Araghchi",
+      "published_at": "2026-11-29T17:38:08+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-11300040-05",
+    "title": "דרישת איראן לגינוי תקיפות נגד מתקניה הגרעיניים",
+    "summary": "ראש סוכנות האנרגיה האטומית של איראן הודיע כי פקחי הסוכנות הבינלאומית לא יוכלו לדרוש בדיקות במתקנים הנתונים לאיום מבלי לגנות תקיפות צבאיות, וציין כי מתקנים תת-קרקעיים הוקמו עקב איומי ארצות הברית וישראל.",
+    "axis": "איראן - ישראל / ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T12:55:12+00:00",
+    "last_update_at": "2026-11-29T12:55:12+00:00",
+    "what_is_not_verified": "אין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-un-nuclear-watchdog-must-condemn-strikes-inspections-state",
+      "published_at": "2026-11-29T12:55:12+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-11300040-06",
+    "title": "הנחיית מנהיג איראן לשינויים במערך המודיעין",
+    "summary": "המנהיג העליון מוג'תבא חמינאי הורה על שינויים נרחבים במערך המודיעין של איראן בעקבות כשלים ביטחוניים וחדירות שיוחסו לישראל, לצד אי-מינוי שר מודיעין קבוע מאז חיסול קודמו.",
+    "axis": "איראן - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T12:46:28+00:00",
+    "last_update_at": "2026-11-29T15:06:28+00:00",
+    "what_is_not_verified": "אופי השינויים המבניים המדויקים במערך המודיעין.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21958446",
+      "published_at": "2026-11-29T15:06:28+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/11/irans-supreme-leader-orders-intelligence-ministry-overhaul",
+      "published_at": "2026-11-29T12:46:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11300040-07",
+    "title": "דיונים בישראל על פעולה צבאית נגד איראן",
+    "summary": "ראש ממשלת ישראל מקדם פעולה צבאית נגד איראן, במשותף עם האמריקנים או באופן עצמאי בכפוף לאישור אמריקני, בעוד בישראל ממתינים להחלטת נשיא ארצות הברית.",
+    "axis": "איראן - ישראל / ארה\"ב",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T20:41:30+00:00",
+    "last_update_at": "2026-11-29T20:41:30+00:00",
+    "what_is_not_verified": "האם תתקבל הסכמה אמריקנית לתקיפה ומועד יציאתה לפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_ynet",
+      "url": "https://www.ynet.co.il/news/article/hjv0heqyxx",
+      "published_at": "2026-11-29T20:41:30+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-11300040-08",
+    "title": "האשמות משמרות המהפכה בדבר כוונת ארצות הברית להצית מחאות",
+    "summary": "דובר משמרות המהפכה טען כי ארצות הברית ומתנגדי משטר מתכננים להפעיל קבוצות חמושות כדי להצית מחדש מהומות באיראן סביב יום השנה לאירועי ינואר.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-29T10:52:46+00:00",
+    "last_update_at": "2026-11-29T10:52:46+00:00",
+    "what_is_not_verified": "קיומן של קבוצות חמושות שמאומנות בידי ארצות הברית כפי שנטען.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/49999",
+      "published_at": "2026-11-29T10:52:46+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-11300040-09",
+    "title": "התקפות החות'ים על סעודיה ושליחת כוחות מפקיסטן",
+    "summary": "החות'ים בתימן הודיעו כי תקפו את נמל ג'דה ומתקני גז במזרח סעודיה וכן יעדים בריאד ובג'זאן, בעוד פקיסטן הודיעה על שיגור חיילים לתגבור ההגנה בסעודיה על רקע התקפות אלו.",
+    "axis": "שלוחות איראן - המפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T07:53:08+00:00",
+    "last_update_at": "2026-11-29T19:25:41+00:00",
+    "what_is_not_verified": "אישור רשמי של סעודיה על הפגיעות בנמל ג'דה ובמתקני הגז.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port",
+      "published_at": "2026-11-29T19:25:41+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+      "published_at": "2026-11-29T17:34:13+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+      "published_at": "2026-11-29T14:02:32+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-684",
+      "published_at": "2026-11-29T07:53:08+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     },
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "IRAN-11300040-10",
+    "title": "קריסת שער המטבע האיראני לשפל היסטורי",
+    "summary": "המטבע האיראני הגיע לשפל היסטורי וחצה את רף שלושת מיליוני הריאל לדולר אמריקאי אחד בשוק החופשי, לצד נתוני אינפלציה חדים ומצוקה כלכלית כבדה.",
+    "axis": "איראן - פנים וכלכלה תחת סנקציות",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-29T08:44:33+00:00",
+    "last_update_at": "2026-11-29T16:17:15+00:00",
+    "what_is_not_verified": "אין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50008",
+      "published_at": "2026-11-29T16:17:15+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202611292625",
+      "published_at": "2026-11-29T10:20:39+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134425",
+      "published_at": "2026-11-29T08:44:33+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת הדיווח בוושינגטון פוסט בדבר שימוש איראני בתשתית סטארלינק לפגיעה בכוחות ארצות הברית",
+   "אישור סעודי רשמי על הצלחת פגיעות החות'ים בנמל ג'דה ובמתקני הגז במחוז המזרחי",
+   "ההאשמה האיראנית כי ארצות הברית מפעילה ומאמנת קבוצות חמושות להצתת מהומות בתוך איראן"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3094,
+    "unit": "ILS",
+    "change_pct": -0.54,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-27T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "התניית בדיקות פקחי הגרעין בגינוי התקיפות הצבאיות נגד מתקניה",
+     "נכונות לפתיחת מצרי הורמוז בתוך יומיים בכפוף לקבלת תנאיה"
+    ],
+    "inferred": [
+     "מינוף הלוחמה הימית במצרי הורמוז כדי לאלץ את המערב להסיר לחצים כלכליים",
+     "הידוק ההגנה הפנימית והמודיעינית למניעת חדירות ישראליות ולבלימת מרי אזרחי על רקע קריסת המטבע"
+    ],
+    "forecast": [
+     "המשך הגבלות על נתיבי שיט במפרץ ודחיית שיתוף פעולה מלא עם סבא\"א",
+     "הגברת האבטחה והפיקוח על גופי הביטחון הפנימיים"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "קידום מוכנות לפעולה צבאית נגד תשתיות ומתקנים באיראן"
+    ],
+    "inferred": [
+     "שאיפה לגייס אור ירוק או שיתוף פעולה מבצעי מצד הממשל האמריקני לפגיעה באיראן",
+     "ניצול המצוקה הכלכלית וחולשת מערכי המודיעין בטהראן לשיבוש תוכניותיה"
+    ],
+    "forecast": [
+     "המשך לחץ מדיני וביטחוני על וושינגטון לאישור פעולה צבאית ישירה"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "הבטחת מעבר ימי בטוח בנתיבי המפרץ באמצעות פיקוד המרכז"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי מרבי על המשטר האיראני ללא גלישה למלחמה אזורית כוללת",
+     "שמירה על נכסים צבאיים והגנה על שותפות אזוריות מפני פגיעת שלוחות איראן"
+    ],
+    "forecast": [
+     "בחינת אפשרויות הפעולה מול איראן תוך שמירה על ערוצי שיחות עקיפים בלתי מתקדמים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+    "accessed_at": "2026-11-30T00:40:38+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/11/irans-supreme-leader-orders-intelligence-ministry-overhaul",
+    "accessed_at": "2026-11-30T00:40:38+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+    "accessed_at": "2026-11-30T00:40:38+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202611292625",
+    "accessed_at": "2026-11-30T00:40:38+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86336069/Iran-s-two-day-proposal-remains-on-table-Araghchi",
+    "accessed_at": "2026-11-30T00:40:38+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21958446",
+    "accessed_at": "2026-11-30T00:40:38+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-684",
+    "accessed_at": "2026-11-30T00:40:38+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134425",
+    "accessed_at": "2026-11-30T00:40:38+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50008",
+    "accessed_at": "2026-11-30T00:40:38+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/hjv0heqyxx",
+    "accessed_at": "2026-11-30T00:40:38+00:00"
+   }
+  ]
+ }
+}
