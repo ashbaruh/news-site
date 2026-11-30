@@ -6,10 +6,9 @@
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
-  "ok": false,
-  "error": "The read operation timed out",
-  "checked_at": "2026-11-30T15:17:47+00:00",
-  "fetched_at": "2026-11-30T14:17:21+00:00"
+  "ok": true,
+  "checked_at": "2026-11-30T16:17:15+00:00",
+  "fetched_at": "2026-11-30T16:17:15+00:00"
  },
  "animals": {
   "data": [
@@ -43,11 +42,18 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T15:17:54+00:00",
-  "fetched_at": "2026-11-30T15:17:54+00:00"
+  "checked_at": "2026-11-30T16:17:29+00:00",
+  "fetched_at": "2026-11-30T16:17:29+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "15 essential vinyl albums every music fan should have in their record collection",
+    "title_he": "15 אלבומי ויניל חיוניים שכל חובב מוזיקה צריך שיהיו באוסף התקליטים שלו",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/hi-fi/vinyl/15-essential-vinyl-albums-every-music-fan-should-have-in-their-record-collection",
+    "date": "2026-11-30T16:11:13+00:00"
+   },
    {
     "title_en": "This next-gen upgrade of my personal hi-fi system is perfect for vinyl and CD fans",
     "title_he": "השדרוג הזה מהדור הבא של מערכת ה-hi-fi האישית שלי מושלם עבור חובבי ויניל ותקליטורים",
@@ -68,20 +74,13 @@
     "translated_by": "google",
     "link": "https://www.whathifi.com/streaming-entertainment/how-to-watch/south-africa-vs-france-nations-championship-2026-final-free",
     "date": "2026-11-29T09:40:00+00:00"
-   },
-   {
-    "title_en": "How to watch Everton vs Liverpool: Live stream Merseyside Derby for free from anywhere",
-    "title_he": "איך לצפות באברטון נגד ליברפול: שידור חי של דרבי מרסיסייד בחינם מכל מקום",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/streaming-entertainment/watch-everton-vs-liverpool-merseyside-derby-free",
-    "date": "2026-11-29T06:00:00+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T15:17:54+00:00",
-  "fetched_at": "2026-11-30T15:17:54+00:00"
+  "checked_at": "2026-11-30T16:17:30+00:00",
+  "fetched_at": "2026-11-30T16:17:30+00:00"
  },
- "generated_at": "2026-11-30T15:17:54+00:00",
+ "generated_at": "2026-11-30T16:17:30+00:00",
  "globes": {
   "data": {
    "top": [
@@ -98,7 +97,22 @@
    ],
    "market": [
     {
-     "title": "אחרי שהמניה איבדה 80% מהשיא, מאנדיי מקצה 1.4 מיליארד דולר לרכישה עצמית של מניותיה",
+     "title": "עליות בוול סטריט בהובלת מניות שבבי הזיכרון; הישראלית שמזנקת ב-200%",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565365",
+     "date": "2026-11-30T15:41:00+00:00"
+    },
+    {
+     "title": "תל אביב ננעלה בעליות; פאלו אלטו זינקה במעל 10%, בז\"א ובז\"ן צנחו",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565377",
+     "date": "2026-11-30T15:36:00+00:00"
+    },
+    {
+     "title": "מורי ארקין: \"לא האמנתי שבערוב ימיי תהיה לי הצלחה כזו\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565568",
+     "date": "2026-11-30T15:06:00+00:00"
+    },
+    {
+     "title": "אחרי הירידה במניה: מאנדיי מקצה עוד 500 מיליון דולר לרכישה עצמית",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565588",
      "date": "2026-11-30T15:00:00+00:00"
     },
@@ -113,24 +127,9 @@
      "date": "2026-11-30T14:59:00+00:00"
     },
     {
-     "title": "מורי ארקין: \"לא האמנתי שבערוב ימי תהיה לי הצלחה כזו\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565568",
-     "date": "2026-11-30T14:13:00+00:00"
-    },
-    {
      "title": "למה פליטה מאיראן החליטה לעזוב את ארגון אמנסטי אחרי עשור?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565540",
      "date": "2026-11-30T14:11:00+00:00"
-    },
-    {
-     "title": "מגמה מעורבת בתל אביב; נאוויטס מזנקת בכ-6%, בז\"א ובז\"ן צונחות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565377",
-     "date": "2026-11-30T13:46:00+00:00"
-    },
-    {
-     "title": "עליות בחוזים בוול סטריט; SpaceX וטסלה מתקרבות למיזוג",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565365",
-     "date": "2026-11-30T13:38:00+00:00"
     },
     {
      "title": "הקריירה החדשה של הח\"כ לשעבר: סמנכ\"ל רגולציה ב-60 אלף שקל בחודש",
@@ -225,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-30T15:17:48+00:00",
-  "fetched_at": "2026-11-30T15:17:48+00:00"
+  "checked_at": "2026-11-30T16:17:17+00:00",
+  "fetched_at": "2026-11-30T16:17:17+00:00"
  },
  "ifa": {
   "data": [
@@ -1870,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T15:17:48+00:00",
-  "fetched_at": "2026-11-30T15:17:48+00:00"
+  "checked_at": "2026-11-30T16:17:18+00:00",
+  "fetched_at": "2026-11-30T16:17:18+00:00"
  },
  "tv": {
   "data": [
@@ -2871,8 +2870,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T15:17:48+00:00",
-  "fetched_at": "2026-11-30T15:17:48+00:00"
+  "checked_at": "2026-11-30T16:17:19+00:00",
+  "fetched_at": "2026-11-30T16:17:19+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3044,8 +3043,8 @@
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-11-30T15:17:48+00:00",
-  "fetched_at": "2026-11-30T15:17:48+00:00"
+  "checked_at": "2026-11-30T16:17:19+00:00",
+  "fetched_at": "2026-11-30T16:17:19+00:00"
  },
  "ai": {
   "data": {
@@ -3058,20 +3057,26 @@
      "title_en": "We're rolling out a new model training control for Search Services History.",
      "title_he": "אנו משיקים מודל חדש של בקרת הדרכה עבור היסטוריית שירותי החיפוש.",
      "translated_by": "google"
+    },
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/creepo-secretly-records-dates-claude-granola-hinge/",
+     "date": "2026-11-30T15:49:12+00:00",
+     "launch": false,
+     "title": "מנהל בקרן השתמש ב-AI בכל הדייטים שלו, וזה לא נגמר בטוב"
     }
    ],
-   "candidates": 1,
+   "candidates": 5,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind",
-    "גיקטיים"
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 162,
+     "likes": 166,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -3085,7 +3090,7 @@
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 417,
+     "likes": 418,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -3099,7 +3104,7 @@
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 245,
+     "likes": 246,
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
@@ -3131,21 +3136,66 @@
      "link": "https://huggingface.co/spaces/mrfakename/voice-isolator"
     },
     {
-     "title": "LTX 2.3 10Eros Image-to-Video",
-     "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
-     "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 311,
-     "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
+     "title": "The Ultimate MoE Training Handbook",
+     "desc_en": "A hands-on guide to training Mixture-of-Experts models",
+     "desc_he": "מדריך מעשי להכשרת דגמי Mixture-of-Experts",
+     "likes": 889,
+     "link": "https://huggingface.co/spaces/huggingface/moe-blogpost"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-30T15:17:54+00:00",
-  "fetched_at": "2026-11-30T15:17:54+00:00"
+  "checked_at": "2026-11-30T16:17:28+00:00",
+  "fetched_at": "2026-11-30T16:17:28+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "ייכלל בסגל מול אתלטיקו? הסימן המעודד של אוריין גורן",
+     "link": "https://sports.walla.co.il/item/3878117",
+     "date": "2026-11-30T17:08:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "אוריין גורן"
+     ]
+    },
+    {
+     "title": "ההזדמנות של מנור סולומון? כוכב ווסטהאם ייעדר עד פברואר",
+     "link": "https://sports.walla.co.il/item/3878116",
+     "date": "2026-11-30T17:03:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "מנור סולומון"
+     ]
+    },
+    {
+     "title": "מאמנו של עופרי ארד לא מתחרט: \"הגישה שלו חייבת להשתנות\"",
+     "link": "https://sports.walla.co.il/item/3878113",
+     "date": "2026-11-30T16:31:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "עופרי ארד"
+     ]
+    },
+    {
+     "title": "דיווח: עופרי ארד בדרך החוצה מסטיאווה בוקרשט",
+     "link": "https://www.one.co.il/Article/540333.html?ref=rss",
+     "date": "2026-11-30T15:48:00+00:00",
+     "source": "ONE",
+     "players": [
+      "עופרי ארד"
+     ]
+    },
+    {
+     "title": "\"ערן זהבי יכול להיות המשרת של דני אבדיה\"",
+     "link": "https://www.one.co.il/Article/540329.html?ref=rss",
+     "date": "2026-11-30T15:16:00+00:00",
+     "source": "ONE",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
     {
      "title": "מכה לווסטהאם וסולומון: בואן ייעדר עד 3 חודשים",
      "link": "https://www.one.co.il/Article/540315.html?ref=rss",
@@ -3235,51 +3285,6 @@
      "players": [
       "אוסקר גלוך",
       "סתיו למקין"
-     ]
-    },
-    {
-     "title": "צפו: רוי נאווי כבש שער יפהפה, מוחמד אבו פאני בישל",
-     "link": "https://sports.walla.co.il/item/3878004",
-     "date": "2026-11-29T15:15:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "מוחמד אבו פאני"
-     ]
-    },
-    {
-     "title": "חלאילי: \"המאמן אמר לי: 'ענאן, תרוץ. אף אחד לא יעצור אותך בפרמיירליג'\"",
-     "link": "https://sports.walla.co.il/item/3877941",
-     "date": "2026-11-29T11:00:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "ענאן חלאילי"
-     ]
-    },
-    {
-     "title": "סערה אחרי הניצחון של דניאל פרץ: הבעלים אחז בגרונו של אוהד?",
-     "link": "https://sports.walla.co.il/item/3877969",
-     "date": "2026-11-29T10:35:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דניאל פרץ"
-     ]
-    },
-    {
-     "title": "פרשת עופרי ארד ברומניה: \"השפילו אותו, הוא יעזוב\"",
-     "link": "https://sports.walla.co.il/item/3877946",
-     "date": "2026-11-29T08:51:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "עופרי ארד"
-     ]
-    },
-    {
-     "title": "\"המנוע היצירתי\": אוסקר גלוך נבחר להרכב החלומות",
-     "link": "https://sports.walla.co.il/item/3877942",
-     "date": "2026-11-29T08:17:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוסקר גלוך"
      ]
     }
    ],
@@ -3493,8 +3498,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-30T15:17:51+00:00",
-  "fetched_at": "2026-11-30T15:17:51+00:00"
+  "checked_at": "2026-11-30T16:17:22+00:00",
+  "fetched_at": "2026-11-30T16:17:22+00:00"
  },
  "idf": {
   "data": [
@@ -3524,60 +3529,59 @@
     "date": "2026-11-28T09:51:01+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-30T15:17:51+00:00",
-  "fetched_at": "2026-11-30T14:17:30+00:00"
+  "ok": true,
+  "checked_at": "2026-11-30T16:17:23+00:00",
+  "fetched_at": "2026-11-30T16:17:23+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-11-30T15:06:00+00:00",
-    "seen_at": "2026-11-30T15:17:54+00:00",
+    "newest": "2026-11-30T16:00:00+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-11-30T14:13:00+00:00",
-    "seen_at": "2026-11-30T15:17:54+00:00",
+    "newest": "2026-11-30T15:41:00+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-11-30T15:00:00+00:00",
-    "seen_at": "2026-11-30T15:17:54+00:00",
+    "newest": "2026-11-30T15:41:00+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-30T11:00:00+00:00",
-    "seen_at": "2026-11-30T15:17:54+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-11-30T10:00:00+00:00",
-    "seen_at": "2026-11-30T15:17:54+00:00",
+    "newest": "2026-11-30T17:08:00+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-11-30T16:03:00+00:00",
-    "seen_at": "2026-11-30T15:17:54+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-11-30T15:05:00+00:00",
-    "seen_at": "2026-11-30T15:17:54+00:00",
+    "newest": "2026-11-30T15:48:00+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-11-30T12:40:28+00:00",
-    "seen_at": "2026-11-30T14:17:39+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3589,35 +3593,35 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-30T15:00:00+00:00",
-    "seen_at": "2026-11-30T15:17:54+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-11-30T13:52:08+00:00",
-    "seen_at": "2026-11-30T14:17:39+00:00",
+    "newest": "2026-11-30T15:49:12+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-21T17:30:30+00:00",
-    "seen_at": "2026-11-30T15:17:54+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-11-30T14:42:01+00:00",
-    "seen_at": "2026-11-30T15:17:54+00:00",
+    "newest": "2026-11-30T16:11:13+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-11-30T13:32:21+00:00",
-    "seen_at": "2026-11-30T14:17:39+00:00",
+    "seen_at": "2026-11-30T16:17:30+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-11-30T15:17:54+00:00"
+  "checked_at": "2026-11-30T16:17:30+00:00"
  },
  "health_news": {
   "data": [
@@ -3772,9 +3776,8 @@
     "date": "2026-11-11T07:56:34+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-30T15:17:51+00:00",
-  "fetched_at": "2026-11-30T14:17:31+00:00"
+  "ok": true,
+  "checked_at": "2026-11-30T16:17:24+00:00",
+  "fetched_at": "2026-11-30T16:17:24+00:00"
  }
 }
