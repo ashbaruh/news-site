@@ -4,13 +4,13 @@ window.DB.generated = {
  "boi": {
   "data": {
    "rate": 3.25,
-   "as_of": "2026-11-29",
+   "as_of": "2026-11-30",
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-11-30T03:17:27+00:00",
-  "fetched_at": "2026-11-30T03:17:27+00:00"
+  "checked_at": "2026-11-30T04:17:17+00:00",
+  "fetched_at": "2026-11-30T04:17:17+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T03:17:36+00:00",
-  "fetched_at": "2026-11-30T03:17:36+00:00"
+  "checked_at": "2026-11-30T04:17:26+00:00",
+  "fetched_at": "2026-11-30T04:17:26+00:00"
  },
  "av_en": {
   "data": [
@@ -79,34 +79,64 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T03:17:37+00:00",
-  "fetched_at": "2026-11-30T03:17:37+00:00"
+  "checked_at": "2026-11-30T04:17:27+00:00",
+  "fetched_at": "2026-11-30T04:17:27+00:00"
  },
- "generated_at": "2026-11-30T03:17:37+00:00",
+ "generated_at": "2026-11-30T04:17:27+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "מה יעשו מחר המניות הדואליות, והאנליסט האופטימי שחתך את התחזית ל-S&P 500",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565375",
-     "date": "2026-11-29T19:00:00+00:00"
+     "title": "שבוע לפני: רוב גופי המסחר בישראל לא ערוכים לשינוי ההיסטורי בוול סטריט",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565459",
+     "date": "2026-11-30T03:46:00+00:00"
     },
     {
-     "title": "הפילוג בצמרת האיראנית: הבכיר הביטחוני שמקים \"ממשלה בתוך ממשלה\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565331",
-     "date": "2026-11-29T19:54:00+00:00"
+     "title": "הקבינט אישר את הכנסת הכוח הבינלאומי לעזה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565484",
+     "date": "2026-11-30T03:28:00+00:00"
     }
    ],
    "market": [
     {
-     "title": "מדגמים ראשוניים בבחירות בספרד: ראש הממשלה האנטי-ישראלי עשוי לסיים את תפקידו אחרי 8 שנים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565480",
-     "date": "2026-11-29T21:07:00+00:00"
+     "title": "אסף רפפורט צפוי לחתום השבוע על רכישת הזיכיון למקדונלד'ס",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565486",
+     "date": "2026-11-30T04:00:00+00:00"
     },
     {
-     "title": "מה יעשו מחר המניות הדואליות, והאנליסט האופטימי שחתך את התחזית ל-S&P 500",
+     "title": "רונן אגסי כמשל: התגמול הנדיב בחברות הנדל\"ן קורץ לבכירי הבנקים והביטוח",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565453",
+     "date": "2026-11-30T03:53:00+00:00"
+    },
+    {
+     "title": "הימורים על פשיטת רגל: המניה שהפכה לסמל של החששות בוול סטריט",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565427",
+     "date": "2026-11-30T03:52:00+00:00"
+    },
+    {
+     "title": "התשקיף חשף: כאב גב של חקלאי הוליד אקזיט של מאות מיליוני שקלים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565451",
+     "date": "2026-11-30T03:51:00+00:00"
+    },
+    {
+     "title": "נתון אחד בדוחות של חברות האנרגיה הפך את המניות החבוטות ללהיט",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565411",
+     "date": "2026-11-30T03:50:00+00:00"
+    },
+    {
+     "title": "מה יעשו המניות הדואליות, והאנליסט האופטימי שחתך את התחזית ל-S&P 500",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565375",
-     "date": "2026-11-29T19:00:00+00:00"
+     "date": "2026-11-30T03:47:00+00:00"
+    },
+    {
+     "title": "שבוע לפני: רוב גופי המסחר בישראל לא ערוכים לשינוי ההיסטורי בוול סטריט",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565459",
+     "date": "2026-11-30T03:46:00+00:00"
+    },
+    {
+     "title": "רוב מוחלט למנהיג המפלגה השמרנית בספרד, סנצ'ס הודה בהפסד",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565480",
+     "date": "2026-11-30T03:44:00+00:00"
     },
     {
      "title": "בשווי של 5.3 מיליארד שקל: חברת האנרגיה של מאיר שמיר בדרך לבורסה",
@@ -134,11 +164,6 @@ window.DB.generated = {
      "date": "2026-11-29T14:04:00+00:00"
     },
     {
-     "title": "את החשבון הזה נשלם בפנסיה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565387",
-     "date": "2026-11-29T14:02:00+00:00"
-    },
-    {
      "title": "ממשיך להתרסק: הריאל האיראני בשפל היסטורי",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565384",
      "date": "2026-11-29T13:57:00+00:00"
@@ -159,19 +184,9 @@ window.DB.generated = {
      "date": "2026-11-29T10:18:00+00:00"
     },
     {
-     "title": "רשות המסים בצעד מפתיע: מתנגדת לביטול הפטור ממס על קרנות השתלמות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565355",
-     "date": "2026-11-29T09:47:00+00:00"
-    },
-    {
      "title": "החברה צללה בכ־80%, עכשיו בעל השליטה אוסף מניות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565351",
      "date": "2026-11-29T09:03:00+00:00"
-    },
-    {
-     "title": "התפקיד החדש של יו\"ר רשות ניירות ערך לשעבר ענת גואטה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565345",
-     "date": "2026-11-29T08:41:00+00:00"
     },
     {
      "title": "25 ביטולים: החברה שמחזיקה מלאי של מאות דירות מוכנות ולא מכורות",
@@ -194,24 +209,9 @@ window.DB.generated = {
      "date": "2026-11-29T04:12:00+00:00"
     },
     {
-     "title": "המנכ\"ל ששבר שיא ועכשיו ינהל 18 קניונים ואלפי דירות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565328",
-     "date": "2026-11-29T03:55:00+00:00"
-    },
-    {
-     "title": "הצעיר שנחשף לשוק ההון והתאהב: \"משנה תפיסה לגבי איך משיגים כסף בחיים\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565036",
-     "date": "2026-11-29T03:51:00+00:00"
-    },
-    {
      "title": "הצבא שנפרד מהרובים הישנים שלו - ובחר בתוצרת ישראל",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001564662",
      "date": "2026-11-29T03:49:00+00:00"
-    },
-    {
-     "title": "3 טייסים ומיליארדר הנפיקו חברת נדל\"ן נוצצת מתל אביב, ומאז היא איבדה חצי מהשווי",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565236",
-     "date": "2026-11-29T03:37:00+00:00"
     },
     {
      "title": "2027 היא שנת המהפך: אחת מהרגליים של כלכלת ארה\"ב תמצא את עצמה בקרוב עמוק בבוץ",
@@ -219,15 +219,15 @@ window.DB.generated = {
      "date": "2026-11-28T19:00:00+00:00"
     },
     {
-     "title": "איך קים ג'ונג און ממשיך לפתח נשק גרעיני, להתעלם מטראמפ ולחמוק מההשלכות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001564761",
-     "date": "2026-11-28T17:15:00+00:00"
+     "title": "האנליסט שמסמן שלוש מניות מבטיחות בת\"א - ועוד 4 כתבות על המצב בשווקים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565112",
+     "date": "2026-11-28T14:00:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-30T03:17:28+00:00",
-  "fetched_at": "2026-11-30T03:17:28+00:00"
+  "checked_at": "2026-11-30T04:17:18+00:00",
+  "fetched_at": "2026-11-30T04:17:18+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T03:17:29+00:00",
-  "fetched_at": "2026-11-30T03:17:29+00:00"
+  "checked_at": "2026-11-30T04:17:19+00:00",
+  "fetched_at": "2026-11-30T04:17:19+00:00"
  },
  "tv": {
   "data": [
@@ -2676,8 +2676,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-11-30T03:17:30+00:00",
-  "fetched_at": "2026-11-30T03:17:30+00:00"
+  "checked_at": "2026-11-30T04:17:20+00:00",
+  "fetched_at": "2026-11-30T04:17:20+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2831,8 +2831,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-11-30T03:17:30+00:00",
-  "fetched_at": "2026-11-30T03:17:30+00:00"
+  "checked_at": "2026-11-30T04:17:20+00:00",
+  "fetched_at": "2026-11-30T04:17:20+00:00"
  },
  "ai": {
   "data": {
@@ -2847,22 +2847,30 @@ window.DB.generated = {
    ],
    "candidates": 3,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 136,
+     "likes": 138,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 414,
+     "likes": 415,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
+    },
+    {
+     "title": "Looped transformers: thinking twice with the same weights",
+     "desc_en": "How looped transformers work, tested on tiny models",
+     "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
+     "likes": 86,
+     "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
     },
     {
      "title": "pi-H3",
@@ -2872,17 +2880,10 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
-     "title": "Looped transformers: thinking twice with the same weights",
-     "desc_en": "How looped transformers work, tested on tiny models",
-     "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 84,
-     "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
-    },
-    {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 238,
+     "likes": 237,
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
@@ -2923,8 +2924,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-11-30T03:17:35+00:00",
-  "fetched_at": "2026-11-30T03:17:35+00:00"
+  "checked_at": "2026-11-30T04:17:25+00:00",
+  "fetched_at": "2026-11-30T04:17:25+00:00"
  },
  "abroad": {
   "data": {
@@ -3266,8 +3267,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-11-30T03:17:33+00:00",
-  "fetched_at": "2026-11-30T03:17:33+00:00"
+  "checked_at": "2026-11-30T04:17:23+00:00",
+  "fetched_at": "2026-11-30T04:17:23+00:00"
  },
  "idf": {
   "data": [
@@ -3299,7 +3300,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-30T03:17:33+00:00",
+  "checked_at": "2026-11-30T04:17:23+00:00",
   "fetched_at": "2026-11-30T01:17:21+00:00"
  },
  "feed_health": {
@@ -3307,44 +3308,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-11-29T21:07:00+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "newest": "2026-11-30T04:00:00+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-11-29T19:00:00+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "newest": "2026-11-30T04:00:00+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-11-29T21:07:00+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "newest": "2026-11-30T03:52:00+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-11-29T05:22:00+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-11-29T22:07:00+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-11-29T19:52:00+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-11-29T22:27:00+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "newest": "2026-11-30T04:03:00+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3362,25 +3363,25 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-24T16:00:00+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-11-29T17:15:33+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-21T17:30:30+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-11-29T13:06:04+00:00",
-    "seen_at": "2026-11-30T03:17:37+00:00",
+    "seen_at": "2026-11-30T04:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3390,7 +3391,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-11-30T03:17:37+00:00"
+  "checked_at": "2026-11-30T04:17:27+00:00"
  },
  "health_news": {
   "data": [
@@ -3547,7 +3548,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-11-30T03:17:33+00:00",
+  "checked_at": "2026-11-30T04:17:23+00:00",
   "fetched_at": "2026-11-30T01:39:02+00:00"
  }
 };
