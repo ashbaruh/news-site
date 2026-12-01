@@ -1,329 +1,364 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-11-30T18:00:00+02:00",
- "generated_at": "2026-11-30T15:40:32+00:00",
- "model": "gemini-3.8-flash",
+ "slot": "2026-12-01T04:00:00+02:00",
+ "generated_at": "2026-12-01T01:40:16+00:00",
+ "model": "gemini-3.5-flash-lite",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-11301540-01",
-     "title": "טענת משמרות המהפכה להשבתת בסיסים אמריקניים באזור",
-     "summary": "דובר משמרות המהפכה האיראניים הצהיר כי תקיפות נחרצות מטעמה הפכו בסיסים צבאיים של ארצות הברית באזור לבלתי שמישים ואילצו אותה לצמצם נוכחות.",
-     "axis": "עימות צבאי ישיר ואיומים הדדיים",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T14:02:57+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T14:02:57+00:00",
-     "last_update_at": "2026-11-30T14:02:57+00:00",
-     "what_is_not_verified": "אין אימות עצמאי או אמריקני לטענה על השבתת בסיסים וצמצום נוכחות כתוצאה מפגיעות.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_irna",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86336847/IRGC-says-US-military-bases-in-region-have-been-rendered-unusable",
-       "published_at": "2026-11-30T14:02:57+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-11301540-02",
-     "title": "איראן מגדירה ציוד לווייני אמריקני שנתפס כשלל חוקי",
-     "summary": "דובר משרד החוץ של איראן הגדיר ציוד תקשורת לוויינית שנשלח מוושינגטון כשלל חוקי, על רקע פרסומים בדבר שימוש בטכנולוגיה לתקיפת בסיסים של ארצות הברית.",
-     "axis": "מבצעים ומאבק טכנולוגי",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T10:46:30+00:00",
-     "last_update_at": "2026-11-30T10:46:30+00:00",
-     "what_is_not_verified": "איראן לא אישרה ולא הכחישה את הדיווחים לפיהם הצבא השתמש בציוד לצורך הפעלת כטב\"מים.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/11/iran-calls-seized-starlink-gear-lawful-spoils-does-not-address-reported-military",
-       "published_at": "2026-11-30T10:46:30+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-11301540-03",
-     "title": "אזהרת המועצה לביטחון לאומי באיראן מפני הרחבת גבולות העימות",
-     "summary": "מזכיר המועצה העליונה לביטחון לאומי באיראן הזהיר כי כל מערכה צבאית חדשה שתיפתח ארצות הברית תיתקל בתגובה בעלת היקף רחב שלא תוגבל בגבולות גאוגרפיים.",
-     "axis": "איומים בהסלמה אזורית",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T11:41:24+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T11:41:24+00:00",
-     "last_update_at": "2026-11-30T11:41:24+00:00",
-     "what_is_not_verified": "לא מאומתת יכולת המימוש או תוכנית הפעולה הצבאית שמאחורי האזהרה.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_irna",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/photo/86336699/Heart-of-US-economy-lies-right-beneath-Iran-s-feet-Rezaei",
-       "published_at": "2026-11-30T11:41:24+00:00"
-      }
-     ],
-     "places": []
-    }
-   ]
-  },
-  "north": {
-   "events": [
-    {
-     "id": "NORTH-11301540-01",
-     "title": "הסלמת תקיפות אוויריות והפגזות של צה\"ל בדרום לבנון",
-     "summary": "כוחות ישראליים הגבירו את התקיפות בדרום לבנון באמצעות הפצצות אוויריות, ירי ארטילרי ורחפני תקיפה באזורי כפר תבנית, זוטר א-שרקיה וואדי זיבקין.",
-     "axis": "הגזרה הדרומית בלבנון",
+     "id": "IRAN-12010140-01",
+     "title": "תקיפה אמריקאית בדרום איראן",
+     "summary": "כוחות ארצות הברית ביצעו תקיפה בדרום איראן כתגובה לירי איראני לעבר ספינות שהיו במיצר הורמוז.",
+     "axis": "iran",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-30T13:13:49+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-11-30T13:13:49+00:00",
-     "last_update_at": "2026-11-30T13:13:49+00:00",
-     "what_is_not_verified": "היקף הנפגעים והנזקים המדויקים מפעולות אלה אינו מפורט ומאומת.",
+     "occurred_at": "2026-11-30T18:38:19+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-30T18:38:19+00:00",
+     "last_update_at": "2026-11-30T18:38:19+00:00",
+     "what_is_not_verified": "היקף הנזק המדויק או פרטים נוספים על תוצאות התקיפה אינם מפורטים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_almanar",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.almanar.com.lb/article/157342/",
-       "published_at": "2026-11-30T13:13:49+00:00"
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_src_tg_carmel",
+       "url": "https://t.me/alexmehacarmel/50052",
+       "published_at": "2026-11-30T18:38:19+00:00"
       }
      ],
      "places": [
       {
-       "name": "כפר תבנית, לבנון",
-       "lat": 33.35,
-       "lon": 35.5111
+       "name": "מיצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
       }
      ]
     },
     {
-     "id": "NORTH-11301540-02",
-     "title": "מעצר גנרל סורי לשעבר בלבנון על רקע צו בין-לאומי",
-     "summary": "גורמי ביטחון בלבנון עצרו גנרל סורי לשעבר שהיה יועץ בכיר למשטר אסד, בעקבות צו מעצר שהוציאה צרפת בחשד למעורבות במתקפות כימיות בשנת 2013.",
-     "axis": "זירה סורית-לבנונית",
-     "claim_type": "incident",
+     "id": "IRAN-12010140-02",
+     "title": "קריסת הסניף הבריטי של בנק ספאה האיראני",
+     "summary": "שר האוצר האמריקאי ציין כי הסניף הבריטי של בנק ספאה הממשלתי האיראני קרס בעקבות הטלת סנקציות מצד בריטניה והאו\"ם.",
+     "axis": "iran",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-11-30T00:00:00+00:00",
+     "occurred_at": "2026-11-30T22:40:28+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-30T11:24:37+00:00",
-     "last_update_at": "2026-11-30T11:24:37+00:00",
-     "what_is_not_verified": "פרטי החקירה והליכי ההסגרה הצפויים לא נמסרו באופן רשמי.",
+     "first_reported_at": "2026-11-30T22:40:28+00:00",
+     "last_update_at": "2026-11-30T22:40:28+00:00",
+     "what_is_not_verified": "ההשלכות הפיננסיות המלאות של הקריסה אינן מפורטות מעבר להצהרת שר האוצר.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_lbci",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/970332/lebanon-arrests-syria-ex-general-wanted-by-france-security-official-to/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970332",
-       "published_at": "2026-11-30T11:24:37+00:00"
+       "source_id": "src_mee",
+       "source_root_id": "or_scott_bessent_on_x",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-treasury-secretary-says-irans-bank-sepah-has-collapsed-uk",
+       "published_at": "2026-11-30T22:40:28+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "NORTH-11301540-03",
-     "title": "צבא לבנון משעה את היתרי התנועה המיוחדים ברחבי המדינה",
-     "summary": "פיקוד צבא לבנון הודיע על השעיה גורפת של כל היתרי הקלת התנועה בכל המחוזות החל מראשית דצמבר ועד להודעה חדשה.",
-     "axis": "הזירה הפנים-לבנונית",
-     "claim_type": "statement",
+     "id": "IRAN-12010140-03",
+     "title": "שמיעת פיצוצים בערים צ'אבהאר וג'אסק",
+     "summary": "קולות פיצוצים נשמעו בערים צ'אבהאר וג'אסק שבדרום-מזרח איראן, ומקורם טרם התברר.",
+     "axis": "iran",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-30T11:32:10+00:00",
+     "occurred_at": "2026-11-30T18:48:41+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-30T11:32:10+00:00",
-     "last_update_at": "2026-11-30T11:32:10+00:00",
-     "what_is_not_verified": "הסיבה המבצעית או הביטחונית הישירה להשעיית ההיתרים לא פורטה בהודעה.",
+     "first_reported_at": "2026-11-30T18:48:41+00:00",
+     "last_update_at": "2026-11-30T18:48:41+00:00",
+     "what_is_not_verified": "גורם הפיצוצים והנזק שנגרם (אם בכלל) אינם ידועים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_lbci",
-       "source_root_id": "or_lbci",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/970335/lebanese-army-suspends-travel-facilitation-permits-nationwide/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970335",
-       "published_at": "2026-11-30T11:32:10+00:00"
+       "source_id": "src_mee",
+       "source_root_id": "or_fars_news_agency",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-irans-chabahar-and-jask",
+       "published_at": "2026-11-30T18:48:41+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "צ'אבהאר, איראן",
+       "lat": 25.2935,
+       "lon": 60.6469
+      },
+      {
+       "name": "ג'אסק, איראן",
+       "lat": 25.6436,
+       "lon": 57.7746
+      }
+     ]
     }
    ]
   },
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-11301540-01",
-     "title": "ביקור בכירי האיחוד האירופי ונאט\"ו בקייב לשיחות ביטחוניות",
-     "summary": "משלחת רמת דרג מהנציבות האירופית ומפקד הכוחות של נאט\"ו באירופה הגיעו לקייב לקיום שיחות בנושאי ערבויות ביטחון ומשא ומתן להסדרה.",
-     "axis": "מגעים מדיניים ובינלאומיים",
+     "id": "UKRAINE-12010140-01",
+     "title": "אישור תקציב המדינה הרוסי לשנים 2027–2029 הכולל שיא בהוצאות הצבאיות",
+     "summary": "הנשיא ולדימיר פוטין חתם על תקציב המדינה, הכולל הקצאה שיא של 17.1 טריליון רובל עבור הוצאות צבאיות בשנת 2027.",
+     "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-30T00:00:00+00:00",
+     "occurred_at": "2026-11-30T22:37:12+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-30T15:19:00+00:00",
-     "last_update_at": "2026-11-30T15:19:00+00:00",
-     "what_is_not_verified": "תוכן השיחות וההסכמות המדויקות טרם פורסמו.",
+     "first_reported_at": "2026-11-30T22:37:12+00:00",
+     "last_update_at": "2026-11-30T22:37:12+00:00",
+     "what_is_not_verified": "ההשפעה המדויקת של גτи הגירעון החזוי על הכלכלה האזרחית אינה מבוקרת לחלוטין.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_meduza",
+       "source_root_id": "or_russian_government_legal_information_por",
+       "url": "https://meduza.io/en/news/2026/12/01/putin-signs-russia-s-2027-2029-budget-which-allocates-a-record-17-1-trillion-rubles-for-military-spending-in-2027",
+       "published_at": "2026-11-30T22:37:12+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "UKRAINE-12010140-02",
+     "title": "תקיפות אוקראיניות על מתקני אנרגיה ברוסיה וחסור בבנזין",
+     "summary": "בעקבות תקיפות אוקראיניות מחודשות על בתי זיקוק, חוסרים בדלק ובבנזין חזרו להופיע באזורים שונים ברוסיה.",
+     "axis": "ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-01T00:43:55+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-01T00:43:55+00:00",
+     "last_update_at": "2026-12-01T00:43:55+00:00",
+     "what_is_not_verified": "היקף הנזק הפיזי המדויק בכל בתי הזיקוק המותקפים אינו מפורט במלואו.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_meduza",
+       "source_root_id": "or_gde_toplivo_app_data_review",
+       "url": "https://meduza.io/en/feature/2026/12/01/gasoline-shortages-return-to-russia-amid-renewed-ukrainian-strikes-on-oil-refineries",
+       "published_at": "2026-12-01T00:43:55+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "UKRAINE-12010140-03",
+     "title": "מסירת כלבי גישוש אחרונים מהאיחוד האירופי למשמר הלאומי באוקראינה",
+     "summary": "קבוצה אחרונה של שישה כלבי גישוש לאיתור טילים וחומרי נפץ, שאומנו במסגרת פרויקט אירופאי, נמסרה ליחידת הפירוק הלאומית של אוקראינה.",
+     "axis": "ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-30T23:33:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-30T23:33:00+00:00",
+     "last_update_at": "2026-11-30T23:33:00+00:00",
+     "what_is_not_verified": "אין פרטים על פעילות מבצעית ספציפית שבה ישתלבו הכלבים מיד.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-polytics/4190120-highlevel-eu-delegation-and-nato-supreme-allied-commander-europe-arrive-in-kyiv.html",
-       "published_at": "2026-11-30T15:19:00+00:00"
+       "source_root_id": "or_src_ukrinform",
+       "url": "https://www.ukrinform.net/rubric-society/4189902-ukraine-receives-six-more-eutrained-dogs-to-detect-missiles-and-explosives.html",
+       "published_at": "2026-11-30T23:33:00+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "קייב, אוקראינה",
-       "lat": 50.45,
-       "lon": 30.5241
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-11301540-02",
-     "title": "פגיעת כטב\"ם רוסי ברכב ליד קרמטורסק גרמה למותם של אזרחים",
-     "summary": "כלי טיס בלתי מאויש של רוסיה פגע ישירות ברכב פרטי שנסע ביישוב באזור דונצק והביא למותם של שלושה אזרחים.",
-     "axis": "החזית המזרחית",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T12:10:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T14:30:00+00:00",
-     "last_update_at": "2026-11-30T14:30:00+00:00",
-     "what_is_not_verified": "זהות ההרוגים טרם נקבעה סופית בעת הדיווח וסוג החימוש המדויק בבדיקה.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065361/",
-       "published_at": "2026-11-30T14:30:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "קרמטורסק, אוקראינה",
-       "lat": 48.7389,
-       "lon": 37.5844
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-11301540-03",
-     "title": "פגיעת כטב\"ם רוסי ברכב של משלחת רפואית פולנית בחרקוב",
-     "summary": "כלי טיס בלתי מאויש רוסי פגע ברכב חונה של משלחת סיוע הומניטרי ורפואי מפולין בחרקוב, ללא נפגעים בקרב אנשי הצוות.",
-     "axis": "תקיפות בעורף",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-29T04:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T14:31:17+00:00",
-     "last_update_at": "2026-11-30T14:31:17+00:00",
-     "what_is_not_verified": "לא נמסרו פרטים לגבי מידת הנזק המדויקת למרפאה הניידת עצמה מעבר לרכב.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/russian-drone-hits-vehicle-belonging-to-polish-humanitarian-medical-mission-in-kharkiv/",
-       "published_at": "2026-11-30T14:31:17+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "חרקוב, אוקראינה",
-       "lat": 49.9923,
-       "lon": 36.231
-      }
-     ]
+     "places": []
     }
    ]
   },
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-11301540-01",
-     "title": "צבא פקיסטן משגר כוחות לסעודיה להגנה מפני החות'ים",
-     "summary": "צבא פקיסטן הודיע כי ישלח כוחות צבאיים לסעודיה במטרה לסייע בהגנת הממלכה מפני המשך התקיפות מצד התנועה החות'ית מתימן.",
-     "axis": "הגנת סעודיה ומעורבות אזורית",
+     "id": "YEMEN-12010140-01",
+     "title": "החות'ים לקחו אחריות על תקיפת מתקן גז בסעודיה",
+     "summary": "המליציות החות'יות טענו כי תקפו בהצלחה מתקן גז פרטי בעיר חמיס משית שבסעודיה באמצעות כלי טיס בלתי מאויש, מה שיצר שריפה מוגבלת ללא נפגעים לפי הקואליציה.",
+     "axis": "yemen",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-11-30T09:43:01+00:00",
+     "occurred_at": "2026-11-30T19:44:21+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-30T09:43:01+00:00",
-     "last_update_at": "2026-11-30T09:43:01+00:00",
-     "what_is_not_verified": "גודל הכוח הפקיסטני שנשלח ומועד פריסתו המלא אינם מצוינים בטקסט.",
+     "first_reported_at": "2026-11-30T19:44:21+00:00",
+     "last_update_at": "2026-11-30T21:22:13+00:00",
+     "what_is_not_verified": "טענת החות'ים על הצלחה מלאה עומדת מול דיווח הקואליציה כי מדובר בשריפה מוגבלת ללא פגיעה בפעילות.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-       "published_at": "2026-11-30T09:43:01+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "YEMEN-11301540-02",
-     "title": "החות'ים הגישו לעומאן הצעת הפסקת אש עם ערב הסעודית",
-     "summary": "התנועה החות'ית הודיעה על העברת הצעת הסדרה למתווכים בעומאן הכוללת הפסקת אש מוחלטת והסרת ההגבלות על נמלים ושדות תעופה.",
-     "axis": "משא ומתן והסדרה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T11:07:01+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T11:07:01+00:00",
-     "last_update_at": "2026-11-30T11:07:01+00:00",
-     "what_is_not_verified": "תגובת סעודיה להצעה לא נמסרה, והאנליסטים מטילים ספק בסיכויי ההגעה להסכם.",
-     "is_new_in_window": true,
-     "reports": [
+       "source_id": "src_mee",
+       "source_root_id": "or_yahya_saree_statement",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia",
+       "published_at": "2026-11-30T21:22:13+00:00"
+      },
       {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
-       "published_at": "2026-11-30T11:07:01+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "YEMEN-11301540-03",
-     "title": "קריאה לעצרת המונים בעד עצמאות דרום תימן בעדן",
-     "summary": "מועצת המעבר הדרומית בתימן קראה להפגנת ענק בעיר עדן בדרישה לעצמאות, על רקע חידוש המתיחות מול הממשלה הנתמכת בידי סעודיה.",
-     "axis": "הזירה הפנים-תימנית בדרום",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T14:59:25+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T14:59:25+00:00",
-     "last_update_at": "2026-11-30T14:59:25+00:00",
-     "what_is_not_verified": "מידת ההיענות בפועל לקריאה והשלכותיה על היציבות הביטחונית בעדן טרם התבררו.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/yemens-stc-calls-mass-independence-rally-aden",
-       "published_at": "2026-11-30T14:59:25+00:00"
+       "source_id": "src_mee",
+       "source_root_id": "or_yahya_saree_statement",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-gas-facility-khamis-mushait-attacked-houthis",
+       "published_at": "2026-11-30T19:44:21+00:00"
       }
      ],
      "places": [
       {
-       "name": "עדן, תימן",
-       "lat": 12.7896,
-       "lon": 45.0285
+       "name": "חמיס משית, סעודיה",
+       "lat": 18.3,
+       "lon": 42.7333
       }
      ]
+    },
+    {
+     "id": "YEMEN-12010140-02",
+     "title": "תקיפות אוויריות נרחבות של הקואליציה בתימן",
+     "summary": "דובר צבאי חות'י דיווח כי הקואליציה בהובלת סעודיה ביצעה עשרות תקיפות אוויריות ברחבי מחוזות שונים בתימן במהלך יממה אחת.",
+     "axis": "yemen",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-30T19:19:20+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-30T19:19:20+00:00",
+     "last_update_at": "2026-11-30T19:19:20+00:00",
+     "what_is_not_verified": "מספר נפגעים מדויק בקרב האוכלוסין האזרחיים לא פורט באופן מלא.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_yahya_saree",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-launched-90-air-attacks-across-yemen",
+       "published_at": "2026-11-30T19:19:20+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "צנעא, תימן",
+       "lat": 15.3539,
+       "lon": 44.2059
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12010140-03",
+     "title": "השתלטות חמושים חטפו ונטשו אוניית משא במפרץ עדן",
+     "summary": "אנשי צוות של אוניית מכולות השתלטו מחדש על כלי השיט שלהם לאחר ששישה פיראטים חמושים עלו עליו וחטפו אותו בקצרה במפרץ עדן.",
+     "axis": "yemen",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-30T18:25:51+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-30T18:25:51+00:00",
+     "last_update_at": "2026-11-30T18:25:51+00:00",
+     "what_is_not_verified": "זהותם המדויקת של הפיראטים ותנועתם לאחר נטישת האונייה אינה מפורטת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_gcaptain",
+       "source_root_id": "or_src_gcaptain",
+       "url": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
+       "published_at": "2026-11-30T18:25:51+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "מפרץ עדן",
+       "lat": 12.6147,
+       "lon": 47.5063
+      }
+     ]
+    }
+   ]
+  },
+  "north": {
+   "events": [
+    {
+     "id": "NORTH-12010140-01",
+     "title": "מעצר גנרל סורי בביירות",
+     "summary": "השלטונות בלבנון עצרו גנרל סורי לשעבר בחשד למעורבות במתקפות נשק כימי בשנת 2013.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-30T16:21:51+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-30T16:21:51+00:00",
+     "last_update_at": "2026-11-30T19:46:33+00:00",
+     "what_is_not_verified": "האם יוסגר בפועל לצרפת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/11/assad-adviser-wanted-over-2013-chemical-attacks-arrested-beirut-sources-say",
+       "published_at": "2026-11-30T19:46:33+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/lebanon-arrests-former-assad-aide-over-2013-chemical-attack",
+       "published_at": "2026-11-30T16:21:51+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ביירות",
+       "lat": 33.8892,
+       "lon": 35.5026
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12010140-02",
+     "title": "ירי ארטילרי ישראלי בדרום לבנון",
+     "summary": "כוחות ישראל ביצעו ירי ארטילרי לעבר אזורים בדרום לבנון.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-30T16:00:29+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-30T16:00:29+00:00",
+     "last_update_at": "2026-11-30T23:53:37+00:00",
+     "what_is_not_verified": "נזקים מדויקים או נפגעים באירוע.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "fh_0f8d2e6b91495b5f",
+       "url": "https://english.almanar.com.lb/article/157377/",
+       "published_at": "2026-11-30T16:00:29+00:00"
+      },
+      {
+       "source_id": "src_maariv",
+       "source_root_id": "fh_0f8d2e6b91495b5f",
+       "url": "https://www.maariv.co.il/breaking-news/article-1394013",
+       "published_at": "2026-11-30T23:53:37+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "זיבקין",
+       "lat": 33.1644,
+       "lon": 35.2665
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12010140-03",
+     "title": "שילוב כוחות סוריים בצבא סוריה",
+     "summary": "בכיר כורדי בסוריה הצהיר כי כל לוחמי הכוחות הדמוקרטיים הסורים ישתלבו בצבא סוריה.",
+     "axis": "north",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-11-30T21:58:08+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-11-30T21:58:08+00:00",
+     "last_update_at": "2026-11-30T21:58:08+00:00",
+     "what_is_not_verified": "היישום המלא בשטח של שילוב הכוחות.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/11/syrian-kurdish-leader-kobane-kurds-were-not-asked-fight-hezbollah",
+       "published_at": "2026-11-30T21:58:08+00:00"
+      }
+     ],
+     "places": []
     }
    ]
   }
