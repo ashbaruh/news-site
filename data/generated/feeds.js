@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-01T10:17:26+00:00",
-  "fetched_at": "2026-12-01T10:17:26+00:00"
+  "checked_at": "2026-12-01T11:17:12+00:00",
+  "fetched_at": "2026-12-01T11:17:12+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,25 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-01T10:17:36+00:00",
-  "fetched_at": "2026-12-01T10:17:36+00:00"
+  "checked_at": "2026-12-01T11:17:24+00:00",
+  "fetched_at": "2026-12-01T11:17:24+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Beats 360",
+    "title_he": null,
+    "translated_by": null,
+    "link": "https://www.whathifi.com/headphones/wireless-headphones/beats-360",
+    "date": "2026-12-01T11:07:01+00:00"
+   },
+   {
+    "title_en": "Rega's new moving magnet phono stage promises a \"detailed, accurate and natural musical performance\" from your vinyl",
+    "title_he": "במת פונו המגנט המרגש החדשה של Rega מבטיחה \"ביצוע מוזיקלי מפורט, מדויק וטבעי\" מהוויניל שלך",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/hi-fi/phono-preamps/regas-new-phono-stage-is-built-to-bring-out-the-best-from-the-brands-established-range-of-moving-magnet-cartridges",
+    "date": "2026-12-01T10:36:21+00:00"
+   },
    {
     "title_en": "How to watch Heal – Watch the Kate Middleton documentary from anywhere",
     "title_he": "איך לצפות בהחל - צפו בסרט התיעודי של קייט מידלטון מכל מקום",
@@ -62,61 +76,57 @@ window.DB.generated = {
     "translated_by": "google",
     "link": "https://www.whathifi.com/hi-fi/vinyl/15-essential-vinyl-albums-every-music-fan-should-have-in-their-record-collection",
     "date": "2026-11-30T16:11:13+00:00"
-   },
-   {
-    "title_en": "This next-gen upgrade of my personal hi-fi system is perfect for vinyl and CD fans",
-    "title_he": "השדרוג הזה מהדור הבא של מערכת ה-hi-fi האישית שלי מושלם עבור חובבי ויניל ותקליטורים",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/hi-fi/this-next-gen-upgrade-of-my-personal-hi-fi-system-is-perfect-for-vinyl-and-cd-fans",
-    "date": "2026-11-30T13:56:14+00:00"
-   },
-   {
-    "title_en": "12 must-have 4K Blu-ray discs every cinephile should have in their collection",
-    "title_he": "12 תקליטורי Blu-ray 4K חובה שכל סינפיל צריך להיות באוסף שלו",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/tv-home-cinema/12-must-have-4k-blu-ray-discs-every-cinephile-should-have-in-their-collection",
-    "date": "2026-11-30T13:32:06+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-01T10:17:37+00:00",
-  "fetched_at": "2026-12-01T10:17:37+00:00"
+  "checked_at": "2026-12-01T11:17:27+00:00",
+  "fetched_at": "2026-12-01T11:17:27+00:00"
  },
- "generated_at": "2026-12-01T10:17:37+00:00",
+ "generated_at": "2026-12-01T11:17:27+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "מנכ\"ל בנק הפועלים: \"הסנקציות עלולות לסגור את ישראל כלכלית בפני העולם\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565702",
-     "date": "2026-12-01T09:41:00+00:00"
+     "title": "מנהל אנבידיה ישראל: \"נמשיך לצמוח פה. מתמקדים בטכנולוגיה, פחות בפוליטיקה ובכותרות\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565720",
+     "date": "2026-12-01T11:01:00+00:00"
     },
     {
      "title": "ארה\"ב תקפה ודרשה לטפל בטרור היהודי; נתניהו: \"פשע חמור\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565671",
-     "date": "2026-12-01T09:46:00+00:00"
+     "date": "2026-12-01T10:16:00+00:00"
     }
    ],
    "market": [
     {
      "title": "עליות חדות בתל אביב, בהובלת מניות הבנייה והביטוח; השקל מזנק",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565640",
-     "date": "2026-12-01T10:11:00+00:00"
+     "date": "2026-12-01T11:01:00+00:00"
     },
     {
-     "title": "מנכ\"ל אונדס: \"בעוד 5 שנים נהיה עם אלפי עובדים בישראל\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565693",
-     "date": "2026-12-01T10:00:00+00:00"
+     "title": "חברת התשתיות אל. אם משה לוי תתמזג לשלד הבורסאי ביו דבש של אלי נידם וערי סטימצקי",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565714",
+     "date": "2026-12-01T10:31:00+00:00"
     },
     {
      "title": "האופטימיות סביב ה-AI חוזרת: עליות באירופה ובחוזים בוול סטריט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565625",
-     "date": "2026-12-01T09:48:00+00:00"
+     "date": "2026-12-01T10:27:00+00:00"
+    },
+    {
+     "title": "מנכ\"ל אונדס: \"בעוד חמש שנים נהיה עם אלפי עובדים בישראל\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565693",
+     "date": "2026-12-01T10:00:00+00:00"
     },
     {
      "title": "דלק קנתה ב-860 מיליון דולר - שווי הנפט בקנדה מוערך ב-1.6 מיליארד",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565705",
      "date": "2026-12-01T09:46:00+00:00"
+    },
+    {
+     "title": "מנכ\"ל בנק הפועלים: \"הסנקציות עלולות לסגור את ישראל כלכלית בפני העולם\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565702",
+     "date": "2026-12-01T09:41:00+00:00"
     },
     {
      "title": "חוות שרתים בלב המדבר: התוכנית של קושנר שמעוררת חשש במצרים",
@@ -169,16 +179,6 @@ window.DB.generated = {
      "date": "2026-11-30T19:38:00+00:00"
     },
     {
-     "title": "אייל בן סימון, מנכ\"ל הפניקס: \"יש לישראל את כל הכלים לבנייה, התחדשות וצמיחה מחדש\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565661",
-     "date": "2026-11-30T18:16:00+00:00"
-    },
-    {
-     "title": "יו\"ר בנק הפועלים: \"החזרת תחושת השייכות לדור הצעיר – משימה לאומית\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565658",
-     "date": "2026-11-30T17:58:00+00:00"
-    },
-    {
      "title": "מנכ\"ל נאוויטס: הקידוח בפוקלנד ייצא לדרך",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565653",
      "date": "2026-11-30T17:21:00+00:00"
@@ -221,8 +221,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-01T10:17:27+00:00",
-  "fetched_at": "2026-12-01T10:17:27+00:00"
+  "checked_at": "2026-12-01T11:17:14+00:00",
+  "fetched_at": "2026-12-01T11:17:14+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,8 +1866,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-01T10:17:28+00:00",
-  "fetched_at": "2026-12-01T10:17:28+00:00"
+  "checked_at": "2026-12-01T11:17:15+00:00",
+  "fetched_at": "2026-12-01T11:17:15+00:00"
  },
  "tv": {
   "data": [
@@ -2734,8 +2734,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-01T10:17:29+00:00",
-  "fetched_at": "2026-12-01T10:17:29+00:00"
+  "checked_at": "2026-12-01T11:17:16+00:00",
+  "fetched_at": "2026-12-01T11:17:16+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2925,8 +2925,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-01T10:17:29+00:00",
-  "fetched_at": "2026-12-01T10:17:29+00:00"
+  "checked_at": "2026-12-01T11:17:16+00:00",
+  "fetched_at": "2026-12-01T11:17:16+00:00"
  },
  "ai": {
   "data": {
@@ -2942,16 +2942,15 @@ window.DB.generated = {
     },
     {
      "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/anthropic-lattice-encryption/",
-     "date": "2026-12-01T08:33:36+00:00",
+     "link": "https://www.geektime.co.il/google-cloud-ai-day-2026-vod/",
+     "date": "2026-12-01T10:18:53+00:00",
      "launch": false,
-     "title": "אנת'רופיק באמת פיצחה פרוטוקול אבטחה קריטי, אבל לא זה שחשבתם"
+     "title": "כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם"
     }
    ],
    "candidates": 8,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind"
+    "Anthropic"
    ],
    "tools": [
     {
@@ -2965,21 +2964,21 @@ window.DB.generated = {
      "title": "Looped transformers: thinking twice with the same weights",
      "desc_en": "How looped transformers work, tested on tiny models",
      "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 108,
+     "likes": 109,
      "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 433,
+     "likes": 434,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 250,
+     "likes": 252,
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
@@ -2997,18 +2996,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
     },
     {
+     "title": "Harness Leaderboard",
+     "desc_en": "Which coding-agent harness should you use for your model?",
+     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
+     "likes": 596,
+     "link": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+    },
+    {
      "title": "Voice Isolator",
      "desc_en": "Remove background noise from speech, from files or live",
      "desc_he": "הסר רעשי רקע מדיבור, מקבצים או בשידור חי",
      "likes": 82,
      "link": "https://huggingface.co/spaces/mrfakename/voice-isolator"
-    },
-    {
-     "title": "Harness Leaderboard",
-     "desc_en": "Which coding-agent harness should you use for your model?",
-     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 594,
-     "link": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
     },
     {
      "title": "Granite Docling V2 Playground",
@@ -3018,17 +3017,17 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground"
     },
     {
-     "title": "The Ultimate MoE Training Handbook",
-     "desc_en": "A hands-on guide to training Mixture-of-Experts models",
-     "desc_he": "מדריך מעשי להכשרת דגמי Mixture-of-Experts",
-     "likes": 891,
-     "link": "https://huggingface.co/spaces/huggingface/moe-blogpost"
+     "title": "LTX 2.3 10Eros Image-to-Video",
+     "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
+     "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
+     "likes": 314,
+     "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-01T10:17:36+00:00",
-  "fetched_at": "2026-12-01T10:17:36+00:00"
+  "checked_at": "2026-12-01T11:17:24+00:00",
+  "fetched_at": "2026-12-01T11:17:24+00:00"
  },
  "abroad": {
   "data": {
@@ -3369,11 +3368,16 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-01T10:17:32+00:00",
-  "fetched_at": "2026-12-01T10:17:32+00:00"
+  "checked_at": "2026-12-01T11:17:19+00:00",
+  "fetched_at": "2026-12-01T11:17:19+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "שלושה פעילי חמאס נעצרו במחנה הפליטים ג'ילזון",
+    "link": "https://www.walla.co.il/news/military/383963960",
+    "date": "2026-12-01T09:59:21+00:00"
+   },
    {
     "title": "חמאס נערך לפיגוע בכוחות צה״ל",
     "link": "https://www.walla.co.il/news/military/383963939",
@@ -3393,109 +3397,109 @@ window.DB.generated = {
     "title": "ארבעה נעצרו בחשד לגניבת האמר צבאי מבסיס ג'וליס",
     "link": "https://www.walla.co.il/news/military/383963935",
     "date": "2026-12-01T07:56:50+00:00"
-   },
-   {
-    "title": "צה\"ל השלים את הקמת המכשול לאורך הקו הצהוב בדרום רצועת עזה",
-    "link": "https://www.walla.co.il/news/military/383963925",
-    "date": "2026-12-01T07:01:06+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-01T10:17:32+00:00",
-  "fetched_at": "2026-12-01T10:17:32+00:00"
+  "checked_at": "2026-12-01T11:17:20+00:00",
+  "fetched_at": "2026-12-01T11:17:20+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-01T10:11:00+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "newest": "2026-12-01T11:01:00+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-01T10:11:00+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "newest": "2026-12-01T11:01:00+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-01T10:00:00+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "newest": "2026-12-01T10:27:00+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-01T10:54:00+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-01T10:15:00+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "newest": "2026-12-01T11:23:00+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-01T11:00:00+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "newest": "2026-12-01T11:47:00+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-01T09:53:00+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "newest": "2026-12-01T11:08:00+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-01T08:15:24+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "newest": "2026-12-01T09:59:21+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-11-24T13:07:53+00:00",
-    "seen_at": "2026-12-01T09:17:44+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-30T17:00:00+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-01T09:37:00+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "newest": "2026-12-01T10:18:53+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-30T19:16:36+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-11-30T23:00:00+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "newest": "2026-12-01T11:07:01+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-01T09:36:47+00:00",
-    "seen_at": "2026-12-01T10:17:37+00:00",
+    "newest": "2026-12-01T10:45:34+00:00",
+    "seen_at": "2026-12-01T11:17:27+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-01T10:17:37+00:00"
+  "checked_at": "2026-12-01T11:17:27+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "כולם מוכרים לנו עוד שנות חיים. אבל מי ידאג שנוכל לחיות אותן?",
+    "link": "https://www.walla.co.il/healthy/health-news/383963825",
+    "date": "2026-12-01T10:45:34+00:00"
+   },
    {
     "title": "יום האיידס הבינלאומי: במערב זו מחלה כרונית, באפריקה זו עדיין מגפה",
     "link": "https://www.walla.co.il/healthy/health-news/383963955",
@@ -3640,15 +3644,10 @@ window.DB.generated = {
     "title": "חיסונים בכל גיל: מה הם יכולים למנוע ומה חשוב לבדוק?",
     "link": "https://www.walla.co.il/healthy/health-news/383960185",
     "date": "2026-11-18T09:14:19+00:00"
-   },
-   {
-    "title": "1 מכל 5 נרדם עם הטלפון ביד: דו\"ח השינה הגדול של הישראלים",
-    "link": "https://www.walla.co.il/healthy/health-news/383961591",
-    "date": "2026-11-16T08:17:37+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-01T10:17:33+00:00",
-  "fetched_at": "2026-12-01T10:17:33+00:00"
+  "checked_at": "2026-12-01T11:17:20+00:00",
+  "fetched_at": "2026-12-01T11:17:20+00:00"
  }
 };
