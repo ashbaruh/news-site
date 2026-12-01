@@ -1,95 +1,205 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-01T04:00:00+02:00",
- "generated_at": "2026-12-01T01:40:16+00:00",
+ "slot": "2026-12-01T12:00:00+02:00",
+ "generated_at": "2026-12-01T10:10:20+00:00",
  "model": "gemini-3.5-flash-lite",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12010140-01",
-     "title": "תקיפה אמריקאית בדרום איראן",
-     "summary": "כוחות ארצות הברית ביצעו תקיפה בדרום איראן כתגובה לירי איראני לעבר ספינות שהיו במיצר הורמוז.",
-     "axis": "iran",
+     "id": "IRAN-12011010-01",
+     "title": "פיצוצי מכליות במיצר הורמוז",
+     "summary": "חיל הים של משמרות המהפכה דיווח על פיצוצי מוקשים ימיים בשתי מכליות נפט הפועלות בנתיבים לא מורשים מול חופי עומאן.",
+     "axis": "העימות בין איראן לישראל וארה\"ב",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-30T18:38:19+00:00",
+     "occurred_at": "2026-12-01T07:36:07+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-30T18:38:19+00:00",
-     "last_update_at": "2026-11-30T18:38:19+00:00",
-     "what_is_not_verified": "היקף הנזק המדויק או פרטים נוספים על תוצאות התקיפה אינם מפורטים.",
+     "first_reported_at": "2026-12-01T07:36:07+00:00",
+     "last_update_at": "2026-12-01T08:53:48+00:00",
+     "what_is_not_verified": "האם המכליות הפרו את החוק באופן רשמי מעבר לטענת משמרות המהפכה",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_src_tg_carmel",
-       "url": "https://t.me/alexmehacarmel/50052",
-       "published_at": "2026-11-30T18:38:19+00:00"
+       "source_id": "src_irna",
+       "source_root_id": "fh_a717f3f9e0903288",
+       "url": "https://en.irna.ir/news/86337524/Two-more-offending-oil-tankers-explode-in-Strait-of-Hormuz",
+       "published_at": "2026-12-01T08:53:48+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "fh_15cef842a71698f2",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-tankers-hit-naval-mines-coast-omans-musandam",
+       "published_at": "2026-12-01T07:36:07+00:00"
       }
      ],
      "places": [
       {
-       "name": "מיצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
+       "name": "נמל ח'סאב, עומאן",
+       "lat": 26.2043,
+       "lon": 56.2537
       }
      ]
     },
     {
-     "id": "IRAN-12010140-02",
-     "title": "קריסת הסניף הבריטי של בנק ספאה האיראני",
-     "summary": "שר האוצר האמריקאי ציין כי הסניף הבריטי של בנק ספאה הממשלתי האיראני קרס בעקבות הטלת סנקציות מצד בריטניה והאו\"ם.",
-     "axis": "iran",
+     "id": "IRAN-12011010-02",
+     "title": "קריסת בנק איראני בבריטניה",
+     "summary": "שר האוצר האמריקאי הודיע על קריסתו של בנק ספה האיראני בבריטניה בעקבות סנקציות של האו\"ם ובריטניה.",
+     "axis": "העימות בין איראן לישראל וארה\"ב",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-11-30T22:40:28+00:00",
+     "occurred_at": "2026-12-01T06:24:01+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-30T22:40:28+00:00",
-     "last_update_at": "2026-11-30T22:40:28+00:00",
-     "what_is_not_verified": "ההשלכות הפיננסיות המלאות של הקריסה אינן מפורטות מעבר להצהרת שר האוצר.",
+     "first_reported_at": "2026-12-01T06:24:01+00:00",
+     "last_update_at": "2026-12-01T06:24:01+00:00",
+     "what_is_not_verified": "לא מאומתות השלכות רוחב נוספות מעבר להודעת ששר האוצר מסר",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "or_scott_bessent_on_x",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-treasury-secretary-says-irans-bank-sepah-has-collapsed-uk",
-       "published_at": "2026-11-30T22:40:28+00:00"
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_us_treasury_secretary_announcement",
+       "url": "https://t.me/abualiexpress/134514",
+       "published_at": "2026-12-01T06:24:01+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "IRAN-12010140-03",
-     "title": "שמיעת פיצוצים בערים צ'אבהאר וג'אסק",
-     "summary": "קולות פיצוצים נשמעו בערים צ'אבהאר וג'אסק שבדרום-מזרח איראן, ומקורם טרם התברר.",
-     "axis": "iran",
-     "claim_type": "incident",
+     "id": "IRAN-12011010-03",
+     "title": "פרסום גרף קריסת המטבע האיראני",
+     "summary": "שר האוצר האמריקאי פרסם נתונים ותיעוד על צניחת ערך המטבע האיראני לאורך שנת 2026.",
+     "axis": "העימות בין איראן לישראל וארה\"ב",
+     "claim_type": "data",
      "lifecycle": "active",
-     "occurred_at": "2026-11-30T18:48:41+00:00",
+     "occurred_at": "2026-12-01T06:31:01+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-30T18:48:41+00:00",
-     "last_update_at": "2026-11-30T18:48:41+00:00",
-     "what_is_not_verified": "גורם הפיצוצים והנזק שנגרם (אם בכלל) אינם ידועים.",
+     "first_reported_at": "2026-12-01T06:31:01+00:00",
+     "last_update_at": "2026-12-01T06:31:01+00:00",
+     "what_is_not_verified": "הנתונים המדויקים של שער המטבע בשווקים הפנימיים שאינם רשומים בגרף",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "or_fars_news_agency",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-irans-chabahar-and-jask",
-       "published_at": "2026-11-30T18:48:41+00:00"
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_us_treasury_secretary_data_release",
+       "url": "https://t.me/abualiexpress/134515",
+       "published_at": "2026-12-01T06:31:01+00:00"
+      }
+     ],
+     "places": []
+    }
+   ]
+  },
+  "north": {
+   "events": [
+    {
+     "id": "NORTH-12011010-01",
+     "title": "דו\"ח האו\"ם על פשעי מלחמה בלבנון",
+     "summary": "משרד זכויות האדם של האו\"ם פרסם כי ישנם בסיסים סבירים לקבוע שישראל ביצעה פשעי מלחמה ופשעים נגד האנושות בלבנון מאז חודש מרץ.",
+     "axis": "הגזרה הצפונית של ישראל",
+     "claim_type": "assessment",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-01T09:39:26+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-01T09:39:26+00:00",
+     "last_update_at": "2026-12-01T09:54:48+00:00",
+     "what_is_not_verified": "ממצאי החקירה המשפטיים המלאים טרם נבחנו בבית דין בינלאומי",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_france24",
+       "source_root_id": "fh_e142a471f76f1911",
+       "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
+       "published_at": "2026-12-01T09:54:48+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "fh_169a8156852efa96",
+       "url": "https://www.al-monitor.com/originals/2026/12/israel-committed-war-crimes-murder-and-forcible-transfer-lebanon-un-investigation",
+       "published_at": "2026-12-01T09:46:39+00:00"
+      },
+      {
+       "source_id": "src_anadolu",
+       "source_root_id": "fh_873563a5c8ce22c6",
+       "url": "https://www.aa.com.tr/en/middle-east/un-report-finds-reasonable-grounds-to-believe-israel-committed-war-crimes-in-lebanon-since-march-2026/4143771",
+       "published_at": "2026-12-01T09:39:26+00:00"
       }
      ],
      "places": [
       {
-       "name": "צ'אבהאר, איראן",
-       "lat": 25.2935,
-       "lon": 60.6469
+       "name": "לבנון",
+       "lat": 40.3757,
+       "lon": -76.4626
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12011010-02",
+     "title": "כינוס ממשלת לבנון והיערכות ביטחונית בביירות",
+     "summary": "ממשלת לבנון צפויה להכריע בנוגע להעברת הטיפול בתיק משאית חומרי הנפץ של חזבאללה למועצת השיפוט העליונה, תחת היערכות חריגה של הצבא.",
+     "axis": "הגזרה הצפונית של ישראל",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-01T06:37:01+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-01T06:37:01+00:00",
+     "last_update_at": "2026-12-01T06:37:01+00:00",
+     "what_is_not_verified": "תוצאות ההצבעה המדויקות של ממשלת לבנון ותגובת חזבאללה בפועל",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/134516",
+       "published_at": "2026-12-01T06:37:01+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ביירות, לבנון",
+       "lat": 33.8892,
+       "lon": 35.5026
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12011010-03",
+     "title": "פעולות הריסה של כוחות הכיבוש בדרום לבנון",
+     "summary": "דווח על פעולות הריסה והמשך פעילות צבאית הכוללת ירי ארטילרי ותמרון קרקעי במספר כפרים בדרום לבנון.",
+     "axis": "הגזרה הצפונית של ישראל",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-01T07:48:04+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-01T07:48:04+00:00",
+     "last_update_at": "2026-12-01T09:44:54+00:00",
+     "what_is_not_verified": "היקף הנזקים המדויק בכל כפר וכפר",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "fh_4dd7be31749ee8dd",
+       "url": "https://english.almanar.com.lb/article/157527/",
+       "published_at": "2026-12-01T09:44:54+00:00"
       },
       {
-       "name": "ג'אסק, איראן",
-       "lat": 25.6436,
-       "lon": 57.7746
+       "source_id": "src_almanar",
+       "source_root_id": "fh_8644c6a2f525a595",
+       "url": "https://english.almanar.com.lb/article/157517/",
+       "published_at": "2026-12-01T08:33:11+00:00"
+      },
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "fh_b0c29e70d3fa6b5f",
+       "url": "https://english.almanar.com.lb/article/157467/",
+       "published_at": "2026-12-01T07:48:04+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "אל-קנטרה, לבנון",
+       "lat": 33.2589,
+       "lon": 35.459
       }
      ]
     }
@@ -98,70 +208,88 @@ window.DB.war_brief = {
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12010140-01",
-     "title": "אישור תקציב המדינה הרוסי לשנים 2027–2029 הכולל שיא בהוצאות הצבאיות",
-     "summary": "הנשיא ולדימיר פוטין חתם על תקציב המדינה, הכולל הקצאה שיא של 17.1 טריליון רובל עבור הוצאות צבאיות בשנת 2027.",
-     "axis": "ukraine",
+     "id": "UKRAINE-12011010-01",
+     "title": "השמדת מטוס קרב רוסי בבסיס חוטילובו",
+     "summary": "אנליסטים של מידע גלוי דיווחו ותיעדו באמצעות צילומי לווין כי מטוסי קרב מסוג מיג-31 הושמד כתוצאה מתקיפת כטב\"ם בבסיס הצבאי ברוסיה.",
+     "axis": "המלחמה בין רוסיה לאוקראינה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-30T22:37:12+00:00",
+     "occurred_at": "2026-12-01T08:54:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-30T22:37:12+00:00",
-     "last_update_at": "2026-11-30T22:37:12+00:00",
-     "what_is_not_verified": "ההשפעה המדויקת של גτи הגירעון החזוי על הכלכלה האזרחית אינה מבוקרת לחלוטין.",
+     "first_reported_at": "2026-12-01T08:54:00+00:00",
+     "last_update_at": "2026-12-01T08:54:00+00:00",
+     "what_is_not_verified": "פרטי הפעולה המדויקים מעבר לניתוח צילומי הלווין",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_meduza",
-       "source_root_id": "or_russian_government_legal_information_por",
-       "url": "https://meduza.io/en/news/2026/12/01/putin-signs-russia-s-2027-2029-budget-which-allocates-a-record-17-1-trillion-rubles-for-military-spending-in-2027",
-       "published_at": "2026-11-30T22:37:12+00:00"
+       "source_id": "src_pravda_ua",
+       "source_root_id": "fh_d2cfeee4d21f28de",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065470/",
+       "published_at": "2026-12-01T08:54:00+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "UKRAINE-12010140-02",
-     "title": "תקיפות אוקראיניות על מתקני אנרגיה ברוסיה וחסור בבנזין",
-     "summary": "בעקבות תקיפות אוקראיניות מחודשות על בתי זיקוק, חוסרים בדלק ובבנזין חזרו להופיע באזורים שונים ברוסיה.",
-     "axis": "ukraine",
+     "id": "UKRAINE-12011010-02",
+     "title": "פגיעות במבנים ופצועים בתקיפות על קייב",
+     "summary": "מתקפות רוסיות פגעו במתקן חינוכי ובבניין מגורים רב קומות במחוז אולובון שבקייב, וגרמו לפציעת מספר בני אדם.",
+     "axis": "המלחמה בין רוסיה לאוקראינה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-01T00:43:55+00:00",
+     "occurred_at": "2026-12-01T09:52:00+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-01T00:43:55+00:00",
-     "last_update_at": "2026-12-01T00:43:55+00:00",
-     "what_is_not_verified": "היקף הנזק הפיזי המדויק בכל בתי הזיקוק המותקפים אינו מפורט במלואו.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_gde_toplivo_app_data_review",
-       "url": "https://meduza.io/en/feature/2026/12/01/gasoline-shortages-return-to-russia-amid-renewed-ukrainian-strikes-on-oil-refineries",
-       "published_at": "2026-12-01T00:43:55+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12010140-03",
-     "title": "מסירת כלבי גישוש אחרונים מהאיחוד האירופי למשמר הלאומי באוקראינה",
-     "summary": "קבוצה אחרונה של שישה כלבי גישוש לאיתור טילים וחומרי נפץ, שאומנו במסגרת פרויקט אירופאי, נמסרה ליחידת הפירוק הלאומית של אוקראינה.",
-     "axis": "ukraine",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T23:33:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T23:33:00+00:00",
-     "last_update_at": "2026-11-30T23:33:00+00:00",
-     "what_is_not_verified": "אין פרטים על פעילות מבצעית ספציפית שבה ישתלבו הכלבים מיד.",
+     "first_reported_at": "2026-12-01T09:52:00+00:00",
+     "last_update_at": "2026-12-01T10:06:38+00:00",
+     "what_is_not_verified": "מצבם הבריאותי המלא של כלל הפצועים",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_ukrinform",
-       "source_root_id": "or_src_ukrinform",
-       "url": "https://www.ukrinform.net/rubric-society/4189902-ukraine-receives-six-more-eutrained-dogs-to-detect-missiles-and-explosives.html",
-       "published_at": "2026-11-30T23:33:00+00:00"
+       "source_root_id": "fh_79faa7aa5741b191",
+       "url": "https://www.ukrinform.net/rubric-ato/4190397-russian-attack-damages-educational-facility-and-apartment-building-in-kyivs-obolon-district-injures-one.html",
+       "published_at": "2026-12-01T10:06:38+00:00"
+      },
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "fh_5b16aedc0dd0ce38",
+       "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+       "published_at": "2026-12-01T10:03:29+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "fh_166b59e8d8d8f50c",
+       "url": "https://www.ukrinform.net/rubric-ato/4190388-nine-injured-in-russian-attacks-on-kyiv.html",
+       "published_at": "2026-12-01T09:52:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קייב, אוקראינה",
+       "lat": 50.45,
+       "lon": 30.5241
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12011010-03",
+     "title": "נתוני אבדות כוח האדם של רוסיה בחודש נובמבר",
+     "summary": "המטה הכללי של אוקראינה דיווח כי אומדן האבדות של הצבא הרוסי בחודש נובמבר עמד על למעלה מ-68 אלף חיילים.",
+     "axis": "המלחמה בין רוסיה לאוקראינה",
+     "claim_type": "data",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-01T09:59:42+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-01T09:59:42+00:00",
+     "last_update_at": "2026-12-01T09:59:42+00:00",
+     "what_is_not_verified": "אימות עצמאי של נתוני האבדות מטעם צד שלישי",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_kyivind",
+       "source_root_id": "fh_bd4b690b0f9bc8e2",
+       "url": "https://kyivindependent.com/one-regiment-a-day-russia-suffers-record-troop-losses-in-november-ukraine-says/",
+       "published_at": "2026-12-01T09:59:42+00:00"
       }
      ],
      "places": []
@@ -171,194 +299,96 @@ window.DB.war_brief = {
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12010140-01",
-     "title": "החות'ים לקחו אחריות על תקיפת מתקן גז בסעודיה",
-     "summary": "המליציות החות'יות טענו כי תקפו בהצלחה מתקן גז פרטי בעיר חמיס משית שבסעודיה באמצעות כלי טיס בלתי מאויש, מה שיצר שריפה מוגבלת ללא נפגעים לפי הקואליציה.",
-     "axis": "yemen",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T19:44:21+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T19:44:21+00:00",
-     "last_update_at": "2026-11-30T21:22:13+00:00",
-     "what_is_not_verified": "טענת החות'ים על הצלחה מלאה עומדת מול דיווח הקואליציה כי מדובר בשריפה מוגבלת ללא פגיעה בפעילות.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_yahya_saree_statement",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia",
-       "published_at": "2026-11-30T21:22:13+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_yahya_saree_statement",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-gas-facility-khamis-mushait-attacked-houthis",
-       "published_at": "2026-11-30T19:44:21+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "חמיס משית, סעודיה",
-       "lat": 18.3,
-       "lon": 42.7333
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12010140-02",
-     "title": "תקיפות אוויריות נרחבות של הקואליציה בתימן",
-     "summary": "דובר צבאי חות'י דיווח כי הקואליציה בהובלת סעודיה ביצעה עשרות תקיפות אוויריות ברחבי מחוזות שונים בתימן במהלך יממה אחת.",
-     "axis": "yemen",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T19:19:20+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T19:19:20+00:00",
-     "last_update_at": "2026-11-30T19:19:20+00:00",
-     "what_is_not_verified": "מספר נפגעים מדויק בקרב האוכלוסין האזרחיים לא פורט באופן מלא.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_yahya_saree",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-launched-90-air-attacks-across-yemen",
-       "published_at": "2026-11-30T19:19:20+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "צנעא, תימן",
-       "lat": 15.3539,
-       "lon": 44.2059
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12010140-03",
-     "title": "השתלטות חמושים חטפו ונטשו אוניית משא במפרץ עדן",
-     "summary": "אנשי צוות של אוניית מכולות השתלטו מחדש על כלי השיט שלהם לאחר ששישה פיראטים חמושים עלו עליו וחטפו אותו בקצרה במפרץ עדן.",
-     "axis": "yemen",
+     "id": "YEMEN-12011010-01",
+     "title": "מתקפת טילים של החות'ים בגבול סעודיה",
+     "summary": "מקורות צבאיים תימניים דיווחו כי מתקפת טילים של החות'ים מעבר לגבול סעודיה גרמה למותם של עשרות חיילים תימנים ולפציעת רבים אחרים.",
+     "axis": "תימן והחות'ים",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-11-30T18:25:51+00:00",
+     "occurred_at": "2026-12-01T09:30:39+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-11-30T18:25:51+00:00",
-     "last_update_at": "2026-11-30T18:25:51+00:00",
-     "what_is_not_verified": "זהותם המדויקת של הפיראטים ותנועתם לאחר נטישת האונייה אינה מפורטת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_gcaptain",
-       "source_root_id": "or_src_gcaptain",
-       "url": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
-       "published_at": "2026-11-30T18:25:51+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מפרץ עדן",
-       "lat": 12.6147,
-       "lon": 47.5063
-      }
-     ]
-    }
-   ]
-  },
-  "north": {
-   "events": [
-    {
-     "id": "NORTH-12010140-01",
-     "title": "מעצר גנרל סורי בביירות",
-     "summary": "השלטונות בלבנון עצרו גנרל סורי לשעבר בחשד למעורבות במתקפות נשק כימי בשנת 2013.",
-     "axis": "north",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T16:21:51+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T16:21:51+00:00",
-     "last_update_at": "2026-11-30T19:46:33+00:00",
-     "what_is_not_verified": "האם יוסגר בפועל לצרפת.",
+     "first_reported_at": "2026-12-01T09:30:39+00:00",
+     "last_update_at": "2026-12-01T09:30:39+00:00",
+     "what_is_not_verified": "מספר נפגעים מדויק שאינו תלוי בדיווחי מקורות צבאיים מקומיים",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/11/assad-adviser-wanted-over-2013-chemical-attacks-arrested-beirut-sources-say",
-       "published_at": "2026-11-30T19:46:33+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/lebanon-arrests-former-assad-aide-over-2013-chemical-attack",
-       "published_at": "2026-11-30T16:21:51+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ביירות",
-       "lat": 33.8892,
-       "lon": 35.5026
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12010140-02",
-     "title": "ירי ארטילרי ישראלי בדרום לבנון",
-     "summary": "כוחות ישראל ביצעו ירי ארטילרי לעבר אזורים בדרום לבנון.",
-     "axis": "north",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T16:00:29+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T16:00:29+00:00",
-     "last_update_at": "2026-11-30T23:53:37+00:00",
-     "what_is_not_verified": "נזקים מדויקים או נפגעים באירוע.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "fh_0f8d2e6b91495b5f",
-       "url": "https://english.almanar.com.lb/article/157377/",
-       "published_at": "2026-11-30T16:00:29+00:00"
-      },
-      {
-       "source_id": "src_maariv",
-       "source_root_id": "fh_0f8d2e6b91495b5f",
-       "url": "https://www.maariv.co.il/breaking-news/article-1394013",
-       "published_at": "2026-11-30T23:53:37+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "זיבקין",
-       "lat": 33.1644,
-       "lon": 35.2665
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12010140-03",
-     "title": "שילוב כוחות סוריים בצבא סוריה",
-     "summary": "בכיר כורדי בסוריה הצהיר כי כל לוחמי הכוחות הדמוקרטיים הסורים ישתלבו בצבא סוריה.",
-     "axis": "north",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-30T21:58:08+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-11-30T21:58:08+00:00",
-     "last_update_at": "2026-11-30T21:58:08+00:00",
-     "what_is_not_verified": "היישום המלא בשטח של שילוב הכוחות.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/11/syrian-kurdish-leader-kobane-kurds-were-not-asked-fight-hezbollah",
-       "published_at": "2026-11-30T21:58:08+00:00"
+       "source_root_id": "or_yemeni_military_sources_to_afp",
+       "url": "https://www.al-monitor.com/originals/2026/12/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military",
+       "published_at": "2026-12-01T09:30:39+00:00"
       }
      ],
      "places": []
+    },
+    {
+     "id": "YEMEN-12011010-02",
+     "title": "יירוט טילים וכטב\"מים שיזמו החות'ים לעבר סעודיה",
+     "summary": "הקואליציה בהובלת סעודיה הודיעה כי יירו והשמידו טילי שיוט וכטב\"מים ששיגרו החות'ים לעבר אזור ריאד והמחוז המזרחי.",
+     "axis": "תימן והחות'ים",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-01T03:48:01+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-01T03:48:01+00:00",
+     "last_update_at": "2026-12-01T05:01:21+00:00",
+     "what_is_not_verified": "האם שרידי הכלים היורטים פגעו בתשתיות נוספות",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "fh_df2937e94fa4396a",
+       "url": "https://www.sabanew.net/viewstory/156820",
+       "published_at": "2026-12-01T05:01:21+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "fh_8996e013d5ae6fb1",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missiles-drones",
+       "published_at": "2026-12-01T03:48:01+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ריאד, סעודיה",
+       "lat": 24.6389,
+       "lon": 46.716
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12011010-03",
+     "title": "מתקפת כטב\"ם על תחנת דלק בסעודיה",
+     "summary": "דווח על מתקפת כטב\"ם שהתרחשה בחמיס מושייט לצד החמרת מצוקת המזון בקרב עקורים בתימן.",
+     "axis": "תימן והחות'ים",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-01T03:47:08+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-01T03:47:08+00:00",
+     "last_update_at": "2026-12-01T03:47:08+00:00",
+     "what_is_not_verified": "היקף הנזק הפיזי המדויק בתחנת הדלק",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+       "published_at": "2026-12-01T03:47:08+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "חמיס מושייט, סעודיה",
+       "lat": 18.3,
+       "lon": 42.7333
+      },
+      {
+       "name": "תעז, תימן",
+       "lat": 13.5752,
+       "lon": 44.0215
+      }
+     ]
     }
    ]
   }
