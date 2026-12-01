@@ -1,0 +1,257 @@
+{
+ "status": "draft",
+ "received_sha256_12": "34a091080504",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 1,
+   "verified": 2,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-01T11:54:19+00:00",
+  "window": {
+   "from": "2026-11-30T11:54:19+00:00",
+   "to": "2026-12-01T11:54:19+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612011154"
+  },
+  "summary": "בלחימה בתימן נרשמת הסלמה הכוללת מתקפות טילים וכטב\"מים של החות'ים לעבר שטחי סעודיה, מול תגובות צבאיות של הקואליציה בהובלת סעודיה. במקביל, מתקיימת פעילות הומניטרית מוגברת בדרום תימן על רקע משבר עקירה ותנועות פוליטיות מקומיות.",
+  "fronts": [
+   {
+    "name": "גבול סעודיה-תימן",
+    "status": "פעיל עם תקיפות טילים וחילופי אש"
+   },
+   {
+    "name": "המרחב האווירי של סעודיה",
+    "status": "פעיל עם יירוטי כטב\"מים וטילי שיוט"
+   },
+   {
+    "name": "מפרץ עדן והים האדום",
+    "status": "פעיל עם אירועים ימיים וסיכוני ניווט"
+   },
+   {
+    "name": "דרום תימן",
+    "status": "פעיל עם התארגנויות פוליטיות ופעילות סיוע הומניטרי"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12011154-01",
+    "title": "מתקפת טילים של החות'ים בסעודיה",
+    "summary": "מתקפת טילים של החות'ים הרגה עשרות חיילים תימנים ופצעה אחרים באזור גבול סעודיה",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T09:30:39+00:00",
+    "last_update_at": "2026-12-01T11:16:38+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק ומצב החיילים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-missile-attack-kills-60-yemeni-soldiers-saudi-arabia",
+      "published_at": "2026-12-01T11:16:38+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military",
+      "published_at": "2026-12-01T09:30:39+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12011154-02",
+    "title": "יירוט טילים וכטב\"מים על ידי הקואליציה בהובלת סעודיה",
+    "summary": "הקואליציה בהובלת סעודיה הודיעה על יירוט והשמדת טילי שיוט וכטב\"מים שהוצתו לעבר אזור ריאד והמחוז המזרחי",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T03:48:01+00:00",
+    "last_update_at": "2026-12-01T07:51:13+00:00",
+    "what_is_not_verified": "היתס הנזק המדויק בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_990e8c013bb88608",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-686",
+      "published_at": "2026-12-01T07:51:13+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_df2937e94fa4396a",
+      "url": "https://www.sabanew.net/viewstory/156820",
+      "published_at": "2026-12-01T05:01:21+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_8996e013d5ae6fb1",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missiles-drones",
+      "published_at": "2026-12-01T03:48:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12011154-03",
+    "title": "תקיפת מתקן גז בדרום סעודיה",
+    "summary": "שריפה פרצה במתקן גז בדרום סעודיה בעקבות פגיעת כלי טיס בלתי מאויש ששוגר מתימן",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T15:29:36+00:00",
+    "last_update_at": "2026-11-30T19:42:57+00:00",
+    "what_is_not_verified": "נסיבות פגיעת הכטב\"ם המדויקות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_d84c109dde7a82a5",
+      "url": "https://www.sabanew.net/viewstory/156817",
+      "published_at": "2026-11-30T19:42:57+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_4f93b5c4707d8816",
+      "url": "https://www.newarab.com/news/houthi-says-proposal-sent-oman-intl-force-enter-gaza",
+      "published_at": "2026-11-30T15:29:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ח'מיס מושייט, סעודיה",
+      "lat": 18.3,
+      "lon": 42.7333
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12011154-04",
+    "title": "השתלטות פיראטים על אוניית מכולות במפרץ עדן",
+    "summary": "פיראטים חמושים עלו על אוניית מכולות והשתלטו עליה בקצרה לפני שהצוות השיב את השליטה",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T18:25:51+00:00",
+    "last_update_at": "2026-11-30T18:25:51+00:00",
+    "what_is_not_verified": "זהות הפיראטים ושיוכם הארגוני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_gcaptain",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
+      "published_at": "2026-11-30T18:25:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מפרץ עדן",
+      "lat": 12.6147,
+      "lon": 47.5063
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים המדויק בתקיפת החות'ים באל-תווילה",
+   "השימוש של סעודיה בכטב\"מים אוקראיניים",
+   "זהותם של הפיראטים במפרץ עדן"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3109,
+    "unit": "ILS",
+    "change_pct": 0.05,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "קידום יוזמת שלום מול סעודיה דרך עומאן"
+    ],
+    "inferred": [
+     "פגיעה בתשתיות אזרחיות וצבאיות בסעודיה",
+     "הרחבת השפעה אזורית בתימן ובים האדום"
+    ],
+    "forecast": [
+     "המשך שיגור טילים וכטב\"מים לעבר יעדים בסעודיה"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה",
+    "declared": [
+     "מתן מענה תקיף לניסיונות פגיעה באזרחים ובתשתיות"
+    ],
+    "inferred": [
+     "בלימת האיומים האוויריים והקרקעיים מצד החות'ים",
+     "הגנה על מרכז כלכלי ואזורי האנרגיה בסעודיה"
+    ],
+    "forecast": [
+     "המשך פעולות היירוט והתקיפה נגד יכולות החות'ים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military",
+    "accessed_at": "2026-12-01T11:54:19+00:00"
+   },
+   {
+    "source_id": "src_gcaptain",
+    "url": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe/",
+    "accessed_at": "2026-12-01T11:54:19+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missiles-drones",
+    "accessed_at": "2026-12-01T11:54:19+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/houthi-says-proposal-sent-oman-intl-force-enter-gaza",
+    "accessed_at": "2026-12-01T11:54:19+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/156817",
+    "accessed_at": "2026-12-01T11:54:19+00:00"
+   }
+  ]
+ }
+}

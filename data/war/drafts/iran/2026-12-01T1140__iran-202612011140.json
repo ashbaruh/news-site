@@ -1,0 +1,311 @@
+{
+ "status": "draft",
+ "received_sha256_12": "c43922d12e4b",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 4,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-01T11:40:29+00:00",
+  "window": {
+   "from": "2026-11-30T11:40:29+00:00",
+   "to": "2026-12-01T11:40:29+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "iran-202612011140"
+  },
+  "summary": "הזירה מתאפיינת במתיחות רבה סביב נתיבי השיט במיצר הורמוז, שם דווח על פגיעת מוקשים במכליות נפט, לצד עימות כלכלי מחמיר הכולל החמרת סנקציות אמריקאיות וקריסת מוסדות פיננסיים איראניים באירופה. במקביל, בצד המדיני-פוליטי נרשמים מגעים בין הממשל האמריקאי לבין הנהגה חלופית פוטנציאלית בישראל, לצד חילופי איומים בלתי פוסקים בין טהרן לוושינגטון.",
+  "fronts": [
+   {
+    "name": "חזית המפרץ ומיצר הורמוז",
+    "status": "פעיל ומתוח"
+   },
+   {
+    "name": "החזית הכלכלית והסנקציות",
+    "status": "הסלמה ולחץ מרבי"
+   },
+   {
+    "name": "החזית המדינית ישראל-ארה\"ב",
+    "status": "דיאלוג אסטרטגי וחילופי שלטון אפשריים בישראל"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12011140-01",
+    "title": "פיצוץ מכליות נפט במיצר הורמוז",
+    "summary": "משמרות המהפכה של איראן דיווחו כי שתי מכליות נפט חסרות אישור נפגעו ממוקשים ימיים והתפוצצו סמוך לעומאן.",
+    "axis": "איראן מול ארה\"ב והמפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T07:36:07+00:00",
+    "last_update_at": "2026-12-01T08:53:48+00:00",
+    "what_is_not_verified": "האם המכליות אכן נפגעו ממוקשים ופרטים מדויקים על נסיבות האירוע",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_a717f3f9e0903288",
+      "url": "https://en.irna.ir/news/86337524/Two-more-offending-oil-tankers-explode-in-Strait-of-Hormuz",
+      "published_at": "2026-12-01T08:53:48+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_a717f3f9e0903288",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-686",
+      "published_at": "2026-12-01T07:51:13+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_a717f3f9e0903288",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-tankers-hit-naval-mines-coast-omans-musandam",
+      "published_at": "2026-12-01T07:36:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נמל ח'סאב, עומאן",
+      "lat": 26.2043,
+      "lon": 56.2537
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12011140-02",
+    "title": "שיחת טלפון בין נשיא ארה\"ב ליו\"ר מפלגת ישר",
+    "summary": "נשיא ארצות הברית דונלד טראמפ קיים שיחה עם יו\"ר מפלגת ישר גדי איזנקוט, שבה נדונו האיום האיראני וסוגיות אסטרטגיות נוספות.",
+    "axis": "ישראל - ארה\"ב - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T06:01:11+00:00",
+    "last_update_at": "2026-12-01T07:51:13+00:00",
+    "what_is_not_verified": "תוכנה המלא של השיחה מעבר לדיווחים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-686",
+      "published_at": "2026-12-01T07:51:13+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-holds-first-official-phone-call-israels-eisenkot",
+      "published_at": "2026-12-01T06:54:57+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-speaks-trump-coalition-talks-gain-steam",
+      "published_at": "2026-12-01T06:46:37+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/sjw11fyh1ml",
+      "published_at": "2026-12-01T06:01:11+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12011140-03",
+    "title": "הכרזה איראנית על היערכות לפריצת הסגר הימי",
+    "summary": "מזכיר המועצה העליונה לביטחון לאומי של איראן הצהיר כי המדינה מוכנת לשבור את הסגר הימי האמריקני.",
+    "axis": "איראן מול ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T23:44:50+00:00",
+    "last_update_at": "2026-12-01T10:21:04+00:00",
+    "what_is_not_verified": "יכולתה המעשית של איראן ליישם את האיום",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_38de4d61eb5023ad",
+      "url": "https://en.irna.ir/photo/86337674/Security-chief-Iran-preparing-to-break-US-naval-blockade",
+      "published_at": "2026-12-01T10:21:04+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_38de4d61eb5023ad",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-686",
+      "published_at": "2026-12-01T07:51:13+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_38de4d61eb5023ad",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-prepared-break-us-blockade-says-top-security-official",
+      "published_at": "2026-11-30T23:44:50+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12011140-04",
+    "title": "קריסת סניף בנק איראני בבריטניה עקב סנקציות",
+    "summary": "שר האוצר האמריקאי הודיע על קריסת הזרוע הבריטית של בנק ספה האיראני בעקבות יישום סנקציות של האו\"ם ובריטניה.",
+    "axis": "איראן מול ארה\"ב והמערב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T06:24:01+00:00",
+    "last_update_at": "2026-12-01T07:51:13+00:00",
+    "what_is_not_verified": "ההשפעה המדויקת לטווח ארוך על המערכת הפיננסית האיראנית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-686",
+      "published_at": "2026-12-01T07:51:13+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134514",
+      "published_at": "2026-12-01T06:24:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לונדון, בריטניה",
+      "lat": 51.5074,
+      "lon": -0.1278
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12011140-05",
+    "title": "עימות דיפלומטי סביב ציוד סטארלינק שנתפס באיראן",
+    "summary": "דובר משרד החוץ של איראן טען כי ציוד התקשורת של סטארלינק שנתפס על ידי הרשויות הפך ל\"שלל חוקי\".",
+    "axis": "איראן מול ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-01T04:55:06+00:00",
+    "last_update_at": "2026-12-01T04:55:06+00:00",
+    "what_is_not_verified": "האם הציוד שימש בפועל את הכוחות האיראניים לפעולות צבאיות כפי שדווח בתקשורת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-iran-calls-seized-starlink-equipment-lawful-spoils",
+      "published_at": "2026-12-01T04:55:06+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "הדיווח לפיו ראש הממשלה נתניהו דחף לתקיפה בלעדית באיראן השבוע ובלם אותה הנשיא טראמפ (לשכת רה\"מ הכחישה כפייק ניוז)",
+   "הטענה לפיה איראן השתמשה בציוד סטארלינק לצורך תקיפות נגד כוחות אמריקאיים (נדחה על ידי הפנטגון וספייס אקס)"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3109,
+    "unit": "ILS",
+    "change_pct": 0.05,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "שבירת הסגר הימי האמריקני",
+     "הגנה על המדינה ודחיית לחצים חיצוניים"
+    ],
+    "inferred": [
+     "פגיעה באינטרסים אמריקאיים וכלכליים באזור במקרה של חידוש הלחימה",
+     "התמודדות עם קריסת המטבע והכלכלה באמצעות רטוריקה תקיפה"
+    ],
+    "forecast": [
+     "המשך שיבוש תנועת ספינות המזוהות עם ארה\"ב ובנות בריתה במפרץ",
+     "הגברת ההתרסה נגד צעדי אכיפה כלכליים ומערביים"
+    ]
+   },
+   {
+    "actor": "ארה\"ב",
+    "declared": [
+     "הפעלת לחץ מרבי באמצעות סנקציות כלכליות על איראן",
+     "מניעת הסלמה אזורית רחבה בעת הזו"
+    ],
+    "inferred": [
+     "החלשת יכולת המימון של מנגנוני הביטחון האיראניים",
+     "תיאום מהלכים מול הדרג הפוליטי העתידי בישראל"
+    ],
+    "forecast": [
+     "המשך אכיפת סנקציות וסגירת נכסים איראניים באירופה ובעולם",
+     "ריסון יוזמות תקיפה חד-צדדיות מצד ישראל כל עוד אין ממשלה יציבה"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "בחינת תרחישי קיצון רב-זירתית ברציפות תפקודית",
+     "חיזוק השותפות האסטרטגית עם ארצות הברית"
+    ],
+    "inferred": [
+     "התלבטות פנימית עמוקה סביב עיתוי פעולה צבאית באיראן מול עמדת הממשל האמריקאי",
+     "היערכות פוליטית לשינוי שלטוני אפשרי"
+    ],
+    "forecast": [
+     "המשך היערכות העורף והתשתיות לתרחישי עימות עם איראן ושלוחותיה",
+     "ניהול מגעים מדיניים הדוקים עם הבית הלבן לקראת גיבוש ממשלה חדשה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-speaks-trump-coalition-talks-gain-steam",
+    "accessed_at": "2026-12-01T11:40:29+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/photo/86337674/Security-chief-Iran-preparing-to-break-US-naval-blockade",
+    "accessed_at": "2026-12-01T11:40:29+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-iran-calls-seized-starlink-equipment-lawful-spoils",
+    "accessed_at": "2026-12-01T11:40:29+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134514",
+    "accessed_at": "2026-12-01T11:40:29+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/sjw11fyh1ml",
+    "accessed_at": "2026-12-01T11:40:29+00:00"
+   }
+  ]
+ }
+}

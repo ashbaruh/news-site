@@ -1,0 +1,468 @@
+{
+ "status": "draft",
+ "received_sha256_12": "4e75cd26088c",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "assessment": 1,
+   "shared_root": 3,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-01T12:00:46+00:00",
+  "window": {
+   "from": "2026-11-30T12:00:46+00:00",
+   "to": "2026-12-01T12:00:46+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612011200"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת בלחימה וחיכוך מתמשכים בין ישראל לחיזבאללה בלבנון, לצד לחץ בינלאומי גובר בדמות דוח או\"ם המאשים את ישראל בפשעי מלחמה. בתוך לבנון מעמיקים העימותים הפוליטיים והביטחוניים סביב צעדי הממשלה נגד חיזבאללה, כולל מעצר חשודים בצפון לבנון ובדיקות משפטיות וצבאיות. בסוריה נמשכים תהליכי ייצוב משטריים ומשפטיים לצד מעצרי דמויות מהמשטר הקודם.",
+  "fronts": [
+   {
+    "name": "חזית לבנון-ישראל",
+    "status": "פעילה (תקיפות, הרס, עימותים צבאיים ודיפלומטיים)"
+   },
+   {
+    "name": "הזירה הפנים-לבנונית",
+    "status": "מתוחה (עימות בין ממשלת לבנון וחיזבאללה סביב ריבונות ואכיפת חוק)"
+   },
+   {
+    "name": "חזית סוריה",
+    "status": "התייצבות שלטונית מלווה בצעדי אכיפה פנימיים ומעצרי בכירים לשעבר"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12011200-01",
+    "title": "דוח האו\"ם המאשים את ישראל בפשעי מלחמה בלבנון",
+    "summary": "נציבות זכויות האדם של האו\"ם פרסמה דוח הקובע שיש יש ראיות לכך שביצעה פשעים נגד האנושות ופשעי מלחמה בלבנון, כולל עקירה כפויה והריגת אזרחים ותקיפות כטב\"מים.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T06:24:58+00:00",
+    "last_update_at": "2026-12-01T11:33:37+00:00",
+    "what_is_not_verified": "טענות האו\"ם בדבר פשעי מלחמה ומדיניות שיטתית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_un_office_of_the_high_commissioner_for_h",
+      "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+      "published_at": "2026-12-01T11:33:37+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_un_office_of_the_high_commissioner_for_h",
+      "url": "https://www.al-monitor.com/originals/2026/12/un-slams-likely-israeli-war-crimes-lebanon",
+      "published_at": "2026-12-01T11:30:25+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_un_office_of_the_high_commissioner_for_h",
+      "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
+      "published_at": "2026-12-01T09:54:48+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_un_office_of_the_high_commissioner_for_h",
+      "url": "https://www.al-monitor.com/originals/2026/12/israel-committed-war-crimes-murder-and-forcible-transfer-lebanon-un-investigation",
+      "published_at": "2026-12-01T09:46:39+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_un_office_of_the_high_commissioner_for_h",
+      "url": "https://www.ynet.co.il/news/article/bjfk0whyxg",
+      "published_at": "2026-12-01T09:41:03+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_un_office_of_the_high_commissioner_for_h",
+      "url": "https://www.aa.com.tr/en/middle-east/un-report-finds-reasonable-grounds-to-believe-israel-committed-war-crimes-in-lebanon-since-march-2026/4143771",
+      "published_at": "2026-12-01T09:39:26+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_un_office_of_the_high_commissioner_for_h",
+      "url": "https://www.maariv.co.il/breaking-news/article-1394143",
+      "published_at": "2026-12-01T09:17:31+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_un_office_of_the_high_commissioner_for_h",
+      "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+      "published_at": "2026-12-01T09:17:30+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_un_office_of_the_high_commissioner_for_h",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/21970667",
+      "published_at": "2026-12-01T09:09:09+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_un_office_of_the_high_commissioner_for_h",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/970446/un-investigaton-finds-israel-committed-war-crimes-including-killings-a/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970446",
+      "published_at": "2026-12-01T06:24:58+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12011200-02",
+    "title": "מעצר הגנרל הסורי לשעבר בסוריה ובלבנון",
+    "summary": "הבכיר הסורי לשעבר בסוריה ויועץ אסד, באסם אל-חאסן, נעצר בלבנון לבקשת צרפת עקב חשד למעורבות במתקפות נשק כימי.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-11-30T16:21:51+00:00",
+    "last_update_at": "2026-12-01T11:28:32+00:00",
+    "what_is_not_verified": "האם יוסגר בפועל לצרפת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
+      "published_at": "2026-12-01T11:28:32+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+      "published_at": "2026-12-01T04:51:49+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-11-30T19:37:09+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/lebanon-arrests-former-assad-aide-over-2013-chemical-attack",
+      "published_at": "2026-11-30T16:21:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12011200-03",
+    "title": "ישיבת ממשלת לבנון והיערכות צבא לבנון סביב החלטות נגד חיזבאללה",
+    "summary": "ממשלת לבנון מתכנסת לדון בהעברת תיק חומרי נפץ למועצת המשפט, וחיזבאללה קורא להפגנות מחאה בעוד צבא לבנון נערך בביירות.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T15:03:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T15:03:00+00:00",
+    "last_update_at": "2026-12-01T11:17:01+00:00",
+    "what_is_not_verified": "טיב ההחלטות הסופיות ותגובת חיזבאללה בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134538",
+      "published_at": "2026-12-01T11:17:01+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/157597/",
+      "published_at": "2026-12-01T11:08:44+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/970343/lebanons-cabinet-faces-mounting-pressure-to-refer-dahr-al-baydar-explo/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970343",
+      "published_at": "2026-11-30T15:03:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "בעבּדא, לבנון",
+      "lat": 33.8336,
+      "lon": 35.5446
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12011200-04",
+    "title": "משפט חיילים סורים על הריגת פרמדיק",
+    "summary": "בית משפט צבאי בסוריה גזר שני שנות מאסר על שני חיילים שהורשעו בהריגת איש רפואה מתנדב בבית חולים.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T10:28:44+00:00",
+    "last_update_at": "2026-12-01T10:28:44+00:00",
+    "what_is_not_verified": "טענות הגנה על מצב של זעם עז",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_sana",
+      "url": "https://www.newarab.com/news/syria-jails-soldiers-2-years-over-volunteer-medics-killing",
+      "published_at": "2026-12-01T10:28:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סווידא, סוריה",
+      "lat": 32.7094,
+      "lon": 36.5687
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12011200-05",
+    "title": "תקיפות והרס בדרום לבנון",
+    "summary": "כוחות ישראליים מבצעים פעולות הריסה ומדווח על ירי ארטילרי לעבר ואדי זבקין ופאתי אל-קוסייר בדרום לבנון, לצד תקיפת רחפן בכפר עיטה אל-ג'אבל.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T13:22:33+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T13:22:33+00:00",
+    "last_update_at": "2026-12-01T10:23:52+00:00",
+    "what_is_not_verified": "היקף הנזק המלא והנפגעים בכל אירוע תקיפה ספציפי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_al_manar_correspondent",
+      "url": "https://english.almanar.com.lb/article/157557/",
+      "published_at": "2026-12-01T10:23:52+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_al_manar_correspondent",
+      "url": "https://english.almanar.com.lb/article/157527/",
+      "published_at": "2026-12-01T09:44:54+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_al_manar_correspondent",
+      "url": "https://t.me/alexmehacarmel/50042",
+      "published_at": "2026-11-30T13:22:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זבקין, לבנון",
+      "lat": 33.1644,
+      "lon": 35.2665
+     },
+     {
+      "name": "עיטה אל-שעב, לבנון",
+      "lat": 33.0991,
+      "lon": 35.3408
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12011200-06",
+    "title": "מעצר חשודים בצפון לבנון בחשד להשתייכות לתא צבאי של חיזבאללה",
+    "summary": "כוחות הביטחון הפנים של לבנון עצרו חמישה גברים באזור בין בתרון ובשרי בצפון לבנון, והוציאו צווי מעצר לשלושה פעילי חיזבאללה נוספים.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-10T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-01T10:23:02+00:00",
+    "last_update_at": "2026-12-01T10:23:02+00:00",
+    "what_is_not_verified": "הקשר המדויק ומלוא היקף הפעילות של התא החשוד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_alma",
+      "source_root_id": "or_internal_security_forces",
+      "url": "https://israel-alma.org/the-arrest-of-five-suspects-in-northern-lebanon-a-suspected-hezbollah-military-cell-and-another-test-of-the-lebanese-states-sovereignty/",
+      "published_at": "2026-12-01T10:23:02+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בתרון, לבנון",
+      "lat": 34.2549,
+      "lon": 35.6589
+     },
+     {
+      "name": "בּשרי, לבנון",
+      "lat": 34.2507,
+      "lon": 36.01
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות האו\"ם המפורטות בדוח בדבר כוונות שיטתיות של ישראל לפשעי מלחמה",
+   "היקף התכנון המדויק של התא הצבאי של חיזבאללה בצפון לבנון",
+   "פרטי ההחלטות הסודיות של ממשלת לבנון בעניין צעדים נגד חיזבאללה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3109,
+    "unit": "ILS",
+    "change_pct": 0.05,
+    "source_id": "src_ecb",
+    "as_of": "2026-11-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [],
+    "inferred": [
+     "פגיעה בתשתיות הצבאיות של חיזבאללה",
+     "הרחקת כוחות חיזבאללה מהגבול",
+     "מניעת התחמשות והתבססות מחדש בדרום לבנון"
+    ],
+    "forecast": [
+     "המשך התקיפות הנקודתיות והנוכחות הצבאית בדרום לבנון",
+     "התמודדות עם לחץ דיפלומטי ובינלאומי הולך וגובר מצד גופי האו\"ם"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "המשך 'ההתנגדות' והגנה על לבנון מפני תוקפנות ישראלית",
+     "דחיית צעדים משפטיים ומדיניים של רשויות לבנון נגד פעיליה"
+    ],
+    "inferred": [
+     "שימור יכולות לוגיסטיות וצבאיות גם באזורים צפוניים של לבנון",
+     "בלימת הניסיונות של ממשלת לבנון להפעיל עליה מרות משפטית"
+    ],
+    "forecast": [
+     "הגברת המחאות הציבוריות ולחץ פוליטי בתוך לבנון נגד החלטות הממשלה",
+     "המשך עימות מוגבל מול צה\"ל בגבול הצפון"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "שמירה על החוק והסדר ואכיפת ריבונות המדינה"
+    ],
+    "inferred": [
+     "ניסיון לאזן בין לחץ בינלאומי וגורמים פנימיים לבין החשש מתגובה אלימה של חיזבאללה",
+     "הגבלת פעילות חמושה עצמאית מחוץ למסגרת המדינה"
+    ],
+    "forecast": [
+     "התמודדות עם משברים פוליטיים ואיומי מחאה אלימים מצד חיזבאללה ותומכיו"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/the-arrest-of-five-suspects-in-northern-lebanon-a-suspected-hezbollah-military-cell-and-another-test-of-the-lebanese-states-sovereignty/",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/157527/",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/israel-committed-war-crimes-murder-and-forcible-transfer-lebanon-un-investigation",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/un-report-finds-reasonable-grounds-to-believe-israel-committed-war-crimes-in-lebanon-since-march-2026/4143771",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/21970667",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/970343/lebanons-cabinet-faces-mounting-pressure-to-refer-dahr-al-baydar-explo/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970343",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1394143",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syria-jails-soldiers-2-years-over-volunteer-medics-killing",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134538",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50042",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/bjfk0whyxg",
+    "accessed_at": "2026-12-01T12:00:46+00:00"
+   }
+  ]
+ }
+}
