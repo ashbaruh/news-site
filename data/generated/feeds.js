@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-01T12:17:26+00:00",
-  "fetched_at": "2026-12-01T12:17:26+00:00"
+  "checked_at": "2026-12-01T12:19:26+00:00",
+  "fetched_at": "2026-12-01T12:19:26+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-01T12:17:37+00:00",
-  "fetched_at": "2026-12-01T12:17:37+00:00"
+  "checked_at": "2026-12-01T12:19:35+00:00",
+  "fetched_at": "2026-12-01T12:19:35+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-01T12:17:40+00:00",
-  "fetched_at": "2026-12-01T12:17:40+00:00"
+  "checked_at": "2026-12-01T12:19:36+00:00",
+  "fetched_at": "2026-12-01T12:19:36+00:00"
  },
- "generated_at": "2026-12-01T12:17:40+00:00",
+ "generated_at": "2026-12-01T12:19:36+00:00",
  "globes": {
   "data": {
    "top": [
@@ -99,6 +99,11 @@ window.DB.generated = {
    ],
    "market": [
     {
+     "title": "האופטימיות סביב ה-AI חוזרת: עליות באירופה ובחוזים בוול סטריט",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565625",
+     "date": "2026-12-01T12:07:00+00:00"
+    },
+    {
      "title": "מנכ\"ל ישראייר צופה לזינוק ברווח הנקי, ומודה: \"המשקיעים ביאסו אותי קשות\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565740",
      "date": "2026-12-01T12:01:00+00:00"
@@ -107,11 +112,6 @@ window.DB.generated = {
      "title": "מנהל אגף ה-AI בבנק הפועלים: \"דנית הבנקאית הדיגיטלית טיפלה ביותר ממיליון שיחות בשנה האחרונה\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565699",
      "date": "2026-12-01T11:51:00+00:00"
-    },
-    {
-     "title": "האופטימיות סביב ה-AI חוזרת: עליות באירופה ובחוזים בוול סטריט",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565625",
-     "date": "2026-12-01T11:48:00+00:00"
     },
     {
      "title": "עליות חדות בתל אביב, בהובלת מניות הבנייה והביטוח; נופר אנרג'י מזנקת",
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-01T12:17:27+00:00",
-  "fetched_at": "2026-12-01T12:17:27+00:00"
+  "checked_at": "2026-12-01T12:19:27+00:00",
+  "fetched_at": "2026-12-01T12:19:27+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-01T12:17:28+00:00",
-  "fetched_at": "2026-12-01T12:17:28+00:00"
+  "checked_at": "2026-12-01T12:19:28+00:00",
+  "fetched_at": "2026-12-01T12:19:28+00:00"
  },
  "tv": {
   "data": [
@@ -2739,8 +2739,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-01T12:17:29+00:00",
-  "fetched_at": "2026-12-01T12:17:29+00:00"
+  "checked_at": "2026-12-01T12:19:30+00:00",
+  "fetched_at": "2026-12-01T12:19:30+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2930,8 +2930,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-01T12:17:29+00:00",
-  "fetched_at": "2026-12-01T12:17:29+00:00"
+  "checked_at": "2026-12-01T12:19:30+00:00",
+  "fetched_at": "2026-12-01T12:19:30+00:00"
  },
  "ai": {
   "data": {
@@ -2946,17 +2946,20 @@ window.DB.generated = {
      "translated_by": "google"
     },
     {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/google-cloud-ai-day-2026-vod/",
-     "date": "2026-12-01T10:18:53+00:00",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+     "date": "2026-11-30T00:00:00+00:00",
      "launch": false,
-     "title": "כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם"
+     "title_en": "People must remain in control of the future",
+     "title_he": "אנשים חייבים להישאר בשליטה על העתיד",
+     "translated_by": "google"
     }
    ],
-   "candidates": 8,
+   "candidates": 3,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind"
+    "Google DeepMind",
+    "גיקטיים"
    ],
    "tools": [
     {
@@ -3032,8 +3035,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-01T12:17:36+00:00",
-  "fetched_at": "2026-12-01T12:17:36+00:00"
+  "checked_at": "2026-12-01T12:19:35+00:00",
+  "fetched_at": "2026-12-01T12:19:35+00:00"
  },
  "abroad": {
   "data": {
@@ -3374,8 +3377,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-01T12:17:33+00:00",
-  "fetched_at": "2026-12-01T12:17:33+00:00"
+  "checked_at": "2026-12-01T12:19:33+00:00",
+  "fetched_at": "2026-12-01T12:19:33+00:00"
  },
  "idf": {
   "data": [
@@ -3407,7 +3410,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-01T12:17:33+00:00",
+  "checked_at": "2026-12-01T12:19:33+00:00",
   "fetched_at": "2026-12-01T11:17:20+00:00"
  },
  "feed_health": {
@@ -3416,43 +3419,43 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-01T12:06:00+00:00",
-    "seen_at": "2026-12-01T12:17:40+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-01T12:01:00+00:00",
-    "seen_at": "2026-12-01T12:17:40+00:00",
+    "newest": "2026-12-01T12:07:00+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-01T10:27:00+00:00",
-    "seen_at": "2026-12-01T12:17:40+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-01T10:54:00+00:00",
-    "seen_at": "2026-12-01T12:17:40+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-01T12:01:00+00:00",
-    "seen_at": "2026-12-01T12:17:40+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-01T11:47:00+00:00",
-    "seen_at": "2026-12-01T12:17:40+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2026-12-01T12:10:00+00:00",
-    "seen_at": "2026-12-01T12:17:40+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3470,7 +3473,7 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-30T17:00:00+00:00",
-    "seen_at": "2026-12-01T12:17:40+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3482,23 +3485,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-11-30T19:16:36+00:00",
-    "seen_at": "2026-12-01T12:17:40+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-01T11:22:35+00:00",
-    "seen_at": "2026-12-01T12:17:40+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-01T10:45:34+00:00",
-    "seen_at": "2026-12-01T11:17:27+00:00",
+    "seen_at": "2026-12-01T12:19:36+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-01T12:17:40+00:00"
+  "checked_at": "2026-12-01T12:19:36+00:00"
  },
  "health_news": {
   "data": [
@@ -3653,9 +3656,8 @@ window.DB.generated = {
     "date": "2026-11-18T09:14:19+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-01T12:17:33+00:00",
-  "fetched_at": "2026-12-01T11:17:20+00:00"
+  "ok": true,
+  "checked_at": "2026-12-01T12:19:34+00:00",
+  "fetched_at": "2026-12-01T12:19:34+00:00"
  }
 };
