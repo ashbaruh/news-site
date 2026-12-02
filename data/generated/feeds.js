@@ -4,13 +4,13 @@ window.DB.generated = {
  "boi": {
   "data": {
    "rate": 3.25,
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-02T03:17:32+00:00",
-  "fetched_at": "2026-12-02T03:17:32+00:00"
+  "checked_at": "2026-12-02T04:17:13+00:00",
+  "fetched_at": "2026-12-02T04:17:13+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-02T03:17:42+00:00",
-  "fetched_at": "2026-12-02T03:17:42+00:00"
+  "checked_at": "2026-12-02T04:17:21+00:00",
+  "fetched_at": "2026-12-02T04:17:21+00:00"
  },
  "av_en": {
   "data": [
@@ -79,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-02T03:17:42+00:00",
-  "fetched_at": "2026-12-02T03:17:42+00:00"
+  "checked_at": "2026-12-02T04:17:22+00:00",
+  "fetched_at": "2026-12-02T04:17:22+00:00"
  },
- "generated_at": "2026-12-02T03:17:42+00:00",
+ "generated_at": "2026-12-02T04:17:22+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "הייטקיסט יהפוך לאינסטלטור? התחזית של העתידן רועי צזנה לשוק העבודה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565739",
-     "date": "2026-12-01T19:00:00+00:00"
+     "title": "פרידה מאגדת השקעות: וורן באפט הלך לעולמו בגיל 96",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565916",
+     "date": "2026-12-02T03:42:00+00:00"
     },
     {
      "title": "טראמפ: נספק לטורקיה מטוסי F35, היא הסכימה להיפטר ממערכות ההגנה הרוסיות",
@@ -99,9 +99,24 @@ window.DB.generated = {
    ],
    "market": [
     {
-     "title": "מגמה חיובית בוול סטריט בהובלת הטכנולוגיה; סרבראס מזנקת בעקבות שותפות עם אנבידיה",
+     "title": "נובמבר הגרוע מאז 2008: מה ההיסטוריה מלמדת על הסיכוי ל\"סנטה ראלי\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565606",
+     "date": "2026-12-02T03:54:00+00:00"
+    },
+    {
+     "title": "\"הגדיר מחדש מהי הצלחה\": עולם העסקים נפרד מוורן באפט",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565918",
+     "date": "2026-12-02T03:49:00+00:00"
+    },
+    {
+     "title": "פרידה מאגדת השקעות: וורן באפט הלך לעולמו בגיל 96",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565916",
+     "date": "2026-12-02T03:42:00+00:00"
+    },
+    {
+     "title": "נעילה חיובית בוול סטריט: הנאסד\"ק טיפס, תשואת האג\"ח ל-10 שנים זינקה חזרה מעל 5%",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565625",
-     "date": "2026-12-01T20:39:00+00:00"
+     "date": "2026-12-01T21:04:00+00:00"
     },
     {
      "title": "משבר גז חמור בעקבות המלחמה: באיראן מתכוננים לחורף קשה במיוחד",
@@ -132,11 +147,6 @@ window.DB.generated = {
      "title": "הפסדים של עד מיליון שקל: רשות ניירות ערך מזהירה מפני גל הונאות בוואטסאפ",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565896",
      "date": "2026-12-01T16:26:00+00:00"
-    },
-    {
-     "title": "מנדל\"ן עד בריאות הנפש: איפה נמצא הכסף הגדול של תעשיית הלונג'ביטי",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565837",
-     "date": "2026-12-01T15:40:00+00:00"
     },
     {
      "title": "יו\"ר תדהר: \"אין מה לחכות שהמחירים יחזרו. לא מנהלים חברה ברבעונים\"",
@@ -204,11 +214,6 @@ window.DB.generated = {
      "date": "2026-12-01T04:01:00+00:00"
     },
     {
-     "title": "נובמבר הגרוע מאז 2008: מה ההיסטוריה מלמדת על הסיכוי ל\"סנטה ראלי\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565606",
-     "date": "2026-12-01T03:59:00+00:00"
-    },
-    {
      "title": "וול סטריט סוגרת את חודש נובמבר הגרוע מאז 2008: כמה איבדו המדדים?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565365",
      "date": "2026-11-30T21:00:00+00:00"
@@ -217,17 +222,12 @@ window.DB.generated = {
      "title": "מנכ\"ל נאוויטס: הקידוח בפוקלנד ייצא לדרך",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565653",
      "date": "2026-11-30T17:21:00+00:00"
-    },
-    {
-     "title": "פטור ממס לצעירים ומיליון דירות חדשות: התוכנית של ראש הממשלה החדש בספרד",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565571",
-     "date": "2026-11-30T15:00:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-02T03:17:33+00:00",
-  "fetched_at": "2026-12-02T03:17:33+00:00"
+  "checked_at": "2026-12-02T04:17:14+00:00",
+  "fetched_at": "2026-12-02T04:17:14+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-02T03:17:34+00:00",
-  "fetched_at": "2026-12-02T03:17:34+00:00"
+  "checked_at": "2026-12-02T04:17:14+00:00",
+  "fetched_at": "2026-12-02T04:17:14+00:00"
  },
  "tv": {
   "data": [
@@ -2592,8 +2592,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-02T03:17:35+00:00",
-  "fetched_at": "2026-12-02T03:17:35+00:00"
+  "checked_at": "2026-12-02T04:17:15+00:00",
+  "fetched_at": "2026-12-02T04:17:15+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2711,8 +2711,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-02T03:17:35+00:00",
-  "fetched_at": "2026-12-02T03:17:35+00:00"
+  "checked_at": "2026-12-02T04:17:15+00:00",
+  "fetched_at": "2026-12-02T04:17:15+00:00"
  },
  "ai": {
   "data": {
@@ -2727,33 +2727,31 @@ window.DB.generated = {
      "translated_by": "google"
     },
     {
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-     "date": "2026-12-01T17:01:46+00:00",
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/aws-project-c2-automated-reasoning-kiro-crew-amplify/",
+     "date": "2026-12-01T16:02:39+00:00",
      "launch": false,
-     "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
-     "title_he": null,
-     "translated_by": null
+     "title": "הכלי החדש של AWS מוצא באגים שסוכני ה-AI מפספסים"
     }
    ],
-   "candidates": 6,
+   "candidates": 11,
    "failed_sources": [
     "Anthropic",
-    "גיקטיים"
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 205,
+     "likes": 207,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "Looped transformers: thinking twice with the same weights",
      "desc_en": "How looped transformers work, tested on tiny models",
      "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 124,
+     "likes": 125,
      "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
     },
     {
@@ -2767,7 +2765,7 @@ window.DB.generated = {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 261,
+     "likes": 263,
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
@@ -2815,8 +2813,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-02T03:17:41+00:00",
-  "fetched_at": "2026-12-02T03:17:41+00:00"
+  "checked_at": "2026-12-02T04:17:21+00:00",
+  "fetched_at": "2026-12-02T04:17:21+00:00"
  },
  "abroad": {
   "data": {
@@ -2885,15 +2883,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "אבו פאני ולויזו קיבלו אישור לעזוב את הכוכב",
-     "link": "https://www.one.co.il/Article/540389.html?ref=rss",
-     "date": "2026-12-01T08:46:00+00:00",
-     "source": "ONE",
-     "players": [
-      "מוחמד אבו פאני"
-     ]
-    },
-    {
      "title": "מתי דני אבדיה יחזור לשחק? העדכון של פורטלנד לגבי הפציעה",
      "link": "https://sports.walla.co.il/item/3878153",
      "date": "2026-12-01T06:36:00+00:00",
@@ -2954,6 +2943,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "עופרי ארד"
+     ]
+    },
+    {
+     "title": "\"סליחה, דני, יצאתי דביל\": המכתב של מי שלא האמין באבדיה",
+     "link": "https://sports.walla.co.il/item/3878060",
+     "date": "2026-11-30T11:00:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3167,8 +3165,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-02T03:17:39+00:00",
-  "fetched_at": "2026-12-02T03:17:39+00:00"
+  "checked_at": "2026-12-02T04:17:18+00:00",
+  "fetched_at": "2026-12-02T04:17:18+00:00"
  },
  "idf": {
   "data": [
@@ -3198,60 +3196,59 @@ window.DB.generated = {
     "date": "2026-12-01T08:05:50+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-02T03:17:39+00:00",
-  "fetched_at": "2026-12-01T23:17:32+00:00"
+  "ok": true,
+  "checked_at": "2026-12-02T04:17:18+00:00",
+  "fetched_at": "2026-12-02T04:17:18+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-01T21:04:00+00:00",
-    "seen_at": "2026-12-02T03:17:42+00:00",
+    "newest": "2026-12-02T04:08:00+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-01T20:39:00+00:00",
-    "seen_at": "2026-12-02T03:17:42+00:00",
+    "newest": "2026-12-02T03:42:00+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-01T18:35:00+00:00",
-    "seen_at": "2026-12-02T03:17:42+00:00",
+    "newest": "2026-12-02T03:54:00+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-01T21:41:00+00:00",
-    "seen_at": "2026-12-02T03:17:42+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-01T23:47:00+00:00",
-    "seen_at": "2026-12-02T03:17:42+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-02T22:32:00+00:00",
-    "seen_at": "2026-12-02T03:17:42+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-01T22:28:00+00:00",
-    "seen_at": "2026-12-02T03:17:42+00:00",
+    "newest": "2026-12-02T04:00:00+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-01T11:52:09+00:00",
-    "seen_at": "2026-12-01T23:17:38+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3263,25 +3260,25 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-30T17:00:00+00:00",
-    "seen_at": "2026-12-02T03:17:42+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-01T18:03:01+00:00",
-    "seen_at": "2026-12-02T02:17:24+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-02T03:17:42+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-01T17:14:32+00:00",
-    "seen_at": "2026-12-02T03:17:42+00:00",
+    "seen_at": "2026-12-02T04:17:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3291,7 +3288,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-02T03:17:42+00:00"
+  "checked_at": "2026-12-02T04:17:22+00:00"
  },
  "health_news": {
   "data": [
@@ -3446,8 +3443,9 @@ window.DB.generated = {
     "date": "2026-11-18T13:44:33+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-02T03:17:39+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-02T04:17:18+00:00",
   "fetched_at": "2026-12-02T03:17:39+00:00"
  }
 };
