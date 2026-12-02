@@ -1,0 +1,566 @@
+{
+ "status": "draft",
+ "received_sha256_12": "9a6fa3f2a86f",
+ "preview": {
+  "events": 12,
+  "levels": {
+   "verified": 2,
+   "shared_root": 4,
+   "initial": 6
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-02T19:02:03+00:00",
+  "window": {
+   "from": "2026-12-01T19:02:03+00:00",
+   "to": "2026-12-02T19:02:03+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202612021902"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה נמשכת בעצימות גבוהה, כאשר רוסיה מנהלת גלי תקיפות נרחבים של כטב\"מים וטילים לעבר מרכז קייב וערים נוספות כמו חרקוב וזפוריז'יה, וגורמת לנפגעים רבים ולנזקים בתשתיות אזרחיות. מנגד, אוקראינה ממשיכה בתקיפות עומק נגד מתקני אנרגיה, דלק ותשתיות צבאיות בשטח רוסיה, במקביל לפיתוח אמצעי לחימה טכנולוגיים מתקדמים ולקבלת תמיכה דיפלומטית וכלכלית ממדינות המערב.",
+  "fronts": [
+   {
+    "name": "חזית קייב",
+    "status": "פעילה מאוד עם תקיפות אוויריות נרחבות של כטב\"מים ופגיעה במבנים אזרחיים ושגרירויות"
+   },
+   {
+    "name": "חזית זפוריז'יה",
+    "status": "פעילה עם לחץ רוסי גובר וביקורי מנהיגים בשטח"
+   },
+   {
+    "name": "חזית חרקוב",
+    "status": "פעילה עם פגיעות במוקדים אזרחיים ותחנות הסעה"
+   },
+   {
+    "name": "חזית העומק (רוסיה - בלגורוד ואוסט-לוגה)",
+    "status": "תקיפות אוקראיניות בלתי פוסקות על תשתיות אנרגיה, בתי זיקוק ונמלים"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12021902-01",
+    "title": "מתקפות כטב\"מים רוסיות בקייב",
+    "summary": "רוסיה ביצעה מתקפת כטב\"מים רחבת היקף על קייב, שגרמה להרוגים, פצועים ולנזק למבנים בהם שגרירות גרמניה ובית האופרה.",
+    "axis": "תקיפות אוויריות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T01:54:24+00:00",
+    "last_update_at": "2026-12-02T18:49:00+00:00",
+    "what_is_not_verified": "מספר נפגעים מדויק סופי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_a7a5f825949e05c8",
+      "url": "https://www.ukrinform.net/rubric-ato/4191073-kyiv-attack-death-toll-rises-to-10.html",
+      "published_at": "2026-12-02T18:49:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_a7a5f825949e05c8",
+      "url": "https://www.theguardian.com/world/video/2026/dec/02/russian-launches-wave-of-deadly-drone-strikes-on-central-kyiv-video",
+      "published_at": "2026-12-02T18:39:13+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_a7a5f825949e05c8",
+      "url": "https://www.ukrinform.net/rubric-ato/4191051-russia-attacks-kyiv-with-29-jetpowered-drones-on-december-2-air-force.html",
+      "published_at": "2026-12-02T17:59:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_1b9adb317d5e955d",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065718/",
+      "published_at": "2026-12-02T17:40:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_a7a5f825949e05c8",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065716/",
+      "published_at": "2026-12-02T17:28:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_41baa8cba7b66c32",
+      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+      "published_at": "2026-12-02T17:12:21+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_110bd2942af4b0cc",
+      "url": "https://kyivindependent.com/fire-in-9-story-kyiv-residential-building-as-russian-daytime-attack-kills-1-injures-7/",
+      "published_at": "2026-12-02T12:44:13+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_31be70b8abc3b033",
+      "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-02T01:54:24+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12021902-02",
+    "title": "תקיפה רוסית בחרקוב",
+    "summary": "תקיפה רוסית פגעה בתחנת אוטובוס בחרקוב וגרמה להרוגים.",
+    "axis": "תקיפות אוויריות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T11:10:49+00:00",
+    "last_update_at": "2026-12-02T17:12:21+00:00",
+    "what_is_not_verified": "מספר נפגעים סופי מדויק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_41baa8cba7b66c32",
+      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+      "published_at": "2026-12-02T17:12:21+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_41baa8cba7b66c32",
+      "url": "https://t.me/alexmehacarmel/50088",
+      "published_at": "2026-12-02T11:10:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12021902-03",
+    "title": "תקיפה רוסית בזפוריז'יה",
+    "summary": "פגיעה בבניין מגורים ובאזור בזפוריז'יה גרמה להרוגים ופצועים.",
+    "axis": "תקיפות קרקעיות ואוויריות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T17:02:00+00:00",
+    "last_update_at": "2026-12-02T17:37:00+00:00",
+    "what_is_not_verified": "מספר הנעדרים המדויק מתחת להריסות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4191038-russian-strike-on-zaporizhzhia-kills-two-injures-ten.html",
+      "published_at": "2026-12-02T17:37:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065688/",
+      "published_at": "2026-12-02T17:02:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12021902-04",
+    "title": "פגיעה בתשתיות ובחברת תקשורת בדניפרו",
+    "summary": "מתקפה רוסית פגעה במשרדי חברת התקשורת קייבסטאר בדניפרו וגרמה לנפגעים.",
+    "axis": "תשתיות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T16:57:22+00:00",
+    "last_update_at": "2026-12-02T16:57:22+00:00",
+    "what_is_not_verified": "היקף הנזק המלא לתשתיות נוספות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-attack-damages-ukraine-telecoms-giant-killing-1/",
+      "published_at": "2026-12-02T16:57:22+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דניפרו, אוקראינה",
+      "lat": 51.5567,
+      "lon": 30.6122
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12021902-05",
+    "title": "תקיפת כטב\"מים באזור אוסט-לוגה",
+    "summary": "תקיפת כטב\"מים אוקראינית על נמל אוסט-לוגה במחוז לנינגרד, שבה דווח על הרוגים בקרב טייסים.",
+    "axis": "תקיפות עומק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T18:59:52+00:00",
+    "last_update_at": "2026-12-02T18:59:52+00:00",
+    "what_is_not_verified": "ההכרה הרשמית של רוסיה באבדות והיקף הפגיעה המלא",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/02/journalists-identify-one-of-the-pilots-killed-in-ukraine-s-drone-attack-on-the-port-of-ust-luga-outside-st-petersburg-russia-has-not-officially-acknowledged-any-losses",
+      "published_at": "2026-12-02T18:59:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אוסט-לוגה, רוסיה",
+      "lat": 59.6592,
+      "lon": 28.2695
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12021902-06",
+    "title": "שיבוש חשמל בבלגורוד",
+    "summary": "מתקפה אוקראינית ניתקה את אספקת החשמל והמים בעיר בלגורוד ובסביבתה.",
+    "axis": "תקיפות עומק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T17:50:46+00:00",
+    "last_update_at": "2026-12-02T17:50:46+00:00",
+    "what_is_not_verified": "לוח הזמנים המדויק לחידוש מלא של השירותים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/02/ukrainian-strike-blacks-out-belgorod-and-nearby-districts-governor-says-and-water-may-be-next",
+      "published_at": "2026-12-02T17:50:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בלגורוד, רוסיה",
+      "lat": 50.5956,
+      "lon": 36.5873
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12021902-07",
+    "title": "פגיעה בתפוקת הדלק ברוסיה עקב תקיפות כטב\"מים",
+    "summary": "ירידה בתפוקת הבנזין ברוסיה בעקבות גל תקיפות כטב\"מים אוקראיניים על בתי זיקוק.",
+    "axis": "כלכלה ואנרגיה",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T17:42:17+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T17:42:17+00:00",
+    "last_update_at": "2026-12-02T17:42:17+00:00",
+    "what_is_not_verified": "יתרת כושר הזיקוק המדויקת שנותרה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/02/russia-s-gasoline-output-fell-by-a-quarter-in-november-as-ukrainian-drone-attacks-bring-back-fuel-shortages-reuters-reports",
+      "published_at": "2026-12-02T17:42:17+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12021902-08",
+    "title": "ביקור זלנסקי בפוסט פיקוד בדניפרופטרובסק ובזפוריז'יה",
+    "summary": "נשיא אוקראינה ולדימיר זלנסקי ביקר בפוסט הפיקוד של קבוצת כוחות אבאז והכריז על טיהור דוברופילייה מחדירת כוחות עוינים, לצד ביקור בחזית זפוריז'יה.",
+    "axis": "חזית הקרקע",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T15:50:13+00:00",
+    "last_update_at": "2026-12-02T18:19:00+00:00",
+    "what_is_not_verified": "הפרטים המלאים על היקף ההישגים המבצעיים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4191054-zelensky-visits-azov-command-post-says-dobropillia-cleared-of-russian-infiltrators.html",
+      "published_at": "2026-12-02T18:19:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/zelensky-visits-ukrainian-command-posts-on-zaporizhzhia-front-reports-battlefield-gains/",
+      "published_at": "2026-12-02T15:50:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוברופילייה, אוקראינה",
+      "lat": 48.4683,
+      "lon": 37.0903
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12021902-09",
+    "title": "הצגת רחפן FPV חדש מבוסס סטארלינק באוקראינה",
+    "summary": "חברה אוקראינית הציגה רחפן FPV חדש המבוסס על תקשורת לוויינית Starlink הנמצא בשימוש מבצעי ראשוני.",
+    "axis": "טכנולוגיה צבאית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T18:48:03+00:00",
+    "last_update_at": "2026-12-02T18:48:03+00:00",
+    "what_is_not_verified": "אמינות הנתונים הטכניים המוצהרים שטרם אומצו עצמאית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_ptashka_drones",
+      "url": "https://t.me/alexmehacarmel/50103",
+      "published_at": "2026-12-02T18:48:03+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12021902-10",
+    "title": "בריטניה מכריזה על חבילת סנקציות חדשה נגד מערכת ראסב",
+    "summary": "בריטניה הודיעה על סנקציות נגד חברות המפתחות את מערכת הקשר הלווייני הרוסית ראסב.",
+    "axis": "סנקציות וסיוע דיפלומטי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T11:20:30+00:00",
+    "last_update_at": "2026-12-02T17:40:57+00:00",
+    "what_is_not_verified": "השפעת הסנקציות בפועל על שרשרת האספקה הרוסית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+      "published_at": "2026-12-02T17:40:57+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-02T11:20:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסל, בלגיה",
+      "lat": 50.8467,
+      "lon": 4.3525
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12021902-11",
+    "title": "תדרוך שליחי טראמפ לסנאט בנושא שיחות השלום",
+    "summary": "שליחי ארה\"ב סטיב ויטקוף וג'ארד קושנר קיימו תדרוך סגור בפני חברי הסנאט על מאמצי הפסקת האש בין רוסיה לאוקראינה.",
+    "axis": "משא ומתן דיפלומטי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T18:06:56+00:00",
+    "last_update_at": "2026-12-02T18:06:56+00:00",
+    "what_is_not_verified": "הפרטים המלאים מתוך הדיונים הסגורים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/02/witkoff-and-kushner-brief-the-senate-on-russia-ukraine-peace-talks-for-the-first-time-draw-democratic-criticism",
+      "published_at": "2026-12-02T18:06:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון די.סי., ארצות הברית",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12021902-12",
+    "title": "התחייבות נאט\"ו להעברת סיוע תקציבי וצבאי לאוקראינה",
+    "summary": "נאט\"ו התחייבה להעניק לאוקראינה סיוע בסך 400 מיליון דולר לצרכים צבאיים.",
+    "axis": "סיוע צבאי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T18:30:44+00:00",
+    "last_update_at": "2026-12-02T18:30:44+00:00",
+    "what_is_not_verified": "לוח הזמנים המדויק להעברת כלל הכספים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2228523",
+      "published_at": "2026-12-02T18:30:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסל, בלגיה",
+      "lat": 50.8467,
+      "lon": 4.3525
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "ההפסדים המדויקים של רוסיה בתקיפה על נמל אוסט-לוגה וההכרה הרשמית בהם",
+   "המאפיינים הטכניים המלאים והיעילות המבצעית של רחפני ה-FPV המבוססים על סטארלינק",
+   "זהות הגורם שהטיל את ההגבלות על מערכות Starshield באוקראינה",
+   "ההיקף המדויק של הנזק שנגרם לבתי הזיקוק ברוסיה ולמשבר הדלק הנוצר בעקבותיו"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0856,
+    "unit": "USD",
+    "change_pct": -0.47,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-02T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "פגיעה בתשתיות קריטיות באוקראינה",
+     "המשך פעילות צבאית להשגת יעדי המלחמה"
+    ],
+    "inferred": [
+     "שחיקת המורל והעורף האזרחי באוקראינה באמצעות מתקפות כטב\"מים יומיות",
+     "שיבוש שרשרת האספקה והיכולות הכלכליות והאנרגטיות של אוקראינה לקראת החורף"
+    ],
+    "forecast": [
+     "הגברת התקיפות על ערים מרכזיות במטרה ליצור לחץ על ההנהגה בקייב",
+     "ניסיון לבלום את פעילות התשתיות האוקראיניות ולפגוע בקווי אספקת החשמל והמים"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגנה על ריבונות המדינה וביטחון אזרחיה",
+     "קבלת ערבויות ביטחוניות מוצקות וסיוע צבאי ומודיעיני מהמערב ללא עיכובים"
+    ],
+    "inferred": [
+     "שימוש בתקיפות עומק נגד מתקני אנרגיה ודלק בשטח רוסיה כדי לפגוע במאמץ המלחמתי הרוסי",
+     "פיתוח וייצור מקומי של אמצעי לחימה טכנולוגיים כגון רחפנים מתקדמים כדי לעoxaת ביתרון יחסי"
+    ],
+    "forecast": [
+     "המשך פגיעה בתשתיות עומק בתוך רוסיה במטרה ליצור משברים כלכליים ואנרגטיים שם",
+     "הידוק שיתוף הפעולה הטכנולוגי והצבאי עם בעלות בריתה בנאט\"ו"
+    ]
+   },
+   {
+    "actor": "ארצות הברית והמערב",
+    "declared": [
+     "השגת שלום בר-קיימא והגנה על אוקראינה ריבונית ומאובטחת",
+     "הענקת חבילות סיוע צבאיות ותקציביות לאוקראינה"
+    ],
+    "inferred": [
+     "קידום מאמצי תיווך דיפלומטיים חשאיים להשגת הפסקת אש עתידית",
+     "הפעלת לחץ כלכלי וסנקציות על מערכות טכנולוגיות וצבאיות המשמשות את רוסיה"
+    ],
+    "forecast": [
+     "המשך הלחץ הדיפלומטי והגברת הפיקוח על יישום סנקציות נגד תעשיית החלל והתקשורת הרוסית",
+     "המשך הדיונים והתדרוכים סביב ארכיטקטורת הביטחון שלאחר המלחמה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-02T19:02:03+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+    "accessed_at": "2026-12-02T19:02:03+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/zelensky-visits-ukrainian-command-posts-on-zaporizhzhia-front-reports-battlefield-gains/",
+    "accessed_at": "2026-12-02T19:02:03+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/feature/2026/12/02/witkoff-and-kushner-brief-the-senate-on-russia-ukraine-peace-talks-for-the-first-time-draw-democratic-criticism",
+    "accessed_at": "2026-12-02T19:02:03+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065688/",
+    "accessed_at": "2026-12-02T19:02:03+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2228523",
+    "accessed_at": "2026-12-02T19:02:03+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50103",
+    "accessed_at": "2026-12-02T19:02:03+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4191054-zelensky-visits-azov-command-post-says-dobropillia-cleared-of-russian-infiltrators.html",
+    "accessed_at": "2026-12-02T19:02:03+00:00"
+   }
+  ]
+ }
+}

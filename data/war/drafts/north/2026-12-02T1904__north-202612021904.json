@@ -1,0 +1,303 @@
+{
+ "status": "draft",
+ "received_sha256_12": "5607c241b97d",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 1,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-02T19:04:04+00:00",
+  "window": {
+   "from": "2026-12-01T19:04:04+00:00",
+   "to": "2026-12-02T19:04:04+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612021904"
+  },
+  "summary": "הזירה הצפונית מתאפיינת במתיחות פנימית בלבנון סביב צעדי הממשלה נגד חיזבאללה, הכוללים הפגנות אלימות וחסימות צירים בביירות לצד עימותים עם צבא לבנון. במקביל, נמשכות תקיפות נקודתיות בדרום לבנון, ובזירה הסורית נרשמת התקרבות דיפלומטית וביטחונית מול טורקיה וארצות הברית.",
+  "fronts": [
+   {
+    "name": "החזית הלבנונית-פנימית",
+    "status": "פעיל ומתוח עקב עימותים בין חיזבאללה וצבא לבנון"
+   },
+   {
+    "name": "החזית הישראלית-לבנונית",
+    "status": "פעיל עם פעילות ארטילרית ודיוני הסדר"
+   },
+   {
+    "name": "החזית הסורית-טורקית",
+    "status": "נורמליזציה ושיתוף פעולה דיפלומטי-כלכלי"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12021904-01",
+    "title": "התפרעויות וחסימות כבישים של תומכי חיזבאללה בביירות",
+    "summary": "תומכי חיזבאללה קיימו פעילות מחאה הכוללת חסימות צירי תנועה, הצתות ועימותים עם צבא לבנון בעקבות החלטת הממשלה להעביר את תיק משאית הנפץ למועצה השיפוטית העליונה.",
+    "axis": "לבנון-חיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T23:42:21+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-01T23:42:21+00:00",
+    "last_update_at": "2026-12-02T18:46:07+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק ומספר הפצועים המלא מעבר לדיווח על חייל שנהרג.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_dc95ff36f52d5069",
+      "url": "https://t.me/alexmehacarmel/50101",
+      "published_at": "2026-12-02T18:46:07+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_dc95ff36f52d5069",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21985197",
+      "published_at": "2026-12-02T18:31:50+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_dc95ff36f52d5069",
+      "url": "https://t.me/abualiexpress/134653",
+      "published_at": "2026-12-02T18:02:55+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_dc95ff36f52d5069",
+      "url": "https://t.me/abualiexpress/134650",
+      "published_at": "2026-12-02T17:50:42+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_dc95ff36f52d5069",
+      "url": "https://english.almanar.com.lb/article/158267/",
+      "published_at": "2026-12-02T16:53:57+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_dc95ff36f52d5069",
+      "url": "https://t.me/abualiexpress/134620",
+      "published_at": "2026-12-02T13:32:01+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_dc95ff36f52d5069",
+      "url": "https://www.france24.com/en/video/20261202-lebanon-hezbollah-supporters-take-to-streets-over-arms-court-referral",
+      "published_at": "2026-12-02T11:06:23+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_dc95ff36f52d5069",
+      "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
+      "published_at": "2026-12-01T23:42:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12021904-02",
+    "title": "פתיחת שגרירות סוריה בטורקיה",
+    "summary": "סוריה פתחה מחדש את השגרירות שלה באנקרה לאחר הפסקה דיפלומטית בת ארבע עשרה שנים.",
+    "axis": "סוריה-טורקיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T18:29:00+00:00",
+    "last_update_at": "2026-12-02T18:29:00+00:00",
+    "what_is_not_verified": "פרטים מלאים על הסכמים נלווים שאינם צוינו בדיווח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "or_src_dailysabah",
+      "url": "https://www.dailysabah.com/politics/diplomacy/syria-reopens-embassy-in-turkiye-after-14-year-diplomatic-hiatus",
+      "published_at": "2026-12-02T18:29:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אנקרה, טורקיה",
+      "lat": 39.9208,
+      "lon": 32.854
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12021904-03",
+    "title": "חתימת הסכם שיתוף פעולה בין טורקיה, סוריה וירדן",
+    "summary": "נחתם הסכם שיתוף פעולה בתחומי הרכבות והכבישים בדמשק, הכולל עדיפות לחיבור מסילת ברזל ושחזור קווי רכבת החיג'אז.",
+    "axis": "סוריה-טורקיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T15:39:39+00:00",
+    "last_update_at": "2026-12-02T15:39:39+00:00",
+    "what_is_not_verified": "לוחות הזמנים המדויקים לביצוע כל שלבי הפרויקט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_src_anadolu",
+      "url": "https://www.aa.com.tr/en/economy/turkiye-syria-jordan-sign-rail-road-cooperation-deal-in-damascus/4145748",
+      "published_at": "2026-12-02T15:39:39+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12021904-04",
+    "title": "ירי ארטילרי ישראלי בדרום לבנון",
+    "summary": "ארטילריה של צבא ישראל תקפה את אזור ואדי זיבקין בדרום לבנון.",
+    "axis": "ישראל-לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T15:52:44+00:00",
+    "last_update_at": "2026-12-02T15:52:44+00:00",
+    "what_is_not_verified": "תוצאות התקיפה המדויקות והיקף הנזק בשטח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/158242/",
+      "published_at": "2026-12-02T15:52:44+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "האם ארצות הברית תעביר בפועל סיוע צבאי מוגדר לסוריה",
+   "פרטי מתווה חברות האבטחה הפרטיות בדרום לבנון",
+   "לוחות הזמנים לחידוש מסילות הרכבת בין טורקיה, סוריה וירדן"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2645,
+    "unit": "ILS",
+    "change_pct": 0.65,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-02T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "דחיית ההחלטה הממשלתית להעביר את תיק משאית הנפץ למועצה השיפוטית העליונה",
+     "התנגדות לצעדי הרשויות נגד פעילי הארגון"
+    ],
+    "inferred": [
+     "הפעלת לחץ רחוב על ממשלת לבנון כדי למנוע צעדים משפטיים וביטחוניים נגד תשתיות הארגון"
+    ],
+    "forecast": [
+     "המשך המחאות והחיכוך עם צבא לבנון כל עוד הממשלה תמשיך בקו הנוכחי"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "העברת הדיון בתיק משאית הנפץ למועצה השיפוטית העליונה"
+    ],
+    "inferred": [
+     "ניסיון להפעיל ריבונות ואכיפת חוק מול פעילות חריגה של חיזבאללה למרות הלחץ הנגדי"
+    ],
+    "forecast": [
+     "הגברת הלחץ הממשלתי על הארגון תוך התמודדות עם תגובות נגד אלימות ברחובות"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הגבלת גישה לשטחי אש בצפון הארץ ופעילות לניקוי נפלים"
+    ],
+    "inferred": [
+     "שמירה על מוכנות מבצעית בגבול הצפון ובחינת מנגנוני פיקוח חדשים לדרום לבנון"
+    ],
+    "forecast": [
+     "המשך התקיפות והפעילות המודיעינית בהתאם להערכות המצב בגזרה"
+    ]
+   },
+   {
+    "actor": "סוריה וטורקיה",
+    "declared": [
+     "חידוש קשרים דיפלומטיים פתיחת נציגויות ושיתוף פעולה בתשתיות תחבורה"
+    ],
+    "inferred": [
+     "יצירת ציר אזורי יציב וחיזוק השלטון החדש בדמשק"
+    ],
+    "forecast": [
+     "הרחבת שיתופי הפעולה הכלכליים והדיפלומטיים בין המדינות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/158242/",
+    "accessed_at": "2026-12-02T19:04:04+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/economy/turkiye-syria-jordan-sign-rail-road-cooperation-deal-in-damascus/4145748",
+    "accessed_at": "2026-12-02T19:04:04+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/diplomacy/syria-reopens-embassy-in-turkiye-after-14-year-diplomatic-hiatus",
+    "accessed_at": "2026-12-02T19:04:04+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
+    "accessed_at": "2026-12-02T19:04:04+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21985197",
+    "accessed_at": "2026-12-02T19:04:04+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134620",
+    "accessed_at": "2026-12-02T19:04:04+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50101",
+    "accessed_at": "2026-12-02T19:04:04+00:00"
+   }
+  ]
+ }
+}

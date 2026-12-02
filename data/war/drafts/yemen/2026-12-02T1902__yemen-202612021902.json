@@ -1,0 +1,272 @@
+{
+ "status": "draft",
+ "received_sha256_12": "9331cb3ea4d5",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 3,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-02T19:02:52+00:00",
+  "window": {
+   "from": "2026-12-01T19:02:52+00:00",
+   "to": "2026-12-02T19:02:52+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612021902"
+  },
+  "summary": "הלחימה בתימן מחריפה עם עימותים קרקעיים בין כוחות הממשלה לחות'ים במאריב, לצד תקיפות אוויריות ושיגורי טילים וכטב\"מים מצד החות'ים לעבר דרום סעודיה ופעילות צבאית במרחב האווירי של סעדה. במקביל, נשמרת מתיחות חמורה סביב השליטה במצר באב אל-מנדב ונתיבי השיט, תוך פגיעה מתמשכת בכלי שיט באזור.",
+  "fronts": [
+   {
+    "name": "חזית מאריב ופנים תימן",
+    "status": "פעיל ומתחדש"
+   },
+   {
+    "name": "חזית דרום סעודיה",
+    "status": "פעיל עם יירוטי טילים וכטב\"מים"
+   },
+   {
+    "name": "מרחב הים האדום ובאב אל-מנדב",
+    "status": "פעיל ומאוים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12021902-01",
+    "title": "השמדת נכסים צבאיים של החות'ים במאריב",
+    "summary": "כוחות ממשלת תימן דיווחו על השמדת נכסים צבאיים מרכזיים של החות'ים בחלק הצפוני של מחוז מאריב.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T07:31:12+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T07:31:12+00:00",
+    "last_update_at": "2026-12-02T18:22:28+00:00",
+    "what_is_not_verified": "היקף הנזק והתוצאות המדויקות לא מאומתים ממקור בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_government_forces",
+      "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain",
+      "published_at": "2026-12-02T18:22:28+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_government_forces",
+      "url": "https://www.newarab.com/news/us-iran-talks-uncertain-yemen-war-intensifies",
+      "published_at": "2026-12-02T07:31:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מאריב, תימן",
+      "lat": 15.4579,
+      "lon": 45.323
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12021902-02",
+    "title": "הפלת כטב\"ם ישראלי מעל סעדה",
+    "summary": "החות'ים טענו שהפילו כטב\"ם סיור ישראלי מסוג אורביטר מעל מחוז סעדה בתימן באמצעות נשק מתאים.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T07:31:12+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T07:31:12+00:00",
+    "last_update_at": "2026-12-02T18:22:28+00:00",
+    "what_is_not_verified": "זהות הכלי והפעלתו אינם מאומתים ממקור ראשוני ישראלי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_houthis",
+      "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain",
+      "published_at": "2026-12-02T18:22:28+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_houthis",
+      "url": "https://t.me/alexmehacarmel/50099",
+      "published_at": "2026-12-02T17:39:47+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_houthis",
+      "url": "https://t.me/abualiexpress/134642",
+      "published_at": "2026-12-02T15:40:50+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_houthis",
+      "url": "https://www.newarab.com/news/us-iran-talks-uncertain-yemen-war-intensifies",
+      "published_at": "2026-12-02T07:31:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סעדה, תימן",
+      "lat": 16.9409,
+      "lon": 43.763
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12021902-03",
+    "title": "יירוט טילים וכטב\"מים לעבר ג'זאן ודרום סעודיה",
+    "summary": "הקואליציה בהובלת סעודיה הודיעה על יירוט והשמדת טילים בלסטיסטיים וכטב\"מים שכוונו לעבר מחוז ג'זאן ואזורים בדרום סעודיה.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T15:42:29+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T15:42:29+00:00",
+    "last_update_at": "2026-12-02T16:17:58+00:00",
+    "what_is_not_verified": "פרטים מלאים על מספר הנפגעים או הנזק הקרקעי לא צוינו במלואם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/156976",
+      "published_at": "2026-12-02T16:17:58+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-jazan",
+      "published_at": "2026-12-02T15:54:43+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/sirens-sound-southern-saudi-arabia",
+      "published_at": "2026-12-02T15:42:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'זאן, סעודיה",
+      "lat": 16.8947,
+      "lon": 42.558
+     },
+     {
+      "name": "ח'מיס מושאיט, סעודיה",
+      "lat": 18.3,
+      "lon": 42.7333
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12021902-04",
+    "title": "תקיפת מכליות במפרץ",
+    "summary": "הצג הפיקוח הימי של בריטניה דיווח על פגיעה במכלית גז טבעי נוזלי על ידי קליע לא ידוע.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T18:22:28+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T18:22:28+00:00",
+    "last_update_at": "2026-12-02T18:22:28+00:00",
+    "what_is_not_verified": "זהות הגורם ששיגר את הקליע אינה מאומתת בטקסט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_uk_s_maritime_monitor",
+      "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain",
+      "published_at": "2026-12-02T18:22:28+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "{'string': 'זהות הקליע שפגע במכלית הגז במפרץ'}",
+   "{'string': 'טענת החות\\'ים בדבר הפלת כטב\"ם ישראלי מסוג אורביטר'}"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2645,
+    "unit": "ILS",
+    "change_pct": 0.65,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-02T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "הפלת כלי טיס ישראליים המבצעים פעילות עוינת",
+     "תקיפת יעדים בסעודיה"
+    ],
+    "inferred": [
+     "הרחבת השליטה הטריטוריאלית בתימן על חשבון הממשלה",
+     "שיבוש התנועה הימית בנתיבי השיט באזור באב אל-מנדב"
+    ],
+    "forecast": [
+     "המשך שיגורים לעבר סעודיה ויעדים ימיים",
+     "התנגדות עזה לכל הסדר מדיני שאינו לטובתם"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן והקואליציה בהובלת סעודיה",
+    "declared": [
+     "הגנה על שטחי הממלכה ויירוט איומים אוויריים",
+     "קריאה לקהילה הבינלאומית לסווג את החות'ים כארגון טרור"
+    ],
+    "inferred": [
+     "ניסיון לבלום את התקדמות החות'ים בקרקע ובמרחבים האסטרטגיים",
+     "חיזוק קשרים ביטחוניים עם שותפים בינלאומיים כמו בריטניה"
+    ],
+    "forecast": [
+     "המשך פעולות צבאיות לבלימת החות'ים במאריב ובאזורים נוספים",
+     "חיפוש בריתות אזוריות חלופיות לאבטחת נתיבי המסחר"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/sirens-sound-southern-saudi-arabia",
+    "accessed_at": "2026-12-02T19:02:52+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain",
+    "accessed_at": "2026-12-02T19:02:52+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/156976",
+    "accessed_at": "2026-12-02T19:02:52+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134642",
+    "accessed_at": "2026-12-02T19:02:52+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50099",
+    "accessed_at": "2026-12-02T19:02:52+00:00"
+   }
+  ]
+ }
+}
