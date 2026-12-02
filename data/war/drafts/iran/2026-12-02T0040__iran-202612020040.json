@@ -1,0 +1,547 @@
+{
+ "status": "draft",
+ "received_sha256_12": "966408e17025",
+ "preview": {
+  "events": 12,
+  "levels": {
+   "initial": 7,
+   "shared_root": 5
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-02T00:40:27+00:00",
+  "window": {
+   "from": "2026-12-01T00:40:27+00:00",
+   "to": "2026-12-02T00:40:27+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "iran-202612020040"
+  },
+  "summary": "הזירה מאופיינת במתיחות גוברת סביב תוכנית הגרעין האיראנית, מצור ימי אמריקאי ואיומים הדדיים על חופש השיט במפרץ הפרסי. ישראל נערכת לאפשרות של תקיפה עצמאית נגד מתקנים באיראן על רקע הסתייגות אמריקאית זמנית, בזמן שוושינגטון מהדקת סנקציות כלכליות ותעופה. במקביל, שלוחיה של איראן בלבנון ובתימן ממשיכים בפעילות צבאית ובעימותים מקומיים.",
+  "fronts": [
+   {
+    "name": "ישראל וארה\"ב מול איראן",
+    "status": "מתיחות גבוהה ואיומים הדדיים לקראת תקיפה אפשרית"
+   },
+   {
+    "name": "חזית המפרץ והורמוז",
+    "status": "חיכוך ימי מתמשך ומצור כלכלי"
+   },
+   {
+    "name": "חזית השלוחים (לבנון ותימן)",
+    "status": "עימותים פנימיים ופעילות צבאית של המיליציות"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12020040-01",
+    "title": "חתימת הסכם הגנה בין סעודיה לקטר",
+    "summary": "ערב הסעודית וקטר חתמו על הסכם הגנה במטרה לחזק את התיאום המשותף נוכח המתיחות האזורית המוגברת.",
+    "axis": "הציר האזורי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T00:00:00+00:00",
+    "last_update_at": "2026-12-02T00:00:00+00:00",
+    "what_is_not_verified": "פרטים נוספים מעבר לחתימה עצמה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_src_aljazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
+      "published_at": "2026-12-02T00:00:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12020040-02",
+    "title": "עימותים והפגנות בביירות בעקבות העברת תיק חומרי נפץ לבית משפט",
+    "summary": "תומכי חיזבאללה הפגינו וחסמו צירים בביירות לאחר שממשלת לבנון העבירה תפיסת חומרי נפץ של הארגון לידי גוף משפטי מיוחד, ואירוע דרסות הביא למות חייל צבא לבנון.",
+    "axis": "חזית לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-01T19:46:31+00:00",
+    "last_update_at": "2026-12-01T23:42:21+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק והשלכות ארוכות הטווח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_81f3c4deeefb1e8e",
+      "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
+      "published_at": "2026-12-01T23:42:21+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_81f3c4deeefb1e8e",
+      "url": "https://www.al-monitor.com/originals/2026/12/lebanese-soldier-dies-after-vehicle-runs-him-over-airport-road",
+      "published_at": "2026-12-01T19:46:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12020040-03",
+    "title": "עצירת מכלית נפט המובילה נפט איראני בים התיכון או הערבי",
+    "summary": "האיחוד האירופי ביצע השתלטות על מכלית שהובילה נפט איראני, רוסי וונצואלני.",
+    "axis": "המצור והסנקציות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T23:14:53+00:00",
+    "last_update_at": "2026-12-01T23:14:53+00:00",
+    "what_is_not_verified": "זהות המכלית המלאה והמיקום המדויק בים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_src_iranintl",
+      "url": "https://www.iranintl.com/en/202612014990",
+      "published_at": "2026-12-01T23:14:53+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12020040-04",
+    "title": "הצהרת טראמפ על אישור מכירת מטוסים ווויתור על מערכות S-400 לטורקיה",
+    "summary": "נשיא ארצות הברית הודיע כי טורקיה הסכימה להיפטר ממערכות ההגנה הרוסיות S-400 כדי שתוכל לרכוש מטוסי F-35.",
+    "axis": "ארה\"ב וטורקיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T22:40:49+00:00",
+    "last_update_at": "2026-12-01T23:03:52+00:00",
+    "what_is_not_verified": "מועד הביצוע בפועל של העברת המערכות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_fdd",
+      "source_root_id": "or_src_fdd",
+      "url": "https://www.fdd.org/analysis/dont-let-turkey-shift-its-s-400-problem-to-saudi-arabia/",
+      "published_at": "2026-12-01T23:03:52+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_src_fdd",
+      "url": "https://www.middleeasteye.net/news/trump-sell-f-35-jets-turkey-after-it-agreed-give-s-400",
+      "published_at": "2026-12-01T22:40:49+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12020040-05",
+    "title": "פגיעה בעשרות כלי שיט במצר הורמוז",
+    "summary": "גורמים איראניים דיווחו כי לפחות שלושים כלי שיט נפגעו ממטענים או תקיפות במצר הורמוז בנובמבר, במסגרת מאבק שליטה במים.",
+    "axis": "המפרץ והורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-01T22:05:21+00:00",
+    "last_update_at": "2026-12-01T22:05:21+00:00",
+    "what_is_not_verified": "האם הפגיעות נגרמו ממוקשים ימיים או מכטב\"מים וטילים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_src_mee",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/mines-or-missiles-whats-behind-dozens-vessels-being-hit-strait-hormuz",
+      "published_at": "2026-12-01T22:05:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12020040-06",
+    "title": "חידוש חלקי של פעילות בבית זיקוק באבו דאבי לאחר תקיפה איראנית",
+    "summary": "חברת האלומיניום האמירית חידשה כ-75 אחוזים מהפעילות בבית הזיקוק אל טווילה בעקבות פגיעה איראנית קודמת בחודש מרץ.",
+    "axis": "המפרץ והורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-03-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T21:00:23+00:00",
+    "last_update_at": "2026-12-01T21:00:23+00:00",
+    "what_is_not_verified": "מועד החזרה המלאה לפעילות המתוכננת ב-2027",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_src_mee",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/emirates-global-aluminum-says-operations-mostly-restored-after-iranian",
+      "published_at": "2026-12-01T21:00:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל טווילה, איחוד האמירויות",
+      "lat": 24.7358,
+      "lon": 54.6852
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12020040-07",
+    "title": "שיחה בין דונלד טראמפ לגדי איזנקוט",
+    "summary": "נשיא ארצות הברית דונלד טראמפ קיין שיחה בטוחה ובונה עם גדי איזנקוט וציין כי עמדותיהם סביב סוגיית איראן דומות.",
+    "axis": "ישראל וארה\"ב מול איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T14:13:40+00:00",
+    "last_update_at": "2026-12-01T21:28:47+00:00",
+    "what_is_not_verified": "פרטי ההסכמות המדיניות המלאות מאחורי הקלעים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_src_mee",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-and-eisenkot-have-same-views-iran",
+      "published_at": "2026-12-01T21:28:47+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_src_mee",
+      "url": "https://www.iranintl.com/en/202612013821",
+      "published_at": "2026-12-01T18:07:31+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_src_mee",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/21975772",
+      "published_at": "2026-12-01T16:48:58+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_src_mee",
+      "url": "https://t.me/abualiexpress/134569",
+      "published_at": "2026-12-01T16:45:27+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_src_mee",
+      "url": "https://www.ynet.co.il/news/article/s1m5hih17x",
+      "published_at": "2026-12-01T14:13:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12020040-08",
+    "title": "הפחתת הזרמת החשמל בטהראן בשל משבר אנרגיה",
+    "summary": "רשויות איראן הפחיתו את אספקת החשמל בעיר הבירה על רקע העמקת משבר הכלכלה והאנרגיה.",
+    "axis": "הפנים באיראן והכלכלה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-01T20:37:52+00:00",
+    "last_update_at": "2026-12-01T20:37:52+00:00",
+    "what_is_not_verified": "היקף ההשפעה המדויק על האוכלוסייה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_src_almonitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-cuts-power-tehran-energy-crisis-deepens-what-know",
+      "published_at": "2026-12-01T20:37:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12020040-09",
+    "title": "איומי יו\"ר הפרלמנט האיראני קאליבף בנוגע למצור הימי",
+    "summary": "יו\"ר הפרלמנט האיראני מחמד קאליבף הצהיר כי אם איראן לא תוכל לייצא נפט מהמפרץ הפרסי, איש לא יוכל לייצא, וכי איראן תגיב למצור.",
+    "axis": "המצור והסנקציות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-01T16:04:50+00:00",
+    "last_update_at": "2026-12-01T19:16:43+00:00",
+    "what_is_not_verified": "טיב האמצעים שבהם תנקוט איראן לפריצת המצור",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_src_tg_abualiexpress",
+      "url": "https://t.me/abualiexpress/134579",
+      "published_at": "2026-12-01T19:16:43+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_src_tg_abualiexpress",
+      "url": "https://www.iranintl.com/en/202612014215",
+      "published_at": "2026-12-01T17:44:39+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_src_tg_abualiexpress",
+      "url": "https://en.irna.ir/news/86338047/Enemy-must-pay-higher-costs-for-naval-blockade-Ghalibaf",
+      "published_at": "2026-12-01T16:04:50+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12020040-10",
+    "title": "החמרת סנקציות והשבתת חברות תעופה איראניות בטורקיה",
+    "summary": "הרשויות בטורקיה ביטלו היתרי טיסה לחלק מחברות התעופה האיראניות ונסגרה חברת קרקע ששימשה אותן בעקבות לחץ אמריקאי.",
+    "axis": "המצור והסנקציות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-01T18:45:09+00:00",
+    "last_update_at": "2026-12-01T18:45:09+00:00",
+    "what_is_not_verified": "האם יוקמו חברות חלופיות עוקפות סנקציות בהצלחה מלאה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_fdd",
+      "source_root_id": "or_src_fdd",
+      "url": "https://www.fdd.org/analysis/policy-briefs/u-s-sanctions-disrupt-iranian-flights-into-turkey-but-enforcement-gaps-remain/",
+      "published_at": "2026-12-01T18:45:09+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12020040-11",
+    "title": "תקיפה טילים של החות'ים על חיילים תימנים סמוך לגבול סעודיה",
+    "summary": "מתקפת טילים של המורדים החות'ים הגיעה אל כוחות צבא תימן בקרבת גבול סעודיה וגרמה לנפגעים רבים.",
+    "axis": "השלוחים (חות'ים)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T16:02:10+00:00",
+    "last_update_at": "2026-12-01T16:02:10+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_src_france24",
+      "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
+      "published_at": "2026-12-01T16:02:10+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12020040-12",
+    "title": "דיווחים על היערכות ישראלית לתקיפה באיראן ובלימתה על ידי ארה\"ב",
+    "summary": "פורסם כי ראש ממשלת ישראל וידא את מוכנות הכוחות לתקיפה אפשרית במתקני גרעין, אנרגיה ונשק כימי באיראן, אך נתקל בהתנגדות מצד ממשל טראמפ שניסה להניאו מכך.",
+    "axis": "ישראל וארה\"ב מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-30T23:07:34+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-11-30T23:07:34+00:00",
+    "last_update_at": "2026-12-01T15:07:31+00:00",
+    "what_is_not_verified": "האם התקבלה החלטה סופית על ביצוע התקיפה בפועל",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_src_israelhayom",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/21973478",
+      "published_at": "2026-12-01T15:07:31+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_src_israelhayom",
+      "url": "https://www.ynet.co.il/news/article/r1rt11ihjxx",
+      "published_at": "2026-12-01T14:33:42+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_src_israelhayom",
+      "url": "https://www.walla.co.il/news/military/383963987",
+      "published_at": "2026-12-01T11:52:09+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_src_israelhayom",
+      "url": "https://t.me/lelotsenzura/95182",
+      "published_at": "2026-12-01T11:14:03+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_src_israelhayom",
+      "url": "https://t.me/alexmehacarmel/50059",
+      "published_at": "2026-11-30T23:07:34+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מועדים מדויקים של פעולות צבאיות מתוכננות מצד ישראל באיראן",
+   "היקף הנזק המלא ממטענים או טילים במצר הורמוז"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2435,
+    "unit": "ILS",
+    "change_pct": -2.04,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-01T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "שבירת המצור הימי האמריקאי והמשך ייצוא נפט",
+     "תגובה על פעולות עוינות במפרץ"
+    ],
+    "inferred": [
+     "הפעלת לחץ על השווקים הכלכליים הגלובליים",
+     "שימוש בשלוחים כדי להסיט את תשומת הלב מהלחץ הכלכלי הפנימי"
+    ],
+    "forecast": [
+     "הגברת פעילות ימית התקפית במפרץ",
+     "המשך ניסיונות לעקוף סנקציות כלכליות ותעופתיות"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת השגת נשק גרעיני מאיראן"
+    ],
+    "inferred": [
+     "הכנת אופציית תקיפה צבאית עצמאית נגד מתקני אנרגיה וגרעין",
+     "בחינת שיתוף פעולה מדיני עם הנהגות עתידיות אפשריות"
+    ],
+    "forecast": [
+     "המשך הכוננות המבצעית לתקיפה",
+     "תיאום או לחץ מול הממשל בארה\"ב"
+    ]
+   },
+   {
+    "actor": "ארה\"ב",
+    "declared": [
+     "הטלת מצצור ואכיפת סנקציות כלכליות נרחבות על איראן",
+     "מניעת הגעה של נשק וציוד דו-שימושי למדינות המפרץ שיסכן טכנולוגיות מתקדמות"
+    ],
+    "inferred": [
+     "מניעת הידרדרות למלחמה אזורית כוללת בטווח הקצר",
+     "אכיפת בידוד מדיני וכלכלי על טהראן"
+    ],
+    "forecast": [
+     "המשך לחץ כלכלי באמצעות מבצעים ימיים וסנקציות",
+     "ריסון פעולות צבאיות ישראליות ישירות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/iran-cuts-power-tehran-energy-crisis-deepens-what-know",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_fdd",
+    "url": "https://www.fdd.org/analysis/policy-briefs/u-s-sanctions-disrupt-iranian-flights-into-turkey-but-enforcement-gaps-remain/",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612014215",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86338047/Enemy-must-pay-higher-costs-for-naval-blockade-Ghalibaf",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/21973478",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-and-eisenkot-have-same-views-iran",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134579",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50059",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95182",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383963987",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/r1rt11ihjxx",
+    "accessed_at": "2026-12-02T00:40:27+00:00"
+   }
+  ]
+ }
+}

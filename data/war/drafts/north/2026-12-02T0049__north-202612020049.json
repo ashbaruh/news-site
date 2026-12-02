@@ -1,0 +1,279 @@
+{
+ "status": "draft",
+ "received_sha256_12": "a8baaeafb432",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 2,
+   "verified": 1,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-02T00:49:38+00:00",
+  "window": {
+   "from": "2026-12-01T00:49:38+00:00",
+   "to": "2026-12-02T00:49:38+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612020049"
+  },
+  "summary": "בזירה הצפונית, ממשלת לבנון מהדקת את הצעדים נגד חיזבאללה ומעבירה את תיק חומרי הנפץ למועצת השיפוט, מה שמעורר מחores עזות, חסימות צירים והרוגים בקרב כוחות הביטחון. במקביל, עימותים צבאיים נמשכים בדרום לבנון בין צה\"ל לבין תשתיות חיזבאללה, בזמן שסוריה ממשיכה לקדם מהלכים דיפלומטיים בדמשק.",
+  "fronts": [
+   {
+    "name": "החזית הלבנונית הפנימית",
+    "status": "הסлаמה פוליטית וביטחונית סביב פעילות חיזבאללה"
+   },
+   {
+    "name": "החזית הצבאית בגבול ישראל-לבנון",
+    "status": "פעילות צבאית נמשכת של צה\"ל מול תשתיות טרור"
+   },
+   {
+    "name": "החזית הסורית",
+    "status": "התייצבות דיפלומטית ופעילות של ממשל סוריה בדמשק"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12020049-01",
+    "title": "העברת תיק משאית חומרי הנפץ למועצת השיפוט",
+    "summary": "ממשלת לבנון החליטה להעביר את תיק משאית חומרי הנפץ של חיזבאללה למועצת השיפוט העליונה, מה שהותר על ידי תומכי הארגון בהפגנות, חסימות כבישים ועימותים.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-01T15:58:19+00:00",
+    "last_update_at": "2026-12-01T23:42:21+00:00",
+    "what_is_not_verified": "לא מאומתות כלל ההשלכות המדויקות על המשך היציבות השלטונית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_france24",
+      "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
+      "published_at": "2026-12-01T23:42:21+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_france24",
+      "url": "https://www.al-monitor.com/originals/2026/12/lebanon-soldier-killed-hezbollah-supporters-riot-block-roads-beirut",
+      "published_at": "2026-12-01T20:34:25+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_france24",
+      "url": "https://www.newarab.com/news/lebanon-cabinet-approves-referral-hezbollah-explosives-case",
+      "published_at": "2026-12-01T17:53:14+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_france24",
+      "url": "https://www.newarab.com/news/lebanon-cabinet-faces-protests-over-hezbollah-explosives-case",
+      "published_at": "2026-12-01T15:58:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "בעבּדא, לבנון",
+      "lat": 33.8336,
+      "lon": 35.5446
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12020049-02",
+    "title": "הריגת חייל צבא לבנון במהומות בביירות",
+    "summary": "חייל בצבא לבנון נדרס למוות על ידי רכב במהלך פעילות ביטחונית ועימותים באזור ציר שדה התעופה בביירות.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T16:13:32+00:00",
+    "last_update_at": "2026-12-01T23:42:21+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_168849e6ef474a9f",
+      "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
+      "published_at": "2026-12-01T23:42:21+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_168849e6ef474a9f",
+      "url": "https://t.me/alexmehacarmel/50084",
+      "published_at": "2026-12-01T20:38:36+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_168849e6ef474a9f",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/970611/lebanese-army-soldier-dies-after-being-run-over-on-airport-road-driver/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970611",
+      "published_at": "2026-12-01T16:13:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12020049-03",
+    "title": "איתור פיר תת-קרקעי ואמל\"ח בדרום לבנון",
+    "summary": "כוחות צה\"ל איתרו פיר תת-קרקעי ומאות פריטי אמצעי לחימה בתוך מבנה אזרחי במרחב הביטחוני בדרום לבנון.",
+    "axis": "הגזרה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T14:10:15+00:00",
+    "last_update_at": "2026-12-01T14:10:15+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25746",
+      "published_at": "2026-12-01T14:10:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום לבנון",
+      "lat": 33.2481,
+      "lon": 35.5119
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12020049-04",
+    "title": "קבלת כתבי האמנה של שגרירים חדשים בסוריה",
+    "summary": "נשיא סוריה קיבל את כתבי האמנה של שגריר רוסיה החדש ושגרירים נוספים בארמון העם בדמשק.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T18:03:50+00:00",
+    "last_update_at": "2026-12-01T18:03:50+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_enabbaladi",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-welcomes-four-ambassadors-as-russias-envoy-returns/",
+      "published_at": "2026-12-01T18:03:50+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "ההשלכות המלאות של העברת התיק המשפטי על מאזן הכוחות המדיני בלבנון",
+   "היקף התמיכה החיצונית המדויקת בפעולות המחאה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2435,
+    "unit": "ILS",
+    "change_pct": -2.04,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-01T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "התנגדות להחלטות הממשלה הרואות בהן בגידה וכניעה לתכתיבים זרים"
+    ],
+    "inferred": [
+     "שימור יכולות צבאיות ועצמאות מבצעית בתוך לבנון",
+     "מניעת מהלכים משפטיים או מנהליים שיפגעו במעמד הארגון"
+    ],
+    "forecast": [
+     "החרפת המחאה והעימותים הפנימיים בלבנון",
+     "המשך הלחץ על מוסדות המדינה"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "הגנה על החוק, הסדר הציבורי ואכיפת ריבונות המדינה"
+    ],
+    "inferred": [
+     "ניסיון להגביל את פעילות חיזבאללה החוץ-מדית תחת לחץ חיצוני"
+    ],
+    "forecast": [
+     "התמודדות עם משבר פנימי הולך וגבר מול תומכי חיזבאללה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/lebanon-soldier-killed-hezbollah-supporters-riot-block-roads-beirut",
+    "accessed_at": "2026-12-02T00:49:38+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/syria-welcomes-four-ambassadors-as-russias-envoy-returns/",
+    "accessed_at": "2026-12-02T00:49:38+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
+    "accessed_at": "2026-12-02T00:49:38+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/970611/lebanese-army-soldier-dies-after-being-run-over-on-airport-road-driver/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970611",
+    "accessed_at": "2026-12-02T00:49:38+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/lebanon-cabinet-faces-protests-over-hezbollah-explosives-case",
+    "accessed_at": "2026-12-02T00:49:38+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50084",
+    "accessed_at": "2026-12-02T00:49:38+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25746",
+    "accessed_at": "2026-12-02T00:49:38+00:00"
+   }
+  ]
+ }
+}

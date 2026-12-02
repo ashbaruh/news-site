@@ -1,0 +1,230 @@
+{
+ "status": "draft",
+ "received_sha256_12": "4b00c894f905",
+ "preview": {
+  "events": 3,
+  "levels": {
+   "shared_root": 2,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-02T00:48:57+00:00",
+  "window": {
+   "from": "2026-12-01T00:48:57+00:00",
+   "to": "2026-12-02T00:48:57+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612020048"
+  },
+  "summary": "הלחימה בתימן מתחדשת בעוצמה בין הממשלה התימנית הנתמכת בידי סעודיה לבין הכוחות החות'ים, כולל מתקפות קטלניות סמוך לגבול סעודיה. במקביל, סעודיה מהדקת את שיתוף הפעולה הביטחוני שלה באזור באמצעות חתימת הסכמי הגנה חדשים, בין היתר עם קטאר.",
+  "fronts": [
+   {
+    "name": "החזית התימנית-סעודית",
+    "status": "פעילה"
+   },
+   {
+    "name": "מחוז תעז",
+    "status": "פעילה"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12020048-01",
+    "title": "מתקפת טילים של החות'ים בגבול סעודיה",
+    "summary": "מתקפת טילים של החות'ים פגעה ביחידה צבאית וגרמה להרוגים ופצועים בקרב כוחות תימניים סמוך לגבול סעודיה",
+    "axis": "תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T12:08:16+00:00",
+    "last_update_at": "2026-12-01T22:56:26+00:00",
+    "what_is_not_verified": "מספר הנפגעים והאישור הרשמי מצד סעודיה או ממשלת תימן אינם מאומתים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21977769",
+      "published_at": "2026-12-01T22:56:26+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
+      "published_at": "2026-12-01T16:02:10+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border",
+      "published_at": "2026-12-01T13:51:01+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
+      "published_at": "2026-12-01T12:40:28+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50065",
+      "published_at": "2026-12-01T12:08:16+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12020048-02",
+    "title": "חתימת הסכם הגנה בין סעודיה וקטאר",
+    "summary": "סעודיה וקטאר חתמו על הסכם שיתוף פעולה והגנה במסגרת שיתוף הפעולה האזורי",
+    "axis": "תימן-סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T20:30:56+00:00",
+    "last_update_at": "2026-12-01T22:56:26+00:00",
+    "what_is_not_verified": "לא מאומת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21977769",
+      "published_at": "2026-12-01T22:56:26+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-and-qatar-sign-defence-pact",
+      "published_at": "2026-12-01T20:30:56+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12020048-03",
+    "title": "יירוט טילים בגאזאן",
+    "summary": "כוחות הקואליציה יירטו והשמידו טילים בליסטיים ששיגרו החות'ים לכגאה גאזאן",
+    "axis": "תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T20:12:57+00:00",
+    "last_update_at": "2026-12-01T20:12:57+00:00",
+    "what_is_not_verified": "לא מאומת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/156911",
+      "published_at": "2026-12-01T20:12:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'אזאן, סעודיה",
+      "lat": 16.8947,
+      "lon": 42.558
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים במתקפת הטילים בגבול סעודיה",
+   "אישור רשמי מצד סעודיה או ממשלת תימן על מתקפת החות'ים",
+   "אמיתות תיעודי צלפים ופגיעה ברכבים שפרסמו החות'ים"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2435,
+    "unit": "ILS",
+    "change_pct": -2.04,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-01T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "פגיעה בכוחות סעודיים ותימניים",
+     "התנגדות לקואליציה בהובלת סעודיה"
+    ],
+    "inferred": [
+     "שחיקת כוחות הממשלה התימנית ופטרוניה",
+     "הרחבת השליטה בשטח וערעור היציבות בגבול סעודיה"
+    ],
+    "forecast": [
+     "המשך מתקפות טילים וכטב\"מים לעבר יעדים בסעודיה ובתימן"
+    ]
+   },
+   {
+    "actor": "סעודיה וממשלת תימן",
+    "declared": [
+     "תמיכה בביטחון ויציבות האזור",
+     "חיזוק עבודה משותפת ובריתות הגנה"
+    ],
+    "inferred": [
+     "בלימת התפשטות החות'ים והגנה על גבולה הדרומי של הממלכה"
+    ],
+    "forecast": [
+     "הדגשת שיתופי פעולה אזוריים והגברת התגובה הצבאית"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
+    "accessed_at": "2026-12-02T00:48:57+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
+    "accessed_at": "2026-12-02T00:48:57+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21977769",
+    "accessed_at": "2026-12-02T00:48:57+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-and-qatar-sign-defence-pact",
+    "accessed_at": "2026-12-02T00:48:57+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border",
+    "accessed_at": "2026-12-02T00:48:57+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/156911",
+    "accessed_at": "2026-12-02T00:48:57+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50065",
+    "accessed_at": "2026-12-02T00:48:57+00:00"
+   }
+  ]
+ }
+}

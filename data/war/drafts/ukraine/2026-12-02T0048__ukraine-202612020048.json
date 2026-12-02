@@ -1,0 +1,344 @@
+{
+ "status": "draft",
+ "received_sha256_12": "79f29d6ead81",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 2,
+   "initial": 4
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-02T00:48:15+00:00",
+  "window": {
+   "from": "2026-12-01T00:48:15+00:00",
+   "to": "2026-12-02T00:48:15+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202612020048"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה נמשכת ביתר שאת, כאשר רוסיה מנהלת מתקפות אוויריות כבדות ויומיומיות על תשתיות וערים אוקראיניות כמו קייב ואודסה, בעוד אוקראינה ממשיכה לפתח אמצעי לחימה מקומיים ודורשת תגובה אגרסיבית. במקביל, המעצמות וגורמים בינלאומיים ממשיכים במגעים דיפלומטיים סגורים ובהטלת סנקציות, לצד חשש גובר מהתרחבות העימות לאזורים נוספים באירופה.",
+  "fronts": [
+   {
+    "name": "החזית האוקראינית הפנימית (קייב, אודסה, צ'רקסי)",
+    "status": "פעילה מאוד תחת מתקפות טילים וכטב\"מים רוסיים"
+   },
+   {
+    "name": "גבולות נאט\"ו ומדינות הבלטיות",
+    "status": "דריכות גבוהה ואירועי יירוט אוויריים"
+   },
+   {
+    "name": "זירת עומק רוסיה (תקיפות כטב\"מים אוקראיניות)",
+    "status": "פעילות התקפית אוקראינית לעבר מתקנים תעשייתיים וצבאיים בתוך שטחי רוסיה"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12020048-01",
+    "title": "מתקפת טילים וכטב\"מים משולבת על קייב",
+    "summary": "רוסיה ביצעה מתקפת טילים ורחפנים רחבת היקף במהלך היום על הבירה קייב וערים נוספות, שהביאה להרוגים, פצועים ולנזק במבנים אזרחיים ושגרירויות.",
+    "axis": "מתקפות אוויריות ואסטרטגיות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T12:51:01+00:00",
+    "last_update_at": "2026-12-01T19:21:40+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_kyiv_independent",
+      "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/",
+      "published_at": "2026-12-01T19:21:40+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_kyiv_independent",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065566/",
+      "published_at": "2026-12-01T18:56:00+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_kyiv_independent",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-01T15:58:01+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_kyiv_independent",
+      "url": "https://www.theguardian.com/world/video/2026/dec/01/explosion-interrupts-court-hearing-in-kyiv-during-russian-attack-video",
+      "published_at": "2026-12-01T14:06:38+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_kyiv_independent",
+      "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
+      "published_at": "2026-12-01T12:51:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12020048-02",
+    "title": "פגיעה במגורים ובמעון שגריר בריטניה בקייב",
+    "summary": "במהלך מתקפת הטילים בקייב נפגע מעון שגריר בריטניה ממფץ רסיסים ונזק נגרם למבני מגורים.",
+    "axis": "מתקפות אוויריות ואסטרטגיות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T12:51:01+00:00",
+    "last_update_at": "2026-12-01T12:51:01+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_andy_burnham_uk_officials",
+      "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
+      "published_at": "2026-12-01T12:51:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12020048-03",
+    "title": "אישור רשמי של מערכת רובוטית ימית-יבשתית אוקראינית",
+    "summary": "משרד ההגנה האוקראיני ומרכז החדשנות Brave1 אישרו לשימוש צבאי את המערכת הרובוטית האמפיבית הראשונה מתוצרת מקומית בשם טריטון.",
+    "axis": "סיוע צבאי ופיתוח אמצעי לחימה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T00:31:00+00:00",
+    "last_update_at": "2026-12-02T00:31:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_af16e70fc3115773",
+      "url": "https://www.ukrinform.net/rubric-ato/4190573-ukraine-approves-triton-its-first-amphibious-ground-robotic-system-for-military-use.html",
+      "published_at": "2026-12-02T00:31:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12020048-04",
+    "title": "יירוט מטוס ריגול רוסי מעל הים התיכון/הבלטי על ידי פולין",
+    "summary": "מטוסי קרב פולניים מבסיס מלבורק יירטו מטוס ריגול רוסי מסוג IL-20 מעל המים הבינלאומיים בים הבלטי.",
+    "axis": "הגנה אזורית וחיכוך בגבולות נאט\"ו",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T23:39:24+00:00",
+    "last_update_at": "2026-12-01T23:39:24+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_70448075f71b21eb",
+      "url": "https://kyivindependent.com/polish-jets-intercept-russian-plane-amid-heightened-tensions-with-moscow/",
+      "published_at": "2026-12-01T23:39:24+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אוסקה, פולין",
+      "lat": 54.5811,
+      "lon": 16.8613
+     },
+     {
+      "name": "מאלבורק, פולין",
+      "lat": 54.0358,
+      "lon": 19.0368
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12020048-05",
+    "title": "שריפה במתקן אחסון באודסה כתוצאה מתקיפה",
+    "summary": "כוחות רוסיים תקפו מבנה משרדים ומחסן של מוצרי צריכה באודסה, מה שהוביל לדליקה ענקית ולפעולות כיבוי נרחבות.",
+    "axis": "מתקפות אוויריות ואסטרטגיות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T18:12:00+00:00",
+    "last_update_at": "2026-12-01T18:12:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_99405b902156a3a0",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065560/",
+      "published_at": "2026-12-01T18:12:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אודסה, אוקראינה",
+      "lat": 46.4843,
+      "lon": 30.7323
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12020048-06",
+    "title": "תקיפת גשר באזור צ'רקסי",
+    "summary": "דווח על ידי גורמים שונים כי גשר חיוני באזור העיר צ'רקסי באוקראינה הושמד כתוצאה מתקיפה רוסית.",
+    "axis": "מתקפות אוויריות ואסטרטגיות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-01T19:21:40+00:00",
+    "last_update_at": "2026-12-01T19:56:43+00:00",
+    "what_is_not_verified": "היקף הנזק המלא והאחריות המדויקת לפרטי האירוע מופיעים בדיווחים שאינם ממקור רשמי ישיר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50081",
+      "published_at": "2026-12-01T19:56:43+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/",
+      "published_at": "2026-12-01T19:21:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צ'רקסי, אוקראינה",
+      "lat": 49.4447,
+      "lon": 32.0588
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות אוקראינה על פגיעה במפעל הדלק המוצק במחוז לנינגרד ובמטוס MiG-31 בבסיס חוטילובו",
+   "ההערכות המדויקות לגבי היקף האבידות החודשיות של הצבא הרוסי",
+   "פרטי מתווה השלום וההתקדמות המדויקת בשיחות הדיפלומטיות שמנהלים שליחי ארצות הברית"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0907,
+    "unit": "USD",
+    "change_pct": 0.12,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-01T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "להגיב בעוצמה על מתקפות הטילים הרוסיות",
+     "להרחיב את יכולות הפעולה ארוכות הטווח ולפתח ייצור אמצעי לחימה מקומיים"
+    ],
+    "inferred": [
+     "שחיקת היכולות האסטרטגיות של רוסיה באמצעות תקיפות בעומק שטחה",
+     "שימור התמיכה הצבאית והכלכלית הבינלאומית"
+    ],
+    "forecast": [
+     "הגברת השימוש ברमזורים ובכטב\"מים פרי פיתוח עצמי נגד יעדים ברוסיה",
+     "המשך הדרישה לקבלת מערכות הגנה אווירית נוספות מבני בריתה"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "פגיעה בתשתיות קריטיות וביכולת העמידה של אוקראינה בעונת החורף"
+    ],
+    "inferred": [
+     "ניסיון לשבור את הרוח הציבורית והכלכלית של אוקראינה באמצעות מתקפות כבדות",
+     "הרחקת נכסים אסטרטגיים (כמו מפציצים) לעומק המדינה כדי להגן עליהם מפני פגיעות"
+    ],
+    "forecast": [
+     "המשך מטחי טילים וכטב\"מים נגד ערים מרכזיות באוקראינה",
+     "ניסיונות עקיפים לפגוע בתשתיות תמיכה לוגיסטיות של אוקראינה באירופה"
+    ]
+   },
+   {
+    "actor": "ארצות הברית ונאט\"ו",
+    "declared": [
+     "מניעת התפשטות המלחמה מעבר לגבולות אוקראינה ורוסיה",
+     "המשך מאמצי התיווך והגעת פתרון דיפלומטי לסכסוך"
+    ],
+    "inferred": [
+     "חשש מהסלמה ישירה בין רוסיה לברית נאט\"ו בעקבות זליגת אירועים למדינות שכנות",
+     "חיפוש מתווה שיאפשר הפחתת מתחים מבלי לוותר על עקרונות הביטחון האירופי"
+    ],
+    "forecast": [
+     "הגברת הפיקוח והאבטחה סביב גבולות נאט\"ו ומדינות הבלטיות",
+     "המשך הלחץ הדיפלומטי והכלכלי לצד ניסיונות גישור משתנים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-02T00:48:15+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
+    "accessed_at": "2026-12-02T00:48:15+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/",
+    "accessed_at": "2026-12-02T00:48:15+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065560/",
+    "accessed_at": "2026-12-02T00:48:15+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50081",
+    "accessed_at": "2026-12-02T00:48:15+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4190573-ukraine-approves-triton-its-first-amphibious-ground-robotic-system-for-military-use.html",
+    "accessed_at": "2026-12-02T00:48:15+00:00"
+   }
+  ]
+ }
+}
