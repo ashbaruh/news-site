@@ -1,0 +1,465 @@
+{
+ "status": "draft",
+ "received_sha256_12": "c5c8a50dcb17",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 5,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-02T21:58:28+00:00",
+  "window": {
+   "from": "2026-12-01T21:58:28+00:00",
+   "to": "2026-12-02T21:58:28+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612022158"
+  },
+  "summary": "העימות בין איראן לבין ארצות הברית וישראל מתמקד בהסלמה ימית חמורה במצר הורמוז, הכוללת פיצוץ מכליות נפט באמצעות מוקשים ימיים ומצור ימי אמריקאי על ייצוא הנפט האיראני. ארצות הברית מרחיבה את הלחץ הכלכלי באמצעות סנקציות פיננסיות ואינה רואה כרגע צורך בתקיפה צבאית מיידית, בעוד איראן מאיימת להחריב תשתיות נפט ואנרגיה במרחב האזורי כולו. במקביל, המתיחות מקרינה על הזירה הבינלאומית באמצעות פעילות מודיעינית וסיכולי טרור, ועל הזירה הלבנונית שבה גובר הלחץ הפנימי לפירוק חזבאללה מנשקו.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ הפרסי",
+    "status": "לחימה בעצימות גבוהה, פגיעה במכליות נפט באמצעות מוקשים ואיומים בהשמדת מתקני אנרגיה אזוריים"
+   },
+   {
+    "name": "המערכה הכלכלית והסנקציות",
+    "status": "הידוק המצור הימי האמריקאי והגבלת הגישה של רשתות פיננסיות איראניות למערכת הדולר"
+   },
+   {
+    "name": "הזירה הבינלאומית והחשאית",
+    "status": "סיכול רשתות מודיעין וטרור המקושרות לאיראן בבריטניה ובקנדה, לצד התרעות ביטחוניות בישראל"
+   },
+   {
+    "name": "לבנון",
+    "status": "מתיחות פנימית סביב פירוק חזבאללה מנשקו והחרמת אמצעי לחימה שהובילה לעימותים בביירות"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12022158-01",
+    "title": "פגיעה במכליות נפט ממוקשים ימיים במצר הורמוז",
+    "summary": "שתי מכליות נפט התפוצצו ועלו באש במצר הורמוז לאחר שפגעו במוקשים ימיים, אחת סמוך לנמל חסב בעומאן והשנייה במזרח המצר, על רקע עימות ימי מתמשך בין ארצות הברית לאיראן.",
+    "axis": "מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T07:07:10+00:00",
+    "last_update_at": "2026-12-02T18:38:08+00:00",
+    "what_is_not_verified": "זהות המכליות הספציפיות והגורם שהניח בפועל את המוקשים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/rknf00p6yme",
+      "published_at": "2026-12-02T18:38:08+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
+      "published_at": "2026-12-02T16:19:06+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383964109",
+      "published_at": "2026-12-02T07:07:10+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חסב, עומאן",
+      "lat": 26.1841,
+      "lon": 56.247
+     },
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12022158-02",
+    "title": "הדי פיצוצים בעיר החוף סיריק בדרום איראן",
+    "summary": "קולות נפץ נשמעו בעיר החוף סיריק שבמחוז הורמוזגאן בדרום המדינה.",
+    "axis": "איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T16:33:40+00:00",
+    "last_update_at": "2026-12-02T16:33:40+00:00",
+    "what_is_not_verified": "סיבת הפיצוצים, מקורם המדויק ומידת הנזק או הנפגעים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-southern-iran",
+      "published_at": "2026-12-02T16:33:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סיריק, איראן",
+      "lat": 26.5177,
+      "lon": 57.1018
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12022158-03",
+    "title": "מהלך אמריקאי להטלת סנקציות על סניפי בנק פקיסטני באיחוד האמירויות",
+    "summary": "משרד האוצר האמריקאי החל בצעדים לניתוק סניפי הבנק הפקיסטני המאוחד באיחוד האמירויות מגישה לדולר, עקב עיבוד עסקאות של מאות מיליוני דולרים עבור רשתות בנקאות צללים של איראן המשמשות למימון נשק וארגוני שלוחים.",
+    "axis": "המערכה הכלכלית והסנקציות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T21:32:30+00:00",
+    "last_update_at": "2026-12-02T21:32:30+00:00",
+    "what_is_not_verified": "האם ההצעה נכנסה לתוקף סופי ומלא",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_892df27a913536bb",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-moves-sanction-one-pakistans-largest-banks-uae-citing-ties-iran",
+      "published_at": "2026-12-02T21:32:30+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12022158-04",
+    "title": "איומים איראניים בתגובה צבאית ופגיעה בתשתיות אנרגיה אזוריות",
+    "summary": "בכירי הצבא ומשרד החוץ באיראן איימו כי ינחיתו מכה מוחצת על יריביהם, יפגעו בתשתיות אנרגיה ובמסופי נפט במרחב האזורי אם יותקפו מתקניהם, וטענו כי המצור הימי האמריקאי מפר את החוק הבינלאומי.",
+    "axis": "איראן מול ארצות הברית והאזור",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T15:44:53+00:00",
+    "last_update_at": "2026-12-02T19:18:15+00:00",
+    "what_is_not_verified": "עיתוי ויכולת המימוש של האיומים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134656",
+      "published_at": "2026-12-02T19:18:15+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1394767",
+      "published_at": "2026-12-02T19:06:49+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-military-chief-iran-will-destroy-regional-infrastructure-if-its",
+      "published_at": "2026-12-02T17:39:27+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
+      "published_at": "2026-12-02T16:12:06+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86339009/Iran-reserves-right-to-counter-naval-blockade-MP",
+      "published_at": "2026-12-02T15:44:53+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12022158-05",
+    "title": "עמדת הממשל האמריקאי והמערכת הישראלית בנוגע לתקיפה צבאית באיראן",
+    "summary": "שר החוץ של ארצות הברית הצהיר כי הנשיא אינו רואה צורך בפעולה צבאית כרגע הודות ליעילות המערכה הכלכלית, בעוד שבישראל מתנהלים דיונים פוליטיים וביטחוניים בנוגע לתקיפה משותפת מול איראן תוך שמירה על רמת כוננות גבוהה.",
+    "axis": "ישראל-ארצות הברית מול איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T09:07:22+00:00",
+    "last_update_at": "2026-12-02T19:17:25+00:00",
+    "what_is_not_verified": "האם התקבלה הכרעה סופית על עיתוי פעולה צבאית עתידית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/21985374",
+      "published_at": "2026-12-02T19:17:25+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/sjt3hqay7e",
+      "published_at": "2026-12-02T16:31:11+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134611",
+      "published_at": "2026-12-02T11:38:27+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134603",
+      "published_at": "2026-12-02T09:07:22+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12022158-06",
+    "title": "מעצר חשודים בסיוע למודיעין האיראני ואזהרות מפני פיגועים בחוץ לארץ",
+    "summary": "משטרת בריטניה עצרה שני בני אדם בחשד לסיוע למודיעין האיראני, ובמקביל פרסם המטה לביטחון לאומי בישראל אזהרה מפני כוונות של איראן ושלוחיה לפגוע באירועים יהודיים וישראליים בחוץ לארץ לקראת חג החנוכה.",
+    "axis": "פעילות חשאית וטרור בינלאומי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T08:23:03+00:00",
+    "last_update_at": "2026-12-02T19:04:19+00:00",
+    "what_is_not_verified": "פרטי הפעולות שתוכננו על ידי החשודים שנעצרו בבריטניה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_1ff8b3677a05255f",
+      "url": "https://www.aljazeera.com/news/2026/12/2/uk-police-arrest-two-on-suspicion-of-aiding-iranian-intelligence?traffic_source=rss",
+      "published_at": "2026-12-02T19:04:19+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "fh_1ff8b3677a05255f",
+      "url": "https://www.iranintl.com/en/202612026150",
+      "published_at": "2026-12-02T17:45:00+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "fh_1ff8b3677a05255f",
+      "url": "https://www.walla.co.il/news/military/383964127",
+      "published_at": "2026-12-02T08:23:03+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12022158-07",
+    "title": "הפגנות ועימותים בלבנון בעקבות העברת חומרי נפץ של חזבאללה להליך שיפוטי",
+    "summary": "ממשלת לבנון העבירה תפיסת חומרי נפץ של חזבאללה לטיפול גוף שיפוטי מיוחד, מה שהוביל לחסימות כבישים ומחאות של תומכי הארגון סביב ביירות שבהן נהרג חייל לבנוני, על רקע לחצים להתפרקות הארגון מנשקו.",
+    "axis": "לבנון ושלוחי איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-01T23:42:21+00:00",
+    "last_update_at": "2026-12-02T11:06:23+00:00",
+    "what_is_not_verified": "נסיבות הדריסה המדויקות של החייל הלבנוני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/video/20261202-lebanon-hezbollah-supporters-take-to-streets-over-arms-court-referral",
+      "published_at": "2026-12-02T11:06:23+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
+      "published_at": "2026-12-01T23:42:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12022158-08",
+    "title": "השתלטות כוח אירופי על מכלית המקושרת לאיראן בים הערבי",
+    "summary": "כוח של האיחוד האירופי עלה על סיפונה של מכלית בים הערבי החשודה כחלק מצי הצללים, כאשר נתוני ספנות מצביעים על קשרים ארוכי טווח שלה עם איראן.",
+    "axis": "המערכה הימית וההברחות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T13:50:57+00:00",
+    "last_update_at": "2026-12-02T13:50:57+00:00",
+    "what_is_not_verified": "המטען שהיה על גבי המכלית בעת ההשתלטות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-02T13:50:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הים הערבי",
+      "lat": 20.0,
+      "lon": 65.0
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "זהות הגורמים שהניחו בפועל את המוקשים הימיים שפגעו במכליות במצר הורמוז",
+   "מקור הדי הפיצוצים שנשמעו בעיר סיריק שבדרום איראן",
+   "השלמת הליך שלילת הגישה לדולר של סניפי הבנק הפקיסטני באיחוד האמירויות"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2645,
+    "unit": "ILS",
+    "change_pct": 0.65,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-02T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "שבירת המצור הימי האמריקאי על ייצוא הנפט שלה והגנה על ביטחונה הלאומי",
+     "פגיעה מוחצת והשמדת תשתיות אנרגיה ומסופי נפט אזוריים אם יותקפו מתקניה"
+    ],
+    "inferred": [
+     "העלאת מחירי הנפט העולמיים כדי לייצר לחץ בינלאומי על ארצות הברית לסיום המצור והסנקציות",
+     "שימור רשתות מימון ורכש חשאיות לתמיכה בכלכלה ובארגוני השלוחים"
+    ],
+    "forecast": [
+     "המשך פגיעה ממוקדת בתנועת כלי שיט במצר הורמוז תוך שימוש במוקשים ואמצעים ימיים נוספים",
+     "הגברת האיומים והחיכוך מול מדינות המפרץ המשמשות כבסיס לתשתיות אנרגיה"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "מניעת השגת יכולת גרעינית מאיראן והגנה על העולם החופשי",
+     "הפעלת מערכה כלכלית פוגענית שמייתרת בשלב זה צורך במתקפה צבאית ישירה"
+    ],
+    "inferred": [
+     "חניקת עורקי המימון של משמרות המהפכה ושלוחיהם במזרח התיכון",
+     "שימור חופש השיט הבינלאומי ושליטה על נתיבי הנפט מבלי להיגרר למלחמה כוללת"
+    ],
+    "forecast": [
+     "הרחבת הסנקציות על מוסדות פיננסיים נוספים המסייעים לרשתות צללים איראניות",
+     "המשך אכיפת המצור הימי ופעילות ביטחונית להבטחת המעבר במצר הורמוז"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הכרח בפעולה ובהסרת האיום האיראני, כולל תמיכה באפשרות של תקיפה משותפת עם ארצות הברית"
+    ],
+    "inferred": [
+     "חתירה להכרעת תשתיות הגרעין והצבא באיראן באמצעות שיתוף פעולה צבאי עם הממשל האמריקאי",
+     "החלשת השלוחים של איראן בגבולות, בדגש על פירוק חזבאללה מנשקו בלבנון"
+    ],
+    "forecast": [
+     "שמירה על כוננות צבאית גבוהה לאפשרות של פתיחה במערכה רחבה או מענה לתגובה איראנית",
+     "המשך מאמצי סיכול של יוזמות פיגועים נגד יעדים ישראליים ויהודיים ברחבי העולם"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/2/uk-police-arrest-two-on-suspicion-of-aiding-iranian-intelligence?traffic_source=rss",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612026150",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86339009/Iran-reserves-right-to-counter-naval-blockade-MP",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/21985374",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1394767",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-military-chief-iran-will-destroy-regional-infrastructure-if-its",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134603",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383964127",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/sjt3hqay7e",
+    "accessed_at": "2026-12-02T21:58:28+00:00"
+   }
+  ]
+ }
+}
