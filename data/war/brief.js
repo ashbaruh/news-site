@@ -1,31 +1,60 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-02T12:00:00+02:00",
- "generated_at": "2026-12-02T09:40:14+00:00",
+ "slot": "2026-12-02T18:00:00+02:00",
+ "generated_at": "2026-12-02T16:10:27+00:00",
  "model": "gemini-3.5-flash-lite",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12020940-01",
-     "title": "טביעת אוניית מטען בים הכספי",
-     "summary": "אוניית מטען איראנית שהובילה תירס טבעה בנמל בצפון איראן בעקבות סערה ותקלות טכניות, וכחמישה עשר אנשי צוות נעדרים.",
-     "axis": "iran",
+     "id": "IRAN-12021610-01",
+     "title": "גשמים צבעו את מי הים באדום באי הורמוז",
+     "summary": "גשמים עזים באי הורמוז סחפו אדמה עשירה בתחמוצת ברזל אל הים ויצרו מראה של ים אדום.",
+     "axis": "העימות בין איראן לישראל וארה\"ב",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-02T07:52:45+00:00",
+     "occurred_at": "2026-12-02T10:44:42+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-02T07:52:45+00:00",
-     "last_update_at": "2026-12-02T07:52:45+00:00",
-     "what_is_not_verified": "האם כל אנשי הצוות אכן נספו או מה מצבם המדויק מעבר להגדרתם כנעדרים",
+     "first_reported_at": "2026-12-02T10:44:42+00:00",
+     "last_update_at": "2026-12-02T10:44:42+00:00",
+     "what_is_not_verified": "לא מאומת מעבר לדיווח",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134599",
-       "published_at": "2026-12-02T07:52:45+00:00"
+       "url": "https://t.me/abualiexpress/134608",
+       "published_at": "2026-12-02T10:44:42+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "אי הורמוז, איראן",
+       "lat": 27.068,
+       "lon": 56.4642
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12021610-02",
+     "title": "חקירת טביעת סניית משא בנמל אנזלי",
+     "summary": "נשיא איראן הורה על פתיחת חקירה יסודית ושקופה בנוגע לטביעת ספינת המשאת בנמל אנזלי.",
+     "axis": "העימות בין איראן לישראל וארה\"ב",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-02T15:25:36+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-02T15:25:36+00:00",
+     "last_update_at": "2026-12-02T15:25:36+00:00",
+     "what_is_not_verified": "תוצאות החקירה טרם פורסמו",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_irna",
+       "source_root_id": "fh_8cd78969747875c3",
+       "url": "https://en.irna.ir/news/86338960/Pezeshkian-orders-investigation-into-cargo-ship-sinking-off-Anzali",
+       "published_at": "2026-12-02T15:25:36+00:00"
       }
      ],
      "places": [
@@ -37,31 +66,31 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "IRAN-12020940-02",
-     "title": "פגיעת מוקשים ימיים במכליות נפט במפרץ הורמוז",
-     "summary": "חיל הים של משמרות המהפכה דיווח כי שתי מכליות נפט מפרות חוק עלו בלהבות לאחר שפגעו במוקשים ימיים במצר הורמוז.",
-     "axis": "iran",
+     "id": "IRAN-12021610-03",
+     "title": "פגישת שר החוץ האפגני בטהראן",
+     "summary": "שר החוץ של ממשלת הטאליבן באפגניסטן נפגש בטהראן עם מקבילו האיראני לדיון ביחסים הדו-צדדיים לקראת פסגת הארגון לשיתוף פעולה כלכלי.",
+     "axis": "העימות בין איראן לישראל וארה\"ב",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-02T09:09:18+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-02T09:09:18+00:00",
-     "last_update_at": "2026-12-02T09:09:18+00:00",
-     "what_is_not_verified": "זהותן המדויקת של המכליות והגורם שהניח את המוקשים הימיים",
+     "occurred_at": "2026-12-02T15:40:59+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-02T15:40:59+00:00",
+     "last_update_at": "2026-12-02T15:40:59+00:00",
+     "what_is_not_verified": "פרטי הסיכומים המלאים לא פורטו",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_irna",
-       "source_root_id": "fh_ae7879f487b5da2e",
-       "url": "https://en.irna.ir/news/86338521/Two-more-violating-oil-tankers-catch-fire-in-Strait-of-Hormuz",
-       "published_at": "2026-12-02T09:09:18+00:00"
+       "source_root_id": "fh_c311e1e82c808eee",
+       "url": "https://en.irna.ir/news/86338995/Afghan-foreign-minister-meets-Araghchi-in-Tehran-ahead-of-ECO",
+       "published_at": "2026-12-02T15:40:59+00:00"
       }
      ],
      "places": [
       {
-       "name": "מצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
+       "name": "טהראן, איראן",
+       "lat": 35.6893,
+       "lon": 51.3896
       }
      ]
     }
@@ -70,24 +99,24 @@ window.DB.war_brief = {
   "north": {
    "events": [
     {
-     "id": "NORTH-12020940-01",
-     "title": "איומי חזבאללה נגד ממשלת לבנון",
-     "summary": "ארגון חזבאללה ופעילים מטעמו פרסמו איומים חריפים נגד ממשלת לבנון בעקבות החלטתה להעביר את תיק משאית חומרי הנפץ למועצת השיפוט העליונה.",
-     "axis": "north",
-     "claim_type": "statement",
+     "id": "NORTH-12021610-01",
+     "title": "חייל צבא לבנון נדרס למוות במהלך חסימות כבישים",
+     "summary": "חייל לבנוני נדרס למוות בביירות בעת שחסימות כבישים בוצעו על ידי תומכי חזבאללה.",
+     "axis": "הגזרה הצפונית של ישראל",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-02T06:40:55+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-02T06:40:55+00:00",
-     "last_update_at": "2026-12-02T06:40:55+00:00",
-     "what_is_not_verified": "ההשלכות המעשיות של האיומים על יציבות הממשלה בביירות",
+     "occurred_at": "2026-12-02T13:32:01+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-02T13:32:01+00:00",
+     "last_update_at": "2026-12-02T13:32:01+00:00",
+     "what_is_not_verified": "פרטים נוספים על נסיבות האירוע לא צוינו",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134591",
-       "published_at": "2026-12-02T06:40:55+00:00"
+       "url": "https://t.me/abualiexpress/134620",
+       "published_at": "2026-12-02T13:32:01+00:00"
       }
      ],
      "places": [
@@ -99,87 +128,145 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "NORTH-12020940-02",
-     "title": "הערכת האו\"ם לגבי פשעי מלחמה",
-     "summary": "חקירה מטעם האו\"ם קבעה כי ישראל ביצעה פשעי מלחמה בלבנון השנה, וכי גם חזבאללה ביצע פשעי מלחמה בצפון ישראל.",
-     "axis": "north",
-     "claim_type": "assessment",
+     "id": "NORTH-12021610-02",
+     "title": "ירי ארטילרי ישראלי לעבר מספר אזורים בדרום לבנון",
+     "summary": "כוחות הכיבוש הישראלי ביצעו ירי ארטילרי ופיצוצים לעבר מספר אזורים בדרום לבנון.",
+     "axis": "הגזרה הצפונית של ישראל",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-02T04:52:09+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-02T04:52:09+00:00",
-     "last_update_at": "2026-12-02T04:52:09+00:00",
-     "what_is_not_verified": "הצעדים המשפטיים או הבינלאומיים שיונקטו בעקבות ממצאי החקירה",
+     "occurred_at": "2026-12-02T10:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-02T14:31:59+00:00",
+     "last_update_at": "2026-12-02T14:31:59+00:00",
+     "what_is_not_verified": "היקף הנזק המלא אינו מפורט במלואו",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
+       "source_id": "src_almanar",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-investigation-finds-israel-committed-war-crimes-lebanon",
-       "published_at": "2026-12-02T04:52:09+00:00"
+       "url": "https://english.almanar.com.lb/article/158207/",
+       "published_at": "2026-12-02T14:31:59+00:00"
       }
      ],
      "places": []
+    },
+    {
+     "id": "NORTH-12021610-03",
+     "title": "חתימת הסכם שיתוף פעולה בתחום התחבורה והמסילות בדמשק",
+     "summary": "טורקיה, סוריה וירדן חתמו בדמשק על הסכם שיתוף פעולה לשיקום ופיתוח מסילות רכבת וכבישים בינלאומיים.",
+     "axis": "הגזרה הצפונית של ישראל",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-02T15:39:39+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-02T15:39:39+00:00",
+     "last_update_at": "2026-12-02T15:39:39+00:00",
+     "what_is_not_verified": "לוחות הזמנים המדויקים לביצוע טרם נקבעו סופית",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_anadolu",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aa.com.tr/en/economy/turkiye-syria-jordan-sign-rail-road-cooperation-deal-in-damascus/4145748",
+       "published_at": "2026-12-02T15:39:39+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "דמשק, סוריה",
+       "lat": 33.5131,
+       "lon": 36.3096
+      }
+     ]
     }
    ]
   },
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12020940-01",
-     "title": "מתקפה רוסית על תחנת אוטובוס בחארקוב",
-     "summary": "כוחות רוסים תקפו תחנת אוטובוס במחוז חארקוב באמצעות טיל, מה שהביא למותם של שישה בני אדם ולפציעתם של שנים עשר נוספים.",
-     "axis": "ukraine",
+     "id": "UKRAINE-12021610-01",
+     "title": "תקיפות בלתי פוסקות ופגיעה בתחנת אוטובוס בחרקוב",
+     "summary": "תקיפה רוסית פגעה בתחנת אוטובוס בחרקוב וגרמה למותם של לפחות שישה בני אדם.",
+     "axis": "המלחמה בין רוסיה לאוקראינה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-02T09:25:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-02T09:25:00+00:00",
-     "last_update_at": "2026-12-02T09:25:00+00:00",
-     "what_is_not_verified": "היקף הנזק המלא לתשתיות האזרחיות באזור הפגיעה",
+     "occurred_at": "2026-12-02T11:10:49+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-02T11:10:49+00:00",
+     "last_update_at": "2026-12-02T11:10:49+00:00",
+     "what_is_not_verified": "מספר נפגעים מדויק סופי טרם אושר מכלל הגורמים",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ukrinform",
-       "source_root_id": "fh_e621a19360c15a2d",
-       "url": "https://www.ukrinform.net/rubric-ato/4190774-russian-forces-strike-bus-station-in-kharkiv-leaving-six-killed-12-injured.html",
-       "published_at": "2026-12-02T09:25:00+00:00"
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50088",
+       "published_at": "2026-12-02T11:10:49+00:00"
       }
      ],
      "places": [
       {
-       "name": "חארקוב, אוקראינה",
+       "name": "חרקוב, אוקראינה",
        "lat": 49.9923,
        "lon": 36.231
       }
      ]
     },
     {
-     "id": "UKRAINE-12020940-02",
-     "title": "פגיעה בתשתיות אנרגיה בקוטונופ",
-     "summary": "מתקפה רוסית על העיר קוטונופ במחוז סומי השביתה מספר בתי דוד חימום, פגעה ברשת החשמל ושיבשה את אספקת הגז.",
-     "axis": "ukraine",
+     "id": "UKRAINE-12021610-02",
+     "title": "תקיפת כטב\"מים על קייב ופגיעה באזור מגורים ותשתיות",
+     "summary": "מתקפת כטב\"מים רוסית על בירת אוקראינה קייב הביאה להרג של שמונה בני אדם ולפציעתם של מעל שלושים נוספים.",
+     "axis": "המלחמה בין רוסיה לאוקראינה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-02T08:38:00+00:00",
+     "occurred_at": "2026-12-02T15:32:00+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-02T08:38:00+00:00",
-     "last_update_at": "2026-12-02T08:38:00+00:00",
-     "what_is_not_verified": "הזמן הנדרש לתיקון המלא של תשתיות החום והגז שנפגעו",
+     "first_reported_at": "2026-12-02T15:32:00+00:00",
+     "last_update_at": "2026-12-02T15:32:00+00:00",
+     "what_is_not_verified": "מצבם המדויק של כלל הפצועים קשה",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065619/",
-       "published_at": "2026-12-02T08:38:00+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065677/",
+       "published_at": "2026-12-02T15:32:00+00:00"
       }
      ],
      "places": [
       {
-       "name": "קוטונופ, אוקראינה",
-       "lat": 51.2397,
-       "lon": 33.2067
+       "name": "קייב, אוקראינה",
+       "lat": 50.45,
+       "lon": 30.5241
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12021610-03",
+     "title": "פגיעה במשגר הגנה אווירית ומפקדות ברוסיה ובלוחנסק",
+     "summary": "הכוחות האוקראיניים תקפו בלילה שבין ה-1 ל-2 בדצמבר שני משגרי מערכת אס-400 ברוסיה וכן עמדת פיקוד ומחסני לוגיסטיקה בלוחנסק.",
+     "axis": "המלחמה בין רוסיה לאוקראינה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-02T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-02T15:58:00+00:00",
+     "last_update_at": "2026-12-02T15:58:00+00:00",
+     "what_is_not_verified": "היקף הנזק המלא בצד הרוסי אינו מאומת ממקור עצמאי",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "fh_57d6f86a4cd30490",
+       "url": "https://www.ukrinform.net/rubric-ato/4190961-ukrainian-forces-strike-two-s400-launchers-in-russia-command-post-and-depots-in-luhansk-region.html",
+       "published_at": "2026-12-02T15:58:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "מחוז לוחנסק, אוקראינה",
+       "lat": 48.5151,
+       "lon": 39.3719
       }
      ]
     }
@@ -188,65 +275,89 @@ window.DB.war_brief = {
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12020940-01",
-     "title": "תקיפות אוויריות של סעודיה בערים בתימן",
-     "summary": "כוחות סעודיה פתחו בתקיפות אוויר נגד מספר ערים בשליטת החות'ים בתימן, בהן הבירה צנעא ונמל חודיידה אסטרטגי.",
-     "axis": "yemen",
-     "claim_type": "incident",
+     "id": "YEMEN-12021610-01",
+     "title": "הכרזת החות'ים על הפלת כטב\"ם סיור ישראלי בצעדה",
+     "summary": "הדובר הצבאי של החות'ים הודיע כי כוחותיהם הצליחו להפיל כטב\"ם סיור ישראלי מסוג אורביטר מעל מחוז צעדה בתימן.",
+     "axis": "תימן והחות'ים",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-02T06:52:49+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-02T06:52:49+00:00",
-     "last_update_at": "2026-12-02T06:52:49+00:00",
-     "what_is_not_verified": "אישור רשמי מטעם הקואליציה בראשות סעודיה על ביצוע התקיפות",
+     "occurred_at": "2026-12-02T15:40:50+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-02T15:40:50+00:00",
+     "last_update_at": "2026-12-02T15:40:50+00:00",
+     "what_is_not_verified": "אמינות טענת ההפילה והשתלשלות האירוע המלאה אינן מאומתות בידי ישראל",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_france24",
+       "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports",
-       "published_at": "2026-12-02T06:52:49+00:00"
+       "url": "https://t.me/abualiexpress/134642",
+       "published_at": "2026-12-02T15:40:50+00:00"
       }
      ],
      "places": [
       {
-       "name": "צנעא, תימן",
-       "lat": 15.3539,
-       "lon": 44.2059
-      },
-      {
-       "name": "חודיידה, תימן",
-       "lat": 14.7979,
-       "lon": 42.9545
+       "name": "צעדה, תימן",
+       "lat": 16.9409,
+       "lon": 43.763
       }
      ]
     },
     {
-     "id": "YEMEN-12020940-02",
-     "title": "תקיפת מחסנים של החות'ים במאריב",
-     "summary": "הכוחות המזוינים של ממשלת תימן דיווחו כי תקפו והשמידו מחסנים, מפקדות וקווי אספקה של החות'ים במחוז מאריב.",
-     "axis": "yemen",
+     "id": "YEMEN-12021610-02",
+     "title": "יירוט טילים וכטב\"מים לעבר דרום סעודיה והבירה",
+     "summary": "הקואליציה בהובלת סעודיה הודיעה על יירוט והשמדת טיל ומספר כטב\"מים שנורו לעבר אזור ג'זאן וריאד.",
+     "axis": "תימן והחות'ים",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-02T06:51:11+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-02T06:51:11+00:00",
-     "last_update_at": "2026-12-02T06:51:11+00:00",
-     "what_is_not_verified": "היקף הנפגעים המדויק בצד החות'י כתוצאה מהתקיפות במאריב",
+     "occurred_at": "2026-12-02T15:54:43+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-02T15:54:43+00:00",
+     "last_update_at": "2026-12-02T15:54:43+00:00",
+     "what_is_not_verified": "פרטים מדויקים על נפגעים או נזק קרקעי לא דווחו במלואם",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_mee",
-       "source_root_id": "fh_5f357f94a9676d6b",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-armed-forces-say-houthi-sites-targetted-marib",
-       "published_at": "2026-12-02T06:51:11+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-jazan",
+       "published_at": "2026-12-02T15:54:43+00:00"
       }
      ],
      "places": [
       {
-       "name": "מאריב, תימן",
-       "lat": 15.4579,
-       "lon": 45.323
+       "name": "ג'זאן, סעודיה",
+       "lat": 16.8947,
+       "lon": 42.558
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12021610-03",
+     "title": "פגישת הנשיא אל-עלימי עם יועץ משרד ההגנה הבריטי",
+     "summary": "יושב ראש מועצת ההנהגה הנשיאותית בתימן נפגש עם בכיר בריטי לדיון בחיזוק שיתוף הפעולה הביטחוני והתמודדות עם האיומים החות'יים.",
+     "axis": "תימן והחות'ים",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-02T16:02:16+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-02T16:02:16+00:00",
+     "last_update_at": "2026-12-02T16:02:16+00:00",
+     "what_is_not_verified": "תוכניות מבצעיות ספציפיות לא נחשפו",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "fh_8a8b1ef69b9ca458",
+       "url": "https://www.sabanew.net/viewstory/156972",
+       "published_at": "2026-12-02T16:02:16+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "עדן, תימן",
+       "lat": 12.7896,
+       "lon": 45.0285
       }
      ]
     }
