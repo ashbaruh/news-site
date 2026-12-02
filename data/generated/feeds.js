@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-02T10:17:20+00:00",
-  "fetched_at": "2026-12-02T10:17:20+00:00"
+  "checked_at": "2026-12-02T11:17:30+00:00",
+  "fetched_at": "2026-12-02T11:17:30+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,25 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-02T10:17:28+00:00",
-  "fetched_at": "2026-12-02T10:17:28+00:00"
+  "checked_at": "2026-12-02T11:17:43+00:00",
+  "fetched_at": "2026-12-02T11:17:43+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Upgrading your separates? Growing your vinyl and CD collections? What’s your 2027 hi-fi resolution?",
+    "title_he": "משדרגים את ההפרדות שלך? להגדיל את אוספי הויניל והתקליטורים שלך? מהי רזולוציית ה-hi-fi שלך ב-2027?",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/hi-fi/upgrading-your-separates-growing-your-vinyl-and-cd-collections-whats-your-2027-hi-fi-resolution",
+    "date": "2026-12-02T10:55:09+00:00"
+   },
+   {
+    "title_en": "Pro-Ject's colourful music systems are designed to take the hassle out of separates hi-fi",
+    "title_he": "מערכות המוזיקה הססגוניות של Pro-Ject נועדו להסיר את הטרחה מה-hi-fi נפרד",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/hi-fi/pro-jects-colourful-music-systems-are-designed-to-take-the-hassle-out-of-separates-hi-fi",
+    "date": "2026-12-02T10:47:16+00:00"
+   },
    {
     "title_en": "Exposure's premium CD player pledges a \"detailed, natural sound\" that will \"bring your CDs back to life\"",
     "title_he": "נגן התקליטורים של Exposure מבטיח \"צליל מפורט וטבעי\" ש\"יחזיר את התקליטורים שלכם לחיים\"",
@@ -62,34 +76,20 @@ window.DB.generated = {
     "translated_by": "google",
     "link": "https://www.whathifi.com/headphones/wireless-headphones/panasonic-expands-its-audio-lineup-with-new-noise-cancelling-over-ear-headphones-and-clip-on-wireless-earbuds",
     "date": "2026-12-01T15:18:27+00:00"
-   },
-   {
-    "title_en": "Grado’s latest open-back headphones aim to “bring listeners closer to the music they love”",
-    "title_he": "האוזניות הפתוחות האחרונות של Grado שואפות \"לקרב את המאזינים למוזיקה שהם אוהבים\"",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/headphones/wired-headphones/grados-latest-open-back-headphones-aim-to-bring-listeners-closer-to-the-music-they-love",
-    "date": "2026-12-01T14:00:00+00:00"
-   },
-   {
-    "title_en": "HDR-loving British Apple TV 4K owners are getting a big free upgrade this month",
-    "title_he": "בעלי Apple TV 4K בריטיים שאוהבים HDR מקבלים שדרוג גדול בחינם החודש",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/streaming-entertainment/tv-streaming-services/hdr-loving-british-apple-tv-4k-owners-are-getting-a-big-free-upgrade-this-month",
-    "date": "2026-12-01T12:29:34+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-02T10:17:29+00:00",
-  "fetched_at": "2026-12-02T10:17:29+00:00"
+  "checked_at": "2026-12-02T11:17:45+00:00",
+  "fetched_at": "2026-12-02T11:17:45+00:00"
  },
- "generated_at": "2026-12-02T10:17:29+00:00",
+ "generated_at": "2026-12-02T11:17:45+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "פלייטיקה מפטרת כ־15% מהעובדים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565953",
-     "date": "2026-12-02T09:01:00+00:00"
+     "title": "רוכשי הדירות שלא עומדים בתשלומים מתחילים לשלם את המחיר",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565905",
+     "date": "2026-12-02T10:41:00+00:00"
     },
     {
      "title": "צה\"ל, השב\"כ והמשטרה פתחו במבצע נגד הטרור היהודי ביו\"ש",
@@ -99,14 +99,19 @@ window.DB.generated = {
    ],
    "market": [
     {
+     "title": "כמה הייתם מרוויחים אם השקעתם 1,000 דולר בברקשייר של וורן באפט",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565957",
+     "date": "2026-12-02T11:03:00+00:00"
+    },
+    {
+     "title": "תנודתיות בבורסת ת\"א; מניות האנרגיה הירוקה בולטות לטובה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565879",
+     "date": "2026-12-02T10:59:00+00:00"
+    },
+    {
      "title": "לפי שווי של 1 מיליארד שקל: הושלמה הנפקת הולנדיה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565954",
      "date": "2026-12-02T09:31:00+00:00"
-    },
-    {
-     "title": "מגמה חיובית בבורסת ת\"א בהובלת מניות האנרגיה הירוקה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565879",
-     "date": "2026-12-02T09:23:00+00:00"
     },
     {
      "title": "פלייטיקה מפטרת כ־15% מהעובדים",
@@ -179,11 +184,6 @@ window.DB.generated = {
      "date": "2026-12-01T21:04:00+00:00"
     },
     {
-     "title": "קרסו מוטורס: מכירות המותגים הסיניים גדלו, אך נתח השוק והרווח התכווצו",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565883",
-     "date": "2026-12-01T17:18:00+00:00"
-    },
-    {
      "title": "הפסדים של עד מיליון שקל: רשות ניירות ערך מזהירה מפני גל הונאות בוואטסאפ",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565896",
      "date": "2026-12-01T16:26:00+00:00"
@@ -202,17 +202,12 @@ window.DB.generated = {
      "title": "בכיר בהמילטון ליין: \"בטווח הארוך השקעות בשווקים הפרטיים מייצרות תשואה עודפת\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565712",
      "date": "2026-12-01T12:58:00+00:00"
-    },
-    {
-     "title": "חוות שרתים בלב המדבר: התוכנית של קושנר שמעוררת חשש במצרים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565701",
-     "date": "2026-12-01T09:40:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-02T10:17:22+00:00",
-  "fetched_at": "2026-12-02T10:17:22+00:00"
+  "checked_at": "2026-12-02T11:17:31+00:00",
+  "fetched_at": "2026-12-02T11:17:31+00:00"
  },
  "ifa": {
   "data": [
@@ -1856,8 +1851,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-02T10:17:22+00:00",
-  "fetched_at": "2026-12-02T10:17:22+00:00"
+  "checked_at": "2026-12-02T11:17:32+00:00",
+  "fetched_at": "2026-12-02T11:17:32+00:00"
  },
  "tv": {
   "data": [
@@ -2703,8 +2698,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-02T10:17:23+00:00",
-  "fetched_at": "2026-12-02T10:17:23+00:00"
+  "checked_at": "2026-12-02T11:17:34+00:00",
+  "fetched_at": "2026-12-02T11:17:34+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2844,8 +2839,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-02T10:17:23+00:00",
-  "fetched_at": "2026-12-02T10:17:23+00:00"
+  "checked_at": "2026-12-02T11:17:34+00:00",
+  "fetched_at": "2026-12-02T11:17:34+00:00"
  },
  "ai": {
   "data": {
@@ -2861,13 +2856,13 @@ window.DB.generated = {
     },
     {
      "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/aws-project-c2-automated-reasoning-kiro-crew-amplify/",
-     "date": "2026-12-01T16:02:39+00:00",
+     "link": "https://www.geektime.co.il/google-is-bringing-ads-to-gemini/",
+     "date": "2026-12-02T10:42:21+00:00",
      "launch": false,
-     "title": "הכלי החדש של AWS מוצא באגים שסוכני ה-AI מפספסים"
+     "title": "תיראו מופתעים: הפרסומות גם בדרך ל-Gemini של גוגל"
     }
    ],
-   "candidates": 9,
+   "candidates": 10,
    "failed_sources": [
     "Anthropic",
     "Google DeepMind"
@@ -2877,7 +2872,7 @@ window.DB.generated = {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 214,
+     "likes": 215,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -2891,7 +2886,7 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 451,
+     "likes": 452,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2909,6 +2904,13 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms"
     },
     {
+     "title": "pi-H3",
+     "desc_en": "Minimax H3 Video in 2–4 Steps Without a VAE Decoder",
+     "desc_he": "סרטון Minimax H3 ב-2–4 שלבים ללא מפענח VAE",
+     "likes": 238,
+     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
+    },
+    {
      "title": "PyBot",
      "desc_en": "Can Python be a chatbot?",
      "desc_he": "האם Python יכול להיות צ'אטבוט?",
@@ -2923,31 +2925,24 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground"
     },
     {
+     "title": "Harness Leaderboard",
+     "desc_en": "Which coding-agent harness should you use for your model?",
+     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
+     "likes": 601,
+     "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+    },
+    {
      "title": "The Ultimate MoE Training Handbook",
      "desc_en": "A hands-on guide to training Mixture-of-Experts models",
      "desc_he": "מדריך מעשי להכשרת דגמי Mixture-of-Experts",
      "likes": 896,
      "link": "https://huggingface.co/spaces/huggingface/moe-blogpost"
-    },
-    {
-     "title": "Harness Leaderboard",
-     "desc_en": "Which coding-agent harness should you use for your model?",
-     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 599,
-     "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
-    },
-    {
-     "title": "LTX 2.3 10Eros Image-to-Video",
-     "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
-     "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 328,
-     "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-02T10:17:28+00:00",
-  "fetched_at": "2026-12-02T10:17:28+00:00"
+  "checked_at": "2026-12-02T11:17:42+00:00",
+  "fetched_at": "2026-12-02T11:17:42+00:00"
  },
  "abroad": {
   "data": {
@@ -3289,11 +3284,16 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-02T10:17:25+00:00",
-  "fetched_at": "2026-12-02T10:17:25+00:00"
+  "checked_at": "2026-12-02T11:17:37+00:00",
+  "fetched_at": "2026-12-02T11:17:37+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "צה\"ל: יותר מעשרה חשודים המזוהים עם חמאס נעצרו בג'ילזון",
+    "link": "https://www.walla.co.il/news/military/383964158",
+    "date": "2026-12-02T10:03:58+00:00"
+   },
    {
     "title": "משרד הביטחון: ניסוי הטיסה הראשון במיירט \"חץ 4\" הסתיים בהצלחה",
     "link": "https://www.walla.co.il/news/military/383964135",
@@ -3313,17 +3313,11 @@ window.DB.generated = {
     "title": "שלושה פעילי חמאס נעצרו במחנה הפליטים ג'ילזון",
     "link": "https://www.walla.co.il/news/military/383963960",
     "date": "2026-12-01T09:59:21+00:00"
-   },
-   {
-    "title": "חמאס נערך לפיגוע בכוחות צה״ל",
-    "link": "https://www.walla.co.il/news/military/383963939",
-    "date": "2026-12-01T08:15:24+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-02T10:17:25+00:00",
-  "fetched_at": "2026-12-02T09:17:17+00:00"
+  "ok": true,
+  "checked_at": "2026-12-02T11:17:38+00:00",
+  "fetched_at": "2026-12-02T11:17:38+00:00"
  },
  "feed_health": {
   "ok": true,
@@ -3331,49 +3325,49 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-02T12:35:00+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-02T09:31:00+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "newest": "2026-12-02T11:03:00+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-02T09:01:00+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "newest": "2026-12-02T11:03:00+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-02T10:00:00+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-02T10:56:00+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-02T10:40:00+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-02T10:02:00+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "newest": "2026-12-02T11:07:00+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-02T08:53:26+00:00",
-    "seen_at": "2026-12-02T09:17:22+00:00",
+    "newest": "2026-12-02T10:03:58+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3385,38 +3379,43 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-30T17:00:00+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-02T09:49:36+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "newest": "2026-12-02T10:42:21+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-01T17:14:32+00:00",
-    "seen_at": "2026-12-02T10:17:29+00:00",
+    "newest": "2026-12-02T10:55:09+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-02T07:55:09+00:00",
-    "seen_at": "2026-12-02T09:17:22+00:00",
+    "newest": "2026-12-02T09:22:26+00:00",
+    "seen_at": "2026-12-02T11:17:45+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-02T10:17:29+00:00"
+  "checked_at": "2026-12-02T11:17:45+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "עבר ניתוח מוח - ומאז רואה את החתולה שלו בפנים של אנשים",
+    "link": "https://www.walla.co.il/healthy/health-news/383964146",
+    "date": "2026-12-02T09:22:26+00:00"
+   },
    {
     "title": "זה תלוי בכם: 2 הרגלים שאחראים לכ-50% ממקרי הסרטן שאפשר למנוע",
     "link": "https://www.walla.co.il/healthy/health-news/383964072",
@@ -3561,16 +3560,10 @@ window.DB.generated = {
     "title": "הפרעת קשב או חרדה? המוח של הילד מספר סיפור אחר",
     "link": "https://www.walla.co.il/healthy/health-news/383962167",
     "date": "2026-11-19T11:37:13+00:00"
-   },
-   {
-    "title": "לרוץ בלי טלפון: שעון סמסונג החדש שינה לי את שגרת האימונים",
-    "link": "https://www.walla.co.il/healthy/health-news/383962056",
-    "date": "2026-11-19T06:22:48+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-02T10:17:26+00:00",
-  "fetched_at": "2026-12-02T09:17:18+00:00"
+  "ok": true,
+  "checked_at": "2026-12-02T11:17:39+00:00",
+  "fetched_at": "2026-12-02T11:17:39+00:00"
  }
 };
