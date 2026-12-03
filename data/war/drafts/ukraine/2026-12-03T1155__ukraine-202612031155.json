@@ -1,0 +1,315 @@
+{
+ "status": "draft",
+ "received_sha256_12": "4170a5b693bf",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 1,
+   "initial": 3,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-03T11:55:33+00:00",
+  "window": {
+   "from": "2026-12-02T11:55:33+00:00",
+   "to": "2026-12-03T11:55:33+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202612031155"
+  },
+  "summary": "המלחמה בין רוסיה לאוקראינה נמשכת ביתר שאת עם גלי תקיפות אוויריות כבדות, הכוללות כטב\"מים וטילים המכוונים לעבר קייב ומחוזות נוספים באוקראינה וגורמים לנפגעים ולנזק תשתיות כבד. במקביל, רוסיה מדווחת על יירוט נרחב של כטב\"מים אוקראיניים בשטחה ובאזורים הסמוכים, בעוד שבזירה הדיפלומטית והבינלאומית גוברים הדיונים על עתיד הסיוע, המשא ומתן והפיקוח על המלחמה.",
+  "fronts": [
+   {
+    "name": "חזית קייב ומחוזות אוקראינה",
+    "status": "פעילה - תקיפות אוויריות נרחבות ופגיעה באזרחים ותשתיות"
+   },
+   {
+    "name": "חזית האוויר ורוסיה הפנימית",
+    "status": "פעילה - יירוטי כטב\"מים ותקיפות הדדיות על מתקנים תעשייתיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12031155-01",
+    "title": "מתקפות כטב\"מים וטילים רוסיות בקייב",
+    "summary": "מתקפות רוסיות פגעו במבנים שונים בקייב, בהם מרכז קניות, בניין מגורים בבנייה, בניין מגורים בצ'באני, וגרמו לנפגעים בקרב אזרחים.",
+    "axis": "רוסיה-אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T08:38:25+00:00",
+    "last_update_at": "2026-12-03T11:37:00+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק והיקף הנזק המלא טרם אומתו לחלוטין מכלל הגורמים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_79426c0fd67467b9",
+      "url": "https://www.ukrinform.net/rubric-ato/4191299-russian-forces-damage-unfinished-25story-building-in-kyivs-shevchenkivskyi-district.html",
+      "published_at": "2026-12-03T11:37:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_79426c0fd67467b9",
+      "url": "https://kyivindependent.com/russian-attacks-kill-33-injure-124-across-ukraine-over-past-day-after-massive-daytime-attack-hits-kyiv/",
+      "published_at": "2026-12-03T11:35:54+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_78e531cfb2edb8cd",
+      "url": "https://www.ukrinform.net/rubric-ato/4191292-death-toll-from-russian-attack-on-kyiv-rises-to-five.html",
+      "published_at": "2026-12-03T11:15:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_d05935fa9a578191",
+      "url": "https://www.ukrinform.net/rubric-ato/4191265-russian-drone-strikes-apartment-block-in-chabany-two-injured.html",
+      "published_at": "2026-12-03T10:39:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_0ec854fb0afcae3a",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065807/",
+      "published_at": "2026-12-03T10:19:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_18ea1f12fa89bc29",
+      "url": "https://www.ukrinform.net/rubric-ato/4191247-four-killed-26-injured-in-russian-strikes-on-kyiv.html",
+      "published_at": "2026-12-03T09:55:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_a4819119cf543f00",
+      "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+      "published_at": "2026-12-03T08:39:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_79426c0fd67467b9",
+      "url": "https://meduza.io/en/news/2026/12/03/russian-strike-hits-kyiv-shopping-center-killing-four-and-injuring-seven",
+      "published_at": "2026-12-03T08:38:25+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     },
+     {
+      "name": "צ'באני, אוקראינה",
+      "lat": 50.3414,
+      "lon": 30.4271
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12031155-02",
+    "title": "פגיעה בכנסייה בסומי",
+    "summary": "כוחות רוסיים תקפו את העיר אוחטירקה במחוז סומי, וגרמו נזק לכנסיית ההשתנות המקומית.",
+    "axis": "רוסיה-אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T10:21:00+00:00",
+    "last_update_at": "2026-12-03T10:21:00+00:00",
+    "what_is_not_verified": "הערכת נזק מפורטת מעבר לדיווח הכנסייה אינה מאומתת ממקור רשמי ממשלתי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_father_ihor_on_facebook",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065809/",
+      "published_at": "2026-12-03T10:21:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אוחטירקה, אוקראינה",
+      "lat": 50.3115,
+      "lon": 34.8869
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12031155-03",
+    "title": "יירוט והשמדת רחפנים מעל רוסיה וים אזוב",
+    "summary": "הגנה האווירית של רוסיה דיווחה על יירוט והשמדת מאות כטב\"מים אוקראיניים במהלך הלילה באזורים שונים ובים אזוב.",
+    "axis": "רוסיה-אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T07:30:48+00:00",
+    "last_update_at": "2026-12-03T11:30:31+00:00",
+    "what_is_not_verified": "מספרי היירוטים המדויקים מבוססים על דיווחים רשמיים של משרד ההגנה הרוסי בלבד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_b8fdf966602dc51d",
+      "url": "https://tass.com/politics/2228949",
+      "published_at": "2026-12-03T11:30:31+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_b8fdf966602dc51d",
+      "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
+      "published_at": "2026-12-03T07:30:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ניז'נקמסק, רוסיה",
+      "lat": 55.6413,
+      "lon": 51.816
+     },
+     {
+      "name": "רוסטוב, רוסיה",
+      "lat": 47.2223,
+      "lon": 39.7199
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12031155-04",
+    "title": "תקיפת רחפן על חיילים אוקראינים",
+    "summary": "חיילים אוקראינים הותקפו על ידי רחפן בזמן שנתנו טרמפ לאישה מבוגרת.",
+    "axis": "רוסיה-אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T11:24:40+00:00",
+    "last_update_at": "2026-12-03T11:24:40+00:00",
+    "what_is_not_verified": "מיקום מדויק ותוצאות התקיפה אינם מפורטים מעבר לתיאור הקצר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_telegram_channel",
+      "url": "https://t.me/alexmehacarmel/50117",
+      "published_at": "2026-12-03T11:24:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12031155-05",
+    "title": "הצגת רחפן FPV חדש מבוסס Starlink באוקראינה",
+    "summary": "חברה אוקראינית הציגה רחפן FPV חדש המשתמש בתקשורת לוויינית של Starlink.",
+    "axis": "רוסיה-אוקראינה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T18:48:03+00:00",
+    "last_update_at": "2026-12-02T18:48:03+00:00",
+    "what_is_not_verified": "הנתונים והביצועים המפורטים של הרחפן מבוססים על הצהרות היצרנית וטרם אומzten באופן עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_ptashka_drones",
+      "url": "https://t.me/alexmehacarmel/50103",
+      "published_at": "2026-12-02T18:48:03+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות משרד ההגנה הרוסי על תוכניות אירופיות לחסום ולספח את קלינינגרד",
+   "תמליל שיחה מודלף בין מקרון לראש ממשלת בריטניה על המשך הלחימה עד 2029",
+   "נתוני האבדות של הצבא הרוסי כפי שפורסמו על ידי המטכ\"ל האוקראיני"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0856,
+    "unit": "USD",
+    "change_pct": -0.47,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-02T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "להגן על הנכסים הרוסיים ולבלום את האיומים האוקראיניים",
+     "לערער את המערך הצבאי והאווירי של אוקראינה"
+    ],
+    "inferred": [
+     "להפעיל לחץ מתמשך על אוכלוסיית קייב באמצעות תקיפות בלתי פוסקות",
+     "לשחוק את מערכות ההגנה האווירית של אוקראינה"
+    ],
+    "forecast": [
+     "המשך מתקפות אוויריות נרחבות בתקופת החורף",
+     "שמירה על מאמצי התעמולה נגד מעורבות מערבית"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "להגן על שטחי המדינה ולהגיב באמצעות תקיפות כטב\"מים על תשתיות ברוסיה",
+     "לפתח אמצעי לחימה טכנולוגיים מתקדמים כמו רחפני Starlink"
+    ],
+    "inferred": [
+     "לשמור על רציפות תפקודית למרות נזקים קשים בתשתיות האנרגיה והעירוניות",
+     "להמשיך ולדרוש תמיכה צבאית ודיפלומטית רחבה מהמערב"
+    ],
+    "forecast": [
+     "הגברת השימוש ברחפנים מתקדמים לפגיעה ביעדים צבאיים",
+     "המשך ניסיונות ליירט מתקפות אוויריות בעזרת סיוע מערבי"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+    "accessed_at": "2026-12-03T11:55:33+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
+    "accessed_at": "2026-12-03T11:55:33+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065809/",
+    "accessed_at": "2026-12-03T11:55:33+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2228949",
+    "accessed_at": "2026-12-03T11:55:33+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50103",
+    "accessed_at": "2026-12-03T11:55:33+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4191247-four-killed-26-injured-in-russian-strikes-on-kyiv.html",
+    "accessed_at": "2026-12-03T11:55:33+00:00"
+   }
+  ]
+ }
+}

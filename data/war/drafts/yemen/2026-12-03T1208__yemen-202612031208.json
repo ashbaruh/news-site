@@ -1,0 +1,274 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ef474c7a1ffb",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "verified": 1,
+   "shared_root": 2,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-03T12:08:25+00:00",
+  "window": {
+   "from": "2026-12-02T12:08:25+00:00",
+   "to": "2026-12-03T12:08:25+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612031208"
+  },
+  "summary": "הלחימה בתימן ובמרחב הסובב אותה מתאפיינת בהסלמה עמוקה, הכוללת שיגורי טילים וכטב\"מים מצד החות'ים לעבר סעודיה ופעילות צבאית עצימה בתוך תימן הגורמת לעקירת מאות אלפים. סעודיה ובעלות בריתה נערכות מול האיומים באמצעות שיתופי פעולה הגנתיים אזוריים ותגבור כוחות, בעוד המתיחות מתרחבת גם למרחב הימי בים האדום ובבאב אל-מנדב.",
+  "fronts": [
+   {
+    "name": "חזית סעודיה-החות'ים",
+    "status": "פעילה והסלמה בשיגורים לעבר ריאד"
+   },
+   {
+    "name": "חזית פנים תימן",
+    "status": "לחימה קרקעית עצימה ועקירת תושבים נרחבת"
+   },
+   {
+    "name": "הזירה הימית בים האדום ובבאב אל-מנדב",
+    "status": "מאבק שליטה ואיומים על נתיבי שיט"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12031208-01",
+    "title": "נפילת שברי טיל שיוט חות'י בריאד",
+    "summary": "שברי טיל שיוט שיורטו נפלו על מגדל משרדים בריאד וגרמו לפציעתם של ארבעה בני אדם.",
+    "axis": "ציר סעודיה-החות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T00:12:51+00:00",
+    "last_update_at": "2026-12-03T07:51:07+00:00",
+    "what_is_not_verified": "היקף הנזק המלא והמבנה המדויק שנפגע אינם מאומתים במלואם מעבר לדיווחים הרשמיים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_04700dbd3d8e7c63",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-175",
+      "published_at": "2026-12-03T07:51:07+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_cbc04099eb924a49",
+      "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
+      "published_at": "2026-12-03T04:22:31+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_6d52b854e64b9102",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-injured-debris-intercepted-houthi-missile-falls-riyadh-tower",
+      "published_at": "2026-12-03T02:07:49+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_e2288b0d513bdae7",
+      "url": "https://www.sabanew.net/viewstory/156998",
+      "published_at": "2026-12-03T00:38:30+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_0dd4b4fafe02f6c3",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-intercepted-houthi-missile-falls-over-riyadh-office-tower",
+      "published_at": "2026-12-03T00:12:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12031208-02",
+    "title": "פגיעת כטב\"ם חות'י במשפחת עקורים בלחיג'",
+    "summary": "פגיעת כטב\"ם חות'י באוהל של משפחה עקורה במחוז לחג' גרמה למותם של ארבעה ילדים ולפציעתם של שישה נוספים.",
+    "axis": "ציר תימן המקומי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T23:52:53+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T23:52:53+00:00",
+    "last_update_at": "2026-12-03T07:51:07+00:00",
+    "what_is_not_verified": "לא צוינו פרטים נוספים מעבר להודעת משרד ההדעות התימני.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_yemeni_ministry_of_information",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-175",
+      "published_at": "2026-12-03T07:51:07+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_yemeni_ministry_of_information",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-children-killed-houthi-drone-strikes-yemen-displaced-familys-tent",
+      "published_at": "2026-12-03T01:13:23+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_yemeni_ministry_of_information",
+      "url": "https://www.sabanew.net/viewstory/156997",
+      "published_at": "2026-12-02T23:52:53+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12031208-03",
+    "title": "הפלת כטב\"ם סיור במחוז צעדה",
+    "summary": "החות'ים טענו שהפילו כטב\"ם סיור ישראלי מסוג אורביטר במרחב האווירי של מחוז צעדה.",
+    "axis": "הזירה הישראלית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T15:40:50+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-02T15:40:50+00:00",
+    "last_update_at": "2026-12-02T18:22:28+00:00",
+    "what_is_not_verified": "טענת ההפילה והגורם המפעיל של הכטב\"ם לא אומתו בידי גורם ישראלי או חיצוני בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain",
+      "published_at": "2026-12-02T18:22:28+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50099",
+      "published_at": "2026-12-02T17:39:47+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134642",
+      "published_at": "2026-12-02T15:40:50+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12031208-04",
+    "title": "תאונת אימונים בבסיס ימי בסעודיה בה נהרגו קצינים סורים",
+    "summary": "מספר קצינים סורים נהרגו ונפצעו בתאונה במהלך תרגיל צבאי בבסיס ימי בסעודיה.",
+    "axis": "ציר סעודיה-סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T11:10:47+00:00",
+    "last_update_at": "2026-12-03T11:10:47+00:00",
+    "what_is_not_verified": "מספר ההרוגים המדויק וסיבת התאונה המדויקת לא פורטו במלואם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_dffc5801eff0e5be",
+      "url": "https://www.newarab.com/news/several-syrian-officers-killed-military-exercise-saudi",
+      "published_at": "2026-12-03T11:10:47+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "תפקידם המבצעי המדויק, היקפם ומשך שהותם של כוחות הצבא הפקיסטניים שהגיעו לסעודיה",
+   "הפרטים המלאים והמספר המדויק של קצינים סורים שנהרגו בתאונה בסעודיה",
+   "הטענה החות'ית בדבר הפלת כטב\"ם ישראלי מסוג אורביטר בשמי צעדה"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2645,
+    "unit": "ILS",
+    "change_pct": 0.65,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-02T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים (אנצאר אללה)",
+    "declared": [
+     "תמיכה בפלסטינים והמשך התקיפות נגד ישראל וסעודיה",
+     "התנגדות לנוכחות זרה בים האדום ובבאב אל-מנדב"
+    ],
+    "inferred": [
+     "הפעלת לחץ צבאי וכלכלי על סעודיה כדי לשבש את שיתופי הפעולה האזוריים שלה",
+     "ביסוס שליטה בנתיבי השיט החיוניים ובשטחים נרחבים בתימן"
+    ],
+    "forecast": [
+     "המשך שיגורי טילים וכטב\"מים לעבר יעדים בסעודיה ובמרחב הימי",
+     "הגברת הלחימה הקרקעית בתוך תימן למרות המצוקה ההומניטרית"
+    ]
+   },
+   {
+    "actor": "סעודיה",
+    "declared": [
+     "הגנה על ריבונות ממלכת סעודיה ושלמותה הטריטוריאלית",
+     "בניית שיתופי פעולה הגנתיים אזוריים ובינלאומיים"
+    ],
+    "inferred": [
+     "בלימת ההשפעה והאיומים מצד החות'ים על תשתיות הליבה של הממלכה",
+     "חיזוק קשרים ביטחוניים עם שותפות כמו פקיסטן ומדינות האזור"
+    ],
+    "forecast": [
+     "הרחבת פריסת הכוחות הזרים והמקומיים בשטח סעודיה לצורכי הגנה",
+     "הגנה על נתיבי המסחר והיציבות באזור באב אל-מנדב"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
+    "accessed_at": "2026-12-03T12:08:25+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-children-killed-houthi-drone-strikes-yemen-displaced-familys-tent",
+    "accessed_at": "2026-12-03T12:08:25+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/several-syrian-officers-killed-military-exercise-saudi",
+    "accessed_at": "2026-12-03T12:08:25+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/156997",
+    "accessed_at": "2026-12-03T12:08:25+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134642",
+    "accessed_at": "2026-12-03T12:08:25+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50099",
+    "accessed_at": "2026-12-03T12:08:25+00:00"
+   }
+  ]
+ }
+}
