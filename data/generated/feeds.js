@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-03T05:17:30+00:00",
-  "fetched_at": "2026-12-03T05:17:30+00:00"
+  "checked_at": "2026-12-03T06:17:37+00:00",
+  "fetched_at": "2026-12-03T06:17:37+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-03T05:17:43+00:00",
-  "fetched_at": "2026-12-03T05:17:43+00:00"
+  "checked_at": "2026-12-03T06:17:48+00:00",
+  "fetched_at": "2026-12-03T06:17:48+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-03T05:17:44+00:00",
-  "fetched_at": "2026-12-03T05:17:44+00:00"
+  "checked_at": "2026-12-03T06:17:49+00:00",
+  "fetched_at": "2026-12-03T06:17:49+00:00"
  },
- "generated_at": "2026-12-03T05:17:44+00:00",
+ "generated_at": "2026-12-03T06:17:49+00:00",
  "globes": {
   "data": {
    "top": [
@@ -98,6 +98,11 @@ window.DB.generated = {
     }
    ],
    "market": [
+    {
+     "title": "מצב השווקים: עליות חדות בטוקיו ובסיאול, המשקיעים יחכו לעדות הפומבית של ג'נסן הואנג",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566101",
+     "date": "2026-12-03T05:08:00+00:00"
+    },
     {
      "title": "מאיר שמיר ומשפחת שמלצר מנפיקים אנרגיה, כלל והפועלים גוזרים קופון נאה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565638",
@@ -221,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-03T05:17:32+00:00",
-  "fetched_at": "2026-12-03T05:17:32+00:00"
+  "checked_at": "2026-12-03T06:17:38+00:00",
+  "fetched_at": "2026-12-03T06:17:38+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-03T05:17:33+00:00",
-  "fetched_at": "2026-12-03T05:17:33+00:00"
+  "checked_at": "2026-12-03T06:17:39+00:00",
+  "fetched_at": "2026-12-03T06:17:39+00:00"
  },
  "tv": {
   "data": [
@@ -2636,8 +2641,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-03T05:17:33+00:00",
-  "fetched_at": "2026-12-03T05:17:33+00:00"
+  "checked_at": "2026-12-03T06:17:41+00:00",
+  "fetched_at": "2026-12-03T06:17:41+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2786,8 +2791,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-03T05:17:33+00:00",
-  "fetched_at": "2026-12-03T05:17:33+00:00"
+  "checked_at": "2026-12-03T06:17:41+00:00",
+  "fetched_at": "2026-12-03T06:17:41+00:00"
  },
  "ai": {
   "data": {
@@ -2802,97 +2807,38 @@ window.DB.generated = {
      "translated_by": "google"
     },
     {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/google-is-bringing-ads-to-gemini/",
-     "date": "2026-12-02T10:42:21+00:00",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+     "date": "2026-12-02T20:00:00+00:00",
      "launch": false,
-     "title": "תיראו מופתעים: הפרסומות גם בדרך ל-Gemini של גוגל"
+     "title_en": "The demand for frontier intelligence",
+     "title_he": null,
+     "translated_by": null
     }
    ],
-   "candidates": 14,
+   "candidates": 8,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "גיקטיים"
    ],
-   "tools": [
-    {
-     "title": "Kandinsky ImageSR 2.0",
-     "desc_en": "One-step image enhancement and super-resolution",
-     "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 234,
-     "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
-    },
-    {
-     "title": "Looped transformers: thinking twice with the same weights",
-     "desc_en": "How looped transformers work, tested on tiny models",
-     "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 143,
-     "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
-    },
-    {
-     "title": "MiniMax-H3-Image",
-     "desc_en": "Text-to-image and multi-image editing in 6 steps",
-     "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 433,
-     "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
-    },
-    {
-     "title": "CellGemma Perturbation Studio",
-     "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
-     "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 83,
-     "link": "https://huggingface.co/spaces/google/cellgemma"
-    },
-    {
-     "title": "Krea 2 Turbo Revamped: Image Editor",
-     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
-     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 254,
-     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
-    },
-    {
-     "title": "pi-H3",
-     "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
-     "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 214,
-     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
-    },
-    {
-     "title": "Granite Docling V2 Playground",
-     "desc_en": "Drop a page, get DocLang",
-     "desc_he": "שחרר עמוד, קבל DocLang",
-     "likes": 66,
-     "link": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground"
-    },
-    {
-     "title": "Harness Leaderboard",
-     "desc_en": "Which coding-agent harness should you use for your model?",
-     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 585,
-     "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
-    },
-    {
-     "title": "LTX 2.3 10Eros Image-to-Video",
-     "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
-     "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 316,
-     "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
-    },
-    {
-     "title": "PyBot",
-     "desc_en": "Can Python be a chatbot?",
-     "desc_he": "האם Python יכול להיות צ'אטבוט?",
-     "likes": 121,
-     "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
-    }
-   ]
+   "tools": []
   },
   "ok": true,
-  "checked_at": "2026-12-03T05:17:41+00:00",
-  "fetched_at": "2026-12-03T05:17:41+00:00"
+  "checked_at": "2026-12-03T06:17:47+00:00",
+  "fetched_at": "2026-12-03T06:17:47+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "בזכות שער דרמטי: גם תורג'מן ופיינגולד בחצי גמר המזרח",
+     "link": "https://sports.walla.co.il/item/3878377",
+     "date": "2026-12-03T06:47:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "עילי פיינגולד"
+     ]
+    },
     {
      "title": "דני וולף חגג עם דאבל דאבל, שארפ קבע שיא קריירה",
      "link": "https://www.one.co.il/Article/540582.html?ref=rss",
@@ -2930,7 +2876,7 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "נקודה שחורה: מה לא עבד לבית״ר בסמי עופר?",
+     "title": "נקודה שחורה: מה לא עבד לבית\"ר בסמי עופר?",
      "link": "https://www.one.co.il/Article/540572.html?ref=rss",
      "date": "2026-12-02T22:00:00+00:00",
      "source": "ONE",
@@ -2945,15 +2891,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דני אבדיה"
-     ]
-    },
-    {
-     "title": "50 דק' לעבד, ויאדוליד הודחה מגביע המלך הספרדי",
-     "link": "https://www.one.co.il/Article/540566.html?ref=rss",
-     "date": "2026-12-02T21:23:00+00:00",
-     "source": "ONE",
-     "players": [
-      "תאי עבד"
      ]
     },
     {
@@ -3230,8 +3167,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-03T05:17:37+00:00",
-  "fetched_at": "2026-12-03T05:17:37+00:00"
+  "checked_at": "2026-12-03T06:17:44+00:00",
+  "fetched_at": "2026-12-03T06:17:44+00:00"
  },
  "idf": {
   "data": [
@@ -3263,7 +3200,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-03T05:17:37+00:00",
+  "checked_at": "2026-12-03T06:17:44+00:00",
   "fetched_at": "2026-12-03T04:17:25+00:00"
  },
  "feed_health": {
@@ -3272,43 +3209,43 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-03T05:08:00+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-03T03:58:00+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "newest": "2026-12-03T05:08:00+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-03T03:53:00+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-02T22:21:00+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-03T06:04:00+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "newest": "2026-12-03T06:47:00+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-02T21:47:00+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "newest": "2026-12-03T06:44:00+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-03T05:04:00+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "newest": "2026-12-03T06:03:00+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3320,13 +3257,13 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-01T17:01:46+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-30T17:00:00+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3338,23 +3275,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-03T04:02:36+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-02T11:27:17+00:00",
-    "seen_at": "2026-12-03T05:17:44+00:00",
+    "seen_at": "2026-12-03T06:17:49+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-03T05:17:44+00:00"
+  "checked_at": "2026-12-03T06:17:49+00:00"
  },
  "health_news": {
   "data": [
@@ -3510,7 +3447,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-03T05:17:38+00:00",
-  "fetched_at": "2026-12-03T05:17:38+00:00"
+  "checked_at": "2026-12-03T06:17:45+00:00",
+  "fetched_at": "2026-12-03T06:17:45+00:00"
  }
 };
