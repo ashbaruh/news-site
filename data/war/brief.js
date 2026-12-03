@@ -1,168 +1,156 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-03T12:00:00+02:00",
- "generated_at": "2026-12-03T09:40:25+00:00",
- "model": "gemini-3.8-flash",
+ "slot": "2026-12-03T18:00:00+02:00",
+ "generated_at": "2026-12-03T16:10:15+00:00",
+ "model": "gemini-3.5-flash-lite",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12030940-01",
-     "title": "הסכם שיתוף פעולה בהגנה אזרחית בין איראן לרוסיה",
-     "summary": "ראש ההגנה האזרחית של איראן מסר כי איראן ורוסיה הסכימו להשלים מסמך שיתוף פעולה בתוך חודשיים בעקבות שיחות במוסקבה.",
+     "id": "IRAN-12031610-01",
+     "title": "הסכם שיתוף פעולה בין איראן לסנגל",
+     "summary": "איראן וסנגל חתמו על מזכר הבנות לשיתוף פעולה בתחומי הנפט, הגז, הזיקוק והפטרוכימיה.",
      "axis": "iran",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-03T09:22:19+00:00",
+     "occurred_at": "2026-12-03T12:53:56+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-03T09:22:19+00:00",
-     "last_update_at": "2026-12-03T09:22:19+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-03T12:53:56+00:00",
+     "last_update_at": "2026-12-03T12:53:56+00:00",
+     "what_is_not_verified": "האם ההסכם יומשך או ייושם בפועל.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_irna",
-       "source_root_id": "fh_142eea30dd530ddf",
-       "url": "https://en.irna.ir/news/86339494/Iran-Russia-agree-to-finalize-civil-defense-cooperation-pact",
-       "published_at": "2026-12-03T09:22:19+00:00"
+       "source_root_id": "fh_ffda7409f63b5282",
+       "url": "https://en.irna.ir/news/86339669/Iran-Senegal-sign-MoU-on-oil-petrochemical-sectors",
+       "published_at": "2026-12-03T12:53:56+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12031610-02",
+     "title": "סירוב סוריה להחזיר חובות עבר",
+     "summary": "שר האוצר הסורי הודיע בפרלמנט כי ממשלת סוריה לא תכיר ולא תפרע חובות שהצטברו כלפי איראן ורוסיה בתקופת הנשיא הקודם.",
+     "axis": "iran",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-03T13:05:32+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-03T13:05:32+00:00",
+     "last_update_at": "2026-12-03T13:05:32+00:00",
+     "what_is_not_verified": "תגובת איראן ורוסיה להודעה הרשמית.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_iranintl",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.iranintl.com/en/202612039538",
+       "published_at": "2026-12-03T13:05:32+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12031610-03",
+     "title": "עונש מאסר לאזרח כפול באיראן",
+     "summary": "אזרח בעל אזרחות כפולה של איראן וגרמניה נדון למאסר של למעלה מחמש שנים בכלא בטהראן לאחר שנעצר בשנה שעברה.",
+     "axis": "iran",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-03T11:44:56+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-03T11:44:56+00:00",
+     "last_update_at": "2026-12-03T11:44:56+00:00",
+     "what_is_not_verified": "פרטים מלאים על נסיבות המעצר המדויקות.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_iranintl",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.iranintl.com/en/202612035841",
+       "published_at": "2026-12-03T11:44:56+00:00"
       }
      ],
      "places": [
       {
-       "name": "מוסקבה, רוסיה",
-       "lat": 55.7505,
-       "lon": 37.6175
+       "name": "כלא טהראן הגדול, איראן",
+       "lat": 35.3618,
+       "lon": 51.3193
       }
      ]
-    },
-    {
-     "id": "IRAN-12030940-02",
-     "title": "הצעת חוק בסנאט לעצירת מימון פעולות התקפיות נגד איראן",
-     "summary": "סנאטורים דמוקרטים הגישו הצעה להפסקת מימון הפעולות ההתקפיות של ארצות הברית ואכיפת המצור הימי מול איראן ללא אישור הקונגרס.",
-     "axis": "iran",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-03T06:25:01+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-03T06:25:01+00:00",
-     "last_update_at": "2026-12-03T06:25:01+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_cnbc",
-       "url": "https://t.me/abualiexpress/134661",
-       "published_at": "2026-12-03T06:25:01+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12030940-03",
-     "title": "אזהרת מפקד צבאי איראני מפני תקיפת מתקני אנרגיה",
-     "summary": "מפקד צבאי בכיר באיראן הזהיר כי איראן תפגע בתשתיות ובמסופי נפט באזור אם יותקפו מתקני החשמל, הגז ובתי הזיקוק שלה.",
-     "axis": "iran",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-03T07:51:07+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-03T07:51:07+00:00",
-     "last_update_at": "2026-12-03T07:51:07+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-175",
-       "published_at": "2026-12-03T07:51:07+00:00"
-      }
-     ],
-     "places": []
     }
    ]
   },
   "north": {
    "events": [
     {
-     "id": "NORTH-12030940-01",
-     "title": "עימותים וירי זיקוקים בביירות על ידי תומכי חזבאללה",
-     "summary": "תומכי חזבאללה ירו זיקוקים באופן אינטנסיבי לעבר חיילי צבא לבנון בביירות ונשמע ירי חי באזור הדאחיה.",
+     "id": "NORTH-12031610-01",
+     "title": "התרת תנועת האחים המוסלמים מחוץ לחוק בישראל",
+     "summary": "שר הביטחון הנחה את גורמי המקצוע לגבש המלצות להוצאת תנועת האחים המוסלמים מחוץ לחוק בישראל עקב היותה איום ביטחוני.",
      "axis": "north",
-     "claim_type": "incident",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-03T06:43:32+00:00",
+     "occurred_at": "2026-12-03T12:40:34+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-03T06:43:32+00:00",
-     "last_update_at": "2026-12-03T06:43:32+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-03T12:40:34+00:00",
+     "last_update_at": "2026-12-03T12:40:34+00:00",
+     "what_is_not_verified": "מועד יישום ההמלצות בפועל.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134663",
-       "published_at": "2026-12-03T06:43:32+00:00"
+       "url": "https://t.me/abualiexpress/134681",
+       "published_at": "2026-12-03T12:40:34+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
-      }
-     ]
+     "places": []
     },
     {
-     "id": "NORTH-12030940-02",
-     "title": "פתיחה מחדש של שגרירות סוריה באנקרה",
-     "summary": "סוריה פתחה מחדש את שגרירותה בבירת טורקיה לאחר הפסקה דיפלומטית של כמעט 15 שנים.",
+     "id": "NORTH-12031610-02",
+     "title": "דיווחים על הרוגים סורים בבסיס בסעודיה",
+     "summary": "ארבעה אנשי צבא סורים בכירים, בהם מפקד חיל הים ורמ\"ט חיל הים, נהרגו בתקרית בבסיס צבאי בערב הסעודית.",
      "axis": "north",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-02T00:00:00+00:00",
+     "occurred_at": "2026-12-03T14:46:01+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-03T06:00:36+00:00",
-     "last_update_at": "2026-12-03T06:00:36+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-03T14:46:01+00:00",
+     "last_update_at": "2026-12-03T14:46:01+00:00",
+     "what_is_not_verified": "האם מדובר בתאונת אימונים או בתקיפה מכוונת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_enabbaladi",
+       "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/12/syria-reopens-embassy-in-ankara-after-15-years/",
-       "published_at": "2026-12-03T06:00:36+00:00"
+       "url": "https://t.me/alexmehacarmel/50123",
+       "published_at": "2026-12-03T14:46:01+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "אנקרה, טורקיה",
-       "lat": 39.9208,
-       "lon": 32.854
-      }
-     ]
+     "places": []
     },
     {
-     "id": "NORTH-12030940-03",
-     "title": "הסגרת יועץ לשעבר של אסד מלבנון לצרפת",
-     "summary": "הרשויות בלבנון הסגירו לצרפת יועץ צבאי וביטחוני בכיר לשעבר של בשאר אל-אסד בחשד למעורבות במתקפות נשק כימי.",
+     "id": "NORTH-12031610-03",
+     "title": "הסלמה צפויה במחאות בלבנון",
+     "summary": "מקורות בהנהגת חיזבאללה מסרו כי המחאות בלבנון צפויות להסלים ללא הגבלה החל מיום שישי.",
      "axis": "north",
-     "claim_type": "incident",
+     "claim_type": "assessment",
      "lifecycle": "active",
-     "occurred_at": "2026-12-03T05:55:37+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-03T05:55:37+00:00",
-     "last_update_at": "2026-12-03T05:55:37+00:00",
-     "what_is_not_verified": "מבוסס על מקורות שמסרו לרויטרס",
+     "occurred_at": "2026-12-03T15:29:57+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-03T15:29:57+00:00",
+     "last_update_at": "2026-12-03T15:29:57+00:00",
+     "what_is_not_verified": "היקף ההסלמה בפועל בשטח.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
+       "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-hands-over-former-bashar-al-assad-adviser-france",
-       "published_at": "2026-12-03T05:55:37+00:00"
+       "url": "https://t.me/alexmehacarmel/50126",
+       "published_at": "2026-12-03T15:29:57+00:00"
       }
      ],
      "places": []
@@ -172,65 +160,24 @@ window.DB.war_brief = {
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12030940-01",
+     "id": "UKRAINE-12031610-01",
      "title": "תקיפה רוסית על מרכז קניות בקייב",
-     "summary": "טילים וכטב\"מים רוסיים פגעו במרכז קניות ברובע אובולון בקייב וגרמו למותם של ארבעה בני אדם ולפציעת נוספים.",
+     "summary": "ארבעה בני אדם לפחות נהרגו בתקיפה רוסית שפעה במרכז קניות בבירת אוקראינה קייב.",
      "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-03T00:00:00+00:00",
+     "occurred_at": "2026-12-03T15:55:37+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-03T08:38:25+00:00",
-     "last_update_at": "2026-12-03T08:58:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "fh_a4819119cf543f00",
-       "url": "https://www.ukrinform.net/rubric-ato/4191178-russian-attack-damages-kyiv-shopping-centre-killing-four-and-injuring-others.html",
-       "published_at": "2026-12-03T08:58:00+00:00"
-      },
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "fh_a4819119cf543f00",
-       "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
-       "published_at": "2026-12-03T08:39:00+00:00"
-      },
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "fh_a4819119cf543f00",
-       "url": "https://meduza.io/en/news/2026/12/03/russian-strike-hits-kyiv-shopping-center-killing-four-and-injuring-seven",
-       "published_at": "2026-12-03T08:38:25+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "קייב, אוקראינה",
-       "lat": 50.45,
-       "lon": 30.5241
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12030940-02",
-     "title": "זימון שגריר רוסיה בברלין בעקבות פגיעה בשגרירות בקייב",
-     "summary": "גרמניה זימנה את שגריר רוסיה לאחר שחזית וחלונות מבנה השגרירות שלה בקייב ניזוקו במהלך מתקפה.",
-     "axis": "ukraine",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-03T09:14:40+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-03T09:14:40+00:00",
-     "last_update_at": "2026-12-03T09:14:40+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-03T15:55:37+00:00",
+     "last_update_at": "2026-12-03T15:55:37+00:00",
+     "what_is_not_verified": "מספר הנפגעים המלא הסופי.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_guardian",
-       "source_root_id": "or_afp",
-       "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-       "published_at": "2026-12-03T09:14:40+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/video/2026/dec/03/cctv-shows-the-moment-russia-strikes-shopping-centre-in-ukraine-video",
+       "published_at": "2026-12-03T15:55:37+00:00"
       }
      ],
      "places": [
@@ -238,33 +185,57 @@ window.DB.war_brief = {
        "name": "קייב, אוקראינה",
        "lat": 50.45,
        "lon": 30.5241
-      },
-      {
-       "name": "ברלין, גרמניה",
-       "lat": 52.5174,
-       "lon": 13.3951
       }
      ]
     },
     {
-     "id": "UKRAINE-12030940-03",
-     "title": "הפסקות חשמל בשישה מחוזות באוקראינה בעקבות תקיפות",
-     "summary": "סגן שר האנרגיה באוקראינה הודיע כי תקיפות רוסיות הובילו לניתוקי חשמל בשישה מחוזות ולנפגעים בקרב עובדי אנרגיה.",
+     "id": "UKRAINE-12031610-02",
+     "title": "מחאה גרמנית בעקבות נפילת טיל סמוך לשגרירות",
+     "summary": "גרמניה זימנה את שגריר רוסיה והגישה לו מחאה רשמית בעקבות פגיעת טיל באזור הסמוך לשגרירות גרמניה בקייב.",
+     "axis": "ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-03T13:36:19+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-03T13:36:19+00:00",
+     "last_update_at": "2026-12-03T13:36:19+00:00",
+     "what_is_not_verified": "זהותו המדויקת של השיגור שהגיע לאזור השגרירות.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50120",
+       "published_at": "2026-12-03T13:36:19+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קייב, אוקראינה",
+       "lat": 50.45,
+       "lon": 30.5241
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12031610-03",
+     "title": "תוכנית צרפתית להפחתת ויזות תייר לרוסים",
+     "summary": "צרפת הודיעה לדיפלומטים של האיחוד האירופי כי היא מתכננת לצמצם במחצית את מספר ויזות התייר שיונפקו לאזרחי רוסיה בשנת 2027.",
      "axis": "ukraine",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-03T08:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-03T08:00:00+00:00",
-     "last_update_at": "2026-12-03T08:00:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "occurred_at": "2026-12-03T15:33:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-03T15:33:00+00:00",
+     "last_update_at": "2026-12-03T15:33:00+00:00",
+     "what_is_not_verified": "האם שאר מדינות האיחוד יאמצו צעד דמה.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_pravda_ua",
-       "source_root_id": "fh_eb3f583c03d04331",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065793/",
-       "published_at": "2026-12-03T08:00:00+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065864/",
+       "published_at": "2026-12-03T15:33:00+00:00"
       }
      ],
      "places": []
@@ -274,103 +245,79 @@ window.DB.war_brief = {
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12030940-01",
-     "title": "נפילת שברי טיל חות'י בריאד ופציעת אזרחים",
-     "summary": "ארבעה בני אדם נפצעו באורח קל לאחר ששרידי טיל ששוגר מתימן ויורט פגעו במגדל משרדים בריאד.",
+     "id": "YEMEN-12031610-01",
+     "title": "פגיעת שברי טיל מייורט בבירת סעודיה",
+     "summary": "שברי טיל שיירטו החות'ים נפלו על מגדל משרדים במרכז ריאד, וגרמו לפציעתם של ארבעה בני אדם.",
      "axis": "yemen",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-03T00:00:00+00:00",
+     "occurred_at": "2026-12-03T14:30:46+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-03T02:07:49+00:00",
-     "last_update_at": "2026-12-03T04:41:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-03T14:30:46+00:00",
+     "last_update_at": "2026-12-03T14:30:46+00:00",
+     "what_is_not_verified": "מקור השיגור המדויק מעבר להצהרות על מעורבות חות'ית.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
+       "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
-       "published_at": "2026-12-03T04:41:00+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
-       "published_at": "2026-12-03T04:22:31+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-injured-debris-intercepted-houthi-missile-falls-riyadh-tower",
-       "published_at": "2026-12-03T02:07:49+00:00"
+       "url": "https://www.al-monitor.com/originals/2026/12/attack-hits-centre-saudi-capital-first-time-houthi-war",
+       "published_at": "2026-12-03T14:30:46+00:00"
       }
      ],
      "places": [
       {
-       "name": "ריאד, סעודיה",
+       "name": "ריאד, ערב הסעודית",
        "lat": 24.6389,
        "lon": 46.716
       }
      ]
     },
     {
-     "id": "YEMEN-12030940-02",
-     "title": "הרוגים בתקיפת כטב\"ם חות'י במחוז לאחג'",
-     "summary": "משרד ההסברה התימני הודיע כי ארבעה ילדים נהרגו ושישה נוספים נפצעו מפגיעת כטב\"ם באוהל של עקורים באזור ח'באת א-רג'אא.",
-     "axis": "yemen",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-03T01:13:23+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-03T01:13:23+00:00",
-     "last_update_at": "2026-12-03T01:13:23+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_4def3879661408c1",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-children-killed-houthi-drone-strikes-yemen-displaced-familys-tent",
-       "published_at": "2026-12-03T01:13:23+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "לאחג', תימן",
-       "lat": 13.0578,
-       "lon": 44.8836
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12030940-03",
-     "title": "הודעת האו\"ם על עקירת מאות אלפי תימנים",
-     "summary": "בכיר במנגנון ההומניטרי של האו\"ם מסר למועצת הביטחון כי יותר מ-380 אלף בני אדם נעקרו מבתיהם בתימן מאז חודש אוגוסט.",
+     "id": "YEMEN-12031610-02",
+     "title": "אפשרות למעורבות צבאית פקיסטנית מול החות'ים",
+     "summary": "שר ההגנה של פקיסטן רמז כי צבא ארצו עשוי להיות מעורב בקרוב בעימות של סעודיה מול החות'ים בהגנה על הממלכה.",
      "axis": "yemen",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-03T03:49:31+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-03T03:49:31+00:00",
-     "last_update_at": "2026-12-03T03:49:31+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "occurred_at": "2026-12-03T11:33:14+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-03T11:33:14+00:00",
+     "last_update_at": "2026-12-03T11:33:14+00:00",
+     "what_is_not_verified": "לוח הזמנים המדויק להפעלת הכוחות.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "fh_244044c071b54909",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-official-says-380000-yemenis-displaced-august-fighting-escalates",
-       "published_at": "2026-12-03T03:49:31+00:00"
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/pakistan-hints-imminent-military-action-against-houthis",
+       "published_at": "2026-12-03T11:33:14+00:00"
       }
      ],
-     "places": [
+     "places": []
+    },
+    {
+     "id": "YEMEN-12031610-03",
+     "title": "הרוגים סורים בתקיפה המיוחסת לחות'ים בסעודיה",
+     "summary": "לפחות ארבעה אנשי צבא סורים נהרגו בתקיפה בבסיס צבאי בסעודיה שגורמים שונים ייחסו לפעולה חות'ית.",
+     "axis": "yemen",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-03T11:10:47+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-03T11:10:47+00:00",
+     "last_update_at": "2026-12-03T11:10:47+00:00",
+     "what_is_not_verified": "האחריות המלאה והרשמית של החות'ים לתקרית.",
+     "is_new_in_window": true,
+     "reports": [
       {
-       "name": "תעז, תימן",
-       "lat": 13.5752,
-       "lon": 44.0215
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/four-syrian-military-personnel-killed-houthi-attack-saudi",
+       "published_at": "2026-12-03T11:10:47+00:00"
       }
-     ]
+     ],
+     "places": []
     }
    ]
   }
