@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-03T10:17:25+00:00",
-  "fetched_at": "2026-12-03T10:17:25+00:00"
+  "checked_at": "2026-12-03T11:17:25+00:00",
+  "fetched_at": "2026-12-03T11:17:25+00:00"
  },
  "animals": {
   "data": [
@@ -42,11 +42,25 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-03T10:17:36+00:00",
-  "fetched_at": "2026-12-03T10:17:36+00:00"
+  "checked_at": "2026-12-03T11:17:38+00:00",
+  "fetched_at": "2026-12-03T11:17:38+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "A Sony USB DAC wasn’t on my 2026 hi-fi bingo card, but it could be the perfect Christmas stocking filler",
+    "title_he": "ממיר DAC USB של סוני לא היה ברשימת הציפיות שלי להי-פיי בשנת 2026, אבל הוא יכול להיות המתנה המושלמת למלא את גרב המתנות בחג המולד",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/hi-fi/dacs/a-sony-usb-dac-wasnt-on-my-2026-hi-fi-bingo-card-but-it-could-be-the-perfect-christmas-stocking-filler",
+    "date": "2026-12-03T10:52:58+00:00"
+   },
+   {
+    "title_en": "Samsung Freestyle+ (SP-LFF3H)",
+    "title_he": null,
+    "translated_by": null,
+    "link": "https://www.whathifi.com/tv-home-cinema/projectors/samsung-freestyle-sp-lff3h",
+    "date": "2026-12-03T10:48:56+00:00"
+   },
    {
     "title_en": "\"While CDs are great, if I’m going to actually break out physical media it is records\" – What Hi-Fi? readers argue the case for their favourite physical music format",
     "title_he": "\"אמנם תקליטורים הם נהדרים, אבל אם אני באמת הולך להשתמש במדיה פיזית, אלה יהיו תקליטים\" – קוראי What Hi-Fi? מתווכחים על הפורמט המוזיקלי הפיזי האהוב עליהם",
@@ -60,34 +74,20 @@
     "translated_by": null,
     "link": "https://www.whathifi.com/hi-fi/stereo-systems/psb-iq2",
     "date": "2026-12-02T16:21:51+00:00"
-   },
-   {
-    "title_en": "3 new vinyl movie soundtracks I can’t wait to spin at home this month",
-    "title_he": "3 פסקולי סרטים חדשים על תקליט שאני לא יכול לחכות לשמוע בבית החודש",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/hi-fi/vinyl/3-new-vinyl-movie-soundtracks-i-cant-wait-to-spin-at-home-this-month",
-    "date": "2026-12-02T15:48:32+00:00"
-   },
-   {
-    "title_en": "Is it a question mark? Is it a worm mid-wriggle? No, it's IKEA's latest budget Bluetooth speaker!",
-    "title_he": "האם זה סימן שאלה? האם זו תולעת באמצע התפתלות? לא, זה רמקול הבלוטות' החדש והזול של איקאה!",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/speakers/wireless-speakers/is-it-a-question-mark-is-it-a-worm-mid-wriggle-no-its-ikeas-latest-budget-bluetooth-speaker",
-    "date": "2026-12-02T15:46:20+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-03T10:17:37+00:00",
-  "fetched_at": "2026-12-03T10:17:37+00:00"
+  "checked_at": "2026-12-03T11:17:43+00:00",
+  "fetched_at": "2026-12-03T11:17:43+00:00"
  },
- "generated_at": "2026-12-03T10:17:37+00:00",
+ "generated_at": "2026-12-03T11:17:43+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "עליות חדות בתל אביב: המניה שקופצת ב-10% ומי המדד המוביל",
+     "title": "עליות חדות בתל אביב: רימון מזנקת בחדות, גם פאלו אלטו קופצת",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566046",
-     "date": "2026-12-03T09:57:00+00:00"
+     "date": "2026-12-03T10:50:00+00:00"
     },
     {
      "title": "דיווח: הלחימה בהורמוז הסלימה בשבועות האחרונים - האמריקאים ספגו נזק כבד יותר ממה שפורסם",
@@ -97,14 +97,19 @@
    ],
    "market": [
     {
+     "title": "עליות חדות בתל אביב: רימון מזנקת בחדות, גם פאלו אלטו קופצת",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566046",
+     "date": "2026-12-03T10:50:00+00:00"
+    },
+    {
+     "title": "בדרך לשביתה? ההסתדרות הודיעה על סכסוך עבודה במפעל טבע בכפר סבא",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566155",
+     "date": "2026-12-03T10:28:00+00:00"
+    },
+    {
      "title": "הביטקוין צונח לשפל של יותר משנתיים: החשש החדש שמטלטל את שוק הקריפטו",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566146",
      "date": "2026-12-03T10:01:00+00:00"
-    },
-    {
-     "title": "עליות חדות בתל אביב: המניה שקופצת ב-10% ומי המדד המוביל",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566046",
-     "date": "2026-12-03T09:57:00+00:00"
     },
     {
      "title": "עליות קלות במסחר באירופה, ירידות בחוזים בניו יורק; הביטקוין צונח בחדות",
@@ -172,11 +177,6 @@
      "date": "2026-12-02T18:58:00+00:00"
     },
     {
-     "title": "הקאמבק של שוק הסלולר: כך הגיעו החברות לרווחיות שיא של יותר מעשור",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565611",
-     "date": "2026-12-02T18:45:00+00:00"
-    },
-    {
      "title": "\"כאילו אני לוחש סקופ\": המפגש שלי עם באפט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566028",
      "date": "2026-12-02T18:44:00+00:00"
@@ -212,20 +212,20 @@
      "date": "2026-12-02T12:58:00+00:00"
     },
     {
-     "title": "לפי שווי של 1 מיליארד שקל: הושלמה הנפקת הולנדיה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565954",
-     "date": "2026-12-02T09:31:00+00:00"
-    },
-    {
      "title": "מי הכיר לו את אשתו השנייה וכמה שעות הוא ישן בלילה? 8 עובדות מפתיעות על באפט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001565927",
      "date": "2026-12-02T07:31:00+00:00"
+    },
+    {
+     "title": "נובמבר הסוער הפיל את הגמל והפנסיה – והאם האופטימיות חוזרת בדצמבר?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001565877",
+     "date": "2026-12-02T04:12:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-03T10:17:26+00:00",
-  "fetched_at": "2026-12-03T10:17:26+00:00"
+  "checked_at": "2026-12-03T11:17:27+00:00",
+  "fetched_at": "2026-12-03T11:17:27+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-03T10:17:27+00:00",
-  "fetched_at": "2026-12-03T10:17:27+00:00"
+  "checked_at": "2026-12-03T11:17:28+00:00",
+  "fetched_at": "2026-12-03T11:17:28+00:00"
  },
  "tv": {
   "data": [
@@ -2786,8 +2786,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-03T10:17:29+00:00",
-  "fetched_at": "2026-12-03T10:17:29+00:00"
+  "checked_at": "2026-12-03T11:17:29+00:00",
+  "fetched_at": "2026-12-03T11:17:29+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2936,8 +2936,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-03T10:17:29+00:00",
-  "fetched_at": "2026-12-03T10:17:29+00:00"
+  "checked_at": "2026-12-03T11:17:29+00:00",
+  "fetched_at": "2026-12-03T11:17:29+00:00"
  },
  "ai": {
   "data": {
@@ -2952,33 +2952,31 @@
      "translated_by": "google"
     },
     {
-     "source": "OpenAI",
-     "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-     "date": "2026-12-02T20:00:00+00:00",
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/google-gemini-tasks-israel/",
+     "date": "2026-12-03T08:33:49+00:00",
      "launch": false,
-     "title_en": "The demand for frontier intelligence",
-     "title_he": null,
-     "translated_by": null
+     "title": "גוגל השיקה בישראל את סוכן ה-AI שלה, ועכשיו הוא חינמי"
     }
    ],
-   "candidates": 8,
+   "candidates": 14,
    "failed_sources": [
     "Anthropic",
-    "גיקטיים"
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 236,
+     "likes": 237,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "Looped transformers: thinking twice with the same weights",
      "desc_en": "How looped transformers work, tested on tiny models",
      "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 145,
+     "likes": 146,
      "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
     },
     {
@@ -2992,7 +2990,7 @@
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 90,
+     "likes": 91,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
@@ -3006,8 +3004,15 @@
      "title": "Granite Docling V2 Playground",
      "desc_en": "Drop a page, get DocLang",
      "desc_he": "שחרר עמוד, קבל DocLang",
-     "likes": 68,
+     "likes": 70,
      "link": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground"
+    },
+    {
+     "title": "pi-H3",
+     "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
+     "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
+     "likes": 226,
+     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
      "title": "Harness Leaderboard",
@@ -3017,31 +3022,24 @@
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
-     "title": "pi-H3",
-     "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
-     "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 225,
-     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
-    },
-    {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 319,
+     "likes": 320,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
-     "title": "PyBot",
-     "desc_en": "Can Python be a chatbot?",
-     "desc_he": "האם Python יכול להיות צ'אטבוט?",
-     "likes": 121,
-     "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
+     "title": "Wan2.2 14B Cum explosion lora",
+     "desc_en": "generate a video from an image with a text prompt with text",
+     "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
+     "likes": 114,
+     "link": "https://huggingface.co/spaces/johnnysnowblind/wan2-2-fp8da-aoti-preview-2c-finishing"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-03T10:17:35+00:00",
-  "fetched_at": "2026-12-03T10:17:35+00:00"
+  "checked_at": "2026-12-03T11:17:37+00:00",
+  "fetched_at": "2026-12-03T11:17:37+00:00"
  },
  "abroad": {
   "data": {
@@ -3382,8 +3380,8 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-03T10:17:32+00:00",
-  "fetched_at": "2026-12-03T10:17:32+00:00"
+  "checked_at": "2026-12-03T11:17:33+00:00",
+  "fetched_at": "2026-12-03T11:17:33+00:00"
  },
  "idf": {
   "data": [
@@ -3415,7 +3413,7 @@
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-03T10:17:32+00:00",
+  "checked_at": "2026-12-03T11:17:33+00:00",
   "fetched_at": "2026-12-03T09:17:32+00:00"
  },
  "feed_health": {
@@ -3423,44 +3421,44 @@
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-03T10:14:00+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "newest": "2026-12-03T11:00:00+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-03T09:57:00+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "newest": "2026-12-03T10:50:00+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-03T10:01:00+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-03T07:08:00+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-03T10:59:00+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "newest": "2026-12-03T11:43:00+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-03T10:39:00+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "newest": "2026-12-03T11:53:00+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-03T09:36:00+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "newest": "2026-12-03T10:47:00+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3478,35 +3476,35 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-11-30T17:00:00+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-03T08:33:49+00:00",
-    "seen_at": "2026-12-03T09:17:39+00:00",
+    "newest": "2026-12-03T11:00:08+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-03T04:02:36+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "newest": "2026-12-03T10:52:58+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-02T11:27:17+00:00",
-    "seen_at": "2026-12-03T10:17:37+00:00",
+    "seen_at": "2026-12-03T11:17:43+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-03T10:17:37+00:00"
+  "checked_at": "2026-12-03T11:17:43+00:00"
  },
  "health_news": {
   "data": [
@@ -3662,7 +3660,7 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-03T10:17:33+00:00",
-  "fetched_at": "2026-12-03T10:17:33+00:00"
+  "checked_at": "2026-12-03T11:17:33+00:00",
+  "fetched_at": "2026-12-03T11:17:33+00:00"
  }
 }
