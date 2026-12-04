@@ -1,93 +1,83 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-04T12:00:00+02:00",
- "generated_at": "2026-12-04T09:40:15+00:00",
+ "slot": "2026-12-04T18:00:00+02:00",
+ "generated_at": "2026-12-04T15:40:17+00:00",
  "model": "gemini-3.8-flash",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12040940-01",
-     "title": "פיצוץ מכליות נפט במצר הורמוז",
-     "summary": "חיל הים של משמרות המהפכה הודיע כי שלוש מכליות נפט עלו באש לאחר שפגעו במוקשים ימיים במצר הורמוז.",
-     "axis": "iran",
+     "id": "IRAN-12041540-01",
+     "title": "שריפה במכלית מול חופי איחוד האמירויות",
+     "summary": "מכלית נפגעה משריפה בחדר המנועים כ-9 מיילים ימיים מנמל פוג'יירה, וכמה אנשי צוות נפצעו באירוע.",
+     "axis": "עימות ימי מול איראן",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-04T09:39:43+00:00",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-04T09:39:43+00:00",
-     "last_update_at": "2026-12-04T09:39:43+00:00",
-     "what_is_not_verified": "אין אימות עצמאי מעבר להודעת משמרות המהפכה על מספר כלי השיט שנפגעו ונסיבות הפיצוץ",
+     "first_reported_at": "2026-12-04T13:19:36+00:00",
+     "last_update_at": "2026-12-04T13:19:36+00:00",
+     "what_is_not_verified": "סיבת הדליקה על גבי המכלית טרם אומתה",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_irna",
+       "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86340168/Three-more-oil-tankers-explode-after-hitting-mines-in-Strait",
-       "published_at": "2026-12-04T09:39:43+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/crew-injuries-ship-catches-fire-uaes-fujairah",
+       "published_at": "2026-12-04T13:19:36+00:00"
       }
      ],
      "places": [
       {
-       "name": "מצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
+       "name": "פוג'יירה, איחוד האמירויות",
+       "lat": 25.1245,
+       "lon": 56.3355
       }
      ]
     },
     {
-     "id": "IRAN-12040940-02",
-     "title": "איום איראני בתגובה רשתית על מדינות הסגר הימי",
-     "summary": "בכיר בחיל הים של משמרות המהפכה התריע כי איראן תתייחס למדינות המעורבות בסגר הימי האמריקני כרשת אחת ותגיב בהתאם.",
-     "axis": "iran",
+     "id": "IRAN-12041540-02",
+     "title": "טראמפ התייחס לאפשרות של תקיפות נוספות באיראן",
+     "summary": "נשיא ארצות הברית דונלד טראמפ אמר בראיון כי תקיפות נוספות נגד איראן יהיו בעלות היגיון על רקע המתיחות במצר הורמוז.",
+     "axis": "העימות בין ארה\"ב וישראל לאיראן",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-04T08:30:24+00:00",
+     "occurred_at": "2026-12-04T15:08:12+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-04T08:30:24+00:00",
-     "last_update_at": "2026-12-04T08:30:24+00:00",
-     "what_is_not_verified": "האופי והעיתוי של תגובה איראנית אפשרית",
+     "first_reported_at": "2026-12-04T15:08:12+00:00",
+     "last_update_at": "2026-12-04T15:08:12+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/countries-involved-naval-blockade-will-be-treated-single-network-irgc",
-       "published_at": "2026-12-04T08:30:24+00:00"
+       "source_root_id": "or_newsnation",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-floats-possibility-further-attacks-iran",
+       "published_at": "2026-12-04T15:08:12+00:00"
       }
      ],
      "places": []
-    }
-   ]
-  },
-  "north": {
-   "events": [
+    },
     {
-     "id": "NORTH-12040940-01",
-     "title": "חיילים לבנונים נפצעו בעימותים סמוך לנמל התעופה בביירות",
-     "summary": "שלושה חיילים מצבא לבנון נפגעו מהשלכת רימון יד וירי במהלך הפגנות של תומכי חזבאללה על הכביש המוביל לנמל התעופה בביירות.",
-     "axis": "north",
+     "id": "IRAN-12041540-03",
+     "title": "הפגנות ברחבי לבנון בהובלת חיזבאללה",
+     "summary": "מפגינים התכנסו מחוץ למסגדים בלבנון בעקבות קריאת חיזבאללה למחאה נגד החלטת הממשלה להגביל את העברות הנשק שלו.",
+     "axis": "שלוחות איראן בלבנון",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-04T07:46:37+00:00",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-04T07:46:37+00:00",
-     "last_update_at": "2026-12-04T08:14:56+00:00",
-     "what_is_not_verified": "זהות משליכי הרימון ומבצעי הירי",
+     "first_reported_at": "2026-12-04T12:46:31+00:00",
+     "last_update_at": "2026-12-04T12:46:31+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_anadolu",
+       "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/world/3-lebanese-soldiers-injured-in-attack-near-beirut-airport-amid-hezbollah-protests/4147510",
-       "published_at": "2026-12-04T08:14:56+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-lebanese-soldiers-wounded-grenade-attack-during-beirut-protest",
-       "published_at": "2026-12-04T07:46:37+00:00"
+       "url": "https://www.al-monitor.com/originals/2026/12/anti-government-protesters-gather-across-lebanon-day-rage-called-hezbollah",
+       "published_at": "2026-12-04T12:46:31+00:00"
       }
      ],
      "places": [
@@ -97,219 +87,212 @@ window.DB.war_brief = {
        "lon": 35.5026
       }
      ]
-    },
+    }
+   ]
+  },
+  "north": {
+   "events": [
     {
-     "id": "NORTH-12040940-02",
-     "title": "החזרת גופות קצינים סורים שנהרגו בסעודיה",
-     "summary": "בכירים סורים ושגריר טורקיה קיבלו את גופותיהם של ארבעה קצינים סורים, בהם מפקד חיל הים, שנהרגו באירוע במחנה חיל הים בסעודיה.",
-     "axis": "north",
+     "id": "NORTH-12041540-01",
+     "title": "תקרית אש ופגיעה במסוק קרב בדרום סוריה",
+     "summary": "כוחות צה\"ל תקפו חמושים שזוהו במרחב האבטחה בדרום סוריה, ורחפן צה\"ל הופל ומסוק קרב נפגע קלות מירי נשק קל ונחת ברמת הגולן.",
+     "axis": "לחימה בדרום סוריה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-03T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-04T08:46:34+00:00",
-     "last_update_at": "2026-12-04T08:46:34+00:00",
-     "what_is_not_verified": "קיימת סתירה בדיווחים האם מדובר בתאונת אימונים או בפגיעת תקיפה חותית",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-04T13:42:15+00:00",
+     "last_update_at": "2026-12-04T14:52:23+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_anadolu",
+       "source_id": "src_tg_idf",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/syrian-officials-turkish-ambassador-receive-bodies-of-4-officers-killed-in-saudi-training-accident/4147575",
-       "published_at": "2026-12-04T08:46:34+00:00"
+       "url": "https://t.me/idf_telegram/25779",
+       "published_at": "2026-12-04T14:52:23+00:00"
+      },
+      {
+       "source_id": "src_tg_idf",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/idf_telegram/25775",
+       "published_at": "2026-12-04T13:42:15+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "NORTH-12040940-03",
-     "title": "איומים מחזבאללה כלפי ממשלת לבנון",
-     "summary": "חבר הפרלמנט מטעם חזבאללה איהאב חמאדה איים בעימות נרחב מול שלטונות לבנון בעקבות המחאות ברחובות.",
-     "axis": "north",
+     "id": "NORTH-12041540-02",
+     "title": "שר הביטחון דיווח על סיכול מחבלים בדרום סוריה",
+     "summary": "שר הביטחון ישראל כ\"ץ הודיע כי לפחות ארבעה מחבלים חוסלו בידי כוחות צה\"ל במהלך הפעילות במרחב הביטחון בדרום סוריה.",
+     "axis": "לחימה בדרום סוריה",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-04T07:40:22+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-04T07:40:22+00:00",
-     "last_update_at": "2026-12-04T07:40:22+00:00",
-     "what_is_not_verified": "מידת יישום האיומים בפועל",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-04T14:55:44+00:00",
+     "last_update_at": "2026-12-04T14:55:44+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134716",
-       "published_at": "2026-12-04T07:40:22+00:00"
+       "url": "https://t.me/abualiexpress/134753",
+       "published_at": "2026-12-04T14:55:44+00:00"
       }
      ],
      "places": []
+    },
+    {
+     "id": "NORTH-12041540-03",
+     "title": "ראש ממשלת לבנון הודיע כי ממשלתו לא תיפול",
+     "summary": "ראש ממשלת לבנון נואף סלאם הצהיר כי הפגנות חיזבאללה לא יפילו את ממשלתו, שהחליטה להעביר תיק חומרי נפץ של הארגון למועצה המשפטית.",
+     "axis": "הזירה הפוליטית והביטחונית בלבנון",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-04T14:24:19+00:00",
+     "last_update_at": "2026-12-04T14:24:19+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/lebanon-pm-salam-vows-govt-will-not-fall-amid-hezbollah-protests",
+       "published_at": "2026-12-04T14:24:19+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ביירות, לבנון",
+       "lat": 33.8892,
+       "lon": 35.5026
+      }
+     ]
     }
    ]
   },
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12040940-01",
-     "title": "שריפה והרוגים במרכז למחקר גרעיני בסרוב שברוסיה",
-     "summary": "חמישה בני אדם נהרגו בתקרית שגרמה לשריפה באתר תעשייתי לא-גרעיני של המרכז הפדרלי הגרעיני בסרוב שבמחוז ניז'ני נובגורוד.",
-     "axis": "ukraine",
-     "claim_type": "incident",
+     "id": "UKRAINE-12041540-01",
+     "title": "צבא אוקראינה הכריז על שחרור עשרות יישובים",
+     "summary": "מפקד כוחות הסער המוטסים של אוקראינה הודיע על סיום מבצע התקפי בן עשרה חודשים שבו שוחררו 37 יישובים במחוזות דניפרופטרובסק, דונצק וזפוריז'יה.",
+     "axis": "החזית במזרח ובדרום אוקראינה",
+     "claim_type": "statement",
      "lifecycle": "active",
      "occurred_at": "2026-12-04T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-04T08:23:32+00:00",
-     "last_update_at": "2026-12-04T09:24:27+00:00",
-     "what_is_not_verified": "הסיבה המדויקת לפרוץ השריפה והאם יש קשר לפעילות מלחמתית חיצונית",
+     "first_reported_at": "2026-12-04T12:06:39+00:00",
+     "last_update_at": "2026-12-04T15:31:07+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50154",
+       "published_at": "2026-12-04T12:06:39+00:00"
+      },
+      {
+       "source_id": "src_kyivind",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/ukraines-air-assault-forces-commander-reveals-details-of-operation-whale-which-liberated-37-settlements/",
+       "published_at": "2026-12-04T15:31:07+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "מחוז זפוריז'יה, אוקראינה",
+       "lat": 46.4609,
+       "lon": 34.8643
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12041540-02",
+     "title": "טראמפ התייחס להפלת טילים רוסיים בידי פולין",
+     "summary": "נשיא ארצות הברית דונלד טראמפ אמר בראיון כי אינו מתנגד לכך שפולין תיירט טילים וכטב\"מים רוסיים מעל שטח אוקראינה אם הם מכוונים למרחב נאט\"ו.",
+     "axis": "מעורבות בינלאומית וסיוע צבאי",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-04T14:47:00+00:00",
+     "last_update_at": "2026-12-04T14:47:00+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_newsnation",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066090/",
+       "published_at": "2026-12-04T14:47:00+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "UKRAINE-12041540-03",
+     "title": "רוסיה מאיימת בתגובה בעקבות תמלול שיחה שהוכחש",
+     "summary": "רוסיה איימה בצעדי תגובה נגד בריטניה וצרפת בעקבות תמלול שיחה בין מנהיגי המדינות בנוגע לסיוע לאוקראינה, תמלול ששתי המדינות והאיחוד האירופי הגדירו כמזויף.",
+     "axis": "העימות המדיני והדיפלומטי מול רוסיה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-04T13:51:00+00:00",
+     "last_update_at": "2026-12-04T15:05:18+00:00",
+     "what_is_not_verified": "אמיתות תמלול השיחה שהוכחש לחלוטין על ידי צרפת, בריטניה והאיחוד האירופי",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_guardian",
        "source_root_id": "or_unknown_origin",
        "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-       "published_at": "2026-12-04T09:24:27+00:00"
+       "published_at": "2026-12-04T15:05:18+00:00"
       },
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center",
-       "published_at": "2026-12-04T09:04:51+00:00"
-      },
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/04/nuclear-center-in-sarov-in-russia-s-nizhny-novgorod-region-reports-an-incident-with-serious-consequences",
-       "published_at": "2026-12-04T08:23:32+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "סרוב, רוסיה",
-       "lat": 54.9231,
-       "lon": 43.3427
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12040940-02",
-     "title": "מתקפת כטבמים אוקראינית על מפעל ואתר תחמושת במחוז ניז'ני נובגורוד",
-     "summary": "כוחות אוקראיניים תקפו באמצעות כטבמים את מפעל סברדלוב בדזרז'ינסק ומחסן תחמושת ביוגנץ, וכן נמל ימי במחוז קרסנודאר.",
-     "axis": "ukraine",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-04T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-04T01:12:37+00:00",
-     "last_update_at": "2026-12-04T08:45:18+00:00",
-     "what_is_not_verified": "היקף הנזק המדויק שנגרם לאתרים המותקפים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50149",
-       "published_at": "2026-12-04T01:12:37+00:00"
-      },
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/04/ukrainian-drones-hit-a-military-plant-in-the-nizhny-novgorod-region-and-a-port-in-the-krasnodar-region",
-       "published_at": "2026-12-04T08:45:18+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דזרז'ינסק, רוסיה",
-       "lat": 56.2382,
-       "lon": 43.4617
-      },
-      {
-       "name": "טמריוק, רוסיה",
-       "lat": 45.2824,
-       "lon": 37.3658
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12040940-03",
-     "title": "השבת שליטה אוקראינית בעשרות יישובים",
-     "summary": "מפקד כוחות הסער האוויריים של אוקראינה מסר כי כוחותיו בלמו תוכנית מתקפה רוסית לעבר זפוריז'יה ושחררו 37 יישובים במסגרת מבצע צבאי.",
-     "axis": "ukraine",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-04T08:49:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-04T08:49:00+00:00",
-     "last_update_at": "2026-12-04T08:49:00+00:00",
-     "what_is_not_verified": "אימות עצמאי של מספר היישובים ששוחררו והמצב בשטח",
-     "is_new_in_window": true,
-     "reports": [
       {
        "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066029/",
-       "published_at": "2026-12-04T08:49:00+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066082/",
+       "published_at": "2026-12-04T13:51:00+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "פריז, צרפת",
+       "lat": 48.8535,
+       "lon": 2.3484
+      }
+     ]
     }
    ]
   },
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12040940-01",
-     "title": "יירוט טיל שיוט חותי ששוגר לעבר ריאד",
-     "summary": "מערכות ההגנה האווירית של סעודיה יירטו והשמידו טיל שיוט ששוגר על ידי החותים מתימן לעבר ריאד.",
-     "axis": "yemen",
+     "id": "YEMEN-12041540-01",
+     "title": "דיווח על תקיפה אווירית במחוז תעז",
+     "summary": "כלי תקשורת של החות'ים דיווחו על נפגעים בתקיפה אווירית של כוחות הנתמכים בידי סעודיה במחוז תעז בתימן.",
+     "axis": "הלחימה הפנימית בתימן",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-04T01:02:01+00:00",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-04T01:02:01+00:00",
-     "last_update_at": "2026-12-04T01:27:14+00:00",
-     "what_is_not_verified": "הנזק או הנפגעים מפסולת היירוט אם היו כאלה",
+     "first_reported_at": "2026-12-04T10:37:44+00:00",
+     "last_update_at": "2026-12-04T10:37:44+00:00",
+     "what_is_not_verified": "מספר הנפגעים המדויק וזהותם לא אומתו בדיווח",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-missile-fired-towards-riyadh-intercepted",
-       "published_at": "2026-12-04T01:27:14+00:00"
-      },
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/157085",
-       "published_at": "2026-12-04T01:02:01+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ריאד, סעודיה",
-       "lat": 24.6389,
-       "lon": 46.716
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12040940-02",
-     "title": "מות אזרחית מפגיעת רסיסי מרגמה בתימן",
-     "summary": "אישה נהרגה ממזרחית או ממערב לעיר תעז כתוצאה מרסיסי פגז מרגמה ששיגרו החותים בזמן שרעתה את צאנה.",
-     "axis": "yemen",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-04T07:23:43+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-04T07:23:43+00:00",
-     "last_update_at": "2026-12-04T07:23:43+00:00",
-     "what_is_not_verified": "מקור הירי המדויק ונסיבות הלחימה המקומיות המלאות",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-woman-killed-mortar-shrapnel-government-forces-hit-houthi",
-       "published_at": "2026-12-04T07:23:43+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/airstrike-taiz-takes-casualties-houthi-media",
+       "published_at": "2026-12-04T10:37:44+00:00"
       }
      ],
      "places": [
@@ -317,6 +300,35 @@ window.DB.war_brief = {
        "name": "תעז, תימן",
        "lat": 13.5752,
        "lon": 44.0215
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12041540-02",
+     "title": "גופות קצינים סורים שנהרגו בסעודיה הוחזרו לדמשק",
+     "summary": "ארבעה קצינים סורים שנהרגו במתקפה שיוחסה לחות'ים על בסיס צבאי בסעודיה הובאו לקבורה בטקס בנמל התעופה הבינלאומי בדמשק.",
+     "axis": "תקיפות החות'ים מול סעודיה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-04T11:48:19+00:00",
+     "last_update_at": "2026-12-04T11:48:19+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/four-syrian-officers-killed-saudi-arabia-return-damascus",
+       "published_at": "2026-12-04T11:48:19+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "דמשק, סוריה",
+       "lat": 33.5131,
+       "lon": 36.3096
       }
      ]
     }
