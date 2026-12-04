@@ -2,186 +2,298 @@
 window.DB = window.DB || {};
 window.DB.war_published = {
  "yemen": {
-  "draft": "drafts/yemen/2026-12-03T1208__yemen-202612031208.json",
+  "draft": "drafts/yemen/2026-12-04T0125__yemen-202612040125.json",
   "analysis": {
    "contract_version": 1,
    "arena": "yemen",
-   "generated_at": "2026-12-03T12:08:25+00:00",
+   "generated_at": "2026-12-04T01:25:06+00:00",
    "window": {
-    "from": "2026-12-02T12:08:25+00:00",
-    "to": "2026-12-03T12:08:25+00:00"
+    "from": "2026-12-03T01:25:06+00:00",
+    "to": "2026-12-04T01:25:06+00:00"
    },
    "model": {
-    "name": "gemini-3.5-flash-lite",
-    "run_id": "yemen-202612031208"
+    "name": "gemini-3.8-flash",
+    "run_id": "yemen-202612040125"
    },
-   "summary": "הלחימה בתימן ובמרחב הסובב אותה מתאפיינת בהסלמה עמוקה, הכוללת שיגורי טילים וכטב\"מים מצד החות'ים לעבר סעודיה ופעילות צבאית עצימה בתוך תימן הגורמת לעקירת מאות אלפים. סעודיה ובעלות בריתה נערכות מול האיומים באמצעות שיתופי פעולה הגנתיים אזוריים ותגבור כוחות, בעוד המתיחות מתרחבת גם למרחב הימי בים האדום ובבאב אל-מנדב.",
+   "summary": "העימות בין תנועת אנצאר אללה לבין הקואליציה בהובלת ערב הסעודית והממשלה התימנית מסלים באופן חד, תוך הרחבת טווח הפגיעה של הארגון למרכז הבירה ריאד ולמחנות צבאיים בדרום סעודיה שבהם נהרגו קצינים זרים. במקביל, הלחימה הקרקעית בתוך תימן מתעצמת סביב מחוז תעיז ומחריפה את גלי העקירה והמשבר ההומניטרי. בתגובה להסלמה, סעודיה מקדמת שיתופי פעולה צבאיים חיצוניים וקולטת תגבורות ממדינות שותפות להגנת גבולותיה.",
    "fronts": [
     {
-     "name": "חזית סעודיה-החות'ים",
-     "status": "פעילה והסלמה בשיגורים לעבר ריאד"
+     "name": "חזית תימן - עומק סעודיה",
+     "status": "הסלמה משמעותית עם שיגורי טילים לעבר מרכז ריאד ותקיפת בסיסים ואתרים בדרום הממלכה."
     },
     {
-     "name": "חזית פנים תימן",
-     "status": "לחימה קרקעית עצימה ועקירת תושבים נרחבת"
+     "name": "חזית פנים תימן (תעיז ולאחג')",
+     "status": "קרבות עזים, הידוק המצור על תעיז ועקירה המונית של מאות אלפי אזרחים."
     },
     {
-     "name": "הזירה הימית בים האדום ובבאב אל-מנדב",
-     "status": "מאבק שליטה ואיומים על נתיבי שיט"
+     "name": "הזירה הימית בים האדום",
+     "status": "שיבושים מתמשכים בנתיבי השיט הגורמים להסטת מטענים ודיונים בין-לאומיים על הגנת ימאים."
     }
    ],
    "events": [
     {
-     "id": "YEMEN-12031208-01",
-     "title": "נפילת שברי טיל שיוט חות'י בריאד",
-     "summary": "שברי טיל שיוט שיורטו נפלו על מגדל משרדים בריאד וגרמו לפציעתם של ארבעה בני אדם.",
-     "axis": "ציר סעודיה-החות'ים",
+     "id": "YEMEN-12040125-01",
+     "title": "פגיעת שברי טיל במגדל משרדים בריאד",
+     "summary": "רסיסים של טיל ששוגר על ידי תנועת אנצאר אללה ויורט גרמו לפגיעה במגדל משרדים בשכונת אל-עולייא במרכז ריאד ולפציעת ארבעה בני אדם.",
+     "axis": "תימן - ערב הסעודית",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-03T00:00:00+00:00",
+     "occurred_at": "2026-12-03T01:59:00+03:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-03T00:12:51+00:00",
-     "last_update_at": "2026-12-03T07:51:07+00:00",
-     "what_is_not_verified": "היקף הנזק המלא והמבנה המדויק שנפגע אינם מאומתים במלואם מעבר לדיווחים הרשמיים.",
-     "is_new_in_window": true,
+     "first_reported_at": "2026-12-03T01:03:33+00:00",
+     "last_update_at": "2026-12-04T01:02:01+00:00",
+     "what_is_not_verified": "בדיווח ראשוני נטען כי מגדל הממלכה נפגע, בעוד דיווחים אחרים ציינו את מגדל א-תעאווניה; כמו כן לא אומת סוג הטיל המדויק.",
+     "is_new_in_window": false,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "fh_04700dbd3d8e7c63",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-175",
-       "published_at": "2026-12-03T07:51:07+00:00"
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/157085",
+       "published_at": "2026-12-04T01:02:01+00:00"
+      },
+      {
+       "source_id": "src_france24",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+       "published_at": "2026-12-03T22:39:23+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/houthis-say-they-were-behind-syrian-troop-deaths-saudi-arabia",
+       "published_at": "2026-12-03T19:44:32+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/houthi-attack-hits-downtown-riyadh-first-time-yemen-war",
+       "published_at": "2026-12-03T17:36:14+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/attack-hits-centre-saudi-capital-first-time-houthi-war",
+       "published_at": "2026-12-03T14:30:46+00:00"
       },
       {
        "source_id": "src_guardian",
-       "source_root_id": "fh_cbc04099eb924a49",
+       "source_root_id": "or_unknown_origin",
        "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
        "published_at": "2026-12-03T04:22:31+00:00"
       },
       {
-       "source_id": "src_mee",
-       "source_root_id": "fh_6d52b854e64b9102",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-injured-debris-intercepted-houthi-missile-falls-riyadh-tower",
-       "published_at": "2026-12-03T02:07:49+00:00"
-      },
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "fh_e2288b0d513bdae7",
-       "url": "https://www.sabanew.net/viewstory/156998",
-       "published_at": "2026-12-03T00:38:30+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_0dd4b4fafe02f6c3",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-intercepted-houthi-missile-falls-over-riyadh-office-tower",
-       "published_at": "2026-12-03T00:12:51+00:00"
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50110",
+       "published_at": "2026-12-03T01:03:33+00:00"
       }
      ],
      "places": [
       {
-       "name": "ריאד, סעודיה",
+       "name": "ריאד, ערב הסעודית",
        "lat": 24.6389,
        "lon": 46.716
       }
      ]
     },
     {
-     "id": "YEMEN-12031208-02",
-     "title": "פגיעת כטב\"ם חות'י במשפחת עקורים בלחיג'",
-     "summary": "פגיעת כטב\"ם חות'י באוהל של משפחה עקורה במחוז לחג' גרמה למותם של ארבעה ילדים ולפציעתם של שישה נוספים.",
-     "axis": "ציר תימן המקומי",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-02T23:52:53+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-02T23:52:53+00:00",
-     "last_update_at": "2026-12-03T07:51:07+00:00",
-     "what_is_not_verified": "לא צוינו פרטים נוספים מעבר להודעת משרד ההדעות התימני.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_yemeni_ministry_of_information",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-175",
-       "published_at": "2026-12-03T07:51:07+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_yemeni_ministry_of_information",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-children-killed-houthi-drone-strikes-yemen-displaced-familys-tent",
-       "published_at": "2026-12-03T01:13:23+00:00"
-      },
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "or_yemeni_ministry_of_information",
-       "url": "https://www.sabanew.net/viewstory/156997",
-       "published_at": "2026-12-02T23:52:53+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "YEMEN-12031208-03",
-     "title": "הפלת כטב\"ם סיור במחוז צעדה",
-     "summary": "החות'ים טענו שהפילו כטב\"ם סיור ישראלי מסוג אורביטר במרחב האווירי של מחוז צעדה.",
-     "axis": "הזירה הישראלית",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-02T15:40:50+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-02T15:40:50+00:00",
-     "last_update_at": "2026-12-02T18:22:28+00:00",
-     "what_is_not_verified": "טענת ההפילה והגורם המפעיל של הכטב\"ם לא אומתו בידי גורם ישראלי או חיצוני בלתי תלוי.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain",
-       "published_at": "2026-12-02T18:22:28+00:00"
-      },
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50099",
-       "published_at": "2026-12-02T17:39:47+00:00"
-      },
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134642",
-       "published_at": "2026-12-02T15:40:50+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "YEMEN-12031208-04",
-     "title": "תאונת אימונים בבסיס ימי בסעודיה בה נהרגו קצינים סורים",
-     "summary": "מספר קצינים סורים נהרגו ונפצעו בתאונה במהלך תרגיל צבאי בבסיס ימי בסעודיה.",
-     "axis": "ציר סעודיה-סוריה",
+     "id": "YEMEN-12040125-02",
+     "title": "מותם של קצינים בכירים מסוריה בבסיס בסעודיה",
+     "summary": "מפקד כוחות הצי של סוריה וקצינים נוספים נהרגו בתקרית בבסיס צבאי בסעודיה, על רקע נוכחות משלחת צבאית סורית במדינה.",
+     "axis": "תימן - ערב הסעודית",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-03T00:00:00+00:00",
      "is_ongoing": false,
      "first_reported_at": "2026-12-03T11:10:47+00:00",
-     "last_update_at": "2026-12-03T11:10:47+00:00",
-     "what_is_not_verified": "מספר ההרוגים המדויק וסיבת התאונה המדויקת לא פורטו במלואם.",
+     "last_update_at": "2026-12-03T21:07:23+00:00",
+     "what_is_not_verified": "סיבת המוות שנויה במחלוקת: משרדי ההגנה של סוריה וסעודיה טוענים שמדובר בתאונת אימונים, בעוד תנועת אנצאר אללה וגורמי מודיעין מערביים טוענים לפגיעת טיל או תקיפה אווירית.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/news/why-was-syrias-navy-chief-saudi-arabia-and-what-does-death-mean-yemen-war",
+       "published_at": "2026-12-03T21:07:23+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/houthis-say-they-were-behind-syrian-troop-deaths-saudi-arabia",
+       "published_at": "2026-12-03T19:44:32+00:00"
+      },
+      {
+       "source_id": "src_bbc",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-03T19:10:57+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/evening-update-35",
+       "published_at": "2026-12-03T17:08:44+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/houthis-say-saudi-syrian-officers-killed-new-wave-attacks",
+       "published_at": "2026-12-03T16:56:19+00:00"
+      },
+      {
+       "source_id": "src_ynet",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ynet.co.il/news/article/ryhr7f1lqe",
+       "published_at": "2026-12-03T16:36:04+00:00"
+      },
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50123",
+       "published_at": "2026-12-03T14:46:01+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/four-syrian-military-personnel-killed-houthi-attack-saudi",
+       "published_at": "2026-12-03T11:10:47+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ג'אזאן, ערב הסעודית",
+       "lat": 16.8947,
+       "lon": 42.558
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12040125-03",
+     "title": "יירוט כלי טיס בלתי מאויש בדרום סעודיה",
+     "summary": "הקואליציה הפועלת בתימן דיווחה על יירוט והשמדה של כטב\"ם ששוגר על ידי תנועת אנצאר אללה לעבר האזור הדרומי בממלכה.",
+     "axis": "תימן - ערב הסעודית",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-03T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-03T17:20:00+00:00",
+     "last_update_at": "2026-12-03T18:13:50+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-houthi-drone-targeting-saudi-arabia",
+       "published_at": "2026-12-03T18:13:50+00:00"
+      },
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/157069",
+       "published_at": "2026-12-03T17:20:00+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "YEMEN-12040125-04",
+     "title": "הסלמת הלחימה והעקירה במחוזות תעיז ולאחג'",
+     "summary": "החרפת העימותים והמצור סביב תעיז הובילו לעקירתם של למעלה מ-429 אלף תושבים בארבעה חודשים ולהשבתת עשרות בתי חולים במחוז.",
+     "axis": "פנים תימן",
+     "claim_type": "data",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-03T17:08:44+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-03T17:08:44+00:00",
+     "last_update_at": "2026-12-03T18:06:28+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_newarab",
-       "source_root_id": "fh_dffc5801eff0e5be",
-       "url": "https://www.newarab.com/news/several-syrian-officers-killed-military-exercise-saudi",
-       "published_at": "2026-12-03T11:10:47+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/yemen-renewed-fighting-displaces-429000-people-four-months",
+       "published_at": "2026-12-03T18:06:28+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/evening-update-35",
+       "published_at": "2026-12-03T17:08:44+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "תעיז, תימן",
+       "lat": 13.5752,
+       "lon": 44.0215
+      },
+      {
+       "name": "לאחג', תימן",
+       "lat": 13.0578,
+       "lon": 44.8836
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12040125-05",
+     "title": "הפגזת שכונת מגורים במערב תעיז",
+     "summary": "אישה קשישה נהרגה כתוצאה מהפגזה המיוחסת לאנצאר אללה על אזור מגורים במערב העיר תעיז.",
+     "axis": "פנים תימן",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-03T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-03T17:19:45+00:00",
+     "last_update_at": "2026-12-03T17:19:45+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/157068",
+       "published_at": "2026-12-03T17:19:45+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "תעיז, תימן",
+       "lat": 13.5752,
+       "lon": 44.0215
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12040125-06",
+     "title": "הגעת כוחות צבא מפקיסטן לסעודיה והצהרת גיבוי",
+     "summary": "שר ההגנה של פקיסטן הצהיר על מחויבות להגנת סעודיה מפני תקיפות אנצאר אללה בעקבות פריסת יחידות צבא פקיסטניות בשטח הממלכה.",
+     "axis": "תימן - ערב הסעודית",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-03T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-03T11:33:14+00:00",
+     "last_update_at": "2026-12-03T11:33:14+00:00",
+     "what_is_not_verified": "היקף הכוחות, תפקידם המבצעי המדויק והשאלה האם ישתתפו בפעילות קרבית ישירה נותרו לא מוגדרים.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/pakistan-hints-imminent-military-action-against-houthis",
+       "published_at": "2026-12-03T11:33:14+00:00"
       }
      ],
      "places": []
     }
    ],
    "not_verified": [
-    "תפקידם המבצעי המדויק, היקפם ומשך שהותם של כוחות הצבא הפקיסטניים שהגיעו לסעודיה",
-    "הפרטים המלאים והמספר המדויק של קצינים סורים שנהרגו בתאונה בסעודיה",
-    "הטענה החות'ית בדבר הפלת כטב\"ם ישראלי מסוג אורביטר בשמי צעדה"
+    "נסיבות מותם המדויקות של מפקד הצי הסורי וקציניו בסעודיה (תאונת אימונים לפי דמשק וריאד לעומת תקיפת טילים חות'ית לפי צנעא וגורמים מערביים)",
+    "מספר הנפגעים וההרוגים הסורים המדויק בתקרית בבסיס הצבאי",
+    "זהות המגדל הספציפי שנפגע בריאד (הדיווח הראשוני על מגדל הממלכה לעומת מגדל א-תעאווניה)",
+    "מידת המעורבות הקרבית הישירה של יחידות צבא פקיסטן שנפרסו בסעודיה"
    ],
    "map": {
     "confidence": "low",
@@ -192,95 +304,133 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.2645,
+     "value": 3.2668,
      "unit": "ILS",
-     "change_pct": 0.65,
+     "change_pct": 0.07,
      "source_id": "src_ecb",
-     "as_of": "2026-12-02T15:00:00+00:00"
+     "as_of": "2026-12-03T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
-     "actor": "החות'ים (אנצאר אללה)",
+     "actor": "אנצאר אללה (החות'ים)",
      "declared": [
-      "תמיכה בפלסטינים והמשך התקיפות נגד ישראל וסעודיה",
-      "התנגדות לנוכחות זרה בים האדום ובבאב אל-מנדב"
+      "תקיפה ביד ברזל של כל כוח צבאי זר המשתתף בפעולות לצד סעודיה",
+      "המשך פגיעה במטרות צבאיות, שדות תעופה ואתרי אנרגיה בעומק שטח סעודיה"
      ],
      "inferred": [
-      "הפעלת לחץ צבאי וכלכלי על סעודיה כדי לשבש את שיתופי הפעולה האזוריים שלה",
-      "ביסוס שליטה בנתיבי השיט החיוניים ובשטחים נרחבים בתימן"
+      "הרתעת מדינות נוספות מהצטרפות לקואליציה הצבאית של ריאד",
+      "הפעלת לחץ כלכלי ופסיכולוגי על סעודיה באמצעות פגיעה בעיר הבירה"
      ],
      "forecast": [
-      "המשך שיגורי טילים וכטב\"מים לעבר יעדים בסעודיה ובמרחב הימי",
-      "הגברת הלחימה הקרקעית בתוך תימן למרות המצוקה ההומניטרית"
+      "המשך ניסיונות תקיפה ארוכי טווח באמצעות טילים וכטב\"מים נגד תשתיות ומטרות איכות בסעודיה",
+      "החרפת הלחץ הצבאי על מובלעות הממשלה התימנית במחוז תעיז"
      ]
     },
     {
-     "actor": "סעודיה",
+     "actor": "ערב הסעודית והקואליציה",
      "declared": [
-      "הגנה על ריבונות ממלכת סעודיה ושלמותה הטריטוריאלית",
-      "בניית שיתופי פעולה הגנתיים אזוריים ובינלאומיים"
+      "יירוט וסיכול איומי טילים וכטב\"מים להגנה על ריבונות הממלכה וביטחונה",
+      "הקמת ועדת חקירה משותפת עם סוריה לבחינת נסיבות מות הקצינים"
      ],
      "inferred": [
-      "בלימת ההשפעה והאיומים מצד החות'ים על תשתיות הליבה של הממלכה",
-      "חיזוק קשרים ביטחוניים עם שותפות כמו פקיסטן ומדינות האזור"
+      "בניית קואליציה צבאית רחבה יותר בסיוע בעלות ברית כמו פקיסטן וסוריה לחלוקת נטל ההגנה",
+      "מזעור פגיעה תדמיתית במעמדה כמרכז עסקים ותיירות בטוח"
      ],
      "forecast": [
-      "הרחבת פריסת הכוחות הזרים והמקומיים בשטח סעודיה לצורכי הגנה",
-      "הגנה על נתיבי המסחר והיציבות באזור באב אל-מנדב"
+      "הגברת הפעילות של מערכי ההגנה האווירית והרחבת פריסת כוחות זרים בשטח הממלכה",
+      "המשך גיחות אוויריות ותקיפות תגמול נגד ריכוזי כוחות חות'יים בתימן"
+     ]
+    },
+    {
+     "actor": "ממשלת תימן",
+     "declared": [
+      "הסרת המצור של אנצאר אללה מעל העיר תעיז ופתיחת מסדרונות הומניטריים",
+      "השבת סמכויות המדינה והגברת המודעות הבין-לאומית לסכנת הארגון"
+     ],
+     "inferred": [
+      "השגת סיוע תקציבי וצבאי חיצוני על רקע המשבר ההומניטרי והקריסה הכלכלית"
+     ],
+     "forecast": [
+      "המשך התכתשויות וקרבות מקומיים לבלימת התקדמות החות'ים בחזיתות תעיז ולאחג'"
      ]
     }
    ],
    "sources_cited": [
     {
+     "source_id": "src_almonitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/attack-hits-centre-saudi-capital-first-time-houthi-war",
+     "accessed_at": "2026-12-04T01:25:06+00:00"
+    },
+    {
+     "source_id": "src_bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+     "accessed_at": "2026-12-04T01:25:06+00:00"
+    },
+    {
+     "source_id": "src_france24",
+     "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+     "accessed_at": "2026-12-04T01:25:06+00:00"
+    },
+    {
      "source_id": "src_guardian",
      "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
-     "accessed_at": "2026-12-03T12:08:25+00:00"
+     "accessed_at": "2026-12-04T01:25:06+00:00"
     },
     {
      "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-children-killed-houthi-drone-strikes-yemen-displaced-familys-tent",
-     "accessed_at": "2026-12-03T12:08:25+00:00"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/evening-update-35",
+     "accessed_at": "2026-12-04T01:25:06+00:00"
     },
     {
      "source_id": "src_newarab",
-     "url": "https://www.newarab.com/news/several-syrian-officers-killed-military-exercise-saudi",
-     "accessed_at": "2026-12-03T12:08:25+00:00"
+     "url": "https://www.newarab.com/news/pakistan-hints-imminent-military-action-against-houthis",
+     "accessed_at": "2026-12-04T01:25:06+00:00"
     },
     {
      "source_id": "src_saba_aden",
-     "url": "https://www.sabanew.net/viewstory/156997",
-     "accessed_at": "2026-12-03T12:08:25+00:00"
-    },
-    {
-     "source_id": "src_tg_abualiexpress",
-     "url": "https://t.me/abualiexpress/134642",
-     "accessed_at": "2026-12-03T12:08:25+00:00"
+     "url": "https://www.sabanew.net/viewstory/157068",
+     "accessed_at": "2026-12-04T01:25:06+00:00"
     },
     {
      "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/50099",
-     "accessed_at": "2026-12-03T12:08:25+00:00"
+     "url": "https://t.me/alexmehacarmel/50123",
+     "accessed_at": "2026-12-04T01:25:06+00:00"
+    },
+    {
+     "source_id": "src_ynet",
+     "url": "https://www.ynet.co.il/news/article/ryhr7f1lqe",
+     "accessed_at": "2026-12-04T01:25:06+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-02T19:02:52+00:00",
+  "previous_generated_at": "2026-12-03T12:08:25+00:00",
   "changes": {
-   "YEMEN-12031208-01": {
-    "kind": "new"
-   },
-   "YEMEN-12031208-02": {
-    "kind": "new"
-   },
-   "YEMEN-12031208-03": {
-    "kind": "same",
-    "from": "shared_root",
+   "YEMEN-12040125-01": {
+    "kind": "down",
+    "from": "verified",
     "to": "shared_root",
-    "prev": "הפלת כטב\"ם ישראלי מעל סעדה",
+    "prev": "נפילת שברי טיל שיוט חות'י בריאד",
     "score": 1.0
    },
-   "YEMEN-12031208-04": {
+   "YEMEN-12040125-02": {
+    "kind": "same",
+    "from": "initial",
+    "to": "shared_root",
+    "prev": "תאונת אימונים בבסיס ימי בסעודיה בה נהרגו קצינים סורים",
+    "score": 0.65
+   },
+   "YEMEN-12040125-03": {
+    "kind": "new"
+   },
+   "YEMEN-12040125-04": {
+    "kind": "new"
+   },
+   "YEMEN-12040125-05": {
+    "kind": "new"
+   },
+   "YEMEN-12040125-06": {
     "kind": "new"
    }
   }
@@ -1216,78 +1366,86 @@ window.DB.war_published = {
   }
  },
  "north": {
-  "draft": "drafts/north/2026-12-03T1250__north-202612031250.json",
+  "draft": "drafts/north/2026-12-04T0127__north-202612040127.json",
   "analysis": {
    "contract_version": 1,
    "arena": "north",
-   "generated_at": "2026-12-03T12:50:41+00:00",
+   "generated_at": "2026-12-04T01:27:36+00:00",
    "window": {
-    "from": "2026-12-02T12:50:41+00:00",
-    "to": "2026-12-03T12:50:41+00:00"
+    "from": "2026-12-03T01:27:36+00:00",
+    "to": "2026-12-04T01:27:36+00:00"
    },
    "model": {
     "name": "gemini-3.5-flash-lite",
-    "run_id": "north-202612031250"
+    "run_id": "north-202612040127"
    },
-   "summary": "הזירה הצפונית מתאפיינת במתיחות פנים-לבנונית סביב הניסיונות של ממשלת לבנון להעמיד לדין פעילים של חיזבאללה בגין החזקת חומרי נפץ, המלווה בעימותים של תומכי הארגון עם צבא לבנון לצד חילופי אש בגבול ישראל-לבנון. במקביל, מתקיימת התקרבות דיפלומטית בין סוריה לטורקיה עם פתיחת השגרירות הסורית באנקרה, והעמקת קשרים צבאיים בין דמשק לריאד.",
+   "summary": "בזירה הצפונית, מתח פנימי עמוק מטלטל את לבנון על רקע עימותים והפגנות של תומכי חיזבאללה נגד צעדי הממשלה בנוגע לסוגיית הנשק וחקירת חומרי הנפץ. במקביל, סוריה וטורקיה ממשיכות לשקם את יחסיהן הדיפלומטיים עם פתיחת השגרירות הסורית באנקרה, בעוד ישראל עוקבת בדאגה אחר ההתפתחויות האזוריות והשפעתן על מאזן הכוחות.",
    "fronts": [
     {
-     "name": "חזית לבנון-ישראל",
-     "status": "פעילה"
+     "name": "החזית הלבנונית",
+     "status": "פעילה ומתוחה עקב עימותים פנימיים בין המדינה לחיזבאללה"
     },
     {
-     "name": "הזירה הפנים-לבנונית",
-     "status": "מתוחה ומתעמתת"
-    },
-    {
-     "name": "ציר סוריה-טורקיה",
-     "status": "מתחמם דיפלומטית"
+     "name": "החזית הסורית-טורקית",
+     "status": "נורמליזציה דיפלומטית ושיתופי פעולה ביטחוניים"
     }
    ],
    "events": [
     {
-     "id": "NORTH-12031250-01",
-     "title": "עימותים והפגנות בביירות סביב תיק חומרי הנפץ של חיזבאללה",
-     "summary": "החלטת ממשלת לבנון להעביר את תיק משאית הנפץ של חיזבאללה לבית המשפט העליון הובילה להפגנות, חסימות כבישים ועימותים בין תומכי חיזבאללה לכוחות צבא לבנון.",
+     "id": "NORTH-12040127-01",
+     "title": "הפגנות ועימותים סביב נמל התעופה בביירות",
+     "summary": "תומכי חיזבאללה חוסמים כבישים, מתעמתים עם כוחות הצטח ומקיימים מצעדים חמושים ומחאות במשך מספר ימים סביב נמל התעופה בביירות בעקבות חקירת משאית חומרי נפץ והחלטת הממשלה.",
      "axis": "לבנון",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-02T00:00:00+00:00",
+     "occurred_at": "2026-12-03T18:55:30+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-02T21:46:33+00:00",
-     "last_update_at": "2026-12-03T12:09:07+00:00",
-     "what_is_not_verified": "מספר נפגעים מדויק אינו מאומת",
+     "first_reported_at": "2026-12-03T18:55:30+00:00",
+     "last_update_at": "2026-12-04T00:51:48+00:00",
+     "what_is_not_verified": "הטענות על קיומן של הוראות משגרירות זרות שמכוונות את הרשויות אינן מאומתות.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "or_mee_correspondent",
-       "url": "https://www.middleeasteye.net/news/hezbollah-draws-red-line-lebanon-pushes-ahead-explosive-case",
-       "published_at": "2026-12-03T12:09:07+00:00"
-      },
-      {
        "source_id": "src_israelhayom",
-       "source_root_id": "or_mee_correspondent",
-       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21989477",
-       "published_at": "2026-12-03T10:53:13+00:00"
+       "source_root_id": "fh_f259ccccda306695",
+       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21995390",
+       "published_at": "2026-12-04T00:51:48+00:00"
       },
       {
-       "source_id": "src_newarab",
-       "source_root_id": "or_mee_correspondent",
-       "url": "https://www.newarab.com/news/tit-tat-strikes-between-saudi-arabia-and-yemens-houthis",
-       "published_at": "2026-12-03T07:39:14+00:00"
+       "source_id": "src_tg_carmel",
+       "source_root_id": "fh_f259ccccda306695",
+       "url": "https://t.me/alexmehacarmel/50147",
+       "published_at": "2026-12-04T00:42:51+00:00"
       },
       {
-       "source_id": "src_tg_lelotsenzura",
-       "source_root_id": "or_mee_correspondent",
-       "url": "https://t.me/lelotsenzura/95199",
-       "published_at": "2026-12-02T22:54:20+00:00"
+       "source_id": "src_aljazeera",
+       "source_root_id": "fh_f259ccccda306695",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+       "published_at": "2026-12-04T00:35:06+00:00"
       },
       {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_mee_correspondent",
-       "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-protest-beirut-second-evening",
-       "published_at": "2026-12-02T21:46:33+00:00"
+       "source_id": "src_tg_carmel",
+       "source_root_id": "fh_f259ccccda306695",
+       "url": "https://t.me/alexmehacarmel/50146",
+       "published_at": "2026-12-03T23:44:09+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "fh_f259ccccda306695",
+       "url": "https://t.me/abualiexpress/134709",
+       "published_at": "2026-12-03T20:30:47+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "fh_f259ccccda306695",
+       "url": "https://t.me/abualiexpress/134704",
+       "published_at": "2026-12-03T19:52:07+00:00"
+      },
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "fh_f259ccccda306695",
+       "url": "https://english.almanar.com.lb/article/158597/",
+       "published_at": "2026-12-03T18:55:30+00:00"
       }
      ],
      "places": [
@@ -1295,55 +1453,21 @@ window.DB.war_published = {
        "name": "ביירות, לבנון",
        "lat": 33.8892,
        "lon": 35.5026
-      },
-      {
-       "name": "בעבּדא, לבנון",
-       "lat": 33.8336,
-       "lon": 35.5446
       }
      ]
     },
     {
-     "id": "NORTH-12031250-02",
-     "title": "תקיפות והפגזות של כוחות צבא ישראל בדרום לבנון",
-     "summary": "כוחות צבא ישראל ביצעו ירי ארטילרי, אש מקלעים ותנועת כלי רכב צבאיים במספר מרחבים בדרום לבנון.",
-     "axis": "לבנון",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-03T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-03T09:57:34+00:00",
-     "last_update_at": "2026-12-03T09:57:34+00:00",
-     "what_is_not_verified": "היקף הנזק המלא אינו מפורט",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "or_al_manar_correspondents",
-       "url": "https://english.almanar.com.lb/article/158397/",
-       "published_at": "2026-12-03T09:57:34+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דרום לבנון",
-       "lat": 33.2481,
-       "lon": 35.5119
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12031250-03",
+     "id": "NORTH-12040127-02",
      "title": "פתיחת שגרירות סוריה באנקרה",
      "summary": "סוריה פתחה מחדש את שגרירותה בבירת טורקיה לאחר הפסקה של כמעט 15 שנים.",
-     "axis": "טורקיה-סוריה",
+     "axis": "סוריה וטורקיה",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-02T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-02T18:29:00+00:00",
+     "first_reported_at": "2026-12-03T06:00:36+00:00",
      "last_update_at": "2026-12-03T06:00:36+00:00",
-     "what_is_not_verified": "אינו מאומת",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
@@ -1351,12 +1475,6 @@ window.DB.war_published = {
        "source_root_id": "fh_6305d47f3d1f0869",
        "url": "https://english.enabbaladi.net/archives/2026/12/syria-reopens-embassy-in-ankara-after-15-years/",
        "published_at": "2026-12-03T06:00:36+00:00"
-      },
-      {
-       "source_id": "src_dailysabah",
-       "source_root_id": "fh_6305d47f3d1f0869",
-       "url": "https://www.dailysabah.com/politics/diplomacy/syria-reopens-embassy-in-turkiye-after-14-year-diplomatic-hiatus",
-       "published_at": "2026-12-02T18:29:00+00:00"
       }
      ],
      "places": [
@@ -1368,51 +1486,32 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "NORTH-12031250-04",
-     "title": "תאונת אימונים בבסיס ימי בסעודיה בה מעורבים קצינים סורים",
-     "summary": "משרד ההגנה הסורי דיווח כי קצינים סורים נהרגו ונפצעו בתאונה במהלך אימון בבסיס ימי בסעודיה.",
-     "axis": "סוריה-סעודיה",
+     "id": "NORTH-12040127-03",
+     "title": "מעצר ראש ארגון פשע בסוריה על ידי המודיעין הטורקי",
+     "summary": "המוודיעין הטורקי לכד בסוריה את ראש ארגון הפשע המבוקש מהמט עלי בהצ'ג'י בפעילות משותפת עם המודיעין הסורי.",
+     "axis": "סוריה וטורקיה",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-03T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-03T03:53:58+00:00",
-     "last_update_at": "2026-12-03T11:22:59+00:00",
-     "what_is_not_verified": "דיווחים זרים טענו שמדובר בפגיעת טילים ולא בתאונה",
+     "first_reported_at": "2026-12-03T19:16:00+00:00",
+     "last_update_at": "2026-12-03T19:16:00+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_anadolu",
-       "source_root_id": "fh_dffc5801eff0e5be",
-       "url": "https://www.aa.com.tr/en/world/several-syrian-military-officers-killed-others-injured-in-accidental-error-during-training-in-saudi-arabia/4146616",
-       "published_at": "2026-12-03T11:22:59+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "fh_dffc5801eff0e5be",
-       "url": "https://www.newarab.com/news/several-syrian-officers-killed-military-exercise-saudi",
-       "published_at": "2026-12-03T11:10:47+00:00"
-      },
-      {
-       "source_id": "src_lbci",
-       "source_root_id": "fh_2c08867f7ae95e16",
-       "url": "https://www.lbcgroup.tv/news/middleeastnews/970841/several-syrian-officers-killed-in-military-exercise-in-saudi-arabia-sy/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970841",
-       "published_at": "2026-12-03T08:44:23+00:00"
-      },
-      {
-       "source_id": "src_france24",
-       "source_root_id": "fh_dffc5801eff0e5be",
-       "url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes",
-       "published_at": "2026-12-03T03:53:58+00:00"
+       "source_id": "src_dailysabah",
+       "source_root_id": "fh_39bbadfc96f6af36",
+       "url": "https://www.dailysabah.com/politics/turkish-intelligence-nabs-wanted-crime-boss-in-syria/news",
+       "published_at": "2026-12-03T19:16:00+00:00"
       }
      ],
      "places": []
     }
    ],
    "not_verified": [
-    "האם הקצינים הסורים בסעודיה נהרגו בתאונת אימונים או מפגיעה חיצונית",
-    "היקף הנזק המדויק מחילופי האש בדרום לבנון",
-    "מספר הנפגעים המדויק בעימותים בביירות"
+    "הטענות על מעורבות שגרירות זרות בהנחיית החלטות הרשויות בלבנון אינן מאומתות.",
+    "החששות בישראל מפני מהלכים אמריקאיים חד-צדדיים ללא תיאום מלא אינם מאומתים באופן רשמי."
    ],
    "map": {
     "confidence": "medium",
@@ -1423,132 +1522,111 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.2645,
+     "value": 3.2668,
      "unit": "ILS",
-     "change_pct": 0.65,
+     "change_pct": 0.07,
      "source_id": "src_ecb",
-     "as_of": "2026-12-02T15:00:00+00:00"
+     "as_of": "2026-12-03T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
      "actor": "חיזבאללה",
      "declared": [
-      "החזקת אמצעי לחימה לצורך התנגדות לישראל"
+      "התנגדות למהלכי הממשלה הפוגעים בנשק ההתנגדות ובבסיס התמיכה שלהם"
      ],
      "inferred": [
-      "שימור מעמדו הצבאי והפוליטי בלבנון ומניעת צעדים משפטיים ושלטוניים נגדו"
+      "שימור יכולותיהם הצבאיות העצמאיות בתוך לבנון",
+      "הפעלת לחץ רחוב על הרשויות כדי למנוע צעדים משפטיים נגדם"
      ],
      "forecast": [
-      "המשך הפעלת לחץ רחוב והתנגדות למוסדות המדינה הלבנונית"
+      "החרפת העימותים הפנימיים בלבנון אם הממשלה תעמוד על דעתה",
+      "המשך מחאות והפגנות ברחבי המדינה"
      ]
     },
     {
      "actor": "ממשלת לבנון",
      "declared": [
-      "אכיפת החוק והעברת תיקי חומרי נפץ למערכת המשפט"
+      "ביסוס סמכות המדינה הבלעדית על החזקת נשק והחלטות יציאה למלחמה"
      ],
      "inferred": [
-      "ניסיון להפגין ריבונות ולרסן את כוחו של חיזבאללה בגיבוי חיצוני"
+      "ניסיון לבלום את ההשפעה הצבאית העצמאית של חיזבאללה",
+      "גיוס תמיכה ערבית ובינלאומית לחיזוק מוסדות השלטון"
      ],
      "forecast": [
-      "המשך עימות מול חיזבאללה סביב צעדי אכיפה"
+      "התמודדות עם לחצים פנימיים כבדים מצד חיזבאללה ותומכיו"
      ]
     },
     {
      "actor": "סוריה",
      "declared": [
-      "שיקום קשרים דיפלומטיים ושיתוף פעולה אזורי"
+      "שיקום מוסדות המדינה והרחבת הקשרים הדיפלומטיים הבינלאומיים"
      ],
      "inferred": [
-      "חיזוק לגיטימציה אזורית מול טורקיה ומדינות המפרץ לאחר חילופי השלטון"
+      "חיזוק הלגיטימציה של המשטר החדש והסרת סנקציות",
+      "בנייה מחודשת של הצבא והכלכלה"
      ],
      "forecast": [
-      "העמקת הקשרים הדיפלומטיים והצבאיים עם טורקיה וסעודיה"
+      "העמקת הקשרים הדיפלומטיים והכלכליים עם מדינות האזור ובהן טורקיה"
      ]
     }
    ],
    "sources_cited": [
     {
+     "source_id": "src_aljazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+     "accessed_at": "2026-12-04T01:27:36+00:00"
+    },
+    {
      "source_id": "src_almanar",
-     "url": "https://english.almanar.com.lb/article/158397/",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
-    },
-    {
-     "source_id": "src_almonitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-protest-beirut-second-evening",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
-    },
-    {
-     "source_id": "src_anadolu",
-     "url": "https://www.aa.com.tr/en/world/several-syrian-military-officers-killed-others-injured-in-accidental-error-during-training-in-saudi-arabia/4146616",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
+     "url": "https://english.almanar.com.lb/article/158597/",
+     "accessed_at": "2026-12-04T01:27:36+00:00"
     },
     {
      "source_id": "src_dailysabah",
-     "url": "https://www.dailysabah.com/politics/diplomacy/syria-reopens-embassy-in-turkiye-after-14-year-diplomatic-hiatus",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
+     "url": "https://www.dailysabah.com/politics/turkish-intelligence-nabs-wanted-crime-boss-in-syria/news",
+     "accessed_at": "2026-12-04T01:27:36+00:00"
     },
     {
      "source_id": "src_enabbaladi",
      "url": "https://english.enabbaladi.net/archives/2026/12/syria-reopens-embassy-in-ankara-after-15-years/",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
-    },
-    {
-     "source_id": "src_france24",
-     "url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
+     "accessed_at": "2026-12-04T01:27:36+00:00"
     },
     {
      "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21989477",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21995390",
+     "accessed_at": "2026-12-04T01:27:36+00:00"
     },
     {
-     "source_id": "src_lbci",
-     "url": "https://www.lbcgroup.tv/news/middleeastnews/970841/several-syrian-officers-killed-in-military-exercise-in-saudi-arabia-sy/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-970841",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
+     "source_id": "src_tg_abualiexpress",
+     "url": "https://t.me/abualiexpress/134704",
+     "accessed_at": "2026-12-04T01:27:36+00:00"
     },
     {
-     "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/news/hezbollah-draws-red-line-lebanon-pushes-ahead-explosive-case",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
-    },
-    {
-     "source_id": "src_newarab",
-     "url": "https://www.newarab.com/news/several-syrian-officers-killed-military-exercise-saudi",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
-    },
-    {
-     "source_id": "src_tg_lelotsenzura",
-     "url": "https://t.me/lelotsenzura/95199",
-     "accessed_at": "2026-12-03T12:50:41+00:00"
+     "source_id": "src_tg_carmel",
+     "url": "https://t.me/alexmehacarmel/50146",
+     "accessed_at": "2026-12-04T01:27:36+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-02T19:04:04+00:00",
+  "previous_generated_at": "2026-12-03T12:50:41+00:00",
   "changes": {
-   "NORTH-12031250-01": {
+   "NORTH-12040127-01": {
     "kind": "same",
     "from": "shared_root",
     "to": "shared_root",
-    "prev": "התפרעויות וחסימות כבישים של תומכי חיזבאללה בביירות",
-    "score": 0.817
-   },
-   "NORTH-12031250-02": {
-    "kind": "possible",
-    "prev": "ירי ארטילרי ישראלי בדרום לבנון",
-    "score": 0.467
-   },
-   "NORTH-12031250-03": {
-    "kind": "same",
-    "from": "initial",
-    "to": "shared_root",
-    "prev": "פתיחת שגרירות סוריה בטורקיה",
+    "prev": "עימותים והפגנות בביירות סביב תיק חומרי הנפץ של חיזבאללה",
     "score": 1.0
    },
-   "NORTH-12031250-04": {
+   "NORTH-12040127-02": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "initial",
+    "prev": "פתיחת שגרירות סוריה באנקרה",
+    "score": 1.0
+   },
+   "NORTH-12040127-03": {
     "kind": "new"
    }
   }

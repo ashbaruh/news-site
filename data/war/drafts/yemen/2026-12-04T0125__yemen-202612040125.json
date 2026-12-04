@@ -1,0 +1,414 @@
+{
+ "status": "draft",
+ "received_sha256_12": "b874d30161fb",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 3,
+   "verified": 1,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-04T01:25:06+00:00",
+  "window": {
+   "from": "2026-12-03T01:25:06+00:00",
+   "to": "2026-12-04T01:25:06+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612040125"
+  },
+  "summary": "העימות בין תנועת אנצאר אללה לבין הקואליציה בהובלת ערב הסעודית והממשלה התימנית מסלים באופן חד, תוך הרחבת טווח הפגיעה של הארגון למרכז הבירה ריאד ולמחנות צבאיים בדרום סעודיה שבהם נהרגו קצינים זרים. במקביל, הלחימה הקרקעית בתוך תימן מתעצמת סביב מחוז תעיז ומחריפה את גלי העקירה והמשבר ההומניטרי. בתגובה להסלמה, סעודיה מקדמת שיתופי פעולה צבאיים חיצוניים וקולטת תגבורות ממדינות שותפות להגנת גבולותיה.",
+  "fronts": [
+   {
+    "name": "חזית תימן - עומק סעודיה",
+    "status": "הסלמה משמעותית עם שיגורי טילים לעבר מרכז ריאד ותקיפת בסיסים ואתרים בדרום הממלכה."
+   },
+   {
+    "name": "חזית פנים תימן (תעיז ולאחג')",
+    "status": "קרבות עזים, הידוק המצור על תעיז ועקירה המונית של מאות אלפי אזרחים."
+   },
+   {
+    "name": "הזירה הימית בים האדום",
+    "status": "שיבושים מתמשכים בנתיבי השיט הגורמים להסטת מטענים ודיונים בין-לאומיים על הגנת ימאים."
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12040125-01",
+    "title": "פגיעת שברי טיל במגדל משרדים בריאד",
+    "summary": "רסיסים של טיל ששוגר על ידי תנועת אנצאר אללה ויורט גרמו לפגיעה במגדל משרדים בשכונת אל-עולייא במרכז ריאד ולפציעת ארבעה בני אדם.",
+    "axis": "תימן - ערב הסעודית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T01:59:00+03:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T01:03:33+00:00",
+    "last_update_at": "2026-12-04T01:02:01+00:00",
+    "what_is_not_verified": "בדיווח ראשוני נטען כי מגדל הממלכה נפגע, בעוד דיווחים אחרים ציינו את מגדל א-תעאווניה; כמו כן לא אומת סוג הטיל המדויק.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157085",
+      "published_at": "2026-12-04T01:02:01+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+      "published_at": "2026-12-03T22:39:23+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-they-were-behind-syrian-troop-deaths-saudi-arabia",
+      "published_at": "2026-12-03T19:44:32+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthi-attack-hits-downtown-riyadh-first-time-yemen-war",
+      "published_at": "2026-12-03T17:36:14+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/attack-hits-centre-saudi-capital-first-time-houthi-war",
+      "published_at": "2026-12-03T14:30:46+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
+      "published_at": "2026-12-03T04:22:31+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50110",
+      "published_at": "2026-12-03T01:03:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12040125-02",
+    "title": "מותם של קצינים בכירים מסוריה בבסיס בסעודיה",
+    "summary": "מפקד כוחות הצי של סוריה וקצינים נוספים נהרגו בתקרית בבסיס צבאי בסעודיה, על רקע נוכחות משלחת צבאית סורית במדינה.",
+    "axis": "תימן - ערב הסעודית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T11:10:47+00:00",
+    "last_update_at": "2026-12-03T21:07:23+00:00",
+    "what_is_not_verified": "סיבת המוות שנויה במחלוקת: משרדי ההגנה של סוריה וסעודיה טוענים שמדובר בתאונת אימונים, בעוד תנועת אנצאר אללה וגורמי מודיעין מערביים טוענים לפגיעת טיל או תקיפה אווירית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/why-was-syrias-navy-chief-saudi-arabia-and-what-does-death-mean-yemen-war",
+      "published_at": "2026-12-03T21:07:23+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-they-were-behind-syrian-troop-deaths-saudi-arabia",
+      "published_at": "2026-12-03T19:44:32+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T19:10:57+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/evening-update-35",
+      "published_at": "2026-12-03T17:08:44+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-saudi-syrian-officers-killed-new-wave-attacks",
+      "published_at": "2026-12-03T16:56:19+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/ryhr7f1lqe",
+      "published_at": "2026-12-03T16:36:04+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50123",
+      "published_at": "2026-12-03T14:46:01+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/four-syrian-military-personnel-killed-houthi-attack-saudi",
+      "published_at": "2026-12-03T11:10:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'אזאן, ערב הסעודית",
+      "lat": 16.8947,
+      "lon": 42.558
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12040125-03",
+    "title": "יירוט כלי טיס בלתי מאויש בדרום סעודיה",
+    "summary": "הקואליציה הפועלת בתימן דיווחה על יירוט והשמדה של כטב\"ם ששוגר על ידי תנועת אנצאר אללה לעבר האזור הדרומי בממלכה.",
+    "axis": "תימן - ערב הסעודית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T17:20:00+00:00",
+    "last_update_at": "2026-12-03T18:13:50+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-houthi-drone-targeting-saudi-arabia",
+      "published_at": "2026-12-03T18:13:50+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157069",
+      "published_at": "2026-12-03T17:20:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12040125-04",
+    "title": "הסלמת הלחימה והעקירה במחוזות תעיז ולאחג'",
+    "summary": "החרפת העימותים והמצור סביב תעיז הובילו לעקירתם של למעלה מ-429 אלף תושבים בארבעה חודשים ולהשבתת עשרות בתי חולים במחוז.",
+    "axis": "פנים תימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T17:08:44+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T17:08:44+00:00",
+    "last_update_at": "2026-12-03T18:06:28+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemen-renewed-fighting-displaces-429000-people-four-months",
+      "published_at": "2026-12-03T18:06:28+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/evening-update-35",
+      "published_at": "2026-12-03T17:08:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעיז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     },
+     {
+      "name": "לאחג', תימן",
+      "lat": 13.0578,
+      "lon": 44.8836
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12040125-05",
+    "title": "הפגזת שכונת מגורים במערב תעיז",
+    "summary": "אישה קשישה נהרגה כתוצאה מהפגזה המיוחסת לאנצאר אללה על אזור מגורים במערב העיר תעיז.",
+    "axis": "פנים תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T17:19:45+00:00",
+    "last_update_at": "2026-12-03T17:19:45+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157068",
+      "published_at": "2026-12-03T17:19:45+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעיז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12040125-06",
+    "title": "הגעת כוחות צבא מפקיסטן לסעודיה והצהרת גיבוי",
+    "summary": "שר ההגנה של פקיסטן הצהיר על מחויבות להגנת סעודיה מפני תקיפות אנצאר אללה בעקבות פריסת יחידות צבא פקיסטניות בשטח הממלכה.",
+    "axis": "תימן - ערב הסעודית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T11:33:14+00:00",
+    "last_update_at": "2026-12-03T11:33:14+00:00",
+    "what_is_not_verified": "היקף הכוחות, תפקידם המבצעי המדויק והשאלה האם ישתתפו בפעילות קרבית ישירה נותרו לא מוגדרים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/pakistan-hints-imminent-military-action-against-houthis",
+      "published_at": "2026-12-03T11:33:14+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "נסיבות מותם המדויקות של מפקד הצי הסורי וקציניו בסעודיה (תאונת אימונים לפי דמשק וריאד לעומת תקיפת טילים חות'ית לפי צנעא וגורמים מערביים)",
+   "מספר הנפגעים וההרוגים הסורים המדויק בתקרית בבסיס הצבאי",
+   "זהות המגדל הספציפי שנפגע בריאד (הדיווח הראשוני על מגדל הממלכה לעומת מגדל א-תעאווניה)",
+   "מידת המעורבות הקרבית הישירה של יחידות צבא פקיסטן שנפרסו בסעודיה"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2668,
+    "unit": "ILS",
+    "change_pct": 0.07,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-03T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אנצאר אללה (החות'ים)",
+    "declared": [
+     "תקיפה ביד ברזל של כל כוח צבאי זר המשתתף בפעולות לצד סעודיה",
+     "המשך פגיעה במטרות צבאיות, שדות תעופה ואתרי אנרגיה בעומק שטח סעודיה"
+    ],
+    "inferred": [
+     "הרתעת מדינות נוספות מהצטרפות לקואליציה הצבאית של ריאד",
+     "הפעלת לחץ כלכלי ופסיכולוגי על סעודיה באמצעות פגיעה בעיר הבירה"
+    ],
+    "forecast": [
+     "המשך ניסיונות תקיפה ארוכי טווח באמצעות טילים וכטב\"מים נגד תשתיות ומטרות איכות בסעודיה",
+     "החרפת הלחץ הצבאי על מובלעות הממשלה התימנית במחוז תעיז"
+    ]
+   },
+   {
+    "actor": "ערב הסעודית והקואליציה",
+    "declared": [
+     "יירוט וסיכול איומי טילים וכטב\"מים להגנה על ריבונות הממלכה וביטחונה",
+     "הקמת ועדת חקירה משותפת עם סוריה לבחינת נסיבות מות הקצינים"
+    ],
+    "inferred": [
+     "בניית קואליציה צבאית רחבה יותר בסיוע בעלות ברית כמו פקיסטן וסוריה לחלוקת נטל ההגנה",
+     "מזעור פגיעה תדמיתית במעמדה כמרכז עסקים ותיירות בטוח"
+    ],
+    "forecast": [
+     "הגברת הפעילות של מערכי ההגנה האווירית והרחבת פריסת כוחות זרים בשטח הממלכה",
+     "המשך גיחות אוויריות ותקיפות תגמול נגד ריכוזי כוחות חות'יים בתימן"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן",
+    "declared": [
+     "הסרת המצור של אנצאר אללה מעל העיר תעיז ופתיחת מסדרונות הומניטריים",
+     "השבת סמכויות המדינה והגברת המודעות הבין-לאומית לסכנת הארגון"
+    ],
+    "inferred": [
+     "השגת סיוע תקציבי וצבאי חיצוני על רקע המשבר ההומניטרי והקריסה הכלכלית"
+    ],
+    "forecast": [
+     "המשך התכתשויות וקרבות מקומיים לבלימת התקדמות החות'ים בחזיתות תעיז ולאחג'"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/attack-hits-centre-saudi-capital-first-time-houthi-war",
+    "accessed_at": "2026-12-04T01:25:06+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-04T01:25:06+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+    "accessed_at": "2026-12-04T01:25:06+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
+    "accessed_at": "2026-12-04T01:25:06+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/evening-update-35",
+    "accessed_at": "2026-12-04T01:25:06+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/pakistan-hints-imminent-military-action-against-houthis",
+    "accessed_at": "2026-12-04T01:25:06+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157068",
+    "accessed_at": "2026-12-04T01:25:06+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50123",
+    "accessed_at": "2026-12-04T01:25:06+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/ryhr7f1lqe",
+    "accessed_at": "2026-12-04T01:25:06+00:00"
+   }
+  ]
+ }
+}

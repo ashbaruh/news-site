@@ -1,0 +1,254 @@
+{
+ "status": "draft",
+ "received_sha256_12": "78117fd99fd2",
+ "preview": {
+  "events": 3,
+  "levels": {
+   "shared_root": 1,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-04T01:27:36+00:00",
+  "window": {
+   "from": "2026-12-03T01:27:36+00:00",
+   "to": "2026-12-04T01:27:36+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612040127"
+  },
+  "summary": "בזירה הצפונית, מתח פנימי עמוק מטלטל את לבנון על רקע עימותים והפגנות של תומכי חיזבאללה נגד צעדי הממשלה בנוגע לסוגיית הנשק וחקירת חומרי הנפץ. במקביל, סוריה וטורקיה ממשיכות לשקם את יחסיהן הדיפלומטיים עם פתיחת השגרירות הסורית באנקרה, בעוד ישראל עוקבת בדאגה אחר ההתפתחויות האזוריות והשפעתן על מאזן הכוחות.",
+  "fronts": [
+   {
+    "name": "החזית הלבנונית",
+    "status": "פעילה ומתוחה עקב עימותים פנימיים בין המדינה לחיזבאללה"
+   },
+   {
+    "name": "החזית הסורית-טורקית",
+    "status": "נורמליזציה דיפלומטית ושיתופי פעולה ביטחוניים"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12040127-01",
+    "title": "הפגנות ועימותים סביב נמל התעופה בביירות",
+    "summary": "תומכי חיזבאללה חוסמים כבישים, מתעמתים עם כוחות הצטח ומקיימים מצעדים חמושים ומחאות במשך מספר ימים סביב נמל התעופה בביירות בעקבות חקירת משאית חומרי נפץ והחלטת הממשלה.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T18:55:30+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T18:55:30+00:00",
+    "last_update_at": "2026-12-04T00:51:48+00:00",
+    "what_is_not_verified": "הטענות על קיומן של הוראות משגרירות זרות שמכוונות את הרשויות אינן מאומתות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_f259ccccda306695",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21995390",
+      "published_at": "2026-12-04T00:51:48+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_f259ccccda306695",
+      "url": "https://t.me/alexmehacarmel/50147",
+      "published_at": "2026-12-04T00:42:51+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_f259ccccda306695",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+      "published_at": "2026-12-04T00:35:06+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_f259ccccda306695",
+      "url": "https://t.me/alexmehacarmel/50146",
+      "published_at": "2026-12-03T23:44:09+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_f259ccccda306695",
+      "url": "https://t.me/abualiexpress/134709",
+      "published_at": "2026-12-03T20:30:47+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_f259ccccda306695",
+      "url": "https://t.me/abualiexpress/134704",
+      "published_at": "2026-12-03T19:52:07+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_f259ccccda306695",
+      "url": "https://english.almanar.com.lb/article/158597/",
+      "published_at": "2026-12-03T18:55:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12040127-02",
+    "title": "פתיחת שגרירות סוריה באנקרה",
+    "summary": "סוריה פתחה מחדש את שגרירותה בבירת טורקיה לאחר הפסקה של כמעט 15 שנים.",
+    "axis": "סוריה וטורקיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T06:00:36+00:00",
+    "last_update_at": "2026-12-03T06:00:36+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_6305d47f3d1f0869",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-reopens-embassy-in-ankara-after-15-years/",
+      "published_at": "2026-12-03T06:00:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אנקרה, טורקיה",
+      "lat": 39.9208,
+      "lon": 32.854
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12040127-03",
+    "title": "מעצר ראש ארגון פשע בסוריה על ידי המודיעין הטורקי",
+    "summary": "המוודיעין הטורקי לכד בסוריה את ראש ארגון הפשע המבוקש מהמט עלי בהצ'ג'י בפעילות משותפת עם המודיעין הסורי.",
+    "axis": "סוריה וטורקיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T19:16:00+00:00",
+    "last_update_at": "2026-12-03T19:16:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "fh_39bbadfc96f6af36",
+      "url": "https://www.dailysabah.com/politics/turkish-intelligence-nabs-wanted-crime-boss-in-syria/news",
+      "published_at": "2026-12-03T19:16:00+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "הטענות על מעורבות שגרירות זרות בהנחיית החלטות הרשויות בלבנון אינן מאומתות.",
+   "החששות בישראל מפני מהלכים אמריקאיים חד-צדדיים ללא תיאום מלא אינם מאומתים באופן רשמי."
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2668,
+    "unit": "ILS",
+    "change_pct": 0.07,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-03T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "התנגדות למהלכי הממשלה הפוגעים בנשק ההתנגדות ובבסיס התמיכה שלהם"
+    ],
+    "inferred": [
+     "שימור יכולותיהם הצבאיות העצמאיות בתוך לבנון",
+     "הפעלת לחץ רחוב על הרשויות כדי למנוע צעדים משפטיים נגדם"
+    ],
+    "forecast": [
+     "החרפת העימותים הפנימיים בלבנון אם הממשלה תעמוד על דעתה",
+     "המשך מחאות והפגנות ברחבי המדינה"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "ביסוס סמכות המדינה הבלעדית על החזקת נשק והחלטות יציאה למלחמה"
+    ],
+    "inferred": [
+     "ניסיון לבלום את ההשפעה הצבאית העצמאית של חיזבאללה",
+     "גיוס תמיכה ערבית ובינלאומית לחיזוק מוסדות השלטון"
+    ],
+    "forecast": [
+     "התמודדות עם לחצים פנימיים כבדים מצד חיזבאללה ותומכיו"
+    ]
+   },
+   {
+    "actor": "סוריה",
+    "declared": [
+     "שיקום מוסדות המדינה והרחבת הקשרים הדיפלומטיים הבינלאומיים"
+    ],
+    "inferred": [
+     "חיזוק הלגיטימציה של המשטר החדש והסרת סנקציות",
+     "בנייה מחודשת של הצבא והכלכלה"
+    ],
+    "forecast": [
+     "העמקת הקשרים הדיפלומטיים והכלכליים עם מדינות האזור ובהן טורקיה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+    "accessed_at": "2026-12-04T01:27:36+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/158597/",
+    "accessed_at": "2026-12-04T01:27:36+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/turkish-intelligence-nabs-wanted-crime-boss-in-syria/news",
+    "accessed_at": "2026-12-04T01:27:36+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/syria-reopens-embassy-in-ankara-after-15-years/",
+    "accessed_at": "2026-12-04T01:27:36+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21995390",
+    "accessed_at": "2026-12-04T01:27:36+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134704",
+    "accessed_at": "2026-12-04T01:27:36+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50146",
+    "accessed_at": "2026-12-04T01:27:36+00:00"
+   }
+  ]
+ }
+}
