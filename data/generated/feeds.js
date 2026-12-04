@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-04T05:17:22+00:00",
-  "fetched_at": "2026-12-04T05:17:22+00:00"
+  "checked_at": "2026-12-04T06:17:27+00:00",
+  "fetched_at": "2026-12-04T06:17:27+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T05:17:35+00:00",
-  "fetched_at": "2026-12-04T05:17:35+00:00"
+  "checked_at": "2026-12-04T06:17:36+00:00",
+  "fetched_at": "2026-12-04T06:17:36+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T05:17:35+00:00",
-  "fetched_at": "2026-12-04T05:17:35+00:00"
+  "checked_at": "2026-12-04T06:17:36+00:00",
+  "fetched_at": "2026-12-04T06:17:36+00:00"
  },
- "generated_at": "2026-12-04T05:17:35+00:00",
+ "generated_at": "2026-12-04T06:17:36+00:00",
  "globes": {
   "data": {
    "top": [
@@ -92,9 +92,9 @@ window.DB.generated = {
      "date": "2026-12-04T04:45:00+00:00"
     },
     {
-     "title": "צה\"ל חיסל שני מפקדי חמאס שפשטו לישראל ב-7 באוקטובר",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566114",
-     "date": "2026-12-03T19:22:00+00:00"
+     "title": "המהנדס שמאחורי השקעת הענק של אנבידיה בישראל: \"לישראל יש את כל התשתיות\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566250",
+     "date": "2026-12-03T19:00:00+00:00"
     }
    ],
    "market": [
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T05:17:23+00:00",
-  "fetched_at": "2026-12-04T05:17:23+00:00"
+  "checked_at": "2026-12-04T06:17:28+00:00",
+  "fetched_at": "2026-12-04T06:17:28+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T05:17:24+00:00",
-  "fetched_at": "2026-12-04T05:17:24+00:00"
+  "checked_at": "2026-12-04T06:17:28+00:00",
+  "fetched_at": "2026-12-04T06:17:28+00:00"
  },
  "tv": {
   "data": [
@@ -2627,8 +2627,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T05:17:25+00:00",
-  "fetched_at": "2026-12-04T05:17:25+00:00"
+  "checked_at": "2026-12-04T06:17:29+00:00",
+  "fetched_at": "2026-12-04T06:17:29+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2786,8 +2786,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T05:17:25+00:00",
-  "fetched_at": "2026-12-04T05:17:25+00:00"
+  "checked_at": "2026-12-04T06:17:29+00:00",
+  "fetched_at": "2026-12-04T06:17:29+00:00"
  },
  "ai": {
   "data": {
@@ -2832,7 +2832,7 @@ window.DB.generated = {
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 104,
+     "likes": 106,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
@@ -2860,8 +2860,15 @@ window.DB.generated = {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 328,
+     "likes": 329,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
+    },
+    {
+     "title": "pi-H3",
+     "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
+     "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
+     "likes": 236,
+     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
      "title": "Harness Leaderboard",
@@ -2869,13 +2876,6 @@ window.DB.generated = {
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
      "likes": 595,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
-    },
-    {
-     "title": "pi-H3",
-     "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
-     "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 234,
-     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
      "title": "PyBot",
@@ -2887,19 +2887,19 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T05:17:34+00:00",
-  "fetched_at": "2026-12-04T05:17:34+00:00"
+  "checked_at": "2026-12-04T06:17:35+00:00",
+  "fetched_at": "2026-12-04T06:17:35+00:00"
  },
  "abroad": {
   "data": {
    "items": [
     {
-     "title": "גלוך לא שותף, אייאקס גברה 2:5 על דן בוש",
-     "link": "https://www.one.co.il/Article/540687.html?ref=rss",
-     "date": "2026-12-03T21:56:00+00:00",
-     "source": "ONE",
+     "title": "בארה\"ב קוראים לברוקלין: \"תנו לבן שרף את ההזדמנות\"",
+     "link": "https://sports.walla.co.il/item/3878487",
+     "date": "2026-12-04T07:02:00+00:00",
+     "source": "וואלה",
      "players": [
-      "אוסקר גלוך"
+      "בן שרף"
      ]
     },
     {
@@ -2931,15 +2931,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "באנגליה מסבירים: מדוע סולומון ראוי להזדמנות?",
-     "link": "https://www.one.co.il/Article/540635.html?ref=rss",
-     "date": "2026-12-03T15:47:00+00:00",
-     "source": "ONE",
-     "players": [
-      "מנור סולומון"
-     ]
-    },
-    {
      "title": "עוד מחמאה גדולה לדני אבדיה, בארה\"ב מסבירים איך הפך למפלצת",
      "link": "https://sports.walla.co.il/item/3878358",
      "date": "2026-12-03T14:30:00+00:00",
@@ -2953,15 +2944,6 @@ window.DB.generated = {
      "link": "https://sports.walla.co.il/item/3878382",
      "date": "2026-12-03T07:08:00+00:00",
      "source": "וואלה",
-     "players": [
-      "דני וולף"
-     ]
-    },
-    {
-     "title": "וולף: שיחקתי עם כל הלב, עשינו מהלכים מנצחים",
-     "link": "https://www.one.co.il/Article/540598.html?ref=rss",
-     "date": "2026-12-03T06:54:00+00:00",
-     "source": "ONE",
      "players": [
       "דני וולף"
      ]
@@ -3027,6 +3009,24 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "אוריין גורן"
+     ]
+    },
+    {
+     "title": "גם בהרכב משני מול יריבה נחותה: אבו פאני סופסל בגביע",
+     "link": "https://sports.walla.co.il/item/3878340",
+     "date": "2026-12-02T16:52:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "מוחמד אבו פאני"
+     ]
+    },
+    {
+     "title": "בדיקה: דני אבדיה הפך לכוכב על, והאנטישמים הרימו ראש",
+     "link": "https://sports.walla.co.il/item/3878264",
+     "date": "2026-12-02T13:00:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3230,8 +3230,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-04T05:17:29+00:00",
-  "fetched_at": "2026-12-04T05:17:29+00:00"
+  "checked_at": "2026-12-04T06:17:31+00:00",
+  "fetched_at": "2026-12-04T06:17:31+00:00"
  },
  "idf": {
   "data": [
@@ -3261,8 +3261,9 @@ window.DB.generated = {
     "date": "2026-12-02T10:03:58+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-04T05:17:29+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-04T06:17:32+00:00",
   "fetched_at": "2026-12-04T05:17:29+00:00"
  },
  "feed_health": {
@@ -3270,38 +3271,38 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-04T04:52:00+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "newest": "2026-12-04T05:41:00+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-03T21:00:00+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-03T17:47:00+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
-    "newest": "2026-12-03T20:04:00+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "newest": "2026-12-04T07:02:00+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-03T22:57:00+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "newest": "2026-12-04T07:15:00+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-04T06:41:00+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
@@ -3319,31 +3320,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-01T17:01:46+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-04T00:17:25+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-03T14:58:09+00:00",
-    "seen_at": "2026-12-04T05:17:35+00:00",
+    "seen_at": "2026-12-04T06:17:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3353,7 +3354,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-04T05:17:35+00:00"
+  "checked_at": "2026-12-04T06:17:36+00:00"
  },
  "health_news": {
   "data": [
@@ -3508,8 +3509,9 @@ window.DB.generated = {
     "date": "2026-11-19T12:39:07+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-04T05:17:30+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-04T06:17:32+00:00",
   "fetched_at": "2026-12-04T05:17:30+00:00"
  }
 };
