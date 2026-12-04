@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-04T13:17:12+00:00",
-  "fetched_at": "2026-12-04T13:17:12+00:00"
+  "checked_at": "2026-12-04T14:17:15+00:00",
+  "fetched_at": "2026-12-04T14:17:15+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,18 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T13:17:24+00:00",
-  "fetched_at": "2026-12-04T13:17:24+00:00"
+  "checked_at": "2026-12-04T14:17:25+00:00",
+  "fetched_at": "2026-12-04T14:17:25+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "These powered bookshelf speakers feature HDMI and Bluetooth for a competitive price",
+    "title_he": "רמקולי מדף ממונעים אלה כוללים HDMI ו-Bluetooth במחיר תחרותי",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/speakers/hi-fi-speakers/these-powered-bookshelf-speakers-feature-hdmi-and-bluetooth-for-a-competitive-price",
+    "date": "2026-12-04T13:36:00+00:00"
+   },
    {
     "title_en": "James T. Russell, the father of the CD, has died aged 95",
     "title_he": "ג'יימס ט. ראסל, אבי התקליטור, נפטר בגיל 95",
@@ -69,27 +76,20 @@ window.DB.generated = {
     "translated_by": "mymemory",
     "link": "https://www.whathifi.com/hi-fi/phono-preamps/clearaudio-compact-phono",
     "date": "2026-12-04T09:00:00+00:00"
-   },
-   {
-    "title_en": "A five-star Rega turntable, new recommended home cinema source, amazing OLED TV and more",
-    "title_he": "פטיפון Rega בעל חמישה כוכבים, מקור קולנוע ביתי מומלץ חדש, טלוויזיית OLED מדהימה ועוד",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/av/a-five-star-rega-turntable-new-recommended-home-cinema-source-amazing-oled-tv-and-more",
-    "date": "2026-12-04T08:00:00+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T13:17:25+00:00",
-  "fetched_at": "2026-12-04T13:17:25+00:00"
+  "checked_at": "2026-12-04T14:17:27+00:00",
+  "fetched_at": "2026-12-04T14:17:27+00:00"
  },
- "generated_at": "2026-12-04T13:17:25+00:00",
+ "generated_at": "2026-12-04T14:17:27+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "132 דירות מכורות בשדה דב. אז למה הבנקים סופרים רק 101?",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566214",
-     "date": "2026-12-04T10:28:00+00:00"
+     "title": "הירושה של באפט: כך הפכה הנתינה לחלק מהעברת ההון לדור הבא",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566282",
+     "date": "2026-12-04T13:30:00+00:00"
     },
     {
      "title": "זוהו מספר חשודים מעבר לגבול בתוך סוריה, צה\"ל תקף אותם",
@@ -219,15 +219,15 @@ window.DB.generated = {
      "date": "2026-12-02T18:58:00+00:00"
     },
     {
-     "title": "לתרום 160 מיליארד דולר ב־8 שנים: המשימה שהותיר וורן באפט לילדיו",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566022",
-     "date": "2026-12-02T18:58:00+00:00"
+     "title": "האם ארדואן באמת יקבל מטוסי F–35? ההבטחה והמלכוד שבדרך",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566032",
+     "date": "2026-12-02T17:09:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T13:17:13+00:00",
-  "fetched_at": "2026-12-04T13:17:13+00:00"
+  "checked_at": "2026-12-04T14:17:16+00:00",
+  "fetched_at": "2026-12-04T14:17:16+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T13:17:14+00:00",
-  "fetched_at": "2026-12-04T13:17:14+00:00"
+  "checked_at": "2026-12-04T14:17:16+00:00",
+  "fetched_at": "2026-12-04T14:17:16+00:00"
  },
  "tv": {
   "data": [
@@ -2970,8 +2970,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T13:17:15+00:00",
-  "fetched_at": "2026-12-04T13:17:15+00:00"
+  "checked_at": "2026-12-04T14:17:18+00:00",
+  "fetched_at": "2026-12-04T14:17:18+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3154,8 +3154,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T13:17:15+00:00",
-  "fetched_at": "2026-12-04T13:17:15+00:00"
+  "checked_at": "2026-12-04T14:17:18+00:00",
+  "fetched_at": "2026-12-04T14:17:18+00:00"
  },
  "ai": {
   "data": {
@@ -3177,9 +3177,10 @@ window.DB.generated = {
      "title": "חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop"
     }
    ],
-   "candidates": 14,
+   "candidates": 12,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
@@ -3200,14 +3201,14 @@ window.DB.generated = {
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 113,
+     "likes": 115,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 456,
+     "likes": 457,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -3255,8 +3256,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T13:17:23+00:00",
-  "fetched_at": "2026-12-04T13:17:23+00:00"
+  "checked_at": "2026-12-04T14:17:24+00:00",
+  "fetched_at": "2026-12-04T14:17:24+00:00"
  },
  "abroad": {
   "data": {
@@ -3598,8 +3599,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-04T13:17:19+00:00",
-  "fetched_at": "2026-12-04T13:17:19+00:00"
+  "checked_at": "2026-12-04T14:17:20+00:00",
+  "fetched_at": "2026-12-04T14:17:20+00:00"
  },
  "idf": {
   "data": [
@@ -3629,8 +3630,9 @@ window.DB.generated = {
     "date": "2026-12-02T16:43:21+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-04T13:17:19+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-04T14:17:20+00:00",
   "fetched_at": "2026-12-04T13:17:19+00:00"
  },
  "feed_health": {
@@ -3638,44 +3640,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-04T12:55:00+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "newest": "2026-12-04T14:09:00+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-04T11:59:00+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-03T21:00:00+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "newest": "2026-12-04T07:26:00+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-04T07:02:00+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-04T12:41:00+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-04T14:12:00+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "newest": "2026-12-04T14:29:00+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-04T13:07:00+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "newest": "2026-12-04T13:46:00+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3693,35 +3695,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-04T12:47:39+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "newest": "2026-12-04T13:22:35+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-04T11:51:03+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "newest": "2026-12-04T13:59:15+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-02T11:27:17+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "seen_at": "2026-12-04T14:17:27+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-04T13:17:25+00:00"
+  "checked_at": "2026-12-04T14:17:27+00:00"
  },
  "health_news": {
   "data": [
@@ -3877,7 +3879,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T13:17:19+00:00",
-  "fetched_at": "2026-12-04T13:17:19+00:00"
+  "checked_at": "2026-12-04T14:17:21+00:00",
+  "fetched_at": "2026-12-04T14:17:21+00:00"
  }
 };
