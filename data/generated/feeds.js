@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-04T11:17:11+00:00",
-  "fetched_at": "2026-12-04T11:17:11+00:00"
+  "checked_at": "2026-12-04T12:17:22+00:00",
+  "fetched_at": "2026-12-04T12:17:22+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,25 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T11:17:19+00:00",
-  "fetched_at": "2026-12-04T11:17:19+00:00"
+  "checked_at": "2026-12-04T12:17:34+00:00",
+  "fetched_at": "2026-12-04T12:17:34+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "James T. Russell, the father of the CD, has died aged 95",
+    "title_he": "ג'יימס ט. ראסל, אבי התקליטור, נפטר בגיל 95",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/hi-fi/cd-players/james-t-russell-the-father-of-the-cd-has-died-aged-95",
+    "date": "2026-12-04T11:51:03+00:00"
+   },
+   {
+    "title_en": "Every way to listen to the GTA VI soundtrack away from your gaming set-up",
+    "title_he": "כל הדרכים להאזנה לפסקול של GTA VI מחוץ למערך הגיימינג שלכם",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/streaming-entertainment/music-streaming/every-way-to-listen-to-the-gta-vi-soundtrack-away-from-your-gaming-set-up",
+    "date": "2026-12-04T11:15:54+00:00"
+   },
    {
     "title_en": "Clearaudio Compact Phono",
     "title_he": "פטיפון קומפקטי Clearaudio",
@@ -62,27 +76,13 @@ window.DB.generated = {
     "translated_by": "mymemory",
     "link": "https://www.whathifi.com/av/a-five-star-rega-turntable-new-recommended-home-cinema-source-amazing-oled-tv-and-more",
     "date": "2026-12-04T08:00:00+00:00"
-   },
-   {
-    "title_en": "20 years on, one of my favourite Prince albums is getting the vinyl and CD release it deserves",
-    "title_he": "20 שנה אחרי, אחד מאלבומי הנסיך האהובים עליי מקבל את הויניל והתקליטורים הראויים לו",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/hi-fi/vinyl/20-years-on-one-of-my-favourite-prince-albums-is-getting-the-vinyl-and-cd-release-it-deserves",
-    "date": "2026-12-03T14:58:09+00:00"
-   },
-   {
-    "title_en": "LG’s budget OLED TV series could be getting a significant panel upgrade for 2027, according to this early listing",
-    "title_he": "לפי רשימה מוקדמת זו, סדרת טלוויזיות ה-OLED התקציביות של LG עשויה לקבל שדרוג משמעותי של הפאנל בשנת 2027",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/tv-home-cinema/televisions/lgs-budget-oled-tv-series-could-be-getting-a-significant-panel-upgrade-for-2027-according-to-this-early-listing",
-    "date": "2026-12-03T14:57:21+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T11:17:19+00:00",
-  "fetched_at": "2026-12-04T11:17:19+00:00"
+  "checked_at": "2026-12-04T12:17:38+00:00",
+  "fetched_at": "2026-12-04T12:17:38+00:00"
  },
- "generated_at": "2026-12-04T11:17:19+00:00",
+ "generated_at": "2026-12-04T12:17:38+00:00",
  "globes": {
   "data": {
    "top": [
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T11:17:12+00:00",
-  "fetched_at": "2026-12-04T11:17:12+00:00"
+  "checked_at": "2026-12-04T12:17:23+00:00",
+  "fetched_at": "2026-12-04T12:17:23+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T11:17:13+00:00",
-  "fetched_at": "2026-12-04T11:17:13+00:00"
+  "checked_at": "2026-12-04T12:17:24+00:00",
+  "fetched_at": "2026-12-04T12:17:24+00:00"
  },
  "tv": {
   "data": [
@@ -2711,6 +2711,13 @@ window.DB.generated = {
    },
    {
     "date": "2026-12-08",
+    "time": "13:00",
+    "channel": "ספורט 1",
+    "sport": "כדורסל",
+    "title": "ברצלונה - ליידה"
+   },
+   {
+    "date": "2026-12-08",
     "time": "13:30",
     "channel": "ספורט 5+ לייב",
     "sport": "כדורגל",
@@ -2739,10 +2746,59 @@ window.DB.generated = {
    },
    {
     "date": "2026-12-08",
+    "time": "18:00",
+    "channel": "ספורט 4",
+    "sport": "כדורסל",
+    "title": "באסקט קורוניה - ריאל מדריד"
+   },
+   {
+    "date": "2026-12-08",
+    "time": "18:00",
+    "channel": "ספורט 3",
+    "sport": "כדורגל",
+    "title": "אל גארפה - אל נאסר"
+   },
+   {
+    "date": "2026-12-08",
+    "time": "19:00",
+    "channel": "ספורט 5 מקס",
+    "sport": "כדורסל",
+    "title": "סלביה פראג - בילבאו"
+   },
+   {
+    "date": "2026-12-08",
     "time": "19:45",
     "channel": "ספורט 5+",
     "sport": "כדורגל",
     "title": "ויאריאל - סבאח"
+   },
+   {
+    "date": "2026-12-08",
+    "time": "20:00",
+    "channel": "ספורט 4",
+    "sport": "כדורסל",
+    "title": "חובנטוד בדאלונה - ולנסיה"
+   },
+   {
+    "date": "2026-12-08",
+    "time": "22:00",
+    "channel": "ספורט 4",
+    "sport": "כדורסל",
+    "title": "איברוסטאר טנריפה - לונדון ליונס"
+   },
+   {
+    "date": "2026-12-08",
+    "time": "22:00",
+    "channel": "ספורט 2",
+    "sport": "כדורגל",
+    "title": "ווסטהאם - מידלסברו"
+   },
+   {
+    "date": "2026-12-08",
+    "time": "22:00",
+    "channel": "5 סטארס",
+    "sport": "כדורגל",
+    "title": "באיירן מינכן - סלביה פראג"
    },
    {
     "date": "2026-12-08",
@@ -2754,9 +2810,30 @@ window.DB.generated = {
    {
     "date": "2026-12-08",
     "time": "22:00",
+    "channel": "ספורט 5 מקס",
+    "sport": "כדורגל",
+    "title": "מנצ'סטר יונייטד - ר.ב לייפציג"
+   },
+   {
+    "date": "2026-12-08",
+    "time": "22:00",
     "channel": "ספורט 5+",
     "sport": "כדורגל",
     "title": "אסטון וילה - פאריס סן ז'רמן"
+   },
+   {
+    "date": "2026-12-09",
+    "time": "19:30",
+    "channel": "ספורט 5+",
+    "sport": "כדורסל",
+    "title": "הפועל חולון - ספרטק סובוטיצה"
+   },
+   {
+    "date": "2026-12-09",
+    "time": "19:45",
+    "channel": "ספורט 5+ לייב",
+    "sport": "כדורגל",
+    "title": "בטיס - קומו"
    },
    {
     "date": "2026-12-09",
@@ -2764,11 +2841,144 @@ window.DB.generated = {
     "channel": "ONE",
     "sport": "כדורגל",
     "title": "ראיו ואייקאנו - אתלטיק בילבאו"
+   },
+   {
+    "date": "2026-12-09",
+    "time": "21:00",
+    "channel": "5 גולד",
+    "sport": "כדורגל",
+    "title": "פאלרמו - קרמונזה"
+   },
+   {
+    "date": "2026-12-09",
+    "time": "21:00",
+    "channel": "ספורט 1",
+    "sport": "כדורסל",
+    "title": "הפועל ירושלים - צדביטה אולימפיה"
+   },
+   {
+    "date": "2026-12-09",
+    "time": "22:00",
+    "channel": "ספורט 2",
+    "sport": "כדורגל",
+    "title": "סאות'המפטון - ברנלי"
+   },
+   {
+    "date": "2026-12-09",
+    "time": "22:00",
+    "channel": "ספורט 5+",
+    "sport": "כדורגל",
+    "title": "ליברפול - פורטו"
+   },
+   {
+    "date": "2026-12-09",
+    "time": "22:00",
+    "channel": "ספורט 5",
+    "sport": "כדורגל",
+    "title": "ארסנל - ריאל מדריד"
+   },
+   {
+    "date": "2026-12-09",
+    "time": "22:00",
+    "channel": "ספורט 5 מקס",
+    "sport": "כדורגל",
+    "title": "בורוסיה דורטמונד - אינטר"
+   },
+   {
+    "date": "2026-12-09",
+    "time": "22:00",
+    "channel": "5 סטארס",
+    "sport": "כדורגל",
+    "title": "פ.ס.וו. איינדהובן - אתלטיקו מדריד"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "19:45",
+    "channel": "ספורט 3",
+    "sport": "כדורגל",
+    "title": "מארסיי - סלטה ויגו"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "19:45",
+    "channel": "ספורט 1",
+    "sport": "כדורגל",
+    "title": "הפועל באר שבע - יובנטוס"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "19:45",
+    "channel": "ספורט 2",
+    "sport": "כדורגל",
+    "title": "יגילוניה ביאליסטוק - קריסטל פאלאס"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "19:45",
+    "channel": "ספורט 5 מקס",
+    "sport": "כדורסל",
+    "title": "פנרבחצ'ה - אנאדולו אפס"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "20:00",
+    "channel": "ספורט 5+ לייב",
+    "sport": "כדורסל",
+    "title": "ז'לגיריס קובנה - באסקוניה"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "20:45",
+    "channel": "ספורט 5",
+    "sport": "כדורסל",
+    "title": "הפועל תל אביב - ליון-וילרבאן"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "21:30",
+    "channel": "ספורט 5+ לייב",
+    "sport": "כדורסל",
+    "title": "ולנסיה - הכוכב האדום בלגרד"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "21:30",
+    "channel": "5 גולד",
+    "sport": "כדורסל",
+    "title": "אולימפיה מילאנו - באיירן מינכן"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "21:45",
+    "channel": "ספורט 5 מקס",
+    "sport": "כדורסל",
+    "title": "פאריס באסקטבול - ריאל מדריד"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "22:00",
+    "channel": "ספורט 2",
+    "sport": "כדורגל",
+    "title": "מילאן - סנדרלנד"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "22:00",
+    "channel": "ספורט 1",
+    "sport": "כדורגל",
+    "title": "ברייטון - מונאקו"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "22:00",
+    "channel": "ספורט 3",
+    "sport": "כדורגל",
+    "title": "סט. טרוידן - אייאקס"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T11:17:14+00:00",
-  "fetched_at": "2026-12-04T11:17:14+00:00"
+  "checked_at": "2026-12-04T12:17:26+00:00",
+  "fetched_at": "2026-12-04T12:17:26+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2940,12 +3150,19 @@ window.DB.generated = {
      "channel": "ספורט 5",
      "israeli_team": "מכבי ת\"א",
      "title": "מכבי תל אביב - הפועל רעננה"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "19:45",
+     "channel": "ספורט 1",
+     "israeli_team": "הפועל ב\"ש",
+     "title": "הפועל באר שבע - יובנטוס"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T11:17:14+00:00",
-  "fetched_at": "2026-12-04T11:17:14+00:00"
+  "checked_at": "2026-12-04T12:17:26+00:00",
+  "fetched_at": "2026-12-04T12:17:26+00:00"
  },
  "ai": {
   "data": {
@@ -2960,19 +3177,17 @@ window.DB.generated = {
      "translated_by": "google"
     },
     {
-     "source": "OpenAI",
-     "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-     "date": "2026-12-02T20:00:00+00:00",
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/steam-cancels-indie-event-due-to-slop-overload/",
+     "date": "2026-12-04T07:46:50+00:00",
      "launch": false,
-     "title_en": "The demand for frontier intelligence",
-     "title_he": "הדרישה למודיעין גבול",
-     "translated_by": "google"
+     "title": "חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop"
     }
    ],
-   "candidates": 9,
+   "candidates": 13,
    "failed_sources": [
     "Anthropic",
-    "גיקטיים"
+    "Google DeepMind"
    ],
    "tools": [
     {
@@ -2993,14 +3208,14 @@ window.DB.generated = {
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 112,
+     "likes": 113,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 454,
+     "likes": 455,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -3042,18 +3257,36 @@ window.DB.generated = {
      "title": "PyBot",
      "desc_en": "Can Python be a chatbot?",
      "desc_he": "האם Python יכול להיות צ'אטבוט?",
-     "likes": 124,
+     "likes": 125,
      "link": "https://huggingface.co/spaces/HuggingFaceSwarms/PyBot"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T11:17:19+00:00",
-  "fetched_at": "2026-12-04T11:17:19+00:00"
+  "checked_at": "2026-12-04T12:17:33+00:00",
+  "fetched_at": "2026-12-04T12:17:33+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "אולי הפעם יזכה לדקות? אוריין גורן צפוי להיות בסגל מול סלטה",
+     "link": "https://sports.walla.co.il/item/3878531",
+     "date": "2026-12-04T12:41:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "אוריין גורן"
+     ]
+    },
+    {
+     "title": "טבריה ערוכה ל\"קבוצה הטובה בארץ\", גאנם ימשיך בחוד",
+     "link": "https://sports.walla.co.il/item/3878454",
+     "date": "2026-12-04T12:24:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "קייס גאנם"
+     ]
+    },
     {
      "title": "אוריין גורן צפוי להיכלל בסגל ברצלונה מול סלטה",
      "link": "https://www.one.co.il/Article/540741.html?ref=rss",
@@ -3170,24 +3403,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "ענאן חלאילי"
-     ]
-    },
-    {
-     "title": "דני אבדיה עושה פלופים? הכוכב שלח מסר לכל ה-NBA",
-     "link": "https://sports.walla.co.il/item/3878365",
-     "date": "2026-12-02T22:21:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דני אבדיה"
-     ]
-    },
-    {
-     "title": "שחקן העבר נתלה באילנות גבוהים: \"דני אבדיה הוא לוקה דונצ'יץ' 2.0\"",
-     "link": "https://sports.walla.co.il/item/3878360",
-     "date": "2026-12-02T21:31:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דני אבדיה"
      ]
     }
    ],
@@ -3391,8 +3606,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-04T11:17:17+00:00",
-  "fetched_at": "2026-12-04T11:17:17+00:00"
+  "checked_at": "2026-12-04T12:17:29+00:00",
+  "fetched_at": "2026-12-04T12:17:29+00:00"
  },
  "idf": {
   "data": [
@@ -3423,58 +3638,58 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T11:17:17+00:00",
-  "fetched_at": "2026-12-04T11:17:17+00:00"
+  "checked_at": "2026-12-04T12:17:29+00:00",
+  "fetched_at": "2026-12-04T12:17:29+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-04T10:33:00+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "newest": "2026-12-04T11:59:00+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-04T08:29:00+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-04T07:26:00+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-04T07:02:00+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-04T12:09:00+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "newest": "2026-12-04T12:41:00+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-04T11:00:00+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "newest": "2026-12-04T12:24:00+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-04T11:05:00+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "newest": "2026-12-04T11:48:00+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-04T04:16:46+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3486,35 +3701,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-04T09:14:42+00:00",
-    "seen_at": "2026-12-04T10:17:31+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-04T09:00:00+00:00",
-    "seen_at": "2026-12-04T11:17:19+00:00",
+    "newest": "2026-12-04T11:51:03+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-02T11:27:17+00:00",
-    "seen_at": "2026-12-04T09:17:39+00:00",
+    "seen_at": "2026-12-04T12:17:38+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-04T11:17:19+00:00"
+  "checked_at": "2026-12-04T12:17:38+00:00"
  },
  "health_news": {
   "data": [
@@ -3669,9 +3884,8 @@ window.DB.generated = {
     "date": "2026-11-19T12:39:07+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-04T11:17:18+00:00",
-  "fetched_at": "2026-12-04T09:17:29+00:00"
+  "ok": true,
+  "checked_at": "2026-12-04T12:17:29+00:00",
+  "fetched_at": "2026-12-04T12:17:29+00:00"
  }
 };
