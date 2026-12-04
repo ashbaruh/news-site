@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-04T14:17:15+00:00",
-  "fetched_at": "2026-12-04T14:17:15+00:00"
+  "checked_at": "2026-12-04T15:17:17+00:00",
+  "fetched_at": "2026-12-04T15:17:17+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,18 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T14:17:25+00:00",
-  "fetched_at": "2026-12-04T14:17:25+00:00"
+  "checked_at": "2026-12-04T15:17:26+00:00",
+  "fetched_at": "2026-12-04T15:17:26+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Strange Timez: this Gorillaz-themed cassette boombox has a CB mic for singing over the top",
+    "title_he": "Strange Timez: למערכת הסטריאו הזו בנושא Gorillaz יש מיקרופון CB לשירה מעל",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/hi-fi/portable-music-players/strange-timez-this-gorillaz-themed-cassette-boombox-has-a-cb-mic-for-singing-over-the-top",
+    "date": "2026-12-04T15:00:00+00:00"
+   },
    {
     "title_en": "These powered bookshelf speakers feature HDMI and Bluetooth for a competitive price",
     "title_he": "רמקולי מדף ממונעים אלה כוללים HDMI ו-Bluetooth במחיר תחרותי",
@@ -69,20 +76,13 @@ window.DB.generated = {
     "translated_by": "mymemory",
     "link": "https://www.whathifi.com/streaming-entertainment/music-streaming/every-way-to-listen-to-the-gta-vi-soundtrack-away-from-your-gaming-set-up",
     "date": "2026-12-04T11:15:54+00:00"
-   },
-   {
-    "title_en": "Clearaudio Compact Phono",
-    "title_he": "פטיפון קומפקטי Clearaudio",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/hi-fi/phono-preamps/clearaudio-compact-phono",
-    "date": "2026-12-04T09:00:00+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T14:17:27+00:00",
-  "fetched_at": "2026-12-04T14:17:27+00:00"
+  "checked_at": "2026-12-04T15:17:28+00:00",
+  "fetched_at": "2026-12-04T15:17:28+00:00"
  },
- "generated_at": "2026-12-04T14:17:27+00:00",
+ "generated_at": "2026-12-04T15:17:28+00:00",
  "globes": {
   "data": {
    "top": [
@@ -219,15 +219,15 @@ window.DB.generated = {
      "date": "2026-12-02T18:58:00+00:00"
     },
     {
-     "title": "האם ארדואן באמת יקבל מטוסי F–35? ההבטחה והמלכוד שבדרך",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566032",
-     "date": "2026-12-02T17:09:00+00:00"
+     "title": "לתרום 160 מיליארד דולר ב־8 שנים: המשימה שהותיר וורן באפט לילדיו",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566022",
+     "date": "2026-12-02T18:58:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T14:17:16+00:00",
-  "fetched_at": "2026-12-04T14:17:16+00:00"
+  "checked_at": "2026-12-04T15:17:18+00:00",
+  "fetched_at": "2026-12-04T15:17:18+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T14:17:16+00:00",
-  "fetched_at": "2026-12-04T14:17:16+00:00"
+  "checked_at": "2026-12-04T15:17:18+00:00",
+  "fetched_at": "2026-12-04T15:17:18+00:00"
  },
  "tv": {
   "data": [
@@ -2970,8 +2970,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T14:17:18+00:00",
-  "fetched_at": "2026-12-04T14:17:18+00:00"
+  "checked_at": "2026-12-04T15:17:19+00:00",
+  "fetched_at": "2026-12-04T15:17:19+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3154,8 +3154,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T14:17:18+00:00",
-  "fetched_at": "2026-12-04T14:17:18+00:00"
+  "checked_at": "2026-12-04T15:17:19+00:00",
+  "fetched_at": "2026-12-04T15:17:19+00:00"
  },
  "ai": {
   "data": {
@@ -3177,10 +3177,9 @@ window.DB.generated = {
      "title": "חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop"
     }
    ],
-   "candidates": 12,
+   "candidates": 14,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind"
+    "Anthropic"
    ],
    "tools": [
     {
@@ -3201,28 +3200,28 @@ window.DB.generated = {
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 115,
+     "likes": 116,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 457,
+     "likes": 459,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 265,
+     "likes": 266,
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 336,
+     "likes": 338,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -3243,7 +3242,7 @@ window.DB.generated = {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 236,
+     "likes": 237,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -3256,8 +3255,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T14:17:24+00:00",
-  "fetched_at": "2026-12-04T14:17:24+00:00"
+  "checked_at": "2026-12-04T15:17:26+00:00",
+  "fetched_at": "2026-12-04T15:17:26+00:00"
  },
  "abroad": {
   "data": {
@@ -3287,15 +3286,6 @@ window.DB.generated = {
      "source": "ONE",
      "players": [
       "עופרי ארד"
-     ]
-    },
-    {
-     "title": "טבריה ערוכה ל\"קבוצה הטובה בארץ\", גאנם ימשיך בחוד",
-     "link": "https://sports.walla.co.il/item/3878454",
-     "date": "2026-12-04T12:24:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "קייס גאנם"
      ]
     },
     {
@@ -3396,6 +3386,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "עילי פיינגולד"
+     ]
+    },
+    {
+     "title": "הפסד שובר לב לחלאילי, ארסנל פישלה, יונייטד קורסת | צפו",
+     "link": "https://sports.walla.co.il/item/3878203",
+     "date": "2026-12-02T23:10:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "ענאן חלאילי"
      ]
     }
    ],
@@ -3599,8 +3598,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-04T14:17:20+00:00",
-  "fetched_at": "2026-12-04T14:17:20+00:00"
+  "checked_at": "2026-12-04T15:17:22+00:00",
+  "fetched_at": "2026-12-04T15:17:22+00:00"
  },
  "idf": {
   "data": [
@@ -3632,7 +3631,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-04T14:17:20+00:00",
+  "checked_at": "2026-12-04T15:17:22+00:00",
   "fetched_at": "2026-12-04T13:17:19+00:00"
  },
  "feed_health": {
@@ -3640,44 +3639,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-04T14:09:00+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "newest": "2026-12-04T14:44:00+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-04T11:59:00+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-04T07:26:00+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "newest": "2026-12-03T21:00:00+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-04T07:02:00+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-04T12:41:00+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "newest": "2026-12-04T16:13:00+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-04T14:29:00+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "newest": "2026-12-04T15:53:00+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-04T13:46:00+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "newest": "2026-12-04T15:04:00+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3689,31 +3688,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-01T17:01:46+00:00",
-    "seen_at": "2026-12-04T13:17:25+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-04T13:22:35+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "newest": "2026-12-04T15:06:32+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-04T13:59:15+00:00",
-    "seen_at": "2026-12-04T14:17:27+00:00",
+    "newest": "2026-12-04T15:00:00+00:00",
+    "seen_at": "2026-12-04T15:17:28+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3723,7 +3722,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-04T14:17:27+00:00"
+  "checked_at": "2026-12-04T15:17:28+00:00"
  },
  "health_news": {
   "data": [
@@ -3878,8 +3877,9 @@ window.DB.generated = {
     "date": "2026-11-19T12:39:07+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-04T14:17:21+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-04T15:17:22+00:00",
   "fetched_at": "2026-12-04T14:17:21+00:00"
  }
 };
