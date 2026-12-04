@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-04T20:17:27+00:00",
-  "fetched_at": "2026-12-04T20:17:27+00:00"
+  "checked_at": "2026-12-04T21:17:26+00:00",
+  "fetched_at": "2026-12-04T21:17:26+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T20:17:38+00:00",
-  "fetched_at": "2026-12-04T20:17:38+00:00"
+  "checked_at": "2026-12-04T21:17:39+00:00",
+  "fetched_at": "2026-12-04T21:17:39+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T20:17:38+00:00",
-  "fetched_at": "2026-12-04T20:17:38+00:00"
+  "checked_at": "2026-12-04T21:17:39+00:00",
+  "fetched_at": "2026-12-04T21:17:39+00:00"
  },
- "generated_at": "2026-12-04T20:17:38+00:00",
+ "generated_at": "2026-12-04T21:17:39+00:00",
  "globes": {
   "data": {
    "top": [
@@ -94,7 +94,7 @@ window.DB.generated = {
     {
      "title": "זוהו מספר חשודים מעבר לגבול בתוך סוריה, צה\"ל תקף אותם",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566343",
-     "date": "2026-12-04T17:34:00+00:00"
+     "date": "2026-12-04T19:24:00+00:00"
     }
    ],
    "market": [
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T20:17:28+00:00",
-  "fetched_at": "2026-12-04T20:17:28+00:00"
+  "checked_at": "2026-12-04T21:17:27+00:00",
+  "fetched_at": "2026-12-04T21:17:27+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T20:17:29+00:00",
-  "fetched_at": "2026-12-04T20:17:29+00:00"
+  "checked_at": "2026-12-04T21:17:28+00:00",
+  "fetched_at": "2026-12-04T21:17:28+00:00"
  },
  "tv": {
   "data": [
@@ -2970,8 +2970,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T20:17:31+00:00",
-  "fetched_at": "2026-12-04T20:17:31+00:00"
+  "checked_at": "2026-12-04T21:17:29+00:00",
+  "fetched_at": "2026-12-04T21:17:29+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3154,8 +3154,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T20:17:31+00:00",
-  "fetched_at": "2026-12-04T20:17:31+00:00"
+  "checked_at": "2026-12-04T21:17:29+00:00",
+  "fetched_at": "2026-12-04T21:17:29+00:00"
  },
  "ai": {
   "data": {
@@ -3170,19 +3170,17 @@ window.DB.generated = {
      "translated_by": "google"
     },
     {
-     "source": "OpenAI",
-     "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-     "date": "2026-12-02T20:00:00+00:00",
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/steam-cancels-indie-event-due-to-slop-overload/",
+     "date": "2026-12-04T07:46:50+00:00",
      "launch": false,
-     "title_en": "The demand for frontier intelligence",
-     "title_he": "הדרישה למודיעין גבול",
-     "translated_by": "google"
+     "title": "חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop"
     }
    ],
-   "candidates": 6,
+   "candidates": 10,
    "failed_sources": [
     "Anthropic",
-    "גיקטיים"
+    "Google DeepMind"
    ],
    "tools": [
     {
@@ -3203,21 +3201,21 @@ window.DB.generated = {
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 121,
+     "likes": 122,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 464,
+     "likes": 465,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 343,
+     "likes": 344,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -3245,7 +3243,7 @@ window.DB.generated = {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 238,
+     "likes": 240,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -3258,8 +3256,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-04T20:17:37+00:00",
-  "fetched_at": "2026-12-04T20:17:37+00:00"
+  "checked_at": "2026-12-04T21:17:39+00:00",
+  "fetched_at": "2026-12-04T21:17:39+00:00"
  },
  "abroad": {
   "data": {
@@ -3600,8 +3598,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-04T20:17:35+00:00",
-  "fetched_at": "2026-12-04T20:17:35+00:00"
+  "checked_at": "2026-12-04T21:17:33+00:00",
+  "fetched_at": "2026-12-04T21:17:33+00:00"
  },
  "idf": {
   "data": [
@@ -3633,7 +3631,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-04T20:17:35+00:00",
+  "checked_at": "2026-12-04T21:17:33+00:00",
   "fetched_at": "2026-12-04T19:17:16+00:00"
  },
  "feed_health": {
@@ -3641,44 +3639,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-04T18:23:00+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "newest": "2026-12-04T21:03:00+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-04T11:59:00+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-03T21:00:00+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-04T20:10:00+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-04T19:58:00+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "newest": "2026-12-04T21:19:00+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-04T17:30:00+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-04T20:00:00+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "newest": "2026-12-04T21:05:00+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3696,35 +3694,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-04T15:06:32+00:00",
-    "seen_at": "2026-12-04T19:17:20+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-04T17:57:37+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-02T11:27:17+00:00",
-    "seen_at": "2026-12-04T20:17:38+00:00",
+    "seen_at": "2026-12-04T21:17:39+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-04T20:17:38+00:00"
+  "checked_at": "2026-12-04T21:17:39+00:00"
  },
  "health_news": {
   "data": [
@@ -3880,7 +3878,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-04T20:17:35+00:00",
-  "fetched_at": "2026-12-04T20:17:35+00:00"
+  "checked_at": "2026-12-04T21:17:34+00:00",
+  "fetched_at": "2026-12-04T21:17:34+00:00"
  }
 };
