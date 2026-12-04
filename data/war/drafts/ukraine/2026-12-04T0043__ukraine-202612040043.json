@@ -1,0 +1,562 @@
+{
+ "status": "draft",
+ "received_sha256_12": "74b0893649a3",
+ "preview": {
+  "events": 14,
+  "levels": {
+   "initial": 9,
+   "verified": 4,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-04T00:43:14+00:00",
+  "window": {
+   "from": "2026-12-03T00:43:14+00:00",
+   "to": "2026-12-04T00:43:14+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202612040043"
+  },
+  "summary": "הלחימה באוקראינה מתאפיינת בגל מתמשך של תקיפות אוויריות נרחבות וקטלניות מצד רוסיה על תשתיות ומטרות בקייב ובמחוזות נוספים, לצד חילופי האשמה ודיונים דיפלומטיים אינטנסיביים בין המעצמות בנוגע לסיכויי השלום ואספקת אמצעי לחימה. במקביל, נמשכים המאמצים לאספקת ציוד צבאי מתקדם לאוקראינה ולחיזוק שיתופי הפעולה הביטחוניים מול בעלות בריתה המערביות.",
+  "fronts": [
+   {
+    "name": "חזית המרכז והצפון",
+    "status": "פעילה מאוד, כולל תקיפות אוויריות רציפות על קייב והסביבה"
+   },
+   {
+    "name": "חזית המזרח",
+    "status": "פעילה, כולל הפגזות באזור דונצק"
+   },
+   {
+    "name": "חזית הדרום",
+    "status": "פעילה, כולל עימותים במחוזות חרסון וזפוריז'יה"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12040043-01",
+    "title": "השבת ילדים ומתבגרים לשטח השליטה האוקראיני",
+    "summary": "הובאו שנים עשר ילדים ומתבגרים מהשטחים שנמצאים תחת כיסוי זמני דרך מעבר גבול.",
+    "axis": "הומניטרי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T23:40:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T23:40:00+00:00",
+    "last_update_at": "2026-12-03T23:40:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_b1d7939f96cf7cb2",
+      "url": "https://www.ukrinform.net/rubric-society/4191263-another-12-children-returned-from-temporarily-occupied-territories.html",
+      "published_at": "2026-12-03T23:40:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז וולין, אוקראינה",
+      "lat": 50.3553,
+      "lon": 30.5187
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12040043-02",
+    "title": "איומי הקרמלין בנוגע לפעולות סימטריות נגד פולין",
+    "summary": "דובר הקרמלין הגיב על הצעות מצד פולין ליירט טילים רוסיים.",
+    "axis": "דיפלומטי-אסטרטגי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T23:39:09+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T23:39:09+00:00",
+    "last_update_at": "2026-12-03T23:39:09+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_1a3c736d54b796ba",
+      "url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/",
+      "published_at": "2026-12-03T23:39:09+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12040043-03",
+    "title": "הפגזות בדונצק",
+    "summary": "כוחות קייב הפגיזו את דונצק עשרות פעמים בימים האחרונים וגרמו לנזק.",
+    "axis": "חזית המזרח",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T22:40:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T22:40:00+00:00",
+    "last_update_at": "2026-12-03T22:40:00+00:00",
+    "what_is_not_verified": "הטענות על היקף הנזק והפגיעות אינן מאומתות ממקור בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_7c20c89750a849c6",
+      "url": "https://tass.com/politics/2229325",
+      "published_at": "2026-12-03T22:40:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12040043-04",
+    "title": "מתקפות אוויריות נרחבות על קייב",
+    "summary": "כוחות רוסיים תקפו את קייב במשך ימים רצופים, וגרמו לנפגעים ולנזק למרכז קניות, מבנים ומוסדות תרבות ודיפלומטיה.",
+    "axis": "חזית הצפון-מרכז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T15:55:37+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T15:55:37+00:00",
+    "last_update_at": "2026-12-03T22:21:29+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק והיקף הנזק המלא אינם מאומתים באופן עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_2b8567460544a613",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T22:21:29+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_3119474dc948056b",
+      "url": "https://meduza.io/en/feature/2026/12/04/russia-strikes-kyiv-in-daylight-for-a-third-straight-day-hitting-a-mall-the-national-opera-a-library-and-the-german-embassy",
+      "published_at": "2026-12-03T22:07:59+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_33e7d5837dd30483",
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+      "published_at": "2026-12-03T19:15:52+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_321a41bdaff5f5cc",
+      "url": "https://www.theguardian.com/world/video/2026/dec/03/cctv-shows-the-moment-russia-strikes-shopping-centre-in-ukraine-video",
+      "published_at": "2026-12-03T15:55:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12040043-05",
+    "title": "גרמניה מתחייבת להאיץ אספקת טילי הגנה",
+    "summary": "שר ההגנה הגרמני הודיע על הגברת תמיכה ואספקה מהירה של טילי הגנה אווירית.",
+    "axis": "סיוע צבאי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T21:43:13+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T21:43:13+00:00",
+    "last_update_at": "2026-12-03T22:19:18+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_8d54c9f0ff5d85bf",
+      "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+      "published_at": "2026-12-03T22:19:18+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_2b33a3f411db8491",
+      "url": "https://tass.com/world/2229317",
+      "published_at": "2026-12-03T21:43:13+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12040043-06",
+    "title": "הדיפת מתקפת כטב\"מים בחרסון",
+    "summary": "כוחות רוסיים הדפו מתקפת כטב\"מים גדולה במחוז חרסון, שהובילה לשיבושים באספקת החשמל.",
+    "axis": "חזית הדרום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T22:08:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T22:08:00+00:00",
+    "last_update_at": "2026-12-03T22:08:00+00:00",
+    "what_is_not_verified": "היקף המתקפה המדויק מדווח על ידי הרשויות הרוסיות ואינו מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_4f5efa6955a793b2",
+      "url": "https://tass.com/politics/2229321",
+      "published_at": "2026-12-03T22:08:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז חרסון, אוקראינה",
+      "lat": 46.6375,
+      "lon": 32.6144
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12040043-07",
+    "title": "דיונים בדרג גבוה על עמדת רוסיה במשא ומתן",
+    "summary": "מזכיר המדינה האמריקני הביע ספקות בפני בכירי נאט\"ו לגבי רצינותו של פוטין לסיים את המלחמה.",
+    "axis": "דיפלומטי-אסטרטגי",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-02T23:41:16+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-02T23:41:16+00:00",
+    "last_update_at": "2026-12-03T21:47:10+00:00",
+    "what_is_not_verified": "תוכנם המלא של הדיונים הסגורים מבוסס על דיווחים עיתונאיים.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_6fa7cc08b2753f61",
+      "url": "https://meduza.io/en/news/2026/12/04/u-s-secretary-of-state-rubio-privately-told-nato-allies-he-doubts-putin-wants-to-end-the-war-wsj-reports",
+      "published_at": "2026-12-03T21:47:10+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_6fa7cc08b2753f61",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065914/",
+      "published_at": "2026-12-03T19:02:00+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_6fa7cc08b2753f61",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-02T23:41:16+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסל, בלגיה",
+      "lat": 50.8467,
+      "lon": 4.3525
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12040043-08",
+    "title": "פגיעה במרכז רפואי מדעי לאומי בקייב",
+    "summary": "הספרייה הרפואית הלאומית המדעית של אוקראינה נפגעה כתוצאה מתקיפה רוסית.",
+    "axis": "חזית הצפון-מרכז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T21:28:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T21:28:00+00:00",
+    "last_update_at": "2026-12-03T21:28:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_f4aa1f7ad051056c",
+      "url": "https://www.ukrinform.net/rubric-ato/4191242-national-medical-library-in-kyiv-damaged-in-russian-attack.html",
+      "published_at": "2026-12-03T21:28:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12040043-09",
+    "title": "פסילת מגעים דיפלומטיים מצד רוסיה עקב תמליל מזויף",
+    "summary": "שר החוץ הרוסי דחה אפשרות למשא ומתן עם מנהיגים מסוימים עקב פרסום מסמך מזויף.",
+    "axis": "דיפלומטי-אסטרטגי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T20:00:46+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T20:00:46+00:00",
+    "last_update_at": "2026-12-03T21:23:46+00:00",
+    "what_is_not_verified": "אותנטיות המסמך שהופץ נדחתה על ידי בריטניה וצרפת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_5b9481f2b257d9e7",
+      "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
+      "published_at": "2026-12-03T21:23:46+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_ba989a4127844f18",
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
+      "published_at": "2026-12-03T20:00:46+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12040043-10",
+    "title": "הרוגים בתקיפות זפוריז'יה",
+    "summary": "אדם נהרג כתוצאה מתקיפה רוסית בכפר בילנקֶה במחוז זפוריז'יה.",
+    "axis": "חזית הדרום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T19:24:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T19:24:00+00:00",
+    "last_update_at": "2026-12-03T21:01:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_edacd7b8086944da",
+      "url": "https://www.ukrinform.net/rubric-ato/4191512-russian-strike-kills-man-in-zaporizhzhia-regions-bilenke.html",
+      "published_at": "2026-12-03T21:01:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_f6867f00893b8c0e",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065916/",
+      "published_at": "2026-12-03T19:24:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בילנקֶה, אוקראינה",
+      "lat": 48.7592,
+      "lon": 37.6178
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12040043-11",
+    "title": "איום רוסי על ספינות מסחר המובילות נשק",
+    "summary": "נציג רוסיה באו\"ם הצהיר כי אוניות מסחר המובילות נשק לקייב עלולות להוות מטרות צבאיות.",
+    "axis": "זירת הים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T20:24:20+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T20:24:20+00:00",
+    "last_update_at": "2026-12-03T20:24:20+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_0239b697bc02414f",
+      "url": "https://tass.com/politics/2229295",
+      "published_at": "2026-12-03T20:24:20+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12040043-12",
+    "title": "אישור לשימוש צבאי ברובוט קרקעי אוקראיני",
+    "summary": "הרובוט הקרקעי הכבד LOKO אושר רשמית לשימוש ואספקה לכוחות הביטחון של אוקראינה.",
+    "axis": "טכנולוגיה צבאית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T18:44:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T18:44:00+00:00",
+    "last_update_at": "2026-12-03T18:44:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_4c892d91529f137e",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065911/",
+      "published_at": "2026-12-03T18:44:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12040043-13",
+    "title": "המתנה לאישור פנטגון להעברת טילי יירוט",
+    "summary": "נשיא אוקראינה הצהיר כי ארצו ממתינה לחתימת הפנטגון על העברת טילי יירוט נגד טילים בחימוש.",
+    "axis": "סיוע צבאי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T17:53:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T17:53:00+00:00",
+    "last_update_at": "2026-12-03T17:53:00+00:00",
+    "what_is_not_verified": "סיבת העיכוב בפועל אינה מאומתת ממקור אמריקני רשמי בטקסט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_2d6b3dd711091660",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065903/",
+      "published_at": "2026-12-03T17:53:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12040043-14",
+    "title": "זימון שגריר רוסיה בגרמניה בעקבות פגיעה סמוך לשגרירות",
+    "summary": "גרמניה זימנה את שגריר רוסיה ומחתה על פגיעת טיל בקרבת הנציגות הדיפלומטית בקייב.",
+    "axis": "דיפלומטי-אסטרטגי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T13:36:19+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T13:36:19+00:00",
+    "last_update_at": "2026-12-03T13:36:19+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_german_ministry_of_foreign_affairs",
+      "url": "https://t.me/alexmehacarmel/50120",
+      "published_at": "2026-12-03T13:36:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ברלין, גרמניה",
+      "lat": 52.5174,
+      "lon": 13.3951
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "{'detail': 'טענות רוסיות על היקף הנזק והפגיעות בדונצק ובחרסון'}",
+   "{'detail': 'אותנטיות התמליל המדיני המזויף בין צרפת לבריטניה'}"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0827,
+    "unit": "USD",
+    "change_pct": -0.27,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-03T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "הגנה על האינטרסים הלאומיים ומניעת פעולות עוינות מצד נאט\"ו"
+    ],
+    "inferred": [
+     "שחיקת התשתיות האזרחיות והצבאיות של אוקראינה באמצעות מתקפות אוויריות מסיביות",
+     "המשך לחץ צבאי למרות דיווחים על מגעים דיפלומטיים"
+    ],
+    "forecast": [
+     "המשך תקיפות אוויריות נרחבות על ערים מרכזיות באוקראינה",
+     "החרפת האיומים הדיפלומטיים נגד מדינות מערביות המסייעות לאוקראינה"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "השגת אספקת נשק מהירה וטילי הגנה אווירית מבעלות בריתה",
+     "הגנה על האוכלוסייה והחזרת ילדים שפונו או הועברו בכוח"
+    ],
+    "inferred": [
+     "חיזוק יכולות הייצור והשימוש בטכנולוגיות בלתי מאוישות בשדה הקרב",
+     "הגברת הלחץ הבינלאומי להעברת סיוע צבאי דחוף"
+    ],
+    "forecast": [
+     "המשך מאמצי יירוט התקיפות והתאמת קווי ההגנה האווירית",
+     "הידוק שיתוף הפעולה הצבאי והטכנולוגי עם גורמים במערב"
+    ]
+   },
+   {
+    "actor": "ארצות הברית ובנות בריתה במערב",
+    "declared": [
+     "בחינת אפיקים דיפלומטיים להשגת הסדר עתידי"
+    ],
+    "inferred": [
+     "קיימת מחלוקת פנימית או ספקות עמוקים לגבי רצינות כוונותיו של פוטין לשלום",
+     "המשך אספקת חומרי לחימה והיערכות לתיאום עמדות מדיניות"
+    ],
+    "forecast": [
+     "קיום פגישות רמי דרג נוספות לתיאום האסטרטגיה מול רוסיה ואוקראינה",
+     "לחץ מתמשך סביב אישורי משלוחי הגנה אווירית"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-04T00:43:14+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
+    "accessed_at": "2026-12-04T00:43:14+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+    "accessed_at": "2026-12-04T00:43:14+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
+    "accessed_at": "2026-12-04T00:43:14+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065903/",
+    "accessed_at": "2026-12-04T00:43:14+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2229295",
+    "accessed_at": "2026-12-04T00:43:14+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50120",
+    "accessed_at": "2026-12-04T00:43:14+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4191512-russian-strike-kills-man-in-zaporizhzhia-regions-bilenke.html",
+    "accessed_at": "2026-12-04T00:43:14+00:00"
+   }
+  ]
+ }
+}

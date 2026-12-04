@@ -1,0 +1,315 @@
+{
+ "status": "draft",
+ "received_sha256_12": "5d1da9535886",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 3,
+   "shared_root": 1,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-04T00:40:47+00:00",
+  "window": {
+   "from": "2026-12-03T00:40:47+00:00",
+   "to": "2026-12-04T00:40:47+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "iran-202612040040"
+  },
+  "summary": "העימות בזירה מתנהל במתכונת של לחץ כלכלי ומצור ימי מצד ארה\"ב וישראל נגד איראן, לצד פעילות צבאית של שלוחיות כמו החות'ים נהדפת לעבר סעודיה ונתיבי השיט. איראן מתמודדת עם קריסה כלכלית, בעוד שותפותיה האזוריות והבינלאומיות מדווחות על פגיעה נרחבת בתעבורה הימית ועל שינויים במערכי הביטחון שלה.",
+  "fronts": [
+   {
+    "name": "המפרץ ומרחב ימי (הורמוז והים האדום)",
+    "status": "פעיל ומוסדר תחת מצור ימי ותקיפות מטענים"
+   },
+   {
+    "name": "החזית מול סעודיה והחות'ים",
+    "status": "הסלמה בתקיפות טילים וכטב\"מים לעבר שטחי סעודיה"
+   },
+   {
+    "name": "החזית הכלכלית-פנימית באיראן",
+    "status": "לחץ כבד, קריסת מטבע ושביתות נהגים"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12040040-01",
+    "title": "פיצוץ מיכלית נפט במצר הורמוז",
+    "summary": "משמרות המהפכה של איראן דיווחו שמיכלית נפט נפגעה ממוש ימי במצר הורמוז ועלתה באש במהלך יציאה חשאיות.",
+    "axis": "איראן מול המערב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T10:02:30+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T10:02:30+00:00",
+    "last_update_at": "2026-12-04T00:00:00+00:00",
+    "what_is_not_verified": "נסיבות פגיעת המיכלית והאחריות המלאה אינן מאומתות מלבד הודעת משמרות המהפכה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_8f706ddbf434891d",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-04T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_9531b7600a5a0af0",
+      "url": "https://en.irna.ir/news/86339537/IRGC-Navy-Tanker-suffers-explosion-after-hitting-sea-mine-in",
+      "published_at": "2026-12-03T10:02:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12040040-02",
+    "title": "פגיעת טיל וחלקיו בריאד",
+    "summary": "טיל ששוגר על ידי החות'ים מתימן יורט ושאריות ממנו פגעו במגדל משרדים במרכז ריאד וגרמו לפצועים.",
+    "axis": "תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T04:22:31+00:00",
+    "last_update_at": "2026-12-03T22:39:23+00:00",
+    "what_is_not_verified": "היקף הנזק המלא והאחריות לכלל התקיפות בסעודיה אינם מאומתים באופן עצמאי לחלוטין.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+      "published_at": "2026-12-03T22:39:23+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/why-was-syrias-navy-chief-saudi-arabia-and-what-does-death-mean-yemen-war",
+      "published_at": "2026-12-03T21:07:23+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/evening-update-35",
+      "published_at": "2026-12-03T17:08:44+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
+      "published_at": "2026-12-03T04:22:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12040040-03",
+    "title": "מפקד חיל הים הסורי נהרג בסעודיה",
+    "summary": "מפקד חיל הים של סוריה וקצינים נוספים נהרגו באירוע בסעודיה, כאשר סוריה וסעודיה הגדירו זאת כתאונת אימונים והחות'ים טענו לאחריות לתקיפה.",
+    "axis": "תימן-סעודיה-סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T21:07:23+00:00",
+    "last_update_at": "2026-12-03T21:07:23+00:00",
+    "what_is_not_verified": "האם מדובר בתאונת אימונים או בפגיעת טיל חות'ית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/why-was-syrias-navy-chief-saudi-arabia-and-what-does-death-mean-yemen-war",
+      "published_at": "2026-12-03T21:07:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'זאן, סעודיה",
+      "lat": 16.8947,
+      "lon": 42.558
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12040040-04",
+    "title": "עצירת והפניית ספינות מסחר על ידי ארה\"ב במסגרת המצור",
+    "summary": "פיקוד המרכז של ארה\"ב דיווח כי כוחותיו הסבו והפנייו 163 כלי שיט מסחריים במסגרת אכיפת המצור הימי על איראן.",
+    "axis": "איראן מול ארה\"ב",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T19:08:35+00:00",
+    "last_update_at": "2026-12-03T19:08:35+00:00",
+    "what_is_not_verified": "נתוני ההשפעה המדויקים על הכלכלות האזוריות מעבר לדיווח האמריקאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_dfc949fd3fcc5455",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-163-vessels-redirected-under-iran-blockade",
+      "published_at": "2026-12-03T19:08:35+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12040040-05",
+    "title": "השבתת נמלים ומצוקה כלכלית באיראן עקב לחץ חיצוני",
+    "summary": "נתונים ודיווחים רשמיים מצביעים על צניחה חדה בייצוא הנפט, קריסת המטבע המקומי ושיבושים חמורים בסחר הימי באיראן כתוצאה מפעולות המצור.",
+    "axis": "איראן מול ארה\"ב",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T17:13:56+00:00",
+    "last_update_at": "2026-12-03T19:18:43+00:00",
+    "what_is_not_verified": "הנתונים המדויקים על היקפי הפגיעה בכלל המגזרים אינם ניתנים לאימות עצמאי מלא.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134703",
+      "published_at": "2026-12-03T19:18:43+00:00"
+     },
+     {
+      "source_id": "src_fdd",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.fdd.org/analysis/policy-briefs/irans-economic-rot-runs-deeper-than-the-rials-collapse/",
+      "published_at": "2026-12-03T17:13:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "{'string': 'טענות עיתון הניו יורק טיימס על השמדת סוללת פטריוט בבחריין ואובדן כטב\"מים אמריקאיים המוכחשים על ידי הפנטגון.'}",
+   "{'string': \"האם מותו של מפקד חיל הים הסורי בסעודיה נגרם מתאונת אימונים או מתקיפה חות'ית.\"}"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2668,
+    "unit": "ILS",
+    "change_pct": 0.07,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-03T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "שמירה על בטחון מצר הורמוז ושבירת המצור",
+     "חיזוק האחדות האסלאמית ושת\"פ אזורי"
+    ],
+    "inferred": [
+     "המשך הפעלת שלוחות אזוריות כדי לאתגר את בנות הברית של ארה\"ב",
+     "הסתרת פגיעות פנימיות והתמודדות עם קריסת הכלכלה והמטבע"
+    ],
+    "forecast": [
+     "הגברת פעילות חשאיות ומוקשים ימיים במפרץ",
+     "ניסיון לעקוף את הסנקציות באמצעות קשרים עם מדינות נוספות"
+    ]
+   },
+   {
+    "actor": "ארה\"ב",
+    "declared": [
+     "אכיפת מצור ימי הדוק למניעת סחר איראני",
+     "בידוד כלכלי של משטר איראן"
+    ],
+    "inferred": [
+     "יצירת לחץ פנימי באיראן שיוביל לקריסת המשטר או לשינוי התנהגותו ללא פתיחה במלחמה כוללת מיידית",
+     "הגנה על נתיבי השיט המסחריים במזרח התיכון"
+    ],
+    "forecast": [
+     "המשך מבצעי אכיפה ימית ולחץ פיננסי",
+     "התמודדות עם לחצים פוליטיים פנימיים בקונגרס להפסקת חלק מהפעולות ההתקפיות"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "שמירה על מוכנות צבאית בזירות השונות ובניית מסדרונות סחר חלופיים עוקפי הורמוז"
+    ],
+    "inferred": [
+     "היערכות להתרחבות האיומים מצד שלוחיות איראן והחזיתות השונות",
+     "מעקב אחר התבססות גורמים בסוריה ובלבנון"
+    ],
+    "forecast": [
+     "המשך תרגילים צבאיים רחבי היקף בשיתוף כוחות בינלאומיים",
+     "קידום נתיבי סחר יבשתיים וימיים חלופיים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+    "accessed_at": "2026-12-04T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_fdd",
+    "url": "https://www.fdd.org/analysis/policy-briefs/irans-economic-rot-runs-deeper-than-the-rials-collapse/",
+    "accessed_at": "2026-12-04T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+    "accessed_at": "2026-12-04T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
+    "accessed_at": "2026-12-04T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86339537/IRGC-Navy-Tanker-suffers-explosion-after-hitting-sea-mine-in",
+    "accessed_at": "2026-12-04T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-163-vessels-redirected-under-iran-blockade",
+    "accessed_at": "2026-12-04T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134703",
+    "accessed_at": "2026-12-04T00:40:47+00:00"
+   }
+  ]
+ }
+}
