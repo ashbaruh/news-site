@@ -1226,6 +1226,7 @@
 ],
 "golan heights": null,
 "golan heights, israel": null,
+"golan heights, syria": null,
 "gomel region, belarus": [
 52.4029,
 30.9648
@@ -1370,6 +1371,10 @@
 "herzliya, israel": [
 32.1656,
 34.8469
+],
+"hispin, israel": [
+32.8545,
+35.7911
 ],
 "hlukhiv, sumy oblast, ukraine": [
 51.6783,
@@ -1919,6 +1924,10 @@
 "kunin, lebanon": [
 33.1479,
 35.4314
+],
+"kupiansk, kharkiv oblast, ukraine": [
+49.7133,
+37.6142
 ],
 "kupiansk, ukraine": [
 49.7133,
@@ -2495,6 +2504,10 @@
 31.4554,
 34.401
 ],
+"obolon district, kyiv, ukraine": [
+50.5148,
+30.4988
+],
 "obolonskyi district, kyiv, ukraine": [
 50.5306,
 30.4384
@@ -2544,6 +2557,7 @@
 52.9709,
 36.0642
 ],
+"oskil river, ukraine": null,
 "oslo, norway": [
 59.9133,
 10.739
@@ -2883,6 +2897,10 @@
 53.3617,
 55.9246
 ],
+"salim salam street, beirut, lebanon": [
+33.879,
+35.4952
+],
 "saluki, lebanon": null,
 "samara oblast, russia": null,
 "samara region, russia": [
@@ -2929,6 +2947,10 @@
 "sarny, ukraine": [
 51.335,
 26.6171
+],
+"sarov, nizhny novgorod oblast, russia": [
+54.9222,
+43.3207
 ],
 "sarov, russia": [
 54.9231,
@@ -3027,6 +3049,10 @@
 50.0726,
 36.6254
 ],
+"shevchenkivskyi district, kyiv, ukraine": [
+50.4629,
+30.4518
+],
 "shiraz, iran": [
 29.606,
 52.5378
@@ -3122,6 +3148,7 @@
 35.9664,
 40.8012
 ],
+"southern syria, syria": null,
 "st petersburg, russia": [
 59.9387,
 30.3162
@@ -3292,6 +3319,10 @@
 "tel aviv, israel": [
 32.0853,
 34.7818
+],
+"temryuk, krasnodar krai, russia": [
+45.2824,
+37.3658
 ],
 "temryuk, russia": [
 45.2824,
@@ -3655,6 +3686,10 @@
 37.6663
 ],
 "zubayda, syria": null,
+"zuqaq al-blat, beirut, lebanon": [
+33.8929,
+35.4984
+],
 "אודסה, אוקראינה": [
 46.4843,
 30.7323

@@ -1,0 +1,371 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ffebcb3963e2",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 4,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-04T19:24:50+00:00",
+  "window": {
+   "from": "2026-12-03T19:24:50+00:00",
+   "to": "2026-12-04T19:24:50+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612041924"
+  },
+  "summary": "העימות בין איראן לבין ארצות הברית וישראל מתאפיין בהסלמה צבאית וכלכלית ישירה במקביל לניסיונות גישור דיפלומטיים. כוחות צבא ארה\"ב פועלים לסיכול הנחת מוקשים ימיים איראניים במצר הורמוז ואוכפים מצור ימי ועיצומים כלכליים, בעוד טהרן מזהירה מפני תגובה כנגד מדינות המשתפות פעולה עם המהלך. בישראל נשמרת כוננות גבוהה לאפשרות של מתקפת פתע איראנית לצד דיונים פנימיים על עיתוי פעולה התקפית.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ הפרסי",
+    "status": "חיכוך ימי פעיל בעקבות ניסיונות מיקוש איראניים, סיכולים אמריקאיים ואכיפת מצור ימי"
+   },
+   {
+    "name": "הזירה הישראלית-איראנית",
+    "status": "כוננות שיא מפני מתקפת פתע ומחלוקת פנימית בישראל על עיתוי תקיפה נגד טהרן"
+   },
+   {
+    "name": "חזית המפרץ (חות'ים מול סעודיה)",
+    "status": "הסלמה הכוללת ירי טילים לעבר עיר הבירה ריאד לצד הצעות הפסקת אש מותנות"
+   },
+   {
+    "name": "גבול ישראל-סוריה",
+    "status": "סיכול חוליות חמושות באזור החיץ עם חשד למעורבות והכוונה איראנית"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12041924-01",
+    "title": "סיכול כלי שיט בלתי מאויש איראני במצר הורמוז",
+    "summary": "כוחות צבא ארצות הברית השמידו כלי שיט בלתי מאויש של משמרות המהפכה האיראניים שניסה להניח מוקשים ימיים במצר הורמוז, לאחר ששוגר מאזור החוף המרכזי של איראן.",
+    "axis": "ארה\"ב-איראן / מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T18:21:19+00:00",
+    "last_update_at": "2026-12-04T18:43:36+00:00",
+    "what_is_not_verified": "אין אימות עצמאי מעבר להודעת פיקוד המרכז האמריקאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_centcom",
+      "url": "https://t.me/abualiexpress/134762",
+      "published_at": "2026-12-04T18:43:36+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_centcom",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-hits-second-iranian-sea-drone-week-attempting-mine-hormuz",
+      "published_at": "2026-12-04T18:21:19+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12041924-02",
+    "title": "אזהרת משמרות המהפכה למדינות המסייעות למצור הימי האמריקאי",
+    "summary": "בכיר בחיל הים של משמרות המהפכה הצהיר כי איראן תתייחס למדינות המסייעות למצור הימי של ארצות הברית כרשת אחת ותפעל בהתאם, וטען כי למדינה זכות לתגובה צבאית.",
+    "axis": "ארה\"ב-איראן / המפרץ הפרסי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T16:18:32+00:00",
+    "last_update_at": "2026-12-04T16:18:32+00:00",
+    "what_is_not_verified": "זהות המדינות האזוריות שהוגדרו כמסייעות למצור לא פורטה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/irgc-warns-countries-joining-us-blockade-be-treated-single-network",
+      "published_at": "2026-12-04T16:18:32+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12041924-03",
+    "title": "הצעת תיווך פקיסטנית ושיחות בין פזשכיאן לשריף בטהרן",
+    "summary": "ראש ממשלת פקיסטן נועד עם נשיא איראן בטהרן והציע לתווך בין וושינגטון לטהרן ולארח שיחות באסלאמאבאד; נשיא איראן הביע נכונות להידברות אך גינה תקיפות אמריקאיות קודמות.",
+    "axis": "דיפלומטיה אזורית / ארה\"ב-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-04T15:46:43+00:00",
+    "last_update_at": "2026-12-04T17:19:04+00:00",
+    "what_is_not_verified": "האם ארצות הברית תסכים להצעת התיווך הפקיסטנית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86340569/US-behavior-has-fueled-deep-distrust-hatred-among-Iranians",
+      "published_at": "2026-12-04T17:19:04+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistans-sharif-and-irans-pezeshkian-hold-talks-tehran",
+      "published_at": "2026-12-04T17:10:04+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/pakistan-pm-offers-host-iran-us-talks-islamabad",
+      "published_at": "2026-12-04T15:46:43+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/iranian-president-says-iran-ready-dialogue-us",
+      "published_at": "2026-12-04T15:46:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12041924-04",
+    "title": "התייעצויות ביטחוניות בקריה ומחלוקת על תקיפה באיראן",
+    "summary": "בכירי מערכת הביטחון ושר הביטחון קיימו דיונים בנוגע לאיום האיראני, על רקע דיון בצמרת הישראלית באשר לצורך בפעולה דחופה מול עמדת הצבא כי ניתן להמתין עם העיתוי.",
+    "axis": "ישראל-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-04T17:26:29+00:00",
+    "last_update_at": "2026-12-04T18:52:21+00:00",
+    "what_is_not_verified": "תוכן הסקירות המודיעיניות המדויק ופרטי המחלוקת בין הדרג המדיני לצבאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_ynet",
+      "url": "https://www.ynet.co.il/news/article/skve00yggql",
+      "published_at": "2026-12-04T18:52:21+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_ynet",
+      "url": "https://www.ynet.co.il/news/article/sj11uhwle7e",
+      "published_at": "2026-12-04T17:26:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תל אביב, ישראל",
+      "lat": 32.0853,
+      "lon": 34.7818
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12041924-05",
+    "title": "הריגת חוליה חמושה בדרום סוריה וחשד לקשר איראני",
+    "summary": "כוחות צה\"ל הרגו שישה חמושים באזור החיץ בדרום סוריה סמוך לגבול; מערכת הביטחון בודקת האם מדובר בחוליה שפעלה בהכוונה איראנית או שמא שויכה לארגון המדינה האסלאמית.",
+    "axis": "ישראל-סוריה / ציר איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T16:09:05+00:00",
+    "last_update_at": "2026-12-04T16:36:36+00:00",
+    "what_is_not_verified": "זהות החמושים ושיוכם לאיראן או לדאעש טרם נקבעו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-killed-six-armed-men-south-syria-buffer-zone",
+      "published_at": "2026-12-04T16:36:36+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/defense/article/21997552",
+      "published_at": "2026-12-04T16:09:05+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12041924-06",
+    "title": "ציון 100 ימים למבצע הבידוד הכלכלי נגד איראן",
+    "summary": "שר האוצר של ארצות הברית סקר את תוצאות מבצע הבידוד הכלכלי, וטען לקיצוץ בשכר עובדי הממשל באיראן ושיבושים נרחבים באספקת החשמל בטהרן.",
+    "axis": "ארה\"ב-איראן / סנקציות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T19:18:43+00:00",
+    "last_update_at": "2026-12-03T19:24:50+00:00",
+    "what_is_not_verified": "נתוני הפגיעה הכלכלית המוצגים לא אומתו באופן בלתי תלוי",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134703",
+      "published_at": "2026-12-03T19:18:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12041924-07",
+    "title": "מתקפת טיל של החות'ים לעבר מרכז ריאד",
+    "summary": "רשויות סעודיה מסרו כי טיל ששוגר על ידי המורדים החות'ים מתימן יורט מעל ריאד, ושברי יירוט שפגעו במגדל משרדים במרכז העיר גרמו לפציעת ארבעה בני אדם.",
+    "axis": "איראן-שלוחות / המפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T22:39:23+00:00",
+    "last_update_at": "2026-12-03T22:39:23+00:00",
+    "what_is_not_verified": "אין פירוט מלא של היקף הנזק למבנה שנפגע",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+      "published_at": "2026-12-03T22:39:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "האם החוליה שסוכלה בדרום סוריה פעלה בשליחות איראן או השתייכה לארגון דאעש",
+   "טענות שר הביטחון הישראלי בדבר פיתוח יכולות נשק כימי על גבי טילים באיראן",
+   "מידת ההשפעה המדויקת של הסנקציות האמריקאיות על ניתוקי החשמל והקיצוץ בשכר בטהרן",
+   "זהות המדינות השכנות שלטענת איראן מסייעות ישירות למצור הימי האמריקאי"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "הסרת המצור הימי והסנקציות הכלכליות שהוטלו על ידי ארצות הברית",
+     "נכונות להידברות מדינית תחת תנאי הסכם אסלאמאבאד תוך עמידה על זכותה להגנה עצמית",
+     "הרתעת מדינות האזור מפני מתן סיוע למצור הצבאי האמריקאי"
+    ],
+    "inferred": [
+     "שיבוש חופש השיט במצר הורמוז באמצעות מוקשים ימיים להפעלת לחץ נגדי על הכלכלה העולמית",
+     "הפעלת ארגונים שלוחים לפגיעה במטרות אזוריות להסטת הלחץ משטחה"
+    ],
+    "forecast": [
+     "המשך ניסיונות נקודתיים לפגוע בנתיבי השיט לצד ניצול ערוצי תיווך אזוריים כמו פקיסטן להקלת המצור"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "שמירה על חופש השיט הבינלאומי במצר הורמוז ומניעת מיקוש ימי",
+     "המשך מבצע הבידוד הכלכלי והמצור הימי לשחיקת משאבי המשטר האיראני"
+    ],
+    "inferred": [
+     "הכנעת איראן באמצעות לחץ כלכלי וצבאי רצוף ללא גלישה למערכה יבשתית רחבה",
+     "איתות על אפשרות להרחבת התקיפות אם יימשכו הפגיעות בשיט"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות נגד כלי שיט וכלי טיס איראניים שינסו לאתגר את חופש השיט במפרץ"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "שמירה על כוננות עליונה בגבולות מפני ניסיונות פיגוע ומתקפות פתע איראניות",
+     "מניעת התבססות של חוליות טרור באזור החיץ בגבול סוריה"
+    ],
+    "inferred": [
+     "היערכות לפעולה התקפית יזומה נגד תשתיות איראניות בתיאום או בהמתנה לתנאים מתאימים",
+     "חשש מהסלמה מהירה שתנצל תנאי מזג אוויר ואי-יציבות פוליטית פנימית"
+    ],
+    "forecast": [
+     "שמירה על רמת דריכות גבוהה בצפון לצד המשך הכנות מבצעיות לאפשרות של עימות ישיר מול טהרן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-killed-six-armed-men-south-syria-buffer-zone",
+    "accessed_at": "2026-12-04T19:24:50+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+    "accessed_at": "2026-12-04T19:24:50+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86340569/US-behavior-has-fueled-deep-distrust-hatred-among-Iranians",
+    "accessed_at": "2026-12-04T19:24:50+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/defense/article/21997552",
+    "accessed_at": "2026-12-04T19:24:50+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistans-sharif-and-irans-pezeshkian-hold-talks-tehran",
+    "accessed_at": "2026-12-04T19:24:50+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134703",
+    "accessed_at": "2026-12-04T19:24:50+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/sj11uhwle7e",
+    "accessed_at": "2026-12-04T19:24:50+00:00"
+   }
+  ]
+ }
+}

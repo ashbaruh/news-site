@@ -1,0 +1,428 @@
+{
+ "status": "draft",
+ "received_sha256_12": "b99ecbf20022",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 1,
+   "shared_root": 2,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-04T19:36:54+00:00",
+  "window": {
+   "from": "2026-12-03T19:36:54+00:00",
+   "to": "2026-12-04T19:36:54+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "north-202612041936"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת בחיכוך צבאי מתמשך בדרום סוריה לצד תסיסה פנימית חמורה בלבנון. בדרום סוריה פועל צה\"ל בתוך מרחב האבטחה שמעבר לקו הגבול לסיכול חוליות חמושות המנסות לחדור או לתקוף כוחות ישראליים, בעוד השלטון החדש בדמשק מנסה לשמר את הפסקת האש אך מתעמת דיפלומטית עם איראן בנושאי חובות. במקביל, בלבנון מחריף העימות בין צבא לבנון ומערכת המשפט לבין תומכי חזבאללה בעקבות החרמת משלוחי נשק, דבר המוביל להפגנות אלימות ולשחיקת היציבות הפנימית.",
+  "fronts": [
+   {
+    "name": "דרום סוריה - רמת הגולן",
+    "status": "היתקלויות באש וסיכול חוליות חמושות במרחב האבטחה מעבר לגבול"
+   },
+   {
+    "name": "פנים לבנון (ביירות)",
+    "status": "מהומות רחוב וחיכוך גובר בין כוחות הביטחון לתומכי חזבאללה סביב סוגיית פירוק הנשק"
+   },
+   {
+    "name": "דמשק - טהראן",
+    "status": "מתיחות מדינית ופיננסית פומבית בנוגע להחזר חובות העבר של משטר אסד"
+   },
+   {
+    "name": "טורקיה - סוריה",
+    "status": "מעורבות מדינית טורקית בשיקום סוריה ובתמיכה בקהילה הטורקמנית"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12041936-01",
+    "title": "היתקלות וסיכול חוליית חמושים בדרום סוריה",
+    "summary": "כוחות צה\"ל זיהו חוליה של חמושים במרחב האבטחה בדרום סוריה, מול דרום רמת הגולן. מסוקי קרב, טנקים וארטילריה תקפו את החוליה וחיסלו את חבריה. במהלך חילופי האש נפגע כלי טיס בלתי מאויש וכן מסוק קרב ישראלי שנפגע קלות מירי נשק קל ונחת בשלום.",
+    "axis": "ישראל-סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T12:03:38+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T12:03:38+00:00",
+    "last_update_at": "2026-12-04T19:04:36+00:00",
+    "what_is_not_verified": "האם חוסלו ארבעה או שישה חמושים, והאם השתייכו לארגון דאעש או שפעלו בהכוונה איראנית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25780",
+      "published_at": "2026-12-04T17:25:50+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25779",
+      "published_at": "2026-12-04T14:52:23+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israel-strikes-infiltrators-south-syria-says-four-dead",
+      "published_at": "2026-12-04T19:04:36+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/operation-southern-syria-ends-after-six-suspects-eliminated-israeli",
+      "published_at": "2026-12-04T18:57:58+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/defense/article/21997552",
+      "published_at": "2026-12-04T16:09:05+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hjyd00ugeqx",
+      "published_at": "2026-12-04T15:39:55+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/158947/",
+      "published_at": "2026-12-04T14:32:26+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383964564",
+      "published_at": "2026-12-04T12:23:34+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/defense/article/21996924",
+      "published_at": "2026-12-04T12:07:49+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/bjagjmlemx",
+      "published_at": "2026-12-04T12:03:38+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חיספין, ישראל",
+      "lat": 32.8545,
+      "lon": 35.7911
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12041936-02",
+    "title": "עימותים והפגנות בביירות בעקבות החרמת משלוח אמצעי לחימה של חזבאללה",
+    "summary": "תומכי חזבאללה חסמו צירים מרכזיים בביירות והתעמתו עם כוחות הביטחון הלבנוניים במחאה על העברת תיק משאית חומרי הנפץ שהוחרמה למועצה המשפטית. בעימותים נפצעו חיילים לבנונים מירי זיקוקים, רימונים ואבנים, ובוצעו מעצרים בקרב המפגינים.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-04T13:46:51+00:00",
+    "last_update_at": "2026-12-04T18:25:56+00:00",
+    "what_is_not_verified": "מספר העצורים המדויק (11 או 13) ומספר הנפגעים הכולל בעימותים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_9f52f7e04f55d902",
+      "url": "https://www.newarab.com/news/hezbollah-supporters-block-beirut-roads-over-weapons-case",
+      "published_at": "2026-12-04T18:25:56+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_9f52f7e04f55d902",
+      "url": "https://t.me/abualiexpress/134760",
+      "published_at": "2026-12-04T17:56:01+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_9f52f7e04f55d902",
+      "url": "https://english.almanar.com.lb/article/158992/",
+      "published_at": "2026-12-04T17:54:35+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_9f52f7e04f55d902",
+      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-lebanese-troops-face-beirut",
+      "published_at": "2026-12-04T17:30:32+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_9f52f7e04f55d902",
+      "url": "https://www.aa.com.tr/en/middle-east/5-lebanese-soldiers-injured-13-people-detained-during-beirut-protests-army-says/4148213",
+      "published_at": "2026-12-04T16:19:07+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_9f52f7e04f55d902",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971090/two-lebanese-army-soldiers-injured-by-fireworks-on-salim-salam-street/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971090",
+      "published_at": "2026-12-04T13:46:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "רחוב סלים סלאם, ביירות, לבנון",
+      "lat": 33.879,
+      "lon": 35.4952
+     },
+     {
+      "name": "דהר אל-בידר, לבנון",
+      "lat": 33.8109,
+      "lon": 35.7661
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12041936-03",
+    "title": "הצהרת בכיר חזבאללה על סיום מדיניות ההבלגה",
+    "summary": "הבכיר בארגון חזבאללה ופיק צפא נשא נאום שבו הודיע כי הארגון מסיים את שלב הסבלנות האסטרטגית מול צעדי הממשלה הלבנונית, ואיים בפעולות תגובה אם ייפגעו אנשי הארגון או נשקו.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T16:13:15+00:00",
+    "last_update_at": "2026-12-04T16:53:43+00:00",
+    "what_is_not_verified": "הצעדים המעשיים שחזבאללה מתכנן לבצע בעקבות ההצהרה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/158972/",
+      "published_at": "2026-12-04T16:53:43+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
+      "published_at": "2026-12-04T16:13:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זקאק אל-בלאט, ביירות, לבנון",
+      "lat": 33.8929,
+      "lon": 35.4984
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12041936-04",
+    "title": "מחלוקת פומבית בין איראן לסוריה על החזר חובות העבר",
+    "summary": "שר החוץ של איראן עבאס עראקצ'י דרש מדמשק להשיב חובות כספיים שנצברו בתקופת שלטונו של בשאר אל-אסד, בעוד שר האוצר הסורי מוחמד יסר ברניה הצהיר כי ארצו לא תכבד דרישות תשלום אלו.",
+    "axis": "סוריה-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-04T16:40:48+00:00",
+    "last_update_at": "2026-12-04T16:40:48+00:00",
+    "what_is_not_verified": "הסכום הכולל המדויק של החובות והתביעות הנגדיות של סוריה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/after-propping-dictator-assad-iran-demands-syria-repay-debts",
+      "published_at": "2026-12-04T16:40:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12041936-05",
+    "title": "פגישת שר הפנים הטורקי עם נציגי הקהילה הטורקמנית הסורית",
+    "summary": "שר הפנים הטורקי מוסטפא צ'יפטצ'י קיים פגישה עם התאחדות הטורקמנים של סוריה והצהיר על מחויבותה של טורקיה לשמירה על יציבותה, אחדות שטחה ושיקומה של סוריה.",
+    "axis": "סוריה-טורקיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T10:27:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T10:27:00+00:00",
+    "last_update_at": "2026-12-04T10:27:00+00:00",
+    "what_is_not_verified": "צעדים אופרטיביים שסוכמו בפגישה מעבר להצהרות התמיכה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.dailysabah.com/politics/turkiye-stresses-syrias-stability-peaceful-future-for-turkmen-community/news",
+      "published_at": "2026-12-04T10:27:00+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "זהותם המדויקת ושיוכם הארגוני של החמושים שחוסלו בדרום סוריה (דאעש, מיליציות איראניות או גורמים עצמאיים)",
+   "מספר ההרוגים הסופי בתקרית בדרום סוריה (4 או 6 הרוגים)",
+   "מי הפיל בפועל את הרחפן בתקרית בסוריה (האם כוחות צה\"ל או הצבא הסורי)",
+   "זהות הגורם שירה לעבר כוחות הביטחון הלבנוניים בביירות מעבר למפגינים שנעצרו"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "שמירה על נוכחות מבצעית במרחב האבטחה בדרום סוריה וסיכול כל איום על כוחות צה\"ל והאזרחים",
+     "הטלת האחריות המלאה למתרחש בשטח סוריה על המשטר הסורי"
+    ],
+    "inferred": [
+     "מניעת התבססות של גורמי ג'יהאד או שלוחות איראניות לאורך הגבול ברמת הגולן בעקבות נפילת משטר אסד"
+    ],
+    "forecast": [
+     "המשך סיורים ותקיפות מנע ממוקדות באמצעות מסוקים וטנקים מעבר לקו הגבול כדי למנוע התקרבות לגדר"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "מניעת פגיעה בנשק הארגון ובפעיליו וביטול העברת תיק משאית חומרי הנפץ למועצה המשפטית",
+     "המשך פעילות ההתנגדות נגד הנוכחות הישראלית בדרום לבנון"
+    ],
+    "inferred": [
+     "שימור מעמדו הצבאי והפוליטי מול לחצי הממשלה הלבנונית לאחר המלחמה עם ישראל"
+    ],
+    "forecast": [
+     "הסלמת צעדי המחאה ברחובות ביירות ושימוש בלחץ עממי עד לפשרה שתמנע העמדה לדין של פעיליו"
+    ]
+   },
+   {
+    "actor": "סוריה (משטר אל-שרע)",
+    "declared": [
+     "שמירה על קו הפסקת האש עם ישראל ומניעת הפרות שעלולות לערער את היציבות",
+     "סירוב להחזרת כספים או חובות שנצברו מול איראן ורוסיה בתקופת אסד"
+    ],
+    "inferred": [
+     "ביסוס לגיטימציה שלטונית מול המערב וצמצום ההשפעה האיראנית בשטח המדינה"
+    ],
+    "forecast": [
+     "הידוק שיתוף הפעולה הדיפלומטי והביטחוני עם ארצות הברית ומדינות האזור למניעת גלישה לעימות עם ישראל"
+    ]
+   },
+   {
+    "actor": "טורקיה",
+    "declared": [
+     "תמיכה ביציבותה של סוריה, בשלמותה הטריטוריאלית וברווחת הקהילה הטורקמנית"
+    ],
+    "inferred": [
+     "שמירה על השפעה גיאו-פוליטית עמוקה בעיצוב סוריה שלאחר אסד"
+    ],
+    "forecast": [
+     "המשך מעורבות דיפלומטית וסיוע לשיקום תשתיות תוך חיזוק גורמים מקומיים המקורבים לאנקרה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/158972/",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-lebanese-troops-face-beirut",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/5-lebanese-soldiers-injured-13-people-detained-during-beirut-protests-army-says/4148213",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/turkiye-stresses-syrias-stability-peaceful-future-for-turkmen-community/news",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/defense/article/21996924",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971090/two-lebanese-army-soldiers-injured-by-fireworks-on-salim-salam-street/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971090",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/operation-southern-syria-ends-after-six-suspects-eliminated-israeli",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/after-propping-dictator-assad-iran-demands-syria-repay-debts",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134760",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25779",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383964564",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/bjagjmlemx",
+    "accessed_at": "2026-12-04T19:36:54+00:00"
+   }
+  ]
+ }
+}

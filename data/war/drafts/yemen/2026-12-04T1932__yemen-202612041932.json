@@ -1,0 +1,343 @@
+{
+ "status": "draft",
+ "received_sha256_12": "6147688f072d",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 3,
+   "initial": 1,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-04T19:32:25+00:00",
+  "window": {
+   "from": "2026-12-03T19:32:25+00:00",
+   "to": "2026-12-04T19:32:25+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612041932"
+  },
+  "summary": "הלחימה בין התנועה החות'ית לבין סעודיה וכוחות הממשלה המוכרת בתימן הסלימה באופן משמעותי, וכוללת חילופי מהלומות עמוקים. החות'ים ירו טילי שיוט לעבר מרכז ריאד ותקפו בסיסים בדרום הממלכה, בעוד הקואליציה וצבא תימן מגבירים את התקיפות האוויריות והקרקעיות באזורי תעז. המערכה גררה משבר הומניטרי חמור של עקירת מאות אלפי תושבים והרחבת מעגל הנפגעים הצבאיים.",
+  "fronts": [
+   {
+    "name": "חזית תימן - סעודיה (עומק הממלכה והגבול הדרומי)",
+    "status": "הסלמה אקטיבית הכוללת ירי טילים של החות'ים לריאד ותקיפת בסיסים בעסיר ובג'אזאן"
+   },
+   {
+    "name": "חזית מחוז תעז ולחג' (פנים תימן)",
+    "status": "קרבות עזים, הידוק מצור חות'י ותקיפות אוויריות של כוחות הקואליציה"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12041932-01",
+    "title": "יירוט טיל ששוגר על ידי החות'ים לעבר ריאד ונפילת שברים במרכז העיר",
+    "summary": "הקואליציה בהובלת סעודיה יירטה טיל שיוט ששוגר על ידי החות'ים לעבר הבירה ריאד. שברי היירוט פגעו במגדל משרדים בשכונת אל-עוליה שבמרכז העיר וגרמו לפציעתם של ארבעה בני אדם.",
+    "axis": "תימן - סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T17:36:14+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T17:36:14+00:00",
+    "last_update_at": "2026-12-04T16:23:23+00:00",
+    "what_is_not_verified": "החות'ים טענו שפגעו בשדה התעופה של ריאד ובאתר נוסף, בעוד סעודיה דיווחה על יירוט ונפילת שברים בלבד.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-ready-dialogue-tehran-says-saudi-yemen-trade-strikes",
+      "published_at": "2026-12-04T16:23:23+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/interception-over-riyadh-strikes-taiz-hit-yemen-war-rages",
+      "published_at": "2026-12-04T07:39:57+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157085",
+      "published_at": "2026-12-04T01:02:01+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+      "published_at": "2026-12-03T22:39:23+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-they-were-behind-syrian-troop-deaths-saudi-arabia",
+      "published_at": "2026-12-03T19:44:32+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthi-attack-hits-downtown-riyadh-first-time-yemen-war",
+      "published_at": "2026-12-03T17:36:14+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12041932-02",
+    "title": "תקיפה חות'ית בדרום סעודיה שבה נהרגו קצינים בכירים מצבא סוריה",
+    "summary": "החות'ים תקפו מחנות צבאיים באזורי עסיר וג'אזאן בדרום סעודיה, תקיפה שבה נהרגו ארבעה קצינים סורים בכירים, ביניהם מפקד חיל הים הסורי, ששהו בבסיס כחלק מאימון ימי משותף.",
+    "axis": "תימן - סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T19:10:57+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-03T19:10:57+00:00",
+    "last_update_at": "2026-12-04T11:48:19+00:00",
+    "what_is_not_verified": "סוריה טענה תחילה כי הקצינים נהרגו בתאונה במהלך אימון, אך גורמים סורים והחות'ים אישרו בהמשך כי מדובר בתקיפה צבאית של החות'ים.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/four-syrian-officers-killed-saudi-arabia-return-damascus",
+      "published_at": "2026-12-04T11:48:19+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134721",
+      "published_at": "2026-12-04T07:59:47+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-they-were-behind-syrian-troop-deaths-saudi-arabia",
+      "published_at": "2026-12-03T19:44:32+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-03T19:10:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'אזאן, סעודיה",
+      "lat": 16.8947,
+      "lon": 42.558
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12041932-03",
+    "title": "הסלמת הלחימה ותקיפות אוויריות במחוז תעז שבתימן",
+    "summary": "תקיפות אוויריות פגעו באזורים שבשליטת החות'ים בתימן, בדגש על מחוז תעז, והובילו לנפגעים. במקביל החות'ים מהדקים את המצור סביב העיר תעז והקרבות במקום מחריפים.",
+    "axis": "פנים-תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T18:06:28+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T18:06:28+00:00",
+    "last_update_at": "2026-12-04T16:23:23+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק בתקיפה האווירית בתעז לא נמסר רשמית.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-ready-dialogue-tehran-says-saudi-yemen-trade-strikes",
+      "published_at": "2026-12-04T16:23:23+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/afternoon-recap-7",
+      "published_at": "2026-12-04T15:53:53+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/interception-over-riyadh-strikes-taiz-hit-yemen-war-rages",
+      "published_at": "2026-12-04T07:39:57+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemen-renewed-fighting-displaces-429000-people-four-months",
+      "published_at": "2026-12-03T18:06:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12041932-04",
+    "title": "מבצע צבאי נרחב של כוחות הממשלה נגד יעדים חות'יים",
+    "summary": "הכוחות המזוינים של ממשלת תימן הודיעו כי ביצעו 792 פעולות מבצעיות נגד יעדים חות'יים בשעות האחרונות, ונטרלו 81 מפקדים ופעילים של הארגון.",
+    "axis": "פנים-תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T15:32:33+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-04T15:32:33+00:00",
+    "last_update_at": "2026-12-04T15:32:33+00:00",
+    "what_is_not_verified": "היקף הפעולות ומספר הנפגעים מבוססים על הודעת צבא תימן בלבד ללא אימות עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_1a39b76170b1a4b2",
+      "url": "https://www.sabanew.net/viewstory/157112",
+      "published_at": "2026-12-04T15:32:33+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12041932-05",
+    "title": "עקירת מאות אלפי אזרחים בתימן עקב חידוש הלחימה",
+    "summary": "היחידה לניהול מחנות עקורים בתימן דיווחה כי מעל 429 אלף בני אדם נעקרו מבתיהם בין אוגוסט לנובמבר עקב חידוש העימותים והמשבר הכלכלי, כאשר מחוזות תעז ולחג' ספגו את הפגיעה הקשה ביותר.",
+    "axis": "פנים-תימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T18:06:28+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-03T18:06:28+00:00",
+    "last_update_at": "2026-12-03T19:32:25+00:00",
+    "what_is_not_verified": "הנתונים נמסרו על ידי גוף ניהול העקורים הממשלתי בתימן.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemen-renewed-fighting-displaces-429000-people-four-months",
+      "published_at": "2026-12-03T18:06:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     },
+     {
+      "name": "לחג', תימן",
+      "lat": 13.0578,
+      "lon": 44.8836
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת החות'ים על פגיעה ישירה בשדה התעופה של ריאד ובאתר נוסף בעיר",
+   "דיווח צבא תימן על חיסול 81 מפקדים ולוחמים חות'יים במאות פעולות",
+   "מספר הנפגעים המדויק מתקיפות האוויר במחוז תעז"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "התנועה החות'ית (אנצאר אללה)",
+    "declared": [
+     "תקיפה ביד ברזל של כל כוח צבאי שלוקח חלק בפעולות נגד תימן לצד סעודיה",
+     "פגיעה בריכוזי כוחות עוינים בבסיסי צבא סעודיים ובעומק הממלכה"
+    ],
+    "inferred": [
+     "הפעלת לחץ ישיר על מרכזי השלטון והכלכלה בסעודיה כדי להרתיע מתקיפות בתימן",
+     "חיזוק השליטה הקרקעית במחוזות מפתח כמו תעז"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור של טילים וכלי טיס בלתי מאוישים לעבר יעדים עירוניים וצבאיים בסעודיה"
+    ]
+   },
+   {
+    "actor": "ערב הסעודית והקואליציה",
+    "declared": [
+     "יירוט והשמדת איומי טילים חות'יים והגנה על שטח הממלכה ואזרחיה"
+    ],
+    "inferred": [
+     "מניעת הישגים צבאיים של החות'ים בתוך תימן וסיכול יכולת השיגור הבליסטית שלהם",
+     "שימור הלגיטימציה של ממשלת תימן והגבלת ההשפעה האזורית של החות'ים"
+    ],
+    "forecast": [
+     "המשך מתקפות אוויריות ממוקדות בתימן לצד תגבור מערכי ההגנה האווירית סביב ערי הממלכה"
+    ]
+   },
+   {
+    "actor": "צבא תימן (ממשלת עדן)",
+    "declared": [
+     "פגיעה מסיבית ביכולות ובפיקוד של המיליציה החות'ית"
+    ],
+    "inferred": [
+     "החזרת שטחים שנכבשו ובלימת המצור החות'י על אזורים אסטרטגיים דוגמת תעז"
+    ],
+    "forecast": [
+     "המשך לחימה קרקעית בעצימות גבוהה במחוזות המרכז והדרום"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-04T19:32:25+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+    "accessed_at": "2026-12-04T19:32:25+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/afternoon-recap-7",
+    "accessed_at": "2026-12-04T19:32:25+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/yemen-renewed-fighting-displaces-429000-people-four-months",
+    "accessed_at": "2026-12-04T19:32:25+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157112",
+    "accessed_at": "2026-12-04T19:32:25+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134721",
+    "accessed_at": "2026-12-04T19:32:25+00:00"
+   }
+  ]
+ }
+}
