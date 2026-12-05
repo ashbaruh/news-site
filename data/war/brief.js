@@ -1,164 +1,217 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-05T12:00:00+02:00",
- "generated_at": "2026-12-05T09:40:27+00:00",
+ "slot": "2026-12-05T18:00:00+02:00",
+ "generated_at": "2026-12-05T15:40:19+00:00",
  "model": "gemini-3.8-flash",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12050940-01",
-     "title": "התרסקות מטוס קרב אמריקאי במצר הורמוז וחילוץ הטייס",
-     "summary": "מטוס קרב אמריקאי מדגם אף-16 התרסק באזור מצר הורמוז סמוך לחופי עומאן, והטייס חולץ בשלום בידי כלי שיט בלתי מאויש בעוד נסיבות האירוע שנויות במחלוקת.",
-     "axis": "עימות צבאי ישיר בין ארה\"ב לאיראן באזור המפרץ ומצר הורמוז",
-     "claim_type": "incident",
+     "id": "IRAN-12051540-01",
+     "title": "נפילת כלי שיט אמריקאי בלתי מאויש לידי חיל הים של משמרות המהפכה",
+     "summary": "חיל הים של משמרות המהפכה באיראן הודיע כי תפס כלי שיט בלתי מאויש של ארצות הברית באזור מצר הורמוז.",
+     "axis": "מצר הורמוז ומפרץ פרסי",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-05T07:55:22+00:00",
+     "occurred_at": "2026-12-05T14:13:24+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-05T07:55:22+00:00",
-     "last_update_at": "2026-12-05T08:34:26+00:00",
-     "what_is_not_verified": "סיבת ההתרסקות אינה מאומתת; קיימות טענות סותרות על ירי דו-צדדי אמריקאי, טיל נ\"מ איראני, או תקלה הנבדקת בארה\"ב.",
+     "first_reported_at": "2026-12-05T14:13:24+00:00",
+     "last_update_at": "2026-12-05T14:13:24+00:00",
+     "what_is_not_verified": "אין אימות עצמאי או אישור אמריקאי לתפיסת כלי השיט.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134765",
-       "published_at": "2026-12-05T08:34:26+00:00"
-      },
-      {
-       "source_id": "src_irna",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86341041/Iranian-military-command-says-US-F-16-was-hit-by-another-American",
-       "published_at": "2026-12-05T08:27:21+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-176",
-       "published_at": "2026-12-05T07:55:22+00:00"
+       "url": "https://t.me/abualiexpress/134787",
+       "published_at": "2026-12-05T14:13:24+00:00"
       }
      ],
      "places": [
       {
-       "name": "מצר הורמוז, עומאן",
+       "name": "מצר הורמוז",
        "lat": 26.4494,
        "lon": 56.2028
       }
      ]
     },
     {
-     "id": "IRAN-12050940-02",
-     "title": "חיל הים של משמרות המהפכה טוען לתפיסת כלי שיט בלתי מאויש אמריקאי",
-     "summary": "משמרות המהפכה האיראניים הודיעו כי השתלטו במהלך הלילה על כלי שיט בלתי מאויש של ארצות הברית באזור מצר הורמוז.",
-     "axis": "עימות צבאי ימי בין ארה\"ב לאיראן במצר הורמוז",
+     "id": "IRAN-12051540-02",
+     "title": "התרסקות מטוס קרב אמריקאי וחילוף האשמות על נסיבות האירוע",
+     "summary": "מטוס קרב אמריקאי התרסק באזור מצר הורמוז ועומאן, בעוד הטייס חולץ בשלום ומתנהלת בדיקה לגבי הגורם להתרסקות.",
+     "axis": "עימות צבאי ישיר במפרץ",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-05T08:54:40+00:00",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-05T08:54:40+00:00",
-     "last_update_at": "2026-12-05T09:17:27+00:00",
-     "what_is_not_verified": "אין אימות עצמאי או אישור של הצד האמריקאי לתפיסת כלי השיט בידי איראן.",
+     "first_reported_at": "2026-12-05T10:52:57+00:00",
+     "last_update_at": "2026-12-05T15:30:23+00:00",
+     "what_is_not_verified": "סיבת ההתרסקות שנויה במחלוקת בין טענות לירי דו צדדי, תקיפה או כשל טכני.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
+       "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-seizure-us-unmanned-vessel-questions-mount-over-f-16-crash",
-       "published_at": "2026-12-05T09:17:27+00:00"
+       "url": "https://t.me/abualiexpress/134781",
+       "published_at": "2026-12-05T10:52:57+00:00"
       },
       {
-       "source_id": "src_irna",
+       "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86341090/IRGC-Navy-seizes-US-unmanned-vessel-in-Strait-of-Hormuz",
-       "published_at": "2026-12-05T08:54:40+00:00"
+       "url": "https://www.al-monitor.com/originals/2026/12/trump-says-pilot-rescued-after-f-16-lost-near-iran",
+       "published_at": "2026-12-05T15:30:23+00:00"
+      },
+      {
+       "source_id": "src_france24",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+       "published_at": "2026-12-05T14:37:16+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
+      }
+     ]
     },
     {
-     "id": "IRAN-12050940-03",
-     "title": "פיצוץ במכלית נפט ממזרח למצר הורמוז",
-     "summary": "חיל הים של משמרות המהפכה דיווח כי מכלית נפט שביצעה הפרה עלתה באש והתפוצצה במהלך העברת נפט גולמי ממזרח למצר הורמוז.",
-     "axis": "ביטחון השיט והתקריות הימיות באזור מצר הורמוז",
-     "claim_type": "statement",
+     "id": "IRAN-12051540-03",
+     "title": "כישלון משלחת איראנית לתיווך בלבנון",
+     "summary": "משלחת רשמית מאיראן שהגיעה כדי לפגוש את יושב ראש הפרלמנט הלבנוני עזבה ללא פגישה לאחר ניסיון לתווך בין הממשלה לחיזבאללה.",
+     "axis": "השפעת איראן בלבנון",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-05T05:42:21+00:00",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-05T05:42:21+00:00",
-     "last_update_at": "2026-12-05T05:42:21+00:00",
-     "what_is_not_verified": "זהות המכלית, נסיבות הפיצוץ המדויקות והגורם לו אינם מאומתים מעבר להודעת משמרות המהפכה.",
+     "first_reported_at": "2026-12-05T13:23:10+00:00",
+     "last_update_at": "2026-12-05T13:23:10+00:00",
+     "what_is_not_verified": "הדיווח נסמך על מקורות לבנוניים בערוץ אל-ערביה ללא אישור רשמי של המשלחת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_irna",
+       "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86340779/IRGC-Navy-says-violating-tanker-suffers-explosion-east-of-Strait",
-       "published_at": "2026-12-05T05:42:21+00:00"
+       "url": "https://t.me/alexmehacarmel/50185",
+       "published_at": "2026-12-05T13:23:10+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "ביירות, לבנון",
+       "lat": 33.8892,
+       "lon": 35.5026
+      }
+     ]
     }
    ]
   },
   "north": {
    "events": [
     {
-     "id": "NORTH-12050940-01",
-     "title": "סריקות של צה\"ל לאחר סיכול חוליית מחבלים חמושה בדרום סוריה",
-     "summary": "כוחות צה\"ל נערכים לסריקות באזור דרום סוריה לאחר שמסוקי קרב וטנקים חיסלו חוליה בת שישה מחבלים שניסתה לחדור לעבר יישובי הגולן.",
-     "axis": "פעילות ביטחונית וסיכול חדירות בגבול ישראל-סוריה",
+     "id": "NORTH-12051540-01",
+     "title": "הכרזת מנהיג חיזבאללה על מערכה להגנת הארגון ומהומות בביירות",
+     "summary": "נעים קאסם הכריז על פתיחת מאבק בעקבות החלטת ממשלת לבנון בעניין תיק הברחת חומרי נפץ, במקביל למחאות והבערת צמיגים.",
+     "axis": "המשבר הפנימי בלבנון מול חיזבאללה",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-05T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-05T14:12:17+00:00",
+     "last_update_at": "2026-12-05T15:13:29+00:00",
+     "what_is_not_verified": "היקף הירי החי והאירועים בשטח נסמכים על סרטונים ודיווחים לא רשמיים.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_lelotsenzura",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/lelotsenzura/95231",
+       "published_at": "2026-12-05T15:13:29+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/134785",
+       "published_at": "2026-12-05T14:12:17+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/hezbollah-chief-vows-more-protests-against-lebanese-government",
+       "published_at": "2026-12-05T15:04:31+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ביירות, לבנון",
+       "lat": 33.8892,
+       "lon": 35.5026
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12051540-02",
+     "title": "תפיסת אמצעי לחימה שהוברחו מסוריה ללבנון",
+     "summary": "צבא לבנון הודיע כי יחידה מטעמו תפסה תשעה פריטי תחמושת וטילים שהוברחו מסוריה באזור הגבול הצפוני-מזרחי.",
+     "axis": "הברחות נשק מסוריה ללבנון",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-04T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-05T07:40:48+00:00",
-     "last_update_at": "2026-12-05T09:15:23+00:00",
-     "what_is_not_verified": "זהותם המדויקת של המחבלים ומוצאם אינם מאומתים רשמית ומבוססים על הערכות וערוצים המזוהים עם ג'יהאדיסטים.",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-05T14:23:16+00:00",
+     "last_update_at": "2026-12-05T14:23:16+00:00",
+     "what_is_not_verified": "לא נמסרו פרטים לגבי מעצר חשודים באירוע.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_enabbaladi",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://english.enabbaladi.net/archives/2026/12/lebanese-army-seizes-munitions-smuggled-from-syria/",
+       "published_at": "2026-12-05T14:23:16+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ואדי ח'אלד, לבנון",
+       "lat": 34.6233,
+       "lon": 36.3876
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12051540-03",
+     "title": "הודעת כוחות הביטחון בסוריה על הריגת מפקד חוליה בדרום המדינה",
+     "summary": "משרד הפנים וכוחות הביטחון בסוריה דיווחו על מותו של מפקד חוליה המזוהה עם ארגון המדינה האסלאמית לאחר פעילות במחוז דרעא.",
+     "axis": "ביטחון פנים בדרום סוריה",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-05T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-05T11:57:13+00:00",
+     "last_update_at": "2026-12-05T14:38:41+00:00",
+     "what_is_not_verified": "הפעולה עצמה התרחשה שבועיים קודם לכן והעיתוי קשור לפיגוע מאוחר יותר.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134771",
-       "published_at": "2026-12-05T09:15:23+00:00"
+       "url": "https://t.me/abualiexpress/134782",
+       "published_at": "2026-12-05T11:57:13+00:00"
       },
       {
-       "source_id": "src_walla",
+       "source_id": "src_enabbaladi",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.walla.co.il/news/military/383964608",
-       "published_at": "2026-12-05T07:40:48+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12050940-02",
-     "title": "הפגזה של צה\"ל בפאתי קוניטרה ובאזור ואדי רקאד",
-     "summary": "כלי תקשורת בסוריה דיווחו כי צה\"ל ביצע ירי ארטילרי לעבר פאתי העיירה ג'ובתא אל-חשב שבמחוז קוניטרה ולעבר ואדי רקאד.",
-     "axis": "התקיפות והפעילות הקרקעית של צה\"ל בדרום סוריה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-05T06:06:41+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-05T06:06:41+00:00",
-     "last_update_at": "2026-12-05T06:06:41+00:00",
-     "what_is_not_verified": "היקף הנזק או הנפגעים מן ההפגזה אינם מאומתים.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-shells-outskirts-quneitra-fires-mortar-raqqad-valley-syria",
-       "published_at": "2026-12-05T06:06:41+00:00"
+       "url": "https://english.enabbaladi.net/archives/2026/12/syrian-security-forces-announce-death-of-isis-leader-in-daraa/",
+       "published_at": "2026-12-05T14:38:41+00:00"
       }
      ],
      "places": [
       {
-       "name": "ג'ובתא אל-חשב, סוריה",
-       "lat": 33.2258,
-       "lon": 35.8341
+       "name": "דרעא, סוריה",
+       "lat": 32.6228,
+       "lon": 36.1068
       }
      ]
     }
@@ -167,118 +220,118 @@ window.DB.war_brief = {
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12050940-01",
-     "title": "מתקפת טילים וכטב\"מים רוסית נרחבת על קייב וערי אוקראינה",
-     "summary": "רוסיה שיגרה עשרות טילים ומעל מאה כטב\"מים לעבר אוקראינה, פגעה במבני מגורים ובתשתיות בקייב וגרמה לשני הרוגים ולפציעתם של רבים.",
-     "axis": "המתקפות האוויריות הרוסיות על יעדים אזרחיים ותשתיות באוקראינה",
+     "id": "UKRAINE-12051540-01",
+     "title": "תקיפת כטב\"ם רוסי באזור עץ חג המולד בזפוריז'יה",
+     "summary": "כטב\"ם רוסי פגע בהתקהלות אזרחים סמוך לעץ חג המולד בעיר זפוריז'יה וגרם לפציעת חמישה בני אדם, בהם ילדים.",
+     "axis": "המתקפות הרוסיות על ערי אוקראינה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-04T00:00:00+00:00",
+     "occurred_at": "2026-12-05T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-05T08:15:00+00:00",
-     "last_update_at": "2026-12-05T09:01:00+00:00",
-     "what_is_not_verified": "מספר הנפגעים הכולל ברחבי אוקראינה והיקף היירוטים המדויק תלויים בדיווחי הצדדים.",
+     "first_reported_at": "2026-12-05T14:13:00+00:00",
+     "last_update_at": "2026-12-05T15:38:18+00:00",
+     "what_is_not_verified": "אין פרטים מאומתים מעבר לתיעודים והודעות גורמי הממשל המקומי.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ukrinform",
+       "source_id": "src_guardian",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4191944-ukraine-downs-25-russian-cruise-missiles-and-92-drones-in-overnight-barrage.html",
-       "published_at": "2026-12-05T09:01:00+00:00"
+       "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+       "published_at": "2026-12-05T15:38:18+00:00"
+      },
+      {
+       "source_id": "src_kyivind",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/vile-brutal-russian-drone-targets-people-gathered-around-christmas-tree-in-zaporizhzhia/",
+       "published_at": "2026-12-05T15:08:59+00:00"
       },
       {
        "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066171/",
-       "published_at": "2026-12-05T08:31:00+00:00"
-      },
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4191932-russian-attacks-on-kyiv-kill-two-injure-17-across-four-districts.html",
-       "published_at": "2026-12-05T08:15:00+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066210/",
+       "published_at": "2026-12-05T14:13:00+00:00"
       }
      ],
      "places": [
       {
-       "name": "קייב, אוקראינה",
-       "lat": 50.45,
-       "lon": 30.5241
+       "name": "זפוריז'יה, אוקראינה",
+       "lat": 47.8508,
+       "lon": 35.1183
       }
      ]
     },
     {
-     "id": "UKRAINE-12050940-02",
-     "title": "פגיעות כטב\"מים רוסיים במחוזות אודסה וחרקוב",
-     "summary": "כטב\"מים רוסיים פגעו בבניין מגורים בעיר פודילסק שבמחוז אודסה ובבית מגורים בעיר מרפה שבמחוז חרקוב, שם נהרגו שני אזרחים.",
-     "axis": "פגיעות ישירות של כטב\"מים רוסיים בבתי מגורים באוקראינה",
+     "id": "UKRAINE-12051540-02",
+     "title": "הטלת פצצה כבדה על מקלט תת קרקעי במחוז זפוריז'יה",
+     "summary": "כוחות רוסיים הטילו פצצה אווירית במשקל שלושה טונות על בית ספר תת קרקעי ששימש כמקלט וגרמו להרג שני בני אדם.",
+     "axis": "הלחימה במחוז זפוריז'יה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-04T00:00:00+00:00",
+     "occurred_at": "2026-12-05T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-05T06:30:00+00:00",
-     "last_update_at": "2026-12-05T07:42:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-05T15:12:00+00:00",
+     "last_update_at": "2026-12-05T15:12:00+00:00",
+     "what_is_not_verified": "אין אימות נוסף מעבר לדיווחי המשטרה והמנהל הצבאי של המחוז.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066161/",
-       "published_at": "2026-12-05T07:42:00+00:00"
-      },
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4191923-russian-drone-strike-on-merefa-in-kharkiv-region-kills-two-civilians-injures-two-others.html",
-       "published_at": "2026-12-05T07:38:00+00:00"
-      },
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066157/",
-       "published_at": "2026-12-05T06:30:00+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066221/",
+       "published_at": "2026-12-05T15:12:00+00:00"
       }
      ],
      "places": [
       {
-       "name": "מרפה, אוקראינה",
-       "lat": 49.8183,
-       "lon": 36.0629
-      },
-      {
-       "name": "פודילסק, אוקראינה",
-       "lat": 47.7497,
-       "lon": 29.5305
+       "name": "באלאבינה, אוקראינה",
+       "lat": 47.7433,
+       "lon": 35.2191
       }
      ]
     },
     {
-     "id": "UKRAINE-12050940-03",
-     "title": "מתקפת כטב\"מים אוקראינית על מחוז קורסק ברוסיה",
-     "summary": "מושל מחוז קורסק ברוסיה דיווח כי לפחות 31 כלי טיס בלתי מאוישים יורטו מעל המחוז, וכי שישה בני אדם נפצעו כתוצאה מהתקיפות.",
-     "axis": "מתקפות אוויריות אוקראיניות בשטח רוסיה",
-     "claim_type": "statement",
+     "id": "UKRAINE-12051540-03",
+     "title": "פגיעות רוסיות במתקני אנרגיה ותשתיות בחמלניצקי ובערים נוספות",
+     "summary": "מתקפות רוסיות פגעו בציוד אנרגיה וגרמו לניתוקי חשמל במחוז חמלניצקי, וכן פגעו במרכז שירות בריבנה ובמתקן באיוואנו-פרנקיבסק.",
+     "axis": "מתקפות על תשתיות אנרגיה באוקראינה",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-05T08:55:54+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-05T08:55:54+00:00",
-     "last_update_at": "2026-12-05T08:55:54+00:00",
-     "what_is_not_verified": "טענות המושל הרוסי לגבי מספר הכטב\"מים שהופלו והיקף הפגיעות אינן מאומתות עצמאית.",
+     "occurred_at": "2026-12-05T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-05T14:17:00+00:00",
+     "last_update_at": "2026-12-05T15:00:00+00:00",
+     "what_is_not_verified": "היקף הצרכנים שנותרו ללא חשמל טרם פורסם במדויק.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tass",
+       "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/emergencies/2230069",
-       "published_at": "2026-12-05T08:55:54+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066220/",
+       "published_at": "2026-12-05T15:00:00+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066219/",
+       "published_at": "2026-12-05T14:54:00+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066212/",
+       "published_at": "2026-12-05T14:17:00+00:00"
       }
      ],
      "places": [
       {
-       "name": "קורסק, רוסיה",
-       "lat": 51.727,
-       "lon": 36.1922
+       "name": "ריבנה, אוקראינה",
+       "lat": 50.6196,
+       "lon": 26.2513
+      },
+      {
+       "name": "איוואנו-פרנקיבסק, אוקראינה",
+       "lat": 48.9225,
+       "lon": 24.7103
       }
      ]
     }
@@ -287,68 +340,103 @@ window.DB.war_brief = {
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12050940-01",
-     "title": "יירוט כטב\"ם ושני טילים בליסטיים ששוגרו מתימן לעבר ריאד",
-     "summary": "מערכות ההגנה האווירית של הקואליציה בהובלת סעודיה יירטו כלי טיס בלתי מאויש ושני טילים בליסטיים ששוגרו בידי החות'ים לעבר הבירה ריאד.",
-     "axis": "תקיפות החות'ים מתימן נגד סעודיה ומערכות ההגנה האווירית",
+     "id": "YEMEN-12051540-01",
+     "title": "הכרזת הקואליציה על מבצע תגובה צבאי נגד החות'ים",
+     "summary": "הקואליציה הודיעה על תחילתו של מבצע תגובה צבאי תקיף נגד יעדים חות'יים.",
+     "axis": "עימות הקואליציה מול החות'ים",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-05T03:20:20+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-05T03:20:20+00:00",
-     "last_update_at": "2026-12-05T07:30:11+00:00",
-     "what_is_not_verified": "אין אישור או הודעה רשמית מצד החות'ים עצמם על שיגור הטילים והכטב\"ם לעבר ריאד.",
+     "occurred_at": "2026-12-05T14:53:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-05T14:53:00+00:00",
+     "last_update_at": "2026-12-05T14:53:00+00:00",
+     "what_is_not_verified": "יעדי המבצע המדויקים ותוצאותיו בשטח אינם מפורטים במבזק.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
+       "source_id": "src_saba_aden",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-issues-all-clear-farasan-after-danger-alert",
-       "published_at": "2026-12-05T07:30:11+00:00"
+       "url": "https://www.sabanew.net/viewstory/157159",
+       "published_at": "2026-12-05T14:53:00+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "YEMEN-12051540-02",
+     "title": "מתקפת כטב\"מים ופגיעה ברציף נמל באי פרסאן בסעודיה",
+     "summary": "כוחות חות'יים שיגרו כטב\"מים ופגעו ברציף ימי באי פרסאן, בעוד הקואליציה דיווחה על יירוטים ועל סיכול פגיעה בתחנת חשמל.",
+     "axis": "התקפות החות'ים על סעודיה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-05T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-05T11:31:00+00:00",
+     "last_update_at": "2026-12-05T12:44:02+00:00",
+     "what_is_not_verified": "מידת הנזק המדויקת ברציף אינה מפורטת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/157151",
+       "published_at": "2026-12-05T12:44:02+00:00"
       },
       {
-       "source_id": "src_mee",
+       "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-drone-fired-towards-riyadh-intercepted-over-riyadh-coalition-says",
-       "published_at": "2026-12-05T05:34:17+00:00"
+       "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+       "published_at": "2026-12-05T12:31:31+00:00"
       },
       {
-       "source_id": "src_mee",
+       "source_id": "src_saba_aden",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-missile-fired-towards-riyadh-0",
-       "published_at": "2026-12-05T03:20:20+00:00"
+       "url": "https://www.sabanew.net/viewstory/157145",
+       "published_at": "2026-12-05T11:31:00+00:00"
       }
      ],
      "places": [
       {
-       "name": "ריאד, ערב הסעודית",
-       "lat": 24.6389,
-       "lon": 46.716
+       "name": "איי פרסאן, סעודיה",
+       "lat": 16.7379,
+       "lon": 41.908
       }
      ]
     },
     {
-     "id": "YEMEN-12050940-02",
-     "title": "עלייה חדה בתנועת כלי השיט במצר באב אל-מנדב",
-     "summary": "חברת המודיעין הימי לויד'ס ליסט דיווחה כי תנועת האוניות במצר באב אל-מנדב הגיעה בנובמבר לשיא של 1,380 כלי שיט, הנתון הגבוה ביותר מאז דצמבר 2023.",
-     "axis": "חופש השיט והסחר הימי במצר באב אל-מנדב ובים האדום",
-     "claim_type": "data",
+     "id": "YEMEN-12051540-03",
+     "title": "פגיעה באמבולנס ועיכוב משאיות אספקה באזור תעז",
+     "summary": "גורמים רשמיים דיווחו על פגיעה של כוחות חות'יים באמבולנס שהסיע פצועים ועל עיכוב של מאה משאיות סחורה בכניסה לתעז.",
+     "axis": "הלחימה הפנימית בתימן",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-05T01:32:58+00:00",
+     "occurred_at": "2026-12-05T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-05T01:32:58+00:00",
-     "last_update_at": "2026-12-05T01:32:58+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-05T12:57:42+00:00",
+     "last_update_at": "2026-12-05T13:05:12+00:00",
+     "what_is_not_verified": "אין אימות עצמאי לדיווחים מעבר להודעות סוכנות הידיעות הרשמית בעדן.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
+       "source_id": "src_saba_aden",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/bab-al-mandab-ship-traffic-hits-highest-level-december-2023",
-       "published_at": "2026-12-05T01:32:58+00:00"
+       "url": "https://www.sabanew.net/viewstory/157155",
+       "published_at": "2026-12-05T13:05:12+00:00"
+      },
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/157153",
+       "published_at": "2026-12-05T12:57:42+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "תעז, תימן",
+       "lat": 13.5752,
+       "lon": 44.0215
+      }
+     ]
     }
    ]
   }
