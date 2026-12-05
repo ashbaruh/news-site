@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-05T07:57:27+00:00",
-  "fetched_at": "2026-12-05T07:57:27+00:00"
+  "checked_at": "2026-12-05T08:17:28+00:00",
+  "fetched_at": "2026-12-05T08:17:28+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,18 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T07:57:34+00:00",
-  "fetched_at": "2026-12-05T07:57:34+00:00"
+  "checked_at": "2026-12-05T08:17:37+00:00",
+  "fetched_at": "2026-12-05T08:17:37+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Apple iPhone Duo",
+    "title_he": null,
+    "translated_by": null,
+    "link": "https://www.whathifi.com/smartphones-tablets/apple-iphone-duo",
+    "date": "2026-12-05T08:00:00+00:00"
+   },
    {
     "title_en": "\"It’s the stuff you always dreamed of owning\" – looking back at this 30-year-old Bang & Olufsen CD design that remains a hi-fi icon today",
     "title_he": "\"זה הדברים שתמיד חלמת להחזיק\" - במבט לאחור על עיצוב התקליטור בן ה-30 של Bang & Olufsen שנשאר היום כסמל של Hi-Fi",
@@ -69,20 +76,13 @@ window.DB.generated = {
     "translated_by": "mymemory",
     "link": "https://www.whathifi.com/hi-fi/portable-music-players/strange-timez-this-gorillaz-themed-cassette-boombox-has-a-cb-mic-for-singing-over-the-top",
     "date": "2026-12-04T15:00:00+00:00"
-   },
-   {
-    "title_en": "These powered bookshelf speakers feature HDMI and Bluetooth for a competitive price",
-    "title_he": "רמקולי מדף ממונעים אלה כוללים HDMI ו-Bluetooth במחיר תחרותי",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/speakers/hi-fi-speakers/these-powered-bookshelf-speakers-feature-hdmi-and-bluetooth-for-a-competitive-price",
-    "date": "2026-12-04T13:36:00+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T07:57:34+00:00",
-  "fetched_at": "2026-12-05T07:57:34+00:00"
+  "checked_at": "2026-12-05T08:17:39+00:00",
+  "fetched_at": "2026-12-05T08:17:39+00:00"
  },
- "generated_at": "2026-12-05T07:57:34+00:00",
+ "generated_at": "2026-12-05T08:17:39+00:00",
  "globes": {
   "data": {
    "top": [
@@ -94,10 +94,15 @@ window.DB.generated = {
     {
      "title": "מטוס אמריקאי התרסק סמוך למצר הורמוז, הטייס חולץ",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566350",
-     "date": "2026-12-05T06:00:00+00:00"
+     "date": "2026-12-05T07:13:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "כרטיס הלוטו נזרק לפח. חצי שנה אחר כך היא קיבלה מיליונים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566351",
+     "date": "2026-12-05T07:43:00+00:00"
+    },
     {
      "title": "260 פעמים \"לא יודע\" או \"לא זוכר\": העדות של מנכ\"ל אנבידיה נחשפת, והדוח הרבעוני מתעכב",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566349",
@@ -217,17 +222,12 @@ window.DB.generated = {
      "title": "ענקית הדיפנס אנדוריל מודיעה רשמית - פותחת משרד בתל אביב",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566130",
      "date": "2026-12-03T08:28:00+00:00"
-    },
-    {
-     "title": "איחוד האמירויות החלה להסגיר עבריינים נמלטים - והם מחפשים מקלט חדש",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565869",
-     "date": "2026-12-03T07:55:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-05T07:57:28+00:00",
-  "fetched_at": "2026-12-05T07:57:28+00:00"
+  "checked_at": "2026-12-05T08:17:29+00:00",
+  "fetched_at": "2026-12-05T08:17:29+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T07:57:29+00:00",
-  "fetched_at": "2026-12-05T07:57:29+00:00"
+  "checked_at": "2026-12-05T08:17:30+00:00",
+  "fetched_at": "2026-12-05T08:17:30+00:00"
  },
  "tv": {
   "data": [
@@ -1952,6 +1952,13 @@ window.DB.generated = {
     "channel": "5 סטארס",
     "sport": "כדורגל",
     "title": "רד ארוס - מאניימה יוניון"
+   },
+   {
+    "date": "2026-12-05",
+    "time": "15:00",
+    "channel": "ספורט 5 מקס",
+    "sport": "כדורגל",
+    "title": "איהפו - בלויזדאד"
    },
    {
     "date": "2026-12-05",
@@ -2453,6 +2460,13 @@ window.DB.generated = {
    {
     "date": "2026-12-07",
     "time": "19:00",
+    "channel": "5 גולד",
+    "sport": "כדורסל",
+    "title": "עירוני קריית אתא - מכבי ראשון לציון"
+   },
+   {
+    "date": "2026-12-07",
+    "time": "19:00",
     "channel": "ספורט 5+",
     "sport": "כדורגל",
     "title": "בני יהודה - מכבי יפו"
@@ -2635,6 +2649,13 @@ window.DB.generated = {
    {
     "date": "2026-12-08",
     "time": "22:00",
+    "channel": "ספורט 5+ לייב",
+    "sport": "כדורגל",
+    "title": "רומא - ספורטינג ליסבון"
+   },
+   {
+    "date": "2026-12-08",
+    "time": "22:00",
     "channel": "ספורט 5 מקס",
     "sport": "כדורגל",
     "title": "מנצ'סטר יונייטד - ר.ב לייפציג"
@@ -2645,6 +2666,20 @@ window.DB.generated = {
     "channel": "ספורט 5+",
     "sport": "כדורגל",
     "title": "אסטון וילה - פאריס סן ז'רמן"
+   },
+   {
+    "date": "2026-12-08",
+    "time": "22:00",
+    "channel": "ספורט 5+ לייב",
+    "sport": "כדורגל",
+    "title": "נאפולי - קלאב ברוז'"
+   },
+   {
+    "date": "2026-12-08",
+    "time": "22:00",
+    "channel": "ספורט 5+ לייב",
+    "sport": "כדורגל",
+    "title": "א.א.ק. אתונה - גלאטסראיי"
    },
    {
     "date": "2026-12-09",
@@ -2886,8 +2921,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T07:57:30+00:00",
-  "fetched_at": "2026-12-05T07:57:30+00:00"
+  "checked_at": "2026-12-05T08:17:31+00:00",
+  "fetched_at": "2026-12-05T08:17:31+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3079,8 +3114,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-05T07:57:30+00:00",
-  "fetched_at": "2026-12-05T07:57:30+00:00"
+  "checked_at": "2026-12-05T08:17:31+00:00",
+  "fetched_at": "2026-12-05T08:17:31+00:00"
  },
  "ai": {
   "data": {
@@ -3107,7 +3142,6 @@ window.DB.generated = {
    "candidates": 4,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind",
     "גיקטיים"
    ],
    "tools": [
@@ -3115,7 +3149,7 @@ window.DB.generated = {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 272,
+     "likes": 273,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -3168,24 +3202,24 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
+     "title": "Wan2.2 14B Cum explosion lora",
+     "desc_en": "generate a video from an image with a text prompt with text",
+     "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
+     "likes": 69,
+     "link": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing"
+    },
+    {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
      "likes": 242,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
-    },
-    {
-     "title": "Wan2.2 14B Cum explosion lora",
-     "desc_en": "generate a video from an image with a text prompt with text",
-     "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
-     "likes": 68,
-     "link": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-05T07:57:33+00:00",
-  "fetched_at": "2026-12-05T07:57:33+00:00"
+  "checked_at": "2026-12-05T08:17:36+00:00",
+  "fetched_at": "2026-12-05T08:17:36+00:00"
  },
  "abroad": {
   "data": {
@@ -3526,8 +3560,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-05T07:57:32+00:00",
-  "fetched_at": "2026-12-05T07:57:32+00:00"
+  "checked_at": "2026-12-05T08:17:35+00:00",
+  "fetched_at": "2026-12-05T08:17:35+00:00"
  },
  "idf": {
   "data": [
@@ -3559,7 +3593,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-05T07:57:32+00:00",
+  "checked_at": "2026-12-05T08:17:35+00:00",
   "fetched_at": "2026-12-05T07:17:36+00:00"
  },
  "feed_health": {
@@ -3567,44 +3601,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-05T07:43:00+00:00",
-    "seen_at": "2026-12-05T07:57:34+00:00",
+    "newest": "2026-12-05T07:46:00+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-04T21:03:00+00:00",
-    "seen_at": "2026-12-05T07:57:34+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-05T05:58:00+00:00",
-    "seen_at": "2026-12-05T07:57:34+00:00",
+    "newest": "2026-12-05T07:43:00+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-05T07:42:00+00:00",
-    "seen_at": "2026-12-05T07:57:34+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-05T08:29:00+00:00",
-    "seen_at": "2026-12-05T07:57:34+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-05T07:55:00+00:00",
-    "seen_at": "2026-12-05T07:57:34+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-05T06:51:00+00:00",
-    "seen_at": "2026-12-05T07:57:34+00:00",
+    "newest": "2026-12-05T08:04:00+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3616,13 +3650,13 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-01T17:01:46+00:00",
-    "seen_at": "2026-12-05T05:17:27+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-05T07:57:34+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3634,23 +3668,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-05T07:57:34+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-04T17:57:37+00:00",
-    "seen_at": "2026-12-05T07:57:34+00:00",
+    "newest": "2026-12-05T08:00:00+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-02T11:27:17+00:00",
-    "seen_at": "2026-12-05T07:17:41+00:00",
+    "seen_at": "2026-12-05T08:17:39+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-05T07:57:34+00:00"
+  "checked_at": "2026-12-05T08:17:39+00:00"
  },
  "health_news": {
   "data": [
@@ -3805,9 +3839,8 @@ window.DB.generated = {
     "date": "2026-11-19T12:39:07+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-05T07:57:32+00:00",
-  "fetched_at": "2026-12-05T07:17:37+00:00"
+  "ok": true,
+  "checked_at": "2026-12-05T08:17:35+00:00",
+  "fetched_at": "2026-12-05T08:17:35+00:00"
  }
 };
