@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-05T09:17:25+00:00",
-  "fetched_at": "2026-12-05T09:17:25+00:00"
+  "checked_at": "2026-12-05T10:17:13+00:00",
+  "fetched_at": "2026-12-05T10:17:13+00:00"
  },
  "animals": {
   "data": [
@@ -42,8 +42,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T09:17:38+00:00",
-  "fetched_at": "2026-12-05T09:17:38+00:00"
+  "checked_at": "2026-12-05T10:17:25+00:00",
+  "fetched_at": "2026-12-05T10:17:25+00:00"
  },
  "av_en": {
   "data": [
@@ -77,10 +77,10 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T09:17:40+00:00",
-  "fetched_at": "2026-12-05T09:17:40+00:00"
+  "checked_at": "2026-12-05T10:17:27+00:00",
+  "fetched_at": "2026-12-05T10:17:27+00:00"
  },
- "generated_at": "2026-12-05T09:17:40+00:00",
+ "generated_at": "2026-12-05T10:17:27+00:00",
  "globes": {
   "data": {
    "top": [
@@ -224,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-05T09:17:27+00:00",
-  "fetched_at": "2026-12-05T09:17:27+00:00"
+  "checked_at": "2026-12-05T10:17:14+00:00",
+  "fetched_at": "2026-12-05T10:17:14+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T09:17:28+00:00",
-  "fetched_at": "2026-12-05T09:17:28+00:00"
+  "checked_at": "2026-12-05T10:17:15+00:00",
+  "fetched_at": "2026-12-05T10:17:15+00:00"
  },
  "tv": {
   "data": [
@@ -2919,8 +2919,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T09:17:29+00:00",
-  "fetched_at": "2026-12-05T09:17:29+00:00"
+  "checked_at": "2026-12-05T10:17:16+00:00",
+  "fetched_at": "2026-12-05T10:17:16+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -3112,8 +3112,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-05T09:17:29+00:00",
-  "fetched_at": "2026-12-05T09:17:29+00:00"
+  "checked_at": "2026-12-05T10:17:16+00:00",
+  "fetched_at": "2026-12-05T10:17:16+00:00"
  },
  "ai": {
   "data": {
@@ -3205,17 +3205,17 @@
      "link": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing"
     },
     {
-     "title": "pi-H3",
-     "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
-     "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 243,
-     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
+     "title": "Inkling 2 Mini-3D-Coder",
+     "desc_en": "Text to interactive Three.js 3D scenes",
+     "desc_he": "טקסט לסצנות 3D אינטראקטיביות של Three.js",
+     "likes": 46,
+     "link": "https://huggingface.co/spaces/hugging-apps/inkling-2-mini-3d-coder"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-05T09:17:37+00:00",
-  "fetched_at": "2026-12-05T09:17:37+00:00"
+  "checked_at": "2026-12-05T10:17:24+00:00",
+  "fetched_at": "2026-12-05T10:17:24+00:00"
  },
  "abroad": {
   "data": {
@@ -3556,8 +3556,8 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-05T09:17:32+00:00",
-  "fetched_at": "2026-12-05T09:17:32+00:00"
+  "checked_at": "2026-12-05T10:17:19+00:00",
+  "fetched_at": "2026-12-05T10:17:19+00:00"
  },
  "idf": {
   "data": [
@@ -3565,11 +3565,6 @@
     "title": "הערכות בסוריה: חלק המחבלים מאוזבקיסטן וטג'יקיסטן - צה\"ל נערך לסריקות באזור",
     "link": "https://www.walla.co.il/news/military/383964608",
     "date": "2026-12-05T07:40:48+00:00"
-   },
-   {
-    "title": "סוף ל\"דלת המסתובבת\"? צה\"ל מעלה הילוך נגד הפורעים",
-    "link": "https://www.walla.co.il/news/military/383964524",
-    "date": "2026-12-04T21:37:53+00:00"
    },
    {
     "title": "כוננות שיא בצל הסערה: צה\"ל נערך לתרחיש של מתקפת פתע איראנית",
@@ -3585,11 +3580,16 @@
     "title": "אחרי ליל ההצתות בחווארה: שלושה חשודים נעצרו",
     "link": "https://www.walla.co.il/news/military/383964500",
     "date": "2026-12-04T04:16:46+00:00"
+   },
+   {
+    "title": "בלב שכונת תל סולטאן ברפיח: המהלך הבא של צה\"ל - והתחבולה של חמאס",
+    "link": "https://www.walla.co.il/news/military/383964484",
+    "date": "2026-12-03T18:59:50+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T09:17:32+00:00",
-  "fetched_at": "2026-12-05T09:17:32+00:00"
+  "checked_at": "2026-12-05T10:17:19+00:00",
+  "fetched_at": "2026-12-05T10:17:19+00:00"
  },
  "feed_health": {
   "ok": true,
@@ -3597,49 +3597,49 @@
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-05T09:14:00+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-04T21:03:00+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-05T08:30:00+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-05T07:42:00+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-05T09:27:00+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "newest": "2026-12-05T10:18:00+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-05T10:03:00+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "newest": "2026-12-05T11:04:00+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-05T08:55:00+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "newest": "2026-12-05T09:58:00+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-05T07:40:48+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3651,35 +3651,35 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-05T09:15:53+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-05T08:00:00+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-02T11:27:17+00:00",
-    "seen_at": "2026-12-05T09:17:40+00:00",
+    "seen_at": "2026-12-05T10:17:27+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-05T09:17:40+00:00"
+  "checked_at": "2026-12-05T10:17:27+00:00"
  },
  "health_news": {
   "data": [
@@ -3835,7 +3835,7 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T09:17:33+00:00",
-  "fetched_at": "2026-12-05T09:17:33+00:00"
+  "checked_at": "2026-12-05T10:17:20+00:00",
+  "fetched_at": "2026-12-05T10:17:20+00:00"
  }
 }
