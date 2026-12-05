@@ -1,0 +1,329 @@
+{
+ "status": "draft",
+ "received_sha256_12": "5122bdca881a",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 3,
+   "initial": 1,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-05T08:25:29+00:00",
+  "window": {
+   "from": "2026-12-04T08:25:29+00:00",
+   "to": "2026-12-05T08:25:29+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612050825"
+  },
+  "summary": "העימות בתימן ומול סעודיה הסלים מחדש בעקבות התקדמות כוחות חות'יים לעבר חופי ים סוף ומצר באב אל-מנדב וחידוש מלחמת האזרחים. במקביל למבצע התקפי נרחב של צבא תימן הנתמך בידי הקואליציה במחוז תעז ובחזיתות נוספות, החות'ים מגבירים את שיגורי הטילים והכטב\"מים לעבר יעדים בעומק סעודיה, כולל ריאד. מנגד, התעבורה הימית במצר באב אל-מנדב רושמת התאוששות לשיא של שנתיים למרות האיומים והפגיעות הימיות.",
+  "fronts": [
+   {
+    "name": "חזית עומק סעודיה (ריאד ופרסאן)",
+    "status": "הסלמה בשיגורי טילים בליסטיים וכטב\"מים חות'יים, לצד פעילות יירוט אינטנסיבית של הקואליציה"
+   },
+   {
+    "name": "חזית פנים תימן (תעז וגזרות נוספות)",
+    "status": "לחימה בעצימות גבוהה במסגרת מבצע שחר תימן של כוחות הממשלה מול עמדות החות'ים"
+   },
+   {
+    "name": "התווך הימי בבאב אל-מנדב וים סוף",
+    "status": "מתיחות ואיומים חות'יים מתמשכים על נתיבי שיט, מול התאוששות בנפח התנועה הימית"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12050825-01",
+    "title": "יירוט טילים וכלי טיס בלתי מאוישים ששוגרו על ידי החות'ים לעבר ריאד",
+    "summary": "מערכות ההגנה האווירית של הקואליציה בראשות סעודיה יירטו והשמידו כלי טיס בלתי מאויש ולפחות שני טילים בליסטיים או טילי שיוט ששוגרו מתימן לכיוון אזור הבירה ריאד.",
+    "axis": "סעודיה - חות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T07:39:57+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T07:39:57+00:00",
+    "last_update_at": "2026-12-05T07:55:22+00:00",
+    "what_is_not_verified": "קיימת סתירה בדיווחים האם שוגרו טילי שיוט או טילים בליסטיים, והחות'ים לא אישרו רשמית את פרטי השיגור המדויקים.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_58c7bc57c3b87108",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-176",
+      "published_at": "2026-12-05T07:55:22+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_58c7bc57c3b87108",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-issues-all-clear-farasan-after-danger-alert",
+      "published_at": "2026-12-05T07:30:11+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_58c7bc57c3b87108",
+      "url": "https://www.sabanew.net/viewstory/157134",
+      "published_at": "2026-12-05T05:49:52+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_58c7bc57c3b87108",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-drone-fired-towards-riyadh-intercepted-over-riyadh-coalition-says",
+      "published_at": "2026-12-05T05:34:17+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_58c7bc57c3b87108",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-missile-fired-towards-riyadh-0",
+      "published_at": "2026-12-05T03:20:20+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_61d2eec1415da54d",
+      "url": "https://www.sabanew.net/viewstory/157126",
+      "published_at": "2026-12-04T23:56:57+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_58c7bc57c3b87108",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-says-it-destroyed-missile-launched-houthis-towards-riyadh",
+      "published_at": "2026-12-04T23:04:50+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_58c7bc57c3b87108",
+      "url": "https://www.newarab.com/news/iran-ready-dialogue-tehran-says-saudi-yemen-trade-strikes",
+      "published_at": "2026-12-04T16:23:23+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_58c7bc57c3b87108",
+      "url": "https://www.newarab.com/news/interception-over-riyadh-strikes-taiz-hit-yemen-war-rages",
+      "published_at": "2026-12-04T07:39:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12050825-02",
+    "title": "התרעת סכנה והסרתה במחוז פרסאן בסעודיה",
+    "summary": "ההגנה האזרחית הסעודית הפעילה התרעת סכנה אפשרית לתושבי מחוז פרסאן ולאחר דקות ספורות הודיעה על חזרה לשגרה והסרת האיום.",
+    "axis": "סעודיה - חות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T07:30:11+00:00",
+    "last_update_at": "2026-12-05T07:30:11+00:00",
+    "what_is_not_verified": "אופי האיום שהפעיל את ההתרעה במחוז לא פורט במפורש בהודעה הרשמית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-issues-all-clear-farasan-after-danger-alert",
+      "published_at": "2026-12-05T07:30:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פרסאן, סעודיה",
+      "lat": 16.7379,
+      "lon": 41.908
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12050825-03",
+    "title": "מותם של ארבעה קצינים סורים בכירים בתקיפה חות'ית בבסיס צבאי בסעודיה",
+    "summary": "ארבעה קצינים בכירים מצבא סוריה, ובהם מפקד חיל הים הסורי, נהרגו בתקיפה שיוחסה לחות'ים לעבר בסיס צבאי סעודי במהלך תרגיל ימי משותף, וגופותיהם הוחזרו לדמשק.",
+    "axis": "סעודיה - חות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T07:59:47+00:00",
+    "last_update_at": "2026-12-04T11:48:19+00:00",
+    "what_is_not_verified": "מיקומו המדויק של הבסיס הצבאי שבו נפגעו הקצינים לא צוין בהודעות הרשמיות.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/four-syrian-officers-killed-saudi-arabia-return-damascus",
+      "published_at": "2026-12-04T11:48:19+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134721",
+      "published_at": "2026-12-04T07:59:47+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12050825-04",
+    "title": "קרבות והפצצות הדדיות בין צבא תימן והקואליציה לבין החות'ים",
+    "summary": "צבא תימן פתח במבצע התקפי נרחב בשם שחר תימן הכולל מאות תקיפות ארטילריה ואוויר במחוז תעז ובגזרות נוספות, וטען לנטרול עשרות לוחמים חות'ים. מנגד, החות'ים טענו לעשרות תקיפות של הקואליציה ברחבי תימן ולנפגעים אזרחיים.",
+    "axis": "פנים-תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-04T07:39:57+00:00",
+    "last_update_at": "2026-12-04T22:34:04+00:00",
+    "what_is_not_verified": "מספרי הנפגעים והיקפי הנזק מבוססים על הודעות דוברים צבאיים משני הצדדים ולא אומתו באופן בלתי תלוי.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_450d6e8e50d09116",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-strike-houthi-positions-and-around-taiz",
+      "published_at": "2026-12-04T22:34:04+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_1a39b76170b1a4b2",
+      "url": "https://www.sabanew.net/viewstory/157112",
+      "published_at": "2026-12-04T15:32:33+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_450d6e8e50d09116",
+      "url": "https://www.newarab.com/news/iran-ready-dialogue-tehran-says-saudi-yemen-trade-strikes",
+      "published_at": "2026-12-04T16:23:23+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_450d6e8e50d09116",
+      "url": "https://www.newarab.com/news/interception-over-riyadh-strikes-taiz-hit-yemen-war-rages",
+      "published_at": "2026-12-04T07:39:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12050825-05",
+    "title": "עלייה חדה בתנועת כלי השיט במצר באב אל-מנדב",
+    "summary": "תנועת האוניות במצר באב אל-מנדב הגיעה לשיא של 1,380 כלי שיט במהלך חודש נובמבר, הרמה הגבוהה ביותר מאז סוף שנת 2023, חרף הרחבת איומי החות'ים על ספינות הפוקדות נמלים סעודיים.",
+    "axis": "הזירה הימית - באב אל-מנדב",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T01:32:58+00:00",
+    "last_update_at": "2026-12-05T07:55:22+00:00",
+    "what_is_not_verified": "לא פורט עד כמה העלייה בתנועה מושפעת מליווי צבאי או משינוי במסלולי השיט של חברות ספציפיות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-176",
+      "published_at": "2026-12-05T07:55:22+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/bab-al-mandab-ship-traffic-hits-highest-level-december-2023",
+      "published_at": "2026-12-05T01:32:58+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "סוג החימוש המדויק ששוגר לעבר ריאד (טילים בליסטיים לעומת טילי שיוט).",
+   "מספר הנפגעים המדויק בקרבות בתעז ובשאר מחוזות תימן.",
+   "המיקום הספציפי של הבסיס הסעודי שבו נהרגו הקצינים הסורים."
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "התנועה החות'ית",
+    "declared": [
+     "הטלת איומים ומצור על כלי שיט הפוקדים נמלים סעודיים",
+     "תגובה על תקיפות הקואליציה והגנה על עמדותיהם בתימן"
+    ],
+    "inferred": [
+     "הפעלת לחץ ישיר על סעודיה לפגיעה בתשתיות ובריבונות כדי להרתיעה מהתערבות במלחמת האזרחים",
+     "ביסוס שליטה במרחב החוף המערבי של תימן ובקרבת מצר באב אל-מנדב"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור של טילים וכטב\"מים לעבר מרכזי אוכלוסייה ומתקנים אסטרטגיים בסעודיה",
+     "החרפת התקיפות המקומיות נגד כוחות ממשלת תימן בצירי החוף וסביב תעז"
+    ]
+   },
+   {
+    "actor": "הקואליציה בראשות סעודיה וממשלת תימן",
+    "declared": [
+     "המשך מבצע שחר תימן עד להשגת יעדיו המלאים ונטרול יכולות החות'ים",
+     "הגנה על שמי סעודיה וסיכול כל איום בליסטי או אווירי"
+    ],
+    "inferred": [
+     "בלימת ההתקדמות החות'ית לחופי ים סוף ולקרבת נתיבי השיט הבינלאומיים",
+     "שחיקת הפיקוד והאמצעים הקרביים של החות'ים באמצעות מאמץ אש משולב"
+    ],
+    "forecast": [
+     "הגברת התקיפות האוויריות על מוקדי שיגור ומפקדות חות'יות ברחבי תימן",
+     "המשך היערכות הגנתית מוגברת במערכי ההגנה האווירית בעומק סעודיה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/bab-al-mandab-ship-traffic-hits-highest-level-december-2023",
+    "accessed_at": "2026-12-05T08:25:29+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/interception-over-riyadh-strikes-taiz-hit-yemen-war-rages",
+    "accessed_at": "2026-12-05T08:25:29+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157112",
+    "accessed_at": "2026-12-05T08:25:29+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134721",
+    "accessed_at": "2026-12-05T08:25:29+00:00"
+   }
+  ]
+ }
+}

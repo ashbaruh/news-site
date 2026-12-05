@@ -1,0 +1,457 @@
+{
+ "status": "draft",
+ "received_sha256_12": "632b78be6470",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 4,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-05T08:20:35+00:00",
+  "window": {
+   "from": "2026-12-04T08:20:35+00:00",
+   "to": "2026-12-05T08:20:35+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612050820"
+  },
+  "summary": "העימות הימי והצבאי בין איראן לארה\"ב במרחב מצר הורמוז הגיע לרמת חיכוך גבוהה בעקבות התרסקות מטוס F-16 אמריקני, סיכול ניסיונות מיקוש איראניים ופיצוץ מכלית נפט תוך איומים איראניים על תנועת השיט. במקביל, ישראל שומרת על כוננות ודריכות מוגברת מפני תרחישי תקיפה של טילים מאיראן, לצד מגעים מדיניים שמנהלת ארה\"ב עם מתווכות אזוריות לתיאום ערוצי הידברות מול טהראן. ברקע ניכרת מתיחות פנימית בלבנון סביב ניסיונות הפגיעה באמצעי הלחימה של חזבאללה ומאמץ תיווך איראני כושל.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ הפרסי (ארה\"ב מול איראן)",
+    "status": "הסלמה צבאית וחיכוך ימי סביב התרסקות מטוס קרב אמריקאי, איומים על חופש השיט וסיכול הנחת מוקשים"
+   },
+   {
+    "name": "החזית הישראלית-איראנית",
+    "status": "דריכות וכוננות שיא בישראל לקראת אפשרות למתקפת פתע איראנית או שיגור טילים"
+   },
+   {
+    "name": "לבנון וציר השלוחות האיראני",
+    "status": "חיכוך גובר בין חזבאללה לשלטונות לבנון סביב נשק הארגון ומאמץ גישור איראני ללא הצלחה"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12050820-01",
+    "title": "התרסקות מטוס קרב אמריקני ליד מצר הורמוז וחילוץ הטייס",
+    "summary": "מטוס קרב אמריקאי מסוג F-16 התרסק במרחב מצר הורמוז סמוך לחופי עומאן. הטייס נפלט וחולץ במצב טוב באמצעות כלי שיט בלתי מאויש. קיימת מחלוקת לגבי סיבת ההתרסקות: בפנטגון מעריכים ירי טיל קרקע-אוויר איראני, בעוד מפקדת ההגנה האווירית האיראנית טוענת כי מדובר באש ידידותית של מטוס אמריקני אחר.",
+    "axis": "ארה\"ב-איראן / המפרץ הפרסי ומצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T23:02:16+00:00",
+    "last_update_at": "2026-12-05T07:55:22+00:00",
+    "what_is_not_verified": "הסיבה המדויקת להתרסקות (פגיעת טיל איראני, אש ידידותית אמריקנית או תקלה טכנית) נותרה שנויה במחלוקת ולא אומתה באופן מוחלט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-176",
+      "published_at": "2026-12-05T07:55:22+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-military-says-us-f-16-crashed-near-hormuz-downed-friendly-fire",
+      "published_at": "2026-12-05T07:42:54+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998858",
+      "published_at": "2026-12-05T07:21:02+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+      "published_at": "2026-12-05T04:16:28+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+      "published_at": "2026-12-05T02:14:48+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95230",
+      "published_at": "2026-12-05T02:13:08+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-f-16-pilot-great-shape-pentagon-believes-iranian-missile",
+      "published_at": "2026-12-05T01:01:22+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-f-16-pilot-good-condition-after-fighter-downed-near-iran-us-military-says",
+      "published_at": "2026-12-05T00:46:26+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612056578",
+      "published_at": "2026-12-05T00:45:25+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "published_at": "2026-12-05T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998608",
+      "published_at": "2026-12-04T23:52:58+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50176",
+      "published_at": "2026-12-04T23:32:15+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1395470",
+      "published_at": "2026-12-04T23:29:05+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/r1hgt6egmx",
+      "published_at": "2026-12-04T23:20:19+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1395468",
+      "published_at": "2026-12-04T23:02:16+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12050820-02",
+    "title": "פיצוץ במכלית נפט מזרחית למצר הורמוז",
+    "summary": "חיל הים של משמרות המהפכה האיראניים דיווח כי מכלית שהפרה נהלים ונעה במסלול לא חוקי ספגה פיצוץ במהלך העברת נפט גולמי בין ספינות מזרחית למצר הורמוז. משמרות המהפכה הזהירו כי עצירת יצוא הנפט האיראני תוביל להשבתת יצוא הנפט של כלל מדינות האזור.",
+    "axis": "ארה\"ב-איראן / המפרץ הפרסי ומצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T20:29:02+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T20:29:02+00:00",
+    "last_update_at": "2026-12-05T07:55:22+00:00",
+    "what_is_not_verified": "הגורם הישיר לפיצוץ במכלית אינו מובהר מעבר להודעת משמרות המהפכה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_f476ffd0fc8d87f7",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-176",
+      "published_at": "2026-12-05T07:55:22+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_f476ffd0fc8d87f7",
+      "url": "https://en.irna.ir/news/86340779/IRGC-Navy-says-violating-tanker-suffers-explosion-east-of-Strait",
+      "published_at": "2026-12-05T05:42:21+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_f476ffd0fc8d87f7",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says",
+      "published_at": "2026-12-05T00:32:25+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "fh_f476ffd0fc8d87f7",
+      "url": "https://www.maariv.co.il/breaking-news/article-1395445",
+      "published_at": "2026-12-04T20:29:02+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12050820-03",
+    "title": "סיכול הנחת מוקשים ימיים איראניים על ידי צבא ארה\"ב",
+    "summary": "כוחות פיקוד המרכז של ארה\"ב השמידו כלי שיט בלתי מאויש איראני שניסה להניח מוקשים ימיים במצר הורמוז, באמצעות תקיפה של כלי טיס צבאי אמריקני, בסיכול שני מסוג זה במהלך אותו שבוע.",
+    "axis": "ארה\"ב-איראן / המפרץ הפרסי ומצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-03T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T18:43:36+00:00",
+    "last_update_at": "2026-12-04T18:43:36+00:00",
+    "what_is_not_verified": "אין פרטים נוספים מעבר לדיווח על הודעת פיקוד המרכז.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_centcom",
+      "url": "https://t.me/abualiexpress/134762",
+      "published_at": "2026-12-04T18:43:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12050820-04",
+    "title": "תדרוכים ביטחוניים בישראל על איום הטילים האיראני",
+    "summary": "בכירים במערכת הביטחון הישראלית קיימו סקירות ותדרוכים ביטחוניים מול יו\"ר סיעת ישר, בעקבות חשש שהביע שר הביטחון בדבר ירי טילים אפשרי, כאשר בצה\"ל נשמרת דריכות גבוהה מחשש למתקפה.",
+    "axis": "איראן-ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-04T17:15:53+00:00",
+    "last_update_at": "2026-12-04T21:10:57+00:00",
+    "what_is_not_verified": "רמת האיום המיידית של שיגור טילים בעלי ראש קרבי כימי אינה מאומתת מעבר להתרעות עליהן דווח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998515",
+      "published_at": "2026-12-04T21:10:57+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/skve00yggql",
+      "published_at": "2026-12-04T18:52:21+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383964572",
+      "published_at": "2026-12-04T17:15:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תל אביב, ישראל",
+      "lat": 32.0853,
+      "lon": 34.7818
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12050820-05",
+    "title": "מגעים דיפלומטיים אמריקניים מול קטאר ואיחוד האמירויות בנושא איראן",
+    "summary": "סגן נשיא ארה\"ב ג'יי די ואנס נפגש עם נציגים בכירים מקטאר ומאיחוד האמירויות בבית הלבן לצורך תיאום מסרים דיפלומטיים מול מוקדי הכוח באיראן, ונשיא ארה\"ב שוחח על ביטחון השיט והסכסוך עם אמיר קטאר.",
+    "axis": "ארה\"ב-איראן דיפלומטיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T19:29:00+00:00",
+    "last_update_at": "2026-12-04T20:46:41+00:00",
+    "what_is_not_verified": "תוכן המסרים הספציפיים שהועברו דרך המתווכים אינו מפורט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza",
+      "published_at": "2026-12-04T20:46:41+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998313",
+      "published_at": "2026-12-04T19:32:01+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612047974",
+      "published_at": "2026-12-04T19:29:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון, ארה\"ב",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12050820-06",
+    "title": "משלחת איראנית בביירות לגישור מול יו\"ר הפרלמנט הלבנוני",
+    "summary": "משלחת נציגים מאיראן הגיעה לבירות כדי לטפל במתיחות מול בן ברית מרכזי של חזבאללה, אך עזבה מבלי לפגוש את יו\"ר הפרלמנט נביה ברי.",
+    "axis": "השלוחות בלבנון / ציר ההתנגדות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T07:37:16+00:00",
+    "last_update_at": "2026-12-05T07:37:16+00:00",
+    "what_is_not_verified": "פרטי השיחות והסיבות המדויקות לסירוב הפגישה לא אומתו ממקור רשמי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612059618",
+      "published_at": "2026-12-05T07:37:16+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "הסיבה האמיתית לנפילת מטוס ה-F-16 האמריקאי (האם נפגע מטיל קרקע-אוויר איראני, מאש ידידותית של מטוס אמריקאי אחר או מתקלה)",
+   "הטענה בדבר איום קונקרטי של שיגור טילים בעלי ראש כימי מאיראן לישראל",
+   "זהות הגורם שפגע במכלית הנפט ליד פוג'יירה או נסיבות הפיצוץ המדויקות מזרחית להורמוז"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "השבתת כל יצוא הנפט מהאזור אם יוטל מצור ימי או יימנע יצוא הנפט האיראני",
+     "התנגדות מוחלטת לצעדי ענישה כלכליים חד-צדדיים וסנקציות",
+     "שמירה על מעמד אזורי כמרכז של יציבות ודיפלומטיה"
+    ],
+    "inferred": [
+     "הפעלת לחץ מרבי על נתיבי השיט הבינלאומיים במצר הורמוז כדי לאלץ את ארה\"ב להסיר סנקציות ומצור",
+     "שימור כושר ההרתעה הצבאי של שלוחותיה בלבנון"
+    ],
+    "forecast": [
+     "המשך תקיפות או הטרדות סביב נתיבי שיט ומכליות במצר הורמוז ושימוש במנופי לחץ ימיים מול נוכחות צבא ארה\"ב"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "הבטחת חופש השיט הימי והיציבות האזורית במפרץ ובמצר הורמוז",
+     "בדיקה מקיפה של נסיבות התרסקות מטוס הקרב",
+     "ניהול מגעים דיפלומטיים בעזרת מתווכות דוגמת קטאר ואיחוד האמירויות להורדת המתיחות"
+    ],
+    "inferred": [
+     "סיכול צבאי של ניסיונות מיקוש או פגיעה בשיט מצד איראן תוך ניסיון להימנע מהידרדרות למלחמה כוללת",
+     "תיאום מסרים מול טהראן במטרה לבלום הסלמה רחבה יותר"
+    ],
+    "forecast": [
+     "הגברת פעילות הסיור וההגנה הימית והאווירית במפרץ הפרסי, לצד מאמצים דיפלומטיים עקיפים דרך קטאר"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612059618",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86340779/IRGC-Navy-says-violating-tanker-suffers-explosion-east-of-Strait",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998313",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1395445",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134762",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50176",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95230",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383964572",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/skve00yggql",
+    "accessed_at": "2026-12-05T08:20:35+00:00"
+   }
+  ]
+ }
+}

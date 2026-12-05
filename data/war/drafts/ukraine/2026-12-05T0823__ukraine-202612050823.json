@@ -1,0 +1,675 @@
+{
+ "status": "draft",
+ "received_sha256_12": "10d5786881b6",
+ "preview": {
+  "events": 15,
+  "levels": {
+   "initial": 9,
+   "shared_root": 6
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-05T08:23:17+00:00",
+  "window": {
+   "from": "2026-12-04T08:23:17+00:00",
+   "to": "2026-12-05T08:23:17+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612050823"
+  },
+  "summary": "הלחימה הקרקעית בין צבאות רוסיה ואוקראינה נמשכת בעוצמה גבוהה עם עשרות רבות של היתקלויות קרביות ביום, בעיקר בגזרת קוסטיאנטיניבקה שבמזרח המדינה. במקביל, כוחות רוסיה ממשיכים לתקוף בטילים בליסטיים ובכטב\"מים יעדי אנרגיה ומגורים בערים רבות כולל קייב, חרקוב וזקרפטיה, בעוד הצד האוקראיני פוגע באמצעי נ\"מ ובמשוריינים באזורי הדרום. בזירה המדינית נרשם מאמץ תיאום עמדות בין קייב, וושינגטון ומדינות אירופה לקראת אפשרות למו\"מ, לצד לוחמת מידע חריפה סביב תמלילים מזויפים שמופצים כדי לפגוע במגעים.",
+  "fronts": [
+   {
+    "name": "גזרת קוסטיאנטיניבקה (מחוז דונצק)",
+    "status": "קרבות עזים ולחימה פעילה בהיקף של כמעט מאתיים היתקלויות ביום"
+   },
+   {
+    "name": "מחוז זפוריז'יה (טוקמאק)",
+    "status": "פעילות סיכול ופגיעה של כטב\"מים אוקראיניים במערכות נ\"מ ורק\"ם רוסי"
+   },
+   {
+    "name": "עורף אוקראינה (קייב, חרקוב, אודסה, זקרפטיה)",
+    "status": "מתקפות טילים בליסטיים וכטב\"מים רוסיים על מבני מגורים, אנרגיה ותשתיות"
+   },
+   {
+    "name": "שטח רוסיה (בריאנסק, סארוב)",
+    "status": "חדירות כטב\"מים ואירוע פיצוץ קטלני במתקן מחקר גרעיני הנבדק כחשד לתקיפה"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12050823-01",
+    "title": "תקיפת כטב\"ם רוסי על בניין מגורים בפודולסק שבמחוז אודסה",
+    "summary": "כוחות רוסיים תקפו בלילה בניין מגורים בן חמש קומות בעיר פודולסק, כתוצאה מכך נגרם הרס חלקי של דירות ופרצה שריפה שכובתה. ארבעה חולצו מבין ההריסות ולא דווח על נפגעים.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T07:42:00+00:00",
+    "last_update_at": "2026-12-05T07:42:00+00:00",
+    "what_is_not_verified": "אין אימות עצמאי לדיווח מעבר להודעת ראש הממשל הצבאי של המחוז",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066161/",
+      "published_at": "2026-12-05T07:42:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פודולסק, מחוז אודסה, אוקראינה",
+      "lat": 47.7497,
+      "lon": 29.5305
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12050823-02",
+    "title": "פגיעת כטב\"ם בבית בעיר מרפה שבמחוז חרקוב",
+    "summary": "כטב\"ם סילוני רוסי פגע בבית מגורים במרפה, גרם לשריפה ולהרס רב. שני בני אדם נהרגו ושניים נפצעו ולוקים בהלם.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T18:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T06:30:00+00:00",
+    "last_update_at": "2026-12-05T07:42:00+00:00",
+    "what_is_not_verified": "אין צילומים או אימות חיצוני פרט לדיווחי שירותי החירום והמדיה האוקראינית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066161/",
+      "published_at": "2026-12-05T07:42:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4191923-russian-drone-strike-on-merefa-in-kharkiv-region-kills-two-civilians-injures-two-others.html",
+      "published_at": "2026-12-05T07:38:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066157/",
+      "published_at": "2026-12-05T06:30:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מרפה, מחוז חרקוב, אוקראינה",
+      "lat": 49.8183,
+      "lon": 36.0629
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12050823-03",
+    "title": "תקיפות רוסיות על מתקני אנרגיה ואוניית משא",
+    "summary": "רוסיה הודיעה כי פגעה בשלוש תחנות משנה של רשת החשמל במנצ'נקי, בנובווולינסק ובקונוטופ, וכן באתרי ייצור כטב\"מים ובספינת משא.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T07:41:46+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T07:41:46+00:00",
+    "last_update_at": "2026-12-05T07:41:46+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק ופגיעה באוניית המשא אינם מאומתים באופן עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2230063",
+      "published_at": "2026-12-05T07:41:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מנצ'נקי, מחוז חרקוב, אוקראינה",
+      "lat": 49.9763,
+      "lon": 35.8518
+     },
+     {
+      "name": "נובווולינסק, מחוז ווהלין, אוקראינה",
+      "lat": 50.7225,
+      "lon": 24.1648
+     },
+     {
+      "name": "קונוטופ, מחוז סומי, אוקראינה",
+      "lat": 51.2397,
+      "lon": 33.2067
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12050823-04",
+    "title": "192 היתקלויות קרביות בחזית עם מוקד פעילות בגזרת קוסטיאנטיניבקה",
+    "summary": "במהלך היממה נרשמו 192 עימותים קרביים לאורך החזית בין כוחות צבא אוקראינה לצבא רוסיה, כאשר הלחימה העזה ביותר נרשמה בגזרת קוסטיאנטיניבקה.",
+    "axis": "מזרח אוקראינה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T07:02:00+00:00",
+    "last_update_at": "2026-12-05T07:02:00+00:00",
+    "what_is_not_verified": "אין אימות עצמאי למספר הקרבות המדויק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4191915-war-update-192-clashes-on-front-line-over-past-day-fiercest-fighting-in-kostiantynivka-sector.html",
+      "published_at": "2026-12-05T07:02:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קוסטיאנטיניבקה, מחוז דונצק, אוקראינה",
+      "lat": 48.5349,
+      "lon": 37.6924
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12050823-05",
+    "title": "פגיעה ברק\"מ רוסי במחוז זפוריז'יה",
+    "summary": "מפעילי כטב\"מים של כוחות המערכות הבלתי מאוישות של צבא אוקראינה פגעו ברכב קרבי משוריין רוסי מדגם נדיר במחוז זפוריז'יה.",
+    "axis": "דרום אוקראינה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T06:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T06:00:00+00:00",
+    "last_update_at": "2026-12-05T06:00:00+00:00",
+    "what_is_not_verified": "אין תיעוד פתוח המאשר את דגם הרק\"מ או את חומרת הפגיעה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4191905-ukrainian-drone-forces-hit-rare-russian-armored-vehicle-in-zaporizhzhia-region.html",
+      "published_at": "2026-12-05T06:00:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז זפוריז'יה, אוקראינה",
+      "lat": 46.4609,
+      "lon": 34.8643
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12050823-06",
+    "title": "חדירת כטב\"מים למחוז זקרפטיה ויירוטם",
+    "summary": "שני כטב\"מים סילוניים חדרו למרחב האווירי של מחוז זקרפטיה; אחד שובש באמצעות לוחמה אלקטרונית והתרסק בין כפרים, והשני יורט בידי יחידות אש ניידות. לא נמסר על נפגעים או נזק.",
+    "axis": "מערב אוקראינה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T05:54:00+00:00",
+    "last_update_at": "2026-12-05T05:54:00+00:00",
+    "what_is_not_verified": "לא הוצגו שרידי הכלים לאימות עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066156/",
+      "published_at": "2026-12-05T05:54:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נפת מוקצ'בו, מחוז זקרפטיה, אוקראינה",
+      "lat": 48.6029,
+      "lon": 22.9252
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12050823-07",
+    "title": "תקיפות טילים בליסטיים וכטב\"מים על קייב",
+    "summary": "מתקפת טילים בליסטיים וכטב\"מים על קייב פגעה במבנה שאינו למגורים ברובע דרניצקי ובבתים ברובע דניפרובסקי, וגרמה לפציעתם של מספר אזרחים ולפחות שני הרוגים לפי דיווחים שונים.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T19:37:02+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T19:37:02+00:00",
+    "last_update_at": "2026-12-05T05:54:00+00:00",
+    "what_is_not_verified": "קיימת סתירה במספר הנפגעים וההרוגים המדויק בין הדיווחים השונים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_ukrainska_pravda",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066156/",
+      "published_at": "2026-12-05T05:54:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_ukrainska_pravda",
+      "url": "https://www.ukrinform.net/rubric-ato/4191897-kyiv-attacked-with-missiles-five-injured.html",
+      "published_at": "2026-12-05T05:20:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_ukrainska_pravda",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066149/",
+      "published_at": "2026-12-05T03:30:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_ukrainska_pravda",
+      "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+      "published_at": "2026-12-04T19:37:02+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12050823-08",
+    "title": "פגיעה בארבעה אזרחים במחוז דונצק מתקיפות כטב\"מים",
+    "summary": "ארבעה תושבים נפצעו מתקיפות כטב\"מים אוקראיניים בשטחי הרפובליקה העממית של דונצק, ונזק נגרם למבני מגורים, תשתית ומשאיות.",
+    "axis": "מזרח אוקראינה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T01:22:51+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T01:22:51+00:00",
+    "last_update_at": "2026-12-05T01:22:51+00:00",
+    "what_is_not_verified": "אין אימות בלתי תלוי לנזקים או לנפגעים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2230019",
+      "published_at": "2026-12-05T01:22:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דונצק, אוקראינה",
+      "lat": 48.0159,
+      "lon": 37.8013
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12050823-09",
+    "title": "תקיפת חוליות נ\"מ רוסיות באזור טוקמאק",
+    "summary": "כטב\"מים אוקראיניים תקפו שתי חוליות נ\"מ רוסיות ניידות סמוך לעיר טוקמאק שבאזור זפוריז'יה.",
+    "axis": "דרום אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:07:42+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T00:07:42+00:00",
+    "last_update_at": "2026-12-05T00:07:42+00:00",
+    "what_is_not_verified": "הדיווח מערוץ טלגרם ללא אישור רשמי או תיעוד מצולם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_carmel_news",
+      "url": "https://t.me/alexmehacarmel/50178",
+      "published_at": "2026-12-05T00:07:42+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12050823-10",
+    "title": "פגיעת כטב\"ם מתאבד ברכב במחוז בריאנסק ברוסיה",
+    "summary": "כטב\"ם מתאבד פגע בשמשה אחורית של מכונית אזרחית במחוז בריאנסק הסמוך לגבול אוקראינה, אך לא התפוצץ.",
+    "axis": "שטח רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T16:59:01+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T16:59:01+00:00",
+    "last_update_at": "2026-12-04T16:59:01+00:00",
+    "what_is_not_verified": "מקור הדיווח בערוץ טלגרם ללא אימות מגוף רשמי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134758",
+      "published_at": "2026-12-04T16:59:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12050823-11",
+    "title": "פיצוץ במתקן מחקר גרעיני בסארוב",
+    "summary": "חמישה עובדים נהרגו בפיצוץ ובשריפה במכון למחקר גרעיני ניסויי בעיר סארוב שברוסיה; נבדקת אפשרות של מעורבות תקיפה אוקראינית באירוע.",
+    "axis": "שטח רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T13:06:50+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T13:06:50+00:00",
+    "last_update_at": "2026-12-04T13:06:50+00:00",
+    "what_is_not_verified": "הסיבה לפיצוץ והחשד למתקפה אוקראינית אינם מאומתים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/21997155",
+      "published_at": "2026-12-04T13:06:50+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סארוב, רוסיה",
+      "lat": 54.9231,
+      "lon": 43.3427
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12050823-12",
+    "title": "מגעים בינלאומיים של ארה\"ב, אוקראינה ואירופה לקראת מו\"מ עם רוסיה",
+    "summary": "שליחי נשיא ארצות הברית נועדו עם נציגי אוקראינה, מדינות אירופיות, נאט\"ו והאיחוד האירופי לתיאום עמדות, צעדים עתידיים וערבויות ביטחון לקראת משא ומתן אפשרי עם מוסקבה.",
+    "axis": "מדיני ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T23:38:03+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-04T23:38:03+00:00",
+    "last_update_at": "2026-12-05T05:41:00+00:00",
+    "what_is_not_verified": "פרטי המתווה המדויקים וערבויות הביטחון לא פורטו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_24faa23174e05fc9",
+      "url": "https://www.ukrinform.net/rubric-polytics/4191899-us-ukraine-eu-and-nato-declare-readiness-for-talks-with-russia.html",
+      "published_at": "2026-12-05T05:41:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_24faa23174e05fc9",
+      "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
+      "published_at": "2026-12-04T23:38:03+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12050823-13",
+    "title": "עימות דיפלומטי על רקע תמליל שיחה מזויף בין מקרון לברנהאם",
+    "summary": "רוסיה האשימה את בריטניה וצרפת בתכנון חסימת קלינינגרד והארכת המלחמה בהתבסס על תמליל שהופץ ברשת, וזימנה את שגריריהן; פריז ולונדון דחו את התמליל כזיוף ודיסאינפורמציה שנועדה לחבל במו\"מ.",
+    "axis": "מדיני ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T15:33:43+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-04T15:33:43+00:00",
+    "last_update_at": "2026-12-04T20:14:27+00:00",
+    "what_is_not_verified": "אמיתות השיחה הוכחשה באופן גורף על ידי בריטניה וצרפת ונטען כי מדובר בזיוף",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50174",
+      "published_at": "2026-12-04T20:14:27+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/04/how-russian-propaganda-is-using-a-fake-macron-burnham-conversation-to-frighten-russians-meduza-collected-some-of-this-week-s-unsettling-headlines",
+      "published_at": "2026-12-04T20:11:20+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/04/france-and-britain-say-russia-s-fake-transcript-of-a-call-between-macron-and-burnham-marks-a-new-low-for-the-kremlin",
+      "published_at": "2026-12-04T19:22:32+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50169",
+      "published_at": "2026-12-04T17:50:05+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hk00k8dxgmx",
+      "published_at": "2026-12-04T17:14:10+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+      "published_at": "2026-12-04T15:53:09+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/21997694",
+      "published_at": "2026-12-04T15:33:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12050823-14",
+    "title": "הצגת תוכנית האיחוד האירופי לסיוע צבאי ביירוט",
+    "summary": "האיחוד האירופי הודיע על הקצאת 1.79-1.8 מיליארד אירו להגנה אווירית, טילים מדגם SAMP/T, תחמושת וכטב\"מים עבור אוקראינה.",
+    "axis": "סיוע צבאי ובינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T19:36:04+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T19:36:04+00:00",
+    "last_update_at": "2026-12-05T02:50:27+00:00",
+    "what_is_not_verified": "לוח הזמנים המדויק להגעת המערכות והחימושים לאוקראינה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2230027",
+      "published_at": "2026-12-05T02:50:27+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
+      "published_at": "2026-12-04T19:36:04+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12050823-15",
+    "title": "הודעת פוטין כי לא ישתתף בפסגת G20 במיאמי",
+    "summary": "הקרמלין הודיע כי שר החוץ לברוב יעמוד בראש המשלחת הרוסית לכינוס ה-G20 במיאמי במקום הנשיא פוטין, חרף הזמנה שהועברה מארצות הברית.",
+    "axis": "מדיני ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T19:37:44+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-04T19:37:44+00:00",
+    "last_update_at": "2026-12-05T03:30:20+00:00",
+    "what_is_not_verified": "אין אימות למעמדה של הזמנה מקבילה עבור נשיא אוקראינה לפסגה זו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
+      "published_at": "2026-12-05T03:30:20+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/04/kremlin-says-foreign-minister-lavrov-will-lead-russia-s-delegation-to-the-g20-summit-in-miami-the-u-s-had-invited-putin",
+      "published_at": "2026-12-04T19:37:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מיאמי, ארצות הברית",
+      "lat": 25.7742,
+      "lon": -80.1936
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "אמיתות התמליל בין מקרון לברנהאם בנוגע לתכנון הארכת המלחמה וחסימת קלינינגרד",
+   "הגורם לפיצוץ במכון למחקר גרעיני ניסויי בעיר סארוב (האם נגרם מתקיפה אוקראינית)",
+   "מספר הנפגעים וההרוגים הסופי במתקפות הטילים והכטב\"מים על קייב",
+   "הטענה האוקראינית לגבי חיסול 16,000 חיילים רוסים במבצע 'Whale'",
+   "פגיעה בספינת משא בתקיפה של הצבא הרוסי"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0801,
+    "unit": "USD",
+    "change_pct": -0.24,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגעה לשלום צודק ובר קיימא והבטחת ערבויות ביטחון למדינה",
+     "השגת חברות מלאה בארגון ה-OECD",
+     "העלאת שכר המינימום של הלוחמים בחזית החל מתחילת השנה"
+    ],
+    "inferred": [
+     "שחיקת היכולות הלוגיסטיות, המשוריינות ומערכי הנ\"מ של רוסיה באזורי הגבול והחזית",
+     "שימור רצף הסיוע הצבאי והמימון ממדינות המערב לקראת מגעים מדיניים עתידיים"
+    ],
+    "forecast": [
+     "המשך הסתמכות מוגברת על כטב\"מים לתקיפות דיוק מול התקדמות כוחות רוסיים",
+     "החרפת הלחץ להשגת מערכות יירוט טילים נוספות להגנה על ריכוזי אוכלוסייה ותשתיות"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "פגיעה במתקני אנרגיה, באתרי ייצור אמל\"ח ובמטרות צבאיות באוקראינה",
+     "העמדה לדין וגינוי של מנהיגי בריטניה וצרפת בשל עידוד הסלמה גרעינית לפי טענת מוסקבה"
+    ],
+    "inferred": [
+     "פגיעה מכוונת ברשת החשמל והאנרגיה לקראת עונת החורף לשבירת כושר העמידה האוקראיני",
+     "הרחקת מדינות אירופה המובילות ממעורבות בשיחות המשא ומתן המתגבשות עם ארצות הברית"
+    ],
+    "forecast": [
+     "המשך מטחי טילים וכטב\"מים לעבר מרכזי ערים ותשתיות אסטרטגיות במערב אוקראינה ובמרכזה",
+     "התמקדות מאמצי התעמולה והדיסאינפורמציה ביצירת סדקים בין בעלות הברית המערביות"
+    ]
+   },
+   {
+    "actor": "ארצות הברית ובעלות בריתה באירופה (נאט\"ו והאיחוד האירופי)",
+    "declared": [
+     "היערכות מלאה ומוכנות לשיחות שלום עם רוסיה לסיום המלחמה באוקראינה",
+     "אספקת מערכות הגנה אווירית ותחמושת בהיקף מיליארדי אירו לחיזוק שמי אוקראינה",
+     "הגברת השמירה על המרחב האווירי של מדינות נאט\"ו הגובלות באוקראינה"
+    ],
+    "inferred": [
+     "גיבוש עמדה מערבית אחידה לקראת מגעים דיפלומטיים כדי למנוע הישגים מדיניים מרוסיה",
+     "הרתעת מוסקבה מהרחבת הפגיעה לעבר שטח מדינות הברית במזרח אירופה"
+    ],
+    "forecast": [
+     "האצת אספקת מערכות הגנה מתקדמות דוגמת SAMP/T כדי לבלום את מתקפות הטילים",
+     "קיום שיחות תיאום דיפלומטיות אינטנסיביות לקראת מפגשים רב-צדדיים בינלאומיים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
+    "accessed_at": "2026-12-05T08:23:17+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/21997694",
+    "accessed_at": "2026-12-05T08:23:17+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
+    "accessed_at": "2026-12-05T08:23:17+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/04/kremlin-says-foreign-minister-lavrov-will-lead-russia-s-delegation-to-the-g20-summit-in-miami-the-u-s-had-invited-putin",
+    "accessed_at": "2026-12-05T08:23:17+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066149/",
+    "accessed_at": "2026-12-05T08:23:17+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2230027",
+    "accessed_at": "2026-12-05T08:23:17+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134758",
+    "accessed_at": "2026-12-05T08:23:17+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50169",
+    "accessed_at": "2026-12-05T08:23:17+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4191899-us-ukraine-eu-and-nato-declare-readiness-for-talks-with-russia.html",
+    "accessed_at": "2026-12-05T08:23:17+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/hk00k8dxgmx",
+    "accessed_at": "2026-12-05T08:23:17+00:00"
+   }
+  ]
+ }
+}

@@ -1158,6 +1158,10 @@
 35.575
 ],
 "fanar-zaitariyeh, metn, lebanon": null,
+"farasan, saudi arabia": [
+16.7379,
+41.908
+],
 "fastiv district, ukraine": [
 50.0734,
 29.9164
@@ -1580,6 +1584,10 @@
 27.0007,
 49.6532
 ],
+"jubata al-khashab, quneitra, syria": [
+33.2258,
+35.8341
+],
 "jubata al-khashab, syria": [
 33.2258,
 35.8341
@@ -1840,6 +1848,10 @@
 37.4558
 ],
 "komyshuvakha, zaporizhzhia oblast, ukraine": null,
+"konotop, sumy oblast, ukraine": [
+51.2397,
+33.2067
+],
 "konotop, ukraine": [
 51.2397,
 33.2067
@@ -1851,6 +1863,10 @@
 "korosten, ukraine": [
 50.9491,
 28.6418
+],
+"kostiantynivka, donetsk oblast, ukraine": [
+48.5349,
+37.6924
 ],
 "kostiantynivka, ukraine": [
 48.5349,
@@ -2150,6 +2166,10 @@
 33.1959,
 35.5446
 ],
+"manchenki, kharkiv oblast, ukraine": [
+49.9763,
+35.8518
+],
 "manchester, united kingdom": [
 53.4425,
 -2.2325
@@ -2254,6 +2274,10 @@
 35.5242
 ],
 "melitopol, zaporizhzhia oblast, ukraine": null,
+"merefa, kharkiv oblast, ukraine": [
+49.8183,
+36.0629
+],
 "merefa, ukraine": [
 49.8183,
 36.0629
@@ -2314,6 +2338,10 @@
 "mudhaykhirah, ibb, yemen": [
 13.8522,
 43.9637
+],
+"mukachevo raion, zakarpattia oblast, ukraine": [
+48.6029,
+22.9252
 ],
 "mukachevo, ukraine": [
 48.4421,
@@ -2480,6 +2508,10 @@
 47.7167,
 37.5817
 ],
+"novovolynsk, volyn oblast, ukraine": [
+50.7225,
+24.1648
+],
 "novovorontsovka, ukraine": [
 47.4958,
 33.9198
@@ -2606,6 +2638,10 @@
 "pisochyn, ukraine": [
 49.9548,
 36.1039
+],
+"podilsk, odesa oblast, ukraine": [
+47.7497,
+29.5305
 ],
 "pokrovsk, ukraine": [
 48.2771,
@@ -2738,6 +2774,7 @@
 35.9497,
 39.0089
 ],
+"raqqad river valley, deraa, syria": null,
 "ras al khaimah, uae": [
 25.7738,
 55.9382
@@ -2896,6 +2933,10 @@
 "salavat, russia": [
 53.3617,
 55.9246
+],
+"salim salam bridge, beirut, lebanon": [
+33.8777,
+35.4952
 ],
 "salim salam street, beirut, lebanon": [
 33.879,
@@ -3344,6 +3385,7 @@
 47.255,
 35.7092
 ],
+"tokmak, zaporizhzhia oblast, ukraine": null,
 "tolyatti, russia": [
 53.5099,
 49.4189
@@ -3528,6 +3570,10 @@
 "warsaw, poland": [
 52.2334,
 21.0711
+],
+"washington d.c., united states": [
+38.8951,
+-77.0364
 ],
 "washington, d.c., united states": [
 38.8951,
