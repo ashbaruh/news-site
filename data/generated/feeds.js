@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-05T22:17:18+00:00",
-  "fetched_at": "2026-12-05T22:17:18+00:00"
+  "checked_at": "2026-12-05T23:17:31+00:00",
+  "fetched_at": "2026-12-05T23:17:31+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T22:17:31+00:00",
-  "fetched_at": "2026-12-05T22:17:31+00:00"
+  "checked_at": "2026-12-05T23:17:40+00:00",
+  "fetched_at": "2026-12-05T23:17:40+00:00"
  },
  "av_en": {
   "data": [
@@ -79,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T22:17:32+00:00",
-  "fetched_at": "2026-12-05T22:17:32+00:00"
+  "checked_at": "2026-12-05T23:17:40+00:00",
+  "fetched_at": "2026-12-05T23:17:40+00:00"
  },
- "generated_at": "2026-12-05T22:17:32+00:00",
+ "generated_at": "2026-12-05T23:17:40+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "משבר הדיור משנה את אירופה, והממשלות יוצאות נגד משקיעי הנדל\"ן",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001565935",
-     "date": "2026-12-05T19:07:00+00:00"
+     "title": "לירן אבישר בן-חורין בדרך להתמנות לשרת האוצר הראשונה בישראל",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566357",
+     "date": "2026-12-05T22:33:00+00:00"
     },
     {
      "title": "הרמטכ\"ל זמיר תומך בתקיפה משולבת עם ארצות הברית באיראן גם לפני מועד השבעת הממשלה",
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-05T22:17:19+00:00",
-  "fetched_at": "2026-12-05T22:17:19+00:00"
+  "checked_at": "2026-12-05T23:17:32+00:00",
+  "fetched_at": "2026-12-05T23:17:32+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T22:17:20+00:00",
-  "fetched_at": "2026-12-05T22:17:20+00:00"
+  "checked_at": "2026-12-05T23:17:33+00:00",
+  "fetched_at": "2026-12-05T23:17:33+00:00"
  },
  "tv": {
   "data": [
@@ -2732,8 +2732,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T22:17:22+00:00",
-  "fetched_at": "2026-12-05T22:17:22+00:00"
+  "checked_at": "2026-12-05T23:17:34+00:00",
+  "fetched_at": "2026-12-05T23:17:34+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2850,8 +2850,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-05T22:17:22+00:00",
-  "fetched_at": "2026-12-05T22:17:22+00:00"
+  "checked_at": "2026-12-05T23:17:34+00:00",
+  "fetched_at": "2026-12-05T23:17:34+00:00"
  },
  "ai": {
   "data": {
@@ -2864,18 +2864,13 @@ window.DB.generated = {
      "title_en": "Introducing mid-conversation instructions in the Gemini API",
      "title_he": "היכרות עם הוראות באמצע שיחה ב-Gemini API",
      "translated_by": "google"
-    },
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/steam-cancels-indie-event-due-to-slop-overload/",
-     "date": "2026-12-04T07:46:50+00:00",
-     "launch": false,
-     "title": "חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop"
     }
    ],
-   "candidates": 6,
+   "candidates": 3,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind",
+    "גיקטיים"
    ],
    "tools": [
     {
@@ -2910,7 +2905,7 @@ window.DB.generated = {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 359,
+     "likes": 360,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -2921,6 +2916,13 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground"
     },
     {
+     "title": "Harness Leaderboard",
+     "desc_en": "Which coding-agent harness should you use for your model?",
+     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
+     "likes": 613,
+     "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+    },
+    {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
@@ -2928,17 +2930,10 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
-     "title": "Harness Leaderboard",
-     "desc_en": "Which coding-agent harness should you use for your model?",
-     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 611,
-     "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
-    },
-    {
      "title": "Wan2.2 14B Cum explosion lora",
      "desc_en": "generate a video from an image with a text prompt with text",
      "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
-     "likes": 78,
+     "likes": 79,
      "link": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing"
     },
     {
@@ -2951,8 +2946,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-05T22:17:30+00:00",
-  "fetched_at": "2026-12-05T22:17:30+00:00"
+  "checked_at": "2026-12-05T23:17:39+00:00",
+  "fetched_at": "2026-12-05T23:17:39+00:00"
  },
  "abroad": {
   "data": {
@@ -3293,8 +3288,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-05T22:17:25+00:00",
-  "fetched_at": "2026-12-05T22:17:25+00:00"
+  "checked_at": "2026-12-05T23:17:38+00:00",
+  "fetched_at": "2026-12-05T23:17:38+00:00"
  },
  "idf": {
   "data": [
@@ -3324,8 +3319,9 @@ window.DB.generated = {
     "date": "2026-12-04T12:23:34+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-05T22:17:26+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-05T23:17:38+00:00",
   "fetched_at": "2026-12-05T22:17:26+00:00"
  },
  "feed_health": {
@@ -3333,44 +3329,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-05T20:14:00+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "newest": "2026-12-05T22:33:00+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-05T15:23:00+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-05T17:10:00+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-05T07:42:00+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-05T22:55:00+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-05T20:45:00+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-05T21:51:00+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "newest": "2026-12-05T22:34:00+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3388,7 +3384,7 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3400,26 +3396,31 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-05T08:00:00+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-02T11:27:17+00:00",
-    "seen_at": "2026-12-05T22:17:32+00:00",
+    "newest": "2026-12-05T22:35:59+00:00",
+    "seen_at": "2026-12-05T23:17:40+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-05T22:17:32+00:00"
+  "checked_at": "2026-12-05T23:17:40+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "ארגון הבריאות העולמי: עישון קנאביס (בלי טבק) - כנראה מסרטן",
+    "link": "https://www.walla.co.il/healthy/health-news/383964655",
+    "date": "2026-12-05T22:35:59+00:00"
+   },
    {
     "title": "3.8 מיליארד נשאים: הנגיף שנקשר לאלצהיימר",
     "link": "https://www.walla.co.il/healthy/health-news/383964185",
@@ -3564,15 +3565,10 @@ window.DB.generated = {
     "title": "בבריאות אנחנו אולי לא אלופים, אבל במדבקות אדומות כן",
     "link": "https://www.walla.co.il/healthy/health-news/383962231",
     "date": "2026-11-19T13:53:01+00:00"
-   },
-   {
-    "title": "ההנחיה שיכולה להציל 9 מיליון איש בשנה ממוות, ונשארת על הנייר",
-    "link": "https://www.walla.co.il/healthy/health-news/383962182",
-    "date": "2026-11-19T12:39:07+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-05T22:17:26+00:00",
-  "fetched_at": "2026-12-05T22:17:26+00:00"
+  "checked_at": "2026-12-05T23:17:38+00:00",
+  "fetched_at": "2026-12-05T23:17:38+00:00"
  }
 };
