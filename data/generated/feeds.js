@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-06T06:17:28+00:00",
-  "fetched_at": "2026-12-06T06:17:28+00:00"
+  "checked_at": "2026-12-06T07:17:27+00:00",
+  "fetched_at": "2026-12-06T07:17:27+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-06T06:17:33+00:00",
-  "fetched_at": "2026-12-06T06:17:33+00:00"
+  "checked_at": "2026-12-06T07:17:36+00:00",
+  "fetched_at": "2026-12-06T07:17:36+00:00"
  },
  "av_en": {
   "data": [
@@ -79,22 +79,22 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-06T06:17:34+00:00",
-  "fetched_at": "2026-12-06T06:17:34+00:00"
+  "checked_at": "2026-12-06T07:17:38+00:00",
+  "fetched_at": "2026-12-06T07:17:38+00:00"
  },
- "generated_at": "2026-12-06T06:17:34+00:00",
+ "generated_at": "2026-12-06T07:17:38+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "גם ללפיד וכחלון היו ניגודי עניינים אבל לא בהיקף כזה. המבחן של שרת האוצר המיועדת",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566365",
-     "date": "2026-12-06T03:52:00+00:00"
+     "title": "הביטקוין איבד שני שלישים מערכו. האם הפעם נשקפת סכנה לעתידו?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566362",
+     "date": "2026-12-06T03:53:00+00:00"
     },
     {
      "title": "צה\"ל תקף את ראש הזרוע הצבאית של חמאס בעזה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566364",
-     "date": "2026-12-06T06:00:00+00:00"
+     "date": "2026-12-06T07:15:00+00:00"
     }
    ],
    "market": [
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-06T06:17:29+00:00",
-  "fetched_at": "2026-12-06T06:17:29+00:00"
+  "checked_at": "2026-12-06T07:17:28+00:00",
+  "fetched_at": "2026-12-06T07:17:28+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-06T06:17:29+00:00",
-  "fetched_at": "2026-12-06T06:17:29+00:00"
+  "checked_at": "2026-12-06T07:17:28+00:00",
+  "fetched_at": "2026-12-06T07:17:28+00:00"
  },
  "tv": {
   "data": [
@@ -2732,8 +2732,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-06T06:17:30+00:00",
-  "fetched_at": "2026-12-06T06:17:30+00:00"
+  "checked_at": "2026-12-06T07:17:30+00:00",
+  "fetched_at": "2026-12-06T07:17:30+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2850,8 +2850,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-06T06:17:30+00:00",
-  "fetched_at": "2026-12-06T06:17:30+00:00"
+  "checked_at": "2026-12-06T07:17:30+00:00",
+  "fetched_at": "2026-12-06T07:17:30+00:00"
  },
  "ai": {
   "data": {
@@ -2864,19 +2864,26 @@ window.DB.generated = {
      "title_en": "Introducing mid-conversation instructions in the Gemini API",
      "title_he": "היכרות עם הוראות באמצע שיחה ב-Gemini API",
      "translated_by": "google"
+    },
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/steam-cancels-indie-event-due-to-slop-overload/",
+     "date": "2026-12-04T07:46:50+00:00",
+     "launch": false,
+     "title": "חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop"
     }
    ],
-   "candidates": 3,
+   "candidates": 5,
    "failed_sources": [
     "Anthropic",
-    "גיקטיים"
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 289,
+     "likes": 290,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -2897,7 +2904,7 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 478,
+     "likes": 479,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2908,18 +2915,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
+     "title": "Harness Leaderboard",
+     "desc_en": "Which coding-agent harness should you use for your model?",
+     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
+     "likes": 620,
+     "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+    },
+    {
      "title": "Granite Docling V2 Playground",
      "desc_en": "Drop a page, get DocLang",
      "desc_he": "שחרר עמוד, קבל DocLang",
      "likes": 86,
      "link": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground"
-    },
-    {
-     "title": "Harness Leaderboard",
-     "desc_en": "Which coding-agent harness should you use for your model?",
-     "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 618,
-     "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "Krea 2 Turbo Revamped: Image Editor",
@@ -2945,12 +2952,30 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-06T06:17:33+00:00",
-  "fetched_at": "2026-12-06T06:17:33+00:00"
+  "checked_at": "2026-12-06T07:17:36+00:00",
+  "fetched_at": "2026-12-06T07:17:36+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "\"עבודת רגליים מפוקפקת\": דניאל פרץ לוקח אחריות אחרי התבוסה",
+     "link": "https://sports.walla.co.il/item/3878656",
+     "date": "2026-12-06T08:09:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דניאל פרץ"
+     ]
+    },
+    {
+     "title": "שום דבר לא עבד, מאמן פורטלנד: \"מרחם על השחקנים שלי\"",
+     "link": "https://sports.walla.co.il/item/3878646",
+     "date": "2026-12-06T07:22:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "תאי עבד"
+     ]
+    },
     {
      "title": "השדרים לגלגו, והיה גם ויכוח עם לילארד: הערב המתסכל של דני אבדיה",
      "link": "https://sports.walla.co.il/item/3878643",
@@ -3060,27 +3085,9 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "\"יש לו מטה קסמים\": בספרד מצפים לבכורה של אוריין גורן",
-     "link": "https://sports.walla.co.il/item/3878550",
-     "date": "2026-12-04T19:30:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוריין גורן"
-     ]
-    },
-    {
      "title": "בין הגדולים ביותר: דני אבדיה ממשיך לטפס בדירוג ה-MVP",
      "link": "https://sports.walla.co.il/item/3878544",
      "date": "2026-12-04T17:45:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דני אבדיה"
-     ]
-    },
-    {
-     "title": "זהבי יצא להגנת הכדורגלנים, ולא שכח להתייחס להשוואה לאבדיה",
-     "link": "https://sports.walla.co.il/item/3878524",
-     "date": "2026-12-04T10:43:00+00:00",
      "source": "וואלה",
      "players": [
       "דני אבדיה"
@@ -3287,11 +3294,16 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-06T06:17:32+00:00",
-  "fetched_at": "2026-12-06T06:17:32+00:00"
+  "checked_at": "2026-12-06T07:17:32+00:00",
+  "fetched_at": "2026-12-06T07:17:32+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "חייל וחמישה אזרחים נעצרו בחשד לריגול עבור איראן",
+    "link": "https://www.walla.co.il/news/military/383964714",
+    "date": "2026-12-06T07:02:08+00:00"
+   },
    {
     "title": "צה\"ל תקף את ראש הזרוע הצבאית של חמאס בעזה",
     "link": "https://www.walla.co.il/news/military/383964701",
@@ -3311,66 +3323,61 @@ window.DB.generated = {
     "title": "ירדה הכוננות ביישובים סמוכי הגדר בגולן לאחר שאותרו גופות שישה מחבלים",
     "link": "https://www.walla.co.il/news/military/383964644",
     "date": "2026-12-05T15:16:45+00:00"
-   },
-   {
-    "title": "אותרו גופותיהם של ששת המחבלים שחוסלו בדרום סוריה; הכוננות הוסרה",
-    "link": "https://www.walla.co.il/news/military/383964608",
-    "date": "2026-12-05T07:40:48+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-06T06:17:32+00:00",
-  "fetched_at": "2026-12-06T06:17:32+00:00"
+  "checked_at": "2026-12-06T07:17:33+00:00",
+  "fetched_at": "2026-12-06T07:17:33+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-06T06:00:00+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "newest": "2026-12-06T07:15:00+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-06T04:00:00+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-06T03:49:00+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
-    "newest": "2026-12-06T06:37:00+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "newest": "2026-12-06T07:22:00+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-06T05:37:00+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "newest": "2026-12-06T08:09:00+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-06T07:05:00+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "newest": "2026-12-06T07:58:00+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-06T06:01:00+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "newest": "2026-12-06T07:06:00+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-06T04:39:55+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "newest": "2026-12-06T07:02:08+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3382,38 +3389,43 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-05T17:19:10+00:00",
-    "seen_at": "2026-12-06T05:17:42+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-05T08:00:00+00:00",
-    "seen_at": "2026-12-06T06:17:34+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-05T22:35:59+00:00",
-    "seen_at": "2026-12-06T04:18:59+00:00",
+    "newest": "2026-12-06T07:06:47+00:00",
+    "seen_at": "2026-12-06T07:17:38+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-06T06:17:34+00:00"
+  "checked_at": "2026-12-06T07:17:38+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "פחות זריקות בעיניים: החידושים ברפואת הרשתית במדיקה תל אביב",
+    "link": "https://www.walla.co.il/healthy/health-news/383964002",
+    "date": "2026-12-06T07:06:47+00:00"
+   },
    {
     "title": "ארגון הבריאות העולמי: עישון קנאביס (בלי טבק) - כנראה מסרטן",
     "link": "https://www.walla.co.il/healthy/health-news/383964655",
@@ -3558,16 +3570,10 @@ window.DB.generated = {
     "title": "התרופה שסוגרת את הברז להתקדמות של מחלת האלצהיימר",
     "link": "https://www.walla.co.il/healthy/health-news/383962246",
     "date": "2026-11-19T15:08:13+00:00"
-   },
-   {
-    "title": "בבריאות אנחנו אולי לא אלופים, אבל במדבקות אדומות כן",
-    "link": "https://www.walla.co.il/healthy/health-news/383962231",
-    "date": "2026-11-19T13:53:01+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-06T06:17:32+00:00",
-  "fetched_at": "2026-12-06T04:18:53+00:00"
+  "ok": true,
+  "checked_at": "2026-12-06T07:17:33+00:00",
+  "fetched_at": "2026-12-06T07:17:33+00:00"
  }
 };
