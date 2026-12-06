@@ -1,0 +1,642 @@
+{
+ "status": "draft",
+ "received_sha256_12": "eea6e6389ad7",
+ "preview": {
+  "events": 13,
+  "levels": {
+   "shared_root": 7,
+   "initial": 4,
+   "assessment": 1,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-06T00:41:50+00:00",
+  "window": {
+   "from": "2026-12-05T00:41:50+00:00",
+   "to": "2026-12-06T00:41:50+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612060041"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה מתאפיינת בהמשך חילופי מהלומות אוויריות עמוקות ובתקיפות ארטילריה וכטב\"מים מוגברות של כוחות רוסיים על מרכזי אוכלוסייה ותשתיות אזרחיות במזרח ובדרום אוקראינה. מנגד, הכוחות האוקראיניים ממקדים פגיעות במתקני ייצור צבאיים וחומרי נפץ בעומק שטח רוסיה וביחידות טכנולוגיות כטב\"ם בחזיתות הכבושות. במקביל, מגעים דיפלומטיים נקודתיים הובילו להפסקת אש מקומית סביב תחנת הגרעין בזפוריז'יה לשם חיבור מחדש לרשת החשמל, לצד מגעים חשאיים ומאבקים מדיניים סביב אספקת מערכות הגנה מערביות.",
+  "fronts": [
+   {
+    "name": "חזית דונצק (סלוביאנסק, קרמטורסק)",
+    "status": "הפגזות כבדות של רקטות וכטב\"מים רוסיים, פינוי אוכלוסייה אזרחית ועומס רפואי חריג"
+   },
+   {
+    "name": "חזית זפוריז'יה (אנרהודר, טוקמאק, ברדיאנסק)",
+    "status": "רגיעה מקומית לצורך תיקוני רשת החשמל בתחנת הכוח הגרעינית, לצד תקיפות אוקראיניות על מערכי נ\"מ ובסיסי רחפנים ופגיעות כטב\"מים רוסיים בעיר זפוריז'יה"
+   },
+   {
+    "name": "החזית הצפון-מזרחית והדרומית (חרקוב, חרסון)",
+    "status": "המשך ירי ארטילרי ופגיעות כטב\"מים רוסיים במבנים אזרחיים ופציעת תושבים"
+   },
+   {
+    "name": "עומק שטח רוסיה (טבר, ניז'ני נובגורוד)",
+    "status": "תקיפות כטב\"מים וטילים אוקראיניים נגד מפעלי כימיקלים וייצור חומרי נפץ"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12060041-01",
+    "title": "הפסקת אש מקומית סביב תחנת הכוח הגרעינית בזפוריז'יה לצורך תיקוני רשת החשמל",
+    "summary": "הושגה הפסקת אש מקומית בתיווך סבא\"א סביב תחנת הכוח הגרעינית בזפוריז'יה, ואספקת החשמל לתחנה שוחזרה מרשת האנרגיה האוקראינית לאחר ניתוק קווי ההזנה החיצוניים.",
+    "axis": "זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T16:13:00+00:00",
+    "last_update_at": "2026-12-05T19:48:55+00:00",
+    "what_is_not_verified": "מידת היציבות של חיבור החשמל והמשך קיום הפסקת האש המקומית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/localized-ceasefire-in-effect-for-crucial-zaporizhzhia-nuclear-power-plant-repairs/",
+      "published_at": "2026-12-05T19:48:55+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/economy/2230189",
+      "published_at": "2026-12-05T19:06:56+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-economy/4192104-znpp-restores-power-supply-from-ukraines-unified-energy-system.html",
+      "published_at": "2026-12-05T18:34:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066228/",
+      "published_at": "2026-12-05T16:13:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אנרהודר, אוקראינה",
+      "lat": 47.4901,
+      "lon": 34.6603
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-02",
+    "title": "פגיעת כטב\"ם רוסי באזרחים ליד עץ חג המולד בעיר זפוריז'יה",
+    "summary": "מתקפת כטב\"ם רוסי פגעה באזרחים שהתאספו לצד עץ חג המולד בכיכר המרכזית בזפוריז'יה וגרמה לפציעתם של חמישה בני אדם, בהם שני ילדים.",
+    "axis": "זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T15:08:59+00:00",
+    "last_update_at": "2026-12-05T17:05:06+00:00",
+    "what_is_not_verified": "מספר הנפגעים הכולל בתקיפות ברחבי המדינה באותו יום",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/video/2026/dec/05/cctv-shows-russian-drone-strike-on-people-next-to-christmas-tree-in-ukraine-video",
+      "published_at": "2026-12-05T17:05:06+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+      "published_at": "2026-12-05T15:56:01+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/vile-brutal-russian-drone-targets-people-gathered-around-christmas-tree-in-zaporizhzhia/",
+      "published_at": "2026-12-05T15:08:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-03",
+    "title": "תקיפות והפגזות רוסיות באזור דונצק עם נפגעים אזרחיים ופינוי תושבים מסלוביאנסק",
+    "summary": "הפגזות ארטילריה, שיגורי רקטות טורנדו ותקיפות רחפנים רוסיים גרמו למותם של ארבעה אזרחים ולפציעת 12 נוספים במספר מוקדים במחוז דונצק, לצד פינוי משפחות מסלוביאנסק ומחסור חמור בצוותי רפואה במחוז.",
+    "axis": "דונצק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T17:21:00+00:00",
+    "last_update_at": "2026-12-05T22:34:00+00:00",
+    "what_is_not_verified": "היקף הנפגעים הכולל בכלל מוקדי הירי במחוז",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4191901-more-families-with-children-evacuated-from-sloviansk.html",
+      "published_at": "2026-12-05T22:34:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4192124-medical-staff-shortage-in-donetsk-region-stands-at-nearly-50-regional-administration.html",
+      "published_at": "2026-12-05T20:59:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066234/",
+      "published_at": "2026-12-05T17:21:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סלוביאנסק, אוקראינה",
+      "lat": 48.8523,
+      "lon": 37.6058
+     },
+     {
+      "name": "קרמטורסק, אוקראינה",
+      "lat": 48.7389,
+      "lon": 37.5844
+     },
+     {
+      "name": "ספסקו מיכאיליבקה, אוקראינה",
+      "lat": 48.5739,
+      "lon": 36.9456
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-04",
+    "title": "תקיפה אוקראינית על בסיס יחידת הרחפנים הרוסית רוביקון בברדיאנסק",
+    "summary": "כוחות אוקראיניים ביצעו תקיפה משולבת באמצעות כטב\"מים על בסיס מרכז רוביקון לטכנולוגיות כטב\"ם בברדיאנסק הכבושה, ולפי דיווחם הושמדו עמדות פיקוד, מחסני כטב\"מים וציוד.",
+    "axis": "החזית הדרומית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T16:14:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T16:14:00+00:00",
+    "last_update_at": "2026-12-05T16:14:00+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק בקרב אנשי היחידה הרוסית והיקף ההרס בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066229/",
+      "published_at": "2026-12-05T16:14:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ברדיאנסק, אוקראינה",
+      "lat": 46.7557,
+      "lon": 36.7888
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-05",
+    "title": "תקיפות אוקראיניות על מפעלים כימיים ומתקני נפץ בעומק שטח רוסיה",
+    "summary": "אוקראינה תקפה מפעל כימי במחוז טבר באמצעות כטב\"מים וטילים, לצד פגיעה במפעל סברדלוב לייצור חומרי נפץ למערכות טילים במחוז ניז'ני נובגורוד ומחסן תחמושת.",
+    "axis": "עומק רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T13:53:46+00:00",
+    "last_update_at": "2026-12-05T23:39:16+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת שנגרמה למתקני הייצור ברוסיה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50200",
+      "published_at": "2026-12-05T23:39:16+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2230183",
+      "published_at": "2026-12-05T17:46:26+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-strikes-key-russian-explosives-factory-ammunition-depot-general-staff-confirms-2/",
+      "published_at": "2026-12-05T13:53:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טבר, רוסיה",
+      "lat": 56.8597,
+      "lon": 35.8952
+     },
+     {
+      "name": "דזרז'ינסק, רוסיה",
+      "lat": 56.2382,
+      "lon": 43.4617
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-06",
+    "title": "הפגזות ותקיפות כטב\"מים רוסיים באזורי חרקוב וחרסון",
+    "summary": "שני אזרחים נפצעו בתקיפת ארטילריה רוסית ביישוב נובוורונצובקה בחרסון, שניים נוספים נפצעו בתקיפת כטב\"ם בקהילת איזיום בחרקוב, ונרשם נזק למבנה גן ילדים בחרקוב עצמה.",
+    "axis": "חרקוב וחרסון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T05:15:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T10:00:24+00:00",
+    "last_update_at": "2026-12-05T20:25:00+00:00",
+    "what_is_not_verified": "מספר הנפגעים הכולל בכל היישובים הסמוכים לגבול",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4192120-two-people-injured-in-russian-artillery-attack-in-kherson-region.html",
+      "published_at": "2026-12-05T20:25:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4192106-two-people-injured-in-russian-attack-on-izium-community.html",
+      "published_at": "2026-12-05T18:57:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
+      "published_at": "2026-12-05T10:00:24+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נובוורונצובקה, אוקראינה",
+      "lat": 47.4958,
+      "lon": 33.9198
+     },
+     {
+      "name": "איזיום, אוקראינה",
+      "lat": 49.1913,
+      "lon": 37.2784
+     },
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-07",
+    "title": "פגיעה רוסית במתקן תשתית באיבנו-פרנקיבסק",
+    "summary": "שני בני אדם נפצעו, בהם אישה ומאמן כדורגל לילדים, ושריפה פרצה בעקבות פגיעה רוסית במתקן תשתית בעיר איבנו-פרנקיבסק במערב אוקראינה.",
+    "axis": "מערב אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T17:00:00+00:00",
+    "last_update_at": "2026-12-05T17:00:00+00:00",
+    "what_is_not_verified": "אופי וסוג מתקן התשתית שנפגע",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066219/",
+      "published_at": "2026-12-05T17:00:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "איבנו פרנקיבסק, אוקראינה",
+      "lat": 48.9225,
+      "lon": 24.7103
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-08",
+    "title": "תקיפת כטב\"מים אוקראיניים נגד סוללות נ\"מ רוסיות ליד טוקמאק",
+    "summary": "כטב\"מים אוקראיניים תקפו שתי חוליות נ\"מ ניידות של צבא רוסיה באזור העיר טוקמאק שבאוקראינה.",
+    "axis": "זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T00:07:42+00:00",
+    "last_update_at": "2026-12-05T00:41:50+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק למערכות הנ\"מ הרוסיות",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50178",
+      "published_at": "2026-12-05T00:07:42+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טוקמאק, אוקראינה",
+      "lat": 47.255,
+      "lon": 35.7092
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-09",
+    "title": "הצהרות שר החוץ הרוסי לברוב בפורום דוחה",
+    "summary": "סרגיי לברוב הצהיר כי מוסקבה מעמידה את האנשים לפני השטחים וכי אוקראינה לעולם לא תצטרף לנאט\"ו, תוך שהוא מאשים את מנהיגי בריטניה וצרפת בליבוי העימות ודחיית הסדר מדיני.",
+    "axis": "מדיני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T14:54:28+00:00",
+    "last_update_at": "2026-12-05T15:04:48+00:00",
+    "what_is_not_verified": "אמינות תמליל השיחה שצוטט בין נשיא צרפת לראש ממשלת בריטניה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2230131",
+      "published_at": "2026-12-05T15:04:48+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50188",
+      "published_at": "2026-12-05T14:54:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוחה, קטר",
+      "lat": 25.2856,
+      "lon": 51.5264
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-10",
+    "title": "אזהרות ראש המודיעין הבריטי מפני לוחמת תודעה והערכת אבדות רוסיה",
+    "summary": "ראש סוכנות המודיעין הבריטית טען בפורום דוחה כי יותר מ-600 אלף חיילים רוסים נהרגו במלחמה והזהיר מהפצת דיסאינפורמציה רוסית באמצעות בינה מלאכותית, כולל זיוף שיחה בין מנהיגי אירופה.",
+    "axis": "מדיני ומודיעיני",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T13:31:47+00:00",
+    "last_update_at": "2026-12-05T18:21:40+00:00",
+    "what_is_not_verified": "נתוני האבדות המדויקים של הצבא הרוסי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/mi6-chief-blasts-fake-macron-burnham-call-warns-of-russian-disinformation/",
+      "published_at": "2026-12-05T18:21:40+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066235/",
+      "published_at": "2026-12-05T17:31:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+      "published_at": "2026-12-05T13:31:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוחה, קטר",
+      "lat": 25.2856,
+      "lon": 51.5264
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-11",
+    "title": "תמיכת שר ההגנה הבריטי ביירוט טילים רוסיים מעל שמי אוקראינה בידי נאט\"ו",
+    "summary": "שר ההגנה של בריטניה הביע תמיכה בהגנה משותפת של מדינות נאט\"ו וביירוט טילים וכטב\"מים רוסיים המאיימים על שטח הברית בסמוך לגבול אוקראינה, בעקבות תקריות חדירה לפולין.",
+    "axis": "מדיני וסיוע צבאי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T03:30:20+00:00",
+    "last_update_at": "2026-12-05T21:06:16+00:00",
+    "what_is_not_verified": "קיומו של קונצנזוס בקרב חברות ברית נאט\"ו לפעולה שכזו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/",
+      "published_at": "2026-12-05T21:06:16+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066233/",
+      "published_at": "2026-12-05T17:12:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
+      "published_at": "2026-12-05T03:30:20+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12060041-12",
+    "title": "ביקור ראש הסי-איי-אי במוסקבה להעברת מסרים",
+    "summary": "ראש סוכנות הביון המרכזית של ארצות הברית, ג'ון רטקליף, הצהיר כי נסע למוסקבה כדי להציג את הערכותיו לגבי העימות באוקראינה ולהעביר מסרים מטעם נשיא ארצות הברית.",
+    "axis": "מדיני ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T00:21:26+00:00",
+    "last_update_at": "2026-12-06T00:21:26+00:00",
+    "what_is_not_verified": "תוכן המסרים המדויק שהועבר בין וושינגטון למוסקבה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2230223",
+      "published_at": "2026-12-06T00:21:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12060041-13",
+    "title": "אספקת ציוד אנרגיה שוודי לאוקראינה וקשיים בתקציב הסיוע האמריקאי",
+    "summary": "שוודיה העבירה לאוקראינה כ-245 טונות של ציוד להגנה ושיקום תשתיות האנרגיה, בעוד שר ההגנה של ארצות הברית ציין כי היעדר תקציב מאושר מהקונגרס פוגע בסיוע הצבאי האמריקאי.",
+    "axis": "סיוע צבאי וכלכלי",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T19:55:00+00:00",
+    "last_update_at": "2026-12-05T22:39:29+00:00",
+    "what_is_not_verified": "מועד אישור התקציב הפדרלי בארצות הברית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2230213",
+      "published_at": "2026-12-05T22:39:29+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-economy/4192118-sweden-delivers-nearly-245-tonnes-of-energy-equipment-to-ukraine.html",
+      "published_at": "2026-12-05T19:55:00+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספר האבדות המדויק של החיילים הרוסים (טענה של מעל 600 אלף הרוגים לפי המודיעין הבריטי)",
+   "טענת יחידת אלפא האוקראינית על פגיעה ביותר מ-1,100 חיילים רוסים ביום בודד",
+   "מידת הנזק המוחלטת במפעל הכימי בטבר ובמפעל סברדלוב בדזרז'ינסק",
+   "אותנטיות תמליל השיחה שהוצג בין מקרון לברנהאם והוכחש כמזויף",
+   "מועד הגעת סיוע צבאי אמריקאי נוסף על רקע עיכובי התקציב בקונגרס"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0801,
+    "unit": "USD",
+    "change_pct": -0.24,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגנה על המרחב האווירי ופגיעה בתשתיות הלחימה והייצור הצבאי של רוסיה",
+     "השלמת הליכי הצטרפות לאמנות ולמוסדות בינלאומיים דוגמת ה-OECD והאיחוד האירופי"
+    ],
+    "inferred": [
+     "שחיקת היכולות הטכנולוגיות של יחידות הכטב\"מים הרוסיות באמצעות פגיעה ממוקדת בבסיסיהן",
+     "לחץ על מדינות נאט\"ו ליטול חלק פעיל ביירוט איומים אוויריים מעל שטח המדינה"
+    ],
+    "forecast": [
+     "המשך מיקוד מאמצי תקיפה בעומק שטח רוסיה נגד תעשיות ביטחוניות ומערכי שיגור",
+     "החרפת התלות בסיוע אירופי במקרה של המשך עיכובים בחקיקת תקציב הביטחון בארצות הברית"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "מניעת הצטרפותה של אוקראינה לברית נאט\"ו באופן מוחלט",
+     "הגנה על האוכלוסייה והתנגדות למדיניות המערבית שלטענתה מסלימה את העימות"
+    ],
+    "inferred": [
+     "הפעלת לחץ מתמשך על העורף האוקראיני ותשתיות האנרגיה לשבירת כושר העמידה האזרחי",
+     "שימוש בלוחמת מידע ומבצעי השפעה מבוססי בינה מלאכותית להעמקת סדקים בין בעלות הברית המערביות"
+    ],
+    "forecast": [
+     "המשך פעולות התשה בארטילריה ובכטב\"מים לאורך קו המגע בדונצק ובדרום",
+     "שימור רמת מוכנות והגנה אווירית מוגברת סביב מתקנים אסטרטגיים במחוזות הפנימיים ברוסיה"
+    ]
+   },
+   {
+    "actor": "ארצות הברית ומדינות המערב",
+    "declared": [
+     "חיזוק מערכות ההגנה האווירית של אוקראינה והגנה על המרחב האווירי של מדינות נאט\"ו",
+     "שיקום ומיגון רשתות האנרגיה האוקראיניות לקראת החורף"
+    ],
+    "inferred": [
+     "בחינת אפשרויות להרחבת מעורבות ההגנה האווירית של נאט\"ו ללא גלישה לעימות צבאי ישיר",
+     "העברת מסרים ישירים למוסקבה כדי לבחון נכונות לעצירת הלחימה במקביל למאבקים פוליטיים פנימיים"
+    ],
+    "forecast": [
+     "דיונים מורכבים בברית נאט\"ו סביב סוגיית יירוט טילים מעל מערב אוקראינה",
+     "התגברות הסיוע הלוגיסטי וההומניטרי מצד מדינות אירופה כפיצוי על אי-ודאות תקציבית מוושינגטון"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
+    "accessed_at": "2026-12-06T00:41:50+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/",
+    "accessed_at": "2026-12-06T00:41:50+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066233/",
+    "accessed_at": "2026-12-06T00:41:50+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2230213",
+    "accessed_at": "2026-12-06T00:41:50+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50188",
+    "accessed_at": "2026-12-06T00:41:50+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-economy/4192118-sweden-delivers-nearly-245-tonnes-of-energy-equipment-to-ukraine.html",
+    "accessed_at": "2026-12-06T00:41:50+00:00"
+   }
+  ]
+ }
+}

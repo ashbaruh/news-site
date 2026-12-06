@@ -1,0 +1,445 @@
+{
+ "status": "draft",
+ "received_sha256_12": "d1a577a1ae75",
+ "preview": {
+  "events": 11,
+  "levels": {
+   "initial": 9,
+   "shared_root": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-06T00:43:11+00:00",
+  "window": {
+   "from": "2026-12-05T00:43:11+00:00",
+   "to": "2026-12-06T00:43:11+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612060043"
+  },
+  "summary": "העימות בתימן וסביבתה מחריף משמעותית עם קריסת הפסקת האש, כאשר הקואליציה בהובלת סעודיה וממשלת תימן מנהלות מערכה אווירית וקרקעית עצימה מול החות'ים. החות'ים ממשיכים לשגר טילים וכטב\"מים לעבר יעדים בעומק סעודיה כולל ריאד, פוגעים בתשתיות נמל בים האדום ומאיימים על מטרות אזרחיות ונפט. במקביל, הלחימה הפנימית בתימן מתמקדת בהפגזות ובפגיעה בצירים ובשיירות אספקה.",
+  "fronts": [
+   {
+    "name": "חזית תימן-סעודיה",
+    "status": "הסלמה הדדית של שיגורי טילים וכטב\"מים לצד תקיפות אוויריות נרחבות"
+   },
+   {
+    "name": "חזית הים האדום והאיים",
+    "status": "פגיעות וניסיונות פגיעה בתשתיות נמל וחשמל"
+   },
+   {
+    "name": "חזית פנים תימן (צנעא, תעז, ד'מאר ומחוזות נוספים)",
+    "status": "קרבות עצימים, תקיפות משגרים, חסימת שיירות סחורה ופעולות קרקעיות"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12060043-01",
+    "title": "יירוט טיל בליסטי והפעלת התרעות בריאד",
+    "summary": "התרעות הופעלו בריאד בעקבות שיגור טיל בליסטי מתימן, קול פיצוץ של יירוט נשמע והופעה של זמרת סורית נקטעה לזמן קצר.",
+    "axis": "תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T17:55:33+00:00",
+    "last_update_at": "2026-12-05T17:55:33+00:00",
+    "what_is_not_verified": "אין אימות עצמאי למיקום הנפילה המדויק של שרידי הטיל או היקף הנזק.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthi-missile-alert-interrupts-assala-concert-riyadh",
+      "published_at": "2026-12-05T17:55:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12060043-02",
+    "title": "יירוט כלי טיס בלתי מאויש ששוגר לעבר ריאד",
+    "summary": "הקואליציה הודיעה על יירוט והשמדה של כלי טיס בלתי מאויש ששוגר על ידי החות'ים לעבר ריאד.",
+    "axis": "תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T05:49:52+00:00",
+    "last_update_at": "2026-12-05T05:49:52+00:00",
+    "what_is_not_verified": "לא נמסרו פרטים לגבי מיקום היירוט או נזק אפשרי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157134",
+      "published_at": "2026-12-05T05:49:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12060043-03",
+    "title": "תקיפת רציף נמל פראסאן על ידי החות'ים",
+    "summary": "רציף ימי בנמל האי פראסאן בים האדום ספג תקיפה מצד כוחות החות'ים.",
+    "axis": "הים האדום / תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T08:46:32+00:00",
+    "last_update_at": "2026-12-05T11:31:00+00:00",
+    "what_is_not_verified": "מידת הנזק הפיזי שנגרם לרציף בנמל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157145",
+      "published_at": "2026-12-05T11:31:00+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/hormuz-hostilities-continue-houthis-attack-saudi-red-sea-port",
+      "published_at": "2026-12-05T08:46:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "האי פראסאן, ערב הסעודית",
+      "lat": 16.7379,
+      "lon": 41.908
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12060043-04",
+    "title": "סיכול ניסיון תקיפה של תחנת כוח באי פראסאן",
+    "summary": "הקואליציה הודיעה כי סיכלה ניסיון תקיפה חות'י נגד תחנת ייצור חשמל באי פראסאן.",
+    "axis": "הים האדום / תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T12:44:02+00:00",
+    "last_update_at": "2026-12-05T12:44:02+00:00",
+    "what_is_not_verified": "אופן הסיכול וסוג אמצעי הלחימה ששימשו בניסיון התקיפה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157151",
+      "published_at": "2026-12-05T12:44:02+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "האי פראסאן, ערב הסעודית",
+      "lat": 16.7379,
+      "lon": 41.908
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12060043-05",
+    "title": "יירוט כלי טיס בלתי מאויש בדרום סעודיה",
+    "summary": "הקואליציה יירטה והשמידה כלי טיס בלתי מאויש ששוגר על ידי החות'ים לכיוון האזור הדרומי בסעודיה.",
+    "axis": "תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T11:27:04+00:00",
+    "last_update_at": "2026-12-05T11:27:04+00:00",
+    "what_is_not_verified": "מיקום מדויק של היירוט בדרום המדינה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157144",
+      "published_at": "2026-12-05T11:27:04+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12060043-06",
+    "title": "השמדת משגרי טילים בליסטיים בצנעא ובד'מאר",
+    "summary": "הקואליציה הודיעה על השמדת עמדות שיגור טילים בליסטיים בצנעא ובד'מאר, ששימשו לתקיפות לעבר ג'אזאן וריאד.",
+    "axis": "פנים תימן / תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T22:21:30+00:00",
+    "last_update_at": "2026-12-05T22:21:30+00:00",
+    "what_is_not_verified": "אין אימות למספר המשגרים שנהרסו בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157181",
+      "published_at": "2026-12-05T22:21:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "ד'מאר, תימן",
+      "lat": 14.543,
+      "lon": 44.4001
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12060043-07",
+    "title": "אזהרת פינוי של הקואליציה למתקן דלק בצנעא ואיומי תגובה חות'יים",
+    "summary": "הקואליציה פרסמה דרישת פינוי לאתר חברת הנפט בצנעא לקראת תקיפות, ובתגובה איים דובר החות'ים לפגוע במגדל אל-פייסליה ובמטה ארמקו בריאד.",
+    "axis": "תימן-סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T15:40:29+00:00",
+    "last_update_at": "2026-12-05T15:40:29+00:00",
+    "what_is_not_verified": "כוונת המימוש של האיומים על אתרים מרכזיים בריאד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-threaten-hit-saudi-skyscraper-aramco-hq",
+      "published_at": "2026-12-05T15:40:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12060043-08",
+    "title": "טענת החות'ים על עשרות תקיפות סעודיות בתימן",
+    "summary": "דובר הצבא של החות'ים טען כי הקואליציה ביצעה 91 תקיפות מהאוויר ובאמצעות טילים ברחבי מחוזות שונים בתימן בתוך יממה.",
+    "axis": "פנים תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T17:35:37+00:00",
+    "last_update_at": "2026-12-05T17:35:37+00:00",
+    "what_is_not_verified": "מספר התקיפות והיקף הנפגעים או הנזקים כתוצאה מהן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-report-91-saudi-air-missile-attacks-across-yemen-24-hours",
+      "published_at": "2026-12-05T17:35:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12060043-09",
+    "title": "מבצע צבאי נרחב של צבא ממשלת תימן נגד החות'ים",
+    "summary": "צבא ממשלת תימן הודיע כי ניטרל 121 לוחמים ומפקדים חות'ים, פגע בציוד צבאי וביצע מעל 500 פעולות צבאיות, כולל תקיפות אוויריות וארטילריות.",
+    "axis": "פנים תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T16:31:10+00:00",
+    "last_update_at": "2026-12-05T18:12:00+00:00",
+    "what_is_not_verified": "המספר המדויק של אבדות החות'ים והציוד שנפגע.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-says-army-neutralised-121-houthis",
+      "published_at": "2026-12-05T18:12:00+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157164",
+      "published_at": "2026-12-05T16:31:10+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12060043-10",
+    "title": "תקיפת אמבולנס על ידי החות'ים בסבר אל-מוואדם",
+    "summary": "דווח על פגיעה של כוחות חות'יים ברכב אמבולנס שהוביל פצועים אזרחיים באזור סבר אל-מוואדם במחוז תעז.",
+    "axis": "פנים תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T13:05:12+00:00",
+    "last_update_at": "2026-12-05T13:05:12+00:00",
+    "what_is_not_verified": "מספר הנפגעים באירוע ומצבם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157155",
+      "published_at": "2026-12-05T13:05:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סבר אל-מוואדם, תימן",
+      "lat": 13.5446,
+      "lon": 44.0199
+     },
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12060043-11",
+    "title": "עיכוב של כ-100 משאיות סחורה בכניסה לעיר תעז",
+    "summary": "נטען כי החות'ים מעכבים כמאה משאיות המובילות סחורות ומונעים את כניסתן לתחומי העיר תעז.",
+    "axis": "פנים תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T12:57:42+00:00",
+    "last_update_at": "2026-12-05T12:57:42+00:00",
+    "what_is_not_verified": "סוג הסחורות המעוכבות ומשך העיכוב.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157153",
+      "published_at": "2026-12-05T12:57:42+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת החות'ים בדבר היקף של 91 תקיפות סעודיות ב-24 שעות",
+   "טענת צבא תימן על חיסול 121 לוחמים חות'ים והיקף השמדת הציוד",
+   "היקף הנזקים המדויק בתשתיות נמל פראסאן ומשגרי הטילים בצנעא ובד'מאר"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "הקואליציה בהובלת סעודיה וממשלת תימן",
+    "declared": [
+     "השמדת יכולות השיגור הבליסטיות והכטב\"מים של החות'ים",
+     "פתיחת תגובה צבאית נחרצת להגנה על שטח סעודיה ותשתיותיה",
+     "פינוי אתרים צבאיים ומאגרי דלק של החות'ים בצנעא להגנת אזרחים"
+    ],
+    "inferred": [
+     "שחיקת יכולות התקיפה ארוכות הטווח של החות'ים והחזרת ההרתעה",
+     "הפעלת לחץ כלכלי וצבאי על הנהגת החות'ים בצנעא"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות על מחסנים ומשגרים בערים מרכזיות בתימן"
+    ]
+   },
+   {
+    "actor": "התנועה החות'ית",
+    "declared": [
+     "תקיפת מטרות איכות בעומק סעודיה בהן מגדל אל-פייסליה ומטה ארמקו",
+     "אזהרה לחברות תעופה להימנע מטיסה במרחב האווירי הסעודי"
+    ],
+    "inferred": [
+     "יצירת מאזן אימה מול התקיפות האוויריות הסעודיות בצנעא",
+     "שיבוש התנועה הימית והאווירית של סעודיה כדי להפעיל לחץ מדיני וכלכלי"
+    ],
+    "forecast": [
+     "ניסיונות שיגור נוספים לעבר מרכזי אוכלוסייה ומתקני אנרגיה בסעודיה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-says-army-neutralised-121-houthis",
+    "accessed_at": "2026-12-06T00:43:11+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/yemens-houthis-threaten-hit-saudi-skyscraper-aramco-hq",
+    "accessed_at": "2026-12-06T00:43:11+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157153",
+    "accessed_at": "2026-12-06T00:43:11+00:00"
+   }
+  ]
+ }
+}

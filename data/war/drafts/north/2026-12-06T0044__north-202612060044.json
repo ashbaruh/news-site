@@ -1,0 +1,615 @@
+{
+ "status": "draft",
+ "received_sha256_12": "f211f766168c",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "verified": 4,
+   "shared_root": 1,
+   "initial": 4
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-06T00:44:44+00:00",
+  "window": {
+   "from": "2026-12-05T00:44:44+00:00",
+   "to": "2026-12-06T00:44:44+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612060044"
+  },
+  "summary": "בזירה הלבנונית נרשמת החרפה בעימות הפנימי בין ממשלת לבנון לבין חזבאללה, לאחר שהממשלה החליטה להעמיד לדין מעורבים בהברחת חומרי נפץ ולפעול לפירוק הארגון מנשקו, מה שהוביל להפגנות אלימות ולפציעת עשרות אנשי כוחות ביטחון. במקביל, בגבול ישראל-סוריה חיסלו כוחות צה\"ל שישה חמושים שנשאו חגורות נפץ סמוך לגדר המערכת ברמת הגולן. במישור המדיני, הנהגת סוריה מקיימת מגעים עם טורקיה ועיראק לצד חילופי האשמות מול ישראל על האחריות לערעור היציבות הביטחונית בדרום סוריה.",
+  "fronts": [
+   {
+    "name": "פנים-לבנון (ממשלת לבנון מול חזבאללה)",
+    "status": "הסלמה אלימה ומחאות רחוב מתמשכות עקב צעדי פירוק נשק והעמדה לדין"
+   },
+   {
+    "name": "גבול ישראל-סוריה (רמת הגולן)",
+    "status": "מתיחות מבצעית לאחר חיסול חוליית מחבלים חמושה והורדת כוננות ביישובים"
+   },
+   {
+    "name": "הציר הדיפלומטי סוריה-טורקיה",
+    "status": "הידברות ופגישות רשמיות לחיזוק הקשרים והתיאום האזורי"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12060044-01",
+    "title": "הפגנות ועימותים אלימים של תומכי חזבאללה בביירות וברחבי לבנון",
+    "summary": "תומכי חזבאללה חסמו צירים והתעמתו עם כוחות הביטחון של לבנון במחאה על העברת תיק הברחת חומרי נפץ למועצה השיפוטית. במהלך העימותים הושלכו רימונים ונורו זיקוקים וכדורי גומי, ועשרות אנשי כוחות ביטחון נפצעו.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T10:38:55+00:00",
+    "last_update_at": "2026-12-06T00:00:00+00:00",
+    "what_is_not_verified": "המספר המדויק של הנפגעים מקרב כוחות הביטחון (נע בין 29 ליותר מ-80 בדיווחים שונים)",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "published_at": "2026-12-06T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+      "published_at": "2026-12-05T21:37:14+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://www.aa.com.tr/en/middle-east/29-lebanese-security-personnel-injured-in-grenade-attack-on-riot-police-in-beirut/4149207",
+      "published_at": "2026-12-05T20:51:22+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+      "published_at": "2026-12-05T20:31:14+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://www.newarab.com/analysis/why-are-there-anti-government-protests-lebanon",
+      "published_at": "2026-12-05T20:27:27+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://t.me/abualiexpress/134812",
+      "published_at": "2026-12-05T20:05:38+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://t.me/abualiexpress/134810",
+      "published_at": "2026-12-05T19:42:01+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares",
+      "published_at": "2026-12-05T19:30:26+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://t.me/alexmehacarmel/50198",
+      "published_at": "2026-12-05T19:12:08+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-chief-vows-more-protests-against-lebanese-government",
+      "published_at": "2026-12-05T19:06:32+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_5a72ecf06368b2ca",
+      "url": "https://english.almanar.com.lb/article/159682/",
+      "published_at": "2026-12-05T17:09:41+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_f1eb1e09c500102b",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971253/pm-salam-condemns-attacks-on-security-forces-says-more-than-80-personn/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971253",
+      "published_at": "2026-12-05T15:33:42+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_22b40e0385ba068c",
+      "url": "https://www.france24.com/en/hezbollah-supporters-block-beirut-roads-and-clash-with-lebanese-police-over-weapons-case",
+      "published_at": "2026-12-05T10:38:55+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "בעלבכ, לבנון",
+      "lat": 34.0097,
+      "lon": 36.2117
+     },
+     {
+      "name": "דהר אל-בידר, לבנון",
+      "lat": 33.8103,
+      "lon": 35.7619
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12060044-02",
+    "title": "נאום מזכ\"ל חזבאללה נעים קאסם והכרזה על מאבק אזרחי נגד הממשלה",
+    "summary": "מזכ\"ל חזבאללה הכריז על פתיחת מערכה פוליטית ומחאות מתמשכות כנגד החלטות ממשלת לבנון להעמיד לדין מעורבים בהברחת אמצעי לחימה, והגדיר זאת כמערכה להגנה על הקיום.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T14:55:00+00:00",
+    "last_update_at": "2026-12-05T19:30:26+00:00",
+    "what_is_not_verified": "ריק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares",
+      "published_at": "2026-12-05T19:30:26+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-chief-vows-more-protests-against-lebanese-government",
+      "published_at": "2026-12-05T19:06:32+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383964664",
+      "published_at": "2026-12-05T17:34:58+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-chief-vows-more-protests-against-lebanese-government",
+      "published_at": "2026-12-05T15:46:26+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95231",
+      "published_at": "2026-12-05T15:13:29+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/971229/declaration-of-war-hezbollah-chief-accuses-lebanese-state-of-complicit/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971229",
+      "published_at": "2026-12-05T14:55:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12060044-03",
+    "title": "ראש ממשלת לבנון נואף סלאם מגנה את האלימות ומסרב לבטל החלטות ממשלתיות",
+    "summary": "ראש הממשלה הלבנוני הבהיר כי תקיפת כוחות הביטחון מהווה מעשה מלחמה וסירב לחזור בו מההחלטות על פירוק הנשק והעמדת מעורבים לדין במועצה השיפוטית.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T14:03:49+00:00",
+    "last_update_at": "2026-12-05T19:12:08+00:00",
+    "what_is_not_verified": "ריק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_f1eb1e09c500102b",
+      "url": "https://t.me/alexmehacarmel/50198",
+      "published_at": "2026-12-05T19:12:08+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_f1eb1e09c500102b",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971253/pm-salam-condemns-attacks-on-security-forces-says-more-than-80-personn/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971253",
+      "published_at": "2026-12-05T15:33:42+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_57c0a45ccad92ade",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971234/pm-salam-rejects-calls-to-reverse-march-2-decision-reaffirms-its-const/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971234",
+      "published_at": "2026-12-05T14:03:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12060044-04",
+    "title": "הודעת נביה ברי על יחסים אסטרטגיים בין תנועת אמל לחזבאללה",
+    "summary": "יו\"ר הפרלמנט הלבנוני נביה ברי הדגיש בהצהרה רשמית כי הקשרים בין תנועת אמל לחזבאללה נותרו אסטרטגיים וחילוקי דעות נקודתיים אינם משנים את מהות הברית ביניהן.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T18:32:41+00:00",
+    "last_update_at": "2026-12-05T18:32:41+00:00",
+    "what_is_not_verified": "ריק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_9187b5d36cdbe78b",
+      "url": "https://english.almanar.com.lb/article/159697/",
+      "published_at": "2026-12-05T18:32:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12060044-05",
+    "title": "סיכול חוליית חמושים בדרום סוריה ליד גבול ישראל",
+    "summary": "כוחות צה\"ל איתרו וחיסלו שישה מחבלים חמושים ברובי קלצ'ניקוב ובחגורות נפץ מעבר לגבול בדרום רמת הגולן הסורית, ולאחר מכן הוסרה הכוננות ביישובי הגולן.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T15:05:19+00:00",
+    "last_update_at": "2026-12-05T17:47:58+00:00",
+    "what_is_not_verified": "זהות החמושים והארגון אליו הם משתייכים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95235",
+      "published_at": "2026-12-05T17:47:58+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25782",
+      "published_at": "2026-12-05T17:46:39+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/48ltoc90u",
+      "published_at": "2026-12-05T17:45:20+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383964644",
+      "published_at": "2026-12-05T15:16:45+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/h1f6eqzeql",
+      "published_at": "2026-12-05T15:05:19+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12060044-06",
+    "title": "הודעת כוחות הביטחון של סוריה על מות מפקד תא דאעש בדרעא",
+    "summary": "כוחות ביטחון הפנים של סוריה הודיעו כי חמזה מוחמד, מפקד תא של דאעש שהיה מעורב בפעילות צבאית באזור הדרום, מת מפצעיו בבית חולים בעקבות מבצע ביטחוני משותף.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T14:38:41+00:00",
+    "last_update_at": "2026-12-05T14:38:41+00:00",
+    "what_is_not_verified": "המיקום המדויק שבו בוצע המבצע שבו נפצע המבוקש במחוז דרעא",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_a24ce075716371fe",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syrian-security-forces-announce-death-of-isis-leader-in-daraa/",
+      "published_at": "2026-12-05T14:38:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרעא, סוריה",
+      "lat": 32.6228,
+      "lon": 36.1068
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12060044-07",
+    "title": "פגישה בין שר החוץ הטורקי לנשיא סוריה בשולי פורום דוחה",
+    "summary": "שר החוץ של טורקיה הקאן פידאן נועד עם נשיא סוריה אחמד א-שרע בקטר, במסגרת מאמצי ההידברות וקידום היחסים הדו-צדדיים בין המדינות.",
+    "axis": "טורקיה-סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T11:32:00+00:00",
+    "last_update_at": "2026-12-05T11:32:00+00:00",
+    "what_is_not_verified": "ריק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.dailysabah.com/politics/diplomacy/fidan-al-sharaa-discuss-bilateral-ties-regional-developments-in-doha",
+      "published_at": "2026-12-05T11:32:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוחה, קטר",
+      "lat": 25.2856,
+      "lon": 51.5264
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12060044-08",
+    "title": "הצהרות נשיא סוריה ונציג סוריה באו\"ם כנגד התנהלות ישראל",
+    "summary": "נשיא סוריה האשים את ישראל בנסיגה מהסכמים ברגע האחרון, בעוד נציג סוריה באו\"ם הטיל על ישראל את האחריות למצב הביטחוני בדרום המדינה עקב הפרת הסכם הפרדת הכוחות.",
+    "axis": "סוריה-ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T16:18:58+00:00",
+    "last_update_at": "2026-12-05T17:05:53+00:00",
+    "what_is_not_verified": "ריק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_cd272fae301df71a",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-blames-israel-for-security-challenges-in-the-south/",
+      "published_at": "2026-12-05T17:05:53+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_be8be49b65783d8d",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/syrias-sharaa-says-israel-walked-away-deals-last-moment",
+      "published_at": "2026-12-05T16:18:58+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוחה, קטר",
+      "lat": 25.2856,
+      "lon": 51.5264
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12060044-09",
+    "title": "שיחה בין נשיא סוריה לראש ממשלת עיראק על ביטחון האזור",
+    "summary": "נשיא סוריה שוחח טלפונית עם ראש ממשלת עיראק ודן עמו בתיאום ביטחוני משותף להפחתת המתיחות האזורית.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T23:07:21+00:00",
+    "last_update_at": "2026-12-05T23:07:21+00:00",
+    "what_is_not_verified": "ריק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/iraq-syria-urge-closer-coordination-to-ease-regional-tensions/4149240",
+      "published_at": "2026-12-05T23:07:21+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "{'detail': 'מספר אנשי כוחות הביטחון הלבנוניים שנפצעו בעימותים (נמסרו דיווחים שונים: 29 לפי אנטוליה, מעל 60 לפי הודעה אחת, ומעל 80 לפי ראש הממשלה)'}",
+   "{'detail': 'זהותם והשתייכותם הארגונית של ששת החמושים שחוסלו ברמת הגולן הסורית על ידי צה\"ל'}",
+   "{'detail': 'סוג רימוני היד שהושלכו לעבר כוחות המשטרה הלבנוניים בביירות'}",
+   "{'detail': 'המיקום המדויק של המבצע הביטחוני שבו נפצע מפקד תא דאעש במחוז דרעא'}"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ממשלת לבנון בראשות נואף סלאם",
+    "declared": [
+     "להחיל מונופול מלא של המדינה על החזקת כלי נשק",
+     "לאכוף את סמכות המשפט של המועצה השיפוטית בנושאי ביטחון המדינה",
+     "ליישם את הסכם טאיף ואת הסכם הפסקת האש משנת 2024"
+    ],
+    "inferred": [
+     "ניצול החלשותו הצבאית של חזבאללה כדי לקעקע את מעמדו החמוש והעצמאי במדינה",
+     "הפגנת ריבונות שלטונית כלפי פנים וכלפי גורמים בינלאומיים"
+    ],
+    "forecast": [
+     "המשך אכיפה נוקשה ועימותים עם פעילי הארגון ברחובות ביירות ומוקדי כוח נוספים",
+     "הגברת הלחץ המשפטי להחרמת מחסני תחמושת והעמדת בכירים לדין"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "הגנה על קיום הארגון ויכולת ההתנגדות שלו",
+     "ביטול החלטת הממשלה להעביר את תיק הברחת הנשק למועצה השיפוטית",
+     "המשך מחאות אזרחיות בלתי מוגבלות בזמן נגד צעדי הממשלה"
+    ],
+    "inferred": [
+     "שימור ארסנל הנשק שנותר ברשותו ומניעת תהליך פירוק מנשק",
+     "הסטת תשומת הלב הציבורית מהפגיעה הצבאית שספג למאבק פוליטי פנים-לבנוני"
+    ],
+    "forecast": [
+     "החרפת החסימות והפעולות האלימות ברחבי לבנון למניעת אכיפה שלטונית",
+     "הישענות גוברת על תיאום עם תנועת אמל לשמירה על בסיס הכוח הפוליטי"
+    ]
+   },
+   {
+    "actor": "השלטון הסורי בראשות אחמד א-שרע",
+    "declared": [
+     "שמירה על הסכם הפרדת הכוחות משנת 1974 ומילוי מנדט כוחות האו\"ם",
+     "סיכול פעילות ארגוני טרור כמו דאעש והברחות נשק וסמים",
+     "חיזוק הקשרים הדו-צדדיים עם טורקיה ועיראק"
+    ],
+    "inferred": [
+     "שאיפה לבסס לגיטימציה שלטונית אזורית ולייצב את השליטה בשטח",
+     "בלימת חופש הפעולה הצבאי של ישראל בדרום סוריה באמצעות לחץ דיפלומטי"
+    ],
+    "forecast": [
+     "המשך מבצעי מעצרים וסיכול נקודתיים כנגד תאי מורדים ודאעש בדרום סוריה",
+     "העמקת המגעים המדיניים עם אנקרה ובגדאד להסדרת סוגיות הגבול והביטחון"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת פיגועים ופגיעה בחמושים המתקרבים לגדר המערכת בגבול סוריה",
+     "הטלת אחריות מלאה על ממשלת סוריה על כל המתרחש בשטחה"
+    ],
+    "inferred": [
+     "שימור אזור חיץ ביטחוני בגבול סוריה למניעת התבססות חוליות חמושות",
+     "ניצול המומנטום המבצעי לצמצום כוחו והשפעתו של חזבאללה בלבנון"
+    ],
+    "forecast": [
+     "המשך פעילות סיכול ממוקדת בצד הסורי של הגבול נגד התארגנויות חמושות",
+     "שמירה על רמת דריכות גבוהה לאורך הגבולות הצפוניים למניעת חדירות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/159697/",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-chief-vows-more-protests-against-lebanese-government",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/iraq-syria-urge-closer-coordination-to-ease-regional-tensions/4149240",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/diplomacy/fidan-al-sharaa-discuss-bilateral-ties-regional-developments-in-doha",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/syria-blames-israel-for-security-challenges-in-the-south/",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/hezbollah-supporters-block-beirut-roads-and-clash-with-lebanese-police-over-weapons-case",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971234/pm-salam-rejects-calls-to-reverse-march-2-decision-reaffirms-its-const/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971234",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/syrias-sharaa-says-israel-walked-away-deals-last-moment",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/analysis/why-are-there-anti-government-protests-lebanon",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134810",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50198",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25782",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95235",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383964644",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/h1f6eqzeql",
+    "accessed_at": "2026-12-06T00:44:44+00:00"
+   }
+  ]
+ }
+}

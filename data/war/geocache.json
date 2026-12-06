@@ -896,6 +896,7 @@
 48.0261,
 38.6181
 ],
+"coast of oman, oman": null,
 "cologne, germany": [
 50.9384,
 6.96
@@ -3200,6 +3201,10 @@
 40.8012
 ],
 "southern syria, syria": null,
+"spasko-mykhailivka, ukraine": [
+48.5739,
+36.9456
+],
 "st petersburg, russia": [
 59.9387,
 30.3162
@@ -3435,6 +3440,10 @@
 ],
 "turkey": null,
 "tver oblast, russia": null,
+"tver, russia": [
+56.8597,
+35.8952
+],
 "tyre, lebanon": [
 33.2721,
 35.1964

@@ -1,0 +1,430 @@
+{
+ "status": "draft",
+ "received_sha256_12": "b73bb00a0f75",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 5,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-06T00:40:42+00:00",
+  "window": {
+   "from": "2026-12-05T00:40:42+00:00",
+   "to": "2026-12-06T00:40:42+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612060040"
+  },
+  "summary": "העימות הישיר בין איראן לארצות הברית מתמקד באזור מצר הורמוז ומפרץ עומאן, וכולל התרסקות מטוס קרב אמריקני לצד פגיעות והצתת מכליות נפט ימיות. במקביל למתיחות הצבאית הגבוהה, מתקיימים חילופי מסרים דיפלומטיים בדוחה שבהם מתנה טהראן את פתיחת המצר וחידוש המגעים בקבלת דרישותיה, בעוד בישראל נבחנת האפשרות לפעולה צבאית משותפת מול איראן.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז ומפרץ עומאן",
+    "status": "הסלמה ימית ואווירית הכוללת פגיעה במכליות, התרסקות מטוס קרב אמריקני ושיבוש תנועת הנפט"
+   },
+   {
+    "name": "הזירה האווירית והגרעינית מול איראן",
+    "status": "כוננות ותיאום ישראלי-אמריקני לתקיפה, לצד דיווחים לא מאומתים על פעילות תקיפה אמריקנית בדרום איראן"
+   },
+   {
+    "name": "הציר הדיפלומטי (קטר / או\"ם)",
+    "status": "מגעים עקיפים ודרישות איראניות לפשרה גרעינית והפסקת אש בתמורה להסרת המצור במצר הורמוז"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12060040-01",
+    "title": "פגיעה במכליות נפט באזור מצר הורמוז ומפרץ עומאן",
+    "summary": "משמרות המהפכה של איראן הודיעו כי חמש מכליות נפט נפגעו מפיצוצים ועלו באש בעת שנעו בנתיב בלתי מורשה במצר הורמוז תוך הברחת נפט. סוכנויות ביטחון ימי דיווחו במקביל על פגיעות בכלי שיט מול חופי איחוד האמירויות, בהם מכלית שנפגעה מעצם לא מזוהה.",
+    "axis": "מצר הורמוז והמפרץ הפרסי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T23:34:18+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T23:34:18+00:00",
+    "last_update_at": "2026-12-06T00:01:16+00:00",
+    "what_is_not_verified": "זהות הגורם שפגע במכליות, מספר המכליות המדויק שנפגעו והאם כל המקרים קשורים לאותה תקרית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz",
+      "published_at": "2026-12-06T00:01:16+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "published_at": "2026-12-06T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "published_at": "2026-12-05T23:34:18+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פוג'יירה, איחוד האמירויות",
+      "lat": 25.1245,
+      "lon": 56.3355
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12060040-02",
+    "title": "התרסקות מטוס קרב אמריקני ליד מצר הורמוז וחילופי האשמות לגבי סיבת ההפלה",
+    "summary": "מטוס קרב אמריקני מסוג אף-שש-עשרה התרסק ליד מצר הורמוז וחופי עומאן, והטייס נמלט וחולץ. בצבא ארצות הברית ובכלי תקשורת נבדק האם המטוס הופל באש ידידותית, בעוד באיראן הועלו תחילה טענות להפלה בידי צבא איראן ובהמשך נטען במפקדה האיראנית כי המטוס נפגע מאש של מטוס אמריקני אחר.",
+    "axis": "איראן - ארצות הברית במפרץ",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T02:13:08+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T02:13:08+00:00",
+    "last_update_at": "2026-12-05T23:55:39+00:00",
+    "what_is_not_verified": "סיבת ההתרסקות הסופית אינה ודאית; קיימות סתירות בשאלה האם מדובר באש נ\"מ איראנית או באש ידידותית אמריקנית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_82fd07b98a563cd7",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-military-probes-friendly-fire-jet-downed-near-iran-media-reports-say",
+      "published_at": "2026-12-05T23:55:39+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_82fd07b98a563cd7",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22001610",
+      "published_at": "2026-12-05T18:12:48+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_82fd07b98a563cd7",
+      "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
+      "published_at": "2026-12-05T16:25:48+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_82fd07b98a563cd7",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-says-pilot-rescued-after-f-16-lost-near-iran",
+      "published_at": "2026-12-05T15:30:23+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_82fd07b98a563cd7",
+      "url": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+      "published_at": "2026-12-05T14:37:16+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_82fd07b98a563cd7",
+      "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+      "published_at": "2026-12-05T14:34:00+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_82fd07b98a563cd7",
+      "url": "https://t.me/abualiexpress/134781",
+      "published_at": "2026-12-05T10:52:57+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "fh_82fd07b98a563cd7",
+      "url": "https://www.iranintl.com/en/202612051432",
+      "published_at": "2026-12-05T10:09:39+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "fh_82fd07b98a563cd7",
+      "url": "https://t.me/lelotsenzura/95230",
+      "published_at": "2026-12-05T02:13:08+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12060040-03",
+    "title": "טענת חיל הים האיראני על תפיסת כלי שיט בלתי מאויש אמריקני במצר הורמוז",
+    "summary": "חיל הים של משמרות המהפכה באיראן טען כי תפס כלי שיט בלתי מאויש של ארצות הברית במצר הורמוז במסגרת מבצע מודיעיני-מבצעי, לאחר שלפי פרסומים כלי שיט כזה שימש לחילוץ הטייס האמריקני שהתרסק.",
+    "axis": "איראן - ארצות הברית במפרץ",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T14:13:24+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T14:13:24+00:00",
+    "last_update_at": "2026-12-05T16:10:31+00:00",
+    "what_is_not_verified": "אין אימות אמריקני רשמי לטענה שכלי השיט הבלתי מאויש נתפס בידי איראן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134796",
+      "published_at": "2026-12-05T16:10:31+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134787",
+      "published_at": "2026-12-05T14:13:24+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12060040-04",
+    "title": "הצהרות שר החוץ האיראני בדוחה על תנאים למשא ומתן עם ארצות הברית ופתיחת מצר הורמוז",
+    "summary": "שר החוץ של איראן, עבאס עראקצ'י, הצהיר בפורום דוחה כי איראן מוכנה לשוב לדיפלומטיה עם ארצות הברית אם וושינגטון תיעתר לשבע דרישות שהציגה טהראן, וציין כי מטרות התקיפות הצבאיות של איראן היו בסיסים ומתקנים אמריקניים ולא מדינות שכנות. כמו כן דווח כי איראן דורשת את סיום המלחמה בלבנון כחלק מהסכם ביניים.",
+    "axis": "איראן - ארצות הברית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T14:09:23+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T14:09:23+00:00",
+    "last_update_at": "2026-12-05T16:59:34+00:00",
+    "what_is_not_verified": "תוכן שבע הדרישות המדויקות במלואן ותגובת ארצות הברית להצעות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-ready-diplomacy-if-us-agrees-tehrans-demands-araghchi-says",
+      "published_at": "2026-12-05T16:59:34+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86341576/Araghchi-at-Doha-Forum-No-one-can-tell-Iran-not-to-defend-itself",
+      "published_at": "2026-12-05T16:28:06+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-we-dont-care-who-running-israel",
+      "published_at": "2026-12-05T15:04:06+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383964635",
+      "published_at": "2026-12-05T14:09:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוחה, קטר",
+      "lat": 25.2856,
+      "lon": 51.5264
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12060040-05",
+    "title": "הצהרת מזכ\"ל האו\"ם לגבי פתרון המשבר הגרעיני ופתיחת מצר הורמוז",
+    "summary": "מזכ\"ל האו\"ם אנטוניו גוטרש הצהיר כי ניתן להביא להסדר בעימות בין איראן לארצות הברית אם איראן תפתח מחדש את מצר הורמוז בתמורה להכרה אמריקנית בזכותה להעשיר אורניום ברמה של עד 3.75 אחוזים תחת פיקוח בינלאומי.",
+    "axis": "העימות האמריקני-איראני וסוגיית הגרעין",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T16:23:16+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T16:23:16+00:00",
+    "last_update_at": "2026-12-05T16:23:16+00:00",
+    "what_is_not_verified": "האם ארצות הברית או איראן מוכנות לקבל את מתווה הפשרה שהציע מזכ\"ל האו\"ם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "published_at": "2026-12-05T16:23:16+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12060040-06",
+    "title": "הבהרת גורמים בצה\"ל בנוגע לעמדת הרמטכ\"ל על תקיפה באיראן",
+    "summary": "גורמים בצה\"ל הבהירו כי הרמטכ\"ל מעולם לא התנגד לתקיפה באיראן, וכי עמדתו היא שאם ארצות הברית תפעל צבאית, ישראל תצטרף לפעולה, לצד הצגת המשמעויות של פעולה עצמאית מול מהלך משותף בפני הדרג המדיני.",
+    "axis": "ישראל - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T18:41:37+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T18:41:37+00:00",
+    "last_update_at": "2026-12-05T18:41:37+00:00",
+    "what_is_not_verified": "זהות הגורמים בצה\"ל וההחלטה המעשית הסופית של הדרג המדיני.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383964586",
+      "published_at": "2026-12-05T18:41:37+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12060040-07",
+    "title": "דיווחים על פעילות אווירית ותקיפות של ארצות הברית באזור דרום איראן",
+    "summary": "ערוצים דיווחו על פעילות מוגברת של כלי טיס של ארצות הברית בסמוך לדרום איראן ועל תקיפות אמריקניות באזור זה.",
+    "axis": "איראן - ארצות הברית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T18:32:48+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T18:32:48+00:00",
+    "last_update_at": "2026-12-05T23:15:48+00:00",
+    "what_is_not_verified": "אין אימות עצמאי או הודעה רשמית המאשרת תקיפות אמריקניות פעילות בדרום איראן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95242",
+      "published_at": "2026-12-05T23:15:48+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50197",
+      "published_at": "2026-12-05T18:32:48+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "הסיבה המדויקת להתרסקות מטוס האף-שש-עשרה האמריקני במצר הורמוז (אש ידידותית מול הפלה בידי טיל נ\"מ איראני)",
+   "טענת משמרות המהפכה בדבר נפילת כלי שיט בלתי מאויש אמריקני לידיהם",
+   "דיווחים על תקיפות אמריקניות בפועל בדרום איראן",
+   "היקף הנזק והנפגעים המדויק במכליות הנפט שנפגעו סמוך לחופי פוג'יירה ומצר הורמוז"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "שמירה על זכותה הלגיטימית להגנה עצמית ופגיעה בבסיסים אמריקניים בלבד",
+     "התניית פתיחת מצר הורמוז והסכם ביניים בהיענות לשבע דרישותיה וסיום המלחמה בלבנון",
+     "מניעת תנועה של מכליות בלתי מורשות בנתיבים אסורים במצר הורמוז"
+    ],
+    "inferred": [
+     "הפעלת מנוף לחץ כלכלי ואנרגטי על המערב באמצעות שיבוש תנועת הנפט כדי להביא להסרת סנקציות והכרה בהעשרת אורניום"
+    ],
+    "forecast": [
+     "איראן תמשיך להפגין שליטה מבצעית במצר הורמוז ולשבש נתיבי שיט עד להשגת ויתורים אמריקניים מוחשיים"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "הגנה על חופש השיט ובחינת נסיבות הפלת או התרסקות מטוס הקרב ליד מצר הורמוז",
+     "ניהול חקירה מקצועית לבירור חשד לפגיעה מאש ידידותית"
+    ],
+    "inferred": [
+     "שאיפה לייצב את נתיבי האנרגיה במפרץ ולהפעיל לחץ צבאי ופוליטי מרתיע על טהראן מבלי להיגרר למלחמה אזורית כוללת"
+    ],
+    "forecast": [
+     "המשך הגברת הפיקוח הצבאי והסיורים האוויריים והימיים במפרץ הפרסי ועומאן במקביל למיצוי ערוצי המו\"מ"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "נכונות מערכת הביטחון להצטרף לכל פעולה התקפית יזומה של ארצות הברית נגד האיום האיראני"
+    ],
+    "inferred": [
+     "העדפת מתקפה משותפת ומתואמת עם וושינגטון על פני פעולה ישראלית עצמאית להשמדת תשתיות הגרעין והטילים"
+    ],
+    "forecast": [
+     "המשך היערכות ותיאום הדוק עם הממשל האמריקני תוך המתנה לחלון הפעולה המבצעי והמדיני המתאים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/trump-says-pilot-rescued-after-f-16-lost-near-iran",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612051432",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86341576/Araghchi-at-Doha-Forum-No-one-can-tell-Iran-not-to-defend-itself",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22001610",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-we-dont-care-who-running-israel",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134787",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50197",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95242",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383964586",
+    "accessed_at": "2026-12-06T00:40:42+00:00"
+   }
+  ]
+ }
+}
