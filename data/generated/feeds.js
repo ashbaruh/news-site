@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-06T20:17:22+00:00",
-  "fetched_at": "2026-12-06T20:17:22+00:00"
+  "checked_at": "2026-12-06T21:17:22+00:00",
+  "fetched_at": "2026-12-06T21:17:22+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-06T20:17:34+00:00",
-  "fetched_at": "2026-12-06T20:17:34+00:00"
+  "checked_at": "2026-12-06T21:17:30+00:00",
+  "fetched_at": "2026-12-06T21:17:30+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-06T20:17:36+00:00",
-  "fetched_at": "2026-12-06T20:17:36+00:00"
+  "checked_at": "2026-12-06T21:17:32+00:00",
+  "fetched_at": "2026-12-06T21:17:32+00:00"
  },
- "generated_at": "2026-12-06T20:17:36+00:00",
+ "generated_at": "2026-12-06T21:17:32+00:00",
  "globes": {
   "data": {
    "top": [
@@ -211,8 +211,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-06T20:17:23+00:00",
-  "fetched_at": "2026-12-06T20:17:23+00:00"
+  "checked_at": "2026-12-06T21:17:23+00:00",
+  "fetched_at": "2026-12-06T21:17:23+00:00"
  },
  "ifa": {
   "data": [
@@ -1014,7 +1014,7 @@ window.DB.generated = {
     "home": "בית\"ר ירושלים",
     "away": "הפועל ב\"ש",
     "round": "מחזור 13",
-    "score": "",
+    "score": "0-2",
     "link": "https://www.one.co.il/Soccer/League/1"
    },
    {
@@ -1856,8 +1856,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-06T20:17:24+00:00",
-  "fetched_at": "2026-12-06T20:17:24+00:00"
+  "checked_at": "2026-12-06T21:17:23+00:00",
+  "fetched_at": "2026-12-06T21:17:23+00:00"
  },
  "tv": {
   "data": [
@@ -2766,8 +2766,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-06T20:17:25+00:00",
-  "fetched_at": "2026-12-06T20:17:25+00:00"
+  "checked_at": "2026-12-06T21:17:24+00:00",
+  "fetched_at": "2026-12-06T21:17:24+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2870,6 +2870,15 @@ window.DB.generated = {
      "round": "מחזור 13",
      "score": "0-2",
      "link": "https://www.one.co.il/Soccer/League/1"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "20:30",
+     "home": "בית\"ר ירושלים",
+     "away": "הפועל ב\"ש",
+     "round": "מחזור 13",
+     "score": "0-2",
+     "link": "https://www.one.co.il/Soccer/League/1"
     }
    ],
    "results_available": true,
@@ -2898,8 +2907,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-06T20:17:25+00:00",
-  "fetched_at": "2026-12-06T20:17:25+00:00"
+  "checked_at": "2026-12-06T21:17:24+00:00",
+  "fetched_at": "2026-12-06T21:17:24+00:00"
  },
  "ai": {
   "data": {
@@ -2922,7 +2931,7 @@ window.DB.generated = {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 296,
+     "likes": 298,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -2950,7 +2959,7 @@ window.DB.generated = {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 370,
+     "likes": 371,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -2964,15 +2973,8 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 624,
+     "likes": 625,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
-    },
-    {
-     "title": "Krea 2 Turbo Revamped: Image Editor",
-     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
-     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 277,
-     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
      "title": "Wan2.2 14B Cum explosion lora",
@@ -2982,17 +2984,24 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing"
     },
     {
-     "title": "pi-H3",
-     "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
-     "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 250,
-     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
+     "title": "Krea 2 Turbo Revamped: Image Editor",
+     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
+     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
+     "likes": 277,
+     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
+    },
+    {
+     "title": "Inkling 2 Mini-3D-Coder",
+     "desc_en": "Text to interactive Three.js 3D scenes",
+     "desc_he": "טקסט לסצנות 3D אינטראקטיביות של Three.js",
+     "likes": 50,
+     "link": "https://huggingface.co/spaces/hugging-apps/inkling-2-mini-3d-coder"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-06T20:17:34+00:00",
-  "fetched_at": "2026-12-06T20:17:34+00:00"
+  "checked_at": "2026-12-06T21:17:30+00:00",
+  "fetched_at": "2026-12-06T21:17:30+00:00"
  },
  "abroad": {
   "data": {
@@ -3088,15 +3097,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "שקועים בתחתית: רביבו ואלצ'ה הפסידו לאוססונה",
-     "link": "https://www.one.co.il/Article/540903.html?ref=rss",
-     "date": "2026-12-06T13:00:00+00:00",
-     "source": "ONE",
-     "players": [
-      "רועי רביבו"
-     ]
-    },
-    {
      "title": "הערב שבו אוהדי פורטלנד התהפכו על דני אבדיה: \"החגיגה נגמרה\"",
      "link": "https://sports.walla.co.il/item/3878674",
      "date": "2026-12-06T10:00:00+00:00",
@@ -3130,6 +3130,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "תאי עבד"
+     ]
+    },
+    {
+     "title": "השדרים לגלגו, והיה גם ויכוח עם לילארד: הערב המתסכל של דני אבדיה",
+     "link": "https://sports.walla.co.il/item/3878643",
+     "date": "2026-12-06T06:37:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3333,8 +3342,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-06T20:17:29+00:00",
-  "fetched_at": "2026-12-06T20:17:29+00:00"
+  "checked_at": "2026-12-06T21:17:27+00:00",
+  "fetched_at": "2026-12-06T21:17:27+00:00"
  },
  "idf": {
   "data": [
@@ -3365,8 +3374,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-06T20:17:30+00:00",
-  "fetched_at": "2026-12-06T20:17:30+00:00"
+  "checked_at": "2026-12-06T21:17:27+00:00",
+  "fetched_at": "2026-12-06T21:17:27+00:00"
  },
  "feed_health": {
   "ok": true,
@@ -3374,49 +3383,49 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-06T20:09:00+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-06T20:00:00+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-06T19:21:00+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-06T10:00:00+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-06T19:21:00+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "newest": "2026-12-06T21:22:00+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-06T20:37:00+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "newest": "2026-12-06T21:56:00+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-06T19:33:00+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "newest": "2026-12-06T20:59:00+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-06T16:44:47+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3428,25 +3437,25 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-06T17:23:13+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-06T18:00:00+00:00",
-    "seen_at": "2026-12-06T20:17:36+00:00",
+    "seen_at": "2026-12-06T21:17:32+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3456,7 +3465,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-06T20:17:36+00:00"
+  "checked_at": "2026-12-06T21:17:32+00:00"
  },
  "health_news": {
   "data": [
@@ -3611,8 +3620,9 @@ window.DB.generated = {
     "date": "2026-11-22T13:00:31+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-06T20:17:30+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-06T21:17:27+00:00",
   "fetched_at": "2026-12-06T20:17:30+00:00"
  }
 };
