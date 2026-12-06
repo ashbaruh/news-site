@@ -1,0 +1,379 @@
+{
+ "status": "draft",
+ "received_sha256_12": "9fe4a6962180",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 4,
+   "initial": 2,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-06T18:57:01+00:00",
+  "window": {
+   "from": "2026-12-05T18:57:01+00:00",
+   "to": "2026-12-06T18:57:01+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612061857"
+  },
+  "summary": "העימות בתימן התחדש בהיקף מלא תוך חילופי מהלומות כבדים בין החות'ים לבין ערב הסעודית והכוחות המקומיים התומכים בממשלה. החות'ים העמיקו את תקיפותיהם לעומק שטח סעודיה, כולל פגיעה במגדל מסחרי בריאד ושיגורי טילים וכטב\"מים, בעוד הקואליציה תוקפת מטרות בצנעא. בחזית הפנימית נרשמת החרפה בלחימה בתעז ומתיחות סביב השליטה בחוף הים האדום ובמצר באב אל-מנדב.",
+  "fronts": [
+   {
+    "name": "החזית האווירית סעודיה - החות'ים",
+    "status": "הסלמה חריפה וחילופי מהלומות ישירות בריאד ובצנעא"
+   },
+   {
+    "name": "חזית פנים-תימן (תעז וסביבתה)",
+    "status": "לחימה עצימה, תקיפות כטב\"מים ומצור מתמשך"
+   },
+   {
+    "name": "זירת מצר באב אל-מנדב וחוף הים האדום",
+    "status": "אחיזה חות'ית ברצועת החוף ואיומים על חופש השיט"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12061857-01",
+    "title": "תקיפת כטב\"ם חות'י על מגדל פייסליה בריאד",
+    "summary": "כלי טיס בלתי מאויש ששוגר על ידי החות'ים מתימן פגע במגדל פייסליה בבירת ערב הסעודית, ריאד, וגרם לו נזק, ללא דיווחים על נפגעים.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T09:10:28+00:00",
+    "last_update_at": "2026-12-06T17:27:11+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת למגדל והיקפו שנויים במחלוקת בין הודעת החות'ים לדיווחים אחרים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_14e4c8ec72c7e5da",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-attack-riyadhs-faisaliah-tower",
+      "published_at": "2026-12-06T17:27:11+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_14e4c8ec72c7e5da",
+      "url": "https://www.sabanew.net/viewstory/157236",
+      "published_at": "2026-12-06T17:04:24+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_14e4c8ec72c7e5da",
+      "url": "https://t.me/alexmehacarmel/50217",
+      "published_at": "2026-12-06T16:25:39+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_14e4c8ec72c7e5da",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/riyadhs-faisaliah-tower-struck-drone-report-says",
+      "published_at": "2026-12-06T16:18:53+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_14e4c8ec72c7e5da",
+      "url": "https://www.newarab.com/news/landmark-riyadh-tower-attacked-hamas-commander-killed-gaza",
+      "published_at": "2026-12-06T09:10:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12061857-02",
+    "title": "תקיפות אוויריות נרחבות של הקואליציה בצנעא",
+    "summary": "מטוסים של הקואליציה תקפו מספר מטרות בצנעא שבשליטת החות'ים, בהן מתקן נפט ואזורים שונים, ודווח על שלושה פצועים.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T16:18:53+00:00",
+    "last_update_at": "2026-12-06T17:27:11+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק ואופי היעדים המדויק שהותקף",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-attack-riyadhs-faisaliah-tower",
+      "published_at": "2026-12-06T17:27:11+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-yemens-sanaa-injure-three-people-houthi-media",
+      "published_at": "2026-12-06T16:45:26+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/riyadhs-faisaliah-tower-struck-drone-report-says",
+      "published_at": "2026-12-06T16:18:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12061857-03",
+    "title": "יירוט כלי טיס בלתי מאוישים מעל אזור ריאד",
+    "summary": "מערכות ההגנה האווירית של הקואליציה בהובלת סעודיה יירטו והשמידו שני כטב\"מים חות'יים ששוגרו לעבר אזור ריאד.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T07:10:30+00:00",
+    "last_update_at": "2026-12-06T07:53:19+00:00",
+    "what_is_not_verified": "לא אומת היכן בדיוק בוצע היירוט והאם היו נפילות של שברי יירוט",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
+      "published_at": "2026-12-06T07:53:19+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-downs-another-houthi-drone-targeting-riyadh-region",
+      "published_at": "2026-12-06T07:10:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12061857-04",
+    "title": "התרעת טילים ויירוט מעל ריאד במהלך הופעה",
+    "summary": "אזעקות מוקדמות ופיצוץ שנבע מיירוט טיל בליסטי ששוגר מתימן גרמו להפסקה זמנית של הופעה בריאד.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T17:55:33+00:00",
+    "last_update_at": "2026-12-05T18:57:01+00:00",
+    "what_is_not_verified": "סוג הטיל המדויק ומקום הנפילה של השברים",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthi-missile-alert-interrupts-assala-concert-riyadh",
+      "published_at": "2026-12-05T17:55:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12061857-05",
+    "title": "תקיפות של כוחות הממשלה נגד עמדות חות'יות ומערכה בתעז",
+    "summary": "דווח על 767 פעולות תקיפה של הכוחות המזוינים נגד החות'ים, במקביל לתקיפות כטב\"מים חות'יים על שכונות מגורים בתעז שבהן נפצעו עשרים וחמישה בני אדם, לצד מתקפה צבאית של החות'ים באזור.",
+    "axis": "פנים-תימני",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-06T15:01:42+00:00",
+    "last_update_at": "2026-12-06T17:37:13+00:00",
+    "what_is_not_verified": "מספר התקיפות הכולל המדויק ומספר הנפגעים המלא בתעז",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_fdee1c1ae66785ca",
+      "url": "https://www.sabanew.net/viewstory/157241",
+      "published_at": "2026-12-06T17:37:13+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_66e538d2351e3b74",
+      "url": "https://www.sabanew.net/viewstory/157235",
+      "published_at": "2026-12-06T16:47:59+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_aa70fd4d8c070e16",
+      "url": "https://www.sabanew.net/viewstory/157232",
+      "published_at": "2026-12-06T16:12:55+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_fdee1c1ae66785ca",
+      "url": "https://www.newarab.com/news/hans-grundberg-efforts-made-de-escalate-conflict-yemen",
+      "published_at": "2026-12-06T15:01:42+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12061857-06",
+    "title": "אזהרת שליח האו\"ם מגלישה למלחמה כוללת",
+    "summary": "שליח האו\"ם לתימן, האנס גרונדברג, התריע כי תימן שבה למלחמה בהיקף מלא בעקבות קריסת השקט שנשמר שנים, וקרא להפסקת המתקפה בתעז ולמניעת הסלמה אזורית.",
+    "axis": "תימן - דיפלומטיה בין-לאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T15:01:42+00:00",
+    "last_update_at": "2026-12-06T15:01:42+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/hans-grundberg-efforts-made-de-escalate-conflict-yemen",
+      "published_at": "2026-12-06T15:01:42+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12061857-07",
+    "title": "שיחות דיפלומטיות בין סעודיה לאיראן על רקע ההסלמה",
+    "summary": "שרי החוץ של איראן וערב הסעודית נועדו בדוחה על רקע הלחימה המתעצמת מול החות'ים, כאשר סעודיה דורשת צעדים מעשיים ולא רק הצהרות לבלימת התקיפות.",
+    "axis": "סעודיה - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T15:36:18+00:00",
+    "last_update_at": "2026-12-06T15:41:49+00:00",
+    "what_is_not_verified": "האם הושגו הבנות מעשיות כלשהן בשיחות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-saudi-top-diplomats-meet-doha",
+      "published_at": "2026-12-06T15:41:49+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/saudi-arabia-seeks-partnership-iran-demands-action-and-not-just-words",
+      "published_at": "2026-12-06T15:36:18+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוחה, קטר",
+      "lat": 25.2856,
+      "lon": 51.5264
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מידת הנזק המדויקת שנגרמה למגדל פייסליה בריאד",
+   "מספר הנפגעים המדויק בתקיפות בצנעא ובתעז",
+   "נכונות הטענה הסעודית בנוגע למספר פעולות התקיפה הכולל (767)"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים (אנצאר אללה)",
+    "declared": [
+     "תגובה על תקיפות הקואליציה בצנעא ועל פגיעה במתקן נפט",
+     "הטלת אימה על משקיעים זרים ופגיעה במרכז העסקי בריאד"
+    ],
+    "inferred": [
+     "הרתעת סעודיה מהמשך תקיפות בתימן",
+     "חיזוק העמדה הצבאית והטריטוריאלית באזורי החוף ופנים המדינה"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור כטב\"מים וטילים לעבר ערים וסמלי שלטון בסעודיה"
+    ]
+   },
+   {
+    "actor": "ערב הסעודית והקואליציה",
+    "declared": [
+     "הגנה על שטח הממלכה ויירוט איומים אוויריים",
+     "דרישה מאיראן לנקוט מעשים ולא רק מילים לבלימת התוקפנות החות'ית"
+    ],
+    "inferred": [
+     "שמירה על יציבות כלכלית ומניעת פגיעה במרכזי העסקים",
+     "הפעלת לחץ צבאי ודיפלומטי על צנעא וטהראן להשבת הרגיעה"
+    ],
+    "forecast": [
+     "המשך תקיפות אוויריות על מוקדי שלטון ותשתית של החות'ים בתימן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/news/saudi-arabia-seeks-partnership-iran-demands-action-and-not-just-words",
+    "accessed_at": "2026-12-06T18:57:01+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/iran-saudi-top-diplomats-meet-doha",
+    "accessed_at": "2026-12-06T18:57:01+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157232",
+    "accessed_at": "2026-12-06T18:57:01+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50217",
+    "accessed_at": "2026-12-06T18:57:01+00:00"
+   }
+  ]
+ }
+}

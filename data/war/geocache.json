@@ -424,6 +424,7 @@
 39.9658,
 52.8645
 ],
+"avnei eitan, golan heights": null,
 "avnei eitan, israel": [
 32.8246,
 35.7667
@@ -1131,6 +1132,10 @@
 "eastern province, saudi arabia": null,
 "eastern region, saudi arabia": null,
 "eastern samadaniya, syria": null,
+"eilat, israel": [
+29.5569,
+34.9498
+],
 "ein al-tinah, lebanon": null,
 "energodar, ukraine": [
 47.4901,
@@ -2060,6 +2065,10 @@
 33.552,
 35.6924
 ],
+"lod, israel": [
+31.9489,
+34.8885
+],
 "london, uk": [
 51.5074,
 -0.1278
@@ -2428,6 +2437,10 @@
 "navlya, russia": [
 52.8649,
 35.0013
+],
+"netanya, israel": [
+32.3286,
+34.8566
 ],
 "nevinnomyssk, russia": [
 44.6246,
@@ -2857,6 +2870,10 @@
 26.1315,
 50.5503
 ],
+"riga, latvia": [
+56.9494,
+24.1052
+],
 "risan, montenegro": [
 42.515,
 18.6956
@@ -3173,6 +3190,10 @@
 53.893
 ],
 "somalia": null,
+"songdowon, north korea": [
+39.1791,
+127.4038
+],
 "south korea": null,
 "south lebanon": [
 39.371,
@@ -3524,6 +3545,10 @@
 "vladimir, russia": [
 56.1289,
 40.4075
+],
+"vnukovo airport, moscow, russia": [
+55.6073,
+37.2873
 ],
 "volgograd oblast, russia": null,
 "volgograd, russia": [

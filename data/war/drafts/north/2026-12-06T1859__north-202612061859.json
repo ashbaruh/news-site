@@ -1,0 +1,382 @@
+{
+ "status": "draft",
+ "received_sha256_12": "9f44ab989f68",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 1,
+   "verified": 1,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-06T18:59:05+00:00",
+  "window": {
+   "from": "2026-12-05T18:59:05+00:00",
+   "to": "2026-12-06T18:59:05+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612061859"
+  },
+  "summary": "הזירה הלבנונית מאופיינת בהסלמה פנימית חמורה ובעימותים אלימים בין תומכי חיזבאללה לכוחות הביטחון והצבא, על רקע ניסיונות הממשלה להגביל את מעמדו של הארגון. במקביל, בגבול ישראל-סוריה נמשכת דריכות ביטחונית גבוהה שבאה לידי ביטוי בסיכול חוליות חמושות בידי כוחות צה\"ל. בזירה הפנים-סורית נמשכים מאמצי המשטר החדש לבסס ריבונות, לחקור פשעי עבר של משטר אסד ולקדם יחסים מדיניים באזור.",
+  "fronts": [
+   {
+    "name": "פנים-לבנון (חיזבאללה מול ממשלת וצבא לבנון)",
+    "status": "מתיחות פנימית גוברת, הפגנות אלימות וחסימות כבישים שגובות עשרות נפגעים מכוחות הביטחון"
+   },
+   {
+    "name": "גבול ישראל-סוריה",
+    "status": "היתקלויות נקודתיות וסיכול חוליות חמושות על ידי צה\"ל בסמוך לגדר"
+   },
+   {
+    "name": "הזירה הפנים-סורית",
+    "status": "ייצוב שלטוני לאחר נפילת משטר אסד, חשיפת פשעי עבר ותיאום ביטחוני וכלכלי אזורי"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12061859-01",
+    "title": "התנגשויות אלימות בין תומכי חיזבאללה לכוחות הביטחון של לבנון במספר מוקדים",
+    "summary": "עימותים פרצו בין מפגינים תומכי חיזבאללה לבין חיילי צבא לבנון ושוטרים, שכללו ירי זיקוקים, הבערת צמיגים, חסימות כבישים ופציעת עשרות אנשי ביטחון. ההפגנות החלו לאחר החלטת הממשלה להעביר למועצה המשפטית תיק של חשודים בהברחת חומרי נפץ.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T19:27:20+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-05T19:27:20+00:00",
+    "last_update_at": "2026-12-06T18:58:20+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק מקרב כוחות הביטחון שנוי במחלוקת בין הדיווחים (מעל 111, כ-80 או 46 פצועים).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50221",
+      "published_at": "2026-12-06T18:58:20+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/lebanon-says-over-111-soldiers-police-officers-injured-in-protests-by-hezbollah-supporters/4149786",
+      "published_at": "2026-12-06T18:20:55+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134860",
+      "published_at": "2026-12-06T18:08:55+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134858",
+      "published_at": "2026-12-06T17:05:41+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-warns-against-escalation-pro-hezbollah-protests-flare",
+      "published_at": "2026-12-06T15:30:24+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/971358/lebanons-political-and-military-leadership-steps-in-as-street-tensions/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971358",
+      "published_at": "2026-12-06T15:10:00+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+      "published_at": "2026-12-06T13:08:52+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971352/hezbollah-suspends-protests-and-road-closures-along-beirut-airport-roa/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971352",
+      "published_at": "2026-12-06T11:25:42+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971347/salam-rejects-rioting-fireworks-and-attacks-on-security-forces/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971347",
+      "published_at": "2026-12-06T10:59:02+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
+      "published_at": "2026-12-06T09:55:01+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-urges-de-escalation-after-days-protests-hezbollah-supporters",
+      "published_at": "2026-12-06T09:46:28+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
+      "published_at": "2026-12-05T19:27:20+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "בעלבכ, לבנון",
+      "lat": 34.0097,
+      "lon": 36.2117
+     },
+     {
+      "name": "נבטיה, לבנון",
+      "lat": 33.3812,
+      "lon": 35.4825
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12061859-02",
+    "title": "סיכול חוליה של שישה חמושים בגבול סוריה בידי כוחות צה\"ל",
+    "summary": "כוחות מילואים ומסוקי קרב של צה\"ל זיהו וחיסלו חוליה בת שישה מחבלים חמושים בדרום רמת הגולן בסמוך לגבול סוריה. במהלך חילופי האש נפגע אחד ממסוקי הקרב אך המשיך במשימתו.",
+    "axis": "גבול ישראל-סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-05T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-05T17:46:39+00:00",
+    "last_update_at": "2026-12-06T12:30:15+00:00",
+    "what_is_not_verified": "השיוך הארגוני המדויק של ששת החמושים לא צוין במקורות.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25785",
+      "published_at": "2026-12-06T12:30:15+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383964676",
+      "published_at": "2026-12-06T03:50:00+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95235",
+      "published_at": "2026-12-05T17:47:58+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25782",
+      "published_at": "2026-12-05T17:46:39+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12061859-03",
+    "title": "מעצר קצין לשעבר וחשודים נוספים בחשיפת קבר אחים בקוניטרה",
+    "summary": "פיקוד ביטחון הפנים בקוניטרה הודיע על מעצר חמישה מעורבים, בהם אלוף-משנה לשעבר בצבא המשטר הקודם, בחשד לאחריות לטבח משפחה בסוף שנת 2013, לצד איתור שרידי הגופות בקבר אחים.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T15:00:59+00:00",
+    "last_update_at": "2026-12-06T15:00:59+00:00",
+    "what_is_not_verified": "פסיקה שיפוטית סופית בנוגע לחשודים שנמסרו להמשך חקירה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/quneitra-five-arrested-over-family-massacre-mass-grave-found/",
+      "published_at": "2026-12-06T15:00:59+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12061859-04",
+    "title": "שיחת תיאום בין נשיא סוריה לראש ממשלת עיראק",
+    "summary": "נשיא סוריה שוחח טלפונית עם ראש ממשלת עיראק על שיתוף פעולה בילטרלי, קידום הביטחון האזורי, הרגעת מתיחויות, והיבטים כלכליים כגון ייצוא נפט עיראקי דרך צינור בניאס.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T17:22:14+00:00",
+    "last_update_at": "2026-12-06T17:22:14+00:00",
+    "what_is_not_verified": "לוחות זמנים מעשיים ליישום ההסכמים הכלכליים והנפט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syrias-al-sharaa-discusses-enhancing-cooperation-iraq",
+      "published_at": "2026-12-06T17:22:14+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12061859-05",
+    "title": "הכחשת צבא לבנון בדבר העברת רשימת מבוקשים לחיזבאללה",
+    "summary": "גורמים בצבא לבנון הכחישו טענות על מסירת רשימה של עשרות מבוקשים לידי חיזבאללה, והדגישו כי הצבא מנהל את המעצרים ואת איתור החשודים באופן עצמאי.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T13:34:25+00:00",
+    "last_update_at": "2026-12-06T13:34:25+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971367/army-denies-handing-hezbollah-list-of-68-wanted-individuals-lbci-sourc/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971367",
+      "published_at": "2026-12-06T13:34:25+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים המדויק בקרב חיילי צבא לבנון ושוטרי כוחות ביטחון הפנים (משתנה בין 46 ל-111 בדיווחים שונים)",
+   "הטענה כי צבא לבנון העביר לחיזבאללה רשימה של שישים ושמונה מבוקשים (הוכחשה רשמית על ידי הצבא)",
+   "הזהות וההשתייכות הארגונית של ששת המחבלים שחוסלו ברמת הגולן"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "המשך מחאה אזרחית ללא הגבלת זמן נגד החלטות ממשלת לבנון",
+     "שמירה על כך שאין עימות ישיר מול אף רכיב פנים-לבנוני"
+    ],
+    "inferred": [
+     "הסטת תשומת הלב מהפגיעה הצבאית הקשה שספג לעבר מאבק פוליטי פנימי",
+     "בלימת ניסיונות הממשלה בביירות להגביל את נשקו ותנועותיו ולהגדירו כבלתי חוקי"
+    ],
+    "forecast": [
+     "המשך הפעלת לחץ רחוב נקודתי תוך ניסיון להימנע מגלישה למלחמת אזרחים כוללת"
+    ]
+   },
+   {
+    "actor": "ממשלת וצבא לבנון",
+    "declared": [
+     "הגנה על הזכות להפגנה שקטה לצד איסור מוחלט על התפרעויות ואלימות",
+     "אכיפת החלטות הממשלה והחוק באמצעות כוחות הביטחון והרשות השופטת"
+    ],
+    "inferred": [
+     "חיזוק הריבונות הממלכתית וצמצום כוחו הצבאי והפוליטי העצמאי של חיזבאללה",
+     "הפגנת עמידה איתנה וסמכות מול לחצים ואיומים מבית"
+    ],
+    "forecast": [
+     "המשך פריסת כוחות צבא ומשטרה במוקדי חיכוך ומעצר מפרי סדר לצד ניסיונות הידברות"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [],
+    "inferred": [
+     "הגנה על מרחב גבול רמת הגולן ומניעת חדירת גורמים חמושים מסוריה",
+     "תגובה מבצעית מהירה וחיסול איומים סמוך לגבול באמצעות הפעלת כוחות קרקעיים ומסוקי קרב"
+    ],
+    "forecast": [
+     "שמירה על כוננות מוגברת בגבול הצפוני וסיכול מיידי של כל ניסיון התקרבות חמוש"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-urges-de-escalation-after-days-protests-hezbollah-supporters",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/lebanon-says-over-111-soldiers-police-officers-injured-in-protests-by-hezbollah-supporters/4149786",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/quneitra-five-arrested-over-family-massacre-mass-grave-found/",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971367/army-denies-handing-hezbollah-list-of-68-wanted-individuals-lbci-sourc/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971367",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syrias-al-sharaa-discusses-enhancing-cooperation-iraq",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134858",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50221",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25782",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95235",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383964676",
+    "accessed_at": "2026-12-06T18:59:05+00:00"
+   }
+  ]
+ }
+}
