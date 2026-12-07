@@ -1,0 +1,248 @@
+{
+ "status": "draft",
+ "received_sha256_12": "57fa270bd315",
+ "preview": {
+  "events": 3,
+  "levels": {
+   "shared_root": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-07T12:19:43+00:00",
+  "window": {
+   "from": "2026-12-06T12:19:43+00:00",
+   "to": "2026-12-07T12:19:43+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612071219"
+  },
+  "summary": "הלחימה בזירת תימן והחות'ים כוללת עימותים פנימיים קרקעיים ואוויריים בין החות'ים לבין ממשלת תימן והקואליציה בהובלת סעודיה, לצד שיגור כטב\"מים וטילים מצד החות'ים לעבר מטרות אזרחיות ותשתיות בתוך סעודיה. במקביל, מתנהלים מאמצים דיפלומטיים אזוריים להרגעת המתיחות ולמנוע הידרדרות רחבה יותר באזור.",
+  "fronts": [
+   {
+    "name": "חזית תימן-סעודיה",
+    "status": "פעילה עם תקיפות חות'יות על ריאד ואיים סעודיים ותקיפות נגד של הקואליציה"
+   },
+   {
+    "name": "החזית הפנימית בתימן",
+    "status": "פעילה עם עימותים צבאיים בין הכוחות הממשלתיים לחות'ים במחוזות שונים"
+   },
+   {
+    "name": "חזית הים האדום ובאב אל-מנדב",
+    "status": "פעילה ומתוחה עקב איומים על חופש השינוע הימי"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12071219-01",
+    "title": "תקיפת כטב\"ם חות'י במגדל פייסליה בריאד",
+    "summary": "כטב\"ם ששוגר על ידי החות'ים פגע במגדל פייסליה בבירת סעודיה ריאד.",
+    "axis": "תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T16:25:39+00:00",
+    "last_update_at": "2026-12-07T01:05:11+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק אינו מאומת לחלוטין מעבר לעדות סעודית ועדי ראייה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published_at": "2026-12-07T01:05:11+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-strike-saudi-skyscraper-red-sea-power-plant",
+      "published_at": "2026-12-07T00:36:03+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
+      "published_at": "2026-12-06T20:46:29+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50217",
+      "published_at": "2026-12-06T16:25:39+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12071219-02",
+    "title": "תקיפת תחנת כוח באי סעודי בים האדום",
+    "summary": "החות'ים תקפו תחנת כוח לייצור חשמל באי פרסאן בים האדום.",
+    "axis": "הים האדום ותימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T21:39:52+00:00",
+    "last_update_at": "2026-12-07T01:05:11+00:00",
+    "what_is_not_verified": "הנזק המדויק שנגרם לתחנת הכוח אינו מפורט במלואו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_69c5306b722b6cb5",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published_at": "2026-12-07T01:05:11+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_69c5306b722b6cb5",
+      "url": "https://www.newarab.com/news/houthis-strike-saudi-skyscraper-red-sea-power-plant",
+      "published_at": "2026-12-07T00:36:03+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_69c5306b722b6cb5",
+      "url": "https://www.sabanew.net/viewstory/157257",
+      "published_at": "2026-12-06T21:39:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אי פרסאן, סעודיה",
+      "lat": 16.7379,
+      "lon": 41.908
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12071219-03",
+    "title": "תקיפות אוויריות של הקואליציה בתימן",
+    "summary": "הקואליציה בהובלת סעודיה וכוחות ממשלת תימן ביצעו תקיפות אוויריות נגד יעדים חות'יים במספר אזורים בתימן, כולל צנעא, תעז ואל-רדמה.",
+    "axis": "הלחימה הפנימית בתימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T03:01:13+00:00",
+    "last_update_at": "2026-12-07T06:50:57+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק משתנה לפי דיווחים סותרים של הצדדים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-airstrikes-target-houthi-positions-yemen",
+      "published_at": "2026-12-07T06:50:57+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis",
+      "published_at": "2026-12-07T03:01:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים המדויק בתקיפות ההדדיות בתימן ובסעודיה",
+   "היקף הנזק המדויק במגדל פייסליה ובתחנת הכוח באי פרסאן"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "תגובה לתקיפות סעודיות בתימן באמצעות פגיעה בתשתיות ובמרכזי עסקים בריאד"
+    ],
+    "inferred": [
+     "לערער את הביטחון הכלכלי והיציבות בסעודיה",
+     "להפעיל לחץ על משקיעים זרים בתוך סעודיה"
+    ],
+    "forecast": [
+     "המשך שיגור כטב\"מים וטילים לעבר מטרות בעומק סעודיה כל עוד יימשכו התקיפות נגדם בתימן"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה וממשלת תימן",
+    "declared": [
+     "הגנה על תשתיות אזרחיות וסיכול התקפות חות'יות"
+    ],
+    "inferred": [
+     "בלימת ההתקדמות החות'ית במוקדים השונים בתימן ובאזור הים האדום"
+    ],
+    "forecast": [
+     "המשך תקיפות אוויריות נגד ריכוזים ותשתיות של החות'ים בתימן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
+    "accessed_at": "2026-12-07T12:19:43+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "accessed_at": "2026-12-07T12:19:43+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis",
+    "accessed_at": "2026-12-07T12:19:43+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/houthis-strike-saudi-skyscraper-red-sea-power-plant",
+    "accessed_at": "2026-12-07T12:19:43+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157257",
+    "accessed_at": "2026-12-07T12:19:43+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50217",
+    "accessed_at": "2026-12-07T12:19:43+00:00"
+   }
+  ]
+ }
+}
