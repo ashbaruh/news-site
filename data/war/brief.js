@@ -1,140 +1,31 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-07T04:00:00+02:00",
- "generated_at": "2026-12-07T01:40:15+00:00",
- "model": "gemini-3.8-flash",
+ "slot": "2026-12-07T12:00:00+02:00",
+ "generated_at": "2026-12-07T09:40:20+00:00",
+ "model": "gemini-3.5-flash-lite",
  "arenas": {
-  "iran": {
-   "events": [
-    {
-     "id": "IRAN-12070140-01",
-     "title": "השבתת מכלית במפרץ עומאן על ידי צבא ארה\"ב",
-     "summary": "פיקוד המרכז של ארה\"ב הודיע כי כלי טיס צבאי פגע במכלית שהפרה את הסגר הימי על איראן והשבית אותה.",
-     "axis": "עימות ימי מול איראן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-05T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-07T00:34:41+00:00",
-     "last_update_at": "2026-12-07T00:34:41+00:00",
-     "what_is_not_verified": "אין אימות עצמאי מעבר להודעת צבא ארה\"ב",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-commercial-tanker-violating-naval-blockade-disabled-gulf",
-       "published_at": "2026-12-07T00:34:41+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מפרץ עומאן",
-       "lat": 24.2138,
-       "lon": 58.9846
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12070140-02",
-     "title": "הפלת מטוס קרב אמריקני בעקבות זיהוי שגוי",
-     "summary": "צבא ארה\"ב אישר כי מטוס קרב מסוג אף-16 הופל ליד מצר הורמוז עקב ירי שגוי של כלי טיס אמריקני אחר.",
-     "axis": "עימות צבאי במפרץ",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-04T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T20:41:25+00:00",
-     "last_update_at": "2026-12-06T23:12:36+00:00",
-     "what_is_not_verified": "נסיבות הירי המדויקות נתונות בחקירה צבאית",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50225",
-       "published_at": "2026-12-06T20:41:25+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-       "published_at": "2026-12-06T23:12:36+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-military",
-       "published_at": "2026-12-06T21:46:30+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12070140-03",
-     "title": "תפיסת כטב\"ם אמריקני על ידי משמרות המהפכה",
-     "summary": "משמרות המהפכה של איראן הודיעו כי תפסו כלי טיס אמריקני בלתי מאויש לאיסוף מודיעין.",
-     "axis": "עימות צבאי ישיר",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T20:36:45+00:00",
-     "last_update_at": "2026-12-06T20:36:45+00:00",
-     "what_is_not_verified": "אין אישור ממקור אמריקני או בלתי תלוי לתפיסת הכטב\"ם",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_irna",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86342881/IRGC-captures-11th-American-MQM-170-reconnaissance-drone",
-       "published_at": "2026-12-06T20:36:45+00:00"
-      }
-     ],
-     "places": []
-    }
-   ]
-  },
   "north": {
    "events": [
     {
-     "id": "NORTH-12070140-01",
-     "title": "חסימות צירים והפגנות של תומכי חיזבאללה בביירות",
-     "summary": "מפגינים תומכי חיזבאללה חסמו צירים מרכזיים והדרך לשדה התעופה בביירות על רקע עימותים עם כוחות הביטחון הלבנוניים.",
-     "axis": "זירה פנימית בלבנון",
+     "id": "NORTH-12070940-01",
+     "title": "יום שיבוש וחסמי כבישים בלבנון",
+     "summary": "תומכי חזבאללה פתחו ביום שיבוש וחסמו כבישים במספר אזורים כולל בביירות ובדאחיה.",
+     "axis": "north",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
+     "occurred_at": "2026-12-07T06:21:57+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-06T18:08:55+00:00",
-     "last_update_at": "2026-12-06T21:46:25+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-07T06:21:57+00:00",
+     "last_update_at": "2026-12-07T06:21:57+00:00",
+     "what_is_not_verified": "היקף הנזק המלא וההשלכות הפוליטיות",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134871",
-       "published_at": "2026-12-06T20:42:57+00:00"
-      },
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134860",
-       "published_at": "2026-12-06T18:08:55+00:00"
-      },
-      {
-       "source_id": "src_france24",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
-       "published_at": "2026-12-06T21:46:25+00:00"
+       "url": "https://t.me/abualiexpress/134875",
+       "published_at": "2026-12-07T06:21:57+00:00"
       }
      ],
      "places": [
@@ -146,31 +37,54 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "NORTH-12070140-02",
-     "title": "אספקת חשמל מטורקיה לצפון סוריה",
-     "summary": "שרי האנרגיה של סוריה וטורקיה הודיעו כי מחוז חלב יקבל עד 500 מגה-וואט חשמל מרשת החשמל הטורקית.",
-     "axis": "מעורבות טורקיה בסוריה",
+     "id": "NORTH-12070940-02",
+     "title": "חזבאללה מנחם את חמאס על מות מפקד",
+     "summary": "ארגון חזבאללה פרסם הודעת תנחומים לחמאס בעקבות חיסולו של ראש מטה גדודי אל-קסאם נאפע מחמוד סביח.",
+     "axis": "north",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-06T19:02:47+00:00",
-     "last_update_at": "2026-12-06T19:02:47+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "occurred_at": "2026-12-07T06:59:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T06:59:00+00:00",
+     "last_update_at": "2026-12-07T06:59:00+00:00",
+     "what_is_not_verified": "לא מאומתות השפעות מעשיות של ההצהרה",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_newarab",
+       "source_id": "src_almanar",
+       "source_root_id": "fh_677a44c734a1372e",
+       "url": "https://english.almanar.com.lb/article/160002/",
+       "published_at": "2026-12-07T06:59:00+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "NORTH-12070940-03",
+     "title": "תומכי חזבאללה החלו בפינוי כביש שדה התעופה",
+     "summary": "תומכי חזבאללה החלו להתפנות מכביש שדה התעופה הראשי בביירות לאחר קריאת הארגון לפתוח אותו מחדש.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T05:59:17+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T05:59:17+00:00",
+     "last_update_at": "2026-12-07T05:59:17+00:00",
+     "what_is_not_verified": "האם כל צירי התנועה פונו לחלוטין",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/syrias-aleppo-draw-500-mw-electricity-turkey",
-       "published_at": "2026-12-06T19:02:47+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-begin-withdrawing-beirut-airport-road",
+       "published_at": "2026-12-07T05:59:17+00:00"
       }
      ],
      "places": [
       {
-       "name": "חלב, סוריה",
-       "lat": 36.1992,
-       "lon": 37.1637
+       "name": "ביירות, לבנון",
+       "lat": 33.8892,
+       "lon": 35.5026
       }
      ]
     }
@@ -179,173 +93,143 @@ window.DB.war_brief = {
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12070140-01",
-     "title": "דיווח של שירות הביטחון האוקראיני על פגיעה בכוחות רוסיים",
-     "summary": "יחידה מיוחדת בשירות הביטחון של אוקראינה טענה כי פגעה ביותר מאלף חיילים רוסים במהלך יממה אחת.",
-     "axis": "לחימה קרקעית באוקראינה",
-     "claim_type": "data",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-06T22:05:47+00:00",
-     "last_update_at": "2026-12-06T22:05:47+00:00",
-     "what_is_not_verified": "אין אימות עצמאי או רוסי להיקף הנפגעים שדווח",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50228",
-       "published_at": "2026-12-06T22:05:47+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12070140-02",
-     "title": "הודעת מפקד צבא אוקראינה על פגיעה במשגרי טילים רוסיים",
-     "summary": "מפקד צבא אוקראינה מסר כי כוחותיו פגעו בלפחות 13 משגרי טילים בליסטיים ובמתקני זיקוק נפט רוסיים.",
-     "axis": "פעילות צבאית התקפית",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T22:14:25+00:00",
-     "last_update_at": "2026-12-06T22:14:25+00:00",
-     "what_is_not_verified": "אין אימות ממקורות עצמאיים לנתוני הפגיעות המדויקים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/destroying-russian-ballistic-missile-launchers-disabling-oil-refineries-ukraines-top-commander-details-wins-on-armed-forces-day/",
-       "published_at": "2026-12-06T22:14:25+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12070140-03",
-     "title": "הפלת כלי טיס בלתי מאויש רוסי באמצעות מטוס קרב",
-     "summary": "מטוס קרב אוקראיני מדגם מיג-29 הפיל כטב\"ם רוסי במהלך פעילות מבצעית.",
-     "axis": "הגנה אווירית",
+     "id": "UKRAINE-12070940-01",
+     "title": "מתקפה אוקראינית על בלגורוד",
+     "summary": "אזור בלגורוד הותקף בלילה במתקפה אוקראינית כבדה.",
+     "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
+     "occurred_at": "2026-12-07T04:06:17+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-06T15:53:02+00:00",
-     "last_update_at": "2026-12-06T15:53:02+00:00",
-     "what_is_not_verified": "מיקום מדויק של התקרית לא נמסר",
+     "first_reported_at": "2026-12-07T04:06:17+00:00",
+     "last_update_at": "2026-12-07T04:06:17+00:00",
+     "what_is_not_verified": "היקף הנזק המדויק ומספר הנפגעים",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50216",
-       "published_at": "2026-12-06T15:53:02+00:00"
+       "url": "https://t.me/alexmehacarmel/50232",
+       "published_at": "2026-12-07T04:06:17+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "בלגורוד, רוסיה",
+       "lat": 50.5956,
+       "lon": 36.5873
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12070940-02",
+     "title": "מעצר אזרח זר ברוסיה בגין תכנון פיצוץ מתקן אנרגיה",
+     "summary": "השירות הפדרלי ברוסיה עצק אזרח זר שהודה בשיתוף פעולה עם שירותי הביון האוקראיניים ותכנון פיצוץ באתר אנרגיה.",
+     "axis": "ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T09:17:43+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T09:17:43+00:00",
+     "last_update_at": "2026-12-07T09:17:43+00:00",
+     "what_is_not_verified": "זהותו המדויקת של העצור מעבר לדיווח הרשמי",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tass",
+       "source_root_id": "fh_665156be09ddafdb",
+       "url": "https://tass.com/society/2230601",
+       "published_at": "2026-12-07T09:17:43+00:00"
       }
      ],
      "places": []
+    },
+    {
+     "id": "UKRAINE-12070940-03",
+     "title": "תקיפות רוסיות על מתקנים באוקראינה",
+     "summary": "כוחות רוסיים ביצעו תקיפות על מתקן תיקון ספינות נחיתה בקריווי ריג ואוניית משא מחוץ לאודסה.",
+     "axis": "ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T09:10:45+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T09:10:45+00:00",
+     "last_update_at": "2026-12-07T09:10:45+00:00",
+     "what_is_not_verified": "היקף הנזק המלא במטרות שהותקפו",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tass",
+       "source_root_id": "fh_83d387be9cd397b8",
+       "url": "https://tass.com/politics/2230591",
+       "published_at": "2026-12-07T09:10:45+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קריווי ריג, אוקראינה",
+       "lat": 47.9103,
+       "lon": 33.3918
+      },
+      {
+       "name": "אודסה, אוקראינה",
+       "lat": 46.4843,
+       "lon": 30.7323
+      }
+     ]
     }
    ]
   },
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12070140-01",
-     "title": "פגיעת כטב\"ם חות'י בגורד שחקים בריאד",
-     "summary": "כלי טיס בלתי מאויש ששיגרו החות'ים מתימן פגע במגדל אל-פייסליה בבירת סעודיה וגרם לנזק במקום.",
-     "axis": "תקיפות החות'ים נגד סעודיה",
+     "id": "YEMEN-12070940-01",
+     "title": "פגיעת כטב\"ם חות'י בתעז",
+     "summary": "כטב\"ם ששגרו החות'ים פגע בשכונה בעיר תעז בתימן ותיעד פגיעה ברכב.",
+     "axis": "yemen",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
+     "occurred_at": "2026-12-07T06:51:01+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-06T16:25:39+00:00",
-     "last_update_at": "2026-12-06T20:46:29+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-07T06:51:01+00:00",
+     "last_update_at": "2026-12-07T06:51:01+00:00",
+     "what_is_not_verified": "מצבו הבריאותי המלא של נהג הרכב מעבר לציון שניצל",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_carmel",
+       "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50217",
-       "published_at": "2026-12-06T16:25:39+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
-       "published_at": "2026-12-06T20:46:29+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-attack-riyadhs-faisaliah-tower",
-       "published_at": "2026-12-06T17:27:11+00:00"
+       "url": "https://t.me/abualiexpress/134886",
+       "published_at": "2026-12-07T06:51:01+00:00"
       }
      ],
      "places": [
       {
-       "name": "ריאד, סעודיה",
-       "lat": 24.6389,
-       "lon": 46.716
+       "name": "תעז, תימן",
+       "lat": 13.5752,
+       "lon": 44.0215
       }
      ]
     },
     {
-     "id": "YEMEN-12070140-02",
-     "title": "מתקפה חות'ית על תחנת כוח באי פרסאן",
-     "summary": "הקואליציה בהובלת סעודיה הודיעה כי החות'ים תקפו תחנת כוח לייצור חשמל באי פרסאן שבים האדום.",
-     "axis": "תקיפות החות'ים נגד סעודיה",
+     "id": "YEMEN-12070940-02",
+     "title": "תקיפות הקואליציה בראשות סעודיה בתימן",
+     "summary": "כוחות הקואליציה בראשות סעודיה ביצעו מספר תקיפות אוויריות בשטחים בתימן בהם צנעא ותעז.",
+     "axis": "yemen",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
+     "occurred_at": "2026-12-07T06:50:57+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-06T23:04:27+00:00",
-     "last_update_at": "2026-12-07T01:05:11+00:00",
-     "what_is_not_verified": "היקף הנזק המדויק בתחנה לא פורט במלואו",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-       "published_at": "2026-12-07T01:05:11+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthis-attacked-farasan-power-plant",
-       "published_at": "2026-12-06T23:04:27+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "האי פרסאן, סעודיה",
-       "lat": 16.7379,
-       "lon": 41.908
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12070140-03",
-     "title": "תקיפות אוויריות בצנעא",
-     "summary": "כלי תקשורת המזוהים עם החות'ים דיווחו על סדרת תקיפות מן האוויר במספר רבעים בבירה צנעא שהביאו לפציעת שלושה בני אדם.",
-     "axis": "הלחימה בתימן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T16:45:26+00:00",
-     "last_update_at": "2026-12-06T16:45:26+00:00",
-     "what_is_not_verified": "זהות הגורם המבצע אינה מצוינת במפורש בדיווח המקורי",
+     "first_reported_at": "2026-12-07T06:50:57+00:00",
+     "last_update_at": "2026-12-07T06:50:57+00:00",
+     "what_is_not_verified": "מספר הנפגעים המדויק בתקיפות",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-yemens-sanaa-injure-three-people-houthi-media",
-       "published_at": "2026-12-06T16:45:26+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-airstrikes-target-houthi-positions-yemen",
+       "published_at": "2026-12-07T06:50:57+00:00"
       }
      ],
      "places": [
@@ -353,8 +237,132 @@ window.DB.war_brief = {
        "name": "צנעא, תימן",
        "lat": 15.3539,
        "lon": 44.2059
+      },
+      {
+       "name": "תעז, תימן",
+       "lat": 13.5752,
+       "lon": 44.0215
       }
      ]
+    },
+    {
+     "id": "YEMEN-12070940-03",
+     "title": "תקיפת כטב\"ם חות'י בריאד ובאי פרסאן",
+     "summary": "החות'ים תקפו באמצעות כטב\"ם את מגדל אל-פייסליה בריאד ואת תחנת הכוח באי פרסאן בים האדום.",
+     "axis": "yemen",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T01:05:11+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T01:05:11+00:00",
+     "last_update_at": "2026-12-07T01:05:11+00:00",
+     "what_is_not_verified": "היקף הנזק המדויק שנגרם לתשתיות",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+       "published_at": "2026-12-07T01:05:11+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ריאד, סעודיה",
+       "lat": 24.6389,
+       "lon": 46.716
+      },
+      {
+       "name": "האי פרסאן, סעודיה",
+       "lat": 16.7379,
+       "lon": 41.908
+      }
+     ]
+    }
+   ]
+  },
+  "iran": {
+   "events": [
+    {
+     "id": "IRAN-12070940-01",
+     "title": "הפלת כלי טיס בלתי מאויש",
+     "summary": "הגנה אווירית של צבא איראן יירטה והשמידה כלי טיס בלתי מאויש אמריקאי בשמי האי קשם.",
+     "axis": "iran",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T05:46:21+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T05:46:21+00:00",
+     "last_update_at": "2026-12-07T05:46:21+00:00",
+     "what_is_not_verified": "אמינות הדיווח על הפלת כלי הטיס אינה מאומתת ממקור זר או בלתי תלוי.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_irna",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86343002/Iran-downs-yet-another-US-MQM-170-drone-over-Qeshm-Island",
+       "published_at": "2026-12-07T05:46:21+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "האי קשם",
+       "lat": 26.7687,
+       "lon": 55.8477
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12070940-02",
+     "title": "ביקור משלחת יוניצף",
+     "summary": "מששלחת של ארגון יוניצף ונציגי תקשורת זרים הגיעו לעיר מינאב לפגישה עם תלמידים ובני משפחות נפגעים.",
+     "axis": "iran",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T07:40:01+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T07:40:01+00:00",
+     "last_update_at": "2026-12-07T07:40:01+00:00",
+     "what_is_not_verified": "התוכן המלא של הפגישות והדיונים אינו מפורט מעבר לעצם ההגעה.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_irna",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86343174/UNICEF-delegation-foreign-media-representatives-arrive-in-Minab",
+       "published_at": "2026-12-07T07:40:01+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "מינאב",
+       "lat": 27.1506,
+       "lon": 57.0753
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12070940-03",
+     "title": "משבר האנרגיה באיראן",
+     "summary": "מחוקקים ונציגי תעשייה באיראן הזהירו כי מחסור בחשמל ובגז מאלץ מתקנים תעשייתיים להשבית ייצור ומסכן מעל מיליון משרות.",
+     "axis": "iran",
+     "claim_type": "data",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T08:54:02+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-07T08:54:02+00:00",
+     "last_update_at": "2026-12-07T08:54:02+00:00",
+     "what_is_not_verified": "מספר המשרות המדויק המצוי בסכנה אינו מאומת ממקור חיצוני.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_iranintl",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.iranintl.com/en/202612070975",
+       "published_at": "2026-12-07T08:54:02+00:00"
+      }
+     ],
+     "places": []
     }
    ]
   }
