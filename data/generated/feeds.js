@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-07T01:17:14+00:00",
-  "fetched_at": "2026-12-07T01:17:14+00:00"
+  "checked_at": "2026-12-07T02:17:22+00:00",
+  "fetched_at": "2026-12-07T02:17:22+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-07T01:17:22+00:00",
-  "fetched_at": "2026-12-07T01:17:22+00:00"
+  "checked_at": "2026-12-07T02:17:31+00:00",
+  "fetched_at": "2026-12-07T02:17:31+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-07T01:17:24+00:00",
-  "fetched_at": "2026-12-07T01:17:24+00:00"
+  "checked_at": "2026-12-07T02:17:33+00:00",
+  "fetched_at": "2026-12-07T02:17:33+00:00"
  },
- "generated_at": "2026-12-07T01:17:24+00:00",
+ "generated_at": "2026-12-07T02:17:33+00:00",
  "globes": {
   "data": {
    "top": [
@@ -211,8 +211,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-07T01:17:15+00:00",
-  "fetched_at": "2026-12-07T01:17:15+00:00"
+  "checked_at": "2026-12-07T02:17:23+00:00",
+  "fetched_at": "2026-12-07T02:17:23+00:00"
  },
  "ifa": {
   "data": [
@@ -1856,8 +1856,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-07T01:17:16+00:00",
-  "fetched_at": "2026-12-07T01:17:16+00:00"
+  "checked_at": "2026-12-07T02:17:24+00:00",
+  "fetched_at": "2026-12-07T02:17:24+00:00"
  },
  "tv": {
   "data": [
@@ -2556,8 +2556,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-07T01:17:17+00:00",
-  "fetched_at": "2026-12-07T01:17:17+00:00"
+  "checked_at": "2026-12-07T02:17:25+00:00",
+  "fetched_at": "2026-12-07T02:17:25+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2688,37 +2688,31 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-07T01:17:17+00:00",
-  "fetched_at": "2026-12-07T01:17:17+00:00"
+  "checked_at": "2026-12-07T02:17:25+00:00",
+  "fetched_at": "2026-12-07T02:17:25+00:00"
  },
  "ai": {
   "data": {
-   "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/ai-insider-riskified-sprint-app/",
-     "date": "2026-12-06T15:17:07+00:00",
-     "launch": false,
-     "title": "\"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\""
-    }
-   ],
-   "candidates": 4,
+   "news": [],
+   "candidates": 0,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind",
+    "גיקטיים"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 301,
+     "likes": 306,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 140,
+     "likes": 141,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
@@ -2739,49 +2733,49 @@ window.DB.generated = {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 372,
+     "likes": 373,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
      "title": "Granite Docling V2 Playground",
      "desc_en": "Drop a page, get DocLang",
      "desc_he": "שחרר עמוד, קבל DocLang",
-     "likes": 88,
+     "likes": 89,
      "link": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 626,
+     "likes": 627,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "Wan2.2 14B Cum explosion lora",
      "desc_en": "generate a video from an image with a text prompt with text",
      "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
-     "likes": 99,
+     "likes": 100,
      "link": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing"
     },
     {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 278,
+     "likes": 280,
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
      "title": "Inkling 2 Mini-3D-Coder",
      "desc_en": "Text to interactive Three.js 3D scenes",
      "desc_he": "טקסט לסצנות 3D אינטראקטיביות של Three.js",
-     "likes": 51,
+     "likes": 52,
      "link": "https://huggingface.co/spaces/hugging-apps/inkling-2-mini-3d-coder"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-07T01:17:22+00:00",
-  "fetched_at": "2026-12-07T01:17:22+00:00"
+  "checked_at": "2026-12-07T02:17:30+00:00",
+  "fetched_at": "2026-12-07T02:17:30+00:00"
  },
  "abroad": {
   "data": {
@@ -3122,8 +3116,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-07T01:17:19+00:00",
-  "fetched_at": "2026-12-07T01:17:19+00:00"
+  "checked_at": "2026-12-07T02:17:28+00:00",
+  "fetched_at": "2026-12-07T02:17:28+00:00"
  },
  "idf": {
   "data": [
@@ -3155,7 +3149,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-07T01:17:19+00:00",
+  "checked_at": "2026-12-07T02:17:28+00:00",
   "fetched_at": "2026-12-06T22:17:23+00:00"
  },
  "feed_health": {
@@ -3164,43 +3158,43 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-06T20:09:00+00:00",
-    "seen_at": "2026-12-07T01:17:24+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-06T20:00:00+00:00",
-    "seen_at": "2026-12-07T01:17:24+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-06T19:21:00+00:00",
-    "seen_at": "2026-12-07T01:17:24+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-06T10:00:00+00:00",
-    "seen_at": "2026-12-07T01:17:24+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-06T22:59:00+00:00",
-    "seen_at": "2026-12-07T01:17:24+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-06T23:25:00+00:00",
-    "seen_at": "2026-12-07T01:17:24+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2026-12-06T22:55:00+00:00",
-    "seen_at": "2026-12-07T01:17:24+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3218,7 +3212,7 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-07T01:17:24+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3230,23 +3224,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-01T12:30:43+00:00",
-    "seen_at": "2026-12-07T01:17:24+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-06T18:00:00+00:00",
-    "seen_at": "2026-12-07T01:17:24+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-06T19:15:45+00:00",
-    "seen_at": "2026-12-07T00:17:43+00:00",
+    "seen_at": "2026-12-07T02:17:33+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-07T01:17:24+00:00"
+  "checked_at": "2026-12-07T02:17:33+00:00"
  },
  "health_news": {
   "data": [
@@ -3401,9 +3395,8 @@ window.DB.generated = {
     "date": "2026-11-22T13:00:31+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-07T01:17:19+00:00",
-  "fetched_at": "2026-12-07T00:17:36+00:00"
+  "ok": true,
+  "checked_at": "2026-12-07T02:17:29+00:00",
+  "fetched_at": "2026-12-07T02:17:29+00:00"
  }
 };
