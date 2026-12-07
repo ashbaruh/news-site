@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-07T17:17:28+00:00",
-  "fetched_at": "2026-12-07T17:17:28+00:00"
+  "checked_at": "2026-12-07T18:17:17+00:00",
+  "fetched_at": "2026-12-07T18:17:17+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,18 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-07T17:17:36+00:00",
-  "fetched_at": "2026-12-07T17:17:36+00:00"
+  "checked_at": "2026-12-07T18:17:25+00:00",
+  "fetched_at": "2026-12-07T18:17:25+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Bowers & Wilkins speakers, stunning Italian hi-fi, and a new Dolby Atmos soundbar – 6 products we are testing before Christmas",
+    "title_he": "רמקולים של Bowers & Wilkins, מערכת הי-פי איטלקית מדהימה וסאונד-בר חדש של Dolby Atmos – 6 מוצרים שאנחנו בודקים לפני חג המולד",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/av/bowers-and-wilkins-speakers-stunning-italian-hi-fi-and-a-new-dolby-atmos-soundbar-6-products-we-are-testing-before-christmas",
+    "date": "2026-12-07T17:27:13+00:00"
+   },
    {
     "title_en": "Shopping for an audio enthusiast? These five-star Technics earbuds have just reached a new low price",
     "title_he": "קניות לחובבי אודיו? אוזניות חמישה כוכבים אלה של Technics הגיעו זה עתה למחיר נמוך חדש",
@@ -69,20 +76,13 @@ window.DB.generated = {
     "translated_by": "google",
     "link": "https://www.whathifi.com/tv-home-cinema/stumped-on-a-gift-for-the-film-lover-in-your-life-these-are-our-top-picks-just-in-time-for-christmas",
     "date": "2026-12-07T15:05:34+00:00"
-   },
-   {
-    "title_en": "Luxsin's feature-packed DAC and headphone amp wants to be at \"the centre of your desktop system\"",
-    "title_he": "מגבר ה-DAC והאוזניות עתיר התכונות של Luxsin רוצה להיות \"במרכז המערכת השולחני שלך\"",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/hi-fi/headphone-amplifiers/luxsins-feature-packed-dac-and-headphone-amp-wants-to-be-at-the-centre-of-your-desktop-system",
-    "date": "2026-12-07T12:14:25+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-07T17:17:37+00:00",
-  "fetched_at": "2026-12-07T17:17:37+00:00"
+  "checked_at": "2026-12-07T18:17:27+00:00",
+  "fetched_at": "2026-12-07T18:17:27+00:00"
  },
- "generated_at": "2026-12-07T17:17:37+00:00",
+ "generated_at": "2026-12-07T18:17:27+00:00",
  "globes": {
   "data": {
    "top": [
@@ -101,7 +101,12 @@ window.DB.generated = {
     {
      "title": "ירידות בוול סטריט; טסלה ואנבידיה צונחות בחדות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566508",
-     "date": "2026-12-07T16:00:00+00:00"
+     "date": "2026-12-07T17:01:00+00:00"
+    },
+    {
+     "title": "הלקחים שלמדתי משנים של שיחות עם וורן באפט",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566395",
+     "date": "2026-12-07T17:00:00+00:00"
     },
     {
      "title": "חיים בסרט: ה\"ניו יורק טיימס\" רוכש רשת חברתית ב־330 מיליון דולר",
@@ -169,11 +174,6 @@ window.DB.generated = {
      "date": "2026-12-07T09:15:00+00:00"
     },
     {
-     "title": "הלקחים שלמדתי משנים של שיחות עם וורן באפט",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566395",
-     "date": "2026-12-07T07:42:00+00:00"
-    },
-    {
      "title": "מנכ\"ל סלקום מכר מניות בכ־16 מיליון שקל",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566521",
      "date": "2026-12-07T05:10:00+00:00"
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-07T17:17:29+00:00",
-  "fetched_at": "2026-12-07T17:17:29+00:00"
+  "checked_at": "2026-12-07T18:17:17+00:00",
+  "fetched_at": "2026-12-07T18:17:17+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-07T17:17:30+00:00",
-  "fetched_at": "2026-12-07T17:17:30+00:00"
+  "checked_at": "2026-12-07T18:17:18+00:00",
+  "fetched_at": "2026-12-07T18:17:18+00:00"
  },
  "tv": {
   "data": [
@@ -2592,8 +2592,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-07T17:17:30+00:00",
-  "fetched_at": "2026-12-07T17:17:30+00:00"
+  "checked_at": "2026-12-07T18:17:18+00:00",
+  "fetched_at": "2026-12-07T18:17:18+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2724,8 +2724,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-07T17:17:30+00:00",
-  "fetched_at": "2026-12-07T17:17:30+00:00"
+  "checked_at": "2026-12-07T18:17:18+00:00",
+  "fetched_at": "2026-12-07T18:17:18+00:00"
  },
  "ai": {
   "data": {
@@ -2747,7 +2747,7 @@ window.DB.generated = {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 346,
+     "likes": 347,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -2761,21 +2761,21 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 517,
+     "likes": 520,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 674,
+     "likes": 676,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 משופרת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 404,
+     "likes": 405,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -2789,15 +2789,8 @@ window.DB.generated = {
      "title": "Wan2.2 14B Cum explosion lora",
      "desc_en": "generate a video from an image with a text prompt with text",
      "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
-     "likes": 138,
+     "likes": 140,
      "link": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing"
-    },
-    {
-     "title": "Granite Docling V2 Playground",
-     "desc_en": "Drop a page, get DocLang",
-     "desc_he": "שחרר עמוד, קבל DocLang",
-     "likes": 118,
-     "link": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground"
     },
     {
      "title": "Krea 2 Turbo Revamped: Image Editor",
@@ -2807,17 +2800,24 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
-     "title": "pi-H3",
-     "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
-     "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 276,
-     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
+     "title": "Granite Docling V2 Playground",
+     "desc_en": "Drop a page, get DocLang",
+     "desc_he": "שחרר עמוד, קבל DocLang",
+     "likes": 118,
+     "link": "https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground"
+    },
+    {
+     "title": "Inkling 2 Mini-3D-Coder",
+     "desc_en": "Text to interactive Three.js 3D scenes",
+     "desc_he": "טקסט לסצנות 3D אינטראקטיביות של Three.js",
+     "likes": 79,
+     "link": "https://huggingface.co/spaces/hugging-apps/inkling-2-mini-3d-coder"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-07T17:17:36+00:00",
-  "fetched_at": "2026-12-07T17:17:36+00:00"
+  "checked_at": "2026-12-07T18:17:25+00:00",
+  "fetched_at": "2026-12-07T18:17:25+00:00"
  },
  "abroad": {
   "data": {
@@ -3158,8 +3158,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-07T17:17:33+00:00",
-  "fetched_at": "2026-12-07T17:17:33+00:00"
+  "checked_at": "2026-12-07T18:17:21+00:00",
+  "fetched_at": "2026-12-07T18:17:21+00:00"
  },
  "idf": {
   "data": [
@@ -3191,7 +3191,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-07T17:17:33+00:00",
+  "checked_at": "2026-12-07T18:17:22+00:00",
   "fetched_at": "2026-12-07T16:17:27+00:00"
  },
  "feed_health": {
@@ -3199,44 +3199,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-07T17:05:00+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "newest": "2026-12-07T18:00:00+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-07T16:00:00+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "newest": "2026-12-07T17:01:00+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-07T16:00:00+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "newest": "2026-12-07T17:01:00+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-06T10:00:00+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-07T17:28:00+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-07T18:03:00+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "newest": "2026-12-07T19:14:00+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-07T17:00:00+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "newest": "2026-12-07T18:00:00+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3248,31 +3248,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-01T17:01:46+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-03T18:00:00+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-07T14:00:41+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "newest": "2026-12-07T17:22:52+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-07T14:30:05+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-07T16:12:28+00:00",
-    "seen_at": "2026-12-07T17:17:37+00:00",
+    "newest": "2026-12-07T17:27:13+00:00",
+    "seen_at": "2026-12-07T18:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3282,7 +3282,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-07T17:17:37+00:00"
+  "checked_at": "2026-12-07T18:17:27+00:00"
  },
  "health_news": {
   "data": [
@@ -3439,7 +3439,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-07T17:17:33+00:00",
+  "checked_at": "2026-12-07T18:17:22+00:00",
   "fetched_at": "2026-12-07T16:17:28+00:00"
  }
 };
