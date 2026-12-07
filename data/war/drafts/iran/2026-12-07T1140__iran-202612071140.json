@@ -1,0 +1,208 @@
+{
+ "status": "draft",
+ "received_sha256_12": "4228d566e987",
+ "preview": {
+  "events": 2,
+  "levels": {
+   "verified": 1,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-07T11:40:34+00:00",
+  "window": {
+   "from": "2026-12-06T11:40:34+00:00",
+   "to": "2026-12-07T11:40:34+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "iran-202612071140"
+  },
+  "summary": "העימות בין איראן לבין ישראל וארה\"ב נמשך במישור המדיני, הצבאי והתודעתי, תוך חיכוך ימי ואווירי במפרץ ובמצר הורמוז. במקביל, שלוחות איראן ממשיכות בפעילות התקפית באזור המפרץ ובלבנון, בעוד האסדרה הפוליטית בישראל מעוררת דיונים סוערים סביב האפשרות של תקיפה משותפת נגד איראן.",
+  "fronts": [
+   {
+    "name": "ציר איראן - ישראל וארה\"ב",
+    "status": "פעיל ומתוח"
+   },
+   {
+    "name": "ציר שלוחות איראן במפרץ",
+    "status": "פעיל"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12071140-01",
+    "title": "הפלת מטוס F-16 אמריקאי סמוך למצר הורמוז",
+    "summary": "מטוס קרב אמריקאי מסוג F-16 הופל או נאלץ לנטוש סמוך למצר הורמוז עקב זיהוי שגוי ואש של כלי טיס אמריקאי אחר, לאחר פעילות של משמרות המהפכה באזור.",
+    "axis": "ארה\"ב מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T20:41:25+00:00",
+    "last_update_at": "2026-12-07T10:49:32+00:00",
+    "what_is_not_verified": "הערכה ראשונית לפיה איראן הפילה את המטוס",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_73c811b9528ac3c7",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T10:49:32+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_687d2d9c39c8c9db",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "published_at": "2026-12-06T23:12:36+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_dec62880c6740532",
+      "url": "https://www.al-monitor.com/originals/2026/12/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-military",
+      "published_at": "2026-12-06T21:46:30+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_773e1b67707e9065",
+      "url": "https://www.ynet.co.il/news/article/b1qkf00zlqg",
+      "published_at": "2026-12-06T21:03:12+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_73c811b9528ac3c7",
+      "url": "https://t.me/alexmehacarmel/50225",
+      "published_at": "2026-12-06T20:41:25+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12071140-02",
+    "title": "תקיפת כטב\"ם של החות'ים על מגדל באל-פייסליה בריאד",
+    "summary": "כטב\"ם פגע במגדל איוש מרכזי בריאד כחלק מתקיפות של המיליציה בתימן.",
+    "axis": "שלוחות איראן מול המפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T20:46:29+00:00",
+    "last_update_at": "2026-12-07T01:05:11+00:00",
+    "what_is_not_verified": "לא מאומתים פרטים מלאים על מלוא הנזק מעבר לדיווח הרשמי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published_at": "2026-12-07T01:05:11+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
+      "published_at": "2026-12-06T20:46:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "האם התקיימו מגעים רשמיים בין איראן לבריטניה בנוגע למשא ומתן עם ארה\"ב",
+   "הזהות המדויקת של החוליה שחוסלה בדרום סוריה והכוונתה האיראנית האפשרית",
+   "הטענות ההדדיות בישראל בנוגע לדחיפת או בלימת תקיפה צבאית באיראן"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2856,
+    "unit": "ILS",
+    "change_pct": 0.58,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "מוכנות להגנה עצמית ואי-פחד משולחן המשא ומתן",
+     "דחיית מעורבות אירופית בתיווך מול ארה\"ב"
+    ],
+    "inferred": [
+     "הסתמכות על שלוחות אזוריות להפעלת לחץ",
+     "התמודדות עם משבר אנרגיה וכלכלה פנימי חמור"
+    ],
+    "forecast": [
+     "המשך לחץ כלכלי וצבאי מול נוכחות ארה\"ב וישראל באזור"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מחלוקות פנימיות סביב האפשרות של פעולה צבאית באיראן"
+    ],
+    "inferred": [
+     "בחינת אפשרויות תקיפה בשיתוף פעולה עם ארצות הברית"
+    ],
+    "forecast": [
+     "הכרעות ביטחוניות של הדרג המדיני החדש בסוגיית הגרעין האיראני"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "ניהול חקירה סביב תקריות אש כוחותינו באזור מצר הורמוז"
+    ],
+    "inferred": [
+     "שמירת נוכחות צבאית ואווירית להגנה על נתיבי שיט וכוחות"
+    ],
+    "forecast": [
+     "המשך תיאום אבטחה אזורית מול פעילות איראן ושלוחותיה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
+    "accessed_at": "2026-12-07T11:40:34+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-07T11:40:34+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "accessed_at": "2026-12-07T11:40:34+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50225",
+    "accessed_at": "2026-12-07T11:40:34+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/b1qkf00zlqg",
+    "accessed_at": "2026-12-07T11:40:34+00:00"
+   }
+  ]
+ }
+}

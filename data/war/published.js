@@ -400,352 +400,118 @@ window.DB.war_published = {
   }
  },
  "iran": {
-  "draft": "drafts/iran/2026-12-06T1851__iran-202612061851.json",
+  "draft": "drafts/iran/2026-12-07T1140__iran-202612071140.json",
   "analysis": {
    "contract_version": 1,
    "arena": "iran",
-   "generated_at": "2026-12-06T18:51:04+00:00",
+   "generated_at": "2026-12-07T11:40:34+00:00",
    "window": {
-    "from": "2026-12-05T18:51:04+00:00",
-    "to": "2026-12-06T18:51:04+00:00"
+    "from": "2026-12-06T11:40:34+00:00",
+    "to": "2026-12-07T11:40:34+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "iran-202612061851"
+    "name": "gemini-3.5-flash-lite",
+    "run_id": "iran-202612071140"
    },
-   "summary": "העימות הצבאי והכלכלי בין ארצות הברית לאיראן נמשך בעוצמה גבוהה, כאשר ארה\"ב מפעילה מצור ימי סביב מצר הורמוז שפוגע ביכולת ייצוא הנפט של טהראן, לצד תקריות אוויריות וימיות באזור. במקביל, המתיחות מתרחבת לזירה המודיעינית והסייבר מול ישראל, ולחיכוך פנימי בלבנון סביב פעילות חזבאללה. בציר המדיני מתקיימים מגעים דיפלומטיים אזוריים במפרץ במטרה לבלום הידרדרות כוללת.",
+   "summary": "העימות בין איראן לבין ישראל וארה\"ב נמשך במישור המדיני, הצבאי והתודעתי, תוך חיכוך ימי ואווירי במפרץ ובמצר הורמוז. במקביל, שלוחות איראן ממשיכות בפעילות התקפית באזור המפרץ ובלבנון, בעוד האסדרה הפוליטית בישראל מעוררת דיונים סוערים סביב האפשרות של תקיפה משותפת נגד איראן.",
    "fronts": [
     {
-     "name": "מצר הורמוז והמפרץ",
-     "status": "מצור ימי אמריקני, איומים ופגיעה במכליות, תקריות טיס ומגעים להסדרה"
+     "name": "ציר איראן - ישראל וארה\"ב",
+     "status": "פעיל ומתוח"
     },
     {
-     "name": "איראן - ארה\"ב (ישיר)",
-     "status": "לוחמה כלכלית, סנקציות, פעילות צבאית אווירית והצהרות על אי-ודאות ביטחונית"
-    },
-    {
-     "name": "ישראל - איראן (מודיעין וסייבר)",
-     "status": "חשיפת רשתות איסוף וריגול בתוך ישראל לצד מתקפות מידע של קבוצות האקרים"
-    },
-    {
-     "name": "לבנון (חזבאללה מול הממשל)",
-     "status": "הפגנות ועימותים אלימים מול כוחות הביטחון עקב צעדי אכיפה נגד הברחות אמל\"ח"
+     "name": "ציר שלוחות איראן במפרץ",
+     "status": "פעיל"
     }
    ],
    "events": [
     {
-     "id": "IRAN-12061851-01",
-     "title": "הצעה איראנית לפתיחת מצר הורמוז ומשא ומתן",
-     "summary": "שר החוץ של איראן הודיע כי ארצו הציגה הצעה לפתיחת מצר הורמוז ולהתחלת משא ומתן, וטען כי ההכרעה כעת בידי הממשל בוושינגטון.",
-     "axis": "איראן - ארה\"ב",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T18:07:24+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T18:07:24+00:00",
-     "last_update_at": "2026-12-06T18:07:24+00:00",
-     "what_is_not_verified": "פרטי ההצעה ותגובת ארה\"ב הרשמית",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_irna",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86342814/Araghchi-says-ball-is-in-Washington-s-court-over-Hormuz-reopening",
-       "published_at": "2026-12-06T18:07:24+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12061851-02",
-     "title": "הפלת מטוס קרב אמריקני ליד מצר הורמוז וחקירת נסיבות האירוע",
-     "summary": "מטוס קרב אמריקני מסוג F-16 הופל באזור מצר הורמוז. בארצות הברית בודקים האם מדובר בירי דו-צדדי, לאחר שבאיראן נטען תחילה כי הופל על ידם ולאחר מכן יוחס האירוע לירי שגוי אמריקני.",
-     "axis": "איראן - ארה\"ב",
+     "id": "IRAN-12071140-01",
+     "title": "הפלת מטוס F-16 אמריקאי סמוך למצר הורמוז",
+     "summary": "מטוס קרב אמריקאי מסוג F-16 הופל או נאלץ לנטוש סמוך למצר הורמוז עקב זיהוי שגוי ואש של כלי טיס אמריקאי אחר, לאחר פעילות של משמרות המהפכה באזור.",
+     "axis": "ארה\"ב מול איראן",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-06T07:53:19+00:00",
+     "occurred_at": "2026-12-04T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-06T07:53:19+00:00",
-     "last_update_at": "2026-12-06T13:40:49+00:00",
-     "what_is_not_verified": "הגורם המדויק להפלת המטוס (אש איראנית או ירי כוחותינו)",
+     "first_reported_at": "2026-12-06T20:41:25+00:00",
+     "last_update_at": "2026-12-07T10:49:32+00:00",
+     "what_is_not_verified": "הערכה ראשונית לפיה איראן הפילה את המטוס",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
-       "published_at": "2026-12-06T13:40:49+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
-       "published_at": "2026-12-06T07:53:19+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12061851-03",
-     "title": "פגיעה בחמש מכליות נפט במצר הורמוז",
-     "summary": "משמרות המהפכה טענו כי חמש מכליות נפגעו מפיצוצים ועלו באש עקב ניסיון להעביר נפט בנתיב שנאסר לתנועה על ידי טהראן.",
-     "axis": "איראן - המפרץ",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-05T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T07:53:19+00:00",
-     "last_update_at": "2026-12-06T07:53:19+00:00",
-     "what_is_not_verified": "אימות עצמאי של זהות המכליות והיקף הנזק",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
-       "published_at": "2026-12-06T07:53:19+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12061851-04",
-     "title": "מצור ימי אמריקני ולחץ כלכלי על ייצוא הנפט האיראני",
-     "summary": "ארצות הברית מפעילה מצור ימי במצר הורמוז שמונע ייצוא נפט מאיראן, וגורמים ביטחוניים בארה\"ב מעריכים כי הדבר יביא לאיפוס הכנסות הנפט האיראניות לקראת סוף השנה.",
-     "axis": "איראן - ארה\"ב",
-     "claim_type": "assessment",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T06:34:16+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-06T06:34:16+00:00",
-     "last_update_at": "2026-12-06T18:10:00+00:00",
-     "what_is_not_verified": "היקף ההפסד הכספי המדויק והאם ייצוא הנפט יתאפס כליל",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_iranintl",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612053903",
-       "published_at": "2026-12-06T18:10:00+00:00"
-      },
-      {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-       "published_at": "2026-12-06T15:49:09+00:00"
+       "source_id": "src_bbc",
+       "source_root_id": "fh_73c811b9528ac3c7",
+       "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-07T10:49:32+00:00"
       },
       {
        "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-       "published_at": "2026-12-06T15:40:50+00:00"
+       "source_root_id": "fh_687d2d9c39c8c9db",
+       "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+       "published_at": "2026-12-06T23:12:36+00:00"
       },
       {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22007193",
-       "published_at": "2026-12-06T13:44:42+00:00"
+       "source_id": "src_almonitor",
+       "source_root_id": "fh_dec62880c6740532",
+       "url": "https://www.al-monitor.com/originals/2026/12/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-military",
+       "published_at": "2026-12-06T21:46:30+00:00"
       },
-      {
-       "source_id": "src_iranintl",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612067219",
-       "published_at": "2026-12-06T07:38:34+00:00"
-      },
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134818",
-       "published_at": "2026-12-06T06:34:16+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12061851-05",
-     "title": "חשיפת תשתית ריגול איראנית בישראל",
-     "summary": "כוחות הביטחון בישראל עצרו שישה אזרחים, ביניהם חייל, בחשד לביצוע משימות ביטחוניות, צילום בסיסים ואתרים רגישים בערים שונות עבור גורמי מודיעין איראניים בתמורה למטבעות דיגיטליים.",
-     "axis": "ישראל - איראן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T07:02:08+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T07:02:08+00:00",
-     "last_update_at": "2026-12-06T10:14:41+00:00",
-     "what_is_not_verified": "זהות המפעילים המדויקת באיראן ומלוא המידע שהועבר",
-     "is_new_in_window": true,
-     "reports": [
       {
        "source_id": "src_ynet",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ynet.co.il/news/article/bku8vkzg7g",
-       "published_at": "2026-12-06T10:14:41+00:00"
-      },
-      {
-       "source_id": "src_walla",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.walla.co.il/news/military/383964714",
-       "published_at": "2026-12-06T07:02:08+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "אילת",
-       "lat": 29.5569,
-       "lon": 34.9498
-      },
-      {
-       "name": "נתניה",
-       "lat": 32.3286,
-       "lon": 34.8566
-      },
-      {
-       "name": "לוד",
-       "lat": 31.9489,
-       "lon": 34.8885
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12061851-06",
-     "title": "פרסום מידע אישי ומעקב נגד אישיות ישראלית בידי קבוצת סייבר",
-     "summary": "קבוצת האקרים המזוהה עם איראן פרסמה תמונות, סרטונים ופרטים אישיים של גדי אייזנקוט ובני משפחתו, וטענה לקיום מעקב קבוע וניסיון קשר ישיר בחו\"ל.",
-     "axis": "ישראל - איראן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T10:56:20+00:00",
-     "last_update_at": "2026-12-06T10:56:20+00:00",
-     "what_is_not_verified": "אמיתות הטענות על מעקב רציף ועל מגע פיזי בחו\"ל",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134839",
-       "published_at": "2026-12-06T10:56:20+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12061851-07",
-     "title": "עימותים והפגנות בלבנון סביב צעדי הממשלה נגד חזבאללה",
-     "summary": "עימותים פרצו בין תומכי חזבאללה לכוחות הביטחון של לבנון לאחר העברת חשודים בהברחת חומרי נפץ לבית דין ביטחוני, תוך פציעת עשרות אנשי ביטחון ואזהרות מצד הנהגת הארגון ונשיא לבנון.",
-     "axis": "שלוחות איראן - לבנון",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-05T19:27:20+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-05T19:27:20+00:00",
-     "last_update_at": "2026-12-06T15:30:24+00:00",
-     "what_is_not_verified": "היקף הנפגעים המלא וההשלכות על יציבות הממשלה הלבנונית",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-warns-against-escalation-pro-hezbollah-protests-flare",
-       "published_at": "2026-12-06T15:30:24+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-urges-de-escalation-after-days-protests-hezbollah-supporters",
-       "published_at": "2026-12-06T09:46:28+00:00"
-      },
-      {
-       "source_id": "src_france24",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
-       "published_at": "2026-12-05T19:27:20+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12061851-08",
-     "title": "דיווחים על תקיפה ופעילות אווירית אמריקנית בדרום איראן",
-     "summary": "ערוצים לא רשמיים דיווחו על תקיפות ועל נוכחות ערה של כלי טיס של ארצות הברית באזור דרום איראן.",
-     "axis": "איראן - ארה\"ב",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-05T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-05T18:32:48+00:00",
-     "last_update_at": "2026-12-05T23:15:48+00:00",
-     "what_is_not_verified": "אין אימות רשמי על תקיפה או יעדים שנפגעו",
-     "is_new_in_window": false,
-     "reports": [
-      {
-       "source_id": "src_tg_lelotsenzura",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/lelotsenzura/95242",
-       "published_at": "2026-12-05T23:15:48+00:00"
+       "source_root_id": "fh_773e1b67707e9065",
+       "url": "https://www.ynet.co.il/news/article/b1qkf00zlqg",
+       "published_at": "2026-12-06T21:03:12+00:00"
       },
       {
        "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50197",
-       "published_at": "2026-12-05T18:32:48+00:00"
+       "source_root_id": "fh_73c811b9528ac3c7",
+       "url": "https://t.me/alexmehacarmel/50225",
+       "published_at": "2026-12-06T20:41:25+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "IRAN-12061851-09",
-     "title": "שיחות אזוריות בשולי פורום דוחה להפחתת המתיחות",
-     "summary": "שרי חוץ של מדינות באזור, בהם נציגי איראן ומדינות המפרץ, קיימו דיונים בדוחה בניסיון לקדם פתרונות דיפלומטיים ולהרגיע את המתיחות הביטחונית.",
-     "axis": "איראן - המפרץ",
-     "claim_type": "statement",
+     "id": "IRAN-12071140-02",
+     "title": "תקיפת כטב\"ם של החות'ים על מגדל באל-פייסליה בריאד",
+     "summary": "כטב\"ם פגע במגדל איוש מרכזי בריאד כחלק מתקיפות של המיליציה בתימן.",
+     "axis": "שלוחות איראן מול המפרץ",
+     "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-06T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-06T05:35:07+00:00",
-     "last_update_at": "2026-12-06T16:59:16+00:00",
-     "what_is_not_verified": "הסכמות קונקרטיות שהושגו בשיחות",
+     "first_reported_at": "2026-12-06T20:46:29+00:00",
+     "last_update_at": "2026-12-07T01:05:11+00:00",
+     "what_is_not_verified": "לא מאומתים פרטים מלאים על מלוא הנזק מעבר לדיווח הרשמי",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "fh_65af9e2b9eae8777",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-seeks-partnership-iran-demands-action-and-not-just-words",
-       "published_at": "2026-12-06T16:59:16+00:00"
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+       "published_at": "2026-12-07T01:05:11+00:00"
       },
       {
-       "source_id": "src_aljazeera",
-       "source_root_id": "fh_65af9e2b9eae8777",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-       "published_at": "2026-12-06T16:35:09+00:00"
-      },
-      {
-       "source_id": "src_france24",
-       "source_root_id": "fh_65af9e2b9eae8777",
-       "url": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
-       "published_at": "2026-12-06T09:47:29+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_65af9e2b9eae8777",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/doha-forum-saudi-arabia-says-foreign-ministers-five-nations-urge",
-       "published_at": "2026-12-06T05:35:07+00:00"
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
+       "published_at": "2026-12-06T20:46:29+00:00"
       }
      ],
      "places": [
       {
-       "name": "דוחה",
-       "lat": 25.2856,
-       "lon": 51.5264
+       "name": "ריאד, סעודיה",
+       "lat": 24.6389,
+       "lon": 46.716
       }
      ]
     }
    ],
    "not_verified": [
-    "סיבת הפלת מטוס ה-F-16 מעל הורמוז (פגיעה איראנית לעומת ירי כוחותינו)",
-    "דיווחים על תקיפות אמריקניות פעילות בדרום איראן",
-    "טענות קבוצת ההאקרים על מעקב רציף ומגע פיזי בחו\"ל עם קרובי אישים ישראלים",
-    "ההערכה כי כלל הכנסות הנפט של איראן יתאפסו במלואן עד סוף השנה"
+    "האם התקיימו מגעים רשמיים בין איראן לבריטניה בנוגע למשא ומתן עם ארה\"ב",
+    "הזהות המדויקת של החוליה שחוסלה בדרום סוריה והכוונתה האיראנית האפשרית",
+    "הטענות ההדדיות בישראל בנוגע לדחיפת או בלימת תקיפה צבאית באיראן"
    ],
    "map": {
     "confidence": "medium",
@@ -767,164 +533,82 @@ window.DB.war_published = {
     {
      "actor": "איראן",
      "declared": [
-      "הגנה על הריבונות הלאומית חרף המצור והסנקציות",
-      "נכונות לפתיחת מצר הורמוז בהסדר ומשא ומתן המבוסס על הצעה שהגישה"
+      "מוכנות להגנה עצמית ואי-פחד משולחן המשא ומתן",
+      "דחיית מעורבות אירופית בתיווך מול ארה\"ב"
      ],
      "inferred": [
-      "הפעלת לחץ ימי לשיבוש נתיבי שייט כדי להעלות את מחיר המצור האמריקני",
-      "השגת הקלה כלכלית ועצירת הפגיעה במכירות הנפט באמצעות לחץ דיפלומטי"
+      "הסתמכות על שלוחות אזוריות להפעלת לחץ",
+      "התמודדות עם משבר אנרגיה וכלכלה פנימי חמור"
      ],
      "forecast": [
-      "המשך איתותים צבאיים מבוקרים במפרץ לצד ניסיונות להגיע לערוצי תיווך מדיניים"
-     ]
-    },
-    {
-     "actor": "ארצות הברית",
-     "declared": [
-      "חניקת הכנסות הנפט של המשטר האיראני כליל עד סוף השנה",
-      "הפעלת לחץ כלכלי וצבאי כדי לכפות על טהראן ויתורים או כניעה"
-     ],
-     "inferred": [
-      "הכרעת המערכה ללא כניסה לעימות יבשתי נרחב, תוך ניצול יתרון הלוחמה הימית והאווירית",
-      "האצת מהלכי הכפייה בטרם יחולו שינויים פוליטיים בהרכב הקונגרס"
-     ],
-     "forecast": [
-      "שימור המצור הימי והחרפת הלחץ הכלכלי כל עוד יימשך הגיבוי המדיני בוושינגטון"
+      "המשך לחץ כלכלי וצבאי מול נוכחות ארה\"ב וישראל באזור"
      ]
     },
     {
      "actor": "ישראל",
      "declared": [
-      "האיום האיראני מחייב מענה פעיל ונכונות להצטרף למהלך צבאי יחד עם ארה\"ב"
+      "מחלוקות פנימיות סביב האפשרות של פעולה צבאית באיראן"
      ],
      "inferred": [
-      "סיכול מאמצי איסוף המודיעין והריגול של טהראן בעורף הישראלי",
-      "העדפת פעולה צבאית משולבת עם ארה\"ב על פני עימות ישיר ועצמאי"
+      "בחינת אפשרויות תקיפה בשיתוף פעולה עם ארצות הברית"
      ],
      "forecast": [
-      "המשך היערכות מבצעית למערכה ישירה במקביל להגברת האכיפה נגד גיוס אזרחים לריגול"
+      "הכרעות ביטחוניות של הדרג המדיני החדש בסוגיית הגרעין האיראני"
+     ]
+    },
+    {
+     "actor": "ארצות הברית",
+     "declared": [
+      "ניהול חקירה סביב תקריות אש כוחותינו באזור מצר הורמוז"
+     ],
+     "inferred": [
+      "שמירת נוכחות צבאית ואווירית להגנה על נתיבי שיט וכוחות"
+     ],
+     "forecast": [
+      "המשך תיאום אבטחה אזורית מול פעילות איראן ושלוחותיה"
      ]
     }
    ],
    "sources_cited": [
     {
-     "source_id": "src_aljazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
-    },
-    {
      "source_id": "src_almonitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-urges-de-escalation-after-days-protests-hezbollah-supporters",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
+     "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
+     "accessed_at": "2026-12-07T11:40:34+00:00"
     },
     {
-     "source_id": "src_france24",
-     "url": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
+     "source_id": "src_bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "accessed_at": "2026-12-07T11:40:34+00:00"
     },
     {
      "source_id": "src_guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
-    },
-    {
-     "source_id": "src_iranintl",
-     "url": "https://www.iranintl.com/en/202612067219",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
-    },
-    {
-     "source_id": "src_irna",
-     "url": "https://en.irna.ir/news/86342814/Araghchi-says-ball-is-in-Washington-s-court-over-Hormuz-reopening",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
-    },
-    {
-     "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22007193",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
-    },
-    {
-     "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/doha-forum-saudi-arabia-says-foreign-ministers-five-nations-urge",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
-    },
-    {
-     "source_id": "src_tg_abualiexpress",
-     "url": "https://t.me/abualiexpress/134839",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+     "accessed_at": "2026-12-07T11:40:34+00:00"
     },
     {
      "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/50197",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
-    },
-    {
-     "source_id": "src_tg_lelotsenzura",
-     "url": "https://t.me/lelotsenzura/95242",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
-    },
-    {
-     "source_id": "src_walla",
-     "url": "https://www.walla.co.il/news/military/383964714",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
+     "url": "https://t.me/alexmehacarmel/50225",
+     "accessed_at": "2026-12-07T11:40:34+00:00"
     },
     {
      "source_id": "src_ynet",
-     "url": "https://www.ynet.co.il/news/article/bku8vkzg7g",
-     "accessed_at": "2026-12-06T18:51:04+00:00"
+     "url": "https://www.ynet.co.il/news/article/b1qkf00zlqg",
+     "accessed_at": "2026-12-07T11:40:34+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-06T00:40:42+00:00",
+  "previous_generated_at": "2026-12-06T18:51:04+00:00",
   "changes": {
-   "IRAN-12061851-01": {
-    "kind": "same",
-    "from": "initial",
-    "to": "initial",
-    "prev": "הצהרת מזכ\"ל האו\"ם לגבי פתרון המשבר הגרעיני ופתיחת מצר הורמוז",
-    "score": 0.65
-   },
-   "IRAN-12061851-02": {
-    "kind": "same",
+   "IRAN-12071140-01": {
+    "kind": "up",
     "from": "shared_root",
-    "to": "shared_root",
-    "prev": "התרסקות מטוס קרב אמריקני ליד מצר הורמוז וחילופי האשמות לגבי סיבת ההפלה",
+    "to": "verified",
+    "prev": "הפלת מטוס קרב אמריקני ליד מצר הורמוז וחקירת נסיבות האירוע",
     "score": 0.65
    },
-   "IRAN-12061851-03": {
-    "kind": "same",
-    "from": "shared_root",
-    "to": "initial",
-    "prev": "פגיעה במכליות נפט באזור מצר הורמוז ומפרץ עומאן",
-    "score": 0.65
-   },
-   "IRAN-12061851-04": {
-    "kind": "same",
-    "from": "shared_root",
-    "to": "assessment",
-    "prev": "טענת חיל הים האיראני על תפיסת כלי שיט בלתי מאויש אמריקני במצר הורמוז",
-    "score": 0.65
-   },
-   "IRAN-12061851-05": {
+   "IRAN-12071140-02": {
     "kind": "new"
-   },
-   "IRAN-12061851-06": {
-    "kind": "new"
-   },
-   "IRAN-12061851-07": {
-    "kind": "new"
-   },
-   "IRAN-12061851-08": {
-    "kind": "same",
-    "from": "shared_root",
-    "to": "shared_root",
-    "prev": "דיווחים על פעילות אווירית ותקיפות של ארצות הברית באזור דרום איראן",
-    "score": 1.0
-   },
-   "IRAN-12061851-09": {
-    "kind": "possible",
-    "prev": "הצהרות שר החוץ האיראני בדוחה על תנאים למשא ומתן עם ארצות הברית ופתיחת מצר הורמוז",
-    "score": 0.633
    }
   }
  },
