@@ -929,122 +929,146 @@ window.DB.war_published = {
   }
  },
  "ukraine": {
-  "draft": "drafts/ukraine/2026-12-06T1853__ukraine-202612061853.json",
+  "draft": "drafts/ukraine/2026-12-07T0920__ukraine-202612070920.json",
   "analysis": {
    "contract_version": 1,
    "arena": "ukraine",
-   "generated_at": "2026-12-06T18:53:11+00:00",
+   "generated_at": "2026-12-07T09:20:01+00:00",
    "window": {
-    "from": "2026-12-05T18:53:11+00:00",
-    "to": "2026-12-06T18:53:11+00:00"
+    "from": "2026-12-06T09:20:01+00:00",
+    "to": "2026-12-07T09:20:01+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "ukraine-202612061853"
+    "name": "gemini-3.5-flash-lite",
+    "run_id": "ukraine-202612070920"
    },
-   "summary": "הלחימה במזרח אוקראינה מתאפיינת בקרבות עיקשים סביב מוקדים עירוניים כגון קונסטנטינובקה ודוברופיליה, לצד לחץ אווירי ולוגיסטי כבד. במקביל נמשכים חילופי מהלומות עמוקים הכוללים פגיעות אוקראיניות במפעלי תעשייה ביטחונית בתוך רוסיה ומתקפות טילים וכטב\"מים רוסיות נגד תשתיות ואוכלוסייה אזרחית באוקראינה. בזירה המדינית מקדמות מדינות המערב מתווי משא ומתן והסדרי סנקציות עתידיים, בעוד הפיקוד האוקראיני מתמקד בשינויים מבניים בכוחות היבשה ובקליטת סיוע צבאי נוסף.",
+   "summary": "הלחימה בין רוסיה לאוקראינה נמשכת בעצימות גבוהה בדגש על תקיפות אוויריות, שימוש בכטב\"מים וקרבות עזים בחזיתות המזרחיות, תוך כדי שרוסיה תוקפת תשתיות ואזורים עירוניים באוקראינה. במקביל, מתקיימים מאמצים דיפלומטיים בינלאומיים שבהם מעורבות ארצות הברית ומדינות אירופה לגיבוש מתווה עתידי למשא ומתן והסרת סנקציות אפשרית במקרה של הפסקת אש. נשיא אוקראינה מרחיב את פעילותו המדינית ומבקש חיזוק בערבויות ביטחוניות מול בעלות ברית מערביות.",
    "fronts": [
     {
-     "name": "קונסטנטינובקה",
-     "status": "קרבות עזים ושליטה אוקראינית בצפון העיר לצד קשיים לוגיסטיים ואיומים באגפים"
+     "name": "חזית המזרח (פוקרובסק, קוסטנטיניבקה)",
+     "status": "פעילה ועקובה מדם עם מאות עימותים ביממה"
     },
     {
-     "name": "דוברופיליה",
-     "status": "מתקפה רוסית שנבלמה ועלתה באבדות כבדות"
+     "name": "חזית התשתיות והערים (חרקוב, קייב, אזור בלגורוד)",
+     "status": "תחת מתקפות כטב\"מים וטילים בלתי פוסקות"
     },
     {
-     "name": "אולכסנדריבקה",
-     "status": "פעילות במסגרת מבצע קיט ויירוט כלי טיס בלתי מאוישים"
-    },
-    {
-     "name": "עורף רוסיה ואוקראינה",
-     "status": "מתקפות הדדיות בעומק השטח באמצעות טילים וכלי טיס בלתי מאוישים"
+     "name": "הזירה הימית והבינלאומית",
+     "status": "מתיחות סביב חופש השיט והגנת תשתיות ימיות"
     }
    ],
    "events": [
     {
-     "id": "UKRAINE-12061853-01",
-     "title": "הודעת מפקד צבא אוקראינה על המצב בקו החזית בקונסטנטינובקה",
-     "summary": "מפקד צבא אוקראינה מסר כי הלחימה בקונסטנטינובקה קשה עקב קשיים לוגיסטיים ואיומי אוויר, אך כוחותיו שולטים בחלק הצפוני ומסוגלים לטהר את העיר מכוחות רוסיים.",
-     "axis": "חזית קונסטנטינובקה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T17:29:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-06T17:29:00+00:00",
-     "last_update_at": "2026-12-06T17:29:00+00:00",
-     "what_is_not_verified": "מספר האבדות המדויק ורמת השליטה בפועל באגפים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066329/",
-       "published_at": "2026-12-06T17:29:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "קונסטנטינובקה, אוקראינה",
-       "lat": 48.5349,
-       "lon": 37.6924
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12061853-02",
-     "title": "תקיפת כטב\"מים וטילים על אתרים צבאיים ומפעלי תעשייה ברוסיה",
-     "summary": "כוחות אוקראינה תקפו מפעל לחומרי נפץ ומאגר תחמושת במחוז ניז'ני נובגורוד, וכן מפעל כימי במחוז טבר.",
-     "axis": "עומק רוסיה",
+     "id": "UKRAINE-12070920-01",
+     "title": "מעצר אזרח זר ברוסיה בחשד לתכנון פיצוץ באתר אנרגיה",
+     "summary": "רשויות הביטחון ברוסיה עצרו אזרח זר בחשד שתכנן לפוצץ מתקן אנרגיה, והעצור הודה בשיתוף פעולה עם שירותי הביון של אוקראינה.",
+     "axis": "תקיפות וסיכולים",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-05T23:39:16+00:00",
+     "occurred_at": "2026-12-07T09:17:43+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-05T23:39:16+00:00",
-     "last_update_at": "2026-12-06T17:46:10+00:00",
-     "what_is_not_verified": "היקף הנזק המדויק שנגרם למפעלים ולמאגר",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-strikes-key-russian-explosives-factory-military-arsenal-in-nizhny-novgorod/",
-       "published_at": "2026-12-06T17:46:10+00:00"
-      },
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50200",
-       "published_at": "2026-12-05T23:39:16+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ניז'ני נובגורוד, רוסיה",
-       "lat": 56.3265,
-       "lon": 44.0051
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12061853-03",
-     "title": "יירוט כלי טיס בלתי מאוישים אוקראיניים בשמי מחוזות רוסיה",
-     "summary": "מערכות ההגנה האווירית של רוסיה יירטו והשמידו עשרות כלי טיס בלתי מאוישים אוקראיניים מעל מחוזות בלגורוד, בריאנסק וקורסק.",
-     "axis": "מחוזות הגבול ברוסיה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T17:56:20+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T17:56:20+00:00",
-     "last_update_at": "2026-12-06T17:56:20+00:00",
-     "what_is_not_verified": "המספר המדויק של כלי הטיס שיורטו בפועל",
+     "first_reported_at": "2026-12-07T09:17:43+00:00",
+     "last_update_at": "2026-12-07T09:17:43+00:00",
+     "what_is_not_verified": "אמיתות החשדות וההודאה של העצור אינן מאומתות ממקור בלתי תלוי.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tass",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/defense/2230449",
-       "published_at": "2026-12-06T17:56:20+00:00"
+       "source_root_id": "fh_665156be09ddafdb",
+       "url": "https://tass.com/society/2230601",
+       "published_at": "2026-12-07T09:17:43+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "מרכז רוסיה",
+       "lat": 43.6712,
+       "lon": 40.3067
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12070920-02",
+     "title": "תקיפות רוסיות על מתקנים באוקראינה",
+     "summary": "כוחות רוסיים תקפו מתקן לתיקון ספינות נחיתה ומנופים, וכן פגעו במבנים אדמיניסטרטיביים ובאזורי מגורים בערים שונות באוקראינה.",
+     "axis": "חזית הלחימה האווירית והקרקעית",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T08:16:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-07T08:16:00+00:00",
+     "last_update_at": "2026-12-07T09:10:45+00:00",
+     "what_is_not_verified": "היקף הנזק המלא והנפגעים טרם סוכמו באופן סופי בכל האתרים.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tass",
+       "source_root_id": "fh_83d387be9cd397b8",
+       "url": "https://tass.com/politics/2230591",
+       "published_at": "2026-12-07T09:10:45+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "fh_a6da9cdc3bb1d351",
+       "url": "https://www.ukrinform.net/rubric-ato/4192455-russian-forces-strike-administrative-building-in-kharkiv-two-people-injured.html",
+       "published_at": "2026-12-07T08:24:00+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "fh_768c17c0c140db4d",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066399/",
+       "published_at": "2026-12-07T08:16:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קריבי ריה, אוקראינה",
+       "lat": 47.9103,
+       "lon": 33.3918
+      },
+      {
+       "name": "חרקוב, אוקראינה",
+       "lat": 49.9923,
+       "lon": 36.231
+      },
+      {
+       "name": "איזיום, אוקראינה",
+       "lat": 49.1913,
+       "lon": 37.2784
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12070920-03",
+     "title": "פגיעות ויירוטי כטב\"מים ורקטות",
+     "summary": "הגנה האווירית הרוסית והאוקראינית דיווחו על יירוטים נרחבים של כטב\"מים וטילים בשטחי שתי המדינות.",
+     "axis": "הגנה אווירית",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T08:05:06+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-07T08:05:06+00:00",
+     "last_update_at": "2026-12-07T09:05:30+00:00",
+     "what_is_not_verified": "נתוני היירוטים והנפגעים המדויקים מבוססים על דיווחים רשמיים של הצדדים בלבד.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tass",
+       "source_root_id": "fh_2cdee565e68733f2",
+       "url": "https://tass.com/emergencies/2230587",
+       "published_at": "2026-12-07T09:05:30+00:00"
+      },
+      {
+       "source_id": "src_tass",
+       "source_root_id": "fh_beb85a78f15165f1",
+       "url": "https://tass.com/defense/2230581",
+       "published_at": "2026-12-07T08:40:21+00:00"
+      },
+      {
+       "source_id": "src_tass",
+       "source_root_id": "fh_48333a1d1d3147fe",
+       "url": "https://tass.com/politics/2230573",
+       "published_at": "2026-12-07T08:05:06+00:00"
       }
      ],
      "places": [
@@ -1054,215 +1078,31 @@ window.DB.war_published = {
        "lon": 36.5873
       },
       {
-       "name": "קורסק, רוסיה",
-       "lat": 51.727,
-       "lon": 36.1922
-      },
-      {
-       "name": "בריאנסק, רוסיה",
-       "lat": 53.2789,
-       "lon": 34.3659
+       "name": "טגאנרוג, רוסיה",
+       "lat": 47.2155,
+       "lon": 38.9284
       }
      ]
     },
     {
-     "id": "UKRAINE-12061853-04",
-     "title": "תקיפה רוסית על כלי שיט בנמל אודסה",
-     "summary": "כוחות רוסיים תקפו באמצעות כלי טיס בלתי מאוישים כלי שיט בנמל אודסה שלטענתם שימש להעברת מטענים צבאיים.",
-     "axis": "דרום אוקראינה",
+     "id": "UKRAINE-12070920-04",
+     "title": "היערכות אירופית ואמריקאית לדיונים על סנקציות והפסקת אש",
+     "summary": "גורמים באירופה ובארצות הברית דנים במנגנונים להסרת סנקציות מרוסיה לאחר הפסקת אש, לצד גיבוש צוותי משא ומתן עתידיים.",
+     "axis": "דיפלומטיה ומשא ומתן",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-06T15:04:40+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T15:04:40+00:00",
-     "last_update_at": "2026-12-06T15:04:40+00:00",
-     "what_is_not_verified": "מהות המטען שנשאה האונייה והיקף הפגיעה בה",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tass",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/defense/2230415",
-       "published_at": "2026-12-06T15:04:40+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "אודסה, אוקראינה",
-       "lat": 46.4843,
-       "lon": 30.7323
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12061853-05",
-     "title": "תקיפת כטב\"מים וטילים רוסיים על זפוריז'יה וקייב",
-     "summary": "מתקפות רוסיות פגעו באזרחים ברחבי אוקראינה, כולל פגיעה בקרבת עץ חג המולד בכיכר המרכזית בזפוריז'יה שגרמה לנפגעים, וכן הרוגים בקייב.",
-     "axis": "העורף האוקראיני",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-05T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-05T17:05:06+00:00",
-     "last_update_at": "2026-12-06T02:27:18+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": false,
-     "reports": [
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/06/ukraine-war-briefing-more-than-600000-russian-troops-killed-in-war-says-british-spy-chief",
-       "published_at": "2026-12-06T02:27:18+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/video/2026/dec/05/cctv-shows-russian-drone-strike-on-people-next-to-christmas-tree-in-ukraine-video",
-       "published_at": "2026-12-05T17:05:06+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "זפוריז'יה, אוקראינה",
-       "lat": 47.8508,
-       "lon": 35.1183
-      },
-      {
-       "name": "קייב, אוקראינה",
-       "lat": 50.45,
-       "lon": 30.5241
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12061853-06",
-     "title": "ביקור נשיא אוקראינה בבריטניה ומפגש עם טייסים אוקראינים",
-     "summary": "ולודימיר זלנסקי קיים ביקור בבריטניה ונפגש יחד עם שר ההגנה הבריטי עם טייסים אוקראינים המתאמנים במדינה במסגרת תוכנית אינטרפלקס.",
-     "axis": "סיוע בינלאומי",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T15:54:00+00:00",
-     "last_update_at": "2026-12-06T18:07:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "fh_ab92e43443ac8ccf",
-       "url": "https://www.ukrinform.net/rubric-ato/4192347-president-zelensky-meets-ukrainian-pilots-in-uk.html",
-       "published_at": "2026-12-06T18:07:00+00:00"
-      },
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "fh_ab92e43443ac8ccf",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066331/",
-       "published_at": "2026-12-06T17:14:00+00:00"
-      },
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "fh_ab92e43443ac8ccf",
-       "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/",
-       "published_at": "2026-12-06T17:01:26+00:00"
-      },
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "fh_ab92e43443ac8ccf",
-       "url": "https://www.ukrinform.net/rubric-polytics/4192324-zelensky-arrives-in-uk.html",
-       "published_at": "2026-12-06T15:54:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "לונדון, בריטניה",
-       "lat": 51.5074,
-       "lon": -0.1278
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12061853-07",
-     "title": "יירוט כטב\"ם סיור רוסי מדגם איאקס V300 בחזית אולכסנדריבקה",
-     "summary": "לוחמי חטיבת התקיפה האווירית 82 של אוקראינה הפילו כטב\"ם סיור חדיש מסוג איאקס V300 במהלך מבצע קיט.",
-     "axis": "חזית אולכסנדריבקה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T15:34:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T15:34:00+00:00",
-     "last_update_at": "2026-12-06T15:34:00+00:00",
-     "what_is_not_verified": "עלות הכלי ועמידותו המוצהרת בפני לוחמה אלקטרונית",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "fh_44c0c79d36f425be",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066320/",
-       "published_at": "2026-12-06T15:34:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "אולכסנדריבקה, אוקראינה",
-       "lat": 48.7074,
-       "lon": 36.9208
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12061853-08",
-     "title": "נחיתת מטוס ממשלתי אמריקאי במוסקבה",
-     "summary": "מטוס המופעל על ידי משרד המשפטים האמריקאי המריא מריגה ונחת בנמל התעופה ונוקובו במוסקבה ללא הודעה פומבית על ביקור רשמי.",
-     "axis": "דיפלומטיה ומגעים",
-     "claim_type": "data",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T18:22:17+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T18:22:17+00:00",
-     "last_update_at": "2026-12-06T18:22:17+00:00",
-     "what_is_not_verified": "מטרת הטיסה וזהות הנוסעים במטוס",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/us-government-plane-lands-in-moscow-with-no-visit-publicly-announced-flight-tracking-data-shows/",
-       "published_at": "2026-12-06T18:22:17+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "נמל התעופה ונוקובו, מוסקבה, רוסיה",
-       "lat": 55.6073,
-       "lon": 37.2873
-      },
-      {
-       "name": "ריגה, לטביה",
-       "lat": 56.9494,
-       "lon": 24.1052
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12061853-09",
-     "title": "גיבוש מנגנון אירופי להחזרה מהירה של סנקציות במסגרת הסכם שלום עתידי",
-     "summary": "באיחוד האירופי גובש מבנה לשיחות סיום המלחמה הכולל אפשרות להקלה מדורגת בסנקציות, לצד פיתוח מנגנון להשבתן המיידית במקרה של הפרת התחייבויות מצד רוסיה.",
-     "axis": "משא ומתן וסנקציות",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T17:47:00+00:00",
+     "occurred_at": "2026-12-07T09:10:33+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-06T17:47:00+00:00",
-     "last_update_at": "2026-12-06T17:47:00+00:00",
-     "what_is_not_verified": "הסכמה כוללת בין ארצות הברית לאירופה על תנאי הסרת הסנקציות",
+     "first_reported_at": "2026-12-07T09:10:33+00:00",
+     "last_update_at": "2026-12-07T09:10:33+00:00",
+     "what_is_not_verified": "לוחות הזמנים וההסכמות המדויקות בין ארצות הברית לאירופה טרם אושרו רשמית.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_pravda_ua",
+       "source_id": "src_meduza",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066337/",
-       "published_at": "2026-12-06T17:47:00+00:00"
+       "url": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire",
+       "published_at": "2026-12-07T09:10:33+00:00"
       }
      ],
      "places": [
@@ -1274,91 +1114,51 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "UKRAINE-12061853-10",
-     "title": "חבלה בתשתית החשמל של בסיס צבאי רוסי בחצי האי קרים",
-     "summary": "קבוצת הפרטיזנים עטש טענה כי ניתקה את אספקת החשמל לבסיס צבאי רוסי בחצי האי קרים.",
-     "axis": "חצי האי קרים",
+     "id": "UKRAINE-12070920-05",
+     "title": "אזהרת נשיא אוקראינה מפני פגיעה בשווקים הפיננסיים של בריטניה",
+     "summary": "נשיא אוקראינה וולודימיר זלנסקי הזהיר במהלך ביקורו בלונדון כי רוסיה מתכננת מתקפות היברידיות נגד השווקים הפיננסיים בבריטניה.",
+     "axis": "דיפלומטיה ולחץ בינלאומי",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-06T17:46:10+00:00",
+     "occurred_at": "2026-12-07T07:41:57+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-06T17:46:10+00:00",
-     "last_update_at": "2026-12-06T17:46:10+00:00",
-     "what_is_not_verified": "אימות עצמאי לניתוק החשמל או לנזק המבצעי בבסיס",
+     "first_reported_at": "2026-12-07T07:41:57+00:00",
+     "last_update_at": "2026-12-07T09:14:46+00:00",
+     "what_is_not_verified": "קיומן של תוכניות רוסיות ספציפיות לפגיעה פיננסית אינו מאומת ממקור עצמאי.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_kyivind",
+       "source_id": "src_guardian",
        "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-strikes-key-russian-explosives-factory-military-arsenal-in-nizhny-novgorod/",
-       "published_at": "2026-12-06T17:46:10+00:00"
+       "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+       "published_at": "2026-12-07T09:14:46+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-polytics/4192453-zelensky-warns-uk-that-russia-is-planning-hybrid-attacks-on-financial-markets.html",
+       "published_at": "2026-12-07T08:02:00+00:00"
+      },
+      {
+       "source_id": "src_bbc",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-07T07:41:57+00:00"
       }
      ],
      "places": [
       {
-       "name": "חצי האי קרים, אוקראינה",
-       "lat": 45.2835,
-       "lon": 34.2008
+       "name": "לונדון, הממלכה המאוחדת",
+       "lat": 51.5074,
+       "lon": -0.1278
       }
      ]
-    },
-    {
-     "id": "UKRAINE-12061853-11",
-     "title": "עדות בסנאט האמריקאי על העברת ילדים מאוקראינה למחנה בצפון קוריאה",
-     "summary": "פעילת זכויות אדם אוקראינית העידה כי רשויות רוסיה העבירו קטינים מאזורים כבושים באוקראינה למחנה נוער בצפון קוריאה, שם נחשפו לאינדוקטרינציה פוליטית.",
-     "axis": "זכויות אדם והעורף",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T14:14:25+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T14:14:25+00:00",
-     "last_update_at": "2026-12-06T14:14:25+00:00",
-     "what_is_not_verified": "מספרם הכולל של הילדים שהועברו",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50213",
-       "published_at": "2026-12-06T14:14:25+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "סונגדובון, צפון קוריאה",
-       "lat": 39.1791,
-       "lon": 127.4038
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12061853-12",
-     "title": "הסכם על פעימת מימון של קרן המטבע הבינלאומית לאוקראינה",
-     "summary": "קייב הגיעה להסכמה עם משלחת קרן המטבע הבינלאומית על שחרור מנה בהיקף של 1.6 מיליארד דולר מתוך תוכנית הלוואות רחבה.",
-     "axis": "סיוע בינלאומי",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T15:09:09+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-06T15:09:09+00:00",
-     "last_update_at": "2026-12-06T15:09:09+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/ukraine-reaches-deal-on-1-6-billion-imf-tranche-as-negotiations-conclude/",
-       "published_at": "2026-12-06T15:09:09+00:00"
-      }
-     ],
-     "places": []
     }
    ],
    "not_verified": [
-    "אמיתות תמליל השיחה שיוחס למנהיגי צרפת ובריטניה בנוגע לתכנון מלחמה גרעינית",
-    "הערכות הנפגעים והאבדות של שני הצבאות המופיעות בהודעות רשמיות של הצדדים",
-    "פרטי הטיסה של המטוס הממשלתי האמריקאי שנחת במוסקבה"
+    "טענות על היקף הנפגעים המדויק בצד הרוסי והאוקראיני המדווחים בידי גורמים רשמיים שונים",
+    "קיומן של תוכניות פעולה רוסיות מדויקות לתקיפת השווקים הפיננסיים בבריטניה",
+    "לוחות הזמנים וההיתכנות של מנגנוני הסרת הסנקציות האירופיים"
    ],
    "map": {
     "confidence": "high",
@@ -1378,120 +1178,92 @@ window.DB.war_published = {
    ],
    "strategic_goals": [
     {
-     "actor": "אוקראינה",
+     "actor": "רוסיה",
      "declared": [
-      "סיום מוחלט של המלחמה והשבת כל השטחים שנכבשו לשליטתה",
-      "השגת מטוסי קרב נוספים והרחבת התמיכה הביטחונית והכלכלית מהמערב"
+      "פגיעה ביכולות הצבאיות של אוקראינה",
+      "נטרול תשתיות תומכות לחימה"
      ],
      "inferred": [
-      "פגיעה בשרשראות האספקה והתעשייה הצבאית ברוסיה כדי לצמצם את הלחץ בחזית",
-      "ייעול השימוש בכוח אדם וצמצום אבדות ביחידות ההסתערות"
+      "שחיקת התשתיות האזרחיות והכלכליות של אוקראינה",
+      "המשך לחץ צבאי להתקדמות בקרקע"
      ],
      "forecast": [
-      "המשך הישענות על יירוט אווירי וייצור כטב\"מים עצמאי לקראת החורף",
-      "התמקדות בהגנה על מוקדי מפתח בדונבאס תוך ניסיונות ייצוב האגפים"
+      "המשך מתקפות אוויריות על ערים ותשתיות אוקראיניות",
+      "הקשחת עמדות במשא ומתן עתידי"
      ]
     },
     {
-     "actor": "רוסיה",
+     "actor": "אוקראינה",
      "declared": [
-      "המשך הפעולות הצבאיות להשגת יעדי המבצע המיוחד ופגיעה בריכוזי אספקה צבאית"
+      "קבלת ערבויות ביטחוניות מערביות חזקות",
+      "הגנה על ריבונותה ודחיית האיומים הרוסיים"
      ],
      "inferred": [
-      "שחיקת כושר העמידה של העורף והתשתיות באוקראינה לקראת חודשי החורף",
-      "מינוף הלחץ הצבאי לשיפור עמדות המיקוח לקראת מגעים מדיניים עתידיים"
+      "גיוס תמיכה בינלאומית רחבה וסיוע כלכלי וצבאי נוסף",
+      "תגובה צבאית אפשרית כנגד נכסים ימיים ויעדים רוסיים"
      ],
      "forecast": [
-      "המשך ניסיונות התקדמות איטיים בדונבאס למרות מחיר כבד באבדות",
-      "הימנעות מוויתורים דיפלומטיים משמעותיים לפחות עד תום עונת החורף"
+      "המשך מאמצים להשגת סיוע צבאי מתקדם",
+      "הידוק שיתוף הפעולה הביטחוני עם בריטניה ואירופה"
      ]
     }
    ],
    "sources_cited": [
     {
-     "source_id": "src_guardian",
-     "url": "https://www.theguardian.com/world/video/2026/dec/05/cctv-shows-russian-drone-strike-on-people-next-to-christmas-tree-in-ukraine-video",
-     "accessed_at": "2026-12-06T18:53:11+00:00"
+     "source_id": "src_bbc",
+     "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+     "accessed_at": "2026-12-07T09:20:01+00:00"
     },
     {
-     "source_id": "src_kyivind",
-     "url": "https://kyivindependent.com/ukraine-reaches-deal-on-1-6-billion-imf-tranche-as-negotiations-conclude/",
-     "accessed_at": "2026-12-06T18:53:11+00:00"
+     "source_id": "src_guardian",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+     "accessed_at": "2026-12-07T09:20:01+00:00"
+    },
+    {
+     "source_id": "src_meduza",
+     "url": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire",
+     "accessed_at": "2026-12-07T09:20:01+00:00"
     },
     {
      "source_id": "src_pravda_ua",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066337/",
-     "accessed_at": "2026-12-06T18:53:11+00:00"
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066399/",
+     "accessed_at": "2026-12-07T09:20:01+00:00"
     },
     {
      "source_id": "src_tass",
-     "url": "https://tass.com/defense/2230415",
-     "accessed_at": "2026-12-06T18:53:11+00:00"
-    },
-    {
-     "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/50213",
-     "accessed_at": "2026-12-06T18:53:11+00:00"
+     "url": "https://tass.com/politics/2230573",
+     "accessed_at": "2026-12-07T09:20:01+00:00"
     },
     {
      "source_id": "src_ukrinform",
-     "url": "https://www.ukrinform.net/rubric-polytics/4192324-zelensky-arrives-in-uk.html",
-     "accessed_at": "2026-12-06T18:53:11+00:00"
+     "url": "https://www.ukrinform.net/rubric-polytics/4192453-zelensky-warns-uk-that-russia-is-planning-hybrid-attacks-on-financial-markets.html",
+     "accessed_at": "2026-12-07T09:20:01+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-06T00:41:50+00:00",
+  "previous_generated_at": "2026-12-06T18:53:11+00:00",
   "changes": {
-   "UKRAINE-12061853-01": {
+   "UKRAINE-12070920-01": {
     "kind": "new"
    },
-   "UKRAINE-12061853-02": {
+   "UKRAINE-12070920-02": {
+    "kind": "new"
+   },
+   "UKRAINE-12070920-03": {
+    "kind": "new"
+   },
+   "UKRAINE-12070920-04": {
+    "kind": "possible",
+    "prev": "גיבוש מנגנון אירופי להחזרה מהירה של סנקציות במסגרת הסכם שלום עתידי",
+    "score": 0.633
+   },
+   "UKRAINE-12070920-05": {
     "kind": "same",
     "from": "shared_root",
     "to": "shared_root",
-    "prev": "תקיפות אוקראיניות על מפעלים כימיים ומתקני נפץ בעומק שטח רוסיה",
+    "prev": "ביקור נשיא אוקראינה בבריטניה ומפגש עם טייסים אוקראינים",
     "score": 1.0
-   },
-   "UKRAINE-12061853-03": {
-    "kind": "possible",
-    "prev": "תמיכת שר ההגנה הבריטי ביירוט טילים רוסיים מעל שמי אוקראינה בידי נאט\"ו",
-    "score": 0.467
-   },
-   "UKRAINE-12061853-04": {
-    "kind": "possible",
-    "prev": "תקיפה אוקראינית על בסיס יחידת הרחפנים הרוסית רוביקון בברדיאנסק",
-    "score": 0.467
-   },
-   "UKRAINE-12061853-05": {
-    "kind": "same",
-    "from": "shared_root",
-    "to": "shared_root",
-    "prev": "פגיעת כטב\"ם רוסי באזרחים ליד עץ חג המולד בעיר זפוריז'יה",
-    "score": 1.0
-   },
-   "UKRAINE-12061853-06": {
-    "kind": "new"
-   },
-   "UKRAINE-12061853-07": {
-    "kind": "new"
-   },
-   "UKRAINE-12061853-08": {
-    "kind": "new"
-   },
-   "UKRAINE-12061853-09": {
-    "kind": "new"
-   },
-   "UKRAINE-12061853-10": {
-    "kind": "new"
-   },
-   "UKRAINE-12061853-11": {
-    "kind": "possible",
-    "prev": "אספקת ציוד אנרגיה שוודי לאוקראינה וקשיים בתקציב הסיוע האמריקאי",
-    "score": 0.467
-   },
-   "UKRAINE-12061853-12": {
-    "kind": "new"
    }
   }
  },

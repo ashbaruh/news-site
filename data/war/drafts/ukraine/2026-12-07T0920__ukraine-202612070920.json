@@ -1,0 +1,324 @@
+{
+ "status": "draft",
+ "received_sha256_12": "7ca57da72e8d",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "initial": 2,
+   "verified": 1,
+   "shared_root": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-07T09:20:01+00:00",
+  "window": {
+   "from": "2026-12-06T09:20:01+00:00",
+   "to": "2026-12-07T09:20:01+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202612070920"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה נמשכת בעצימות גבוהה בדגש על תקיפות אוויריות, שימוש בכטב\"מים וקרבות עזים בחזיתות המזרחיות, תוך כדי שרוסיה תוקפת תשתיות ואזורים עירוניים באוקראינה. במקביל, מתקיימים מאמצים דיפלומטיים בינלאומיים שבהם מעורבות ארצות הברית ומדינות אירופה לגיבוש מתווה עתידי למשא ומתן והסרת סנקציות אפשרית במקרה של הפסקת אש. נשיא אוקראינה מרחיב את פעילותו המדינית ומבקש חיזוק בערבויות ביטחוניות מול בעלות ברית מערביות.",
+  "fronts": [
+   {
+    "name": "חזית המזרח (פוקרובסק, קוסטנטיניבקה)",
+    "status": "פעילה ועקובה מדם עם מאות עימותים ביממה"
+   },
+   {
+    "name": "חזית התשתיות והערים (חרקוב, קייב, אזור בלגורוד)",
+    "status": "תחת מתקפות כטב\"מים וטילים בלתי פוסקות"
+   },
+   {
+    "name": "הזירה הימית והבינלאומית",
+    "status": "מתיחות סביב חופש השיט והגנת תשתיות ימיות"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12070920-01",
+    "title": "מעצר אזרח זר ברוסיה בחשד לתכנון פיצוץ באתר אנרגיה",
+    "summary": "רשויות הביטחון ברוסיה עצרו אזרח זר בחשד שתכנן לפוצץ מתקן אנרגיה, והעצור הודה בשיתוף פעולה עם שירותי הביון של אוקראינה.",
+    "axis": "תקיפות וסיכולים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T09:17:43+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T09:17:43+00:00",
+    "last_update_at": "2026-12-07T09:17:43+00:00",
+    "what_is_not_verified": "אמיתות החשדות וההודאה של העצור אינן מאומתות ממקור בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_665156be09ddafdb",
+      "url": "https://tass.com/society/2230601",
+      "published_at": "2026-12-07T09:17:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מרכז רוסיה",
+      "lat": 43.6712,
+      "lon": 40.3067
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12070920-02",
+    "title": "תקיפות רוסיות על מתקנים באוקראינה",
+    "summary": "כוחות רוסיים תקפו מתקן לתיקון ספינות נחיתה ומנופים, וכן פגעו במבנים אדמיניסטרטיביים ובאזורי מגורים בערים שונות באוקראינה.",
+    "axis": "חזית הלחימה האווירית והקרקעית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T08:16:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-07T08:16:00+00:00",
+    "last_update_at": "2026-12-07T09:10:45+00:00",
+    "what_is_not_verified": "היקף הנזק המלא והנפגעים טרם סוכמו באופן סופי בכל האתרים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_83d387be9cd397b8",
+      "url": "https://tass.com/politics/2230591",
+      "published_at": "2026-12-07T09:10:45+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_a6da9cdc3bb1d351",
+      "url": "https://www.ukrinform.net/rubric-ato/4192455-russian-forces-strike-administrative-building-in-kharkiv-two-people-injured.html",
+      "published_at": "2026-12-07T08:24:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_768c17c0c140db4d",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066399/",
+      "published_at": "2026-12-07T08:16:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קריבי ריה, אוקראינה",
+      "lat": 47.9103,
+      "lon": 33.3918
+     },
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     },
+     {
+      "name": "איזיום, אוקראינה",
+      "lat": 49.1913,
+      "lon": 37.2784
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12070920-03",
+    "title": "פגיעות ויירוטי כטב\"מים ורקטות",
+    "summary": "הגנה האווירית הרוסית והאוקראינית דיווחו על יירוטים נרחבים של כטב\"מים וטילים בשטחי שתי המדינות.",
+    "axis": "הגנה אווירית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T08:05:06+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-07T08:05:06+00:00",
+    "last_update_at": "2026-12-07T09:05:30+00:00",
+    "what_is_not_verified": "נתוני היירוטים והנפגעים המדויקים מבוססים על דיווחים רשמיים של הצדדים בלבד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_2cdee565e68733f2",
+      "url": "https://tass.com/emergencies/2230587",
+      "published_at": "2026-12-07T09:05:30+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_beb85a78f15165f1",
+      "url": "https://tass.com/defense/2230581",
+      "published_at": "2026-12-07T08:40:21+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_48333a1d1d3147fe",
+      "url": "https://tass.com/politics/2230573",
+      "published_at": "2026-12-07T08:05:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בלגורוד, רוסיה",
+      "lat": 50.5956,
+      "lon": 36.5873
+     },
+     {
+      "name": "טגאנרוג, רוסיה",
+      "lat": 47.2155,
+      "lon": 38.9284
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12070920-04",
+    "title": "היערכות אירופית ואמריקאית לדיונים על סנקציות והפסקת אש",
+    "summary": "גורמים באירופה ובארצות הברית דנים במנגנונים להסרת סנקציות מרוסיה לאחר הפסקת אש, לצד גיבוש צוותי משא ומתן עתידיים.",
+    "axis": "דיפלומטיה ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T09:10:33+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-07T09:10:33+00:00",
+    "last_update_at": "2026-12-07T09:10:33+00:00",
+    "what_is_not_verified": "לוחות הזמנים וההסכמות המדויקות בין ארצות הברית לאירופה טרם אושרו רשמית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire",
+      "published_at": "2026-12-07T09:10:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסל, בלגיה",
+      "lat": 50.8467,
+      "lon": 4.3525
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12070920-05",
+    "title": "אזהרת נשיא אוקראינה מפני פגיעה בשווקים הפיננסיים של בריטניה",
+    "summary": "נשיא אוקראינה וולודימיר זלנסקי הזהיר במהלך ביקורו בלונדון כי רוסיה מתכננת מתקפות היברידיות נגד השווקים הפיננסיים בבריטניה.",
+    "axis": "דיפלומטיה ולחץ בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T07:41:57+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T07:41:57+00:00",
+    "last_update_at": "2026-12-07T09:14:46+00:00",
+    "what_is_not_verified": "קיומן של תוכניות רוסיות ספציפיות לפגיעה פיננסית אינו מאומת ממקור עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+      "published_at": "2026-12-07T09:14:46+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4192453-zelensky-warns-uk-that-russia-is-planning-hybrid-attacks-on-financial-markets.html",
+      "published_at": "2026-12-07T08:02:00+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T07:41:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לונדון, הממלכה המאוחדת",
+      "lat": 51.5074,
+      "lon": -0.1278
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות על היקף הנפגעים המדויק בצד הרוסי והאוקראיני המדווחים בידי גורמים רשמיים שונים",
+   "קיומן של תוכניות פעולה רוסיות מדויקות לתקיפת השווקים הפיננסיים בבריטניה",
+   "לוחות הזמנים וההיתכנות של מנגנוני הסרת הסנקציות האירופיים"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0801,
+    "unit": "USD",
+    "change_pct": -0.24,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-04T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "פגיעה ביכולות הצבאיות של אוקראינה",
+     "נטרול תשתיות תומכות לחימה"
+    ],
+    "inferred": [
+     "שחיקת התשתיות האזרחיות והכלכליות של אוקראינה",
+     "המשך לחץ צבאי להתקדמות בקרקע"
+    ],
+    "forecast": [
+     "המשך מתקפות אוויריות על ערים ותשתיות אוקראיניות",
+     "הקשחת עמדות במשא ומתן עתידי"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "קבלת ערבויות ביטחוניות מערביות חזקות",
+     "הגנה על ריבונותה ודחיית האיומים הרוסיים"
+    ],
+    "inferred": [
+     "גיוס תמיכה בינלאומית רחבה וסיוע כלכלי וצבאי נוסף",
+     "תגובה צבאית אפשרית כנגד נכסים ימיים ויעדים רוסיים"
+    ],
+    "forecast": [
+     "המשך מאמצים להשגת סיוע צבאי מתקדם",
+     "הידוק שיתוף הפעולה הביטחוני עם בריטניה ואירופה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-07T09:20:01+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+    "accessed_at": "2026-12-07T09:20:01+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire",
+    "accessed_at": "2026-12-07T09:20:01+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066399/",
+    "accessed_at": "2026-12-07T09:20:01+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2230573",
+    "accessed_at": "2026-12-07T09:20:01+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4192453-zelensky-warns-uk-that-russia-is-planning-hybrid-attacks-on-financial-markets.html",
+    "accessed_at": "2026-12-07T09:20:01+00:00"
+   }
+  ]
+ }
+}
