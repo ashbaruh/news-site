@@ -1,84 +1,95 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-07T18:00:00+02:00",
- "generated_at": "2026-12-07T15:40:12+00:00",
+ "slot": "2026-12-08T04:00:00+02:00",
+ "generated_at": "2026-12-08T02:31:08+00:00",
  "model": "gemini-3.5-flash-lite",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12071540-01",
-     "title": "פגיעת עצם בלתי מזוהה במכלית במצר הורמוז",
-     "summary": "המרכז לסחר ימי בריטי דיווח כי מכלית נפגעה מקליע לא מזוהה בדרום מצר הורמוז ללא דיווח על נפגעים או נזק סביבתי.",
+     "id": "IRAN-12080231-01",
+     "title": "הסרת מכליות משיחות",
+     "summary": "משרד האוצר האמריקאי הסיר שמונה מכליות הקשורות לאיראן מרשימת הסנקציות.",
      "axis": "iran",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-07T15:35:15+00:00",
+     "occurred_at": "2026-12-07T23:46:30+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-07T15:35:15+00:00",
-     "last_update_at": "2026-12-07T15:35:15+00:00",
-     "what_is_not_verified": "זהות הקליע שפגע במכלית אינה מאומתת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_0f9d06a7cdd195d4",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-hormuz",
-       "published_at": "2026-12-07T15:35:15+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12071540-02",
-     "title": "פגיעת מוקש במכלית נפט במצר הורמוז",
-     "summary": "חיל הים האיראני דיווח כי מכלית נפט עלתה באש לאחר שפגעה במוקש בעת שחצתה את מצר הורמוז המזרחי.",
-     "axis": "iran",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-07T15:19:22+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-07T15:19:43+00:00",
-     "last_update_at": "2026-12-07T15:19:43+00:00",
-     "what_is_not_verified": "הפרטים המלאים על הנזק וזהות המניחים אינם מאומתים מעבר להודעת חיל הים.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_3f83dc0e75a2d52b",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-tanker-hits-mine-catches-fire-hormuz",
-       "published_at": "2026-12-07T15:19:43+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12071540-03",
-     "title": "הקמת קבוצת תמיכה לביטחון השייט באו\"ם",
-     "summary": "יוון ובחריין הודיעו על הקמת קבוצת ידידות באו\"ם המונה למעלה מעשרים מדינות במטרה לקדם את חופש השייט מים המלח ועד מצר הורמוז.",
-     "axis": "iran",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-07T13:46:31+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-07T13:46:31+00:00",
-     "last_update_at": "2026-12-07T13:46:31+00:00",
-     "what_is_not_verified": "מידת האפקטיביות של הקבוצה בפועל אינה מאומתת.",
+     "first_reported_at": "2026-12-07T23:46:30+00:00",
+     "last_update_at": "2026-12-07T23:46:30+00:00",
+     "what_is_not_verified": "לא מאומת האם הצעד נועד באופן רשמי לגריטת הספינות.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_almonitor",
-       "source_root_id": "fh_4c622cee85ee3dd3",
-       "url": "https://www.al-monitor.com/originals/2026/12/greece-and-bahrain-announce-un-group-friends-freedom-navigation",
-       "published_at": "2026-12-07T13:46:31+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping",
+       "published_at": "2026-12-07T23:46:30+00:00"
       }
      ],
      "places": [
       {
-       "name": "אתונה, יוון",
-       "lat": 37.9756,
-       "lon": 23.7348
+       "name": "לוס אנג'לס, ארצות הברית",
+       "lat": 34.0537,
+       "lon": -118.2428
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12080231-02",
+     "title": "עמדת איראן בנוגע למלחמה",
+     "summary": "שר החוץ האיראני הצהיר כי ארצו אינה מעוניינת במלחמה אך מוכנה להילחם בעוצמה.",
+     "axis": "iran",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T21:15:20+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T21:15:20+00:00",
+     "last_update_at": "2026-12-07T21:15:20+00:00",
+     "what_is_not_verified": "הצהרה דיפלומטית שטיבה המעשי אינו מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-we-do-not-want-war",
+       "published_at": "2026-12-07T21:15:20+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12080231-03",
+     "title": "תקיפות והסלמה מול סעודיה",
+     "summary": "החות'ים דיווחו על פגיעה במגדל בריאד ובמתקן אננירגיה, בעוד סעודיה ביצעה תקיפות בתגובה.",
+     "axis": "iran",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T22:06:31+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-07T22:06:31+00:00",
+     "last_update_at": "2026-12-07T22:06:31+00:00",
+     "what_is_not_verified": "מספר הנפגעים והנזקים המדויקים לא אומתו באופן עצמאי.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+       "published_at": "2026-12-07T22:06:31+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ריאד, סעודיה",
+       "lat": 24.6389,
+       "lon": 46.716
+      },
+      {
+       "name": "אי פראסאן, סעודיה",
+       "lat": 16.7379,
+       "lon": 41.908
       }
      ]
     }
@@ -87,47 +98,24 @@ window.DB.war_brief = {
   "north": {
    "events": [
     {
-     "id": "NORTH-12071540-01",
-     "title": "השמדת מתחם חיזבאללה ותשתית תת-קרקעית בהר דב",
-     "summary": "כוחות צה\"ל השמידו מתחם ותשתית תת-קרקעית של חיזבאללה בהר דב לאחר חקירה מודיעינית ממושכת.",
+     "id": "NORTH-12080231-01",
+     "title": "עימותים בביירות",
+     "summary": "כוחות הביטחון בלבנון הפעילו גז מדמיע לעבר תומכי חיזבאללה שהפגינו וחסמו כבישים במרכז ביירות.",
      "axis": "north",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-07T15:01:19+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-07T15:01:19+00:00",
-     "last_update_at": "2026-12-07T15:01:19+00:00",
-     "what_is_not_verified": "היקף מלוא האמל\"ח שהושמד אינו מפורט במלואו.",
+     "occurred_at": "2026-12-08T00:36:17+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-08T00:36:17+00:00",
+     "last_update_at": "2026-12-08T00:36:17+00:00",
+     "what_is_not_verified": "היקף הנזק והנפגעים המלא אינם מאומתים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_idf",
-       "source_root_id": "or_src_tg_idf",
-       "url": "https://t.me/idf_telegram/25791",
-       "published_at": "2026-12-07T15:01:19+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12071540-02",
-     "title": "ניסיון חסימת גשר הטבעת בביירות",
-     "summary": "פעילי חיזבאללה רעולי פנים ניסו לחסום את גשר הטבעת בביירות באמצעות משאית, אך צבא לבנון התערב ומנע זאת.",
-     "axis": "north",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-07T13:54:48+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-07T13:54:48+00:00",
-     "last_update_at": "2026-12-07T13:54:48+00:00",
-     "what_is_not_verified": "זהותם המדויקת של כלל הפעילים אינה מאומתת רשמית מעבר לדיווחים מהשטח.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_src_tg_carmel",
-       "url": "https://t.me/alexmehacarmel/50241",
-       "published_at": "2026-12-07T13:54:48+00:00"
+       "source_id": "src_anadolu",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-clash-with-security-forces-near-government-headquarters-in-beirut/4151235",
+       "published_at": "2026-12-08T00:36:17+00:00"
       }
      ],
      "places": [
@@ -139,31 +127,54 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "NORTH-12071540-03",
-     "title": "נתוני פצועים מקרב כוחות הביטחון בלבנון",
-     "summary": "שר ההסברה הלבנוני מסר כי יותר מ-115 חיילים ושוטרים נפצעו בימים האחרונים עקב הפרות סדר.",
+     "id": "NORTH-12080231-02",
+     "title": "השמדת מתחם חיזבאללה בהר דב",
+     "summary": "כוחות צה\"ל השמידו מתחם תת-קרקעי של חיזבאללה בהר דב לאחר איסוף מודיעיני ממושך.",
      "axis": "north",
-     "claim_type": "data",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-07T12:03:35+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-07T12:03:35+00:00",
-     "last_update_at": "2026-12-07T12:03:35+00:00",
-     "what_is_not_verified": "חומרת פציעותיהם של כלל אנשי הביטחון אינה מאומתת ממקור רפואי חיצוני.",
+     "occurred_at": "2026-12-07T15:01:19+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T15:01:19+00:00",
+     "last_update_at": "2026-12-07T15:01:19+00:00",
+     "what_is_not_verified": "אין פרטים על נפגעים בצד השני מעבר לדיווח הצבאי.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_tg_idf",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/134902",
-       "published_at": "2026-12-07T12:03:35+00:00"
+       "url": "https://t.me/idf_telegram/25791",
+       "published_at": "2026-12-07T15:01:19+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "NORTH-12080231-03",
+     "title": "פתיחת מיון בבית חולים בסוריה",
+     "summary": "מחלקת המיון בבית החולים הלאומי בדאריא החלה לקבל מטופלים, לצד חתימת חוזה לשיקום המבנה.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-06T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-07T21:12:46+00:00",
+     "last_update_at": "2026-12-07T21:12:46+00:00",
+     "what_is_not_verified": "לוח הזמנים המלא לשיקום אינו מובטח באופן סופי.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_enabbaladi",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://english.enabbaladi.net/archives/2026/12/darayya-hospital-opens-er-full-reopening-expected-in-18-to-24-months/",
+       "published_at": "2026-12-07T21:12:46+00:00"
       }
      ],
      "places": [
       {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
+       "name": "דאריא, סוריה",
+       "lat": 33.4588,
+       "lon": 36.2388
       }
      ]
     }
@@ -172,88 +183,76 @@ window.DB.war_brief = {
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12071540-01",
-     "title": "בריטניה תספק טילי סטורם שדואו לאוקראינה",
-     "summary": "בריטניה הודיעה כי תעביר משלוח גדול של טילי סטורם שדואו לאוקראינה החל מחודש ינואר.",
+     "id": "UKRAINE-12080231-01",
+     "title": "הצעת טראמפ לזלנסקי",
+     "summary": "נשיא ארצות הברית דונלד טראמפ הצהיר כי הוא מוכן להזמין את נשיא אוקראינה לפסגת ה-G20 בתנאי שיסיים את המלחמה.",
      "axis": "ukraine",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-07T14:31:41+00:00",
+     "occurred_at": "2026-12-08T02:22:25+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-07T14:31:41+00:00",
-     "last_update_at": "2026-12-07T15:02:43+00:00",
-     "what_is_not_verified": "לוחות הזמנים המדויקים של הגעת כלל הטילים אינם מפורטים במלואם.",
+     "first_reported_at": "2026-12-08T02:22:25+00:00",
+     "last_update_at": "2026-12-08T02:22:25+00:00",
+     "what_is_not_verified": "האם יתנאי הסיום יתממשו בפועל.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_carmel",
-       "source_root_id": "fh_f4233610c45cea09",
-       "url": "https://t.me/alexmehacarmel/50242",
-       "published_at": "2026-12-07T14:31:41+00:00"
-      },
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "fh_f4233610c45cea09",
-       "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
-       "published_at": "2026-12-07T15:02:43+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50267",
+       "published_at": "2026-12-08T02:22:25+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "לונדון, בריטניה",
-       "lat": 51.5074,
-       "lon": -0.1278
-      }
-     ]
+     "places": []
     },
     {
-     "id": "UKRAINE-12071540-02",
-     "title": "פגישה רשמית בין הנסיך וויליאם לזלנסקי",
-     "summary": "נסיך ויילס, וויליאם, אירח את נשיא אוקראינה ולדימיר זלנסקי בארמון קנזינגטון בלונדון.",
+     "id": "UKRAINE-12080231-02",
+     "title": "סיוע צבאי מהולנד",
+     "summary": "הולנד הודיעה על הקצאת 380 מיליון דולר לסיוע צבאי לאוקראינה באמצעות מימון רכש נשק אמריקאי.",
      "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-07T15:26:00+00:00",
+     "occurred_at": "2026-12-08T02:05:45+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-07T15:26:00+00:00",
-     "last_update_at": "2026-12-07T15:26:00+00:00",
-     "what_is_not_verified": "תוכנם המלא של הדיונים הסגורים לא פורסם במלואו.",
+     "first_reported_at": "2026-12-08T02:05:45+00:00",
+     "last_update_at": "2026-12-08T02:05:45+00:00",
+     "what_is_not_verified": "מועד אספקת אמצעי הלחימה בפועל אינו מפורט.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ukrinform",
-       "source_root_id": "fh_cd2935a405e28612",
-       "url": "https://www.ukrinform.net/rubric-polytics/4192684-prince-william-hosts-president-zelensky-at-kensington-palace-in-first-official-meeting.html",
-       "published_at": "2026-12-07T15:26:00+00:00"
+       "source_id": "src_kyivind",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/we-will-not-leave-ukrainians-out-in-the-cold-netherlands-to-provide-380-million-in-military-aid-to-ukraine/",
+       "published_at": "2026-12-08T02:05:45+00:00"
       }
      ],
      "places": [
       {
-       "name": "לונדון, בריטניה",
-       "lat": 51.5074,
-       "lon": -0.1278
+       "name": "אמסטרדם, הולנד",
+       "lat": 52.3731,
+       "lon": 4.8925
       }
      ]
     },
     {
-     "id": "UKRAINE-12071540-03",
-     "title": "תקיפות רוסיות על תשתיות האנרגיה באוקראינה",
-     "summary": "מאז ספטמבר 2026 ביצעו כוחות רוסיה למעלה מ-1,500 תקיפות על מתקני ייצור חשמל, תחנות משנה וקווי מתח באוקראינה.",
+     "id": "UKRAINE-12080231-03",
+     "title": "שיבוש אירוע חנוכה עקב מתקפת כטבמי\"ם",
+     "summary": "טקס הדלקת חנוכיה בקייב נדחה לאחר ששגרירים ונציגים דיפלומטיים נאלצו להימלט למקלט עקב אזעקות.",
      "axis": "ukraine",
-     "claim_type": "data",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-07T15:08:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-07T15:08:00+00:00",
-     "last_update_at": "2026-12-07T15:08:00+00:00",
-     "what_is_not_verified": "היקף הנזק המדויק לכל אתר ופגיעה בכל תשתית אינם ניתנים לאימות עצמאי מלא.",
+     "occurred_at": "2026-12-07T19:32:58+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T19:32:58+00:00",
+     "last_update_at": "2026-12-07T19:32:58+00:00",
+     "what_is_not_verified": "נזקי המתקפה האווירית עצמה אינם מפורטים במלואם.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ukrinform",
-       "source_root_id": "fh_f407743108def41e",
-       "url": "https://www.ukrinform.net/rubric-economy/4192682-russia-launches-over-1500-attacks-on-ukraines-energy-infrastructure-since-september.html",
-       "published_at": "2026-12-07T15:08:00+00:00"
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50258",
+       "published_at": "2026-12-07T19:32:58+00:00"
       }
      ],
      "places": [
@@ -269,89 +268,94 @@ window.DB.war_brief = {
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12071540-01",
-     "title": "ירוט כטב\"ם חות'י באזור המערבי של סעודיה",
-     "summary": "הקואליציה דיווחה כי יירו והשמידו כטב\"ם ששוגר על ידי המיליציה החות'ית לעבר האזור המערבי.",
+     "id": "YEMEN-12080231-01",
+     "title": "פגיעה במגדל בערב הסעודית ובתחנת כוח",
+     "summary": "החות'ים תקפו גורד שחקים בבירת ערב הסעודית ותחנת כוח באי פרסאן בים האדום.",
      "axis": "yemen",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-07T14:42:33+00:00",
+     "occurred_at": "2026-12-07T22:06:31+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-07T14:42:33+00:00",
-     "last_update_at": "2026-12-07T14:42:33+00:00",
-     "what_is_not_verified": "סוג הכטב\"ם המדויק ויעדו המדויק אינם מפורטים מעבר להודעת הקואליציה.",
+     "first_reported_at": "2026-12-07T22:06:31+00:00",
+     "last_update_at": "2026-12-07T22:06:31+00:00",
+     "what_is_not_verified": "היקף הנזק המלא והנפגעים אינם מאומתים במלואם מעבר לדיווחים הרשמיים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_saba_aden",
-       "source_root_id": "fh_652548e2fdf9e3cf",
-       "url": "https://www.sabanew.net/viewstory/157301",
-       "published_at": "2026-12-07T14:42:33+00:00"
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+       "published_at": "2026-12-07T22:06:31+00:00"
       }
      ],
      "places": [
       {
-       "name": "ריאד, סעודיה",
+       "name": "ריאד",
+       "lat": 24.6389,
+       "lon": 46.716
+      },
+      {
+       "name": "אי פרסאן",
+       "lat": 16.7379,
+       "lon": 41.908
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12080231-02",
+     "title": "יירוט טיל בליסטי מעל ריאד",
+     "summary": "הקואליציה בהובלת סעודיה הודיעה כי יירו והשמידו טיל בליסטי ששוגר לעבר ריאד.",
+     "axis": "yemen",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-07T21:02:48+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-07T21:02:48+00:00",
+     "last_update_at": "2026-12-07T21:02:48+00:00",
+     "what_is_not_verified": "זהות המשגר המדויקת מלבד הטענה על שיגור חות'י.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh",
+       "published_at": "2026-12-07T21:02:48+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ריאד",
        "lat": 24.6389,
        "lon": 46.716
       }
      ]
     },
     {
-     "id": "YEMEN-12071540-02",
-     "title": "הוצאה לפועל של מתקפה חות'ית בריאד",
-     "summary": "החות'ים הוציאו לפועל תקיפה שכוונתה הייתה לעבר מגדל אלפיציליה בריאד בירת סעודיה, בהתאם לאיומים קודמים.",
+     "id": "YEMEN-12080231-03",
+     "title": "תקיפות אוויריות בסעודיה ובתימן",
+     "summary": "החות'ים דיווחו כי תקיפות אוויריות סעודיות בתימן הרגו תשעה בני אדם בעקבות הפגיעה בריאד.",
      "axis": "yemen",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-07T13:22:44+00:00",
+     "occurred_at": "2026-12-07T21:30:26+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-07T13:22:44+00:00",
-     "last_update_at": "2026-12-07T13:22:44+00:00",
-     "what_is_not_verified": "מידת הנזק המדויקת שנגרמה למגדל עצמו אינה מפורטת באופן מלא.",
+     "first_reported_at": "2026-12-07T21:30:26+00:00",
+     "last_update_at": "2026-12-07T21:30:26+00:00",
+     "what_is_not_verified": "מספר הנפגעים המדויק והנזק מבוסס על דיווחי התקשורת החות'ית בלבד.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_src_tg_abualiexpress",
-       "url": "https://t.me/abualiexpress/134903",
-       "published_at": "2026-12-07T13:22:44+00:00"
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+       "published_at": "2026-12-07T21:30:26+00:00"
       }
      ],
      "places": [
       {
-       "name": "ריאד, סעודיה",
-       "lat": 24.6389,
-       "lon": 46.716
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12071540-03",
-     "title": "גינוי ממשלת תימן את התקיפות החות'יות",
-     "summary": "ממשלת תימן גינתה בחריפות את המשך ההתקפות של המיליציות החות'יות נגד סעודיה.",
-     "axis": "yemen",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-07T14:02:15+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-07T14:02:15+00:00",
-     "last_update_at": "2026-12-07T14:02:15+00:00",
-     "what_is_not_verified": "אין צעדים נוספים שפורטו בהודעת הגינוי מעבר להצהרה הרשמית.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "fh_bb55ed49dc9d04dd",
-       "url": "https://www.sabanew.net/viewstory/157294",
-       "published_at": "2026-12-07T14:02:15+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "עדן, תימן",
-       "lat": 12.7896,
-       "lon": 45.0285
+       "name": "צנעא",
+       "lat": 15.3539,
+       "lon": 44.2059
       }
      ]
     }
