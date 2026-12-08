@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-08T08:17:19+00:00",
-  "fetched_at": "2026-12-08T08:17:19+00:00"
+  "checked_at": "2026-12-08T09:17:16+00:00",
+  "fetched_at": "2026-12-08T09:17:16+00:00"
  },
  "animals": {
   "data": [
@@ -42,8 +42,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T08:17:28+00:00",
-  "fetched_at": "2026-12-08T08:17:28+00:00"
+  "checked_at": "2026-12-08T09:17:27+00:00",
+  "fetched_at": "2026-12-08T09:17:27+00:00"
  },
  "av_en": {
   "data": [
@@ -77,10 +77,10 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T08:17:29+00:00",
-  "fetched_at": "2026-12-08T08:17:29+00:00"
+  "checked_at": "2026-12-08T09:17:28+00:00",
+  "fetched_at": "2026-12-08T09:17:28+00:00"
  },
- "generated_at": "2026-12-08T08:17:29+00:00",
+ "generated_at": "2026-12-08T09:17:28+00:00",
  "globes": {
   "data": {
    "top": [
@@ -97,9 +97,19 @@
    ],
    "market": [
     {
-     "title": "עליות בפתיחת המסחר בתל אביב, בהובלת מניות הביטוח והבנקים",
+     "title": "עליות חדות בתל אביב בהובלת מניות הבנקים והביטוח",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566622",
-     "date": "2026-12-08T08:02:00+00:00"
+     "date": "2026-12-08T09:15:00+00:00"
+    },
+    {
+     "title": "אתם מתמקדים ב-10% הלא נכונים: מה הנתון החשוב בקרנות האג\"ח הפופולריות?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566605",
+     "date": "2026-12-08T08:47:00+00:00"
+    },
+    {
+     "title": "עליות באירופה; החוזים העתידיים על וול סטריט ירוקים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566643",
+     "date": "2026-12-08T08:13:00+00:00"
     },
     {
      "title": "עסקת ענק בתחום התרופות; בתפקיד חברת הפארמה – מדיסון הישראלית",
@@ -117,11 +127,6 @@
      "date": "2026-12-08T05:46:00+00:00"
     },
     {
-     "title": "מצב השווקים: עליות באסיה, ובנק ההשקעות שצופה ראלי בוול סטריט",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566643",
-     "date": "2026-12-08T04:57:00+00:00"
-    },
-    {
      "title": "דרישת כופר חריגה: שלמו 80 מיליון דולר תוך 20 יום",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566653",
      "date": "2026-12-08T04:15:00+00:00"
@@ -132,7 +137,7 @@
      "date": "2026-12-08T03:54:00+00:00"
     },
     {
-     "title": "ההימור של עמוס לוזון: עשוי לרכוש מדוראד טורבינת גז במיליארד שקל",
+     "title": "מדוע עמוס לוזון מהמר במיליארד שקל על טורבינת גז?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566612",
      "date": "2026-12-08T03:53:00+00:00"
     },
@@ -187,11 +192,6 @@
      "date": "2026-12-07T12:01:00+00:00"
     },
     {
-     "title": "איזה מדד הניב הכי הרבה תשואה: האם תצליחו לענות על חידון ההשקעות?",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566447",
-     "date": "2026-12-07T11:15:00+00:00"
-    },
-    {
      "title": "מה באמת היה במטוסים? הטענות נגד חברות התעופה הישראליות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566540",
      "date": "2026-12-07T10:35:00+00:00"
@@ -200,17 +200,12 @@
      "title": "אחרי השבוע הגרוע ביותר מזה ארבע שנים: הביטקוין מזנק ב־9%. האם המגמה התהפכה?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566536",
      "date": "2026-12-07T09:37:00+00:00"
-    },
-    {
-     "title": "זו לא הפעם הראשונה שהביטקוין צולל בעשרות אחוזים. אבל הפעם גם מפתחי המטבע חוששים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566485",
-     "date": "2026-12-07T04:03:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-08T08:17:20+00:00",
-  "fetched_at": "2026-12-08T08:17:20+00:00"
+  "checked_at": "2026-12-08T09:17:17+00:00",
+  "fetched_at": "2026-12-08T09:17:17+00:00"
  },
  "ifa": {
   "data": [
@@ -1854,8 +1849,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T08:17:21+00:00",
-  "fetched_at": "2026-12-08T08:17:21+00:00"
+  "checked_at": "2026-12-08T09:17:18+00:00",
+  "fetched_at": "2026-12-08T09:17:18+00:00"
  },
  "tv": {
   "data": [
@@ -2533,8 +2528,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T08:17:22+00:00",
-  "fetched_at": "2026-12-08T08:17:22+00:00"
+  "checked_at": "2026-12-08T09:17:20+00:00",
+  "fetched_at": "2026-12-08T09:17:20+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2674,12 +2669,19 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-08T08:17:22+00:00",
-  "fetched_at": "2026-12-08T08:17:22+00:00"
+  "checked_at": "2026-12-08T09:17:20+00:00",
+  "fetched_at": "2026-12-08T09:17:20+00:00"
  },
  "ai": {
   "data": {
    "news": [
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/apptor-ai-raises-7m-seed/",
+     "date": "2026-12-08T07:01:47+00:00",
+     "launch": false,
+     "title": "4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר"
+    },
     {
      "source": "Google",
      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -2690,18 +2692,17 @@
      "translated_by": "mymemory"
     }
    ],
-   "candidates": 1,
+   "candidates": 5,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind",
-    "גיקטיים"
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 358,
+     "likes": 360,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -2722,7 +2723,7 @@
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 536,
+     "likes": 537,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2743,14 +2744,14 @@
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 302,
+     "likes": 303,
      "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 41,
+     "likes": 42,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
@@ -2764,18 +2765,27 @@
      "title": "The Ultimate MoE Training Handbook",
      "desc_en": "A hands-on guide to training Mixture-of-Experts models",
      "desc_he": "מדריך מעשי להכשרת דגמי Mixture-of-Experts",
-     "likes": 913,
+     "likes": 915,
      "link": "https://huggingface.co/spaces/huggingface/moe-blogpost"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-08T08:17:27+00:00",
-  "fetched_at": "2026-12-08T08:17:27+00:00"
+  "checked_at": "2026-12-08T09:17:27+00:00",
+  "fetched_at": "2026-12-08T09:17:27+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "קשה להאמין: הדירוג של דני אבדיה ברשימת המועמדים ל-MVP",
+     "link": "https://sports.walla.co.il/item/3878826",
+     "date": "2026-12-08T09:40:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
     {
      "title": "דני וולף כיכב בניצחון ברוקלין עם 22 ו-10: \"המחבר המושלם\"",
      "link": "https://sports.walla.co.il/item/3878847",
@@ -2900,15 +2910,6 @@
      "source": "וואלה",
      "players": [
       "דני אבדיה"
-     ]
-    },
-    {
-     "title": "באנגליה תוהים: האם ווסטהאם תוותר על מנור סולומון כבר בינואר?",
-     "link": "https://sports.walla.co.il/item/3878667",
-     "date": "2026-12-06T09:03:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "מנור סולומון"
      ]
     }
    ],
@@ -3112,8 +3113,8 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-08T08:17:26+00:00",
-  "fetched_at": "2026-12-08T08:17:26+00:00"
+  "checked_at": "2026-12-08T09:17:23+00:00",
+  "fetched_at": "2026-12-08T09:17:23+00:00"
  },
  "idf": {
   "data": [
@@ -3143,60 +3144,59 @@
     "date": "2026-12-06T10:54:42+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-08T08:17:26+00:00",
-  "fetched_at": "2026-12-08T04:17:23+00:00"
+  "ok": true,
+  "checked_at": "2026-12-08T09:17:23+00:00",
+  "fetched_at": "2026-12-08T09:17:23+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-08T08:13:00+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "newest": "2026-12-08T08:58:00+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-08T08:02:00+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "newest": "2026-12-08T09:15:00+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-08T07:30:00+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "newest": "2026-12-08T08:47:00+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
-    "newest": "2026-12-08T08:19:00+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "newest": "2026-12-08T09:40:00+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-07T22:57:00+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-08T06:50:00+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "newest": "2026-12-08T09:30:00+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-08T08:06:00+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "newest": "2026-12-08T09:07:00+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-08T03:45:00+00:00",
-    "seen_at": "2026-12-08T04:17:29+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3208,35 +3208,35 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-07T18:00:00+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-08T07:01:47+00:00",
-    "seen_at": "2026-12-08T07:17:38+00:00",
+    "newest": "2026-12-08T09:12:23+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-07T14:30:05+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-07T23:00:00+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-08T06:51:56+00:00",
-    "seen_at": "2026-12-08T08:17:29+00:00",
+    "seen_at": "2026-12-08T09:17:28+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-08T08:17:29+00:00"
+  "checked_at": "2026-12-08T09:17:28+00:00"
  },
  "health_news": {
   "data": [
@@ -3392,7 +3392,7 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T08:17:26+00:00",
-  "fetched_at": "2026-12-08T08:17:26+00:00"
+  "checked_at": "2026-12-08T09:17:24+00:00",
+  "fetched_at": "2026-12-08T09:17:24+00:00"
  }
 }
