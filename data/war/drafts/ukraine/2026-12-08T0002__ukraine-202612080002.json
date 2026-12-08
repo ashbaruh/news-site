@@ -1,0 +1,312 @@
+{
+ "status": "draft",
+ "received_sha256_12": "8455f73d288e",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "initial": 7
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-08T00:02:43+00:00",
+  "window": {
+   "from": "2026-12-07T00:02:43+00:00",
+   "to": "2026-12-08T00:02:43+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202612080002"
+  },
+  "summary": "הלחימה באוקראינה נמשכת בעצימות גבוהה בדונבאס ובגזרות נוספות, לצד תקיפות אוויריות בלתי פוסקות מצד רוסיה והתמודדות עם משברי דלק וכלכלה פנימיים. במקביל, בעלות הברית המערביות ממשיכות לספק חבילות חימוש וסיוע כלכלי, בזמן שמנהיגי ארה\"ב מזהירים מפני עצירת סיוע בשל משבר תקציבי אפשרי.",
+  "fronts": [
+   {
+    "name": "חזית דונבאס (דונצק, פוקרובסק, לימאן)",
+    "status": "פעילה ועקובה מדם, קרבות עזים ולחץ רוסי מתמשך"
+   },
+   {
+    "name": "חזית חרקוב וצפון סלובוז'נסק",
+    "status": "פעילה, ניסיונות חציית גבול והדיפת כוחות"
+   },
+   {
+    "name": "חזית זפורוז'יה",
+    "status": "פעילה עם תקיפות כטב\"מים והיתקלויות מקומיות"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12080002-01",
+    "title": "ניטרול חיילים רוסים שניסו לחצות את הגבול",
+    "summary": "כוחות חטיבת 'גארט' ניטרלו למעלה מ-50 חיילים רוסים שניסו לחצות את הגבול בגזרת סלובוז'נסק הדרומית.",
+    "axis": "חזית הקרקע",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T19:58:00+00:00",
+    "last_update_at": "2026-12-07T19:58:00+00:00",
+    "what_is_not_verified": "היקף הנפגעים המלא אינו מאומת ממקור נייטרלי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_b575ef460d812709",
+      "url": "https://www.ukrinform.net/rubric-ato/4192778-more-than-50-russian-troops-attempting-to-cross-border-neutralised-in-kharkiv-region.html",
+      "published_at": "2026-12-07T19:58:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז חרקוב, אוקראינה",
+      "lat": 50.0323,
+      "lon": 36.2188
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12080002-02",
+    "title": "הרוגים ופצועים בתקיפת כטב\"ם בזפורוז'יה",
+    "summary": "סגן רופא ראשי של בית חולים נהרגה בתקיפת כטב\"ם באוקראינה, ובעלה נפצע.",
+    "axis": "התקפות אוויריות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T20:16:01+00:00",
+    "last_update_at": "2026-12-07T20:16:01+00:00",
+    "what_is_not_verified": "זהות המפעיל המדויקת של הכטב\"ם אינה מפורטת מעבר לדיווח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_tass",
+      "url": "https://tass.com/politics/2230951",
+      "published_at": "2026-12-07T20:16:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12080002-03",
+    "title": "פגיעה במטוס תובלה אוקראיני לפי מקורות חות'ים",
+    "summary": "מקורות חות'ים טענו כי פגעו במטוס תובלה אוקראיני שהוביל כטב\"מים בערב הסעודית.",
+    "axis": "זירת תמיכה בינלאומית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T20:43:12+00:00",
+    "last_update_at": "2026-12-07T20:43:12+00:00",
+    "what_is_not_verified": "הטענה לא מאומתת ומבוססת על מקורות חות'ים בלבד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50263",
+      "published_at": "2026-12-07T20:43:12+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12080002-04",
+    "title": "טקס הדלקת חנוכייה בקייב בהשתתפות שגרירים",
+    "summary": "שגרירים ודיפלומטים נמלטו למקלט בעקבות אזעקות נגד מתקפת כטב\"מים רוסית במהלך טקס הדלקת חנוכייה בכיכר מידאן בקייב.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T19:32:58+00:00",
+    "last_update_at": "2026-12-07T19:32:58+00:00",
+    "what_is_not_verified": "פרטים מדויקים על מספר הכטב\"מים ששיגרה רוסאי באירוע זה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50258",
+      "published_at": "2026-12-07T19:32:58+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12080002-05",
+    "title": "הקצאת סיוע צבאי מההולנדים לרכישת נשק אמריקאי",
+    "summary": "הולנד הקצתה 350 מיליון אירו לרכישת נשק אמריקאי עבור אוקראינה במסגרת תוכנית נאט\"ו.",
+    "axis": "סיוע צבאי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T17:06:00+00:00",
+    "last_update_at": "2026-12-07T17:06:00+00:00",
+    "what_is_not_verified": "מועד אספקת הנשק בפועל לשטח אינו ידוע במדויק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_6c9f333e17b15e13",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066534/",
+      "published_at": "2026-12-07T17:06:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "האג, הולנד",
+      "lat": 52.08,
+      "lon": 4.3113
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12080002-06",
+    "title": "הסכם חתימה על הפקת אורניום באוקראינה עם גרמניה",
+    "summary": "חברת האדס הגרמנית חתמה על הסכם להפקת אורניום באוקראינה בהשתתפות משרדי אנרגיה משני הצדדים.",
+    "axis": "כלכלה ואנרגיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T18:04:21+00:00",
+    "last_update_at": "2026-12-07T18:04:21+00:00",
+    "what_is_not_verified": "לוח הזמנים המלא ליישום ההסכם בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_tass",
+      "url": "https://tass.com/economy/2230917",
+      "published_at": "2026-12-07T18:04:21+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12080002-07",
+    "title": "הגבלות על מכירת דלק בתחנות דלק ברוסיה",
+    "summary": "חברות דלק ברוסיה, בהן טטנפט וגזפרום נפט, החלו להטיל הגבלות ומכסות על מכירת בנזין ללקוחות עקב מחסור.",
+    "axis": "כלכלה וסנקציות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-07T19:41:23+00:00",
+    "last_update_at": "2026-12-07T19:41:23+00:00",
+    "what_is_not_verified": "היקף הנזק המלא למשק הרוסי כתוצאה מהמחסור",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_msk1_meduza",
+      "url": "https://meduza.io/en/news/2026/12/07/first-gazprom-neft-now-tatneft-another-major-russian-gas-station-chain-starts-rationing-fuel-again",
+      "published_at": "2026-12-07T19:41:23+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות חות'ים על פגיעה במטוס תובלה אוקראיני בערב הסעודית",
+   "אמיתות ומשמעות תמליל השיחה המזוייף בין מקרון לברנהה שהועלה על ידי שליחי ארה\"ב",
+   "מספר אבדות מדויק של צבא רוסיה מעבר להערכות העיתונאיות וההכחשות הרוסיות"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0865,
+    "unit": "USD",
+    "change_pct": 0.59,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-07T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "החזרת כל השטחים בשליטה רוסית",
+     "השגת ערבויות ביטחוניות לאחר המלחמה והגנה מפני תקיפות"
+    ],
+    "inferred": [
+     "שמירת תמיכה צבאית וכלכלית מצד המערב כדי למנוע קריסה מול הלחץ הרוסי",
+     "פגיעה בתשתיות האנרגיה והכלכלה של רוסיה כדי להחליש את יכולת הלחימה שלה"
+    ],
+    "forecast": [
+     "המשך הסתמכות על חימוש מתקדם מבריטניה ומדינות אירופה להגנה אווירית",
+     "התמודדות קשה בחודשי החורף מול התגברות התקיפות הרוסיות על תשתיות"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "המשך 'המבצע הצבאי המיוחד' עד להשגת היעדים"
+    ],
+    "inferred": [
+     "הפעלת לחץ מסיבי במספר גזרות כדי לשחוק את הצבא האוקראיני ואת עמידות העורף",
+     "שימוש בלוחמה היברידית ותעמולה כדי לנסות לסדוק את האחדות בין אוקראינה למדינות המערב"
+    ],
+    "forecast": [
+     "הגברת התקיפות נגד מתקנים אזרחיים ולוגיסטיים באוקראינה בחודשי החורף",
+     "המשך הטלת צעדי חיסוי והסתרת נתונים כלכליים רגישים בתוך רוסיה"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "איום בהפסקת סיוע חוץ והסגת כוחות מאירופה אם ייווצר שיתוק ממשלתי (Shutdown)"
+    ],
+    "inferred": [
+     "ניסיון לדחוף את הצדדים למשא ומתן באמצעות לחץ דיפלומטי משתנה",
+     "התלבטות פנימית בנוגע להיקף המעורבות והמימון המושקעים במערכה"
+    ],
+    "forecast": [
+     "תלות המדיניות בהכרעות הקונגרס בנוגע לתקציב והשבתת הממשל הצפויה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/07/first-gazprom-neft-now-tatneft-another-major-russian-gas-station-chain-starts-rationing-fuel-again",
+    "accessed_at": "2026-12-08T00:02:43+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066534/",
+    "accessed_at": "2026-12-08T00:02:43+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/economy/2230917",
+    "accessed_at": "2026-12-08T00:02:43+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50258",
+    "accessed_at": "2026-12-08T00:02:43+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4192778-more-than-50-russian-troops-attempting-to-cross-border-neutralised-in-kharkiv-region.html",
+    "accessed_at": "2026-12-08T00:02:43+00:00"
+   }
+  ]
+ }
+}

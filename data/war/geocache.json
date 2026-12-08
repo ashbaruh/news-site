@@ -2351,6 +2351,7 @@
 37.6175
 ],
 "mount dov, israel": null,
+"mount dov, israel/lebanon": null,
 "mount dov, lebanon": null,
 "mount hermon foothills, israel": null,
 "mount hermon, syria": [
@@ -3421,6 +3422,10 @@
 33.8131,
 35.9903
 ],
+"the hague, netherlands": [
+52.08,
+4.3113
+],
 "the pentagon, united states": [
 38.8733,
 -77.0553
@@ -3746,6 +3751,7 @@
 47.8508,
 35.1183
 ],
+"zaporozhye region, ukraine": null,
 "zar'it, israel": [
 33.0996,
 35.2886

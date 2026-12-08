@@ -1,0 +1,412 @@
+{
+ "status": "draft",
+ "received_sha256_12": "39b403d63a81",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 4,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-07T23:59:46+00:00",
+  "window": {
+   "from": "2026-12-06T23:59:46+00:00",
+   "to": "2026-12-07T23:59:46+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612072359"
+  },
+  "summary": "העימות בין איראן לבין ארה\"ב וישראל מתמקד בהסלמה בנתיבי השיט במצר הורמוז, לצד חילופי מהלומות בין שלוחת החות'ים לבין ערב הסעודית. במקביל, הלחץ הכלכלי על טהרן מתהדק באמצעות אכיפת גבולות נגד הברחות בעיראק, בשעה שמתרבים האיומים ההדדיים על רקע פוטנציאל פיתוח הנשק הגרעיני האיראני. ברקע הדברים עולה שאלת המוכנות והתזמון של פעולה צבאית ישראלית-אמריקאית ישירה מול טהרן.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ",
+    "status": "מתיחות צבאית גבוהה עקב שיגורי טילים, כטב\"מים ופגיעה במכליות"
+   },
+   {
+    "name": "החזית התימנית-סעודית",
+    "status": "הסלמה בתקיפות טילים של החות'ים לעבר יעדים אסטרטגיים בסעודיה"
+   },
+   {
+    "name": "ציר עיראק-איראן",
+    "status": "חיכוך סביב ניסיונות בלימת הברחות נפט ביוזמת ארה\"ב ובגדאד"
+   },
+   {
+    "name": "חזית הגרעין והעימות הישיר",
+    "status": "לוחמה פסיכולוגית והצהרות מאיימות על חידוש לחימה אפשרי והסרת איסורי גרעין"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12072359-01",
+    "title": "הפלת מטוס קרב אמריקאי מסוג F-16 באש ידידותית במצר הורמוז",
+    "summary": "מטוס קרב אמריקאי מדגם F-16 הופל במצר הורמוז עקב זיהוי שגוי ופגיעה מכלי טיס אמריקאי אחר, על רקע איומי כטב\"מים וטילים מצד משמרות המהפכה של איראן לעבר שיט מסחרי וכוחות ארה\"ב. הטייס נפלט בשלום וחולץ על ידי סירת כטב\"ם.",
+    "axis": "מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-06T23:12:36+00:00",
+    "last_update_at": "2026-12-07T19:46:33+00:00",
+    "what_is_not_verified": "פרטי התחקיר המלאים של צבא ארה\"ב טרם הושלמו",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/vance-us-not-major-combat-operations-iran-after-downed-jet-near-hormuz-strait",
+      "published_at": "2026-12-07T19:46:33+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T10:49:32+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "published_at": "2026-12-06T23:12:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12072359-02",
+    "title": "פגיעת קליע בלתי מזוהה במכלית גז טבעי נוזלי ליד עומאן",
+    "summary": "סוכנות הסחר הימי הבריטית דיווחה כי מכלית גז טבעי נוזלי נפגעה מקליע לא מזוהה ועלתה באש בעת שחלפה במצר הורמוז סמוך לעומאן. לא דווח על נפגעים או נזק סביבתי, אך הבעירה טרם כובתה במלואה.",
+    "axis": "מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-07T20:21:47+00:00",
+    "last_update_at": "2026-12-07T20:21:47+00:00",
+    "what_is_not_verified": "זהות המשגר ומקור הקליע שפגע במכלית אינם ידועים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_ukmto",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-lng-tanker-hit-unknown-projectile-hormuz",
+      "published_at": "2026-12-07T20:21:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז, עומאן",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12072359-03",
+    "title": "הסרת שמונה מכליות נפט הקשורות לאיראן מרשימת הסנקציות האמריקאית",
+    "summary": "משרד האוצר האמריקאי גרע שמונה מכליות הקשורות לאיראן או לקבוצות המזוהות עמה מרשימת העיצומים, צעד שנראה כמכשיר את גריטתן לאחר שנתוני ספנות הראו כי אינן פעילות עוד.",
+    "axis": "סנקציות וכלכלה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T23:46:30+00:00",
+    "last_update_at": "2026-12-07T23:46:30+00:00",
+    "what_is_not_verified": "משרד האוצר של ארה\"ב לא מסר תגובה רשמית מיידית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping",
+      "published_at": "2026-12-07T23:46:30+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12072359-04",
+    "title": "אמירות שר החוץ האיראני בנושא הגרעין והאפשרות לעימות",
+    "summary": "שר החוץ של איראן, עבאס עראקצ'י, טען כי פגיעה במנהיג העליון ביטלה את פסק ההלכה שאסר על פיתוח נשק גרעיני, תוך שהוא מזהיר כי מלחמה עלולה לפרוץ מחדש אך מביע נכונות להסכם ומדגיש שארצו אינה מעוניינת בעימות.",
+    "axis": "הגרעין האיראני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T19:00:17+00:00",
+    "last_update_at": "2026-12-07T21:15:20+00:00",
+    "what_is_not_verified": "סטטוס פסק ההלכה בפועל באיראן אינו מאומת מעבר לדברי השר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_1087c30655de5a40",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-we-do-not-want-war",
+      "published_at": "2026-12-07T21:15:20+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_1087c30655de5a40",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22017419",
+      "published_at": "2026-12-07T20:53:32+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "fh_1087c30655de5a40",
+      "url": "https://www.iranintl.com/en/202612073387",
+      "published_at": "2026-12-07T19:00:17+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12072359-05",
+    "title": "התקפות טילים וכטב\"מים של החות'ים על יעדים בסעודיה",
+    "summary": "החות'ים בתימן שיגרו טילים לעבר גורד שחקים בריאד ותחנת כוח באי פרסאן בים האדום, וביצעו סדרת מתקפות נוספת. מערכות ההגנה יירטו טיל נוסף מעל ריאד, ונטען כי בתקיפות מנגד נהרגו תשעה בני אדם.",
+    "axis": "שלוחות איראן (תימן/המפרץ)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-07T21:30:26+00:00",
+    "last_update_at": "2026-12-07T22:31:26+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק ומידת הפגיעה המלאה בתשתיות אינם מאומתים באופן עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-intercepted-five-saudi-drones-targeting-civilians",
+      "published_at": "2026-12-07T22:31:26+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published_at": "2026-12-07T22:06:31+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+      "published_at": "2026-12-07T21:30:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "איי פרסאן, סעודיה",
+      "lat": 16.7379,
+      "lon": 41.908
+     },
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12072359-06",
+    "title": "האשמות פוליטיות בישראל סביב תקיפה אפשרית באיראן",
+    "summary": "שר הביטחון ישראל כ\"ץ ושר האוצר בצלאל סמוטריץ' טענו כי גדי איזנקוט מיהר להכריז על הקמת ממשלה כדי לסכל פעולה צבאית משותפת של ישראל וארה\"ב נגד איראן. הנשיא הרצוג וסביבת איזנקוט הכחישו טענות אלו.",
+    "axis": "ישראל - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T08:36:22+00:00",
+    "last_update_at": "2026-12-07T17:59:22+00:00",
+    "what_is_not_verified": "האם אכן בוטלה או הוקפאה תוכנית תקיפה קונקרטית, או שמדובר בוויכוח פוליטי פנימי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/sk9aupnxql",
+      "published_at": "2026-12-07T17:59:22+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95266",
+      "published_at": "2026-12-07T11:45:04+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95262",
+      "published_at": "2026-12-07T09:07:11+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134892",
+      "published_at": "2026-12-07T08:36:22+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12072359-07",
+    "title": "אכיפת גבולות בעיראק לסיכול הברחות נפט לאיראן בגיבוי ארה\"ב",
+    "summary": "ממשלת עיראק הורתה על סגירת מעברי גבול והידוק הפיקוח כדי לחסום הברחת נפט לאיראן, כחלק מהיוזמה האמריקאית 'כוח משימה שער ברזל' לצמצום הכנסותיה של טהרן.",
+    "axis": "סנקציות וכלכלה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-26T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-07T16:24:46+00:00",
+    "last_update_at": "2026-12-07T16:24:46+00:00",
+    "what_is_not_verified": "מידת הירידה בפועל בנפח הנפט המוברח טרם הוכחה בנתונים רשמיים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_fdd",
+      "source_root_id": "or_fdd",
+      "url": "https://www.fdd.org/analysis/policy-briefs/consternation-in-iran-over-iraqi-border-control-measures/",
+      "published_at": "2026-12-07T16:24:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סולימאניה, עיראק",
+      "lat": 35.5571,
+      "lon": 45.4426
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות שר הביטחון הישראלי לפיהן סוכל מבצע תקיפה צבאי מיידי באיראן עקב התפתחויות פוליטיות",
+   "ההכרזה האיראנית על פקיעת פסק ההלכה הדתי האוסר על פיתוח נשק גרעיני",
+   "הגורם ששיגר את הקליע שפגע במכלית הגז הטבעי במצר הורמוז",
+   "מספר הנפגעים המדויק מתקיפות החות'ים ומתקיפות התגובה בסעודיה ובתימן"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2968,
+    "unit": "ILS",
+    "change_pct": 0.34,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-07T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "להביא להסרת הסנקציות הכלכליות ולסיום מצב המלחמה",
+     "להגיע להסכם המבטיח שלום אמיתי תוך שמירה על כושר תגובה צבאי"
+    ],
+    "inferred": [
+     "הרתעת ארה\"ב וישראל מתקיפה באמצעות איום מרומז ביכולות גרעיניות ושיבוש תנועת השיט במצר הורמוז",
+     "שימור רשת הברחות הנפט בעיראק להפחתת הלחץ הכלכלי"
+    ],
+    "forecast": [
+     "איראן תמשיך להשתמש במיליציות אזוריות ובאיומים ימיים כמנוף לחץ על המערב לקראת חידוש אפשרי של מו\"מ"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "מניעת השגת נשק גרעיני על ידי איראן",
+     "צמצום הכנסות הנפט של איראן לאפס"
+    ],
+    "inferred": [
+     "הגבלת החיכוך הישיר לעצימות מבוקרת ללא גלישה למערכה מלחמתית כוללת",
+     "חניקת עורקי הסחר וההברחות האיראניים באזור המפרץ ועיראק"
+    ],
+    "forecast": [
+     "ארה\"ב תגביר את ההגנה הימית והסנקציות הכלכליות אך תימנע מהנחתת מכה יזומה נרחבת בטווח המיידי"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת הגעה של איראן ליכולת גרעינית צבאית"
+    ],
+    "inferred": [
+     "חתירה לתקיפה משותפת עם ארה\"ב נגד מתקני הגרעין האיראניים",
+     "היערכות לפעולה צבאית מהירה כנגד איראן על רקע שינויי שלטון פנימיים"
+    ],
+    "forecast": [
+     "ישראל תמשיך ללחוץ על הממשל האמריקאי לאשר או להוביל תקיפה צבאית מתואמת מול מתקני הגרעין באיראן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+    "accessed_at": "2026-12-07T23:59:46+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-07T23:59:46+00:00"
+   },
+   {
+    "source_id": "src_fdd",
+    "url": "https://www.fdd.org/analysis/policy-briefs/consternation-in-iran-over-iraqi-border-control-measures/",
+    "accessed_at": "2026-12-07T23:59:46+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "accessed_at": "2026-12-07T23:59:46+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612073387",
+    "accessed_at": "2026-12-07T23:59:46+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22017419",
+    "accessed_at": "2026-12-07T23:59:46+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-intercepted-five-saudi-drones-targeting-civilians",
+    "accessed_at": "2026-12-07T23:59:46+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134892",
+    "accessed_at": "2026-12-07T23:59:46+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95262",
+    "accessed_at": "2026-12-07T23:59:46+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/sk9aupnxql",
+    "accessed_at": "2026-12-07T23:59:46+00:00"
+   }
+  ]
+ }
+}

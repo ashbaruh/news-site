@@ -1,0 +1,303 @@
+{
+ "status": "draft",
+ "received_sha256_12": "5c975063bced",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "verified": 2,
+   "initial": 1,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-08T00:03:56+00:00",
+  "window": {
+   "from": "2026-12-07T00:03:56+00:00",
+   "to": "2026-12-08T00:03:56+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612080003"
+  },
+  "summary": "הזזרה הצפונית עומדת בסימן עימות פוליטי ומעשי חריף בלבנון בין הממשלה לבין חיזבאללה סביב דרישות פירוק מנשק וצעדי אכיפה משפטיים, לողות המשך פעילות צבאית של ישראל מול תשתיות הארגון. במקביל, סוריה מציינת שנתיים לנפילת משטר אסד תוך התמודדות עם מתיחויות פנימיות, אתגרים ביטחוניים בגבולות וניסיונות ייצוב שלטוני וכלכלי.",
+  "fronts": [
+   {
+    "name": "החזית הלבנונית",
+    "status": "פעיל - עימותים פוליטיים, הפגנות המונים ופעילות צבאית בין ישראל לחיזבאללה"
+   },
+   {
+    "name": "החזית הסורית",
+    "status": "פעיל - מתיחות גבול ומאבק ביטחוני פנימי שנתיים לאחר נפילת משטר אסד"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12080003-01",
+    "title": "הפגנות ועימותים בביירות סביב דרישות לפירוק חיזבאללה",
+    "summary": "תומכי חיזבאללה חסמו דרכים, הדליקו צמיגים וזיקוקים ועימתו עם כוחות הביטחון בביירות על רקע צעדי הממשלה נגד הארגון והפניית חשודים למועצת המשפטים.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-07T11:37:55+00:00",
+    "last_update_at": "2026-12-07T22:06:12+00:00",
+    "what_is_not_verified": "זהותם המלאה של כל המעורבים והיקף הנזקים המדויק.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_43b3122131c6eab7",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+      "published_at": "2026-12-07T22:06:12+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_0bdc5112d2d19354",
+      "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+      "published_at": "2026-12-07T21:11:38+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_43b3122131c6eab7",
+      "url": "https://t.me/abualiexpress/134928",
+      "published_at": "2026-12-07T19:31:33+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_43b3122131c6eab7",
+      "url": "https://t.me/abualiexpress/134920",
+      "published_at": "2026-12-07T17:25:53+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_43b3122131c6eab7",
+      "url": "https://t.me/alexmehacarmel/50248",
+      "published_at": "2026-12-07T16:19:16+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_34a520442a2b36fd",
+      "url": "https://www.france24.com/en/video/20261207-lebanon-hezbollah-supporters-block-beirut-airport-road",
+      "published_at": "2026-12-07T11:37:55+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12080003-02",
+    "title": "תקיפות צה\"ל בדרום לבנון",
+    "summary": "כוחות צה\"ל ביצעו ירי ארטילרי, פיצוצים מבוקרים ותקיפות רחפנים לעבר מספר מוקדים בדרום לבנון.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T17:46:35+00:00",
+    "last_update_at": "2026-12-07T17:46:35+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק בכל אתר ואתר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_9d19b289fed10715",
+      "url": "https://english.almanar.com.lb/article/160272/",
+      "published_at": "2026-12-07T17:46:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל-קנטרה, לבנון",
+      "lat": 33.2589,
+      "lon": 35.459
+     },
+     {
+      "name": "מייפאדון, לבנון",
+      "lat": 33.3451,
+      "lon": 35.4741
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12080003-03",
+    "title": "השמדת מתחם חיזבאללה בהר דב על ידי כוחות צה\"ל",
+    "summary": "כוחות צה\"ל השמידו תשתית תת-קרקעית ומתחם של חיזבאללה בהר דב לאחר פעילות מודיעינית.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T15:01:19+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T15:01:19+00:00",
+    "last_update_at": "2026-12-07T15:01:19+00:00",
+    "what_is_not_verified": "פרטים מלאים על כלל אמצעי הלחימה שהושמדו במנהרות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25791",
+      "published_at": "2026-12-07T15:01:19+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12080003-04",
+    "title": "סיכול חוליית מחבלים באזור אגן הירמוך",
+    "summary": "כוחות צה\"ל סיכלו ניסיון פיגוע וחיסלו שישה מחבלים חמושים בסמוך לגדר הגבול באזור אגן הירמוך.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T12:26:52+00:00",
+    "last_update_at": "2026-12-07T18:59:09+00:00",
+    "what_is_not_verified": "היעד המדויק שאליו מכוונים החברי חוליה ומי הגורם המדויק ששלח אותם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_ac406ecdbd7682a7",
+      "url": "https://t.me/alexmehacarmel/50253",
+      "published_at": "2026-12-07T18:59:09+00:00"
+     },
+     {
+      "source_id": "src_alma",
+      "source_root_id": "fh_ac406ecdbd7682a7",
+      "url": "https://israel-alma.org/the-foiling-of-the-terrorist-cell-in-the-yarmouk-basin-isis-an-independent-jihadist-cell-or-a-threat-from-within-the-ranks-of-the-new-syrian-army/",
+      "published_at": "2026-12-07T12:26:52+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "זהותו המדויקת של הגורם המכוון מאחורי חוליית המחבלים שחוסלה באגן הירמוך",
+   "ההסדרים וההבנות מאחורי שינוי פריסת המחסומים של חיזבאללה בדרכי נמל התעופה בביירות"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2968,
+    "unit": "ILS",
+    "change_pct": 0.34,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-07T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "אכיפת ריבונות בכל שטחי לבנון",
+     "העמדה לדין של גורמים העוסקים בהברחת אמצעי לחימה"
+    ],
+    "inferred": [
+     "החלשת כוחו העצמאי של חיזבאללה",
+     "ניסיון להשתחרר מהשפעה איראנית ישירה על המוסדות"
+    ],
+    "forecast": [
+     "החמרת העימות הפוליטי והציבורי מול חיזבאללה",
+     "הישענות על תמיכה דיפלומטית מערבית ובינלאומית"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "התנגדות לצעדי הממשלה נגד הארגון ופעילותו",
+     "הגנה על 'כבוד הלוחמים' ופעילות ההתנגדות"
+    ],
+    "inferred": [
+     "שימור הנכסים האסטרטגיים והצבאיים של איראן בלבנון",
+     "הפעלת לחץ רחוב כדי לאלץ את הממשלה לבטל החלטות משפטיות נגד פעילי הארגון"
+    ],
+    "forecast": [
+     "המשך השיבושים והמחאות ברחובות ביירות ובצירים מרכזיים",
+     "שמירה על יכולת תגובה צבאית מול ישראל בהתאם לצורך"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הגנה על גבול הצפון ויישובי רמת הגולן",
+     "סיכול תשתיות טרור והברחות נשק"
+    ],
+    "inferred": [
+     "מניעת התבססות של גורמי ג'יהאד וחיזבאללה סמוך לגבול",
+     "ניצול ההזדמנויות האסטרטגיות שנובעות מהחלשת הציר האיראני"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות ופעילות מבצעית בגבול לבנון ובגבול סוריה",
+     "שמירה על חופש פעולה צבאי מול איומים מתפתחים"
+    ]
+   },
+   {
+    "actor": "ממשלת סוריה החדשה",
+    "declared": [
+     "ייצוב השלטון המרכזי ושיקום תשתיות המדינה",
+     "שיפור היחסים הבינלאומיים והסרת סנקציות"
+    ],
+    "inferred": [
+     "ביסוס שליטה אחידה מול מוקדי כוח מקומיים וקבוצות חמושות",
+     "התמודדות עם שרידי ארגונים ג'יהאדיסטיים בשטחה"
+    ],
+    "forecast": [
+     "המשך מאמצי השיקום הכלכלי וקבלת סיוע בינלאומי",
+     "התמודדות מתמשכת עם אתגרים ביטחוניים בגבולות ובפנים המדינה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+    "accessed_at": "2026-12-08T00:03:56+00:00"
+   },
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/the-foiling-of-the-terrorist-cell-in-the-yarmouk-basin-isis-an-independent-jihadist-cell-or-a-threat-from-within-the-ranks-of-the-new-syrian-army/",
+    "accessed_at": "2026-12-08T00:03:56+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/160272/",
+    "accessed_at": "2026-12-08T00:03:56+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/video/20261207-lebanon-hezbollah-supporters-block-beirut-airport-road",
+    "accessed_at": "2026-12-08T00:03:56+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134920",
+    "accessed_at": "2026-12-08T00:03:56+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50253",
+    "accessed_at": "2026-12-08T00:03:56+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25791",
+    "accessed_at": "2026-12-08T00:03:56+00:00"
+   }
+  ]
+ }
+}
