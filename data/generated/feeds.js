@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-08T17:17:11+00:00",
-  "fetched_at": "2026-12-08T17:17:11+00:00"
+  "checked_at": "2026-12-08T18:17:18+00:00",
+  "fetched_at": "2026-12-08T18:17:18+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T17:17:28+00:00",
-  "fetched_at": "2026-12-08T17:17:28+00:00"
+  "checked_at": "2026-12-08T18:17:31+00:00",
+  "fetched_at": "2026-12-08T18:17:31+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T17:17:28+00:00",
-  "fetched_at": "2026-12-08T17:17:28+00:00"
+  "checked_at": "2026-12-08T18:17:31+00:00",
+  "fetched_at": "2026-12-08T18:17:31+00:00"
  },
- "generated_at": "2026-12-08T17:17:28+00:00",
+ "generated_at": "2026-12-08T18:17:31+00:00",
  "globes": {
   "data": {
    "top": [
@@ -99,19 +99,29 @@ window.DB.generated = {
    ],
    "market": [
     {
-     "title": "עליות חדות בתל אביב בהובלת מניות הבנקים והביטוח; השקל מזנק",
+     "title": "המחלוקת על שווי החברות שטרפדה ברגע האחרון את המיזוג בין טסלה ל-SpaceX",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566778",
+     "date": "2026-12-08T17:36:00+00:00"
+    },
+    {
+     "title": "תוך שבועיים בלבד: המהפך של מחבר \"אבא עשיר, אבא עני\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566657",
+     "date": "2026-12-08T17:00:00+00:00"
+    },
+    {
+     "title": "מסחר תנודתי בוול סטריט; טסלה ואנבידיה שוב יורדות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566643",
+     "date": "2026-12-08T16:49:00+00:00"
+    },
+    {
+     "title": "ת\"א ננעלה בעליות בהובלת מניות הבנקים והביטוח",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566622",
-     "date": "2026-12-08T12:51:00+00:00"
+     "date": "2026-12-08T15:34:00+00:00"
     },
     {
      "title": "לראשונה מאז מלחמת העולם השנייה: ימין קיצוני בראש מדינה בגרמניה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566693",
      "date": "2026-12-08T12:35:00+00:00"
-    },
-    {
-     "title": "עליות קלות באירופה; החוזים העתידיים על וול סטריט ירוקים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566643",
-     "date": "2026-12-08T12:00:00+00:00"
     },
     {
      "title": "הבנקאי שטוען: המניות בסקטור הזה מעניינות לאחר שאיבדו 40%",
@@ -149,17 +159,12 @@ window.DB.generated = {
      "date": "2026-12-08T07:18:00+00:00"
     },
     {
-     "title": "תוך שבועיים בלבד: המהפך של מחבר \"אבא עשיר, אבא עני\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566657",
-     "date": "2026-12-08T05:46:00+00:00"
-    },
-    {
      "title": "דרישת כופר חריגה: שלמו 80 מיליון דולר תוך 20 יום",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566653",
      "date": "2026-12-08T04:15:00+00:00"
     },
     {
-     "title": "יהלומים ונגמ\"שים: שלושה שותפים יצאו למסע רכישות של 1.5 מיליארד שקל",
+     "title": "תרוויח מהנפקת פלסן סאסא: השנה הסוערת של קרן שהקימו יוצאי לאומי",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566619",
      "date": "2026-12-08T03:54:00+00:00"
     },
@@ -184,11 +189,6 @@ window.DB.generated = {
      "date": "2026-12-07T18:49:00+00:00"
     },
     {
-     "title": "הלקחים שלמדתי משנים של שיחות עם וורן באפט",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566395",
-     "date": "2026-12-07T17:00:00+00:00"
-    },
-    {
      "title": "הבורסה ננעלה בירידות חדות; ת\"א 90 צנח בקרוב ל-3%, הדולר התחזק",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566501",
      "date": "2026-12-07T15:36:00+00:00"
@@ -211,8 +211,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-08T17:17:12+00:00",
-  "fetched_at": "2026-12-08T17:17:12+00:00"
+  "checked_at": "2026-12-08T18:17:19+00:00",
+  "fetched_at": "2026-12-08T18:17:19+00:00"
  },
  "ifa": {
   "data": [
@@ -1856,8 +1856,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T17:17:13+00:00",
-  "fetched_at": "2026-12-08T17:17:13+00:00"
+  "checked_at": "2026-12-08T18:17:20+00:00",
+  "fetched_at": "2026-12-08T18:17:20+00:00"
  },
  "tv": {
   "data": [
@@ -2535,8 +2535,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T17:17:14+00:00",
-  "fetched_at": "2026-12-08T17:17:14+00:00"
+  "checked_at": "2026-12-08T18:17:21+00:00",
+  "fetched_at": "2026-12-08T18:17:21+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2676,8 +2676,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-08T17:17:14+00:00",
-  "fetched_at": "2026-12-08T17:17:14+00:00"
+  "checked_at": "2026-12-08T18:17:21+00:00",
+  "fetched_at": "2026-12-08T18:17:21+00:00"
  },
  "ai": {
   "data": {
@@ -2699,51 +2699,52 @@ window.DB.generated = {
      "translated_by": "mymemory"
     }
    ],
-   "candidates": 9,
+   "candidates": 8,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 341,
+     "likes": 342,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 158,
+     "likes": 159,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 676,
+     "likes": 677,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 515,
+     "likes": 518,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 שיפור בתכונת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 402,
+     "likes": 403,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
      "title": "Wan2.2 14B Cum explosion lora",
      "desc_en": "generate a video from an image with a text prompt with text",
      "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
-     "likes": 132,
+     "likes": 134,
      "link": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing"
     },
     {
@@ -2757,7 +2758,7 @@ window.DB.generated = {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 56,
+     "likes": 57,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
@@ -2777,8 +2778,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-08T17:17:24+00:00",
-  "fetched_at": "2026-12-08T17:17:24+00:00"
+  "checked_at": "2026-12-08T18:17:30+00:00",
+  "fetched_at": "2026-12-08T18:17:30+00:00"
  },
  "abroad": {
   "data": {
@@ -3119,8 +3120,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-08T17:17:18+00:00",
-  "fetched_at": "2026-12-08T17:17:18+00:00"
+  "checked_at": "2026-12-08T18:17:24+00:00",
+  "fetched_at": "2026-12-08T18:17:24+00:00"
  },
  "idf": {
   "data": [
@@ -3151,58 +3152,58 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T17:17:18+00:00",
-  "fetched_at": "2026-12-08T17:17:18+00:00"
+  "checked_at": "2026-12-08T18:17:25+00:00",
+  "fetched_at": "2026-12-08T18:17:25+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-08T17:11:00+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "newest": "2026-12-08T18:11:00+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-08T12:51:00+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "newest": "2026-12-08T17:36:00+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-08T12:35:00+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "newest": "2026-12-08T17:00:00+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-08T17:35:00+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-08T16:49:00+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "newest": "2026-12-08T18:52:00+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-08T18:00:00+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "newest": "2026-12-08T18:37:00+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-08T17:09:00+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "newest": "2026-12-08T18:08:00+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-08T16:32:58+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3214,35 +3215,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-08T17:00:00+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-08T16:42:41+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-07T14:30:05+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-08T14:00:00+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-08T10:56:22+00:00",
-    "seen_at": "2026-12-08T17:17:28+00:00",
+    "seen_at": "2026-12-08T18:17:31+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-08T17:17:28+00:00"
+  "checked_at": "2026-12-08T18:17:31+00:00"
  },
  "health_news": {
   "data": [
@@ -3398,7 +3399,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T17:17:18+00:00",
-  "fetched_at": "2026-12-08T17:17:18+00:00"
+  "checked_at": "2026-12-08T18:17:26+00:00",
+  "fetched_at": "2026-12-08T18:17:26+00:00"
  }
 };
