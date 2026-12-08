@@ -1,0 +1,240 @@
+{
+ "status": "draft",
+ "received_sha256_12": "522ae912160d",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "initial": 3,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-08T13:39:42+00:00",
+  "window": {
+   "from": "2026-12-07T13:39:42+00:00",
+   "to": "2026-12-08T13:39:42+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "iran-202612081339"
+  },
+  "summary": "הזירה מציגה מתיחות נמשכת בין איראן ושלוחותיה (כגון החות'ים) לבין ישראל וארה\"ב, הכוללת תקריות ימיות במפרץ ובמצרי הורמוז, תקיפות הדדיות בין סעודיה לתימן, ודיונים פנימיים בארה\"ב ובאיראן סביב סוגיות צבאיות ואסטרטגיות. במקביל, גורמים בינלאומיים ממשיכים לעסוק בסנקציות על איראן ובפיקוח על תוכנית הגרעין שלה.",
+  "fronts": [
+   {
+    "name": "החזית הימית במפרץ ובהורמוז",
+    "status": "פעיל ומתוח"
+   },
+   {
+    "name": "חזית תימן-סעודיה",
+    "status": "פעיל"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12081339-01",
+    "title": "פיצוץ במכלית שמן צפונית לנמל ח'סב",
+    "summary": "מכלית שמן שהפרה תקנות ספגה פיצוץ ועלתה באש לאחר שפגעה במוקש ימי צפונית לנמל ח'סב.",
+    "axis": "איראן מול המפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T12:35:35+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T12:35:35+00:00",
+    "last_update_at": "2026-12-08T12:35:35+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_1ff58d3ea7a637cd",
+      "url": "https://en.irna.ir/news/86344730/Oil-tanker-suffers-explosion-catches-fire-north-of-Khasab-port",
+      "published_at": "2026-12-08T12:35:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ח'סב",
+      "lat": 26.1841,
+      "lon": 56.247
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12081339-02",
+    "title": "הסרת מכליות קשורות לאיראן מרשימת הסנקציות האמריקאיות",
+    "summary": "משרד האוצר האמריקאי הסיר שמונה מכליות הקשורות לאיראן או לקבוצות המזוהות עמה מרשימת הסנקציות, לקראת מיחזורן האפשרי.",
+    "axis": "ארה\"ב מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T23:46:30+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T23:46:30+00:00",
+    "last_update_at": "2026-12-07T23:46:30+00:00",
+    "what_is_not_verified": "לא מאומת האם הספיקות הפסיקו לפעול לחלוטין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping",
+      "published_at": "2026-12-07T23:46:30+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12081339-03",
+    "title": "תקיפות חות'יות על ריאד ואי פראסאן",
+    "summary": "החות'ים בתימן תקפו גורד שחקים בסעודיה ותחנת כוח באי פראסאן בים האדום, ובתגובה דווח על תקיפות אוויריות סעודיות בתימן.",
+    "axis": "תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T21:30:26+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-07T21:30:26+00:00",
+    "last_update_at": "2026-12-08T02:59:17+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published_at": "2026-12-08T02:59:17+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+      "published_at": "2026-12-07T21:30:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "אי פראסאן",
+      "lat": 16.7379,
+      "lon": 41.908
+     },
+     {
+      "name": "צנעא",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12081339-04",
+    "title": "התקנת מכשור סיני במפעל תעופה באיראן",
+    "summary": "מהנדסים מסין התקינו מכשור מתקדם במפעל איראני המנוהל על ידי חברת תעופה וחלל תחת סנקציות אמריקאיות.",
+    "axis": "סין-איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T07:46:28+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T07:46:28+00:00",
+    "last_update_at": "2026-12-08T07:46:28+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/exclusive-chinese-experts-installed-machinery-iranian-factory-run-us-sanctioned",
+      "published_at": "2026-12-08T07:46:28+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "ההנחיה הנטענת של איראן לחיזבאללה להתכונן למלחמת אזרחים בלבנון",
+   "הפרטים סביב תוכניות תקיפה אפשריות של ארה\"ב וישראל באיראן",
+   "היקף שיתוף הפעולה הספציפי בין מומחים סיניים למפעלים באיראן"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2968,
+    "unit": "ILS",
+    "change_pct": 0.34,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-07T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "עמידה איתנה נגד תוקפנות ושמירה על מוכנות צבאית גבוהה בחופים ובאיים"
+    ],
+    "inferred": [
+     "שיקום מלאי נשק ותשתיות צבאיות בסיוע זר עוקף סנקציות",
+     "שימור רשת השלוחות האזוריות להפעלת לחץ על יריבותיה"
+    ],
+    "forecast": [
+     "המשך ניסיונות עקיפת סנקציות והתחזקות צבאית",
+     "שמירה על עמימות בנוגע לתוכנית הגרעין מול לחץ בינלאומי"
+    ]
+   },
+   {
+    "actor": "ארה\"ב",
+    "declared": [
+     "מניעת התחמשות איראנית והגבלת יכולותיה האסטרטגיות והמרחביות"
+    ],
+    "inferred": [
+     "בחינת אסטרטגיות תגובה והגדרת מטרות מול איראן ושלוחותיה",
+     "הידוק הפיקוח על הברחות והגבלות כלכליות"
+    ],
+    "forecast": [
+     "המשך הפעלת לחץ דיפלומטי וכלכלי",
+     "תיאום ביטחוני הדוק עם בעלות ברית באזור מול איומים איראניים"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "בלימת האיום האסטרטגי והקיומי המגיע מאיראן ושלוחותיה"
+    ],
+    "inferred": [
+     "היערכות לאפשרות של עימות ישיר או רב-זιרתי",
+     "מעקב אחר ההתפתחויות האזוריות והמדיניות סביב הזירה"
+    ],
+    "forecast": [
+     "שמירה על דריכות מודיעיניים ומבצעיים גבוהה",
+     "המשך בניית שיתופי פעולה אזוריים ומדיניים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/exclusive-chinese-experts-installed-machinery-iranian-factory-run-us-sanctioned",
+    "accessed_at": "2026-12-08T13:39:42+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "accessed_at": "2026-12-08T13:39:42+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86344730/Oil-tanker-suffers-explosion-catches-fire-north-of-Khasab-port",
+    "accessed_at": "2026-12-08T13:39:42+00:00"
+   }
+  ]
+ }
+}

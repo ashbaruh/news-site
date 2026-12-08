@@ -1,0 +1,525 @@
+{
+ "status": "draft",
+ "received_sha256_12": "0c2270564742",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "initial": 3,
+   "shared_root": 7
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-08T13:50:40+00:00",
+  "window": {
+   "from": "2026-12-07T13:50:40+00:00",
+   "to": "2026-12-08T13:50:40+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612081350"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה נמשכת בעצימות גבוהה בעורף ובחזית, כאשר הכוחות האוקראיניים מפעילים מערכות קרקעיות מתאבדות בדרום ומנגד צבא רוסיה מגביר תקיפות אוויריות על מבני מגורים ותשתיות אזרחיות. במקביל למאמצים להרחבת חבילות הסיוע הצבאי מאירופה ויוזמות ליירוט טילים מעל מערב המדינה, גובר המתח מול וושינגטון נוכח איומים בהשבתת הממשל והקפאת הסיוע הביטחוני והמודיעיני לקייב.",
+  "fronts": [
+   {
+    "name": "חזית זפוריז'יה",
+    "status": "פעילות התקפית מקומית של יחידות אוקראיניות נגד עמדות רוסיות מבוצרות באמצעות רכבים קרקעיים בלתי מאוישים"
+   },
+   {
+    "name": "עורף אוקראינה",
+    "status": "מתקפות מתמשכות של טילים וכטב\"מים רוסיים לעבר מחוז פולטבה, קייב וזפוריז'יה הגורמות לנפגעים ולנזק למבני מגורים"
+   },
+   {
+    "name": "ציר הסיוע הבינלאומי וההגנה האווירית",
+    "status": "גיוס חבילות סיוע מפינלנד ובריטניה לצד אי-ודאות גוברת סביב המשך אספקת החימוש ושיתוף המודיעין מארצות הברית"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12081350-01",
+    "title": "הפעלת רכבים בלתי מאוישים מתאבדים במחוז זפוריז'יה",
+    "summary": "כוחות החטיבה המוצנחת החמישית השמידו עמדת חי\"ר רוסית בתוך מחפורת במחוז זפוריז'יה באמצעות שני רכבים קרקעיים בלתי מאוישים שנשאו חומרי נפץ ופוצצו את עצמם במקום.",
+    "axis": "חזית הדרום (זפוריז'יה)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T12:22:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T12:22:00+00:00",
+    "last_update_at": "2026-12-08T12:22:00+00:00",
+    "what_is_not_verified": "היקף הנפגעים הרוסים המדויק אינו מפורט במספרים מאומתים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_0a0cfac879a7a44d",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066674/",
+      "published_at": "2026-12-08T12:22:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז זפוריז'יה, אוקראינה",
+      "lat": 46.4609,
+      "lon": 34.8643
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12081350-02",
+    "title": "התקפות אוויריות רוסיות על מחוז פולטבה וערים נוספות",
+    "summary": "תקיפות שביצע צבא רוסיה גרמו להרג של לפחות שבעה בני אדם ולפציעת עשרות ברחבי אוקראינה, כאשר במחוז פולטבה נפגע בניין מגורים וניזוקו מעל מאתיים דירות.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T10:21:30+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-08T10:21:30+00:00",
+    "last_update_at": "2026-12-08T10:21:30+00:00",
+    "what_is_not_verified": "זהות אמצעי הלחימה המדויקים שבהם נעשה שימוש בכל זירה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/",
+      "published_at": "2026-12-08T10:21:30+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12081350-03",
+    "title": "אזעקות ותקיפות כטב\"מים רוסיים על קייב במהלך אירוע ציבורי",
+    "summary": "אזעקות בעקבות מתקפת כלי טיס בלתי מאוישים רוסיים אילצו דיפלומטים זרים ונציגים רשמיים בקייב לתפוס מחסה בתחנת רכבת תחתית בעת קיום טקס הדלקת חנוכייה.",
+    "axis": "עורף אוקראינה (קייב)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T19:32:58+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T19:32:58+00:00",
+    "last_update_at": "2026-12-08T09:00:37+00:00",
+    "what_is_not_verified": "מספר הכטב\"מים ששוגרו לעבר הבירה והיקף היירוטים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22018779",
+      "published_at": "2026-12-08T09:00:37+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50258",
+      "published_at": "2026-12-07T19:32:58+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12081350-04",
+    "title": "הכרזה על חבילות סיוע צבאי והגנה אזרחית מפינלנד",
+    "summary": "ממשלת פינלנד הודיעה על חבילת סיוע צבאי בשווי 340 מיליון אירו הכוללת ציוד הגנה אווירית, לצד התחייבויות בינלאומיות של מעל 100 מיליון אירו לבניית מקלטים עבור אוקראינה.",
+    "axis": "סיוע בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T12:04:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T12:04:00+00:00",
+    "last_update_at": "2026-12-08T13:22:55+00:00",
+    "what_is_not_verified": "הפירוט המדויק של מערכות ההגנה האווירית בחבילה הצבאית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/",
+      "published_at": "2026-12-08T13:22:55+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4192996-ukraine-to-receive-over-eur-100m-in-international-aid-for-shelters-orpo.html",
+      "published_at": "2026-12-08T13:00:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4192982-finland-to-provide-ukraine-with-new-eur-340m-military-aid-package-orpo.html",
+      "published_at": "2026-12-08T12:38:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4192972-shelter-coalition-for-ukraine-to-welcome-nine-new-members-orpo.html",
+      "published_at": "2026-12-08T12:04:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הלסינקי, פינלנד",
+      "lat": 60.1666,
+      "lon": 24.9435
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12081350-05",
+    "title": "התחייבות בריטית לאספקת טילי שיוט ארוכי טווח",
+    "summary": "במהלך ביקורו של נשיא אוקראינה בבריטניה, פורסם כי לונדון תקצה חבילת סיוע צבאי חדשה שתכלול טילי שיוט מסוג סטורם שאדו כדי לחזק את יכולות ההרתעה של קייב.",
+    "axis": "סיוע בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T14:46:39+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T14:46:39+00:00",
+    "last_update_at": "2026-12-07T19:16:38+00:00",
+    "what_is_not_verified": "כמות הטילים המדויקת ולוח הזמנים להעברתם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
+      "published_at": "2026-12-07T19:16:38+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+      "published_at": "2026-12-07T18:12:00+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-07T14:46:39+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לונדון, בריטניה",
+      "lat": 51.5074,
+      "lon": -0.1278
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12081350-06",
+    "title": "דיון בנאט\"ו על יירוט טילים רוסיים מעל שטח אוקראינה",
+    "summary": "ליטא הביעה תמיכה ביוזמת פולין ליירט טילים וכטב\"מים רוסיים מעל שטח מערב אוקראינה בטרם יחדרו למרחב האווירי של נאט\"ו, אך בברית טרם גובש קונצנזוס בנושא.",
+    "axis": "מדיני-ביטחוני בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T10:55:46+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-08T10:55:46+00:00",
+    "last_update_at": "2026-12-08T13:32:00+00:00",
+    "what_is_not_verified": "האם מדינות נוספות בנאט\"ו יתמכו בצעד מעשי ליירוט ישיר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4193039-lithuania-backs-proposal-to-shoot-down-russian-missiles-over-ukraine.html",
+      "published_at": "2026-12-08T13:32:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066683/",
+      "published_at": "2026-12-08T13:04:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/youre-not-attacking-anyone-zelensky-urges-partners-to-shoot-down-russian-missiles-over-ukraine/",
+      "published_at": "2026-12-08T10:55:46+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12081350-07",
+    "title": "איומי הממשל האמריקני בהקפאת סיוע ביטחוני בשל השבתה אפשרית",
+    "summary": "הפנטגון ניסח פקודות להקפאת שיתוף המודיעין, המשלוחים הלוגיסטיים ואספקת החימושים לאוקראינה, לצד הסגת כוחות מאירופה, במקרה של אי-השגת הסכם תקציבי בארצות הברית.",
+    "axis": "סיוע בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T18:40:12+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-07T18:40:12+00:00",
+    "last_update_at": "2026-12-08T12:18:11+00:00",
+    "what_is_not_verified": "מספר החיילים האמריקנים המדויק שיוסג מאירופה במקרה של השבתה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-08T12:18:11+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066665/",
+      "published_at": "2026-12-08T12:00:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/08/wsj-us-to-halt-intelligence-sharing-with-ukraine-if-government-shuts-down",
+      "published_at": "2026-12-08T08:38:10+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134936",
+      "published_at": "2026-12-08T06:18:09+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/08/trump-threatens-to-cut-off-aid-to-ukraine-if-the-u-s-government-shuts-down-which-could-start-december-12",
+      "published_at": "2026-12-08T00:21:44+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50252",
+      "published_at": "2026-12-07T18:40:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון, ארצות הברית",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12081350-08",
+    "title": "תנאי אמריקני להזמנת אוקראינה לפסגת מנהיגי הכלכלות המובילות",
+    "summary": "נשיא ארצות הברית הצהיר כי יזמין את נשיא אוקראינה לפסגת מנהיגי הכלכלות בפלורידה רק אם יסיים את המלחמה, לאחר שמשלחת רוסית קיבלה הזמנה רשמית לאירוע.",
+    "axis": "משא ומתן ומגעים דיפלומטיים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T02:22:25+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T02:22:25+00:00",
+    "last_update_at": "2026-12-08T08:26:35+00:00",
+    "what_is_not_verified": "האם יתקיים מפגש ישיר כלשהו בין נציגי הצדדים בשולי הפסגה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/08/trump-on-inviting-zelensky-to-the-g20-summit-if-he-ends-that-war-he-will-be-the-first-one-that-gets-invited",
+      "published_at": "2026-12-08T08:26:35+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50267",
+      "published_at": "2026-12-08T02:22:25+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מיאמי, ארצות הברית",
+      "lat": 25.7742,
+      "lon": -80.1936
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12081350-09",
+    "title": "הודעה על עסקת חילופי שבויים צפויה",
+    "summary": "ראש לשכת נשיא אוקראינה מסר כי מתגבשת עסקת חילופי שבויי מלחמה שבמסגרתה צפויים להשתחרר יותר מאלף שבויים משני הצדדים עד סוף השבוע.",
+    "axis": "משא ומתן ומגעים דיפלומטיים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T01:02:18+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-08T01:02:18+00:00",
+    "last_update_at": "2026-12-08T01:02:18+00:00",
+    "what_is_not_verified": "המועד המדויק ורשימות השבויים שייכללו בחילופים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/08/ukraine-war-briefing-zelenskyy-claims-russia-now-at-its-weakest-on-battlefield-in-years",
+      "published_at": "2026-12-08T01:02:18+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12081350-10",
+    "title": "גינוי רוסי של שיתוף פעולה מודיעיני מערבי עם אוקראינה",
+    "summary": "בקרמלין ובמשרד החוץ הרוסי טענו כי כוונות מערביות לספק מודיעין לתקיפות בעומק שטח רוסיה מהוות פעולה עוינת ומגבירות את הסיכון למעורבות ישירה של ברית נאט\"ו בעימות.",
+    "axis": "מדיני-ביטחוני רוסיה-מערב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T12:01:09+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T12:01:09+00:00",
+    "last_update_at": "2026-12-08T12:29:56+00:00",
+    "what_is_not_verified": "סוג המידע המודיעיני הספציפי שלטענת מוסקבה מועבר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2231277",
+      "published_at": "2026-12-08T12:29:56+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2231263",
+      "published_at": "2026-12-08T12:01:09+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים הכולל בקרב אזרחים בשטחים הכבושים באוקראינה אינו ידוע בוודאות",
+   "היקף הכוחות האמריקניים שיוסגו מאירופה במקרה של השבתת הממשל טרם נקבע רשמית במסמך",
+   "עסקת חילופי השבויים בהיקף של יותר מאלף בני אדם טרם יצאה לפועל ונמצאת בשלב תכנון והצהרות",
+   "טרם הושג קונצנזוס בנאט\"ו בנוגע לאישור הפלת טילים רוסיים מעל שטח אוקראינה"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0865,
+    "unit": "USD",
+    "change_pct": 0.59,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-07T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "השגת מערכות הגנה אווירית וטילים ליירוט איומים רוסיים",
+     "רתימת בעלות הברית להפלת טילים מעל שטח המדינה לפני חדירתם למרחב נאט\"ו",
+     "המשך פגיעה בכלי שיט צבאיים של רוסיה בנתיבים בינלאומיים"
+    ],
+    "inferred": [
+     "מניעת קריסת מערך ההגנה האזרחית והאנרגיה במהלך החורף",
+     "הפעלת לחץ דיפלומטי על ארצות הברית למניעת ניתוק המודיעין והסיוע הצבאי"
+    ],
+    "forecast": [
+     "המשך הסתמכות גוברת על מדינות אירופה לאספקת חימוש ארוך טווח ומקלטים",
+     "הגברת השימוש ברחפנים וברכבים בלתי מאוישים לפיצוי על מחסור בחימושים כבדים"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "הגדרת סיוע מודיעיני מערבי לתקיפות בעומקה כפעולה עוינת המהווה השתתפות ישירה במלחמה",
+     "מניעת קידום תשתיות עורפיות של צבא אוקראינה בתוך מדינות נאט\"ו"
+    ],
+    "inferred": [
+     "הפעלת לחץ פיזי ומורלי על האוכלוסייה האוקראינית באמצעות תקיפות בלתי פוסקות בעורף",
+     "ניצול חילוקי הדעות הפוליטיים בוושינגטון כדי להחליש את זרם הסיוע ליריבתה"
+    ],
+    "forecast": [
+     "המשך תקיפות מרוכזות על ריכוזי אוכלוסייה ומוקדי תשתית כדי לשבור את כושר העמידה",
+     "החרפת האיומים המדיניים כלפי מדינות אירופה שיספקו חימוש מתקדם"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "התניית הזמנת אוקראינה לפסגות בינלאומיות בסיום המלחמה",
+     "אזהרה מפני השעיית כלל סיוע החוץ והסגת כוחות צבאיים במקרה של השבתת הממשל"
+    ],
+    "inferred": [
+     "שימוש בסיוע הביטחוני כמנוף לחץ על המערכת הפוליטית הפנימית ועל הנהגת אוקראינה",
+     "שאיפה לכפות משא ומתן מהיר לסיום הלחימה תוך צמצום ההתחייבויות בחו\"ל"
+    ],
+    "forecast": [
+     "החרפת חוסר הוודאות לגבי רציפות אספקת הטילים ושיתוף המודיעין בחודשים הקרובים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-08T13:50:40+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/08/ukraine-war-briefing-zelenskyy-claims-russia-now-at-its-weakest-on-battlefield-in-years",
+    "accessed_at": "2026-12-08T13:50:40+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22018779",
+    "accessed_at": "2026-12-08T13:50:40+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/youre-not-attacking-anyone-zelensky-urges-partners-to-shoot-down-russian-missiles-over-ukraine/",
+    "accessed_at": "2026-12-08T13:50:40+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/08/trump-on-inviting-zelensky-to-the-g20-summit-if-he-ends-that-war-he-will-be-the-first-one-that-gets-invited",
+    "accessed_at": "2026-12-08T13:50:40+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066665/",
+    "accessed_at": "2026-12-08T13:50:40+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2231263",
+    "accessed_at": "2026-12-08T13:50:40+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134936",
+    "accessed_at": "2026-12-08T13:50:40+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50267",
+    "accessed_at": "2026-12-08T13:50:40+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4193039-lithuania-backs-proposal-to-shoot-down-russian-missiles-over-ukraine.html",
+    "accessed_at": "2026-12-08T13:50:40+00:00"
+   }
+  ]
+ }
+}

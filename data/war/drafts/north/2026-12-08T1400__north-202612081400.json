@@ -1,0 +1,325 @@
+{
+ "status": "draft",
+ "received_sha256_12": "05cde4f53de6",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 2,
+   "initial": 1,
+   "shared_root": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-08T14:00:42+00:00",
+  "window": {
+   "from": "2026-12-07T14:00:42+00:00",
+   "to": "2026-12-08T14:00:42+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612081400"
+  },
+  "summary": "בזירה הצפונית מתנהל עימות פוליטי חריף בלבנון בין הממשלה והנשיא לבין חיזבאללה ותומכיו סביב סמכות המדינה ונשק הארגון, לצד מחאות רחוב. בגבול סוריה נרשמת דריכות בעקבות תקריות ביטחוניות ופעילות צבאית, בעוד שבדרום לבנון נמשכות התקפות והשמדות תשתיות.",
+  "fronts": [
+   {
+    "name": "החזית הלבנונית הפנימית",
+    "status": "הסלמה פוליטית ומהומות עקב עימות בין הממשלה לחיזבאללה"
+   },
+   {
+    "name": "גבול ישראל-לבנון",
+    "status": "פעילות צבאית והשמדת תשתיות לצד דיווחים על תקיפות ארטילריות"
+   },
+   {
+    "name": "גבול ישראל-סוריה (דרום הגולן)",
+    "status": "נפיצות גבוהה וסיכול חוליות טרור סמוך לגדר"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12081400-01",
+    "title": "השמדת מתחם תת-קרקעי של חיזבאללה בהר דב",
+    "summary": "כוחות צה\"ל השמידו מתחם תת-קרקעי ואמצעי לחימה של חיזבאללה בהר דב לאחר פעילות מודיעינית ומבצעית.",
+    "axis": "ישראל-לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T15:01:19+00:00",
+    "last_update_at": "2026-12-07T15:01:19+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25791",
+      "published_at": "2026-12-07T15:01:19+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12081400-02",
+    "title": "ירי ארטילרי ישראלי באזור חדתא שבסוריה או בלבנון",
+    "summary": "דווח על ירי ארטילרי ישראלי לעבר היישוב חדתא בדרום לבנון.",
+    "axis": "ישראל-לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T10:44:47+00:00",
+    "last_update_at": "2026-12-08T10:44:47+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/160467/",
+      "published_at": "2026-12-08T10:44:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חדתא",
+      "lat": 33.165,
+      "lon": 35.3916
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12081400-03",
+    "title": "חתימה על צו והעברת תיק חומרי הנפץ למועצת השיפוט בלבנון",
+    "summary": "נשיא לבנון חתם על צו להעברת פרשת משאית חומרי הנפץ למועצת השיפוט, והבהיר כי לא תהיה נסיגה מההחלטה.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-08T06:40:35+00:00",
+    "last_update_at": "2026-12-08T13:43:47+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_c0e30fd7f9853e8b",
+      "url": "https://t.me/alexmehacarmel/50276",
+      "published_at": "2026-12-08T13:43:47+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_c0e30fd7f9853e8b",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971621/aoun-no-retreat-from-dahr-al-baidar-explosives-case-referral-state-aut/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971621",
+      "published_at": "2026-12-08T10:37:28+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_d1a266f39eea5f3a",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971585/president-aoun-signs-decree-referring-dahr-al-baydar-explosives-case-t/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971585",
+      "published_at": "2026-12-08T06:40:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דאהר אל-ביידר",
+      "lat": 33.8103,
+      "lon": 35.7619
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12081400-04",
+    "title": "מהומות ומחאות של תומכי חיזבאללה נגד השלטון בלבנון",
+    "summary": "תומכי חיזבאללה מוחים ומקיימים פעולות מחאה בעקבות החלטת הממשלה והנשיא להעביר את תיק חומרי הנפץ למערכת המשפט.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-08T11:00:07+00:00",
+    "last_update_at": "2026-12-08T13:51:55+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134973",
+      "published_at": "2026-12-08T13:51:55+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95271",
+      "published_at": "2026-12-08T13:00:24+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/lebanese-president-refers-hezbollah-explosives-case-to-judicial-council/4151740",
+      "published_at": "2026-12-08T11:00:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לבנון",
+      "lat": 40.3757,
+      "lon": -76.4626
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12081400-05",
+    "title": "סיכול חוליית מחבלים בדרום רמת הגולן בגבול סוריה",
+    "summary": "כוחות צה\"ל סיכלו חוליית מחבלים שחצתה או הגיעה סמוך לגדר הגבול בדרום רמת הגולן.",
+    "axis": "ישראל-סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T12:26:52+00:00",
+    "last_update_at": "2026-12-08T09:20:15+00:00",
+    "what_is_not_verified": "זהותם המדויקת ושיוכם הארגוני של חברי החוליה",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383964942",
+      "published_at": "2026-12-08T09:20:15+00:00"
+     },
+     {
+      "source_id": "src_alma",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://israel-alma.org/the-foiling-of-the-terrorist-cell-in-the-yarmouk-basin-isis-an-independent-jihadist-cell-or-a-threat-from-within-the-ranks-of-the-new-syrian-army/",
+      "published_at": "2026-12-07T12:26:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ואדי עבדין",
+      "lat": 32.8011,
+      "lon": 35.8268
+     },
+     {
+      "name": "דרעא",
+      "lat": 32.6228,
+      "lon": 36.1068
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "הזהות המדויקת והשיוך הארגוני של המחבלים שחוסלו בוואדי עבדין (האם מדובר בדאעש, בשליחות איראנית או בפעילים סורים לשעבר)",
+   "ההשפעה המדויקת של מחאות חיזבאללה על עמדת הממשלה הלבנונית"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2968,
+    "unit": "ILS",
+    "change_pct": 0.34,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-07T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ממשלת לבנון ונשיא לבנון ג'וזף עאון",
+    "declared": [
+     "להכפיף את כלל הנשק לשליטת המדינה",
+     "ליישם את הסכמת מערכת המשפט על פרשת חומרי הנפץ בלי לסגת"
+    ],
+    "inferred": [
+     "לרסן את כוחו העצמאי של חיזבאללה ולחזק את ריבונות המדינה",
+     "לשמור על אחדות לאומית סביב צבא לבנון"
+    ],
+    "forecast": [
+     "המשך החיכוך המדיני והציבורי בין תומכי חיזבאללה למוסדות השלטון"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "פעילות מחאה תחת הסיסמה מתוך הגנה על הקיום"
+    ],
+    "inferred": [
+     "לבלום את הצעדים המשפטיים והממשלתיים נגד נשקו ותשתיותיו",
+     "להפעיל לחץ ציבורי באמצעות הפגנות"
+    ],
+    "forecast": [
+     "הגברת הלחץ נגד החלטות הממשלה בדרכים פוליטיות וציבוריות"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "סיכול איומים ופגיעה בתשתיות טרור בגבול לבנון ובגבול סוריה"
+    ],
+    "inferred": [
+     "מניעת התבססות של תשתיות צבאיות ותת-קרקעיות סמוך לגבול"
+    ],
+    "forecast": [
+     "המשך פעילות מבצעית ממוקדת נגד יעדי טרור בגבולות הצפון"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/the-foiling-of-the-terrorist-cell-in-the-yarmouk-basin-isis-an-independent-jihadist-cell-or-a-threat-from-within-the-ranks-of-the-new-syrian-army/",
+    "accessed_at": "2026-12-08T14:00:42+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/160467/",
+    "accessed_at": "2026-12-08T14:00:42+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/lebanese-president-refers-hezbollah-explosives-case-to-judicial-council/4151740",
+    "accessed_at": "2026-12-08T14:00:42+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971585/president-aoun-signs-decree-referring-dahr-al-baydar-explosives-case-t/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971585",
+    "accessed_at": "2026-12-08T14:00:42+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134973",
+    "accessed_at": "2026-12-08T14:00:42+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50276",
+    "accessed_at": "2026-12-08T14:00:42+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25791",
+    "accessed_at": "2026-12-08T14:00:42+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95271",
+    "accessed_at": "2026-12-08T14:00:42+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383964942",
+    "accessed_at": "2026-12-08T14:00:42+00:00"
+   }
+  ]
+ }
+}

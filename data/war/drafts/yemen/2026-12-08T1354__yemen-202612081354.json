@@ -1,0 +1,314 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ea517e914081",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 3,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-08T13:54:48+00:00",
+  "window": {
+   "from": "2026-12-07T13:54:48+00:00",
+   "to": "2026-12-08T13:54:48+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612081354"
+  },
+  "summary": "הזירה בתימן וסביבתהא מתאפיינת בהסלמה צבאית הדדית הכוללת תקיפות טילים וכטב\"מים של החות'ים לעבר יעדים בסעודיה, לצד תגובות אוויריות של הקואליציה בראשות סעודיה בתוך תימן. במקביל, מתקיימים מאמצים דיפלומטיים ואמריקאיים לצמצום מימון וחימוש החות'ים, ונדונים פתרונות הגנה אווירית אפשריים עבור סעודיה.",
+  "fronts": [
+   {
+    "name": "חזית תימן-סעודיה",
+    "status": "פעילה עם תקיפות שטח הדדיות"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12081354-01",
+    "title": "תקיפת מגדל אל-פיציליה בריאד ותחנת כוח באי פראסאן",
+    "summary": "החות'ים תקפו את מגדל אל-פיציליה בריאד ואת תחנת הכוח באי פראסאן בים האדום.",
+    "axis": "ציר החות'ים מול סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T13:22:44+00:00",
+    "last_update_at": "2026-12-08T02:59:17+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק לא מאומת באופן עצמאי.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published_at": "2026-12-08T02:59:17+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134903",
+      "published_at": "2026-12-07T13:22:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "אי פראסאן, סעודיה",
+      "lat": 16.7379,
+      "lon": 41.908
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12081354-02",
+    "title": "ירוט טיל בליסטי לעבר ריאד",
+    "summary": "הקואליציה בהובלת סעודיה ירטה והשמידה טיל בליסטי ששיגרו החות'ים לעבר ריאד.",
+    "axis": "ציר סעודיה מול החות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T21:02:48+00:00",
+    "last_update_at": "2026-12-08T07:32:10+00:00",
+    "what_is_not_verified": "פרטים נוספים על תוצאות הירוט אינם מאומתים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-calls-diplomacy-trump-says-no-deal-needed",
+      "published_at": "2026-12-08T07:32:10+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157322",
+      "published_at": "2026-12-07T21:27:30+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh",
+      "published_at": "2026-12-07T21:02:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12081354-03",
+    "title": "תקיפות אוויריות סעודיות בתימן והרוגים",
+    "summary": "תקיפות אוויריות של סעודיה בתימן הרגו תשעה בני אדם, בהם עובדי במסעדה בשוק בצנעא והרוגים במחוזות נוספים.",
+    "axis": "ציר סעודיה מול החות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T15:31:11+00:00",
+    "last_update_at": "2026-12-08T02:59:17+00:00",
+    "what_is_not_verified": "זהות הנפגעים המלאה ואחריות מדויקת לכלל התקיפות לא אומתו ממקור ראשון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published_at": "2026-12-08T02:59:17+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+      "published_at": "2026-12-07T21:30:26+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/tankers-fire-hormuz-saudi-coalition-strikes-yemen",
+      "published_at": "2026-12-07T15:31:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12081354-04",
+    "title": "ירוט רחפנים בצנעא ובמחוזות סמוכים",
+    "summary": "החות'ים דיווחו שמערכות ההגנה האווירית שלהם ירטו והשמידו חמישה רחפנים סעודיים שכוונו לעבר אזרחים.",
+    "axis": "ציר החות'ים מול סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T22:31:26+00:00",
+    "last_update_at": "2026-12-07T22:31:26+00:00",
+    "what_is_not_verified": "טענת החות'ים בדבר יירוט הרחפנים אינה מאומתת ממקור עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-intercepted-five-saudi-drones-targeting-civilians",
+      "published_at": "2026-12-07T22:31:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "עמראן, תימן",
+      "lat": 15.6628,
+      "lon": 43.943
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12081354-05",
+    "title": "נפילת כטב\"מ פרו-סעודי בשוק בצנעא",
+    "summary": "כטב\"מ של הכוחות הפרו-סעודיים נפל בשוק בצנעא מבלי להתפוצץ.",
+    "axis": "ציר סעודיה מול החות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-07T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-07T21:26:47+00:00",
+    "last_update_at": "2026-12-07T21:26:47+00:00",
+    "what_is_not_verified": "פרטי האירוע המדויקים אינם מאומתים במלואם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50264",
+      "published_at": "2026-12-07T21:26:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות החות'ים על פגיעה במטוס תובלה אוקראיני בערב הסעודית",
+   "היקף הנזק המדויק מן הפגיעה במגדל אל-פיציליה בריאד ובתחנת הכוח בפראסאן",
+   "טענת החות'ים על יירוט חמישה רחפנים סעודיים"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2968,
+    "unit": "ILS",
+    "change_pct": 0.34,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-07T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "פגיעה במטרות אסטרטגיות וסמליות בתוך סעודיה כגון מגדל אל-פיציליה",
+     "הגנה על תימן מפני תקיפות הקואליציה"
+    ],
+    "inferred": [
+     "הפעלת לחץ צבאי וכלכלי על סעודיה",
+     "הפגנת יכולת התקפית מול תשתיות מרכזיות במפרץ"
+    ],
+    "forecast": [
+     "המשך שיגור טילים וכטב\"מים לעבר יעדים בסעודיה",
+     "הגברת העימותים האוויריים מול הקואליציה בראשות סעודיה"
+    ]
+   },
+   {
+    "actor": "סעודיה והקואליציה",
+    "declared": [
+     "יירוט איומים אוויריים וטילים המשוגרים משטחי שליטת החות'ים",
+     "תגובה צבאית על מתקפות נגד יעדי הממלכה"
+    ],
+    "inferred": [
+     "בחינת אפשרויות לחיזוק מערך ההגנה האווירית, לרבות שימוש במערכות זרות",
+     "בלימת ההשפעה והיכולות הצבאיות של החות'ים"
+    ],
+    "forecast": [
+     "המשך התקיפות האוויריות בתימן בתגובה לפעילות החות'ים",
+     "חיפוש מענים הגנתיים נוספים לאיומי כטב\"מים וטילים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+    "accessed_at": "2026-12-08T13:54:48+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "accessed_at": "2026-12-08T13:54:48+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-intercepted-five-saudi-drones-targeting-civilians",
+    "accessed_at": "2026-12-08T13:54:48+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/tankers-fire-hormuz-saudi-coalition-strikes-yemen",
+    "accessed_at": "2026-12-08T13:54:48+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157322",
+    "accessed_at": "2026-12-08T13:54:48+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134903",
+    "accessed_at": "2026-12-08T13:54:48+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50264",
+    "accessed_at": "2026-12-08T13:54:48+00:00"
+   }
+  ]
+ }
+}
