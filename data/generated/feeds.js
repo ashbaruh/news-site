@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-08T15:17:36+00:00",
-  "fetched_at": "2026-12-08T15:17:36+00:00"
+  "checked_at": "2026-12-08T16:17:21+00:00",
+  "fetched_at": "2026-12-08T16:17:21+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T15:17:42+00:00",
-  "fetched_at": "2026-12-08T15:17:42+00:00"
+  "checked_at": "2026-12-08T16:17:29+00:00",
+  "fetched_at": "2026-12-08T16:17:29+00:00"
  },
  "av_en": {
   "data": [
@@ -57,9 +57,9 @@ window.DB.generated = {
     "date": "2026-12-08T14:00:00+00:00"
    },
    {
-    "title_en": "Here’s how much your streaming subscriptions have gone up recently – and it’s bad news for fans of 4K",
-    "title_he": "הנה כמה עלו לאחרונה מחירי המינויים שלכם לשירותי הסטרימינג – ואלה חדשות רעות לחובבי 4K",
-    "translated_by": "mymemory",
+    "title_en": "Here’s how much your Netflix, Disney+ and Apple TV streaming subscriptions have gone up recently – and it’s bad news for fans of 4K",
+    "title_he": "הנה כמה המנויים שלך לסטרימינג של Netflix, Disney+ ו-Apple TV עלו לאחרונה - ואלה חדשות רעות לחובבי 4K",
+    "translated_by": "google",
     "link": "https://www.whathifi.com/streaming-entertainment/tv-streaming-services/heres-how-much-your-streaming-subscriptions-have-gone-up-recently-and-its-bad-news-for-fans-of-4k",
     "date": "2026-12-08T13:34:49+00:00"
    },
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T15:17:42+00:00",
-  "fetched_at": "2026-12-08T15:17:42+00:00"
+  "checked_at": "2026-12-08T16:17:30+00:00",
+  "fetched_at": "2026-12-08T16:17:30+00:00"
  },
- "generated_at": "2026-12-08T15:17:42+00:00",
+ "generated_at": "2026-12-08T16:17:30+00:00",
  "globes": {
   "data": {
    "top": [
@@ -211,8 +211,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-08T15:17:37+00:00",
-  "fetched_at": "2026-12-08T15:17:37+00:00"
+  "checked_at": "2026-12-08T16:17:22+00:00",
+  "fetched_at": "2026-12-08T16:17:22+00:00"
  },
  "ifa": {
   "data": [
@@ -1856,8 +1856,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T15:17:38+00:00",
-  "fetched_at": "2026-12-08T15:17:38+00:00"
+  "checked_at": "2026-12-08T16:17:23+00:00",
+  "fetched_at": "2026-12-08T16:17:23+00:00"
  },
  "tv": {
   "data": [
@@ -2535,8 +2535,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-08T15:17:38+00:00",
-  "fetched_at": "2026-12-08T15:17:38+00:00"
+  "checked_at": "2026-12-08T16:17:24+00:00",
+  "fetched_at": "2026-12-08T16:17:24+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2676,8 +2676,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-08T15:17:38+00:00",
-  "fetched_at": "2026-12-08T15:17:38+00:00"
+  "checked_at": "2026-12-08T16:17:24+00:00",
+  "fetched_at": "2026-12-08T16:17:24+00:00"
  },
  "ai": {
   "data": {
@@ -2704,6 +2704,7 @@ window.DB.generated = {
    "candidates": 2,
    "failed_sources": [
     "Anthropic",
+    "Google DeepMind",
     "גיקטיים"
    ],
    "tools": [
@@ -2725,21 +2726,21 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 672,
+     "likes": 675,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 514,
+     "likes": 515,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 שיפור בתכונת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 400,
+     "likes": 401,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -2760,14 +2761,14 @@ window.DB.generated = {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 52,
+     "likes": 56,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 270,
+     "likes": 271,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -2780,8 +2781,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-08T15:17:42+00:00",
-  "fetched_at": "2026-12-08T15:17:42+00:00"
+  "checked_at": "2026-12-08T16:17:29+00:00",
+  "fetched_at": "2026-12-08T16:17:29+00:00"
  },
  "abroad": {
   "data": {
@@ -2895,15 +2896,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "ליאל עבדה בישל וסידר גמר מזרח כל ישראלי ב-MLS",
-     "link": "https://sports.walla.co.il/item/3878716",
-     "date": "2026-12-06T17:47:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "ליאל עבדה"
-     ]
-    },
-    {
      "title": "הערב שבו אוהדי פורטלנד התהפכו על דני אבדיה: \"החגיגה נגמרה\"",
      "link": "https://sports.walla.co.il/item/3878674",
      "date": "2026-12-06T10:00:00+00:00",
@@ -2919,6 +2911,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "תאי עבד"
+     ]
+    },
+    {
+     "title": "השדרים לגלגו, והיה גם ויכוח עם לילארד: הערב המתסכל של דני אבדיה",
+     "link": "https://sports.walla.co.il/item/3878643",
+     "date": "2026-12-06T06:37:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3122,8 +3123,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-08T15:17:41+00:00",
-  "fetched_at": "2026-12-08T15:17:41+00:00"
+  "checked_at": "2026-12-08T16:17:27+00:00",
+  "fetched_at": "2026-12-08T16:17:27+00:00"
  },
  "idf": {
   "data": [
@@ -3153,60 +3154,59 @@ window.DB.generated = {
     "date": "2026-12-07T05:16:46+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-08T15:17:41+00:00",
-  "fetched_at": "2026-12-08T14:56:21+00:00"
+  "ok": true,
+  "checked_at": "2026-12-08T16:17:28+00:00",
+  "fetched_at": "2026-12-08T16:17:28+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-08T14:58:00+00:00",
-    "seen_at": "2026-12-08T15:17:42+00:00",
+    "newest": "2026-12-08T15:55:00+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-08T12:51:00+00:00",
-    "seen_at": "2026-12-08T15:17:42+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-08T12:35:00+00:00",
-    "seen_at": "2026-12-08T15:17:42+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-08T15:22:00+00:00",
-    "seen_at": "2026-12-08T15:17:42+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-08T15:57:00+00:00",
-    "seen_at": "2026-12-08T15:17:42+00:00",
+    "newest": "2026-12-08T16:49:00+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-08T16:04:00+00:00",
-    "seen_at": "2026-12-08T15:17:42+00:00",
+    "newest": "2026-12-08T17:05:00+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2026-12-08T21:59:00+00:00",
-    "seen_at": "2026-12-08T15:17:42+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-08T09:20:15+00:00",
-    "seen_at": "2026-12-08T14:56:28+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3218,7 +3218,7 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-07T18:00:00+00:00",
-    "seen_at": "2026-12-08T15:17:42+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3230,23 +3230,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-07T14:30:05+00:00",
-    "seen_at": "2026-12-08T15:17:42+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-08T14:00:00+00:00",
-    "seen_at": "2026-12-08T15:17:42+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-08T10:56:22+00:00",
-    "seen_at": "2026-12-08T14:56:28+00:00",
+    "seen_at": "2026-12-08T16:17:30+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-08T15:17:42+00:00"
+  "checked_at": "2026-12-08T16:17:30+00:00"
  },
  "health_news": {
   "data": [
@@ -3401,9 +3401,8 @@ window.DB.generated = {
     "date": "2026-11-23T11:02:44+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-08T15:17:41+00:00",
-  "fetched_at": "2026-12-08T14:56:22+00:00"
+  "ok": true,
+  "checked_at": "2026-12-08T16:17:28+00:00",
+  "fetched_at": "2026-12-08T16:17:28+00:00"
  }
 };
