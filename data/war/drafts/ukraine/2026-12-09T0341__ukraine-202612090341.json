@@ -1,0 +1,372 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ad5e80303230",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "initial": 5,
+   "assessment": 1,
+   "shared_root": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-09T03:41:40+00:00",
+  "window": {
+   "from": "2026-12-08T03:41:40+00:00",
+   "to": "2026-12-09T03:41:40+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202612090341"
+  },
+  "summary": "הלחימה באוקראינה מתאפיינת בהסלמה של תקיפות אוויריות רוסיות המכוונות נגד תשתיות האנרגיה האזרחיות בחודשי החורף, לצד תגובות אוקראיניות הכוללות תקיפות נגד מתקני נפט בשטח רוסיה. במקביל, ארצות הברית ובנות בריתה באירופה דנות בסידורי ביטחון עתידיים, בעוד שקיים איום מצד ממשל ארה\"ב להפסקת הסיוע במקרה של השבתת ממשל פנימית.",
+  "fronts": [
+   {
+    "name": "חזית המזרח",
+    "status": "פעיל עם חילופי תקיפות"
+   },
+   {
+    "name": "חזית האנרגיה והעורף",
+    "status": "תקיפות מסיביות של רוסיה על תשתיות חשמל ותקיפות אוקראיניות על מתקני נפט ברוסיה"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12090341-01",
+    "title": "איחוד האירופי מקצה תקציבים נוספים לאוקראינה",
+    "summary": "האיחוד האירופי הקצה סכום נוסף של מיליוני אירו לתמיכה באוקראינה ובניית מחסות לחורף.",
+    "axis": "סיוע",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T02:34:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T02:34:00+00:00",
+    "last_update_at": "2026-12-09T02:34:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_6e2ab7f663003ff8",
+      "url": "https://www.ukrinform.net/rubric-society/4193105-eu-to-allocate-additional-eur-37m-to-support-ukrainians-and-build-shelters.html",
+      "published_at": "2026-12-09T02:34:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12090341-02",
+    "title": "הרחבת גיוס צבאי זר על ידי רוסיה",
+    "summary": "מוסקבה מרחיבה את גיוסם של אזרחים זרים כדי להימנע מגיוס חובה המוני.",
+    "axis": "גיוס וכוח אדם",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T02:00:39+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T02:00:39+00:00",
+    "last_update_at": "2026-12-09T02:00:39+00:00",
+    "what_is_not_verified": "הטענות על היקף הניצול ושיטות הגיוס מבוססות על מודיעין אוקראיני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russia-expanding-foreign-military-recruitment-to-avoid-mass-mobilization-ukrainian-intelligence-says/",
+      "published_at": "2026-12-09T02:00:39+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12090341-03",
+    "title": "מתקפות אוויריות רוסיות על תשתיות אנרגיה באוקראינה",
+    "summary": "מתקפות בלתי פוסקות של רוסיה על תשתיות אנרגיה גרמו להפסקות חשמל והותירו מאות אלפי אזרחים ללא חשמל וחימום.",
+    "axis": "תקיפות אוויריות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T01:19:07+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T01:19:07+00:00",
+    "last_update_at": "2026-12-09T01:19:07+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/09/ukraine-war-briefing-public-morale-russia-winter-strikes",
+      "published_at": "2026-12-09T01:19:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דניפרו, אוקראינה",
+      "lat": 51.5567,
+      "lon": 30.6122
+     },
+     {
+      "name": "צ'רניהיב, אוקראינה",
+      "lat": 51.4941,
+      "lon": 31.2943
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12090341-04",
+    "title": "יירוט ראשון של כטב\"ם רוסי באמצעות רחפן יירוט מבוסס בינה מלאכותית",
+    "summary": "אוקראינה תיעדה לראשונה יירוט חזיתי מוצלח של כטב\"ם תקיפה רוסי מסוג גראן-5 באמצעות רחפן יירוט אוטונומי.",
+    "axis": "טכנולוגיה צבאית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T00:40:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T00:40:00+00:00",
+    "last_update_at": "2026-12-09T00:40:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_b5ffb950d2c67e79",
+      "url": "https://www.ukrinform.net/rubric-ato/4192989-aipowered-interceptor-drone-downs-russian-geran5-for-first-time-in-headon-interception-in-ukraine.html",
+      "published_at": "2026-12-09T00:40:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12090341-05",
+    "title": "פגיעה במאגר נפט במחוז קרסנודאר ברוסיה",
+    "summary": "כטב\"מים אוקראינים תקפו מתקן לאחסון נפט במחוז קרסנודאר, וגרמו לשריפה ולמספר פצועים.",
+    "axis": "תקיפות באדמת רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T19:19:49+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T19:19:49+00:00",
+    "last_update_at": "2026-12-08T20:44:52+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135003",
+      "published_at": "2026-12-08T20:44:52+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/08/ukrainian-drones-hit-a-depot-belonging-to-state-oil-giant-rosneft-in-southern-russia-officials-reported-five-people-injured",
+      "published_at": "2026-12-08T20:28:37+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50285",
+      "published_at": "2026-12-08T19:19:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דינסקאיה, רוסיה",
+      "lat": 45.2217,
+      "lon": 39.2277
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12090341-06",
+    "title": "תקיפה אוקראינית בדונצק",
+    "summary": "כוחות אוקראיניים ביצעו 11 תקיפות ברפובליקה העממית של דונצק, מה שהוביל לפציעת אזרחים.",
+    "axis": "חזית המזרח",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T22:09:37+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-08T22:09:37+00:00",
+    "last_update_at": "2026-12-08T22:09:37+00:00",
+    "what_is_not_verified": "נתוני התקיפות והנפגעים דווחו על ידי צד רוסי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_tass",
+      "url": "https://tass.com/defense/2231561",
+      "published_at": "2026-12-08T22:09:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דונצק, אוקראינה",
+      "lat": 48.0159,
+      "lon": 37.8013
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12090341-07",
+    "title": "פריסת מערכת פטריוט שוודית בפולין",
+    "summary": "שוודיה פריסה מערכת הגנה אווירית מסוג פטריוט בפולין להגנה על הלוגיסטיקה האוקראינית ומרחב נאט\"ו.",
+    "axis": "הגנה אווירית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T22:16:40+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-08T22:16:40+00:00",
+    "last_update_at": "2026-12-08T22:16:40+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_2b8e7c604f30dce4",
+      "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/",
+      "published_at": "2026-12-08T22:16:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12090341-08",
+    "title": "הכנות להחלפת שבויים גדולה",
+    "summary": "שליחי ארצות הברית ניהלו מגעים עם רוסיה לתיאום עסקת חילופי שבויים נרחבת לפני חג המולד.",
+    "axis": "משא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T17:48:31+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-08T17:48:31+00:00",
+    "last_update_at": "2026-12-08T19:57:26+00:00",
+    "what_is_not_verified": "מימוש העסקה בפועל טרם הושלם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/08/trump-envoy-jared-kushner-says-big-russia-ukraine-prisoner-swap-is-planned-before-christmas",
+      "published_at": "2026-12-08T19:57:26+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066769/",
+      "published_at": "2026-12-08T18:29:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50282",
+      "published_at": "2026-12-08T17:48:31+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "זהות מדויקת של המתקן שעלה באש בדינסקאיה (לפי רשויות רוסיות מול ערוצי טלגרם)",
+   "מועד מדויק לביצוע עסקת חילופי השבויים"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0846,
+    "unit": "USD",
+    "change_pct": -0.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-08T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "פגיעה בתשתיות קריטיות באוקראינה"
+    ],
+    "inferred": [
+     "שחיקת המורעה הציבורית באוקראינה באמצעות מתקפות חורף",
+     "הימנעות מגיוס חובה פנימי רחב באמצעות גיוס זרים"
+    ],
+    "forecast": [
+     "המשך לחץ על מערכות החשמל והחימום באוקראינה"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "שמירה על אחדות לאומית והמשך קבלת סיוע מערבי"
+    ],
+    "inferred": [
+     "פגיעה בכלכלת האנרגיה של רוסיה באמצעות תקיפות כטב\"מים ארוכי טווח",
+     "פיתוח יכולות טכנולוגיות עצמאיות כמו יירוט מבוסס בינה מלאכותית"
+    ],
+    "forecast": [
+     "המשך מאמצים לייצוב רשת החשמל והשגת ערבויות ביטחוניות לעתיד"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "התניית תקציבים ממשלתיים במדיניות פנים"
+    ],
+    "inferred": [
+     "שימוש בסיוע לאוקראינה כמנוף לחץ פוליטי פנימי"
+    ],
+    "forecast": [
+     "אפשרות לשינוי בהיקף המעורבות הצבאית בהתאם למשבר התקציבי"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/09/ukraine-war-briefing-public-morale-russia-winter-strikes",
+    "accessed_at": "2026-12-09T03:41:40+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/",
+    "accessed_at": "2026-12-09T03:41:40+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/08/trump-envoy-jared-kushner-says-big-russia-ukraine-prisoner-swap-is-planned-before-christmas",
+    "accessed_at": "2026-12-09T03:41:40+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066769/",
+    "accessed_at": "2026-12-09T03:41:40+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/defense/2231561",
+    "accessed_at": "2026-12-09T03:41:40+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135003",
+    "accessed_at": "2026-12-09T03:41:40+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50282",
+    "accessed_at": "2026-12-09T03:41:40+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4192989-aipowered-interceptor-drone-downs-russian-geran5-for-first-time-in-headon-interception-in-ukraine.html",
+    "accessed_at": "2026-12-09T03:41:40+00:00"
+   }
+  ]
+ }
+}

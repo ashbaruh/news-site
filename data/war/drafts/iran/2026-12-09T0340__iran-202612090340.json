@@ -1,0 +1,254 @@
+{
+ "status": "draft",
+ "received_sha256_12": "bb01348aafb7",
+ "preview": {
+  "events": 3,
+  "levels": {
+   "verified": 2,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-09T03:40:32+00:00",
+  "window": {
+   "from": "2026-12-08T03:40:32+00:00",
+   "to": "2026-12-09T03:40:32+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "iran-202612090340"
+  },
+  "summary": "הזירה מתאפיינת בהמשך הלחץ הכלכלי והסנקציות שמפעילה ארצות הברית נגד איראן לצד עימותים אזוריים מתמשכים, הכוללים שיגורי טילים וכטב\"מים של החות'ים לעבר מתקנים בסעודיה. במקביל, ישראל שוקלת את צעדיה האסטרטגיים ומתמודדת עם דילמות פוליטיות ומודיעיניות בנוגע לאפשרות של תקיפה רחבה מול איראן.",
+  "fronts": [
+   {
+    "name": "ארה\"ב ואיראן",
+    "status": "עימות כלכלי, סנקציות מוגברות ופעילות צבאית עקיפה"
+   },
+   {
+    "name": "ישראל ואיראן",
+    "status": "דריכות מודיעינית, ויכוחים פוליטיים על תקיפה אפשרית ושמירה על כוננות"
+   },
+   {
+    "name": "השלוחים (החות'ים) מול סעודיה",
+    "status": "מתקפות טילים וכטב\"מים נגד תשתיות ומגדלים בריאד ובסעודיה"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12090340-01",
+    "title": "פגיעת קליע במגדל ממלכתי בערים סעודיות",
+    "summary": "החות'ים שיגרו קליע שפגע במגדל הממלכה בריאד וגרם לפציעת שלושה עשר בני אדם, לפי רשות ההגנה האזרחית של סעודיה.",
+    "axis": "ציר איראן-שלוחים מול המפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T00:00:00+00:00",
+    "last_update_at": "2026-12-09T03:08:29+00:00",
+    "what_is_not_verified": "זהות המקור המדויקת של קהל היעד בתוך ריאד מלבד הודעת רשות ההגנה האזרחית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_6461e1dd79672351",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "published_at": "2026-12-09T03:08:29+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_4680732cf1c8a1bb",
+      "url": "https://www.al-monitor.com/originals/2026/12/saudi-kingdom-tower-damaged-13-injured-latest-houthi-attack-riyadh-landmark",
+      "published_at": "2026-12-09T00:46:27+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_6461e1dd79672351",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+      "published_at": "2026-12-09T00:00:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12090340-02",
+    "title": "הטלת סנקציות אמריקאיות על רשת הספנות של איראן",
+    "summary": "משרד האוצר האמריקאי הטיל סנקציות במסגרת מבצע 'הקצאה כלכלית' על אנשי קשר וגופים הקשורים לרשת הובלת הנפט של משמרות המהפכה וכוח קודס.",
+    "axis": "ציר ארה\"ב מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T01:54:20+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T01:54:20+00:00",
+    "last_update_at": "2026-12-09T02:10:38+00:00",
+    "what_is_not_verified": "היקף ההשפעה המדויק על כלל צינורות האספקה העולמיים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "fh_7c3342e6d8011fde",
+      "url": "https://www.iranintl.com/en/202612091119",
+      "published_at": "2026-12-09T02:10:38+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_12760725404e2abc",
+      "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+      "published_at": "2026-12-09T02:02:52+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_935661b9e6e1214e",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+      "published_at": "2026-12-09T01:54:20+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12090340-03",
+    "title": "השבתת מערכות באיראן עקב מצוקת דלק",
+    "summary": "איראן הכריזה על יום שבתון כלל-ארצי בנימוק של התפשטות שפעת וצורך בחיסכון בדלק על רקע לחץ ומצור אמריקאי.",
+    "axis": "ציר ארה\"ב מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T15:14:29+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-08T15:14:29+00:00",
+    "last_update_at": "2026-12-08T21:28:00+00:00",
+    "what_is_not_verified": "המשקל המדויק של מחלת השפעת לעומת משבר הדלק בפועל בהחלטת הממשלה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_trump_administration_iran_declaration",
+      "url": "https://www.iranintl.com/en/202612084679",
+      "published_at": "2026-12-08T21:28:00+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_trump_administration_iran_declaration",
+      "url": "https://t.me/abualiexpress/134991",
+      "published_at": "2026-12-08T17:43:01+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_trump_administration_iran_declaration",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-orders-nationwide-closures-over-flu-spread-gas-shortage-what-know",
+      "published_at": "2026-12-08T15:14:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת דובר משמרות המהפכה לפיה איראן הביסה את צבא ארה\"ב באופן מלא",
+   "ההערכות בצה\"ל לגבי זהות מדויקת ושיוך ארגוני של החוליה בגבול סוריה",
+   "היקף הנפגעים המלא בקרב כוחות הצי האמריקאי מעבר לנתונים שהועברו לגורמי הקונגרס"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2691,
+    "unit": "ILS",
+    "change_pct": -0.84,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-08T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "אי-כפיפות תוכנית הגרעין לשום משא ומתן",
+     "תגובה אסימטרית ומחצת לכל מתקפה עתידית"
+    ],
+    "inferred": [
+     "שמירת יכולות ההשפעה האזוריות באמצעות שלוחים",
+     "התמודדות עם קריסה כלכלית פנימית בעקבות המצור"
+    ],
+    "forecast": [
+     "המשך פעילות מצד שלוחים נגד מטרות במפרץ",
+     "ניסיון לעקוף את הסנקציות הכלכליות והגבלת הייצוא"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "המשך קמפיין הלחץ הכלכלי ובידוד מוחלט של המשטר בטהרן",
+     "תגובה קשה לכל פגיעה בכוחותיה או בבעלות בריתה באזור"
+    ],
+    "inferred": [
+     "העדפת הפעלת לחץ כלכלי חסר פשרות על פני פתיחה במלחמה כוללת חדשה",
+     "צמצום יכולת ייצוא הנפט האיראני לגjמרי"
+    ],
+    "forecast": [
+     "הדוק נוסף של חגורת הסנקציות והגבלות הספנות",
+     "שמירה על כוננות גבוהה בקרב הכוחות במפרץ"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "שמירת דריכות מודיעינית גבוהה לנוכח האיומים האיראניים",
+     "בחינת אפשרויות תקיפה בשיתוף פעולה עם ארצות הברית"
+    ],
+    "inferred": [
+     "חשש מהידרדרות אזורית פתאומית וממחסי מלאי מיירטים",
+     "מחחלוקות פנימיות סביב עיתוי ותוקף פעולה צבאית נגד איראן"
+    ],
+    "forecast": [
+     "המשך המעקב אחר ההתפתחויות במצרי הורמוז ובטהרן",
+     "התאמת היערכות ביטחונית על רקע חילופי שלטון אפשריים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+    "accessed_at": "2026-12-09T03:40:32+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/iran-orders-nationwide-closures-over-flu-spread-gas-shortage-what-know",
+    "accessed_at": "2026-12-09T03:40:32+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+    "accessed_at": "2026-12-09T03:40:32+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612084679",
+    "accessed_at": "2026-12-09T03:40:32+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134991",
+    "accessed_at": "2026-12-09T03:40:32+00:00"
+   }
+  ]
+ }
+}

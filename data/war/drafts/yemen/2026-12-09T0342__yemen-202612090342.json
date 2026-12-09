@@ -1,0 +1,338 @@
+{
+ "status": "draft",
+ "received_sha256_12": "cf20c27f72a8",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "verified": 2,
+   "shared_root": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-09T03:42:17+00:00",
+  "window": {
+   "from": "2026-12-08T03:42:17+00:00",
+   "to": "2026-12-09T03:42:17+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612090342"
+  },
+  "summary": "הלחימה בזירת תימן והחות'ים כוללת הסלמה משמעותית של תקיפות אוויריות ובליסטיות שמבצעים החות'ים מתימן לעבר מטרות אזרחיות וסמליליות בעומק סעודיה, ובכלל זה פגיעה במגדל קינגדום בריאד ושיגור כטב\"מים וטילי שיוט. מנגד, סעודיה והקואליציה בהובלתה מגיבות באמצעות יירוטים של האמצעים באוויר ותקיפות אוויריות נגד תשתיות ומשגרים בשטח תימן.",
+  "fronts": [
+   {
+    "name": "ציר תימן-סעודיה",
+    "status": "פעיל והסלמה בתקיפות טילים וכטב\"מים לעבר סעודיה מול תגובה אווירית של הקואליציה בתימן"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12090342-01",
+    "title": "פגיעת טיל בליסטי במגדל קינגדום בריאד",
+    "summary": "טיל בליסטי פגע בכניסה למגדל קינגדום בריאד בירת סעודיה, וכתוצאה מכך נפגעו 13 בני אדם.",
+    "axis": "ציר תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T00:46:27+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T00:46:27+00:00",
+    "last_update_at": "2026-12-09T03:31:28+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק למבנה מעבר לדיווחים על הפגיעה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "fh_6461e1dd79672351",
+      "url": "https://t.me/lelotsenzura/95284",
+      "published_at": "2026-12-09T03:31:28+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_6461e1dd79672351",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "published_at": "2026-12-09T03:08:29+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_e40f39d081ce365b",
+      "url": "https://www.al-monitor.com/originals/2026/12/houthis-hit-saudi-landmark-after-warning",
+      "published_at": "2026-12-09T02:30:25+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_c13ca821ddacf307",
+      "url": "https://www.sabanew.net/viewstory/157384",
+      "published_at": "2026-12-09T02:00:28+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_4680732cf1c8a1bb",
+      "url": "https://www.al-monitor.com/originals/2026/12/saudi-kingdom-tower-damaged-13-injured-latest-houthi-attack-riyadh-landmark",
+      "published_at": "2026-12-09T00:46:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12090342-02",
+    "title": "יירוט טילים בליסטיים וכטב\"מים לעבר סעודיה",
+    "summary": "הקואליציה בהובלת סעודיה יירטה והשמידה טילים בליסטיים, טילי שיוט וכטב\"מים ששוגרו על ידי החות'ים לעבר ריאד ואזורים בדרום סעודיה.",
+    "axis": "ציר תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T21:17:16+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T21:17:16+00:00",
+    "last_update_at": "2026-12-09T01:16:30+00:00",
+    "what_is_not_verified": "המיקומים המדויקים של כל היירוטים בדרום המדינה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_b8294a97e228f8f4",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+      "published_at": "2026-12-09T01:16:30+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_b8294a97e228f8f4",
+      "url": "https://www.sabanew.net/viewstory/157383",
+      "published_at": "2026-12-08T23:37:13+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_ee68e9a8a6ecb08e",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-say-another-two-houthi-drones-intercepted-and",
+      "published_at": "2026-12-08T22:33:30+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_2986a1dd09fe5da6",
+      "url": "https://www.sabanew.net/viewstory/157382",
+      "published_at": "2026-12-08T21:44:23+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_050fda974423b6c5",
+      "url": "https://www.sabanew.net/viewstory/157381",
+      "published_at": "2026-12-08T21:38:30+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_27b663b5a3ea23a6",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-intercepts-and-destroys-two-houthi-drones-two-cruise",
+      "published_at": "2026-12-08T21:17:16+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12090342-03",
+    "title": "אזהרת פינוי שפרסמו החות'ים למגדל קינגדום בריאד",
+    "summary": "החות'ים בתימן קראו לתושבים ולשוהים להתפנות ממגדל קינגדום בריאד והגדירו אותו כמטרה לגיטימית לפני ביצוע התקיפה.",
+    "axis": "ציר תימן-סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T18:05:29+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T18:05:29+00:00",
+    "last_update_at": "2026-12-09T02:02:32+00:00",
+    "what_is_not_verified": "האם כל השוהים הספיקו להתפנות בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+      "published_at": "2026-12-09T02:02:32+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50291",
+      "published_at": "2026-12-08T22:59:49+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower",
+      "published_at": "2026-12-08T19:17:43+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/134992",
+      "published_at": "2026-12-08T18:05:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12090342-04",
+    "title": "תקיפות אוויריות של סעודיה בתימן",
+    "summary": "מטוסי ערב הסעודית והקואליציה תקפו יעדים בתימן, לרבות השמדת פלטפורמת שיגור טילים בליסטיים בצנעא ובמחוזות נוספים.",
+    "axis": "ציר תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T02:59:17+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-08T02:59:17+00:00",
+    "last_update_at": "2026-12-09T01:14:40+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק בכלל האזורים שהותקפו.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_1b515e09e483d1ec",
+      "url": "https://t.me/alexmehacarmel/50292",
+      "published_at": "2026-12-09T01:14:40+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_1b515e09e483d1ec",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower",
+      "published_at": "2026-12-08T19:17:43+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_1b515e09e483d1ec",
+      "url": "https://www.newarab.com/news/iran-calls-diplomacy-trump-says-no-deal-needed",
+      "published_at": "2026-12-08T07:32:10+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_1b515e09e483d1ec",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "published_at": "2026-12-08T02:59:17+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "סעדה, תימן",
+      "lat": 16.9409,
+      "lon": 43.763
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים והנזק המדויק בכל אתרי התשתית שהותקפו בדרום סעודיה.",
+   "ההשפעה המלאה של התקיפות על שגרת החיים בריאד מעבר לדיווחים הראשוניים."
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2691,
+    "unit": "ILS",
+    "change_pct": -0.84,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-08T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "פגיעה במטרות לגיטימיות ובסמלים בסעודיה"
+    ],
+    "inferred": [
+     "יצירת אפקט תודעתי והרתעה באמצעות פגיעה במגדלים בבירת סעודיה עם עלות ביצוע נמוכה"
+    ],
+    "forecast": [
+     "המשך שיגור טילים וכטב\"מים לעבר יעדים אסטרטגיים בסעודיה כל עוד נמשכת הלחימה"
+    ]
+   },
+   {
+    "actor": "סעודיה והקואליציה",
+    "declared": [
+     "הגנה על ריבונות המדינה וביטחון האזרחים והמתקנים הכלכליים"
+    ],
+    "inferred": [
+     "ניסיון לבלום את האיומים האוויריים באמצעות יירוט והשמדת משגרים ותשתיות של החות'ים בתימן"
+    ],
+    "forecast": [
+     "הגברת התקיפות האוויריות בתימן לסיכול יכולות השיגור של החות'ים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+    "accessed_at": "2026-12-09T03:42:17+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/saudi-kingdom-tower-damaged-13-injured-latest-houthi-attack-riyadh-landmark",
+    "accessed_at": "2026-12-09T03:42:17+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "accessed_at": "2026-12-09T03:42:17+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower",
+    "accessed_at": "2026-12-09T03:42:17+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/iran-calls-diplomacy-trump-says-no-deal-needed",
+    "accessed_at": "2026-12-09T03:42:17+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157381",
+    "accessed_at": "2026-12-09T03:42:17+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/134992",
+    "accessed_at": "2026-12-09T03:42:17+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50292",
+    "accessed_at": "2026-12-09T03:42:17+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95284",
+    "accessed_at": "2026-12-09T03:42:17+00:00"
+   }
+  ]
+ }
+}
