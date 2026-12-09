@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-09T08:17:10+00:00",
-  "fetched_at": "2026-12-09T08:17:10+00:00"
+  "checked_at": "2026-12-09T09:17:17+00:00",
+  "fetched_at": "2026-12-09T09:17:17+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T08:17:19+00:00",
-  "fetched_at": "2026-12-09T08:17:19+00:00"
+  "checked_at": "2026-12-09T09:17:27+00:00",
+  "fetched_at": "2026-12-09T09:17:27+00:00"
  },
  "av_en": {
   "data": [
@@ -79,29 +79,44 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T08:17:21+00:00",
-  "fetched_at": "2026-12-09T08:17:21+00:00"
+  "checked_at": "2026-12-09T09:17:27+00:00",
+  "fetched_at": "2026-12-09T09:17:27+00:00"
  },
- "generated_at": "2026-12-09T08:17:21+00:00",
+ "generated_at": "2026-12-09T09:17:27+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "בדקו באיזה עשירון אתם ואיך תוכנית הגזירות החדשה תשפיע עליכם",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566805",
-     "date": "2026-12-09T03:53:00+00:00"
+     "title": "תנובה רוצה את השווי של שטראוס: מי תהיה חברת המזון הגדולה בבורסה?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566776",
+     "date": "2026-12-09T09:01:00+00:00"
     },
     {
      "title": "המחאה נגד ממשלת לבנון: תומכי חיזבאללה חוסמים כבישים מרכזיים בביירות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566817",
-     "date": "2026-12-09T08:01:00+00:00"
+     "date": "2026-12-09T08:49:00+00:00"
     }
    ],
    "market": [
     {
-     "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
+     "title": "השקעת פורטיסימו במדפסות התלת-ממד נחתכה בחצי: האם הקרן תרים ידיים?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566772",
+     "date": "2026-12-09T08:41:00+00:00"
+    },
+    {
+     "title": "מה קרה לפרמיית הסיכון בשנתיים האחרונות?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566729",
+     "date": "2026-12-09T08:27:00+00:00"
+    },
+    {
+     "title": "בניגוד לחוזים על בניו יורק - עליות בפתיחה באירופה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566734",
+     "date": "2026-12-09T08:24:00+00:00"
+    },
+    {
+     "title": "ירידות קלות בפתיחה בת\"א; מניית אורמת נופלת ב-6%",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566768",
-     "date": "2026-12-09T06:21:00+00:00"
+     "date": "2026-12-09T08:01:00+00:00"
     },
     {
      "title": "קבוצת הפניקס בדרך לרכוש את משרד הפמילי אופיס רני עטר",
@@ -117,11 +132,6 @@ window.DB.generated = {
      "title": "\"איבדנו שליטה על ה-AI\": האזהרה החריגה של נשיא מיקרוסופט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566818",
      "date": "2026-12-09T05:08:00+00:00"
-    },
-    {
-     "title": "חששות ה-AI חוזרים: החוזים על הנאסד\"ק יורדים, בורסות אסיה נחלשות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566734",
-     "date": "2026-12-09T04:53:00+00:00"
     },
     {
      "title": "עשור לחיסכון לכל ילד. אותן הפקדות, פער של כ־8,000 שקל",
@@ -207,22 +217,12 @@ window.DB.generated = {
      "title": "אתם מתמקדים ב-10% הלא נכונים: מה הנתון החשוב בקרנות האג\"ח הפופולריות?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566605",
      "date": "2026-12-08T08:47:00+00:00"
-    },
-    {
-     "title": "ב־150 מיליון דולר: אלביט תמכור פתרונות תקשורת טקטית",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566662",
-     "date": "2026-12-08T07:18:00+00:00"
-    },
-    {
-     "title": "תרוויח מהנפקת פלסן סאסא: השנה הסוערת של קרן שהקימו יוצאי לאומי",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566619",
-     "date": "2026-12-08T03:54:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T08:17:11+00:00",
-  "fetched_at": "2026-12-09T08:17:11+00:00"
+  "checked_at": "2026-12-09T09:17:18+00:00",
+  "fetched_at": "2026-12-09T09:17:18+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,8 +1866,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T08:17:12+00:00",
-  "fetched_at": "2026-12-09T08:17:12+00:00"
+  "checked_at": "2026-12-09T09:17:20+00:00",
+  "fetched_at": "2026-12-09T09:17:20+00:00"
  },
  "tv": {
   "data": [
@@ -2741,8 +2741,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T08:17:12+00:00",
-  "fetched_at": "2026-12-09T08:17:12+00:00"
+  "checked_at": "2026-12-09T09:17:22+00:00",
+  "fetched_at": "2026-12-09T09:17:22+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2918,19 +2918,12 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T08:17:12+00:00",
-  "fetched_at": "2026-12-09T08:17:12+00:00"
+  "checked_at": "2026-12-09T09:17:22+00:00",
+  "fetched_at": "2026-12-09T09:17:22+00:00"
  },
  "ai": {
   "data": {
    "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/microsoft-brad-smith-ai-lost-control/",
-     "date": "2026-12-09T07:50:58+00:00",
-     "launch": false,
-     "title": "נשיא מיקרוסופט מזהיר: \"איבדנו שליטה על ה-AI שיצרנו\""
-    },
     {
      "source": "Google",
      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -2939,18 +2932,28 @@ window.DB.generated = {
      "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
      "title_he": "יצירה ועריכה של תמונות בחיפוש עם Nano Banana 3, מודל התמונות הטוב ביותר שלנו עד כה.",
      "translated_by": "mymemory"
+    },
+    {
+     "source": "Google DeepMind",
+     "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "date": "2026-12-08T14:20:38+00:00",
+     "launch": false,
+     "title_en": "Nano Banana 3 brings precise creative control to your images",
+     "title_he": "Nano Banana 3 מעניק שליטה יצירתית מדויקת בתמונות שלכם",
+     "translated_by": "mymemory"
     }
    ],
-   "candidates": 9,
+   "candidates": 5,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "גיקטיים"
    ],
    "tools": [
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 376,
+     "likes": 377,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -2971,56 +2974,56 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 544,
+     "likes": 547,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 שיפור בתכונת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 439,
+     "likes": 441,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 85,
+     "likes": 87,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "title": "Looped transformers: thinking twice with the same weights",
      "desc_en": "How looped transformers work, tested on tiny models",
      "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 209,
+     "likes": 211,
      "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
     },
     {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 304,
+     "likes": 305,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
-    },
-    {
-     "title": "Krea 2 Turbo Revamped: Image Editor",
-     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
-     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 314,
-     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 3912,
+     "likes": 3915,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
+    },
+    {
+     "title": "Krea 2 Turbo Revamped: Image Editor",
+     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
+     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
+     "likes": 315,
+     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T08:17:18+00:00",
-  "fetched_at": "2026-12-09T08:17:18+00:00"
+  "checked_at": "2026-12-09T09:17:26+00:00",
+  "fetched_at": "2026-12-09T09:17:26+00:00"
  },
  "abroad": {
   "data": {
@@ -3372,11 +3375,16 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T08:17:15+00:00",
-  "fetched_at": "2026-12-09T08:17:15+00:00"
+  "checked_at": "2026-12-09T09:17:24+00:00",
+  "fetched_at": "2026-12-09T09:17:24+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "מתווה הגיוס מתגבש, אך בצה\"ל מכחישים שקיבלו את פרטיו ומדגישים: חסרים 7,500 לוחמים",
+    "link": "https://www.walla.co.il/news/military/383965228",
+    "date": "2026-12-09T05:58:16+00:00"
+   },
    {
     "title": "\"צונאמי\" של החלטות: בצה\"ל נערכים לאפשרות של כניסת ליברמן לתפקיד שר הביטחון",
     "link": "https://www.walla.co.il/news/military/383965193",
@@ -3396,79 +3404,73 @@ window.DB.generated = {
     "title": "איראן או דאעש? בצה\"ל מנסים לפענח מי עומד מאחורי החוליה בגבול סוריה",
     "link": "https://www.walla.co.il/news/military/383964942",
     "date": "2026-12-08T09:20:15+00:00"
-   },
-   {
-    "title": "בצל האיום האיראני: דריכות במודיעין ודאגה ממלאי המיירטים",
-    "link": "https://www.walla.co.il/news/military/383965016",
-    "date": "2026-12-08T03:45:00+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-09T08:17:15+00:00",
-  "fetched_at": "2026-12-09T05:17:20+00:00"
+  "ok": true,
+  "checked_at": "2026-12-09T09:17:25+00:00",
+  "fetched_at": "2026-12-09T09:17:25+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-09T08:01:00+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "newest": "2026-12-09T09:03:00+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-09T06:21:00+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "newest": "2026-12-09T08:41:00+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-09T05:44:00+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "newest": "2026-12-09T08:24:00+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-08T17:35:00+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-09T08:31:00+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "newest": "2026-12-09T09:29:00+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-09T09:00:00+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "newest": "2026-12-09T09:50:00+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-09T08:12:00+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "newest": "2026-12-09T09:03:00+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-09T04:01:35+00:00",
-    "seen_at": "2026-12-09T05:17:25+00:00",
+    "newest": "2026-12-09T07:36:37+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-08T14:20:38+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-08T17:00:00+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3480,26 +3482,31 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-07T14:30:05+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-09T08:00:00+00:00",
-    "seen_at": "2026-12-09T08:17:21+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-08T10:56:22+00:00",
-    "seen_at": "2026-12-09T06:17:32+00:00",
+    "newest": "2026-12-09T07:21:22+00:00",
+    "seen_at": "2026-12-09T09:17:27+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-09T08:17:21+00:00"
+  "checked_at": "2026-12-09T09:17:27+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "אבחון מאוחר: הסימנים שאסור לפספס",
+    "link": "https://www.walla.co.il/healthy/health-news/383965241",
+    "date": "2026-12-09T07:21:22+00:00"
+   },
    {
     "title": "חוקרת ישראלית בדקה: מה עובר על אנשים שחוו סף מוות?",
     "link": "https://www.walla.co.il/healthy/health-news/383965101",
@@ -3644,16 +3651,10 @@ window.DB.generated = {
     "title": "הם זוכרים מה ראו כשכמעט מתו - גם אחרי 20 שנה",
     "link": "https://www.walla.co.il/healthy/health-news/383962687",
     "date": "2026-11-24T04:00:00+00:00"
-   },
-   {
-    "title": "מקרה שלישי בשערי צדק: פעוט בריא שלא חוסן - בטיפול נמרץ עם שפעת",
-    "link": "https://www.walla.co.il/healthy/health-news/383962708",
-    "date": "2026-11-23T11:02:44+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-09T08:17:15+00:00",
-  "fetched_at": "2026-12-09T06:17:28+00:00"
+  "ok": true,
+  "checked_at": "2026-12-09T09:17:25+00:00",
+  "fetched_at": "2026-12-09T09:17:25+00:00"
  }
 };
