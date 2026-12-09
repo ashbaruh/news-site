@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-09T11:17:19+00:00",
-  "fetched_at": "2026-12-09T11:17:19+00:00"
+  "checked_at": "2026-12-09T12:17:23+00:00",
+  "fetched_at": "2026-12-09T12:17:23+00:00"
  },
  "animals": {
   "data": [
@@ -44,22 +44,22 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T11:17:29+00:00",
-  "fetched_at": "2026-12-09T11:17:29+00:00"
+  "checked_at": "2026-12-09T12:17:35+00:00",
+  "fetched_at": "2026-12-09T12:17:35+00:00"
  },
  "av_en": {
   "data": [
    {
     "title_en": "LG unveils a smaller soundbar and wireless subwoofer that work with Dolby Atmos FlexConnect",
-    "title_he": null,
-    "translated_by": null,
+    "title_he": "LG חושפת סאונד-בר קטן יותר וסאב-וופר אלחוטי שפועלים עם Dolby Atmos FlexConnect",
+    "translated_by": "mymemory",
     "link": "https://www.whathifi.com/tv-home-cinema/soundbars/lg-unveils-a-smaller-soundbar-and-wireless-subwoofer-that-work-with-dolby-atmos-flexconnect",
     "date": "2026-12-09T11:14:03+00:00"
    },
    {
     "title_en": "TEAC seeks a slice of the vinyl pie with its “dynamic” duo of decks",
-    "title_he": null,
-    "translated_by": null,
+    "title_he": "TEAC מבקשת נתח מעוגת הוויניל עם הצמד \"הדינמי\" שלה של פטיפונים",
+    "translated_by": "mymemory",
     "link": "https://www.whathifi.com/hi-fi/turntables/teac-seeks-a-slice-of-the-vinyl-pie-with-its-dimensional-and-dynamic-duo-of-decks",
     "date": "2026-12-09T11:00:00+00:00"
    },
@@ -79,39 +79,49 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T11:17:31+00:00",
-  "fetched_at": "2026-12-09T11:17:31+00:00"
+  "checked_at": "2026-12-09T12:17:38+00:00",
+  "fetched_at": "2026-12-09T12:17:38+00:00"
  },
- "generated_at": "2026-12-09T11:17:31+00:00",
+ "generated_at": "2026-12-09T12:17:38+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "כדור השלג של חיים כצמן: ג'י סיטי מתחת לשווי של מיליארד שקל, והאג\"ח בתשואות זבל",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566854",
-     "date": "2026-12-09T10:35:00+00:00"
+     "title": "ההסכם הקואליציוני חושף: אין תקציב בלי חוק גיוס",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566868",
+     "date": "2026-12-09T11:40:00+00:00"
     },
     {
      "title": "המחאה נגד ממשלת לבנון: תומכי חיזבאללה חוסמים כבישים מרכזיים בביירות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566817",
-     "date": "2026-12-09T09:37:00+00:00"
+     "date": "2026-12-09T12:00:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "ירידות בבורסת ת\"א; מניות אורמת ובזן נופלות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566768",
+     "date": "2026-12-09T11:58:00+00:00"
+    },
+    {
+     "title": "עליות בבורסות אירופה; צפי לפתיחה שלילית בארה\"ב",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566734",
+     "date": "2026-12-09T11:38:00+00:00"
+    },
+    {
+     "title": "מניות הסייבר מזנקות. אבל השורטיסט של וול סטריט מהמר נגדן",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566864",
+     "date": "2026-12-09T11:05:00+00:00"
+    },
     {
      "title": "כדור השלג של חיים כצמן: ג'י סיטי מתחת לשווי של מיליארד שקל, והאג\"ח בתשואות זבל",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566854",
      "date": "2026-12-09T10:35:00+00:00"
     },
     {
-     "title": "מכה בקונגרס: התוכנית להעמקת שיתוף הפעולה הביטחוני עם ישראל נדחתה",
+     "title": "לראשונה ב-20 שנה: הנתון שחושף את עומק המשבר באיראן",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566852",
      "date": "2026-12-09T10:05:00+00:00"
-    },
-    {
-     "title": "ירידות בבורסת ת\"א; מניות אורמת ובזן נופלות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566768",
-     "date": "2026-12-09T09:58:00+00:00"
     },
     {
      "title": "תנובה רוצה להיות שטראוס: המספרים שמאחורי השקעת הענק",
@@ -127,11 +137,6 @@ window.DB.generated = {
      "title": "מה קרה לפרמיית הסיכון בשנתיים האחרונות?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566729",
      "date": "2026-12-09T08:27:00+00:00"
-    },
-    {
-     "title": "בניגוד לחוזים על בניו יורק - עליות בפתיחה באירופה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566734",
-     "date": "2026-12-09T08:24:00+00:00"
     },
     {
      "title": "קבוצת הפניקס בדרך לרכוש את משרד הפמילי אופיס רני עטר",
@@ -212,17 +217,12 @@ window.DB.generated = {
      "title": "הדלק נגמר - אז באיראן הולכים על צעד דרמטי חדש",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566690",
      "date": "2026-12-08T11:55:00+00:00"
-    },
-    {
-     "title": "אתם מתמקדים ב-10% הלא נכונים: מה הנתון החשוב בקרנות האג\"ח הפופולריות?",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566605",
-     "date": "2026-12-08T08:47:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T11:17:20+00:00",
-  "fetched_at": "2026-12-09T11:17:20+00:00"
+  "checked_at": "2026-12-09T12:17:24+00:00",
+  "fetched_at": "2026-12-09T12:17:24+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,8 +1866,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T11:17:21+00:00",
-  "fetched_at": "2026-12-09T11:17:21+00:00"
+  "checked_at": "2026-12-09T12:17:25+00:00",
+  "fetched_at": "2026-12-09T12:17:25+00:00"
  },
  "tv": {
   "data": [
@@ -2741,8 +2741,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T11:17:23+00:00",
-  "fetched_at": "2026-12-09T11:17:23+00:00"
+  "checked_at": "2026-12-09T12:17:28+00:00",
+  "fetched_at": "2026-12-09T12:17:28+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2918,12 +2918,19 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T11:17:23+00:00",
-  "fetched_at": "2026-12-09T11:17:23+00:00"
+  "checked_at": "2026-12-09T12:17:28+00:00",
+  "fetched_at": "2026-12-09T12:17:28+00:00"
  },
  "ai": {
   "data": {
    "news": [
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/product-management-training-22122026/",
+     "date": "2026-12-09T12:02:02+00:00",
+     "launch": false,
+     "title": "קורס חדש של Google ואוניברסיטת רייכמן הופך אתכם ממנהלי מוצר למנהלי מוצר בעידן ה-AI"
+    },
     {
      "source": "Google",
      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -2932,21 +2939,12 @@ window.DB.generated = {
      "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
      "title_he": "יצירה ועריכה של תמונות בחיפוש עם Nano Banana 3, מודל התמונות הטוב ביותר שלנו עד כה.",
      "translated_by": "mymemory"
-    },
-    {
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-     "date": "2026-12-08T14:20:38+00:00",
-     "launch": false,
-     "title_en": "Nano Banana 3 brings precise creative control to your images",
-     "title_he": "Nano Banana 3 מעניק שליטה יצירתית מדויקת בתמונות שלכם",
-     "translated_by": "mymemory"
     }
    ],
-   "candidates": 5,
+   "candidates": 8,
    "failed_sources": [
     "Anthropic",
-    "גיקטיים"
+    "Google DeepMind"
    ],
    "tools": [
     {
@@ -2960,7 +2958,7 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 710,
+     "likes": 711,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2974,14 +2972,14 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 549,
+     "likes": 550,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 שיפור בתכונת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 442,
+     "likes": 443,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -3009,7 +3007,7 @@ window.DB.generated = {
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 3915,
+     "likes": 3916,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
@@ -3022,8 +3020,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T11:17:29+00:00",
-  "fetched_at": "2026-12-09T11:17:29+00:00"
+  "checked_at": "2026-12-09T12:17:34+00:00",
+  "fetched_at": "2026-12-09T12:17:34+00:00"
  },
  "abroad": {
   "data": {
@@ -3375,8 +3373,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T11:17:27+00:00",
-  "fetched_at": "2026-12-09T11:17:27+00:00"
+  "checked_at": "2026-12-09T12:17:32+00:00",
+  "fetched_at": "2026-12-09T12:17:32+00:00"
  },
  "idf": {
   "data": [
@@ -3408,7 +3406,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-09T11:17:27+00:00",
+  "checked_at": "2026-12-09T12:17:32+00:00",
   "fetched_at": "2026-12-09T10:17:36+00:00"
  },
  "feed_health": {
@@ -3416,44 +3414,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-09T10:59:00+00:00",
-    "seen_at": "2026-12-09T11:17:31+00:00",
+    "newest": "2026-12-09T12:00:00+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-09T10:35:00+00:00",
-    "seen_at": "2026-12-09T11:17:31+00:00",
+    "newest": "2026-12-09T11:58:00+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-09T10:05:00+00:00",
-    "seen_at": "2026-12-09T11:17:31+00:00",
+    "newest": "2026-12-09T11:38:00+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-08T17:35:00+00:00",
-    "seen_at": "2026-12-09T11:17:31+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-09T11:36:00+00:00",
-    "seen_at": "2026-12-09T11:17:31+00:00",
+    "newest": "2026-12-09T12:11:00+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-09T11:51:00+00:00",
-    "seen_at": "2026-12-09T11:17:31+00:00",
+    "newest": "2026-12-09T12:45:00+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-09T11:06:00+00:00",
-    "seen_at": "2026-12-09T11:17:31+00:00",
+    "newest": "2026-12-09T12:05:00+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3471,25 +3469,25 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-08T17:00:00+00:00",
-    "seen_at": "2026-12-09T11:17:31+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-09T10:02:10+00:00",
-    "seen_at": "2026-12-09T10:17:41+00:00",
+    "newest": "2026-12-09T12:02:02+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-07T14:30:05+00:00",
-    "seen_at": "2026-12-09T11:17:31+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-09T11:14:03+00:00",
-    "seen_at": "2026-12-09T11:17:31+00:00",
+    "seen_at": "2026-12-09T12:17:38+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3499,7 +3497,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-09T11:17:31+00:00"
+  "checked_at": "2026-12-09T12:17:38+00:00"
  },
  "health_news": {
   "data": [
@@ -3654,8 +3652,9 @@ window.DB.generated = {
     "date": "2026-11-24T04:00:00+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-09T11:17:28+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-09T12:17:32+00:00",
   "fetched_at": "2026-12-09T11:17:28+00:00"
  }
 };
