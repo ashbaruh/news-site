@@ -4,13 +4,13 @@ window.DB.generated = {
  "boi": {
   "data": {
    "rate": 3.25,
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-09T03:17:15+00:00",
-  "fetched_at": "2026-12-09T03:17:15+00:00"
+  "checked_at": "2026-12-09T04:17:12+00:00",
+  "fetched_at": "2026-12-09T04:17:12+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T03:17:27+00:00",
-  "fetched_at": "2026-12-09T03:17:27+00:00"
+  "checked_at": "2026-12-09T04:17:22+00:00",
+  "fetched_at": "2026-12-09T04:17:22+00:00"
  },
  "av_en": {
   "data": [
@@ -79,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T03:17:28+00:00",
-  "fetched_at": "2026-12-09T03:17:28+00:00"
+  "checked_at": "2026-12-09T04:17:22+00:00",
+  "fetched_at": "2026-12-09T04:17:22+00:00"
  },
- "generated_at": "2026-12-09T03:17:28+00:00",
+ "generated_at": "2026-12-09T04:17:22+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "גיא לייטרסדורף מציג: לנבא מחלות עשור לפני שהן מתפרצות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566780",
-     "date": "2026-12-08T19:00:00+00:00"
+     "title": "בדקו באיזה עשירון אתם ואיך תוכנית הגזירות החדשה תשפיע עליכם",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566805",
+     "date": "2026-12-09T03:53:00+00:00"
     },
     {
      "title": "בכיר אמריקאי במתקפה חריפה על נתניהו: \"מנסה לבשל מלחמה\"",
@@ -99,9 +99,24 @@ window.DB.generated = {
    ],
    "market": [
     {
-     "title": "עליות בוול סטריט; מניות הסייבר מזנקות",
+     "title": "לא רק הפד: המדינות שעשויות להצטרף להעלאות הריבית, ומי דווקא בדרך להוריד",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566735",
+     "date": "2026-12-09T04:12:00+00:00"
+    },
+    {
+     "title": "תנובה רוצה את השווי של שטראוס: מי תהיה חברת המזון הגדולה בבורסה?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566776",
+     "date": "2026-12-09T04:03:00+00:00"
+    },
+    {
+     "title": "רשות שוק ההון באזהרה: דמי הניהול יזנקו בגלל רפורמת \"חשבון ההשקעות\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566745",
+     "date": "2026-12-09T03:58:00+00:00"
+    },
+    {
+     "title": "וול סטריט ננעלה בעליות; מניות הסייבר שוב זינקו",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566643",
-     "date": "2026-12-08T19:32:00+00:00"
+     "date": "2026-12-08T21:00:00+00:00"
     },
     {
      "title": "אחרי קופות הגמל וסוכנויות הביטוח: הכשרה נכנסת לייעוץ משכנתאות",
@@ -189,11 +204,6 @@ window.DB.generated = {
      "date": "2026-12-07T21:09:00+00:00"
     },
     {
-     "title": "זינקו ב־20% ביומיים: האזהרות סידרו רווח לחברות הסייבר",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566598",
-     "date": "2026-12-07T19:00:00+00:00"
-    },
-    {
      "title": "הדלפה חדשה שוב מסבכת את אנבידיה, והפעילות בישראל במוקד",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566648",
      "date": "2026-12-07T18:49:00+00:00"
@@ -202,22 +212,12 @@ window.DB.generated = {
      "title": "הבורסה ננעלה בירידות חדות; ת\"א 90 צנח בקרוב ל-3%, הדולר התחזק",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566501",
      "date": "2026-12-07T15:36:00+00:00"
-    },
-    {
-     "title": "הדולר יגיע ל-3.15 שקלים, והריבית לא תרד שנים: התחזית של בנק אוף אמריקה לישראל",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566548",
-     "date": "2026-12-07T12:01:00+00:00"
-    },
-    {
-     "title": "התפוצצו המגעים למיזוג בין טסלה ל-SpaceX",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566552",
-     "date": "2026-12-07T12:01:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T03:17:17+00:00",
-  "fetched_at": "2026-12-09T03:17:17+00:00"
+  "checked_at": "2026-12-09T04:17:13+00:00",
+  "fetched_at": "2026-12-09T04:17:13+00:00"
  },
  "ifa": {
   "data": [
@@ -1861,8 +1861,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T03:17:18+00:00",
-  "fetched_at": "2026-12-09T03:17:18+00:00"
+  "checked_at": "2026-12-09T04:17:14+00:00",
+  "fetched_at": "2026-12-09T04:17:14+00:00"
  },
  "tv": {
   "data": [
@@ -2659,8 +2659,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T03:17:19+00:00",
-  "fetched_at": "2026-12-09T03:17:19+00:00"
+  "checked_at": "2026-12-09T04:17:15+00:00",
+  "fetched_at": "2026-12-09T04:17:15+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2836,19 +2836,12 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T03:17:19+00:00",
-  "fetched_at": "2026-12-09T03:17:19+00:00"
+  "checked_at": "2026-12-09T04:17:15+00:00",
+  "fetched_at": "2026-12-09T04:17:15+00:00"
  },
  "ai": {
   "data": {
    "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/apptor-ai-raises-7m-seed/",
-     "date": "2026-12-08T07:01:47+00:00",
-     "launch": false,
-     "title": "4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר"
-    },
     {
      "source": "Google",
      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -2857,11 +2850,21 @@ window.DB.generated = {
      "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
      "title_he": "יצירה ועריכה של תמונות בחיפוש עם Nano Banana 3, מודל התמונות הטוב ביותר שלנו עד כה.",
      "translated_by": "mymemory"
+    },
+    {
+     "source": "Google DeepMind",
+     "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "date": "2026-12-08T14:20:38+00:00",
+     "launch": false,
+     "title_en": "Nano Banana 3 brings precise creative control to your images",
+     "title_he": "Nano Banana 3 מעניק שליטה יצירתית מדויקת בתמונות שלכם",
+     "translated_by": "mymemory"
     }
    ],
-   "candidates": 9,
+   "candidates": 5,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "גיקטיים"
    ],
    "tools": [
     {
@@ -2889,28 +2892,28 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 532,
+     "likes": 533,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 שיפור בתכונת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 424,
+     "likes": 425,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
      "title": "Wan2.2 14B Cum explosion lora",
      "desc_en": "generate a video from an image with a text prompt with text",
      "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
-     "likes": 156,
+     "likes": 160,
      "link": "https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing"
     },
     {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 74,
+     "likes": 76,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
@@ -2937,8 +2940,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T03:17:27+00:00",
-  "fetched_at": "2026-12-09T03:17:27+00:00"
+  "checked_at": "2026-12-09T04:17:22+00:00",
+  "fetched_at": "2026-12-09T04:17:22+00:00"
  },
  "abroad": {
   "data": {
@@ -3279,8 +3282,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-09T03:17:22+00:00",
-  "fetched_at": "2026-12-09T03:17:22+00:00"
+  "checked_at": "2026-12-09T04:17:18+00:00",
+  "fetched_at": "2026-12-09T04:17:18+00:00"
  },
  "idf": {
   "data": [
@@ -3311,70 +3314,70 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T03:17:23+00:00",
-  "fetched_at": "2026-12-09T03:17:23+00:00"
+  "checked_at": "2026-12-09T04:17:19+00:00",
+  "fetched_at": "2026-12-09T04:17:19+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-08T21:00:00+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "newest": "2026-12-09T04:12:00+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-08T19:32:00+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "newest": "2026-12-09T04:03:00+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-08T17:00:00+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "newest": "2026-12-09T04:12:00+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-08T17:35:00+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-08T22:57:00+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-08T20:28:00+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2026-12-08T22:36:00+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-08T19:48:13+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "newest": "2026-12-09T04:01:35+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-08T14:20:38+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-08T17:00:00+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3386,23 +3389,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-07T14:30:05+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-08T23:00:00+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-08T10:56:22+00:00",
-    "seen_at": "2026-12-09T03:17:28+00:00",
+    "seen_at": "2026-12-09T04:17:22+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-09T03:17:28+00:00"
+  "checked_at": "2026-12-09T04:17:22+00:00"
  },
  "health_news": {
   "data": [
@@ -3558,7 +3561,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T03:17:23+00:00",
-  "fetched_at": "2026-12-09T03:17:23+00:00"
+  "checked_at": "2026-12-09T04:17:20+00:00",
+  "fetched_at": "2026-12-09T04:17:20+00:00"
  }
 };
