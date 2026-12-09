@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-09T13:17:17+00:00",
-  "fetched_at": "2026-12-09T13:17:17+00:00"
+  "checked_at": "2026-12-09T13:41:47+00:00",
+  "fetched_at": "2026-12-09T13:41:47+00:00"
  },
  "animals": {
   "data": [
@@ -42,29 +42,29 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T13:17:28+00:00",
-  "fetched_at": "2026-12-09T13:17:28+00:00"
+  "checked_at": "2026-12-09T13:41:58+00:00",
+  "fetched_at": "2026-12-09T13:41:58+00:00"
  },
  "av_en": {
   "data": [
    {
     "title_en": "How to watch Arsenal vs Real Madrid: live stream Champions League 2026/27 game for free from anywhere",
-    "title_he": null,
-    "translated_by": null,
+    "title_he": "איך לצפות בארסנל נגד ריאל מדריד: שידור חי משחק ליגת האלופות 2026/27 בחינם מכל מקום",
+    "translated_by": "google",
     "link": "https://www.whathifi.com/streaming-entertainment/how-to-watch/arsenal-vs-real-madrid-champions-league-2026-27-free",
     "date": "2026-12-09T13:00:00+00:00"
    },
    {
     "title_en": "I thought I didn't have space for rear speakers, but JBL's innovative system lets me plug them straight into the soundbar",
-    "title_he": null,
-    "translated_by": null,
+    "title_he": "חשבתי שאין לי מקום לרמקולים אחוריים, אבל המערכת החדשנית של JBL מאפשרת לי לחבר אותם ישר לסאונד-בר",
+    "translated_by": "google",
     "link": "https://www.whathifi.com/tv-home-cinema/soundbars/i-thought-i-didnt-have-space-for-rear-speakers-but-jbls-innovative-system-lets-me-plug-them-straight-into-the-soundbar",
     "date": "2026-12-09T12:39:47+00:00"
    },
    {
     "title_en": "The limited-edition Meze Empyrean II Marmura Edition are hand painted and limited to 100 units",
-    "title_he": null,
-    "translated_by": null,
+    "title_he": "המהדורה המוגבלת של Meze Empyrean II Marmura Edition צבועה ביד ומוגבלת ל-100 יחידות",
+    "translated_by": "google",
     "link": "https://www.whathifi.com/headphones/wired-headphones/the-limited-edition-meze-empyrean-ii-marmura-edition-are-hand-painted-and-limited-to-100-units",
     "date": "2026-12-09T12:20:54+00:00"
    },
@@ -77,10 +77,10 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T13:17:31+00:00",
-  "fetched_at": "2026-12-09T13:17:31+00:00"
+  "checked_at": "2026-12-09T13:42:05+00:00",
+  "fetched_at": "2026-12-09T13:42:05+00:00"
  },
- "generated_at": "2026-12-09T13:17:31+00:00",
+ "generated_at": "2026-12-09T13:42:05+00:00",
  "globes": {
   "data": {
    "top": [
@@ -224,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T13:17:18+00:00",
-  "fetched_at": "2026-12-09T13:17:18+00:00"
+  "checked_at": "2026-12-09T13:41:49+00:00",
+  "fetched_at": "2026-12-09T13:41:49+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T13:17:19+00:00",
-  "fetched_at": "2026-12-09T13:17:19+00:00"
+  "checked_at": "2026-12-09T13:41:49+00:00",
+  "fetched_at": "2026-12-09T13:41:49+00:00"
  },
  "tv": {
   "data": [
@@ -2744,8 +2744,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T13:17:20+00:00",
-  "fetched_at": "2026-12-09T13:17:20+00:00"
+  "checked_at": "2026-12-09T13:41:51+00:00",
+  "fetched_at": "2026-12-09T13:41:51+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2921,8 +2921,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T13:17:20+00:00",
-  "fetched_at": "2026-12-09T13:17:20+00:00"
+  "checked_at": "2026-12-09T13:41:51+00:00",
+  "fetched_at": "2026-12-09T13:41:51+00:00"
  },
  "ai": {
   "data": {
@@ -2968,7 +2968,7 @@
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 184,
+     "likes": 185,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
@@ -2982,7 +2982,7 @@
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 שיפור בתכונת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 443,
+     "likes": 444,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -3010,7 +3010,7 @@
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 3916,
+     "likes": 3918,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
@@ -3023,8 +3023,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T13:17:27+00:00",
-  "fetched_at": "2026-12-09T13:17:27+00:00"
+  "checked_at": "2026-12-09T13:41:58+00:00",
+  "fetched_at": "2026-12-09T13:41:58+00:00"
  },
  "abroad": {
   "data": {
@@ -3064,15 +3064,6 @@
      "source": "וואלה",
      "players": [
       "מנור סולומון"
-     ]
-    },
-    {
-     "title": "לראשונה העונה: ג'ארד הארפר בסגל של הפועל י-ם",
-     "link": "https://www.one.co.il/Article/541152.html?ref=rss",
-     "date": "2026-12-08T22:00:00+00:00",
-     "source": "ONE",
-     "players": [
-      "עופרי ארד"
      ]
     },
     {
@@ -3163,6 +3154,15 @@
      "source": "ONE",
      "players": [
       "ליאל עבדה"
+     ]
+    },
+    {
+     "title": "הערב שבו אוהדי פורטלנד התהפכו על דני אבדיה: \"החגיגה נגמרה\"",
+     "link": "https://sports.walla.co.il/item/3878674",
+     "date": "2026-12-06T10:00:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3376,8 +3376,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T13:17:23+00:00",
-  "fetched_at": "2026-12-09T13:17:23+00:00"
+  "checked_at": "2026-12-09T13:41:54+00:00",
+  "fetched_at": "2026-12-09T13:41:54+00:00"
  },
  "idf": {
   "data": [
@@ -3408,58 +3408,58 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T13:17:23+00:00",
-  "fetched_at": "2026-12-09T13:17:23+00:00"
+  "checked_at": "2026-12-09T13:41:54+00:00",
+  "fetched_at": "2026-12-09T13:41:54+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-09T12:50:00+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "newest": "2026-12-09T13:29:00+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-09T12:50:00+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-09T11:38:00+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-08T17:35:00+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-09T12:11:00+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-09T13:59:00+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "newest": "2026-12-09T14:30:00+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-09T13:07:00+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "newest": "2026-12-09T13:16:00+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-09T07:36:37+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3471,35 +3471,35 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-08T17:00:00+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-09T12:02:02+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-07T14:30:05+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-09T13:00:00+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-09T07:21:22+00:00",
-    "seen_at": "2026-12-09T13:17:31+00:00",
+    "seen_at": "2026-12-09T13:42:05+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-09T13:17:31+00:00"
+  "checked_at": "2026-12-09T13:42:05+00:00"
  },
  "health_news": {
   "data": [
@@ -3655,7 +3655,7 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T13:17:24+00:00",
-  "fetched_at": "2026-12-09T13:17:24+00:00"
+  "checked_at": "2026-12-09T13:41:55+00:00",
+  "fetched_at": "2026-12-09T13:41:55+00:00"
  }
 }
