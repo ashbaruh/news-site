@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-09T21:17:29+00:00",
-  "fetched_at": "2026-12-09T21:17:29+00:00"
+  "checked_at": "2026-12-09T22:17:23+00:00",
+  "fetched_at": "2026-12-09T22:17:23+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T21:17:38+00:00",
-  "fetched_at": "2026-12-09T21:17:38+00:00"
+  "checked_at": "2026-12-09T22:17:33+00:00",
+  "fetched_at": "2026-12-09T22:17:33+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T21:17:40+00:00",
-  "fetched_at": "2026-12-09T21:17:40+00:00"
+  "checked_at": "2026-12-09T22:17:35+00:00",
+  "fetched_at": "2026-12-09T22:17:35+00:00"
  },
- "generated_at": "2026-12-09T21:17:40+00:00",
+ "generated_at": "2026-12-09T22:17:35+00:00",
  "globes": {
   "data": {
    "top": [
@@ -221,8 +221,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T21:17:30+00:00",
-  "fetched_at": "2026-12-09T21:17:30+00:00"
+  "checked_at": "2026-12-09T22:17:24+00:00",
+  "fetched_at": "2026-12-09T22:17:24+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,123 +1866,11 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T21:17:30+00:00",
-  "fetched_at": "2026-12-09T21:17:30+00:00"
+  "checked_at": "2026-12-09T22:17:24+00:00",
+  "fetched_at": "2026-12-09T22:17:24+00:00"
  },
  "tv": {
   "data": [
-   {
-    "date": "2026-12-09",
-    "time": "02:00",
-    "channel": "ספורט 5",
-    "sport": "כדורסל",
-    "title": "אטלנטה הוקס - בוסטון סלטיקס"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "04:30",
-    "channel": "ספורט 5",
-    "sport": "כדורסל",
-    "title": "ממפיס גריזליס - סן אנטוניו ספרס"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "19:30",
-    "channel": "ספורט 5+",
-    "sport": "כדורסל",
-    "title": "הפועל חולון - ספרטק סובוטיצה"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "19:45",
-    "channel": "ספורט 5+ לייב",
-    "sport": "כדורגל",
-    "title": "בטיס - קומו"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "21:00",
-    "channel": "ONE",
-    "sport": "כדורגל",
-    "title": "ראיו ואייקאנו - אתלטיק בילבאו"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "21:00",
-    "channel": "5 גולד",
-    "sport": "כדורגל",
-    "title": "פאלרמו - קרמונזה"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "21:00",
-    "channel": "ספורט 1",
-    "sport": "כדורסל",
-    "title": "הפועל ירושלים - צדביטה אולימפיה"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "22:00",
-    "channel": "ספורט 2",
-    "sport": "כדורגל",
-    "title": "סאות'המפטון - ברנלי"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "22:00",
-    "channel": "ONE2",
-    "sport": "כדורגל",
-    "title": "פ.צ אנדורה - מאיורקה"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "22:00",
-    "channel": "ספורט 5+",
-    "sport": "כדורגל",
-    "title": "ליברפול - פורטו"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "22:00",
-    "channel": "ספורט 5",
-    "sport": "כדורגל",
-    "title": "ארסנל - ריאל מדריד"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "22:00",
-    "channel": "ספורט 5 מקס",
-    "sport": "כדורגל",
-    "title": "בורוסיה דורטמונד - אינטר"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "22:00",
-    "channel": "5 סטארס",
-    "sport": "כדורגל",
-    "title": "פ.ס.וו. איינדהובן - אתלטיקו מדריד"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "22:00",
-    "channel": "ספורט 5+ לייב",
-    "sport": "כדורגל",
-    "title": "לאסק לינץ - פנרבחצ'ה"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "22:00",
-    "channel": "ספורט 5+ לייב",
-    "sport": "כדורגל",
-    "title": "שטוטגרט - ליל"
-   },
-   {
-    "date": "2026-12-09",
-    "time": "22:00",
-    "channel": "ספורט 5+ לייב",
-    "sport": "כדורגל",
-    "title": "לאנס - בודו גלימט"
-   },
    {
     "date": "2026-12-10",
     "time": "15:00",
@@ -2028,13 +1916,6 @@ window.DB.generated = {
    {
     "date": "2026-12-10",
     "time": "19:45",
-    "channel": "ספורט 5 מקס",
-    "sport": "כדורסל",
-    "title": "פנרבחצ'ה - אנאדולו אפס"
-   },
-   {
-    "date": "2026-12-10",
-    "time": "19:45",
     "channel": "ספורט 3",
     "sport": "כדורגל",
     "title": "מארסיי - סלטה ויגו"
@@ -2052,6 +1933,13 @@ window.DB.generated = {
     "channel": "ספורט 2",
     "sport": "כדורגל",
     "title": "יגילוניה ביאליסטוק - קריסטל פאלאס"
+   },
+   {
+    "date": "2026-12-10",
+    "time": "19:45",
+    "channel": "ספורט 5 מקס",
+    "sport": "כדורסל",
+    "title": "פנרבחצ'ה - אנאדולו אפס"
    },
    {
     "date": "2026-12-10",
@@ -2741,8 +2629,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-09T21:17:31+00:00",
-  "fetched_at": "2026-12-09T21:17:31+00:00"
+  "checked_at": "2026-12-09T22:17:25+00:00",
+  "fetched_at": "2026-12-09T22:17:25+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2918,8 +2806,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T21:17:31+00:00",
-  "fetched_at": "2026-12-09T21:17:31+00:00"
+  "checked_at": "2026-12-09T22:17:25+00:00",
+  "fetched_at": "2026-12-09T22:17:25+00:00"
  },
  "ai": {
   "data": {
@@ -2950,81 +2838,90 @@ window.DB.generated = {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 395,
+     "likes": 399,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 736,
+     "likes": 740,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 572,
+     "likes": 574,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 שיפור בתכונת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 468,
+     "likes": 470,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
-    },
-    {
-     "title": "CellGemma Perturbation Studio",
-     "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
-     "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 203,
-     "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 105,
+     "likes": 111,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
+    },
+    {
+     "title": "CellGemma Perturbation Studio",
+     "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
+     "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
+     "likes": 205,
+     "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 329,
+     "likes": 330,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
      "title": "Kairos 3.2",
      "desc_en": "Steerability-centric world-action model for embodied agents",
      "desc_he": "מודל פעולה עולמי המתמקד ביכולת ההיגוי עבור סוכנים מגלמים",
-     "likes": 80,
+     "likes": 87,
      "link": "https://huggingface.co/spaces/kairos-agi/Kairos3.2"
     },
     {
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 3938,
+     "likes": 3939,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
      "title": "Looped transformers: thinking twice with the same weights",
      "desc_en": "How looped transformers work, tested on tiny models",
      "desc_he": "כיצד פועלים שנאים בלולאה, נבדק על דגמים זעירים",
-     "likes": 224,
+     "likes": 225,
      "link": "https://huggingface.co/spaces/dlouapre/looped-transformers"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T21:17:38+00:00",
-  "fetched_at": "2026-12-09T21:17:38+00:00"
+  "checked_at": "2026-12-09T22:17:32+00:00",
+  "fetched_at": "2026-12-09T22:17:32+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "דניאל פרץ ספג שער מקרי, סאות'המפטון פספסה ניצחון",
+     "link": "https://sports.walla.co.il/item/3879049",
+     "date": "2026-12-09T22:54:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דניאל פרץ"
+     ]
+    },
     {
      "title": "מחצית ללביא, מאצ'ידה עלתה לרבע גמר הגביע היפני",
      "link": "https://www.one.co.il/Article/541239.html?ref=rss",
@@ -3149,15 +3046,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "תאי עבד"
-     ]
-    },
-    {
-     "title": "השדרים לגלגו, והיה גם ויכוח עם לילארד: הערב המתסכל של דני אבדיה",
-     "link": "https://sports.walla.co.il/item/3878643",
-     "date": "2026-12-06T06:37:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דני אבדיה"
      ]
     }
    ],
@@ -3380,11 +3268,16 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-09T21:17:34+00:00",
-  "fetched_at": "2026-12-09T21:17:34+00:00"
+  "checked_at": "2026-12-09T22:17:28+00:00",
+  "fetched_at": "2026-12-09T22:17:28+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "אירוע ביטחוני בגבול הדרומי בגולן: צה\"ל ביצע ירי ארטילרי לעבר מרחב בו הייתה תנועה חשודה",
+    "link": "https://www.walla.co.il/news/military/383965380",
+    "date": "2026-12-09T20:57:57+00:00"
+   },
    {
     "title": "מחטיבת פריזמה ועד AI: כך נערכים בצה\"ל למלחמה הבאה",
     "link": "https://www.walla.co.il/news/military/383965202",
@@ -3404,17 +3297,11 @@ window.DB.generated = {
     "title": "הצצה לתוכנית פירוז עזה: בצמרת צה\"ל פסימיים - ודורשים להמשיך בסיכולים הממוקדים",
     "link": "https://www.walla.co.il/news/military/383965046",
     "date": "2026-12-08T19:18:37+00:00"
-   },
-   {
-    "title": "גורם ביטחוני בכיר לוואלה: המחבלים שחוסלו בגבול סוריה לחמו ככל הנראה לצד אנשיו של א-שרע",
-    "link": "https://www.walla.co.il/news/military/383965108",
-    "date": "2026-12-08T16:32:58+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-09T21:17:34+00:00",
-  "fetched_at": "2026-12-09T18:17:49+00:00"
+  "ok": true,
+  "checked_at": "2026-12-09T22:17:29+00:00",
+  "fetched_at": "2026-12-09T22:17:29+00:00"
  },
  "feed_health": {
   "ok": true,
@@ -3422,89 +3309,89 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-09T21:08:00+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-09T20:42:00+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-09T20:42:00+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-08T17:35:00+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-09T22:00:00+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "newest": "2026-12-09T22:59:00+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-09T20:37:00+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-09T21:05:00+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "newest": "2026-12-09T21:55:00+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-09T15:08:03+00:00",
-    "seen_at": "2026-12-09T18:17:53+00:00",
+    "newest": "2026-12-09T20:57:57+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-08T14:20:38+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-09T17:00:00+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-09T17:19:02+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-07T14:30:05+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-09T16:34:28+00:00",
-    "seen_at": "2026-12-09T21:17:40+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-09T07:21:22+00:00",
-    "seen_at": "2026-12-09T18:17:53+00:00",
+    "seen_at": "2026-12-09T22:17:35+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-09T21:17:40+00:00"
+  "checked_at": "2026-12-09T22:17:35+00:00"
  },
  "health_news": {
   "data": [
@@ -3659,9 +3546,8 @@ window.DB.generated = {
     "date": "2026-11-24T04:00:00+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-09T21:17:34+00:00",
-  "fetched_at": "2026-12-09T18:17:50+00:00"
+  "ok": true,
+  "checked_at": "2026-12-09T22:17:29+00:00",
+  "fetched_at": "2026-12-09T22:17:29+00:00"
  }
 };
