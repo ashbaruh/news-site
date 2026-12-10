@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-10T06:17:34+00:00",
-  "fetched_at": "2026-12-10T06:17:34+00:00"
+  "checked_at": "2026-12-10T07:17:14+00:00",
+  "fetched_at": "2026-12-10T07:17:14+00:00"
  },
  "animals": {
   "data": [
@@ -42,11 +42,25 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-10T06:17:38+00:00",
-  "fetched_at": "2026-12-10T06:17:38+00:00"
+  "checked_at": "2026-12-10T07:17:26+00:00",
+  "fetched_at": "2026-12-10T07:17:26+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Blade Runner 2099 reviews are mixed, but as a test for your TV and sound system, it’s a five-star success",
+    "title_he": "ביקורות על Blade Runner 2099 הן מעורבות, אבל כמבחן לטלוויזיה ולמערכת הקול שלך, זו הצלחה של חמישה כוכבים",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/streaming-entertainment/blade-runner-2099-reviews-are-mixed-but-as-a-test-for-your-tv-and-sound-system-its-a-five-star-success",
+    "date": "2026-12-10T07:00:00+00:00"
+   },
+   {
+    "title_en": "Loewe’s new bespoke OLED TV features a bonkers integrated Dolby Atmos sound system and stunning customisable design",
+    "title_he": "טלוויזיית ה-OLED החדשה של Loewe כוללת מערכת סאונד משולבת Dolby Atmos ועיצוב מדהים הניתן להתאמה אישית",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/tv-home-cinema/televisions/loewes-new-bespoke-oled-tv-features-a-bonkers-integrated-dolby-atmos-sound-system-and-stunning-customisable-design",
+    "date": "2026-12-10T07:00:00+00:00"
+   },
    {
     "title_en": "Atlas Element RCA R1",
     "title_he": null,
@@ -60,27 +74,13 @@
     "translated_by": "google",
     "link": "https://www.whathifi.com/av/cables/atlas-element-speaker-r1",
     "date": "2026-12-09T16:34:05+00:00"
-   },
-   {
-    "title_en": "“It's not a sound signature, it's just honesty”: Sonos on how it tunes its speakers",
-    "title_he": "\"זה לא חתימת צליל, זו פשוט כנות\": Sonos על האופן שבו היא מכווננת את הרמקולים שלה",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/tv-home-cinema/soundbars/sonos-on-how-it-tunes-its-speakers-its-not-a-sound-signature-its-just-honesty",
-    "date": "2026-12-09T15:58:14+00:00"
-   },
-   {
-    "title_en": "A snapshot in time: we go back to December 2006 and discover the first Blu-ray players were a flop",
-    "title_he": "תמונת מצב בזמן: אנחנו חוזרים לדצמבר 2006 ומגלים שנגני ה-Blu-ray הראשונים היו כישלון",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/av/a-snapshot-in-time-we-go-back-to-december-2006-and-discover-the-first-blu-ray-players-were-a-flop",
-    "date": "2026-12-09T15:28:51+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-10T06:17:39+00:00",
-  "fetched_at": "2026-12-10T06:17:39+00:00"
+  "checked_at": "2026-12-10T07:17:29+00:00",
+  "fetched_at": "2026-12-10T07:17:29+00:00"
  },
- "generated_at": "2026-12-10T06:17:39+00:00",
+ "generated_at": "2026-12-10T07:17:29+00:00",
  "globes": {
   "data": {
    "top": [
@@ -92,10 +92,15 @@
     {
      "title": "צה\"ל הקפיץ מסוק קרב וכוחות עתודה לגבול סוריה: \"סורקים באזור כדי לשלול חדירה\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566985",
-     "date": "2026-12-10T04:00:00+00:00"
+     "date": "2026-12-10T06:20:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "איך תגיב הבורסה לממשלה החדשה, והמניות שיכבידו: חמישה דברים לקראת יום המסחר",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566930",
+     "date": "2026-12-10T06:35:00+00:00"
+    },
     {
      "title": "מצב השווקים: עליות באסיה בהובלת מניות השבבים, החוזים בניו יורק אדומים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566970",
@@ -132,7 +137,7 @@
      "date": "2026-12-09T20:02:00+00:00"
     },
     {
-     "title": "מחקר שממחיש את האיום הקוונטי, דווקא עשוי להרגיע את המשקיעים",
+     "title": "מחקר שממחיש את האיום הקוונטי דווקא עשוי להרגיע את המשקיעים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566960",
      "date": "2026-12-09T15:51:00+00:00"
     },
@@ -192,11 +197,6 @@
      "date": "2026-12-09T05:08:00+00:00"
     },
     {
-     "title": "רשות שוק ההון באזהרה: דמי הניהול יזנקו בגלל רפורמת \"חשבון ההשקעות\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566745",
-     "date": "2026-12-09T03:58:00+00:00"
-    },
-    {
      "title": "אנבידיה במוקד, מניות רבות לא נסחרו: מה קרה בלילה הארוך הראשון בוול סטריט?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566952",
      "date": "2026-12-09T03:51:00+00:00"
@@ -214,8 +214,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-10T06:17:34+00:00",
-  "fetched_at": "2026-12-10T06:17:34+00:00"
+  "checked_at": "2026-12-10T07:17:15+00:00",
+  "fetched_at": "2026-12-10T07:17:15+00:00"
  },
  "ifa": {
   "data": [
@@ -1859,8 +1859,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-10T06:17:35+00:00",
-  "fetched_at": "2026-12-10T06:17:35+00:00"
+  "checked_at": "2026-12-10T07:17:16+00:00",
+  "fetched_at": "2026-12-10T07:17:16+00:00"
  },
  "tv": {
   "data": [
@@ -2622,8 +2622,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-10T06:17:35+00:00",
-  "fetched_at": "2026-12-10T06:17:35+00:00"
+  "checked_at": "2026-12-10T07:17:17+00:00",
+  "fetched_at": "2026-12-10T07:17:17+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2799,12 +2799,19 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-10T06:17:35+00:00",
-  "fetched_at": "2026-12-10T06:17:35+00:00"
+  "checked_at": "2026-12-10T07:17:17+00:00",
+  "fetched_at": "2026-12-10T07:17:17+00:00"
  },
  "ai": {
   "data": {
    "news": [
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/product-management-training-22122026/",
+     "date": "2026-12-09T12:02:02+00:00",
+     "launch": false,
+     "title": "קורס חדש של Google ואוניברסיטת רייכמן הופך אתכם ממנהלי מוצר למנהלי מוצר בעידן ה-AI"
+    },
     {
      "source": "Google",
      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -2813,28 +2820,18 @@
      "title_en": "Try your Google AI Ultra plan in eligible coding agents",
      "title_he": "נסו את התוכנית Google AI Ultra בסוכני קידוד שעומדים בדרישות",
      "translated_by": "mymemory"
-    },
-    {
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-     "date": "2026-12-08T14:20:38+00:00",
-     "launch": false,
-     "title_en": "Nano Banana 3 brings precise creative control to your images",
-     "title_he": "Nano Banana 3 מעניק שליטה יצירתית מדויקת בתמונות שלכם",
-     "translated_by": "mymemory"
     }
    ],
-   "candidates": 7,
+   "candidates": 10,
    "failed_sources": [
-    "Anthropic",
-    "גיקטיים"
+    "Anthropic"
    ],
    "tools": [
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 751,
+     "likes": 752,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2848,14 +2845,14 @@
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 581,
+     "likes": 584,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 שיפור בתכונת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 484,
+     "likes": 485,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -2869,7 +2866,7 @@
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 207,
+     "likes": 208,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
@@ -2883,7 +2880,7 @@
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 349,
+     "likes": 354,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -2894,17 +2891,17 @@
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
-     "title": "Полное руководство по обучению MoE (RU)",
-     "desc_en": "Русский перевод руководства HF по обучению MoE-моделей",
-     "desc_he": "תרגום רוסי של מדריך HF להדרכת מודלים של MoE",
-     "likes": 86,
-     "link": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru"
+     "title": "Krea 2 Turbo Revamped: Image Editor",
+     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
+     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
+     "likes": 343,
+     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-10T06:17:38+00:00",
-  "fetched_at": "2026-12-10T06:17:38+00:00"
+  "checked_at": "2026-12-10T07:17:26+00:00",
+  "fetched_at": "2026-12-10T07:17:26+00:00"
  },
  "abroad": {
   "data": {
@@ -2952,15 +2949,6 @@
      "source": "ONE",
      "players": [
       "יגאל בקר"
-     ]
-    },
-    {
-     "title": "\"הראה למה היה בבאיירן\": דניאל פרץ בראש הדירוג",
-     "link": "https://www.one.co.il/Article/541229.html?ref=rss",
-     "date": "2026-12-09T15:19:00+00:00",
-     "source": "ONE",
-     "players": [
-      "דניאל פרץ"
      ]
     },
     {
@@ -3042,6 +3030,15 @@
      "source": "וואלה",
      "players": [
       "דני אבדיה"
+     ]
+    },
+    {
+     "title": "היהלום שברצלונה שחררה: זה הזמן להחזיר את עבדה",
+     "link": "https://www.one.co.il/Article/540998.html?ref=rss",
+     "date": "2026-12-07T09:03:00+00:00",
+     "source": "ONE",
+     "players": [
+      "ליאל עבדה"
      ]
     }
    ],
@@ -3264,8 +3261,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-10T06:17:37+00:00",
-  "fetched_at": "2026-12-10T06:17:37+00:00"
+  "checked_at": "2026-12-10T07:17:21+00:00",
+  "fetched_at": "2026-12-10T07:17:21+00:00"
  },
  "idf": {
   "data": [
@@ -3295,103 +3292,107 @@
     "date": "2026-12-08T19:18:37+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-10T06:17:37+00:00",
-  "fetched_at": "2026-12-10T05:17:30+00:00"
+  "ok": true,
+  "checked_at": "2026-12-10T07:17:22+00:00",
+  "fetched_at": "2026-12-10T07:17:22+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-10T04:06:00+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "newest": "2026-12-10T06:35:00+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-10T05:04:00+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "newest": "2026-12-10T06:35:00+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-10T05:04:00+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-10T06:57:00+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-10T06:46:00+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-10T06:40:00+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "newest": "2026-12-10T07:47:00+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-10T05:42:00+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "newest": "2026-12-10T06:54:00+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-09T20:57:57+00:00",
-    "seen_at": "2026-12-10T05:17:38+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-08T14:20:38+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-09T22:30:00+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-09T17:19:02+00:00",
-    "seen_at": "2026-12-10T05:17:38+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-07T14:30:05+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-09T16:34:28+00:00",
-    "seen_at": "2026-12-10T06:17:39+00:00",
+    "newest": "2026-12-10T07:00:00+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-09T07:21:22+00:00",
-    "seen_at": "2026-12-10T05:17:38+00:00",
+    "newest": "2026-12-10T05:21:17+00:00",
+    "seen_at": "2026-12-10T07:17:29+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-10T06:17:39+00:00"
+  "checked_at": "2026-12-10T07:17:29+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "הד\"ר שמתה וחזרה לחיים ראתה את עתיד האנושות - והוא מטריד",
+    "link": "https://www.walla.co.il/healthy/health-news/383963782",
+    "date": "2026-12-10T05:21:17+00:00"
+   },
    {
     "title": "אבחון מאוחר: הסימנים שאסור לפספס",
     "link": "https://www.walla.co.il/healthy/health-news/383965241",
@@ -3536,16 +3537,10 @@
     "title": "חמצן להחלמה: למי טיפול בתא לחץ במדיקה אלישע יכול להתאים?",
     "link": "https://www.walla.co.il/healthy/health-news/383962747",
     "date": "2026-11-24T09:00:36+00:00"
-   },
-   {
-    "title": "הם זוכרים מה ראו כשכמעט מתו - גם אחרי 20 שנה",
-    "link": "https://www.walla.co.il/healthy/health-news/383962687",
-    "date": "2026-11-24T04:00:00+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-10T06:17:37+00:00",
-  "fetched_at": "2026-12-10T05:17:31+00:00"
+  "ok": true,
+  "checked_at": "2026-12-10T07:17:23+00:00",
+  "fetched_at": "2026-12-10T07:17:23+00:00"
  }
 }
