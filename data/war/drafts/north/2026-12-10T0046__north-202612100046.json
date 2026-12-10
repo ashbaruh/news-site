@@ -1,0 +1,558 @@
+{
+ "status": "draft",
+ "received_sha256_12": "7263bbdeb954",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 5,
+   "verified": 1,
+   "initial": 2,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-10T00:46:11+00:00",
+  "window": {
+   "from": "2026-12-09T00:46:11+00:00",
+   "to": "2026-12-10T00:46:11+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612100046"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת בדריכות ביטחונית גבוהה לאורך גבול סוריה, הכוללת פעולות סיכול וירי ארטילרי של צה\"ל לעבר מוקדי תנועה חשודה בדרום המדינה, לצד ניסיונות מתמשכים להברחת אמצעי לחימה מסוריה ללבנון. במקביל נרשמת תסיסה פנימית בלבנון סביב חקירת הברחות נשק וההיערכות לתום מנדט כוח יוניפ\"ל, בעוד גורמים אמריקניים מדווחים על ערוצי שיתוף פעולה חשאיים בין ישראל לסוריה ומקדמים שינוי ביחסים הכלכליים והמדיניים עם השלטון החדש בדמשק.",
+  "fronts": [
+   {
+    "name": "גבול ישראל - סוריה",
+    "status": "מתיחות ביטחונית גבוהה, תגבור כוחות צה\"ל, ירי ארטילרי וחיפוש אחר חשודים"
+   },
+   {
+    "name": "גבול סוריה - לבנון",
+    "status": "ציר הברחות אמצעי לחימה פעיל עבור חזבאללה ופעילות סיכול של צבא לבנון"
+   },
+   {
+    "name": "דרום לבנון וגבול ישראל - לבנון",
+    "status": "דיונים והיערכות לקראת פקיעת מנדט יוניפ\"ל ברקע הסכם הפסקת אש"
+   },
+   {
+    "name": "לבנון פנים",
+    "status": "עימותים פוליטיים, מחאות רחוב וחסימות צירים סביב חקירות משלוחי נשק"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12100046-01",
+    "title": "הקפצת כוחות וירי ארטילרי של צה\"ל בגבול סוריה בעקבות זיהוי חשוד",
+    "summary": "כוחות צה\"ל, לרבות מסוק קרב ויחידות עתודה, הוקפצו לגבול סוריה וביצעו ירי ארטילרי לאחר זיהוי תנועה חשודה במרחב הגבול. בדיווחים מסוריה נמסר על פגיעות ארטילריות בסמוך לסכר אל-מנטרה בקוניטרה ובמרחב בית ג'ן, ובמספר יישובים בגולן הוכרזה כוננות ביטחונית.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T20:23:02+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T20:23:02+00:00",
+    "last_update_at": "2026-12-09T22:18:01+00:00",
+    "what_is_not_verified": "מהות התנועה שזוהתה והאם התרחשה חדירה בפועל מעבר לגבול",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-shell-area-near-dam-in-syria-s-quneitra-state-media/4153757",
+      "published_at": "2026-12-09T22:18:01+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-army-fires-indiscriminately-in-southern-syria-sends-reinforcements-to-border/4153751",
+      "published_at": "2026-12-09T21:58:56+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383965380",
+      "published_at": "2026-12-09T20:57:57+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hjgvlrdlqg",
+      "published_at": "2026-12-09T20:57:42+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1397127",
+      "published_at": "2026-12-09T20:57:26+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/defense/article/22033587",
+      "published_at": "2026-12-09T20:56:12+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135062",
+      "published_at": "2026-12-09T20:46:03+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50315",
+      "published_at": "2026-12-09T20:32:01+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95295",
+      "published_at": "2026-12-09T20:23:02+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12100046-02",
+    "title": "הצהרת מרקו רוביו על שיתוף פעולה חשאי בין סוריה לישראל",
+    "summary": "מזכיר המדינה האמריקני הצהיר כי מתקיים שיתוף פעולה שקט וחשאי בין ישראל לסוריה מול איומים הדדיים, והדגיש את שאיפת הממשל האמריקני לקדם הסכמי שלום בין ישראל לסוריה וללבנון.",
+    "axis": "ישראל - סוריה - לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T18:46:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T18:46:37+00:00",
+    "last_update_at": "2026-12-09T21:54:43+00:00",
+    "what_is_not_verified": "פרטי ותחומי שיתוף הפעולה הנטען בין המדינות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50317",
+      "published_at": "2026-12-09T21:54:43+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22033290",
+      "published_at": "2026-12-09T19:32:25+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135057",
+      "published_at": "2026-12-09T19:21:26+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/americas/us-claims-syria-israel-have-quietly-cooperated-pushes-for-peace-deals/4153591",
+      "published_at": "2026-12-09T18:58:05+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/rubio-cites-cooperation-between-syria-and-israel",
+      "published_at": "2026-12-09T18:46:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון, ארצות הברית",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12100046-03",
+    "title": "תחקיר צה\"ל על סיכול חוליית מחבלים בדרום סוריה",
+    "summary": "הרמטכ\"ל קיים תחקיר בנוגע לפעילות שבה סוכלו שישה מחבלים בדרום סוריה, והצהיר כי כוחות הביטחון הישראליים ממשיכים לפעול בחזית הסורית באופן רציף כדי להבטיח את הביטחון.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T17:36:05+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T17:36:05+00:00",
+    "last_update_at": "2026-12-09T17:36:05+00:00",
+    "what_is_not_verified": "זהות המחבלים והשתייכותם הארגונית המדויקת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25800",
+      "published_at": "2026-12-09T17:36:05+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12100046-04",
+    "title": "סיכול הברחת טילי נ\"ט וחימוש מסוריה ללבנון",
+    "summary": "צבא לבנון איתר ותפס אמצעי לחימה שהוברחו מסוריה למבנה באזור ואדי ח'אלד בצפון לבנון, שכללו שני טילי נ\"ט מסוג פגוט ושבעה פגזי רסס שנועדו לפי החשד להתעצמות חזבאללה.",
+    "axis": "סוריה - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-04T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T07:40:31+00:00",
+    "last_update_at": "2026-12-09T07:40:31+00:00",
+    "what_is_not_verified": "הנתיב המדויק שבו עבר המשלוח (מעבר רשמי או בלתי רשמי)",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_alma",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://israel-alma.org/anti-tank-guided-missiles-smuggled-from-syria-into-lebanon-hezbollahs-military-buildup-efforts-continue/",
+      "published_at": "2026-12-09T07:40:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ואדי ח'אלד, לבנון",
+      "lat": 34.6233,
+      "lon": 36.3876
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12100046-05",
+    "title": "מתיחות והפגנות בלבנון בעקבות חקירת משלוח אמל\"ח",
+    "summary": "הפגנות וחסימות צירים התרחשו בביירות ובאזורים שונים בלבנון לאחר שנשיא המדינה חתם על צו להעברת חקירת הברחת אמל\"ח בדהר אל-בידר למועצה המשפטית, צעד שגרר אזהרות מצד יו\"ר הפרלמנט ברי ושגריר איראן, ואי-ודאות לגבי השתתפות שרי חזבאללה ואמל בישיבת הממשלה.",
+    "axis": "לבנון פנים / חזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T11:13:34+00:00",
+    "last_update_at": "2026-12-09T14:52:00+00:00",
+    "what_is_not_verified": "האם שרי חזבאללה ואמל יחרימו בפועל את ישיבת הממשלה ומה הקשר הישיר ללחץ הכלכלי על איראן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/971840/lebanons-street-protests-a-domestic-crisis-with-regional-dimensions/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971840",
+      "published_at": "2026-12-09T14:52:00+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971836/amal-and-hezbollah-ministers-yet-to-decide-on-attending-thursdays-cabi/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971836",
+      "published_at": "2026-12-09T13:07:06+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/160907/",
+      "published_at": "2026-12-09T12:36:52+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971824/aoun-questions-protesters-actions-will-roadblocks-bring-the-souths-lib/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971824",
+      "published_at": "2026-12-09T11:13:34+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "דהר אל-בידר, לבנון",
+      "lat": 33.8109,
+      "lon": 35.7661
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12100046-06",
+    "title": "היערכות מדינית ובינלאומית לקראת סיום מנדט יוניפ\"ל",
+    "summary": "נשיא לבנון קיים דיונים עם נציג האו\"ם בנוגע להסדרים שייקבעו עם תום מנדט כוח יוניפ\"ל בדרום המדינה, בעוד הפרלמנט באירלנד אישר חקיקה המאפשרת שיגור חיילים למשימות שמירת שלום גם ללא החלטת מועצת הביטחון.",
+    "axis": "לבנון - או\"ם",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T09:35:15+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T09:35:15+00:00",
+    "last_update_at": "2026-12-09T23:47:01+00:00",
+    "what_is_not_verified": "מתווה ההסדרים העתידי שייקבע במועצת הביטחון של האו\"ם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22033984",
+      "published_at": "2026-12-09T23:47:01+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971804/president-aoun-discusses-post-unifil-arrangements-with-un-official/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971804",
+      "published_at": "2026-12-09T09:35:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12100046-07",
+    "title": "בחינת העברת הטיפול בסיוע לדרוזים בסוריה למשרד ראש הממשלה בישראל",
+    "summary": "מערכת הביטחון הישראלית דנה בהעברת ניהול המעורבות והסיוע לעדה הדרוזית בסוריה מאחריות צה\"ל לאחריות גורמים במשרד ראש הממשלה, לצורך הרחבת המענה להיבטים מדיניים ודיפלומטיים לצד הסיוע ההומניטרי.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T20:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T09:55:01+00:00",
+    "last_update_at": "2026-12-09T09:55:01+00:00",
+    "what_is_not_verified": "קבלת החלטה רשמית סופית ומועד יישומה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/israel-weighs-shift-from-army-to-pm-on-syrias-druze/",
+      "published_at": "2026-12-09T09:55:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12100046-08",
+    "title": "חשיפת סמל וזהות חזותית חדשה לצבא סוריה",
+    "summary": "משרד ההגנה הסורי הציג בדמשק סמל וערכים חדשים לצבא לרגל יום השחרור ושנתיים להפלת משטר אסד, באירוע שלווה בברכות בינלאומיות ובהארת מבנים סמליים במדינות האזור ובטורקיה.",
+    "axis": "סוריה פנים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T14:12:52+00:00",
+    "last_update_at": "2026-12-09T17:54:43+00:00",
+    "what_is_not_verified": "מידת השינוי המבני והתפקודי הממשי בצבא סוריה בעקבות מיתוג זה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/americas/trump-praises-syrians-resilience-and-perseverance-in-letter-to-president-sharaa/4153532",
+      "published_at": "2026-12-09T17:54:43+00:00"
+     },
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/landmarks-light-up-for-syrias-national-day/",
+      "published_at": "2026-12-09T16:20:25+00:00"
+     },
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/pledge-strength-steadfastness-as-syrian-army-unveils-new-identity/",
+      "published_at": "2026-12-09T14:12:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     },
+     {
+      "name": "איסטנבול, טורקיה",
+      "lat": 41.0064,
+      "lon": 28.9759
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12100046-09",
+    "title": "הקלת פיקוח היצוא האמריקני על סוריה",
+    "summary": "מחלקת המסחר של ארה\"ב שינתה את סיווגה של סוריה והעבירה אותה מקבוצות המדינות התומכות בטרור לקבוצה המאפשרת הרחבת פטורים מרישיונות יצוא ומסחר בטובין ובטכנולוגיות.",
+    "axis": "סוריה - ארצות הברית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T00:26:50+00:00",
+    "last_update_at": "2026-12-09T00:46:11+00:00",
+    "what_is_not_verified": "היקף המוצרים המדויק שיאושר ליצוא בפועל",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/us-eases-export-controls-on-syria/",
+      "published_at": "2026-12-09T00:26:50+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון, ארצות הברית",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "האם התרחשה חדירה בפועל בגבול סוריה במהלך האירוע הביטחוני בקוניטרה",
+   "מהות שיתוף הפעולה החשאי בין ישראל לסוריה שעליו הכריז שר החוץ האמריקני",
+   "מידת ההשפעה הישירה של הלחץ הכלכלי על איראן כגורם המניע את המחאות בביירות",
+   "טענות על אספקת נשק ישראלי להגנה עצמית של הדרוזים בסוריה המיוחסות לתקשורת זרה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2767,
+    "unit": "ILS",
+    "change_pct": 0.23,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-09T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת יכולת גרעינית מאיראן והבטחת עליונות צבאית מול איומי שלוחותיה לרבות חזבאללה",
+     "שמירה על ביטחון יישובי הצפון ושיקומם"
+    ],
+    "inferred": [
+     "מניעת התבססות תשתיות טרור בדרום סוריה ויצירת חיץ ביטחוני",
+     "העברת ניהול הקשרים עם הדרוזים בסוריה לערוץ מדיני תחת ראש הממשלה"
+    ],
+    "forecast": [
+     "המשך פעולות מנע וסיכול נקודתיות בדרום סוריה לצד תגבור מערכי התצפית והאש בגבול"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "חתירה לקידום הסכמי שלום בין ישראל לסוריה ובין ישראל ללבנון כמורשת ממשל",
+     "הקלת מגבלות יצוא ומסחר על המשטר החדש בסוריה"
+    ],
+    "inferred": [
+     "שילוב סוריה במערך אזורי מתון ודחיקת ההשפעה האיראנית מהמדינה"
+    ],
+    "forecast": [
+     "הגברת הלחץ הדיפלומטי על הממשלה החדשה בישראל לפתוח בערוצי הידברות עם דמשק"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "סירוב להתפרק מנשקו והמשך עמידה מול תוכניות מערביות לפירוקו"
+    ],
+    "inferred": [
+     "שיקום היכולות הצבאיות באמצעות הברחות אמצעי לחימה ונשק מסוריה",
+     "הפעלת לחץ פוליטי ואזרחי בלבנון למניעת חקירה ופגיעה בנתיבי האספקה שלו"
+    ],
+    "forecast": [
+     "החרפת המאבק הפוליטי הפנימי בלבנון מול מוסדות המדינה במקרה של המשך החרמת משלוחי נשק"
+    ]
+   },
+   {
+    "actor": "השלטון החדש בסוריה",
+    "declared": [
+     "בניית זהות לאומית וצבאית חדשה המבוססת על ריבונות ולכידות, וציון שנתיים לשחרור"
+    ],
+    "inferred": [
+     "השגת לגיטימציה בינלאומית והסרת סנקציות כלכליות מערביות",
+     "ניהול מגעים חשאיים עם ישראל לצורך הבטחת יציבות ומניעת הסלמה"
+    ],
+    "forecast": [
+     "המשך פתיחות כלכלית הדרגתית כלפי המערב ומדינות האזור תוך ניסיון לייצב את השליטה בגבולות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/anti-tank-guided-missiles-smuggled-from-syria-into-lebanon-hezbollahs-military-buildup-efforts-continue/",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/160907/",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/rubio-cites-cooperation-between-syria-and-israel",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/americas/trump-praises-syrians-resilience-and-perseverance-in-letter-to-president-sharaa/4153532",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/us-eases-export-controls-on-syria/",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22033984",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971804/president-aoun-discusses-post-unifil-arrangements-with-un-official/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971804",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1397127",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135057",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50317",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25800",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95295",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383965380",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/hjgvlrdlqg",
+    "accessed_at": "2026-12-10T00:46:11+00:00"
+   }
+  ]
+ }
+}

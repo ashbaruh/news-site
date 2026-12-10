@@ -305,6 +305,7 @@
 35.8392
 ],
 "aloni bashan, israel": null,
+"aloni habashan, golan heights": null,
 "aluksne, latvia": [
 57.4205,
 27.0505
@@ -380,6 +381,10 @@
 "arifjan, kuwait": [
 28.899,
 48.1505
+],
+"arlington, virginia, united states": [
+38.8769,
+-77.0893
 ],
 "arnoun, lebanon": [
 33.334,
@@ -638,6 +643,7 @@
 33.8185,
 35.4909
 ],
+"beit jann, syria": null,
 "beit jinn, syria": [
 33.3145,
 35.8794
@@ -3514,6 +3520,10 @@
 55.9475
 ],
 "ukraine": null,
+"ukrainka, ukraine": [
+50.1537,
+30.7421
+],
 "ulyanovsk, russia": [
 54.315,
 48.4034

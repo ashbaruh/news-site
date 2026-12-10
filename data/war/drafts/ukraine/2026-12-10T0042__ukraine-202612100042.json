@@ -1,0 +1,431 @@
+{
+ "status": "draft",
+ "received_sha256_12": "6bec4b7de191",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "initial": 3,
+   "shared_root": 5
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-10T00:42:21+00:00",
+  "window": {
+   "from": "2026-12-09T00:42:21+00:00",
+   "to": "2026-12-10T00:42:21+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612100042"
+  },
+  "summary": "צבא רוסיה ממשיך במסע תקיפות אווירי אינטנסיבי נגד תשתיות אנרגיה, מטרות אזרחיות ומרכזים עירוניים באוקראינה לקראת החורף. בקווי העימות היבשתיים הלחימה מאופיינת בניסיונות הסתננות והפעלת לחץ מקומי ללא הכרעה או תזוזה רחבה, לצד תקיפות עומק אוקראיניות נגד מטרות ברוסיה. במקביל גובר המתח הדיפלומטי בין קייב לוושינגטון סביב המשך אספקת הנשק והעמדות לקראת מגעים מדיניים עתידיים.",
+  "fronts": [
+   {
+    "name": "חזית זפוריז'יה",
+    "status": "קו המגע יציב ברובו, הרוסים מפעילים לחץ באמצעות חוליות רגלים קטנות ותקיפות מהאוויר ללא פריצה ממשית"
+   },
+   {
+    "name": "חזית דונצק (סלוביאנסק)",
+    "status": "תקיפות אוויריות כבדות והפצצות של יעדים בעומק הטקטי"
+   },
+   {
+    "name": "העורף ותשתיות האנרגיה באוקראינה",
+    "status": "מערכה רוסית מתמשכת באמצעות טילים וכטבמים נגד תחנות כוח ואספקת חשמל עירונית"
+   },
+   {
+    "name": "עומק העורף הרוסי (רוסטוב ומוסקבה)",
+    "status": "שיגור טילים אוקראיניים למטרות תעשייתיות לצד דריכות ביטחונית גבוהה"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12100042-01",
+    "title": "פגיעה רוסית במרכז מסחרי ובמבני מגורים בצ'רניהיב",
+    "summary": "מתקפה רוסית פגעה במבנה מסחרי ובמבני מגורים במרכז העיר, גרמה לפציעתם של עשרים ושניים בני אדם בהם שבעה ילדים, ולנזק כבד.",
+    "axis": "חזית הצפון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T20:37:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T20:37:00+00:00",
+    "last_update_at": "2026-12-09T20:37:00+00:00",
+    "what_is_not_verified": "מספר הלכודים שנותרו תחת ההריסות אינו סופי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066967/",
+      "published_at": "2026-12-09T20:37:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צ'רניהיב, אוקראינה",
+      "lat": 51.4941,
+      "lon": 31.2943
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12100042-02",
+    "title": "תקיפה אווירית על מבני מגורים בסלוביאנסק",
+    "summary": "הטלת פצצות אוויר מסוג פאב-250 גרמה להרס של לפחות חמישים בתים, למותו של אדם אחד ולפציעת שניים נוספים.",
+    "axis": "חזית דונצק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T17:27:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T17:27:00+00:00",
+    "last_update_at": "2026-12-09T17:27:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4193508-russian-fab-strikes-damage-50-buildings-in-sloviansk-killing-one-and-injuring-several.html",
+      "published_at": "2026-12-09T17:27:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סלוביאנסק, אוקראינה",
+      "lat": 48.8523,
+      "lon": 37.6058
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12100042-03",
+    "title": "פגיעת טילים אוקראיניים במפעל בטגנרוג שברוסיה",
+    "summary": "טילים אוקראיניים פגעו במפעל בעיר טגנרוג במחוז רוסטוב במהלך משמרת הבוקר, ודווח על נפגעים בנפש.",
+    "axis": "העורף הרוסי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T11:50:57+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T11:50:57+00:00",
+    "last_update_at": "2026-12-09T11:50:57+00:00",
+    "what_is_not_verified": "זהות המפעל ומספר ההרוגים המדויק אינם מפורטים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50298",
+      "published_at": "2026-12-09T11:50:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טגנרוג, רוסיה",
+      "lat": 47.2155,
+      "lon": 38.9284
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12100042-04",
+    "title": "מתקפות רוסיות על מתקני אנרגיה במספר מחוזות",
+    "summary": "פגיעות רוסיות בתשתיות חשמל גרמו לניתוקי אספקה נרחבים בערים דניפרו וצ'רניהיב ופגעו במתקנים במחוזות נוספים לקראת החורף.",
+    "axis": "העורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T01:19:07+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T01:19:07+00:00",
+    "last_update_at": "2026-12-09T05:00:04+00:00",
+    "what_is_not_verified": "היקף הנזק המלא לרשתות החשמל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/09/ukrainian-town-facing-freezing-winter-after-repeated-strikes-on-power-plant",
+      "published_at": "2026-12-09T05:00:04+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/09/ukraine-war-briefing-public-morale-russia-winter-strikes",
+      "published_at": "2026-12-09T01:19:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דניפרו, אוקראינה",
+      "lat": 51.5567,
+      "lon": 30.6122
+     },
+     {
+      "name": "אוקראינקה, אוקראינה",
+      "lat": 50.1537,
+      "lon": 30.7421
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12100042-05",
+    "title": "ביקור חשאי של ראש הבולשת הפדרלית של ארצות הברית במוסקבה",
+    "summary": "ראש הבולשת הפדרלית האמריקאית קיים ביקור בלתי מוצהר במוסקבה ונפגש עם ראש שירות הביטחון הרוסי, כאשר במקביל התבקשה קייב להימנע מתקיפות בעיר.",
+    "axis": "ערוצים דיפלומטיים ומודיעיניים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-06T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T18:10:00+00:00",
+    "last_update_at": "2026-12-09T19:38:51+00:00",
+    "what_is_not_verified": "המטרות הרשמיות של השיחות ותוכנן המדויק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/",
+      "published_at": "2026-12-09T19:38:51+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/09/fbi-director-kash-patel-made-a-secret-trip-to-moscow-and-met-the-head-of-russia-s-fsb-security-service-alexander-bortnikov-axios-reports",
+      "published_at": "2026-12-09T18:58:46+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066974/",
+      "published_at": "2026-12-09T18:10:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12100042-06",
+    "title": "תיאום עמדות לקראת משא ומתן בין אוקראינה, ארצות הברית ואירופה",
+    "summary": "נציגי הממשל האוקראיני סיכמו עם גורמים אמריקאיים ואירופיים עמדות משותפות לקראת שיחות, הכוללות ערבויות ביטחוניות ותוכניות שיקום כלכלי.",
+    "axis": "משא ומתן מדיני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T17:10:54+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T17:10:54+00:00",
+    "last_update_at": "2026-12-09T18:59:00+00:00",
+    "what_is_not_verified": "מועד ומיקום סבב השיחות הבא אינם מוגדרים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4193541-ukraine-us-and-european-partners-agree-on-positions-for-further-talks-umerov-says.html",
+      "published_at": "2026-12-09T18:59:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+      "published_at": "2026-12-09T17:10:54+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12100042-07",
+    "title": "הכחשת טענות להתקדמות רוסית לעבר העיר זפוריז'יה",
+    "summary": "פיקוד דרום בצבא אוקראינה הודיע כי קו המגע באזור יציב, וכי הכוחות הרוסיים משתמשים בחוליות הסתננות קטנות ללא יכולת פריצה משמעותית לעבר בירת המחוז.",
+    "axis": "חזית זפוריז'יה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T12:55:03+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T12:55:03+00:00",
+    "last_update_at": "2026-12-09T17:51:00+00:00",
+    "what_is_not_verified": "מידת השליטה המדויקת בנקודות מגע מבודדות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066973/",
+      "published_at": "2026-12-09T17:51:00+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/h1ghholl7l",
+      "published_at": "2026-12-09T12:55:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12100042-08",
+    "title": "החרפת חילופי ההאשמות בין ההנהגה האמריקאית לאוקראינית סביב הסיוע",
+    "summary": "שר החוץ האמריקאי מתח ביקורת פומבית על נשיא אוקראינה ודרש הכרת תודה, בעוד נשיא אוקראינה הביע חשש מהפסקת התמיכה ומהעדר רצון בניצחון ארצו.",
+    "axis": "יחסי חוץ וסיוע צבאי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T12:55:03+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T12:55:03+00:00",
+    "last_update_at": "2026-12-09T21:19:15+00:00",
+    "what_is_not_verified": "האם טיוטת התזכיר של הפנטגון להפסקת סיוע תיכנס לתוקף",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/",
+      "published_at": "2026-12-09T21:19:15+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066982/",
+      "published_at": "2026-12-09T18:53:00+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135052",
+      "published_at": "2026-12-09T18:03:52+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/h1ghholl7l",
+      "published_at": "2026-12-09T12:55:03+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות הצד הרוסי בדבר התקרבות הכוחות למרחק קילומטרים ספורים מהעיר זפוריז'יה",
+   "קיומו ויישומו של תזכיר בפנטגון לעצירת הסיוע לאוקראינה ולהסגת כוחות מאירופה",
+   "מספר הנפגעים והיקף הנזק המדויק בתקיפת הטילים במפעל בטגנרוג",
+   "הדיווחים על התניית שחרורו של העיתונאי היפני ביציאת חברות מסחריות מאוקראינה",
+   "היקף הנתונים שנגנבו מחיילים אוקראינים באמצעות תוכנת ריגול"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.088,
+    "unit": "USD",
+    "change_pct": 0.31,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-09T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "השגת ערבויות ביטחוניות מוצקות ותמיכה בהגנה אווירית ושיקום",
+     "בלימת התקדמות הכוחות הרוסיים בכל החזיתות ושמירה על עצמאות המדינה"
+    ],
+    "inferred": [
+     "הפעלת לחץ דיפלומטי על הממשל האמריקאי כדי למנוע קיצוץ בסיוע הצבאי",
+     "שימור מורל האוכלוסייה והלכידות הפנימית מול פגיעה מתמשכת במשק האנרגיה"
+    ],
+    "forecast": [
+     "המשך דרישה עקבית למיירטים ולמערכות הגנה נוכח ההרס במערך החשמל",
+     "נכונות מוגבלת לוויתורים טריטוריאליים ללא מסגרת ביטחונית מערבית מחייבת"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "המשך הפעולות הצבאיות עד להשגת היעדים שהוגדרו",
+     "שלילת נוכחות צבאית זרה ופירוז המרחב האוקראיני"
+    ],
+    "inferred": [
+     "שבירת כושר העמידה של העורף האוקראיני באמצעות פגיעה שיטתית ברשת החשמל והחימום",
+     "ניצול מגעים עקיפים וחילוקי דעות במערב כדי לכרסם בהיקף אספקת הנשק לקייב"
+    ],
+    "forecast": [
+     "הגברת קצב תקיפות הרחפנים והטילים על מרכזי אוכלוסייה ותשתיות בחודשי החורף",
+     "המשך ניסיונות תקיפה מקומיים לשיפור עמדות במחוזות המזרח והדרום"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "פעילות להבאת הסכסוך לסיום תוך הכרה בכך שהפתרון אינו מיידי",
+     "מתן עדיפות לצרכים הביטחוניים העצמאיים במאגרי מיירטים"
+    ],
+    "inferred": [
+     "שאיפה לכפות על שני הצדדים מסגרת לשיחות תוך שימוש במנוף הסיוע הצבאי",
+     "הידוק ערוצי התקשורת החשאית מול מוסקבה למניעת הסלמה בלתי נשלטת"
+    ],
+    "forecast": [
+     "הגברת הלחץ על קייב ליישר קו עם יוזמות משא ומתן",
+     "צמצום או התניה של חבילות אספקה חדשות בהתאם למשאבים הקיימים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+    "accessed_at": "2026-12-10T00:42:21+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/",
+    "accessed_at": "2026-12-10T00:42:21+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/09/fbi-director-kash-patel-made-a-secret-trip-to-moscow-and-met-the-head-of-russia-s-fsb-security-service-alexander-bortnikov-axios-reports",
+    "accessed_at": "2026-12-10T00:42:21+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066982/",
+    "accessed_at": "2026-12-10T00:42:21+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135052",
+    "accessed_at": "2026-12-10T00:42:21+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50298",
+    "accessed_at": "2026-12-10T00:42:21+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4193541-ukraine-us-and-european-partners-agree-on-positions-for-further-talks-umerov-says.html",
+    "accessed_at": "2026-12-10T00:42:21+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/h1ghholl7l",
+    "accessed_at": "2026-12-10T00:42:21+00:00"
+   }
+  ]
+ }
+}

@@ -1,0 +1,340 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ca8708047ac7",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 1,
+   "initial": 2,
+   "verified": 1,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-10T00:44:05+00:00",
+  "window": {
+   "from": "2026-12-09T00:44:05+00:00",
+   "to": "2026-12-10T00:44:05+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612100044"
+  },
+  "summary": "העימות בין החות'ים לערב הסעודית מחריף עם פגיעה ישירה במגדל מרכזי בריאד ופציעת אזרחים, לצד תקיפות נגד של מטוסי קרב סעודיים בתימן. בתוך תימן עצמה נמשכת לחימה עצימה בין כוחות הממשלה לחות'ים הכוללת חילופי אש ארטילריים ופגיעה באזרחים. התקיפות החות'יות מתמקדות ביצירת הד תודעתי ופגיעה בסמלי עושר ומוקדים מסחריים סעודיים.",
+  "fronts": [
+   {
+    "name": "חזית תימן - ערב הסעודית",
+    "status": "הסלמה בתקיפות כטב\"מים וטילים לעבר מטרות בבירה ריאד ותקיפות אוויריות סעודיות בתימן"
+   },
+   {
+    "name": "חזית פנים-תימן",
+    "status": "קרבות פעילים, תקיפות צבא תימן נגד מוצבי החות'ים וירי ארטילרי במחוז תעז"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12100044-01",
+    "title": "פגיעת טיל וכטב\"ם במגדל הממלכה בריאד ופציעת 13 בני אדם",
+    "summary": "שיגור של תנועת החות'ים מתימן פגע בגורד השחקים מגדל הממלכה בבירת סעודיה לאחר אזהרות מוקדמות ודרישת פינוי. הפגיעה גרמה לנזק מבני כבד ולפציעתם של לפחות 13 בני אדם.",
+    "axis": "תימן - ערב הסעודית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-08T22:59:49+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-08T22:59:49+00:00",
+    "last_update_at": "2026-12-09T19:00:14+00:00",
+    "what_is_not_verified": "סוג החימוש המדויק (טיל בליסטי, כטב\"ם או קליע אחר) ומידת הנזק המבני המדויקת למגדל.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "published_at": "2026-12-09T19:00:14+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-skyscraper-hit-houthi-strike-least-13-wounded",
+      "published_at": "2026-12-09T18:39:48+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/houthis-strike-landmark-tower-saudi-capital-injuring-13",
+      "published_at": "2026-12-09T18:30:34+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135032",
+      "published_at": "2026-12-09T11:35:27+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week",
+      "published_at": "2026-12-09T11:14:25+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-09T10:33:42+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-strike-kingdom-tower-riyadh-wounding-13-people",
+      "published_at": "2026-12-09T08:50:09+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135006",
+      "published_at": "2026-12-09T06:23:08+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95284",
+      "published_at": "2026-12-09T03:31:28+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50291",
+      "published_at": "2026-12-08T22:59:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12100044-02",
+    "title": "תקיפות אוויריות סעודיות בשטח תימן",
+    "summary": "מטוסי חיל האוויר של ערב הסעודית ביצעו תקיפות של מטרות בתימן.",
+    "axis": "ערב הסעודית - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T01:14:40+00:00",
+    "last_update_at": "2026-12-09T01:14:40+00:00",
+    "what_is_not_verified": "מיקומי היעדים שהותקפו בתימן, זהות הנפגעים והיקף הנזק.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50292",
+      "published_at": "2026-12-09T01:14:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12100044-03",
+    "title": "מבצעי סיכול ותקיפות של צבא תימן נגד החות'ים",
+    "summary": "הכוחות המזוינים של ממשלת תימן ביצעו 675 פעולות פגיעה בעמדות של החות'ים, ונטען כי נוטרלו 77 מפקדים ופעילים בארגון.",
+    "axis": "פנים-תימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T15:18:46+00:00",
+    "last_update_at": "2026-12-09T15:18:46+00:00",
+    "what_is_not_verified": "אימות בלתי תלוי של מספר התקיפות ומספר הנפגעים מקרב החות'ים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_bff11508129d09d2",
+      "url": "https://www.sabanew.net/viewstory/157433",
+      "published_at": "2026-12-09T15:18:46+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12100044-04",
+    "title": "פציעת ילד מירי ארטילרי של החות'ים מדרום לתעז",
+    "summary": "פגזי ארטילריה שנורו על ידי פעילי החות'ים פגעו באזור דרום תעז וגרמו לפציעתו של ילד.",
+    "axis": "פנים-תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T15:41:53+00:00",
+    "last_update_at": "2026-12-09T15:41:53+00:00",
+    "what_is_not_verified": "פרטי הפציעה והמיקום המדויק דרומית לעיר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_3d8c385176f8baf9",
+      "url": "https://www.sabanew.net/viewstory/157440",
+      "published_at": "2026-12-09T15:41:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12100044-05",
+    "title": "הפצת תיעודים כוזבים סביב התקיפות בריאד",
+    "summary": "במקביל להסלמת הפגיעות בסעודיה הופצו סרטונים מטעים ברשתות החברתיות, בהם סרטוני בינה מלאכותית ותמונות עבר ששימשו להגזמה או להמעטה בנזקי הפגיעות.",
+    "axis": "ערב הסעודית - תימן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-09T20:24:03+00:00",
+    "last_update_at": "2026-12-09T20:24:03+00:00",
+    "what_is_not_verified": "זהות הגורמים המפיצים את הסרטונים המזויפים ומניעיהם המדויקים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
+      "published_at": "2026-12-09T20:24:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "סוגי אמצעי הלחימה שפגעו במגדל הממלכה (טיל בליסטי, כטב\"ם או קליע אחר)",
+   "מספר הנפגעים המדויק בקרב החות'ים בתקיפות צבא תימן",
+   "יעדי התקיפה המדויקים של מטוסי חיל האוויר הסעודי בשטח תימן"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2767,
+    "unit": "ILS",
+    "change_pct": 0.23,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-09T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "הגדרת מגדל הממלכה כמטרה לגיטימית ופרסום קריאה מוקדמת לפינויו"
+    ],
+    "inferred": [
+     "ערעור תחושת הביטחון בערב הסעודית באמצעות פגיעה בסמלים כלכליים ומסחריים בולטים",
+     "השגת אפקט תודעתי נרחב בעלות צבאית נמוכה"
+    ],
+    "forecast": [
+     "המשך ניסיונות תקיפה לעבר מגדלים ומרכזים עסקיים בערים מרכזיות בסעודיה"
+    ]
+   },
+   {
+    "actor": "ערב הסעודית",
+    "declared": [
+     "הודעה על תחילת עבודות תיקון במגדל הממלכה ושמירה על ביטחון המדינה"
+    ],
+    "inferred": [
+     "בלימת ההסלמה החות'ית באמצעות תקיפות תגמול אוויריות בתימן",
+     "צמצום הנזק הכלכלי והתדמיתי של הפגיעות בבירה"
+    ],
+    "forecast": [
+     "הגברת ההגנה האווירית סביב הבירה ריאד והמשך הפצצות יעדים בתימן"
+    ]
+   },
+   {
+    "actor": "צבא תימן (ממשלת תימן)",
+    "declared": [
+     "פגיעה מסיבית במערכי החות'ים ונטרול מפקדיהם ופעיליהם"
+    ],
+    "inferred": [
+     "הפעלת לחץ צבאי קרקעי וארטילרי לכרסום ביכולות החות'ים במוקדי החיכוך"
+    ],
+    "forecast": [
+     "המשך פעולות הסיכול והלחימה באזורי העימות כמו תעז"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/houthis-strike-landmark-tower-saudi-capital-injuring-13",
+    "accessed_at": "2026-12-10T00:44:05+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-10T00:44:05+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
+    "accessed_at": "2026-12-10T00:44:05+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+    "accessed_at": "2026-12-10T00:44:05+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-skyscraper-hit-houthi-strike-least-13-wounded",
+    "accessed_at": "2026-12-10T00:44:05+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/houthis-strike-kingdom-tower-riyadh-wounding-13-people",
+    "accessed_at": "2026-12-10T00:44:05+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157440",
+    "accessed_at": "2026-12-10T00:44:05+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135006",
+    "accessed_at": "2026-12-10T00:44:05+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50292",
+    "accessed_at": "2026-12-10T00:44:05+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95284",
+    "accessed_at": "2026-12-10T00:44:05+00:00"
+   }
+  ]
+ }
+}
