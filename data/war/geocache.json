@@ -744,6 +744,10 @@
 4.6534,
 -74.0836
 ],
+"bolkhov, russia": [
+53.449,
+36.0022
+],
 "borisoglebsk, russia": [
 51.368,
 42.0752
@@ -2066,6 +2070,10 @@
 "lebanon": [
 40.3757,
 -76.4626
+],
+"lebanon and israel": [
+31.9007,
+35.2088
 ],
 "lebanon border, israel": null,
 "lebanon-syria border": null,
@@ -3794,6 +3802,7 @@
 33.0996,
 35.2886
 ],
+"zawar al-sharqiyah, lebanon": null,
 "zawtar al-gharb, lebanon": null,
 "zawtar al-gharbiya, lebanon": null,
 "zawtar al-sharqiya, lebanon": null,

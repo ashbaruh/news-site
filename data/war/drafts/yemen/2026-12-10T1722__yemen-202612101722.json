@@ -1,0 +1,185 @@
+{
+ "status": "draft",
+ "received_sha256_12": "d27d8ce4a743",
+ "preview": {
+  "events": 2,
+  "levels": {
+   "shared_root": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-10T17:22:28+00:00",
+  "window": {
+   "from": "2026-12-09T17:22:28+00:00",
+   "to": "2026-12-10T17:22:28+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612101722"
+  },
+  "summary": "החות'ים בתימן מעצימים את התקיפות נגד מטרות ויעדים כלכליים בסעודיה, ובתגובה לכך מגיבה הקואליציה בהובלת סעודיה בתקיפות אוויריות נרחבות בשטחי תימן. במקביל, הכוחות הלאומיים בתימן עוברים טלטלות וארגון מחדש בעקבות אובדן בסיסים מרכזיים לחות'ים.",
+  "fronts": [
+   {
+    "name": "חזית סעודיה-תימן",
+    "status": "פעילה עם תקיפות הדדיות"
+   },
+   {
+    "name": "הזירה הפנימית בתימן",
+    "status": "לחימה קרקעית ושינויים ארגוניים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12101722-01",
+    "title": "פגיעה במגדל בריאד",
+    "summary": "פגיעת קליע או כטב\"ם במגדל מממלכתי או מגדל בלב ריאד שגרמה לפצועים",
+    "axis": "הזירה התימנית והחות'ית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-09T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-09T17:28:13+00:00",
+    "last_update_at": "2026-12-09T19:00:14+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק ואופי הפגיעה המלא",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "published_at": "2026-12-09T19:00:14+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/news/video/2026/dec/09/why-are-the-houthis-ramping-up-attacks-on-saudi-arabia-the-latest",
+      "published_at": "2026-12-09T18:15:24+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/09/why-are-the-houthis-ramping-up-attacks-on-saudi-arabia-the-latest",
+      "published_at": "2026-12-09T17:28:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12101722-02",
+    "title": "תקיפות הקואליציה בראשות סעודיה בתימן",
+    "summary": "הקואליציה בראשות סעודיה פתחה בתקיפות נרחבות בתימן, בין היתר בצנעא, חודיידה, תעז, חג'ה וד'מאר, לאחר מתקפה על ריאד",
+    "axis": "הזירה התימנית והחות'ית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T07:50:51+00:00",
+    "last_update_at": "2026-12-10T17:20:47+00:00",
+    "what_is_not_verified": "היקף הנזקים המלא בצד החות'י",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack",
+      "published_at": "2026-12-10T17:20:47+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/eisenkot-set-become-pm-knesset-gathers-key-vote",
+      "published_at": "2026-12-10T07:50:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "חודיידה, תימן",
+      "lat": 14.7979,
+      "lon": 42.9545
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "נתונים מדויקים על מספר הנפגעים והנזק כתוצאה מהתקיפות ההדדיות",
+   "היקף העריקות והפיצולים המדויק בקרב הכוחות הלאומיים בתימן"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2828,
+    "unit": "ILS",
+    "change_pct": 0.19,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-10T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "פגיעה בסמלים של התפתחות כלכלית ותשתיות בסעודיה"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי ומדיני על סעודיה ובעלות בריתה",
+     "הפגנת יכולת צבאית ושיבוש יציבות אזורית"
+    ],
+    "forecast": [
+     "המשך שיגור קליעים וכטב\"מים לעבר יעדים בסעודיה",
+     "הרחבת העימות הימי והאווירי"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה",
+    "declared": [
+     "הגנה על תשתיות וריבונות הממלכה"
+    ],
+    "inferred": [
+     "בלימת ההתקפות החות'יות באמצעות תקיפות נגד בעומק תימן",
+     "ניסיון לגייס לחץ בינלאומי לריסון החות'ים"
+    ],
+    "forecast": [
+     "המשך התקיפות האוויריות בתימן",
+     "חיזוק שיתוף הפעולה האזורי והבינלאומי נגד החות'ים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/news/audio/2026/dec/09/why-are-the-houthis-ramping-up-attacks-on-saudi-arabia-the-latest",
+    "accessed_at": "2026-12-10T17:22:28+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack",
+    "accessed_at": "2026-12-10T17:22:28+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/eisenkot-set-become-pm-knesset-gathers-key-vote",
+    "accessed_at": "2026-12-10T17:22:28+00:00"
+   }
+  ]
+ }
+}

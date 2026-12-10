@@ -808,261 +808,113 @@ window.DB.war_published = {
   }
  },
  "ukraine": {
-  "draft": "drafts/ukraine/2026-12-10T0042__ukraine-202612100042.json",
+  "draft": "drafts/ukraine/2026-12-10T1714__ukraine-202612101714.json",
   "analysis": {
    "contract_version": 1,
    "arena": "ukraine",
-   "generated_at": "2026-12-10T00:42:21+00:00",
+   "generated_at": "2026-12-10T17:14:36+00:00",
    "window": {
-    "from": "2026-12-09T00:42:21+00:00",
-    "to": "2026-12-10T00:42:21+00:00"
+    "from": "2026-12-09T17:14:36+00:00",
+    "to": "2026-12-10T17:14:36+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "ukraine-202612100042"
+    "name": "gemini-3.5-flash-lite",
+    "run_id": "ukraine-202612101714"
    },
-   "summary": "צבא רוסיה ממשיך במסע תקיפות אווירי אינטנסיבי נגד תשתיות אנרגיה, מטרות אזרחיות ומרכזים עירוניים באוקראינה לקראת החורף. בקווי העימות היבשתיים הלחימה מאופיינת בניסיונות הסתננות והפעלת לחץ מקומי ללא הכרעה או תזוזה רחבה, לצד תקיפות עומק אוקראיניות נגד מטרות ברוסיה. במקביל גובר המתח הדיפלומטי בין קייב לוושינגטון סביב המשך אספקת הנשק והעמדות לקראת מגעים מדיניים עתידיים.",
+   "summary": "המלחמה בין רוסיה לאוקראינה נמשכת תוך חילופי תקיפות אוויריות נרחבות עמוק בשטח שתי המדינות, בדגש על פגיעה בתשתיות צבאיות ותעשייתיות ובריכוזי אוכלוסייה. במקביל, מתנהל מאבק מדיני ודיפלומטי סביב סיוע כלכלי אירופאי ואמריקאי לאוקראינה וחילופי הצהרות לגבי מצב החזית.",
    "fronts": [
     {
-     "name": "חזית זפוריז'יה",
-     "status": "קו המגע יציב ברובו, הרוסים מפעילים לחץ באמצעות חוליות רגלים קטנות ותקיפות מהאוויר ללא פריצה ממשית"
+     "name": "חזית המזרח (דונצק)",
+     "status": "פעיל עם התקדמות רוסית מוצהרת"
     },
     {
-     "name": "חזית דונצק (סלוביאנסק)",
-     "status": "תקיפות אוויריות כבדות והפצצות של יעדים בעומק הטקטי"
+     "name": "חזית הדרום (זפוריז'יה, חרסון)",
+     "status": "פעיל עם תקיפות הדדיות"
     },
     {
-     "name": "העורף ותשתיות האנרגיה באוקראינה",
-     "status": "מערכה רוסית מתמשכת באמצעות טילים וכטבמים נגד תחנות כוח ואספקת חשמל עירונית"
-    },
-    {
-     "name": "עומק העורף הרוסי (רוסטוב ומוסקבה)",
-     "status": "שיגור טילים אוקראיניים למטרות תעשייתיות לצד דריכות ביטחונית גבוהה"
+     "name": "חזית העורק האווירי ותשתיות האנרגיה",
+     "status": "פעיל מאוד"
     }
    ],
    "events": [
     {
-     "id": "UKRAINE-12100042-01",
-     "title": "פגיעה רוסית במרכז מסחרי ובמבני מגורים בצ'רניהיב",
-     "summary": "מתקפה רוסית פגעה במבנה מסחרי ובמבני מגורים במרכז העיר, גרמה לפציעתם של עשרים ושניים בני אדם בהם שבעה ילדים, ולנזק כבד.",
-     "axis": "חזית הצפון",
+     "id": "UKRAINE-12101714-01",
+     "title": "מתקפה אוקראינית על טגאנרוג",
+     "summary": "כוחות אוקראיניים תקפו את העיר טגאנרוג ברוסיה, וגרמו לנפגעים ולנזק למבנים.",
+     "axis": "תקיפות והגנה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-09T20:37:00+00:00",
+     "occurred_at": "2026-12-10T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-09T20:37:00+00:00",
-     "last_update_at": "2026-12-09T20:37:00+00:00",
-     "what_is_not_verified": "מספר הלכודים שנותרו תחת ההריסות אינו סופי",
+     "first_reported_at": "2026-12-10T15:15:58+00:00",
+     "last_update_at": "2026-12-10T17:08:09+00:00",
+     "what_is_not_verified": "מספר הנפגעים המדויק והיעד המדויק של התקיפה אינם מאומתים באופן מלא מעבר להצהרות רשמיות וניתוחי עזר.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066967/",
-       "published_at": "2026-12-09T20:37:00+00:00"
+       "source_id": "src_meduza",
+       "source_root_id": "fh_63289ef05f9bd34f",
+       "url": "https://meduza.io/en/news/2026/12/10/death-toll-from-ukrainian-strike-on-the-southern-russian-city-of-taganrog-rises-to-14-with-nine-people-still-missing-rostov-governor-yuri-slyusar-says",
+       "published_at": "2026-12-10T17:08:09+00:00"
+      },
+      {
+       "source_id": "src_tass",
+       "source_root_id": "fh_63289ef05f9bd34f",
+       "url": "https://tass.com/politics/2233205",
+       "published_at": "2026-12-10T16:59:51+00:00"
+      },
+      {
+       "source_id": "src_meduza",
+       "source_root_id": "fh_63289ef05f9bd34f",
+       "url": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+       "published_at": "2026-12-10T15:52:51+00:00"
+      },
+      {
+       "source_id": "src_meduza",
+       "source_root_id": "fh_63289ef05f9bd34f",
+       "url": "https://meduza.io/en/news/2026/12/10/ukrainian-missile-strike-hits-russian-semiconductor-plant-supplying-defense-industry",
+       "published_at": "2026-12-10T15:15:58+00:00"
       }
      ],
      "places": [
       {
-       "name": "צ'רניהיב, אוקראינה",
-       "lat": 51.4941,
-       "lon": 31.2943
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12100042-02",
-     "title": "תקיפה אווירית על מבני מגורים בסלוביאנסק",
-     "summary": "הטלת פצצות אוויר מסוג פאב-250 גרמה להרס של לפחות חמישים בתים, למותו של אדם אחד ולפציעת שניים נוספים.",
-     "axis": "חזית דונצק",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T17:27:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T17:27:00+00:00",
-     "last_update_at": "2026-12-09T17:27:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4193508-russian-fab-strikes-damage-50-buildings-in-sloviansk-killing-one-and-injuring-several.html",
-       "published_at": "2026-12-09T17:27:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "סלוביאנסק, אוקראינה",
-       "lat": 48.8523,
-       "lon": 37.6058
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12100042-03",
-     "title": "פגיעת טילים אוקראיניים במפעל בטגנרוג שברוסיה",
-     "summary": "טילים אוקראיניים פגעו במפעל בעיר טגנרוג במחוז רוסטוב במהלך משמרת הבוקר, ודווח על נפגעים בנפש.",
-     "axis": "העורף הרוסי",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T11:50:57+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T11:50:57+00:00",
-     "last_update_at": "2026-12-09T11:50:57+00:00",
-     "what_is_not_verified": "זהות המפעל ומספר ההרוגים המדויק אינם מפורטים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50298",
-       "published_at": "2026-12-09T11:50:57+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "טגנרוג, רוסיה",
+       "name": "טגאנרוג, רוסיה",
        "lat": 47.2155,
        "lon": 38.9284
       }
      ]
     },
     {
-     "id": "UKRAINE-12100042-04",
-     "title": "מתקפות רוסיות על מתקני אנרגיה במספר מחוזות",
-     "summary": "פגיעות רוסיות בתשתיות חשמל גרמו לניתוקי אספקה נרחבים בערים דניפרו וצ'רניהיב ופגעו במתקנים במחוזות נוספים לקראת החורף.",
-     "axis": "העורף האוקראיני",
+     "id": "UKRAINE-12101714-02",
+     "title": "תקיפות רוסיות על ערים באוקראינה",
+     "summary": "רוסיה ביצעה תקיפות על מספר ערים באוקראינה ביניהן צ'רניגוב וזפוריז'יה, שגרמו לנפגעים ולנזק לתשתיות אזרחיות.",
+     "axis": "תקיפות והגנה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-09T01:19:07+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T01:19:07+00:00",
-     "last_update_at": "2026-12-09T05:00:04+00:00",
-     "what_is_not_verified": "היקף הנזק המלא לרשתות החשמל",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/09/ukrainian-town-facing-freezing-winter-after-repeated-strikes-on-power-plant",
-       "published_at": "2026-12-09T05:00:04+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/09/ukraine-war-briefing-public-morale-russia-winter-strikes",
-       "published_at": "2026-12-09T01:19:07+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דניפרו, אוקראינה",
-       "lat": 51.5567,
-       "lon": 30.6122
-      },
-      {
-       "name": "אוקראינקה, אוקראינה",
-       "lat": 50.1537,
-       "lon": 30.7421
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12100042-05",
-     "title": "ביקור חשאי של ראש הבולשת הפדרלית של ארצות הברית במוסקבה",
-     "summary": "ראש הבולשת הפדרלית האמריקאית קיים ביקור בלתי מוצהר במוסקבה ונפגש עם ראש שירות הביטחון הרוסי, כאשר במקביל התבקשה קייב להימנע מתקיפות בעיר.",
-     "axis": "ערוצים דיפלומטיים ומודיעיניים",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-06T00:00:00+00:00",
+     "occurred_at": "2026-12-10T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-09T18:10:00+00:00",
-     "last_update_at": "2026-12-09T19:38:51+00:00",
-     "what_is_not_verified": "המטרות הרשמיות של השיחות ותוכנן המדויק",
+     "first_reported_at": "2026-12-10T12:14:56+00:00",
+     "last_update_at": "2026-12-10T16:34:00+00:00",
+     "what_is_not_verified": "היקף הנזק המלא בכלל המוקדים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/",
-       "published_at": "2026-12-09T19:38:51+00:00"
+       "source_id": "src_pravda_ua",
+       "source_root_id": "fh_d70dcf3ea4000dd4",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067152/",
+       "published_at": "2026-12-10T16:34:00+00:00"
       },
       {
        "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/09/fbi-director-kash-patel-made-a-secret-trip-to-moscow-and-met-the-head-of-russia-s-fsb-security-service-alexander-bortnikov-axios-reports",
-       "published_at": "2026-12-09T18:58:46+00:00"
-      },
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066974/",
-       "published_at": "2026-12-09T18:10:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מוסקבה, רוסיה",
-       "lat": 55.7505,
-       "lon": 37.6175
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12100042-06",
-     "title": "תיאום עמדות לקראת משא ומתן בין אוקראינה, ארצות הברית ואירופה",
-     "summary": "נציגי הממשל האוקראיני סיכמו עם גורמים אמריקאיים ואירופיים עמדות משותפות לקראת שיחות, הכוללות ערבויות ביטחוניות ותוכניות שיקום כלכלי.",
-     "axis": "משא ומתן מדיני",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T17:10:54+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T17:10:54+00:00",
-     "last_update_at": "2026-12-09T18:59:00+00:00",
-     "what_is_not_verified": "מועד ומיקום סבב השיחות הבא אינם מוגדרים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-polytics/4193541-ukraine-us-and-european-partners-agree-on-positions-for-further-talks-umerov-says.html",
-       "published_at": "2026-12-09T18:59:00+00:00"
+       "source_root_id": "fh_d70dcf3ea4000dd4",
+       "url": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+       "published_at": "2026-12-10T15:52:51+00:00"
       },
       {
        "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-       "published_at": "2026-12-09T17:10:54+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12100042-07",
-     "title": "הכחשת טענות להתקדמות רוסית לעבר העיר זפוריז'יה",
-     "summary": "פיקוד דרום בצבא אוקראינה הודיע כי קו המגע באזור יציב, וכי הכוחות הרוסיים משתמשים בחוליות הסתננות קטנות ללא יכולת פריצה משמעותית לעבר בירת המחוז.",
-     "axis": "חזית זפוריז'יה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T12:55:03+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T12:55:03+00:00",
-     "last_update_at": "2026-12-09T17:51:00+00:00",
-     "what_is_not_verified": "מידת השליטה המדויקת בנקודות מגע מבודדות",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066973/",
-       "published_at": "2026-12-09T17:51:00+00:00"
-      },
-      {
-       "source_id": "src_ynet",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ynet.co.il/news/article/h1ghholl7l",
-       "published_at": "2026-12-09T12:55:03+00:00"
+       "source_root_id": "fh_d527a7fd79330cbe",
+       "url": "https://www.theguardian.com/world/video/2026/dec/10/cctv-captures-moment-of-russian-strike-on-ukrainian-shopping-centre-video",
+       "published_at": "2026-12-10T12:14:56+00:00"
       }
      ],
      "places": [
@@ -1070,57 +922,95 @@ window.DB.war_published = {
        "name": "זפוריז'יה, אוקראינה",
        "lat": 47.8508,
        "lon": 35.1183
+      },
+      {
+       "name": "צ'רניגוב, אוקראינה",
+       "lat": 51.4941,
+       "lon": 31.2943
       }
      ]
     },
     {
-     "id": "UKRAINE-12100042-08",
-     "title": "החרפת חילופי ההאשמות בין ההנהגה האמריקאית לאוקראינית סביב הסיוע",
-     "summary": "שר החוץ האמריקאי מתח ביקורת פומבית על נשיא אוקראינה ודרש הכרת תודה, בעוד נשיא אוקראינה הביע חשש מהפסקת התמיכה ומהעדר רצון בניצחון ארצו.",
-     "axis": "יחסי חוץ וסיוע צבאי",
-     "claim_type": "statement",
+     "id": "UKRAINE-12101714-03",
+     "title": "תקיפת מפעל ברוסיה במחוז אוריול",
+     "summary": "אוקראינה תקפה מתקן תעשייתי במחוז אוריול המייצר רכיבים לתעשייה הצבאית הרוסית.",
+     "axis": "תקיפות והגנה",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-09T12:55:03+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T12:55:03+00:00",
-     "last_update_at": "2026-12-09T21:19:15+00:00",
-     "what_is_not_verified": "האם טיוטת התזכיר של הפנטגון להפסקת סיוע תיכנס לתוקף",
+     "occurred_at": "2026-12-10T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T15:15:58+00:00",
+     "last_update_at": "2026-12-10T15:46:00+00:00",
+     "what_is_not_verified": "הנזק המדויק שנגרם למפעל.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/",
-       "published_at": "2026-12-09T21:19:15+00:00"
-      },
-      {
        "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066982/",
-       "published_at": "2026-12-09T18:53:00+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067145/",
+       "published_at": "2026-12-10T15:46:00+00:00"
       },
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_meduza",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135052",
-       "published_at": "2026-12-09T18:03:52+00:00"
-      },
-      {
-       "source_id": "src_ynet",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ynet.co.il/news/article/h1ghholl7l",
-       "published_at": "2026-12-09T12:55:03+00:00"
+       "url": "https://meduza.io/en/news/2026/12/10/ukrainian-missile-strike-hits-russian-semiconductor-plant-supplying-defense-industry",
+       "published_at": "2026-12-10T15:15:58+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "בולחוב, רוסיה",
+       "lat": 53.449,
+       "lon": 36.0022
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12101714-04",
+     "title": "הצהרת פוטין על הנוכחות הצבאית בקלינינגרד",
+     "summary": "נשיא רוסיה ולדימיר פוטין הודיע על תוכניות לחזק את הנוכחות הצבאית במובלעת קלינינגרד.",
+     "axis": "משא ומתן מדיני",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T15:37:31+00:00",
+     "last_update_at": "2026-12-10T16:21:43+00:00",
+     "what_is_not_verified": "האם אכן ימומשו כלל היעדים במסמכים שצוטטו על ידי המודיעין האוקראיני.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_meduza",
+       "source_root_id": "fh_4ff06cda17a93c8e",
+       "url": "https://meduza.io/en/news/2026/12/10/russia-is-building-up-military-forces-in-kaliningrad-zelensky-says",
+       "published_at": "2026-12-10T16:21:43+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "fh_4ff06cda17a93c8e",
+       "url": "https://www.ukrinform.net/rubric-polytics/4193889-zelensky-says-russia-planning-to-deploy-over-40000-troops-in-kaliningrad-region.html",
+       "published_at": "2026-12-10T16:18:00+00:00"
+      },
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "fh_4ff06cda17a93c8e",
+       "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+       "published_at": "2026-12-10T15:37:31+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קלינינגרד, רוסיה",
+       "lat": 54.7046,
+       "lon": 20.4566
+      }
+     ]
     }
    ],
    "not_verified": [
-    "טענות הצד הרוסי בדבר התקרבות הכוחות למרחק קילומטרים ספורים מהעיר זפוריז'יה",
-    "קיומו ויישומו של תזכיר בפנטגון לעצירת הסיוע לאוקראינה ולהסגת כוחות מאירופה",
-    "מספר הנפגעים והיקף הנזק המדויק בתקיפת הטילים במפעל בטגנרוג",
-    "הדיווחים על התניית שחרורו של העיתונאי היפני ביציאת חברות מסחריות מאוקראינה",
-    "היקף הנתונים שנגנבו מחיילים אוקראינים באמצעות תוכנת ריגול"
+    "מספר הנפגעים והנזקים המדויקים בכל זירות התקיפה שנויות במחלוקת או ללא אישור רשמי מלא",
+    "תוכניות צבאיות מדויקות של רוסיה בקלינינגרד מעבר לדיווחים מודיעיניים",
+    "היקף הסיוע הפיננסי העתידי המדויק של האיחוד האירופי לאוקראינה לשנים הבאות"
    ],
    "map": {
     "confidence": "high",
@@ -1131,423 +1021,236 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "אירו/דולר",
-     "value": 1.088,
+     "value": 1.0855,
      "unit": "USD",
-     "change_pct": 0.31,
+     "change_pct": -0.23,
      "source_id": "src_ecb",
-     "as_of": "2026-12-09T15:00:00+00:00"
+     "as_of": "2026-12-10T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
      "actor": "אוקראינה",
      "declared": [
-      "השגת ערבויות ביטחוניות מוצקות ותמיכה בהגנה אווירית ושיקום",
-      "בלימת התקדמות הכוחות הרוסיים בכל החזיתות ושמירה על עצמאות המדינה"
+      "הגנה על ריבונות המדינה והמשך הלחימה נגד הפלישה הרוסית",
+      "גיוס מימון בינלאומי נרחב לצורך שיקום צבאי וכלכלי"
      ],
      "inferred": [
-      "הפעלת לחץ דיפלומטי על הממשל האמריקאי כדי למנוע קיצוץ בסיוע הצבאי",
-      "שימור מורל האוכלוסייה והלכידות הפנימית מול פגיעה מתמשכת במשק האנרגיה"
+      "פגיעה במתקנים תעשייתיים וצבאיים בתוך רוסיה כדי לשבש את יכולות הייצור שלה",
+      "שמירת תמיכת בעלות בריתה המערביות מול שחיקה אפשרית"
      ],
      "forecast": [
-      "המשך דרישה עקבית למיירטים ולמערכות הגנה נוכח ההרס במערך החשמל",
-      "נכונות מוגבלת לוויתורים טריטוריאליים ללא מסגרת ביטחונית מערבית מחייבת"
+      "המשך מאמצים להשגת חבילות סיוע חוץ נוספות למרות קשיים פוליטיים במערב",
+      "הגברת התקיפות באמצעות כטב\"מים וטילים לעבר עומק השטח הרוסי"
      ]
     },
     {
      "actor": "רוסיה",
      "declared": [
-      "המשך הפעולות הצבאיות עד להשגת היעדים שהוגדרו",
-      "שלילת נוכחות צבאית זרה ופירוז המרחב האוקראיני"
+      "המשך המבצע הצבאי עד להשגת יעדיה",
+      "חיזוק הנוכחות הצבאית באזורים אסטרטגיים כמו קלינינגרד"
      ],
      "inferred": [
-      "שבירת כושר העמידה של העורף האוקראיני באמצעות פגיעה שיטתית ברשת החשמל והחימום",
-      "ניצול מגעים עקיפים וחילוקי דעות במערב כדי לכרסם בהיקף אספקת הנשק לקייב"
+      "המשך לחץ צבאי לאורך החזית ושחיקת התשתיות האזרחיות והאנרגטיות של אוקראינה",
+      "ניסיון לערער את היציבות הכלכלית והפוליטית של אוקראינה ותמיכת המערב בה"
      ],
      "forecast": [
-      "הגברת קצב תקיפות הרחפנים והטילים על מרכזי אוכלוסייה ותשתיות בחודשי החורף",
-      "המשך ניסיונות תקיפה מקומיים לשיפור עמדות במחוזות המזרח והדרום"
-     ]
-    },
-    {
-     "actor": "ארצות הברית",
-     "declared": [
-      "פעילות להבאת הסכסוך לסיום תוך הכרה בכך שהפתרון אינו מיידי",
-      "מתן עדיפות לצרכים הביטחוניים העצמאיים במאגרי מיירטים"
-     ],
-     "inferred": [
-      "שאיפה לכפות על שני הצדדים מסגרת לשיחות תוך שימוש במנוף הסיוע הצבאי",
-      "הידוק ערוצי התקשורת החשאית מול מוסקבה למניעת הסלמה בלתי נשלטת"
-     ],
-     "forecast": [
-      "הגברת הלחץ על קייב ליישר קו עם יוזמות משא ומתן",
-      "צמצום או התניה של חבילות אספקה חדשות בהתאם למשאבים הקיימים"
+      "המשך התקיפות על מתקנים תעשייתיים ואנרגטיים באוקראינה במהלך החורף",
+      "ביסוס אחיזה בשטחים שנכבשו תוך דחיית יוזמות שלום שאינן תואמות את תנאיה"
      ]
     }
    ],
    "sources_cited": [
     {
      "source_id": "src_guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-     "accessed_at": "2026-12-10T00:42:21+00:00"
-    },
-    {
-     "source_id": "src_kyivind",
-     "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/",
-     "accessed_at": "2026-12-10T00:42:21+00:00"
+     "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+     "accessed_at": "2026-12-10T17:14:36+00:00"
     },
     {
      "source_id": "src_meduza",
-     "url": "https://meduza.io/en/news/2026/12/09/fbi-director-kash-patel-made-a-secret-trip-to-moscow-and-met-the-head-of-russia-s-fsb-security-service-alexander-bortnikov-axios-reports",
-     "accessed_at": "2026-12-10T00:42:21+00:00"
+     "url": "https://meduza.io/en/news/2026/12/10/russia-is-building-up-military-forces-in-kaliningrad-zelensky-says",
+     "accessed_at": "2026-12-10T17:14:36+00:00"
     },
     {
      "source_id": "src_pravda_ua",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066982/",
-     "accessed_at": "2026-12-10T00:42:21+00:00"
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067145/",
+     "accessed_at": "2026-12-10T17:14:36+00:00"
     },
     {
-     "source_id": "src_tg_abualiexpress",
-     "url": "https://t.me/abualiexpress/135052",
-     "accessed_at": "2026-12-10T00:42:21+00:00"
-    },
-    {
-     "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/50298",
-     "accessed_at": "2026-12-10T00:42:21+00:00"
+     "source_id": "src_tass",
+     "url": "https://tass.com/politics/2233205",
+     "accessed_at": "2026-12-10T17:14:36+00:00"
     },
     {
      "source_id": "src_ukrinform",
-     "url": "https://www.ukrinform.net/rubric-polytics/4193541-ukraine-us-and-european-partners-agree-on-positions-for-further-talks-umerov-says.html",
-     "accessed_at": "2026-12-10T00:42:21+00:00"
-    },
-    {
-     "source_id": "src_ynet",
-     "url": "https://www.ynet.co.il/news/article/h1ghholl7l",
-     "accessed_at": "2026-12-10T00:42:21+00:00"
+     "url": "https://www.ukrinform.net/rubric-polytics/4193889-zelensky-says-russia-planning-to-deploy-over-40000-troops-in-kaliningrad-region.html",
+     "accessed_at": "2026-12-10T17:14:36+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-09T03:41:40+00:00",
+  "previous_generated_at": "2026-12-10T00:42:21+00:00",
   "changes": {
-   "UKRAINE-12100042-01": {
+   "UKRAINE-12101714-01": {
     "kind": "new"
    },
-   "UKRAINE-12100042-02": {
+   "UKRAINE-12101714-02": {
     "kind": "new"
    },
-   "UKRAINE-12100042-03": {
-    "kind": "new"
+   "UKRAINE-12101714-03": {
+    "kind": "possible",
+    "prev": "פגיעת טילים אוקראיניים במפעל בטגנרוג שברוסיה",
+    "score": 0.467
    },
-   "UKRAINE-12100042-04": {
-    "kind": "same",
-    "from": "initial",
-    "to": "shared_root",
-    "prev": "מתקפות אוויריות רוסיות על תשתיות אנרגיה באוקראינה",
-    "score": 1.0
-   },
-   "UKRAINE-12100042-05": {
-    "kind": "new"
-   },
-   "UKRAINE-12100042-06": {
-    "kind": "new"
-   },
-   "UKRAINE-12100042-07": {
-    "kind": "new"
-   },
-   "UKRAINE-12100042-08": {
+   "UKRAINE-12101714-04": {
     "kind": "new"
    }
   }
  },
  "north": {
-  "draft": "drafts/north/2026-12-10T0046__north-202612100046.json",
+  "draft": "drafts/north/2026-12-10T1723__north-202612101723.json",
   "analysis": {
    "contract_version": 1,
    "arena": "north",
-   "generated_at": "2026-12-10T00:46:11+00:00",
+   "generated_at": "2026-12-10T17:23:54+00:00",
    "window": {
-    "from": "2026-12-09T00:46:11+00:00",
-    "to": "2026-12-10T00:46:11+00:00"
+    "from": "2026-12-09T17:23:54+00:00",
+    "to": "2026-12-10T17:23:54+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "north-202612100046"
+    "name": "gemini-3.5-flash-lite",
+    "run_id": "north-202612101723"
    },
-   "summary": "הגזרה הצפונית מתאפיינת בדריכות ביטחונית גבוהה לאורך גבול סוריה, הכוללת פעולות סיכול וירי ארטילרי של צה\"ל לעבר מוקדי תנועה חשודה בדרום המדינה, לצד ניסיונות מתמשכים להברחת אמצעי לחימה מסוריה ללבנון. במקביל נרשמת תסיסה פנימית בלבנון סביב חקירת הברחות נשק וההיערכות לתום מנדט כוח יוניפ\"ל, בעוד גורמים אמריקניים מדווחים על ערוצי שיתוף פעולה חשאיים בין ישראל לסוריה ומקדמים שינוי ביחסים הכלכליים והמדיניים עם השלטון החדש בדמשק.",
+   "summary": "הזירה הצפונית מתאפיינת במתיחות מוגברת, הכוללת עימותים פוליטיים וביטחוניים פנימיים בלבנון סביב ניסיונות פירוק חיזבאללה והפגנות תומכיו, לצד פעילות צבאית מתמשכת של ישראל בדרום לבנון ובדרום סוריה הכוללת יירוטים ותקיפות. במקביל, ממשלת ישראל החדשה מקדמת מדיניות של שמירה על עליונות צבאית והתבססות בהתנחלויות.",
    "fronts": [
     {
-     "name": "גבול ישראל - סוריה",
-     "status": "מתיחות ביטחונית גבוהה, תגבור כוחות צה\"ל, ירי ארטילרי וחיפוש אחר חשודים"
+     "name": "החזית הלבנונית",
+     "status": "פעילה ומתוחה עקב מחאות חיזבאללה, חסימות כבישים, ותקיפות צבאיות הדדיות."
     },
     {
-     "name": "גבול סוריה - לבנון",
-     "status": "ציר הברחות אמצעי לחימה פעיל עבור חזבאללה ופעילות סיכול של צבא לבנון"
-    },
-    {
-     "name": "דרום לבנון וגבול ישראל - לבנון",
-     "status": "דיונים והיערכות לקראת פקיעת מנדט יוניפ\"ל ברקע הסכם הפסקת אש"
-    },
-    {
-     "name": "לבנון פנים",
-     "status": "עימותים פוליטיים, מחאות רחוב וחסימות צירים סביב חקירות משלוחי נשק"
+     "name": "החזית הסורית",
+     "status": "פעילה עם אירועי יירוט תקיפות ותנועות חשודות בגבול הדרומי."
     }
    ],
    "events": [
     {
-     "id": "NORTH-12100046-01",
-     "title": "הקפצת כוחות וירי ארטילרי של צה\"ל בגבול סוריה בעקבות זיהוי חשוד",
-     "summary": "כוחות צה\"ל, לרבות מסוק קרב ויחידות עתודה, הוקפצו לגבול סוריה וביצעו ירי ארטילרי לאחר זיהוי תנועה חשודה במרחב הגבול. בדיווחים מסוריה נמסר על פגיעות ארטילריות בסמוך לסכר אל-מנטרה בקוניטרה ובמרחב בית ג'ן, ובמספר יישובים בגולן הוכרזה כוננות ביטחונית.",
-     "axis": "ישראל - סוריה",
+     "id": "NORTH-12101723-01",
+     "title": "שיגור מיירט לעבר מטרה אווירית בדרום סוריה",
+     "summary": "צה\"ל דיווח כי שגר מיירט לעבר מטרה אווירית חשודה במרחב דרום סוריה, ללא הפעלת התרעות על פי מדיניות.",
+     "axis": "הזירה הצפונית",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-09T20:23:02+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T20:23:02+00:00",
-     "last_update_at": "2026-12-09T22:18:01+00:00",
-     "what_is_not_verified": "מהות התנועה שזוהתה והאם התרחשה חדירה בפועל מעבר לגבול",
+     "occurred_at": "2026-12-10T14:44:50+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T14:44:50+00:00",
+     "last_update_at": "2026-12-10T14:50:01+00:00",
+     "what_is_not_verified": "זהות המטרה החשודה לא פורטה.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-shell-area-near-dam-in-syria-s-quneitra-state-media/4153757",
-       "published_at": "2026-12-09T22:18:01+00:00"
-      },
-      {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/israeli-army-fires-indiscriminately-in-southern-syria-sends-reinforcements-to-border/4153751",
-       "published_at": "2026-12-09T21:58:56+00:00"
-      },
-      {
-       "source_id": "src_walla",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.walla.co.il/news/military/383965380",
-       "published_at": "2026-12-09T20:57:57+00:00"
-      },
-      {
-       "source_id": "src_ynet",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ynet.co.il/news/article/hjgvlrdlqg",
-       "published_at": "2026-12-09T20:57:42+00:00"
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "fh_d3d71d23c0dafaf9",
+       "url": "https://t.me/abualiexpress/135098",
+       "published_at": "2026-12-10T14:50:01+00:00"
       },
       {
        "source_id": "src_maariv",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.maariv.co.il/breaking-news/article-1397127",
-       "published_at": "2026-12-09T20:57:26+00:00"
+       "source_root_id": "fh_d3d71d23c0dafaf9",
+       "url": "https://www.maariv.co.il/breaking-news/article-1397381",
+       "published_at": "2026-12-10T14:44:50+00:00"
       },
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/defense/article/22033587",
-       "published_at": "2026-12-09T20:56:12+00:00"
-      },
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135062",
-       "published_at": "2026-12-09T20:46:03+00:00"
-      },
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50315",
-       "published_at": "2026-12-09T20:32:01+00:00"
-      },
-      {
-       "source_id": "src_tg_lelotsenzura",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/lelotsenzura/95295",
-       "published_at": "2026-12-09T20:23:02+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12100046-02",
-     "title": "הצהרת מרקו רוביו על שיתוף פעולה חשאי בין סוריה לישראל",
-     "summary": "מזכיר המדינה האמריקני הצהיר כי מתקיים שיתוף פעולה שקט וחשאי בין ישראל לסוריה מול איומים הדדיים, והדגיש את שאיפת הממשל האמריקני לקדם הסכמי שלום בין ישראל לסוריה וללבנון.",
-     "axis": "ישראל - סוריה - לבנון",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T18:46:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T18:46:37+00:00",
-     "last_update_at": "2026-12-09T21:54:43+00:00",
-     "what_is_not_verified": "פרטי ותחומי שיתוף הפעולה הנטען בין המדינות",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50317",
-       "published_at": "2026-12-09T21:54:43+00:00"
-      },
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22033290",
-       "published_at": "2026-12-09T19:32:25+00:00"
-      },
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135057",
-       "published_at": "2026-12-09T19:21:26+00:00"
-      },
-      {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/americas/us-claims-syria-israel-have-quietly-cooperated-pushes-for-peace-deals/4153591",
-       "published_at": "2026-12-09T18:58:05+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/rubio-cites-cooperation-between-syria-and-israel",
-       "published_at": "2026-12-09T18:46:37+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "וושינגטון, ארצות הברית",
-       "lat": 38.8951,
-       "lon": -77.0364
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12100046-03",
-     "title": "תחקיר צה\"ל על סיכול חוליית מחבלים בדרום סוריה",
-     "summary": "הרמטכ\"ל קיים תחקיר בנוגע לפעילות שבה סוכלו שישה מחבלים בדרום סוריה, והצהיר כי כוחות הביטחון הישראליים ממשיכים לפעול בחזית הסורית באופן רציף כדי להבטיח את הביטחון.",
-     "axis": "ישראל - סוריה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T17:36:05+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T17:36:05+00:00",
-     "last_update_at": "2026-12-09T17:36:05+00:00",
-     "what_is_not_verified": "זהות המחבלים והשתייכותם הארגונית המדויקת",
-     "is_new_in_window": true,
-     "reports": [
       {
        "source_id": "src_tg_idf",
+       "source_root_id": "fh_d3d71d23c0dafaf9",
+       "url": "https://t.me/idf_telegram/25805",
+       "published_at": "2026-12-10T14:44:50+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "דרום סוריה",
+       "lat": 35.9664,
+       "lon": 40.8012
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12101723-02",
+     "title": "תמיכת האיחוד האירופי בצבא לבנון וגינוי פעולות חיזבאללה",
+     "summary": "האיחוד האירופי גינה את מעשי האלימות מצד תומכי חיזבאללה נגד אנשי צבא לבנון וכוחות הביטחון, והביע תמיכה במאמצי הרשויות בלבנון לשמור על שלום אזרחי.",
+     "axis": "הזירה הצפונית",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T10:04:32+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T10:04:32+00:00",
+     "last_update_at": "2026-12-10T10:04:32+00:00",
+     "what_is_not_verified": "פרטים נוספים לא מאומתים לגבי היקף הנפגעים המלא.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_lbci",
+       "source_root_id": "fh_bcec91486bf39d4a",
+       "url": "https://www.lbcgroup.tv/news/lebanon-news/971932/eu-praises-lebanese-armys-dedication-to-protecting-security/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971932",
+       "published_at": "2026-12-10T10:04:32+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "לבנון",
+       "lat": 40.3757,
+       "lon": -76.4626
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12101723-03",
+     "title": "תקיפות והפצצות של ישראל באזור זואר אל-שרקיא בדרום לבנון",
+     "summary": "דווח על הפצצות של ישראל באזור זואר אל-שרקיא המשקיף על נהר הליטני בדרום לבנון, לצד פיצוצים עזים.",
+     "axis": "הזירה הצפונית",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T14:10:51+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-10T14:10:51+00:00",
+     "last_update_at": "2026-12-10T14:10:51+00:00",
+     "what_is_not_verified": "פרטים מדויקים על נזקים או יעדים ספציפיים לא מאומתים.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/idf_telegram/25800",
-       "published_at": "2026-12-09T17:36:05+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-bombing-zawar-al-sharqiyah-southern-lebanon",
+       "published_at": "2026-12-10T14:10:51+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "NORTH-12100046-04",
-     "title": "סיכול הברחת טילי נ\"ט וחימוש מסוריה ללבנון",
-     "summary": "צבא לבנון איתר ותפס אמצעי לחימה שהוברחו מסוריה למבנה באזור ואדי ח'אלד בצפון לבנון, שכללו שני טילי נ\"ט מסוג פגוט ושבעה פגזי רסס שנועדו לפי החשד להתעצמות חזבאללה.",
-     "axis": "סוריה - לבנון",
+     "id": "NORTH-12101723-04",
+     "title": "דחיית ישיבת ממשלת לבנון בעקבות חסימות כבישים על ידי תומכי חיזבאללה",
+     "summary": "ראש ממשלת לבנון דחה ישיבת ממשלה מתוכננת לאחר שתומכי חיזבאללה חסמו כבישים בביירות במחאה על העמדת חברי ארגון לדין בגין חשד להברחת חומרי נפץ.",
+     "axis": "הזירה הצפונית",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-04T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T07:40:31+00:00",
-     "last_update_at": "2026-12-09T07:40:31+00:00",
-     "what_is_not_verified": "הנתיב המדויק שבו עבר המשלוח (מעבר רשמי או בלתי רשמי)",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_alma",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://israel-alma.org/anti-tank-guided-missiles-smuggled-from-syria-into-lebanon-hezbollahs-military-buildup-efforts-continue/",
-       "published_at": "2026-12-09T07:40:31+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ואדי ח'אלד, לבנון",
-       "lat": 34.6233,
-       "lon": 36.3876
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12100046-05",
-     "title": "מתיחות והפגנות בלבנון בעקבות חקירת משלוח אמל\"ח",
-     "summary": "הפגנות וחסימות צירים התרחשו בביירות ובאזורים שונים בלבנון לאחר שנשיא המדינה חתם על צו להעברת חקירת הברחת אמל\"ח בדהר אל-בידר למועצה המשפטית, צעד שגרר אזהרות מצד יו\"ר הפרלמנט ברי ושגריר איראן, ואי-ודאות לגבי השתתפות שרי חזבאללה ואמל בישיבת הממשלה.",
-     "axis": "לבנון פנים / חזבאללה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T00:00:00+00:00",
+     "occurred_at": "2026-12-10T14:05:33+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-09T11:13:34+00:00",
-     "last_update_at": "2026-12-09T14:52:00+00:00",
-     "what_is_not_verified": "האם שרי חזבאללה ואמל יחרימו בפועל את ישיבת הממשלה ומה הקשר הישיר ללחץ הכלכלי על איראן",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_lbci",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/971840/lebanons-street-protests-a-domestic-crisis-with-regional-dimensions/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971840",
-       "published_at": "2026-12-09T14:52:00+00:00"
-      },
-      {
-       "source_id": "src_lbci",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/971836/amal-and-hezbollah-ministers-yet-to-decide-on-attending-thursdays-cabi/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971836",
-       "published_at": "2026-12-09T13:07:06+00:00"
-      },
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.almanar.com.lb/article/160907/",
-       "published_at": "2026-12-09T12:36:52+00:00"
-      },
-      {
-       "source_id": "src_lbci",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/971824/aoun-questions-protesters-actions-will-roadblocks-bring-the-souths-lib/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971824",
-       "published_at": "2026-12-09T11:13:34+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
-      },
-      {
-       "name": "דהר אל-בידר, לבנון",
-       "lat": 33.8109,
-       "lon": 35.7661
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12100046-06",
-     "title": "היערכות מדינית ובינלאומית לקראת סיום מנדט יוניפ\"ל",
-     "summary": "נשיא לבנון קיים דיונים עם נציג האו\"ם בנוגע להסדרים שייקבעו עם תום מנדט כוח יוניפ\"ל בדרום המדינה, בעוד הפרלמנט באירלנד אישר חקיקה המאפשרת שיגור חיילים למשימות שמירת שלום גם ללא החלטת מועצת הביטחון.",
-     "axis": "לבנון - או\"ם",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T09:35:15+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T09:35:15+00:00",
-     "last_update_at": "2026-12-09T23:47:01+00:00",
-     "what_is_not_verified": "מתווה ההסדרים העתידי שייקבע במועצת הביטחון של האו\"ם",
+     "first_reported_at": "2026-12-10T14:05:33+00:00",
+     "last_update_at": "2026-12-10T15:29:49+00:00",
+     "what_is_not_verified": "ההשלכות המלאות של דחיית הישיבה על תוכניות החשמל של קטאר אינן מאומתות במלואן.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22033984",
-       "published_at": "2026-12-09T23:47:01+00:00"
+       "source_root_id": "fh_bf5985806770c1ef",
+       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22040667",
+       "published_at": "2026-12-10T15:29:49+00:00"
       },
       {
-       "source_id": "src_lbci",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/971804/president-aoun-discusses-post-unifil-arrangements-with-un-official/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971804",
-       "published_at": "2026-12-09T09:35:15+00:00"
+       "source_id": "src_mee",
+       "source_root_id": "fh_bf5985806770c1ef",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-cabinet-meeting-postponed-after-hezbollah-supporters-block",
+       "published_at": "2026-12-10T14:05:33+00:00"
       }
      ],
      "places": [
@@ -1559,109 +1262,38 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "NORTH-12100046-07",
-     "title": "בחינת העברת הטיפול בסיוע לדרוזים בסוריה למשרד ראש הממשלה בישראל",
-     "summary": "מערכת הביטחון הישראלית דנה בהעברת ניהול המעורבות והסיוע לעדה הדרוזית בסוריה מאחריות צה\"ל לאחריות גורמים במשרד ראש הממשלה, לצורך הרחבת המענה להיבטים מדיניים ודיפלומטיים לצד הסיוע ההומניטרי.",
-     "axis": "ישראל - סוריה",
-     "claim_type": "assessment",
+     "id": "NORTH-12101723-05",
+     "title": "חידוש שיחות צבאיות בחסות אמריקאית בין לבנון לישראל",
+     "summary": "מקורות דיווחו כי לבנון וישראל חידשו שיחות צבאיות באמצעות קישור וידאו משגרירויות ארצות הברית, כאשר לבנון צפויה להעלות סוגיות של הפרות והיערכות בגבול הדרום.",
+     "axis": "הזירה הצפונית",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-08T20:00:00+00:00",
+     "occurred_at": "2026-12-10T15:29:51+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-09T09:55:01+00:00",
-     "last_update_at": "2026-12-09T09:55:01+00:00",
-     "what_is_not_verified": "קבלת החלטה רשמית סופית ומועד יישומה",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/12/israel-weighs-shift-from-army-to-pm-on-syrias-druze/",
-       "published_at": "2026-12-09T09:55:01+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12100046-08",
-     "title": "חשיפת סמל וזהות חזותית חדשה לצבא סוריה",
-     "summary": "משרד ההגנה הסורי הציג בדמשק סמל וערכים חדשים לצבא לרגל יום השחרור ושנתיים להפלת משטר אסד, באירוע שלווה בברכות בינלאומיות ובהארת מבנים סמליים במדינות האזור ובטורקיה.",
-     "axis": "סוריה פנים",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-08T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T14:12:52+00:00",
-     "last_update_at": "2026-12-09T17:54:43+00:00",
-     "what_is_not_verified": "מידת השינוי המבני והתפקודי הממשי בצבא סוריה בעקבות מיתוג זה",
+     "first_reported_at": "2026-12-10T15:29:51+00:00",
+     "last_update_at": "2026-12-10T15:29:51+00:00",
+     "what_is_not_verified": "פרטי ההסכמות או הדרישות המדויקות שעלו בשיחות אינם מאומתים ממקור רשמי ישיר.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_anadolu",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/americas/trump-praises-syrians-resilience-and-perseverance-in-letter-to-president-sharaa/4153532",
-       "published_at": "2026-12-09T17:54:43+00:00"
-      },
-      {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/12/landmarks-light-up-for-syrias-national-day/",
-       "published_at": "2026-12-09T16:20:25+00:00"
-      },
-      {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/12/pledge-strength-steadfastness-as-syrian-army-unveils-new-identity/",
-       "published_at": "2026-12-09T14:12:52+00:00"
+       "url": "https://www.aa.com.tr/en/middle-east/lebanon-israel-resume-us-sponsored-military-talks-official/4154807",
+       "published_at": "2026-12-10T15:29:51+00:00"
       }
      ],
      "places": [
       {
-       "name": "דמשק, סוריה",
-       "lat": 33.5131,
-       "lon": 36.3096
-      },
-      {
-       "name": "איסטנבול, טורקיה",
-       "lat": 41.0064,
-       "lon": 28.9759
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12100046-09",
-     "title": "הקלת פיקוח היצוא האמריקני על סוריה",
-     "summary": "מחלקת המסחר של ארה\"ב שינתה את סיווגה של סוריה והעבירה אותה מקבוצות המדינות התומכות בטרור לקבוצה המאפשרת הרחבת פטורים מרישיונות יצוא ומסחר בטובין ובטכנולוגיות.",
-     "axis": "סוריה - ארצות הברית",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-08T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T00:26:50+00:00",
-     "last_update_at": "2026-12-09T00:46:11+00:00",
-     "what_is_not_verified": "היקף המוצרים המדויק שיאושר ליצוא בפועל",
-     "is_new_in_window": false,
-     "reports": [
-      {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/12/us-eases-export-controls-on-syria/",
-       "published_at": "2026-12-09T00:26:50+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "וושינגטון, ארצות הברית",
-       "lat": 38.8951,
-       "lon": -77.0364
+       "name": "לבנון וישראל",
+       "lat": 31.9007,
+       "lon": 35.2088
       }
      ]
     }
    ],
    "not_verified": [
-    "האם התרחשה חדירה בפועל בגבול סוריה במהלך האירוע הביטחוני בקוניטרה",
-    "מהות שיתוף הפעולה החשאי בין ישראל לסוריה שעליו הכריז שר החוץ האמריקני",
-    "מידת ההשפעה הישירה של הלחץ הכלכלי על איראן כגורם המניע את המחאות בביירות",
-    "טענות על אספקת נשק ישראלי להגנה עצמית של הדרוזים בסוריה המיוחסות לתקשורת זרה"
+    "טענות על אפשרות שפיצוצים של צה\"ל בדרום לבנון יעוררו רעידת אדמה משמעותית",
+    "דיווחים על כך שארצות הברית מתאמת ישירות עם ישראל צעדים מול המשבר הפוליטי בלבנון"
    ],
    "map": {
     "confidence": "medium",
@@ -1672,173 +1304,103 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.2767,
+     "value": 3.2828,
      "unit": "ILS",
-     "change_pct": 0.23,
+     "change_pct": 0.19,
      "source_id": "src_ecb",
-     "as_of": "2026-12-09T15:00:00+00:00"
+     "as_of": "2026-12-10T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
      "actor": "ישראל",
      "declared": [
-      "מניעת יכולת גרעינית מאיראן והבטחת עליונות צבאית מול איומי שלוחותיה לרבות חזבאללה",
-      "שמירה על ביטחון יישובי הצפון ושיקומם"
+      "השמדת חמאס",
+      "הרחבת התנחלויות וחיזוק האחיזה ביהודה ושומרון",
+      "בלימת איראן ושלוחותיה"
      ],
      "inferred": [
-      "מניעת התבססות תשתיות טרור בדרום סוריה ויצירת חיץ ביטחוני",
-      "העברת ניהול הקשרים עם הדרוזים בסוריה לערוץ מדיני תחת ראש הממשלה"
+      "שימור חופש פעולה צבאי בכלל הגזרות",
+      "סיכול איומים בגבול סוריה ולבנון"
      ],
      "forecast": [
-      "המשך פעולות מנע וסיכול נקודתיות בדרום סוריה לצד תגבור מערכי התצפית והאש בגבול"
+      "המשך פעילות צבאית עצימה בגבול הצפון",
+      "שימור דריכות גבוהה מול התפתחויות בסוריה ובלבנון"
      ]
     },
     {
-     "actor": "ארצות הברית",
+     "actor": "חיזבאללה",
      "declared": [
-      "חתירה לקידום הסכמי שלום בין ישראל לסוריה ובין ישראל ללבנון כמורשת ממשל",
-      "הקלת מגבלות יצוא ומסחר על המשטר החדש בסוריה"
+      "התנגדות למהלכי פירוק הנשק של הממשלה הלבנונית",
+      "מחאה נגד העמדת חברי הארגון לדין"
      ],
      "inferred": [
-      "שילוב סוריה במערך אזורי מתון ודחיקת ההשפעה האיראנית מהמדינה"
+      "שימור כוחו הצבאי והפוליטי חרף לחצים פנימיים וחיצוניים",
+      "שימוש בהפגנות לחץ על הממסד בביירות"
      ],
      "forecast": [
-      "הגברת הלחץ הדיפלומטי על הממשלה החדשה בישראל לפתוח בערוצי הידברות עם דמשק"
-     ]
-    },
-    {
-     "actor": "חזבאללה",
-     "declared": [
-      "סירוב להתפרק מנשקו והמשך עמידה מול תוכניות מערביות לפירוקו"
-     ],
-     "inferred": [
-      "שיקום היכולות הצבאיות באמצעות הברחות אמצעי לחימה ונשק מסוריה",
-      "הפעלת לחץ פוליטי ואזרחי בלבנון למניעת חקירה ופגיעה בנתיבי האספקה שלו"
-     ],
-     "forecast": [
-      "החרפת המאבק הפוליטי הפנימי בלבנון מול מוסדות המדינה במקרה של המשך החרמת משלוחי נשק"
-     ]
-    },
-    {
-     "actor": "השלטון החדש בסוריה",
-     "declared": [
-      "בניית זהות לאומית וצבאית חדשה המבוססת על ריבונות ולכידות, וציון שנתיים לשחרור"
-     ],
-     "inferred": [
-      "השגת לגיטימציה בינלאומית והסרת סנקציות כלכליות מערביות",
-      "ניהול מגעים חשאיים עם ישראל לצורך הבטחת יציבות ומניעת הסלמה"
-     ],
-     "forecast": [
-      "המשך פתיחות כלכלית הדרגתית כלפי המערב ומדינות האזור תוך ניסיון לייצב את השליטה בגבולות"
+      "המשך שיבוש הפעילות הציבורית בלבנון במקרה של החמרת הצעדים נגדו"
      ]
     }
    ],
    "sources_cited": [
     {
-     "source_id": "src_alma",
-     "url": "https://israel-alma.org/anti-tank-guided-missiles-smuggled-from-syria-into-lebanon-hezbollahs-military-buildup-efforts-continue/",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
-    },
-    {
-     "source_id": "src_almanar",
-     "url": "https://english.almanar.com.lb/article/160907/",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
-    },
-    {
-     "source_id": "src_almonitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/rubio-cites-cooperation-between-syria-and-israel",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
-    },
-    {
      "source_id": "src_anadolu",
-     "url": "https://www.aa.com.tr/en/americas/trump-praises-syrians-resilience-and-perseverance-in-letter-to-president-sharaa/4153532",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
-    },
-    {
-     "source_id": "src_enabbaladi",
-     "url": "https://english.enabbaladi.net/archives/2026/12/us-eases-export-controls-on-syria/",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
+     "url": "https://www.aa.com.tr/en/middle-east/lebanon-israel-resume-us-sponsored-military-talks-official/4154807",
+     "accessed_at": "2026-12-10T17:23:54+00:00"
     },
     {
      "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22033984",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22040667",
+     "accessed_at": "2026-12-10T17:23:54+00:00"
     },
     {
      "source_id": "src_lbci",
-     "url": "https://www.lbcgroup.tv/news/lebanon-news/971804/president-aoun-discusses-post-unifil-arrangements-with-un-official/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971804",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
+     "url": "https://www.lbcgroup.tv/news/lebanon-news/971932/eu-praises-lebanese-armys-dedication-to-protecting-security/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971932",
+     "accessed_at": "2026-12-10T17:23:54+00:00"
     },
     {
      "source_id": "src_maariv",
-     "url": "https://www.maariv.co.il/breaking-news/article-1397127",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
+     "url": "https://www.maariv.co.il/breaking-news/article-1397381",
+     "accessed_at": "2026-12-10T17:23:54+00:00"
+    },
+    {
+     "source_id": "src_mee",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-cabinet-meeting-postponed-after-hezbollah-supporters-block",
+     "accessed_at": "2026-12-10T17:23:54+00:00"
     },
     {
      "source_id": "src_tg_abualiexpress",
-     "url": "https://t.me/abualiexpress/135057",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
-    },
-    {
-     "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/50317",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
+     "url": "https://t.me/abualiexpress/135098",
+     "accessed_at": "2026-12-10T17:23:54+00:00"
     },
     {
      "source_id": "src_tg_idf",
-     "url": "https://t.me/idf_telegram/25800",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
-    },
-    {
-     "source_id": "src_tg_lelotsenzura",
-     "url": "https://t.me/lelotsenzura/95295",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
-    },
-    {
-     "source_id": "src_walla",
-     "url": "https://www.walla.co.il/news/military/383965380",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
-    },
-    {
-     "source_id": "src_ynet",
-     "url": "https://www.ynet.co.il/news/article/hjgvlrdlqg",
-     "accessed_at": "2026-12-10T00:46:11+00:00"
+     "url": "https://t.me/idf_telegram/25805",
+     "accessed_at": "2026-12-10T17:23:54+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-09T03:43:40+00:00",
+  "previous_generated_at": "2026-12-10T00:46:11+00:00",
   "changes": {
-   "NORTH-12100046-01": {
+   "NORTH-12101723-01": {
     "kind": "possible",
-    "prev": "אזרחים ישראלים חצו את הגבול לסוריה והוחזרו",
+    "prev": "תחקיר צה\"ל על סיכול חוליית מחבלים בדרום סוריה",
     "score": 0.467
    },
-   "NORTH-12100046-02": {
+   "NORTH-12101723-02": {
     "kind": "new"
    },
-   "NORTH-12100046-03": {
+   "NORTH-12101723-03": {
     "kind": "new"
    },
-   "NORTH-12100046-04": {
-    "kind": "new"
-   },
-   "NORTH-12100046-05": {
+   "NORTH-12101723-04": {
     "kind": "possible",
-    "prev": "עימותים והפגנות בביירות סביב פרשת חומרי הנפץ",
+    "prev": "מתיחות והפגנות בלבנון בעקבות חקירת משלוח אמל\"ח",
     "score": 0.633
    },
-   "NORTH-12100046-06": {
-    "kind": "new"
-   },
-   "NORTH-12100046-07": {
-    "kind": "new"
-   },
-   "NORTH-12100046-08": {
-    "kind": "new"
-   },
-   "NORTH-12100046-09": {
+   "NORTH-12101723-05": {
     "kind": "new"
    }
   }

@@ -1,0 +1,291 @@
+{
+ "status": "draft",
+ "received_sha256_12": "86a462673e77",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 3,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-10T17:14:36+00:00",
+  "window": {
+   "from": "2026-12-09T17:14:36+00:00",
+   "to": "2026-12-10T17:14:36+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202612101714"
+  },
+  "summary": "המלחמה בין רוסיה לאוקראינה נמשכת תוך חילופי תקיפות אוויריות נרחבות עמוק בשטח שתי המדינות, בדגש על פגיעה בתשתיות צבאיות ותעשייתיות ובריכוזי אוכלוסייה. במקביל, מתנהל מאבק מדיני ודיפלומטי סביב סיוע כלכלי אירופאי ואמריקאי לאוקראינה וחילופי הצהרות לגבי מצב החזית.",
+  "fronts": [
+   {
+    "name": "חזית המזרח (דונצק)",
+    "status": "פעיל עם התקדמות רוסית מוצהרת"
+   },
+   {
+    "name": "חזית הדרום (זפוריז'יה, חרסון)",
+    "status": "פעיל עם תקיפות הדדיות"
+   },
+   {
+    "name": "חזית העורק האווירי ותשתיות האנרגיה",
+    "status": "פעיל מאוד"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12101714-01",
+    "title": "מתקפה אוקראינית על טגאנרוג",
+    "summary": "כוחות אוקראיניים תקפו את העיר טגאנרוג ברוסיה, וגרמו לנפגעים ולנזק למבנים.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T15:15:58+00:00",
+    "last_update_at": "2026-12-10T17:08:09+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק והיעד המדויק של התקיפה אינם מאומתים באופן מלא מעבר להצהרות רשמיות וניתוחי עזר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_63289ef05f9bd34f",
+      "url": "https://meduza.io/en/news/2026/12/10/death-toll-from-ukrainian-strike-on-the-southern-russian-city-of-taganrog-rises-to-14-with-nine-people-still-missing-rostov-governor-yuri-slyusar-says",
+      "published_at": "2026-12-10T17:08:09+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_63289ef05f9bd34f",
+      "url": "https://tass.com/politics/2233205",
+      "published_at": "2026-12-10T16:59:51+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_63289ef05f9bd34f",
+      "url": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+      "published_at": "2026-12-10T15:52:51+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_63289ef05f9bd34f",
+      "url": "https://meduza.io/en/news/2026/12/10/ukrainian-missile-strike-hits-russian-semiconductor-plant-supplying-defense-industry",
+      "published_at": "2026-12-10T15:15:58+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טגאנרוג, רוסיה",
+      "lat": 47.2155,
+      "lon": 38.9284
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12101714-02",
+    "title": "תקיפות רוסיות על ערים באוקראינה",
+    "summary": "רוסיה ביצעה תקיפות על מספר ערים באוקראינה ביניהן צ'רניגוב וזפוריז'יה, שגרמו לנפגעים ולנזק לתשתיות אזרחיות.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T12:14:56+00:00",
+    "last_update_at": "2026-12-10T16:34:00+00:00",
+    "what_is_not_verified": "היקף הנזק המלא בכלל המוקדים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_d70dcf3ea4000dd4",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067152/",
+      "published_at": "2026-12-10T16:34:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_d70dcf3ea4000dd4",
+      "url": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+      "published_at": "2026-12-10T15:52:51+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_d527a7fd79330cbe",
+      "url": "https://www.theguardian.com/world/video/2026/dec/10/cctv-captures-moment-of-russian-strike-on-ukrainian-shopping-centre-video",
+      "published_at": "2026-12-10T12:14:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     },
+     {
+      "name": "צ'רניגוב, אוקראינה",
+      "lat": 51.4941,
+      "lon": 31.2943
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12101714-03",
+    "title": "תקיפת מפעל ברוסיה במחוז אוריול",
+    "summary": "אוקראינה תקפה מתקן תעשייתי במחוז אוריול המייצר רכיבים לתעשייה הצבאית הרוסית.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T15:15:58+00:00",
+    "last_update_at": "2026-12-10T15:46:00+00:00",
+    "what_is_not_verified": "הנזק המדויק שנגרם למפעל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067145/",
+      "published_at": "2026-12-10T15:46:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/10/ukrainian-missile-strike-hits-russian-semiconductor-plant-supplying-defense-industry",
+      "published_at": "2026-12-10T15:15:58+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בולחוב, רוסיה",
+      "lat": 53.449,
+      "lon": 36.0022
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12101714-04",
+    "title": "הצהרת פוטין על הנוכחות הצבאית בקלינינגרד",
+    "summary": "נשיא רוסיה ולדימיר פוטין הודיע על תוכניות לחזק את הנוכחות הצבאית במובלעת קלינינגרד.",
+    "axis": "משא ומתן מדיני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T15:37:31+00:00",
+    "last_update_at": "2026-12-10T16:21:43+00:00",
+    "what_is_not_verified": "האם אכן ימומשו כלל היעדים במסמכים שצוטטו על ידי המודיעין האוקראיני.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_4ff06cda17a93c8e",
+      "url": "https://meduza.io/en/news/2026/12/10/russia-is-building-up-military-forces-in-kaliningrad-zelensky-says",
+      "published_at": "2026-12-10T16:21:43+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_4ff06cda17a93c8e",
+      "url": "https://www.ukrinform.net/rubric-polytics/4193889-zelensky-says-russia-planning-to-deploy-over-40000-troops-in-kaliningrad-region.html",
+      "published_at": "2026-12-10T16:18:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_4ff06cda17a93c8e",
+      "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+      "published_at": "2026-12-10T15:37:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קלינינגרד, רוסיה",
+      "lat": 54.7046,
+      "lon": 20.4566
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים והנזקים המדויקים בכל זירות התקיפה שנויות במחלוקת או ללא אישור רשמי מלא",
+   "תוכניות צבאיות מדויקות של רוסיה בקלינינגרד מעבר לדיווחים מודיעיניים",
+   "היקף הסיוע הפיננסי העתידי המדויק של האיחוד האירופי לאוקראינה לשנים הבאות"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0855,
+    "unit": "USD",
+    "change_pct": -0.23,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-10T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגנה על ריבונות המדינה והמשך הלחימה נגד הפלישה הרוסית",
+     "גיוס מימון בינלאומי נרחב לצורך שיקום צבאי וכלכלי"
+    ],
+    "inferred": [
+     "פגיעה במתקנים תעשייתיים וצבאיים בתוך רוסיה כדי לשבש את יכולות הייצור שלה",
+     "שמירת תמיכת בעלות בריתה המערביות מול שחיקה אפשרית"
+    ],
+    "forecast": [
+     "המשך מאמצים להשגת חבילות סיוע חוץ נוספות למרות קשיים פוליטיים במערב",
+     "הגברת התקיפות באמצעות כטב\"מים וטילים לעבר עומק השטח הרוסי"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "המשך המבצע הצבאי עד להשגת יעדיה",
+     "חיזוק הנוכחות הצבאית באזורים אסטרטגיים כמו קלינינגרד"
+    ],
+    "inferred": [
+     "המשך לחץ צבאי לאורך החזית ושחיקת התשתיות האזרחיות והאנרגטיות של אוקראינה",
+     "ניסיון לערער את היציבות הכלכלית והפוליטית של אוקראינה ותמיכת המערב בה"
+    ],
+    "forecast": [
+     "המשך התקיפות על מתקנים תעשייתיים ואנרגטיים באוקראינה במהלך החורף",
+     "ביסוס אחיזה בשטחים שנכבשו תוך דחיית יוזמות שלום שאינן תואמות את תנאיה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+    "accessed_at": "2026-12-10T17:14:36+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/10/russia-is-building-up-military-forces-in-kaliningrad-zelensky-says",
+    "accessed_at": "2026-12-10T17:14:36+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067145/",
+    "accessed_at": "2026-12-10T17:14:36+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2233205",
+    "accessed_at": "2026-12-10T17:14:36+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4193889-zelensky-says-russia-planning-to-deploy-over-40000-troops-in-kaliningrad-region.html",
+    "accessed_at": "2026-12-10T17:14:36+00:00"
+   }
+  ]
+ }
+}

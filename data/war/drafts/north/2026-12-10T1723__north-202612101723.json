@@ -1,0 +1,285 @@
+{
+ "status": "draft",
+ "received_sha256_12": "b95180d4393c",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 1,
+   "initial": 3,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-10T17:23:54+00:00",
+  "window": {
+   "from": "2026-12-09T17:23:54+00:00",
+   "to": "2026-12-10T17:23:54+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612101723"
+  },
+  "summary": "הזירה הצפונית מתאפיינת במתיחות מוגברת, הכוללת עימותים פוליטיים וביטחוניים פנימיים בלבנון סביב ניסיונות פירוק חיזבאללה והפגנות תומכיו, לצד פעילות צבאית מתמשכת של ישראל בדרום לבנון ובדרום סוריה הכוללת יירוטים ותקיפות. במקביל, ממשלת ישראל החדשה מקדמת מדיניות של שמירה על עליונות צבאית והתבססות בהתנחלויות.",
+  "fronts": [
+   {
+    "name": "החזית הלבנונית",
+    "status": "פעילה ומתוחה עקב מחאות חיזבאללה, חסימות כבישים, ותקיפות צבאיות הדדיות."
+   },
+   {
+    "name": "החזית הסורית",
+    "status": "פעילה עם אירועי יירוט תקיפות ותנועות חשודות בגבול הדרומי."
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12101723-01",
+    "title": "שיגור מיירט לעבר מטרה אווירית בדרום סוריה",
+    "summary": "צה\"ל דיווח כי שגר מיירט לעבר מטרה אווירית חשודה במרחב דרום סוריה, ללא הפעלת התרעות על פי מדיניות.",
+    "axis": "הזירה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T14:44:50+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T14:44:50+00:00",
+    "last_update_at": "2026-12-10T14:50:01+00:00",
+    "what_is_not_verified": "זהות המטרה החשודה לא פורטה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_d3d71d23c0dafaf9",
+      "url": "https://t.me/abualiexpress/135098",
+      "published_at": "2026-12-10T14:50:01+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "fh_d3d71d23c0dafaf9",
+      "url": "https://www.maariv.co.il/breaking-news/article-1397381",
+      "published_at": "2026-12-10T14:44:50+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "fh_d3d71d23c0dafaf9",
+      "url": "https://t.me/idf_telegram/25805",
+      "published_at": "2026-12-10T14:44:50+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום סוריה",
+      "lat": 35.9664,
+      "lon": 40.8012
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12101723-02",
+    "title": "תמיכת האיחוד האירופי בצבא לבנון וגינוי פעולות חיזבאללה",
+    "summary": "האיחוד האירופי גינה את מעשי האלימות מצד תומכי חיזבאללה נגד אנשי צבא לבנון וכוחות הביטחון, והביע תמיכה במאמצי הרשויות בלבנון לשמור על שלום אזרחי.",
+    "axis": "הזירה הצפונית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T10:04:32+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T10:04:32+00:00",
+    "last_update_at": "2026-12-10T10:04:32+00:00",
+    "what_is_not_verified": "פרטים נוספים לא מאומתים לגבי היקף הנפגעים המלא.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_bcec91486bf39d4a",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/971932/eu-praises-lebanese-armys-dedication-to-protecting-security/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971932",
+      "published_at": "2026-12-10T10:04:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לבנון",
+      "lat": 40.3757,
+      "lon": -76.4626
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12101723-03",
+    "title": "תקיפות והפצצות של ישראל באזור זואר אל-שרקיא בדרום לבנון",
+    "summary": "דווח על הפצצות של ישראל באזור זואר אל-שרקיא המשקיף על נהר הליטני בדרום לבנון, לצד פיצוצים עזים.",
+    "axis": "הזירה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T14:10:51+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T14:10:51+00:00",
+    "last_update_at": "2026-12-10T14:10:51+00:00",
+    "what_is_not_verified": "פרטים מדויקים על נזקים או יעדים ספציפיים לא מאומתים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-bombing-zawar-al-sharqiyah-southern-lebanon",
+      "published_at": "2026-12-10T14:10:51+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12101723-04",
+    "title": "דחיית ישיבת ממשלת לבנון בעקבות חסימות כבישים על ידי תומכי חיזבאללה",
+    "summary": "ראש ממשלת לבנון דחה ישיבת ממשלה מתוכננת לאחר שתומכי חיזבאללה חסמו כבישים בביירות במחאה על העמדת חברי ארגון לדין בגין חשד להברחת חומרי נפץ.",
+    "axis": "הזירה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T14:05:33+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T14:05:33+00:00",
+    "last_update_at": "2026-12-10T15:29:49+00:00",
+    "what_is_not_verified": "ההשלכות המלאות של דחיית הישיבה על תוכניות החשמל של קטאר אינן מאומתות במלואן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_bf5985806770c1ef",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22040667",
+      "published_at": "2026-12-10T15:29:49+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_bf5985806770c1ef",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-cabinet-meeting-postponed-after-hezbollah-supporters-block",
+      "published_at": "2026-12-10T14:05:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12101723-05",
+    "title": "חידוש שיחות צבאיות בחסות אמריקאית בין לבנון לישראל",
+    "summary": "מקורות דיווחו כי לבנון וישראל חידשו שיחות צבאיות באמצעות קישור וידאו משגרירויות ארצות הברית, כאשר לבנון צפויה להעלות סוגיות של הפרות והיערכות בגבול הדרום.",
+    "axis": "הזירה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T15:29:51+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T15:29:51+00:00",
+    "last_update_at": "2026-12-10T15:29:51+00:00",
+    "what_is_not_verified": "פרטי ההסכמות או הדרישות המדויקות שעלו בשיחות אינם מאומתים ממקור רשמי ישיר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/lebanon-israel-resume-us-sponsored-military-talks-official/4154807",
+      "published_at": "2026-12-10T15:29:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לבנון וישראל",
+      "lat": 31.9007,
+      "lon": 35.2088
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות על אפשרות שפיצוצים של צה\"ל בדרום לבנון יעוררו רעידת אדמה משמעותית",
+   "דיווחים על כך שארצות הברית מתאמת ישירות עם ישראל צעדים מול המשבר הפוליטי בלבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2828,
+    "unit": "ILS",
+    "change_pct": 0.19,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-10T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "השמדת חמאס",
+     "הרחבת התנחלויות וחיזוק האחיזה ביהודה ושומרון",
+     "בלימת איראן ושלוחותיה"
+    ],
+    "inferred": [
+     "שימור חופש פעולה צבאי בכלל הגזרות",
+     "סיכול איומים בגבול סוריה ולבנון"
+    ],
+    "forecast": [
+     "המשך פעילות צבאית עצימה בגבול הצפון",
+     "שימור דריכות גבוהה מול התפתחויות בסוריה ובלבנון"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "התנגדות למהלכי פירוק הנשק של הממשלה הלבנונית",
+     "מחאה נגד העמדת חברי הארגון לדין"
+    ],
+    "inferred": [
+     "שימור כוחו הצבאי והפוליטי חרף לחצים פנימיים וחיצוניים",
+     "שימוש בהפגנות לחץ על הממסד בביירות"
+    ],
+    "forecast": [
+     "המשך שיבוש הפעילות הציבורית בלבנון במקרה של החמרת הצעדים נגדו"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/lebanon-israel-resume-us-sponsored-military-talks-official/4154807",
+    "accessed_at": "2026-12-10T17:23:54+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22040667",
+    "accessed_at": "2026-12-10T17:23:54+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/971932/eu-praises-lebanese-armys-dedication-to-protecting-security/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971932",
+    "accessed_at": "2026-12-10T17:23:54+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1397381",
+    "accessed_at": "2026-12-10T17:23:54+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-cabinet-meeting-postponed-after-hezbollah-supporters-block",
+    "accessed_at": "2026-12-10T17:23:54+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135098",
+    "accessed_at": "2026-12-10T17:23:54+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25805",
+    "accessed_at": "2026-12-10T17:23:54+00:00"
+   }
+  ]
+ }
+}
