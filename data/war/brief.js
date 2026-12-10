@@ -1,84 +1,90 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-10T04:00:00+02:00",
- "generated_at": "2026-12-10T01:40:23+00:00",
- "model": "gemini-3.8-flash",
+ "slot": "2026-12-10T12:00:00+02:00",
+ "generated_at": "2026-12-10T09:40:26+00:00",
+ "model": "gemini-3.5-flash-lite",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12100140-01",
-     "title": "אמירה של טראמפ בנוגע לאפשרות לתקיפת אתר נוסף באיראן",
-     "summary": "נשיא ארצות הברית טראמפ אמר כי ייתכן שארצו תתקוף אתר נוסף באיראן והבטיח כי היא לא תחזיק בנשק גרעיני.",
-     "axis": "עימות צבאי ישיר",
+     "id": "IRAN-12100940-01",
+     "title": "השתלטות איראנית על כלי תת-ימי",
+     "summary": "רשות השידור האיראנית צפויה לשדר סרט תיעודי על הכלי התת-ימי האוטונומי REMUS 600 של הצי האמריקאי שעליו הצליחו להשתלט.",
+     "axis": "iran",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T06:33:01+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T06:33:01+00:00",
+     "last_update_at": "2026-12-10T06:33:01+00:00",
+     "what_is_not_verified": "נכונות הטענה על ההשתלטות על הכלי התת-ימי",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/135065",
+       "published_at": "2026-12-10T06:33:01+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12100940-02",
+     "title": "הצהרת נשיא ארה\"ב על תוכנית הגרעין",
+     "summary": "נשיא ארצות הברית דונלד טראמפ הבטיח בבית הלבן כי לאיראן לא יהיה נשק גרעיני, וציין כי ייתכן שישן מתקן נוסף לתקיפה.",
+     "axis": "iran",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-09T23:39:16+00:00",
+     "occurred_at": "2026-12-10T06:15:17+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-09T23:39:16+00:00",
-     "last_update_at": "2026-12-09T23:39:16+00:00",
-     "what_is_not_verified": "לא מאומת האם מתוכננת תקיפה בפועל ומתי תבוצע.",
+     "first_reported_at": "2026-12-10T06:15:17+00:00",
+     "last_update_at": "2026-12-10T06:15:17+00:00",
+     "what_is_not_verified": "האם אכן יש מתקן נוסף לתקיפה",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
+       "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-perhaps-attack-irans-pickaxe-mountain",
-       "published_at": "2026-12-09T23:39:16+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12100140-02",
-     "title": "הארכת השבתת מוסדות חינוך באיראן",
-     "summary": "מחוזות באיראן האריכו את סגירת בתי הספר והאוניברסיטאות על רקע התפרצות שפעת ומאמצים לחיסכון באנרגיה, במקביל ללחץ כלכלי אמריקאי.",
-     "axis": "סנקציות ולחץ כלכלי",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T20:38:57+00:00",
-     "last_update_at": "2026-12-09T20:38:57+00:00",
-     "what_is_not_verified": "היקף ההשפעה של הלחץ והמצור הכלכלי האמריקאי על החלטת ההשבתה.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_iranintl",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612093376",
-       "published_at": "2026-12-09T20:38:57+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12100140-03",
-     "title": "קשיים בפירוק מליציות פרו-איראניות מנשקן בעיראק",
-     "summary": "מאמצי הממשל בעיראק לפרוק מליציות הנתמכות בידי איראן נתקלו בקשיים, בעקבות דיווחים על פשרה שמאפשרת לגדודי חזבאללה להישאר במעוז מדרום לבגדאד.",
-     "axis": "שלוחות איראן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T23:38:20+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T23:38:20+00:00",
-     "last_update_at": "2026-12-09T23:38:20+00:00",
-     "what_is_not_verified": "קיומה של פשרה מול המיליציה הוכחש בידי ממשלת עיראק.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_iranintl",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612094498",
-       "published_at": "2026-12-09T23:38:20+00:00"
+       "url": "https://t.me/abualiexpress/135063",
+       "published_at": "2026-12-10T06:15:17+00:00"
       }
      ],
      "places": [
       {
-       "name": "בגדאד, עיראק",
-       "lat": 33.3062,
-       "lon": 44.3872
+       "name": "הבית הלבן, ארצות הברית",
+       "lat": 38.8976,
+       "lon": -77.0366
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12100940-03",
+     "title": "הכחשת שגרירות איראן בלונדון",
+     "summary": "שגרירות איראן בלונדון דחתה את ההאשמות הבריטיות שקישרו אותה לפעילות של אדם בריטי וכינתה אותן חסרות שחר.",
+     "axis": "iran",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T06:12:21+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T06:12:21+00:00",
+     "last_update_at": "2026-12-10T06:12:21+00:00",
+     "what_is_not_verified": "נכונות ההאשמות הבריטיות מול ההכחשה האיראנית",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_irna",
+       "source_root_id": "fh_b84125c92f70c1bf",
+       "url": "https://en.irna.ir/news/86345978/Iranian-Embassy-in-London-rejects-UK-allegations-as-baseless",
+       "published_at": "2026-12-10T06:12:21+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "לונדון, בריטניה",
+       "lat": 51.5074,
+       "lon": -0.1278
       }
      ]
     }
@@ -87,30 +93,82 @@ window.DB.war_brief = {
   "north": {
    "events": [
     {
-     "id": "NORTH-12100140-01",
-     "title": "הפגנות ועימותים בביירות ובדרום לבנון",
-     "summary": "תומכי חזבאללה הציתו צמיגים וחסמו את הכביש לשדה התעופה בביירות ומוקדים נוספים, כאשר עשרות מפגינים נעצרו על ידי הצבא מאז תחילת המחאות.",
-     "axis": "חוסר יציבות ומחאות בלבנון",
+     "id": "NORTH-12100940-01",
+     "title": "ירי ארטילרי של צה\"ל בסוריה",
+     "summary": "כלי תקשורת סורים דיווחו על ירי ארטילרי של צבא הגנה לישראל לעבר אזור הכפר בית ג'ן וסכר מנטרה.",
+     "axis": "north",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-09T15:52:03+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T15:52:03+00:00",
-     "last_update_at": "2026-12-10T01:35:37+00:00",
-     "what_is_not_verified": "אין אימות עצמאי לכלל מיקומי החסימות מעבר לדיווחים.",
+     "occurred_at": "2026-12-10T06:44:01+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T06:44:01+00:00",
+     "last_update_at": "2026-12-10T06:44:01+00:00",
+     "what_is_not_verified": "פרטי הירי המדויקים ותוצאותיו",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135045",
-       "published_at": "2026-12-09T15:52:03+00:00"
-      },
+       "url": "https://t.me/abualiexpress/135067",
+       "published_at": "2026-12-10T06:44:01+00:00"
+      }
+     ],
+     "places": [
       {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/fresh-clashes-erupt-between-hezbollah-supporters-and-security-forces-in-beirut/4153791",
-       "published_at": "2026-12-10T01:35:37+00:00"
+       "name": "בית ג'ן, סוריה",
+       "lat": 33.3145,
+       "lon": 35.8794
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12100940-02",
+     "title": "ירי ארטילרי ישראלי בדרום לבנון",
+     "summary": "כתב אל-מנאר דיווח על ירי ארטילרי ישראלי לעבר פאתי נבטיה אל-פוקא ולעבר נקודות נוספות בדרום לבנון.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T09:31:15+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T09:31:15+00:00",
+     "last_update_at": "2026-12-10T09:31:15+00:00",
+     "what_is_not_verified": "נזקים ונפגעים כתוצאה מהירי",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "fh_77d3b404c80ddafd",
+       "url": "https://english.almanar.com.lb/article/161107/",
+       "published_at": "2026-12-10T09:31:15+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "נבטיה אל-פוקא, לבנון",
+       "lat": 33.3619,
+       "lon": 35.4987
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12100940-03",
+     "title": "ביטול טיסות ערב לביירות",
+     "summary": "חברת קטר איירווייז ביטלה את טיסות הערב שלה לביירות למשך שלושה ימים ותפעיל שתי טיסות יומיות בלבד במהלך היום.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T06:36:21+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-10T06:36:21+00:00",
+     "last_update_at": "2026-12-10T06:36:21+00:00",
+     "what_is_not_verified": "הסיבה המדויקת לביטול הטיסות מעבר לדיווח",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_lbci",
+       "source_root_id": "or_lbci",
+       "url": "https://www.lbcgroup.tv/news/lebanon-news/971899/lbci-sources-qatar-airways-cancels-evening-flights-to-beirut-for-three/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971899",
+       "published_at": "2026-12-10T06:36:21+00:00"
       }
      ],
      "places": [
@@ -118,65 +176,41 @@ window.DB.war_brief = {
        "name": "ביירות, לבנון",
        "lat": 33.8892,
        "lon": 35.5026
-      },
-      {
-       "name": "צור, לבנון",
-       "lat": 33.2721,
-       "lon": 35.1964
       }
      ]
-    },
+    }
+   ]
+  },
+  "yemen": {
+   "events": [
     {
-     "id": "NORTH-12100140-02",
-     "title": "דיווחים על ירי ארטילרי של צה\"ל בדרום סוריה",
-     "summary": "כלי תקשורת סוריים דיווחו על ירי ארטילרי שביצע צה\"ל לעבר אזור בית ג'ן וסכר מנטרה.",
-     "axis": "פעילות צבאית בסוריה",
+     "id": "YEMEN-12100940-01",
+     "title": "הגברת התקיפות האוויריות בצנעא",
+     "summary": "הכוחות הממשלתיים דיווחו על ביצוע 133 תקיפות אוויריות נגד החות'ים בצנעא במהלך תקופה של 24 שעות.",
+     "axis": "yemen",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-09T20:46:03+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T20:46:03+00:00",
-     "last_update_at": "2026-12-09T20:46:03+00:00",
-     "what_is_not_verified": "הירי מבוסס על דיווחים מכלי תקשורת סוריים ולא אומת בידי צה\"ל.",
+     "occurred_at": "2026-12-10T03:42:56+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-10T03:42:56+00:00",
+     "last_update_at": "2026-12-10T03:42:56+00:00",
+     "what_is_not_verified": "תוצאות ההפצצות והיקף הנפגעים בצד החות'י",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135062",
-       "published_at": "2026-12-09T20:46:03+00:00"
+       "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+       "published_at": "2026-12-10T03:42:56+00:00"
       }
      ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12100140-03",
-     "title": "התייחסות שר החוץ האמריקאי ליחסי ישראל וסוריה",
-     "summary": "שר החוץ של ארצות הברית מרקו רוביו הצהיר כי קיים שיתוף פעולה מסוים וחשאי בין ישראל לסוריה וכי הממשל יפעל להסכם ביניהן.",
-     "axis": "מגעים מדיניים ודיפלומטיה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T19:21:26+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T19:21:26+00:00",
-     "last_update_at": "2026-12-09T21:54:43+00:00",
-     "what_is_not_verified": "אופי ומהות שיתוף הפעולה הנטען לא פורטו ולא אומתו על ידי הצדדים.",
-     "is_new_in_window": true,
-     "reports": [
+     "places": [
       {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50317",
-       "published_at": "2026-12-09T21:54:43+00:00"
-      },
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135057",
-       "published_at": "2026-12-09T19:21:26+00:00"
+       "name": "צנעא, תימן",
+       "lat": 15.3539,
+       "lon": 44.2059
       }
-     ],
-     "places": []
+     ]
     }
    ]
   },
@@ -227,141 +261,12 @@ window.DB.war_brief = {
       }
      ],
      "places": []
-    },
-    {
-     "id": "UKRAINE-12100140-03",
-     "title": "ביקורת של שר החוץ האמריקאי על התבטאויות זלנסקי",
-     "summary": "מרקו רוביו ציין כי על נשיא אוקראינה להביע תודה על הסיוע הנרחב של ארצות הברית, בתגובה לטענות לפיהן הממשל האמריקאי אינו מעוניין בניצחונה.",
-     "axis": "סיוע בינלאומי ויחסים דיפלומטיים",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T18:03:52+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T18:03:52+00:00",
-     "last_update_at": "2026-12-10T01:17:53+00:00",
-     "what_is_not_verified": "פרטי הסיוע האמריקאי המדויקים עליהם נמנע רוביו מלפרט.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135052",
-       "published_at": "2026-12-09T18:03:52+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/10/ukraine-war-briefing-rubio-zelenskyy-ungrateful-trump",
-       "published_at": "2026-12-10T01:17:53+00:00"
-      }
-     ],
-     "places": []
     }
-   ]
-  },
-  "yemen": {
-   "events": [
-    {
-     "id": "YEMEN-12100140-01",
-     "title": "פגיעת טיל או קליע של החות'ים במגדל בריאד",
-     "summary": "טיל או קליע ששיגרו החות'ים פגע בגורד השחקים מגדל הממלכה בבירת ערב הסעודית וגרם לפציעתם של 13 בני אדם ולנזק למבנה.",
-     "axis": "תקיפות החות'ים מול סעודיה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T18:30:34+00:00",
-     "last_update_at": "2026-12-09T19:00:14+00:00",
-     "what_is_not_verified": "סוג החימוש המדויק שפגע במבנה.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-       "published_at": "2026-12-09T19:00:14+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-skyscraper-hit-houthi-strike-least-13-wounded",
-       "published_at": "2026-12-09T18:39:48+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/houthis-strike-landmark-tower-saudi-capital-injuring-13",
-       "published_at": "2026-12-09T18:30:34+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ריאד, ערב הסעודית",
-       "lat": 24.6389,
-       "lon": 46.716
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12100140-02",
-     "title": "הפצת סרטונים מזויפים של תקיפות ברשת",
-     "summary": "רשתות תקשורת מצביעות על התפשטות סרטונים מזויפים, מבוססי בינה מלאכותית ומשחקי מחשב, המציגים פגיעות שונות בערב הסעודית באופן מטעה.",
-     "axis": "תודעה ומידע כוזב",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T20:24:03+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T20:24:03+00:00",
-     "last_update_at": "2026-12-09T20:24:03+00:00",
-     "what_is_not_verified": "זהות מפיצי הסרטונים והיקף השפעתם המלא על הדיווחים הבינלאומיים.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_france24",
-       "source_root_id": "fh_88dbf8bb06729244",
-       "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
-       "published_at": "2026-12-09T20:24:03+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ריאד, ערב הסעודית",
-       "lat": 24.6389,
-       "lon": 46.716
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12100140-03",
-     "title": "גינוי סורי לתקיפות נגד קטאר וערב הסעודית",
-     "summary": "סוריה גינתה את הפגיעה במגדל בריאד וקראה להפסיק פעולות המאיימות על היציבות והביטחון באזור.",
-     "axis": "תגובות מדיניות לתקיפות",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T15:35:23+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T15:35:23+00:00",
-     "last_update_at": "2026-12-09T15:35:23+00:00",
-     "what_is_not_verified": "לא מאומת האפיק הרשמי שבו נמסר הגינוי מטעם השלטונות הסוריים.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50301",
-       "published_at": "2026-12-09T15:35:23+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ריאד, ערב הסעודית",
-       "lat": 24.6389,
-       "lon": 46.716
-      }
-     ]
-    }
-   ]
+   ],
+   "from_slot": "2026-12-10T04:00:00+02:00"
   }
  },
- "skipped": {}
+ "skipped": {
+  "ukraine": "אותיות בשפה זרה בתוך הטקסט העברי (1)"
+ }
 };
