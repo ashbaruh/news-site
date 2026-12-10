@@ -1,181 +1,248 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-10T12:00:00+02:00",
- "generated_at": "2026-12-10T09:40:26+00:00",
+ "slot": "2026-12-10T18:00:00+02:00",
+ "generated_at": "2026-12-10T17:10:14+00:00",
  "model": "gemini-3.5-flash-lite",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12100940-01",
-     "title": "השתלטות איראנית על כלי תת-ימי",
-     "summary": "רשות השידור האיראנית צפויה לשדר סרט תיעודי על הכלי התת-ימי האוטונומי REMUS 600 של הצי האמריקאי שעליו הצליחו להשתלט.",
+     "id": "IRAN-12101710-01",
+     "title": "אכיפת מצור ימי על איראן",
+     "summary": "מפקד פיקוד מרכז של ארה\"ב מצהיר כי המצור הימי מונע מאיראן לייצא נפט דרך הים וכי הכוחות האמריקאים מספקים הגנה לכלי שיט במצר הורמוז.",
      "axis": "iran",
-     "claim_type": "incident",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T06:33:01+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T06:33:01+00:00",
-     "last_update_at": "2026-12-10T06:33:01+00:00",
-     "what_is_not_verified": "נכונות הטענה על ההשתלטות על הכלי התת-ימי",
+     "occurred_at": "2026-12-10T13:40:01+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-10T13:40:01+00:00",
+     "last_update_at": "2026-12-10T13:40:01+00:00",
+     "what_is_not_verified": "הנתונים המדויקים על מספר כלי השיט וחביות הנפט אינם ניתנים לאימות עצמאי מהטקסט.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135065",
-       "published_at": "2026-12-10T06:33:01+00:00"
+       "url": "https://t.me/abualiexpress/135094",
+       "published_at": "2026-12-10T13:40:01+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "IRAN-12100940-02",
-     "title": "הצהרת נשיא ארה\"ב על תוכנית הגרעין",
-     "summary": "נשיא ארצות הברית דונלד טראמפ הבטיח בבית הלבן כי לאיראן לא יהיה נשק גרעיני, וציין כי ייתכן שישן מתקן נוסף לתקיפה.",
+     "id": "IRAN-12101710-02",
+     "title": "סגירת בוסתנים ומוסדות לימוד באיראן",
+     "summary": "איראן סגרה בתי ספר ואוניברסיטאות בלפחות חמישה מחוזות עקב מחסור חמור באנרגיה.",
      "axis": "iran",
-     "claim_type": "statement",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T06:15:17+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T06:15:17+00:00",
-     "last_update_at": "2026-12-10T06:15:17+00:00",
-     "what_is_not_verified": "האם אכן יש מתקן נוסף לתקיפה",
+     "occurred_at": "2026-12-10T16:34:04+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-10T16:34:04+00:00",
+     "last_update_at": "2026-12-10T16:34:04+00:00",
+     "what_is_not_verified": "היקף השפעת סגירת המוסדות על משק האנרגיה אינו מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135063",
-       "published_at": "2026-12-10T06:15:17+00:00"
+       "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
+       "published_at": "2026-12-10T16:34:04+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "הבית הלבן, ארצות הברית",
-       "lat": 38.8976,
-       "lon": -77.0366
-      }
-     ]
+     "places": []
     },
     {
-     "id": "IRAN-12100940-03",
-     "title": "הכחשת שגרירות איראן בלונדון",
-     "summary": "שגרירות איראן בלונדון דחתה את ההאשמות הבריטיות שקישרו אותה לפעילות של אדם בריטי וכינתה אותן חסרות שחר.",
+     "id": "IRAN-12101710-03",
+     "title": "גירעון תקציבי בקטר בשל הלחימה",
+     "summary": "קטר צופה גירעון תקציבי של 5.4 מיליארד דולר בשנת 2027 כתוצאה מהעימותים במזרח התיכון ובמצר הורמוז.",
      "axis": "iran",
-     "claim_type": "statement",
+     "claim_type": "assessment",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T06:12:21+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T06:12:21+00:00",
-     "last_update_at": "2026-12-10T06:12:21+00:00",
-     "what_is_not_verified": "נכונות ההאשמות הבריטיות מול ההכחשה האיראנית",
+     "occurred_at": "2026-12-10T15:36:52+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-10T15:36:52+00:00",
+     "last_update_at": "2026-12-10T15:36:52+00:00",
+     "what_is_not_verified": "ההערכות הפיננסיות לעתיד אינן מאומתות במלואן.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_irna",
-       "source_root_id": "fh_b84125c92f70c1bf",
-       "url": "https://en.irna.ir/news/86345978/Iranian-Embassy-in-London-rejects-UK-allegations-as-baseless",
-       "published_at": "2026-12-10T06:12:21+00:00"
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss",
+       "published_at": "2026-12-10T15:36:52+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "לונדון, בריטניה",
-       "lat": 51.5074,
-       "lon": -0.1278
-      }
-     ]
+     "places": []
     }
    ]
   },
   "north": {
    "events": [
     {
-     "id": "NORTH-12100940-01",
-     "title": "ירי ארטילרי של צה\"ל בסוריה",
-     "summary": "כלי תקשורת סורים דיווחו על ירי ארטילרי של צבא הגנה לישראל לעבר אזור הכפר בית ג'ן וסכר מנטרה.",
+     "id": "NORTH-12101710-01",
+     "title": "שיגור מיירט בדרום סוריה",
+     "summary": "צה\"ל הודיע כי … מבלי שהופעלו התרעות.",
      "axis": "north",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T06:44:01+00:00",
+     "occurred_at": "2026-12-10T14:44:50+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-10T06:44:01+00:00",
-     "last_update_at": "2026-12-10T06:44:01+00:00",
-     "what_is_not_verified": "פרטי הירי המדויקים ותוצאותיו",
+     "first_reported_at": "2026-12-10T14:44:50+00:00",
+     "last_update_at": "2026-12-10T14:50:01+00:00",
+     "what_is_not_verified": "זהות המטרה האווירית החשודה אינה מפורטת.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135067",
-       "published_at": "2026-12-10T06:44:01+00:00"
+       "url": "https://t.me/abualiexpress/135098",
+       "published_at": "2026-12-10T14:50:01+00:00"
+      },
+      {
+       "source_id": "src_tg_idf",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/idf_telegram/25805",
+       "published_at": "2026-12-10T14:44:50+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "בית ג'ן, סוריה",
-       "lat": 33.3145,
-       "lon": 35.8794
-      }
-     ]
+     "places": []
     },
     {
-     "id": "NORTH-12100940-02",
-     "title": "ירי ארטילרי ישראלי בדרום לבנון",
-     "summary": "כתב אל-מנאר דיווח על ירי ארטילרי ישראלי לעבר פאתי נבטיה אל-פוקא ולעבר נקודות נוספות בדרום לבנון.",
+     "id": "NORTH-12101710-02",
+     "title": "חידוש שיחות צבאיות בין לבנון לישראל",
+     "summary": "לבנון וישראל חידשו שיחות צבאיות בחסות אמריקאית באמצעות קישור וידאו משגרירויות ארה\"ב.",
      "axis": "north",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T09:31:15+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T09:31:15+00:00",
-     "last_update_at": "2026-12-10T09:31:15+00:00",
-     "what_is_not_verified": "נזקים ונפגעים כתוצאה מהירי",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "fh_77d3b404c80ddafd",
-       "url": "https://english.almanar.com.lb/article/161107/",
-       "published_at": "2026-12-10T09:31:15+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "נבטיה אל-פוקא, לבנון",
-       "lat": 33.3619,
-       "lon": 35.4987
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12100940-03",
-     "title": "ביטול טיסות ערב לביירות",
-     "summary": "חברת קטר איירווייז ביטלה את טיסות הערב שלה לביירות למשך שלושה ימים ותפעיל שתי טיסות יומיות בלבד במהלך היום.",
-     "axis": "north",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T06:36:21+00:00",
+     "occurred_at": "2026-12-10T15:29:51+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-10T06:36:21+00:00",
-     "last_update_at": "2026-12-10T06:36:21+00:00",
-     "what_is_not_verified": "הסיבה המדויקת לביטול הטיסות מעבר לדיווח",
+     "first_reported_at": "2026-12-10T15:29:51+00:00",
+     "last_update_at": "2026-12-10T15:29:51+00:00",
+     "what_is_not_verified": "תוכן הדברים המדויק שעלה בשיחות אינו מאומת במלואו.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_lbci",
-       "source_root_id": "or_lbci",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/971899/lbci-sources-qatar-airways-cancels-evening-flights-to-beirut-for-three/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-971899",
-       "published_at": "2026-12-10T06:36:21+00:00"
+       "source_id": "src_anadolu",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aa.com.tr/en/middle-east/lebanon-israel-resume-us-sponsored-military-talks-official/4154807",
+       "published_at": "2026-12-10T15:29:51+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "NORTH-12101710-03",
+     "title": "חידוש כהונת ראשי ערים פרו-כורדיים בטורקיה",
+     "summary": "משרד הפנים בטורקיה הודיע על החזרתם לתפקיד של שני ראשי ערים פרו-כורדיים בדרום-מזרח המדינה לאחר כשנתיים של הדחה.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T16:46:30+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T16:46:30+00:00",
+     "last_update_at": "2026-12-10T16:46:30+00:00",
+     "what_is_not_verified": "הסיבות המלאות להחזרתם מעבר למה שצוין בחוק אינן ידודות מעבר למוצהר.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "fh_23c511b6e5e9ba15",
+       "url": "https://www.al-monitor.com/originals/2026/12/turkey-reinstates-two-pro-kurdish-mayors-previously-removed-office",
+       "published_at": "2026-12-10T16:46:30+00:00"
+      }
+     ],
+     "places": []
+    }
+   ]
+  },
+  "ukraine": {
+   "events": [
+    {
+     "id": "UKRAINE-12101710-01",
+     "title": "הרוגים בתקיפה באזור טאגאנרוג",
+     "summary": "תקיפה אוקראינית על העיר טאגאנרוג בדרום רוסיה גרמה למותם של 14 בני אדם ולפציעתם של אחרים.",
+     "axis": "ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T16:59:51+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T16:59:51+00:00",
+     "last_update_at": "2026-12-10T17:08:09+00:00",
+     "what_is_not_verified": "מספר הנעדרים המדויק עשוי להשתנות במהלך החיפושים.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_meduza",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://meduza.io/en/news/2026/12/10/death-toll-from-ukrainian-strike-on-the-southern-russian-city-of-taganrog-rises-to-14-with-nine-people-still-missing-rostov-governor-yuri-slyusar-says",
+       "published_at": "2026-12-10T17:08:09+00:00"
+      },
+      {
+       "source_id": "src_tass",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://tass.com/politics/2233205",
+       "published_at": "2026-12-10T16:59:51+00:00"
       }
      ],
      "places": [
       {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
+       "name": "טאגאנרוג, רוסיה",
+       "lat": 47.2155,
+       "lon": 38.9284
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12101710-02",
+     "title": "תקיפת מפעל רכיבים לטילים ברוסיה",
+     "summary": "כוחות אוקראינה פגעו במפעל מרכזי ברוסיה לייצור חומרי הנעה למנועי טילי איסקנדר.",
+     "axis": "ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T16:39:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T16:39:00+00:00",
+     "last_update_at": "2026-12-10T16:39:00+00:00",
+     "what_is_not_verified": "היקף הנזק המדויק שנגרם למתקן אינו ניתן לאימתו עצמאי.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-ato/4193900-zelensky-announces-strike-on-russian-plant-producing-components-for-iskander-missiles.html",
+       "published_at": "2026-12-10T16:39:00+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "UKRAINE-12101710-03",
+     "title": "פגיעות ופצועים בזפוריז'יה",
+     "summary": "כוחות רוסיים תקפו את מחוז זפוריז'יה, גרמו לפציעתם של חמישה בני אדם ולנזק למרכז קניות ולבנייני מגורים.",
+     "axis": "ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T16:34:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T16:34:00+00:00",
+     "last_update_at": "2026-12-10T16:34:00+00:00",
+     "what_is_not_verified": "מצבם הרפואי המדויק של כלל הפצועים אינו מפורט.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067152/",
+       "published_at": "2026-12-10T16:34:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "זפוריז'יה, אוקראינה",
+       "lat": 47.8508,
+       "lon": 35.1183
       }
      ]
     }
@@ -184,89 +251,82 @@ window.DB.war_brief = {
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12100940-01",
-     "title": "הגברת התקיפות האוויריות בצנעא",
-     "summary": "הכוחות הממשלתיים דיווחו על ביצוע 133 תקיפות אוויריות נגד החות'ים בצנעא במהלך תקופה של 24 שעות.",
+     "id": "YEMEN-12101710-01",
+     "title": "תיעוד הפרות זכויות אדם מצד החות'ים",
+     "summary": "משרד זכויות האדם בתימן תיעד אלפי הפרות חות'יות במהלך תקופה של ארבעה חודשים.",
      "axis": "yemen",
-     "claim_type": "incident",
+     "claim_type": "data",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T03:42:56+00:00",
+     "occurred_at": "2026-12-10T17:02:01+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-10T03:42:56+00:00",
-     "last_update_at": "2026-12-10T03:42:56+00:00",
-     "what_is_not_verified": "תוצאות ההפצצות והיקף הנפגעים בצד החות'י",
+     "first_reported_at": "2026-12-10T17:02:01+00:00",
+     "last_update_at": "2026-12-10T17:02:01+00:00",
+     "what_is_not_verified": "הנתונים מתבססות על דיווח רשמי של משרד ממשלתי אחד בתימן.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-       "published_at": "2026-12-10T03:42:56+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "צנעא, תימן",
-       "lat": 15.3539,
-       "lon": 44.2059
-      }
-     ]
-    }
-   ]
-  },
-  "ukraine": {
-   "events": [
-    {
-     "id": "UKRAINE-12100140-01",
-     "title": "טענות רוסיות לפגיעות בשטחי דונצק בעקבות תקיפות אוקראיניות",
-     "summary": "גורמים המזוהים עם רוסיה טוענים כי כוחות אוקראינה ביצעו עשר תקיפות שגרמו נזק למבני מגורים, אתר תשתית ומשאיות.",
-     "axis": "העימות הצבאי בשטח",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T01:15:45+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T01:15:45+00:00",
-     "last_update_at": "2026-12-10T01:15:45+00:00",
-     "what_is_not_verified": "היקף הנזק ומספר התקיפות לא אומתו באופן בלתי תלוי.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tass",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/defense/2232205",
-       "published_at": "2026-12-10T01:15:45+00:00"
+       "source_id": "src_saba_aden",
+       "source_root_id": "fh_59ac3d5b1d97eee8",
+       "url": "https://www.sabanew.net/viewstory/157508",
+       "published_at": "2026-12-10T17:02:01+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "UKRAINE-12100140-02",
-     "title": "חסימת ערוצים פרו-רוסיים ביוטיוב באוקראינה",
-     "summary": "פלטפורמת יוטיוב חסמה 15 ערוצים נוספים באוקראינה של גורמים התומכים בתוקפנות הצבאית הרוסית.",
-     "axis": "מאבק ברשת ולוחמת מידע",
-     "claim_type": "incident",
+     "id": "YEMEN-12101710-02",
+     "title": "קריאה אירופאית להגדרת החות'ים כארגון טרור",
+     "summary": "שרות ממשלתיות בתימן קראו לאיחוד האירופי לסווג את המיליציה החות'ית כארגון טרור ולרדוף אחר רשתות המימון שלה.",
+     "axis": "yemen",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T00:25:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T00:25:00+00:00",
-     "last_update_at": "2026-12-10T00:25:00+00:00",
-     "what_is_not_verified": "זהות המפעילים המדויקת של כלל הערוצים שנחסמו.",
+     "occurred_at": "2026-12-10T16:52:06+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-10T16:52:06+00:00",
+     "last_update_at": "2026-12-10T16:52:06+00:00",
+     "what_is_not_verified": "תגובת האיחוד האירופי לקריאה אינה מופיעה בטקסט.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-society/4193416-youtube-blocks-15-more-prorussian-channels-in-ukraine.html",
-       "published_at": "2026-12-10T00:25:00+00:00"
+       "source_id": "src_saba_aden",
+       "source_root_id": "fh_3c900dfdeb2cc207",
+       "url": "https://www.sabanew.net/viewstory/157507",
+       "published_at": "2026-12-10T16:52:06+00:00"
       }
      ],
      "places": []
+    },
+    {
+     "id": "YEMEN-12101710-03",
+     "title": "נפגעים מפגזים חות'ים במערב תעז",
+     "summary": "הפגזה של החות'ים במערב תעז גרמה למותה של אישה ולפציעתם של שלושה אזרחים, ביניהם שני ילדים.",
+     "axis": "yemen",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T10:49:34+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T10:49:34+00:00",
+     "last_update_at": "2026-12-10T10:49:34+00:00",
+     "what_is_not_verified": "חומרת הפציעות של כלל הנפגעים אינה מפורטת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/157478",
+       "published_at": "2026-12-10T10:49:34+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "תעז, תימן",
+       "lat": 13.5752,
+       "lon": 44.0215
+      }
+     ]
     }
-   ],
-   "from_slot": "2026-12-10T04:00:00+02:00"
+   ]
   }
  },
- "skipped": {
-  "ukraine": "אותיות בשפה זרה בתוך הטקסט העברי (1)"
- }
+ "skipped": {}
 };
