@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-11T20:17:26+00:00",
-  "fetched_at": "2026-12-11T20:17:26+00:00"
+  "checked_at": "2026-12-11T21:17:12+00:00",
+  "fetched_at": "2026-12-11T21:17:12+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T20:17:37+00:00",
-  "fetched_at": "2026-12-11T20:17:37+00:00"
+  "checked_at": "2026-12-11T21:17:22+00:00",
+  "fetched_at": "2026-12-11T21:17:22+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T20:17:38+00:00",
-  "fetched_at": "2026-12-11T20:17:38+00:00"
+  "checked_at": "2026-12-11T21:17:25+00:00",
+  "fetched_at": "2026-12-11T21:17:25+00:00"
  },
- "generated_at": "2026-12-11T20:17:38+00:00",
+ "generated_at": "2026-12-11T21:17:25+00:00",
  "globes": {
   "data": {
    "top": [
@@ -94,7 +94,7 @@ window.DB.generated = {
     {
      "title": "המהלך הראשון של שר הביטחון ליברמן: החזרת צווי המעצר המנהליים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567134",
-     "date": "2026-12-11T20:07:00+00:00"
+     "date": "2026-12-11T20:45:00+00:00"
     }
    ],
    "market": [
@@ -216,8 +216,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T20:17:27+00:00",
-  "fetched_at": "2026-12-11T20:17:27+00:00"
+  "checked_at": "2026-12-11T21:17:12+00:00",
+  "fetched_at": "2026-12-11T21:17:12+00:00"
  },
  "ifa": {
   "data": [
@@ -1861,8 +1861,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T20:17:28+00:00",
-  "fetched_at": "2026-12-11T20:17:28+00:00"
+  "checked_at": "2026-12-11T21:17:14+00:00",
+  "fetched_at": "2026-12-11T21:17:14+00:00"
  },
  "tv": {
   "data": [
@@ -2897,8 +2897,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T20:17:29+00:00",
-  "fetched_at": "2026-12-11T20:17:29+00:00"
+  "checked_at": "2026-12-11T21:17:15+00:00",
+  "fetched_at": "2026-12-11T21:17:15+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2998,8 +2998,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-11T20:17:29+00:00",
-  "fetched_at": "2026-12-11T20:17:29+00:00"
+  "checked_at": "2026-12-11T21:17:15+00:00",
+  "fetched_at": "2026-12-11T21:17:15+00:00"
  },
  "ai": {
   "data": {
@@ -3031,7 +3031,7 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 777,
+     "likes": 778,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -3045,7 +3045,7 @@ window.DB.generated = {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 128,
+     "likes": 129,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
@@ -3070,6 +3070,13 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
+     "title": "CellGemma Perturbation Studio",
+     "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
+     "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
+     "likes": 220,
+     "link": "https://huggingface.co/spaces/google/cellgemma"
+    },
+    {
      "title": "Полное руководство по обучению MoE (RU)",
      "desc_en": "Русский перевод руководства HF по обучению MoE-моделей",
      "desc_he": "תרגום רוסי של מדריך HF להדרכת מודלים של MoE",
@@ -3077,11 +3084,11 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru"
     },
     {
-     "title": "CellGemma Perturbation Studio",
-     "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
-     "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 219,
-     "link": "https://huggingface.co/spaces/google/cellgemma"
+     "title": "Krea 2 Turbo Revamped: Image Editor",
+     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
+     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
+     "likes": 360,
+     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
      "title": "pi-H3",
@@ -3089,19 +3096,12 @@ window.DB.generated = {
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
      "likes": 432,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
-    },
-    {
-     "title": "Krea 2 Turbo Revamped: Image Editor",
-     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
-     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 360,
-     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T20:17:36+00:00",
-  "fetched_at": "2026-12-11T20:17:36+00:00"
+  "checked_at": "2026-12-11T21:17:22+00:00",
+  "fetched_at": "2026-12-11T21:17:22+00:00"
  },
  "abroad": {
   "data": {
@@ -3472,8 +3472,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T20:17:32+00:00",
-  "fetched_at": "2026-12-11T20:17:32+00:00"
+  "checked_at": "2026-12-11T21:17:18+00:00",
+  "fetched_at": "2026-12-11T21:17:18+00:00"
  },
  "idf": {
   "data": [
@@ -3505,7 +3505,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-11T20:17:32+00:00",
+  "checked_at": "2026-12-11T21:17:19+00:00",
   "fetched_at": "2026-12-11T16:17:26+00:00"
  },
  "feed_health": {
@@ -3513,44 +3513,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-11T20:07:00+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "newest": "2026-12-11T21:00:00+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-11T12:01:00+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-11T15:09:00+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-11T17:20:00+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-11T20:53:00+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "newest": "2026-12-11T21:59:00+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-11T19:23:00+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2026-12-11T20:00:00+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3568,35 +3568,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-11T14:23:40+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-11T16:51:40+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-11T19:02:28+00:00",
-    "seen_at": "2026-12-11T20:17:38+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-10T12:02:05+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "seen_at": "2026-12-11T21:17:25+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-11T20:17:38+00:00"
+  "checked_at": "2026-12-11T21:17:25+00:00"
  },
  "health_news": {
   "data": [
@@ -3751,9 +3751,8 @@ window.DB.generated = {
     "date": "2026-11-24T19:32:21+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-11T20:17:32+00:00",
-  "fetched_at": "2026-12-11T17:17:36+00:00"
+  "ok": true,
+  "checked_at": "2026-12-11T21:17:19+00:00",
+  "fetched_at": "2026-12-11T21:17:19+00:00"
  }
 };
