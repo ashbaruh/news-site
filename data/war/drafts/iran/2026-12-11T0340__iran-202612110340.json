@@ -1,0 +1,381 @@
+{
+ "status": "draft",
+ "received_sha256_12": "3eab2c972548",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "initial": 3,
+   "shared_root": 3,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-11T03:40:25+00:00",
+  "window": {
+   "from": "2026-12-10T03:40:25+00:00",
+   "to": "2026-12-11T03:40:25+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "iran-202612110340"
+  },
+  "summary": "הזירה מאופיינת במתיחות רבה סביב חופש השיט במצר הורמוז, כאשר איראן מאיימת להטיל הגבלות על ספינות הקשורות לישראל לצד אכיפת מצור ימי אמריקאי. במקביל, ישראל חווה חילופי שלטון עם כניסת ממשלתו של גדי איזנקוט, המעוררים דיונים סביב מדיניות ההתמודדות עם איראן, בעוד שבארה\"ב נמשכים המאאחזים הפוליטיים בקונגרס סביב המשך הלחימה.",
+  "fronts": [
+   {
+    "name": "ישראל - איראן ושלוחותיה",
+    "status": "פעיל ומתוח"
+   },
+   {
+    "name": "ארה\"ב - איראן (המפרץ וימים)",
+    "status": "פעיל"
+   },
+   {
+    "name": "איראן - אירופה (רשתות חשאיות)",
+    "status": "בחקירה ובפעילות מונעת"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12110340-01",
+    "title": "איום איראני על מצר הורמוז",
+    "summary": "רשות איראנית הודיעה כי ספינות שיגיעו לישראל לא יורשו לעבור במצר הורמוז למשך תקופה ארוכה, וכי האיסור על כלי שיט המקושרים לישראל יישאר בתוקף.",
+    "axis": "איראן - ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T02:43:32+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T02:43:32+00:00",
+    "last_update_at": "2026-12-11T02:43:32+00:00",
+    "what_is_not_verified": "מימוש האיום בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50363",
+      "published_at": "2026-12-11T02:43:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12110340-02",
+    "title": "הקמת ממשלה חדשה בישראל בראשות גדי איזנקוט",
+    "summary": "הפרלמנט בישראל אישר את ממשלתו החדשה של גדי איזנקוט לאחר הדחת בנימין נתניהו.",
+    "axis": "ישראל - אזורי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T11:45:30+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T11:45:30+00:00",
+    "last_update_at": "2026-12-10T20:27:14+00:00",
+    "what_is_not_verified": "מדיניות הביטחון המלאה שתיושם בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-parliament-approves-gadi-eisenkots-new-government-ending",
+      "published_at": "2026-12-10T20:27:14+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/israeli-parliament-approves-gadi-eisenkots-new-government-ending-netanyahu-premiership",
+      "published_at": "2026-12-10T20:22:14+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
+      "published_at": "2026-12-10T11:45:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ירושלים, ישראל",
+      "lat": 31.7788,
+      "lon": 35.2258
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12110340-03",
+    "title": "הצגת כלי ימי אוטונומי אמריקאי שנתפס על ידי איראן",
+    "summary": "גורמים באיראן הציגו כלי תת-ימי אוטונומי אמריקאי שעליו הצליחו להשתלט.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T17:49:17+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T17:49:17+00:00",
+    "last_update_at": "2026-12-10T20:38:15+00:00",
+    "what_is_not_verified": "נסיבות ההשתלטות המדויקות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/irans-irgc-claims-it-captured-us-underwater-drone-what-know",
+      "published_at": "2026-12-10T20:38:15+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135106",
+      "published_at": "2026-12-10T17:49:17+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12110340-04",
+    "title": "הצבת ציוד סטארלינק בידי משמרות המהפכה באיראן",
+    "summary": "תצלום תיעד ציוד אינטרנט לווייני של סטארלינק בתוך שורות משמרות המהפכה באיראן.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T20:40:32+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T20:40:32+00:00",
+    "last_update_at": "2026-12-10T20:40:32+00:00",
+    "what_is_not_verified": "האם הציוד שימש בפועל לתקיפת כוחות אמריקאיים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_f721ae96afa4b2dd",
+      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
+      "published_at": "2026-12-10T20:40:32+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12110340-05",
+    "title": "החלטת בית הנבחרים האמריקאי על מלחמת איראן",
+    "summary": "בית הנבחרים של ארצות הברית העביר החזקת רזולוציה המבקשת להפסיק את המלחמה עם איראן אלא אם כן תאוורר על ידי הקונגרס.",
+    "axis": "ארה\"ב - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T23:19:49+00:00",
+    "last_update_at": "2026-12-10T23:46:32+00:00",
+    "what_is_not_verified": "השפעת ההחלטה על מדיניות הממשל בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "tk_a5322096f40dea67",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-house-backs-resolution-seeking-end-iran-war",
+      "published_at": "2026-12-10T23:46:32+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_d27bcd6dcb648b93",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-house-demands-end-iran-war-fresh-rebuke-trump",
+      "published_at": "2026-12-10T23:30:27+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "tk_a5322096f40dea67",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
+      "published_at": "2026-12-10T23:19:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון, ארה\"ב",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12110340-06",
+    "title": "תיעוד מטוס קרב רוסי באיראן",
+    "summary": "ערוץ זר דיווח כי מטוס קרב רוסי מדגם סוחוי נצפה בשמי משהד.",
+    "axis": "איראן - רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T10:50:08+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T10:50:08+00:00",
+    "last_update_at": "2026-12-10T10:50:08+00:00",
+    "what_is_not_verified": "מסירה רשמית של מטוסי קרב לאיראן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50340",
+      "published_at": "2026-12-10T10:50:08+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "משהד, איראן",
+      "lat": 36.2975,
+      "lon": 59.6059
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12110340-07",
+    "title": "כתבי אישום ומעצרים באירופה סביב רשתות טרור איראניות",
+    "summary": "רשויות באירופה עצרו והגישו כתבי אישום נגד חשודים בקשירת קשר לביצוע פיגועים מטעם ארגון טרור פרו-איראני.",
+    "axis": "איראן - אירופה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T05:00:18+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T05:00:18+00:00",
+    "last_update_at": "2026-12-10T19:00:52+00:00",
+    "what_is_not_verified": "היקפן המלא של כלל הרשתות החשאיות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/news/video/2026/dec/10/irans-shadow-soldiers-the-secret-network-behind-europe-terror-plots-the-latest",
+      "published_at": "2026-12-10T19:00:52+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/10/iran-shadow-soldiers-gig-economy-terrorism-the-latest",
+      "published_at": "2026-12-10T18:39:24+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+      "published_at": "2026-12-10T05:00:18+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קלן, גרמניה",
+      "lat": 50.9384,
+      "lon": 6.96
+     },
+     {
+      "name": "מאלמה, שוודיה",
+      "lat": 55.6053,
+      "lon": 13.0002
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "האם מטוסי קרב רוסיים אכן נמסרו באופן רשמי לחיל האוויר האיראני",
+   "האם ציוד הסטארלינק שהוחזק בידי משמרות המהפכה שימש בפועל לתקיפת כוחות אמריקאיים",
+   "היקפן המלא של רשתות הטרור האיראניות באירופה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2828,
+    "unit": "ILS",
+    "change_pct": 0.19,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-10T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "מניעת מעבר ספינות הקשורות לישראל במצר הורמוז",
+     "הגנה על המרחב הימי והטריטוריאלי מפני האויב"
+    ],
+    "inferred": [
+     "המשך ניסיונות עקיפת סנקציות ולחץ כלכלי",
+     "תפעול רשתות השפעה וטרור בחוץ"
+    ],
+    "forecast": [
+     "החמרת המשבר הכלכלי הפנימי באיראן",
+     "הגברת החיכוך הימי במפרץ הפרסי"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת השגת יכולת גרעינית מצד איראן",
+     "לחימה בטרור בכל החזיתות תחת הממשלה החדשה"
+    ],
+    "inferred": [
+     "חיפוש תיאום הדוק יותר או שותפות עם הממשל בארה\"ב בנושא האיראני",
+     "בחינת אפשרויות תגובה צבאית ומדינית תחת הנהגת איזנקוט"
+    ],
+    "forecast": [
+     "התלבטות פנימית מתמשכת סביב עצימות הפעולה מול איראן",
+     "לחץ מצד גורמים פוליטיים באופוזיציה לפעולה צבאית נחרצת"
+    ]
+   },
+   {
+    "actor": "ארה\"ב",
+    "declared": [
+     "אכיפת מצור ימי למניעת ייצוא נפט איראני",
+     "הגנה על נתיבי השיט במצר הורמוז"
+    ],
+    "inferred": [
+     "שמירה על נוכחות צבאית במפרץ למרות ביקורת פנימית בקונגרס",
+     "תיאום אזורי עם ממשלת ישראל החדשה"
+    ],
+    "forecast": [
+     "המשך המאבק הפוליטי הפנימי בין הקונגרס לממשל בנוגע למדיניות המלחמה",
+     "הידוק שיתוף הפעולה הדיפלומטי והביטחוני עם ממשל איזנקוט"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/us-house-demands-end-iran-war-fresh-rebuke-trump",
+    "accessed_at": "2026-12-11T03:40:25+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
+    "accessed_at": "2026-12-11T03:40:25+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+    "accessed_at": "2026-12-11T03:40:25+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
+    "accessed_at": "2026-12-11T03:40:25+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135106",
+    "accessed_at": "2026-12-11T03:40:25+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50340",
+    "accessed_at": "2026-12-11T03:40:25+00:00"
+   }
+  ]
+ }
+}

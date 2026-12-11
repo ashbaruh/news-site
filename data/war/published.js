@@ -360,301 +360,278 @@ window.DB.war_published = {
   }
  },
  "iran": {
-  "draft": "drafts/iran/2026-12-10T0040__iran-202612100040.json",
+  "draft": "drafts/iran/2026-12-11T0340__iran-202612110340.json",
   "analysis": {
    "contract_version": 1,
    "arena": "iran",
-   "generated_at": "2026-12-10T00:40:30+00:00",
+   "generated_at": "2026-12-11T03:40:25+00:00",
    "window": {
-    "from": "2026-12-09T00:40:30+00:00",
-    "to": "2026-12-10T00:40:30+00:00"
+    "from": "2026-12-10T03:40:25+00:00",
+    "to": "2026-12-11T03:40:25+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "iran-202612100040"
+    "name": "gemini-3.5-flash-lite",
+    "run_id": "iran-202612110340"
    },
-   "summary": "העימות בין איראן לבין ארצות הברית וישראל מתאפיין בלחץ כלכלי ומצור אמריקאי כבד שמובילים לשיבושים פנימיים נרחבים באיראן, לצד איומים הדדיים בהמשך תקיפות ישירות ופגיעה באתרי גרעין. במקביל, שלוחותיה של איראן בתימן ובעיראק ממשיכות בפעילותן המלחמתית והפוליטית, לרבות פגיעות במטרות במדינות המפרץ והתנגדות לפירוק מנשקן. במקביל, גובר החשש משימוש באמצעים בלתי קונבנציונליים ומחיכוך ימי מתמשך במצרי הורמוז.",
+   "summary": "הזירה מאופיינת במתיחות רבה סביב חופש השיט במצר הורמוז, כאשר איראן מאיימת להטיל הגבלות על ספינות הקשורות לישראל לצד אכיפת מצור ימי אמריקאי. במקביל, ישראל חווה חילופי שלטון עם כניסת ממשלתו של גדי איזנקוט, המעוררים דיונים סביב מדיניות ההתמודדות עם איראן, בעוד שבארה\"ב נמשכים המאאחזים הפוליטיים בקונגרס סביב המשך הלחימה.",
    "fronts": [
     {
-     "name": "חזית ארצות הברית - איראן",
-     "status": "מצור כלכלי ואנרגטי מתמשך, תקיפות על מתקני תשתית ואיומים בהרחבת הפגיעה לאתרי גרעין"
+     "name": "ישראל - איראן ושלוחותיה",
+     "status": "פעיל ומתוח"
     },
     {
-     "name": "חזית המפרץ ומצרי הורמוז",
-     "status": "פגיעות במכליות נפט, עימותים ימיים ושיגורי טילים של החות'ים לעבר יעדים עירוניים בסעודיה"
+     "name": "ארה\"ב - איראן (המפרץ וימים)",
+     "status": "פעיל"
     },
     {
-     "name": "חזית עיראק",
-     "status": "מאבקי שליטה בין ממשלת בגדאד למיליציות הנתמכות בידי איראן המסרבות להתפרק מנשקן"
-    },
-    {
-     "name": "חזית ישראל - איראן ושלוחותיה",
-     "status": "כוננות הדדית מפני חידוש פעולות התקפיות ישירות והערכות מודיעיניות על ניסיונות פיגוע בלתי קונבנציונליים"
+     "name": "איראן - אירופה (רשתות חשאיות)",
+     "status": "בחקירה ובפעילות מונעת"
     }
    ],
    "events": [
     {
-     "id": "IRAN-12100040-01",
-     "title": "נשיא ארצות הברית רומז על אפשרות לתקיפת אתר נוסף באיראן ומצהיר שלא יאפשר לה נשק גרעיני",
-     "summary": "דונלד טראמפ הצהיר כי ייתכן שארצות הברית תתקוף אתר בשם הר פיקאקס באיראן לאחר שפגעה באתרים קודמים, והבטיח כי איראן לא תשיג נשק גרעיני.",
-     "axis": "ארצות הברית - איראן",
+     "id": "IRAN-12110340-01",
+     "title": "איום איראני על מצר הורמוז",
+     "summary": "רשות איראנית הודיעה כי ספינות שיגיעו לישראל לא יורשו לעבור במצר הורמוז למשך תקופה ארוכה, וכי האיסור על כלי שיט המקושרים לישראל יישאר בתוקף.",
+     "axis": "איראן - ישראל",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-09T23:00:48+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T23:00:48+00:00",
-     "last_update_at": "2026-12-09T23:39:16+00:00",
-     "what_is_not_verified": "האם אכן קיימת כוונה מבצעית מיידית לתקוף את האתר המדובר",
+     "occurred_at": "2026-12-11T02:43:32+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-11T02:43:32+00:00",
+     "last_update_at": "2026-12-11T02:43:32+00:00",
+     "what_is_not_verified": "מימוש האיום בשטח",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50363",
+       "published_at": "2026-12-11T02:43:32+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12110340-02",
+     "title": "הקמת ממשלה חדשה בישראל בראשות גדי איזנקוט",
+     "summary": "הפרלמנט בישראל אישר את ממשלתו החדשה של גדי איזנקוט לאחר הדחת בנימין נתניהו.",
+     "axis": "ישראל - אזורי",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T11:45:30+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-10T11:45:30+00:00",
+     "last_update_at": "2026-12-10T20:27:14+00:00",
+     "what_is_not_verified": "מדיניות הביטחון המלאה שתיושם בפועל",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-perhaps-attack-irans-pickaxe-mountain",
-       "published_at": "2026-12-09T23:39:16+00:00"
-      },
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22033951",
-       "published_at": "2026-12-09T23:00:48+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12100040-02",
-     "title": "מזכיר המדינה של ארצות הברית מצהיר על המשך הלחץ הכלכלי על איראן",
-     "summary": "מרקו רוביו הודיע כי המצור והלחץ הכלכלי נגד טהראן יימשכו בעתיד הנראה לעין במטרה למנוע ממנה יכולת לשלם לכוחות הביטחון שלה, וטען כי ארצות הברית מגנה על תנועת הנפט במצרי הורמוז.",
-     "axis": "ארצות הברית - איראן",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T21:11:43+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T21:11:43+00:00",
-     "last_update_at": "2026-12-10T00:00:00+00:00",
-     "what_is_not_verified": "ההשפעה המדויקת של הלחץ הכלכלי על יכולת התשלום של כוחות הביטחון באיראן",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-       "published_at": "2026-12-10T00:00:00+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-parliament-approves-gadi-eisenkots-new-government-ending",
+       "published_at": "2026-12-10T20:27:14+00:00"
       },
       {
        "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-oil-chief-dismisses-us-remarks-irans-oil-fantasies",
-       "published_at": "2026-12-09T22:13:18+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/rubio-says-us-pressure-will-leave-iran-unable-pay-its-security-forces",
-       "published_at": "2026-12-09T21:11:43+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12100040-03",
-     "title": "חיל הים של משמרות המהפכה מדווח על התלקחות שתי מכליות נפט במזרח מצרי הורמוז",
-     "summary": "לפי הודעת משמרות המהפכה, שתי מכליות נפט שהפרו נהלים עלו באש בעת ביצוע העברת נפט גולמי בין ספינות ממזרח למצר הורמוז.",
-     "axis": "איראן - המפרץ",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T16:46:40+00:00",
-     "last_update_at": "2026-12-09T16:46:40+00:00",
-     "what_is_not_verified": "זהות המכליות והסיבה המדויקת להתלקחות והאם הייתה זו תקיפה ישירה",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_irna",
-       "source_root_id": "fh_78d6275793643312",
-       "url": "https://en.irna.ir/news/86345766/Two-tankers-explode-during-crude-oil-transfer-east-of-Hormuz",
-       "published_at": "2026-12-09T16:46:40+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12100040-04",
-     "title": "השבתת מוסדות ומחסור באנרגיה באיראן בעקבות המלחמה והמצור",
-     "summary": "באיראן הוכרזו סגירת בתי ספר, אוניברסיטאות ומשרדי ממשלה ברחבי המדינה במטרה לחסוך בדלק ואנרגיה, על רקע פגיעה בתשתיות גז, סנקציות ומצור כלכלי מצד ארצות הברית.",
-     "axis": "ארצות הברית - איראן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T10:35:53+00:00",
-     "last_update_at": "2026-12-09T20:38:57+00:00",
-     "what_is_not_verified": "היקף הנזק המדויק למתקני הגז האיראניים מתקיפות אמריקאיות",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_iranintl",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612093376",
-       "published_at": "2026-12-09T20:38:57+00:00"
-      },
-      {
-       "source_id": "src_bbc",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-09T12:49:43+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-       "published_at": "2026-12-09T12:32:30+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/09/people-in-iran-how-are-you-affected-by-soaring-costs",
-       "published_at": "2026-12-09T10:35:53+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12100040-05",
-     "title": "שיגור טיל חות'י לעבר מגדל בריאד ופציעת אזרחים",
-     "summary": "טיל או קליע ששוגר על ידי החות'ים מתימן פגע במגדל קינגדום בריאד וגרם לפציעתם של שלושה עשר בני אדם ולנזק למבנה.",
-     "axis": "שלוחות איראן - המפרץ",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T10:33:42+00:00",
-     "last_update_at": "2026-12-09T19:00:14+00:00",
-     "what_is_not_verified": "סוג החימוש המדויק שפגע במבנה",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-       "published_at": "2026-12-09T19:00:14+00:00"
+       "url": "https://www.middleeasteye.net/news/israeli-parliament-approves-gadi-eisenkots-new-government-ending-netanyahu-premiership",
+       "published_at": "2026-12-10T20:22:14+00:00"
       },
       {
        "source_id": "src_france24",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week",
-       "published_at": "2026-12-09T11:14:25+00:00"
-      },
-      {
-       "source_id": "src_bbc",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-09T10:33:42+00:00"
+       "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
+       "published_at": "2026-12-10T11:45:30+00:00"
       }
      ],
      "places": [
       {
-       "name": "ריאד, ערב הסעודית",
-       "lat": 24.6389,
-       "lon": 46.716
+       "name": "ירושלים, ישראל",
+       "lat": 31.7788,
+       "lon": 35.2258
       }
      ]
     },
     {
-     "id": "IRAN-12100040-06",
-     "title": "התנגדות בעיראק לפירוק מיליציות הנתמכות בידי איראן",
-     "summary": "מאמצי הממשל בבגדאד לפרק מנשקן מיליציות חמושות נתקלו בקשיים, ודווח על פשרה זמנית המאפשרת לגדודי חזבאללה להישאר במעוזם מדרום לבירה.",
-     "axis": "שלוחות איראן - עיראק",
+     "id": "IRAN-12110340-03",
+     "title": "הצגת כלי ימי אוטונומי אמריקאי שנתפס על ידי איראן",
+     "summary": "גורמים באיראן הציגו כלי תת-ימי אוטונומי אמריקאי שעליו הצליחו להשתלט.",
+     "axis": "איראן - ארה\"ב",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-09T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T18:34:12+00:00",
-     "last_update_at": "2026-12-09T23:38:20+00:00",
-     "what_is_not_verified": "קיומה של פשרה מול המיליציות, לאור הכחשות הממשלה העיראקית",
+     "occurred_at": "2026-12-10T17:49:17+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T17:49:17+00:00",
+     "last_update_at": "2026-12-10T20:38:15+00:00",
+     "what_is_not_verified": "נסיבות ההשתלטות המדויקות",
      "is_new_in_window": true,
      "reports": [
-      {
-       "source_id": "src_iranintl",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612094498",
-       "published_at": "2026-12-09T23:38:20+00:00"
-      },
       {
        "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/how-iran-seeking-preserve-iraq-foothold-baghdad-asserts-control",
-       "published_at": "2026-12-09T18:34:12+00:00"
-      }
-     ],
-     "places": [
+       "url": "https://www.al-monitor.com/originals/2026/12/irans-irgc-claims-it-captured-us-underwater-drone-what-know",
+       "published_at": "2026-12-10T20:38:15+00:00"
+      },
       {
-       "name": "בגדאד, עיראק",
-       "lat": 33.3062,
-       "lon": 44.3872
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12100040-07",
-     "title": "קונגרס ארצות הברית הסיר סעיף לשילוב אלמנטים צבאיים בין ארצות הברית לישראל",
-     "summary": "הנוסח המעודכן של חוק תקציב הביטחון בארצות הברית ביטל תוכנית להעמקת השילוב המבצעי והמודיעיני עם ישראל בתוך הפנטגון, על רקע המלחמה והביקורת הציבורית.",
-     "axis": "ארצות הברית - ישראל",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-08T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-09T21:38:48+00:00",
-     "last_update_at": "2026-12-09T21:38:48+00:00",
-     "what_is_not_verified": "הנוסח הסופי שיאושר בחקיקה טרם אישורו המלא",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
+       "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats",
-       "published_at": "2026-12-09T21:38:48+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ארלינגטון, וירג'יניה, ארצות הברית",
-       "lat": 38.8769,
-       "lon": -77.0893
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12100040-08",
-     "title": "אזהרות מודיעין בארצות הברית ובישראל מפני איומים בלתי קונבנציונליים מצד איראן",
-     "summary": "ראשי קהילת המודיעין בארצות הברית ציינו כי ישנו מעקב מדויק אחר תוכניות הגרעין והנשק של איראן, בעוד מידע מודיעיני מצביע על בחינת אפשרויות לאמצעים כימיים ורדיולוגיים נגד בכירים אמריקאים וישראל.",
-     "axis": "ארצות הברית - ישראל - איראן",
-     "claim_type": "assessment",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-05T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-09T19:59:32+00:00",
-     "last_update_at": "2026-12-09T19:59:32+00:00",
-     "what_is_not_verified": "היקף התוכניות המעשיות וההיתכנות של שימוש בנשק בלתי קונבנציונלי בפועל",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_fdd",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.fdd.org/analysis/policy-briefs/congress-should-not-restrict-trumps-ability-to-act-against-irans-proliferation-activities/",
-       "published_at": "2026-12-09T19:59:32+00:00"
+       "url": "https://t.me/abualiexpress/135106",
+       "published_at": "2026-12-10T17:49:17+00:00"
       }
      ],
      "places": []
+    },
+    {
+     "id": "IRAN-12110340-04",
+     "title": "הצבת ציוד סטארלינק בידי משמרות המהפכה באיראן",
+     "summary": "תצלום תיעד ציוד אינטרנט לווייני של סטארלינק בתוך שורות משמרות המהפכה באיראן.",
+     "axis": "איראן - ארה\"ב",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T20:40:32+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T20:40:32+00:00",
+     "last_update_at": "2026-12-10T20:40:32+00:00",
+     "what_is_not_verified": "האם הציוד שימש בפועל לתקיפת כוחות אמריקאיים",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_france24",
+       "source_root_id": "fh_f721ae96afa4b2dd",
+       "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
+       "published_at": "2026-12-10T20:40:32+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12110340-05",
+     "title": "החלטת בית הנבחרים האמריקאי על מלחמת איראן",
+     "summary": "בית הנבחרים של ארצות הברית העביר החזקת רזולוציה המבקשת להפסיק את המלחמה עם איראן אלא אם כן תאוורר על ידי הקונגרס.",
+     "axis": "ארה\"ב - איראן",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-10T23:19:49+00:00",
+     "last_update_at": "2026-12-10T23:46:32+00:00",
+     "what_is_not_verified": "השפעת ההחלטה על מדיניות הממשל בפועל",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "tk_a5322096f40dea67",
+       "url": "https://www.al-monitor.com/originals/2026/12/us-house-backs-resolution-seeking-end-iran-war",
+       "published_at": "2026-12-10T23:46:32+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "fh_d27bcd6dcb648b93",
+       "url": "https://www.al-monitor.com/originals/2026/12/us-house-demands-end-iran-war-fresh-rebuke-trump",
+       "published_at": "2026-12-10T23:30:27+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "tk_a5322096f40dea67",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
+       "published_at": "2026-12-10T23:19:49+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "וושינגטון, ארה\"ב",
+       "lat": 38.8951,
+       "lon": -77.0364
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12110340-06",
+     "title": "תיעוד מטוס קרב רוסי באיראן",
+     "summary": "ערוץ זר דיווח כי מטוס קרב רוסי מדגם סוחוי נצפה בשמי משהד.",
+     "axis": "איראן - רוסיה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T10:50:08+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-10T10:50:08+00:00",
+     "last_update_at": "2026-12-10T10:50:08+00:00",
+     "what_is_not_verified": "מסירה רשמית של מטוסי קרב לאיראן",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50340",
+       "published_at": "2026-12-10T10:50:08+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "משהד, איראן",
+       "lat": 36.2975,
+       "lon": 59.6059
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12110340-07",
+     "title": "כתבי אישום ומעצרים באירופה סביב רשתות טרור איראניות",
+     "summary": "רשויות באירופה עצרו והגישו כתבי אישום נגד חשודים בקשירת קשר לביצוע פיגועים מטעם ארגון טרור פרו-איראני.",
+     "axis": "איראן - אירופה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-10T05:00:18+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-10T05:00:18+00:00",
+     "last_update_at": "2026-12-10T19:00:52+00:00",
+     "what_is_not_verified": "היקפן המלא של כלל הרשתות החשאיות",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/news/video/2026/dec/10/irans-shadow-soldiers-the-secret-network-behind-europe-terror-plots-the-latest",
+       "published_at": "2026-12-10T19:00:52+00:00"
+      },
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/news/audio/2026/dec/10/iran-shadow-soldiers-gig-economy-terrorism-the-latest",
+       "published_at": "2026-12-10T18:39:24+00:00"
+      },
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+       "published_at": "2026-12-10T05:00:18+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קלן, גרמניה",
+       "lat": 50.9384,
+       "lon": 6.96
+      },
+      {
+       "name": "מאלמה, שוודיה",
+       "lat": 55.6053,
+       "lon": 13.0002
+      }
+     ]
     }
    ],
    "not_verified": [
-    "טענות על התקדמות איראן בפיתוח נשק ביולוגי או תוכניות להטמנת חומרי חבלה כימיים בארצות הברית",
-    "הדיווחים על פשרה סודית בין ממשלת עיראק לגדודי חזבאללה בדבר השארת מעוזם",
-    "סיבת הפיצוץ והאחריות לפגיעה במכליות הנפט במצר הורמוז",
-    "מספרי הנפגעים הכוללים במלחמה בין ארצות הברית וישראל לאיראן שהוזכרו בדיווחים"
+    "האם מטוסי קרב רוסיים אכן נמסרו באופן רשמי לחיל האוויר האיראני",
+    "האם ציוד הסטארלינק שהוחזק בידי משמרות המהפכה שימש בפועל לתקיפת כוחות אמריקאיים",
+    "היקפן המלא של רשתות הטרור האיראניות באירופה"
    ],
    "map": {
     "confidence": "medium",
@@ -665,144 +642,117 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.2767,
+     "value": 3.2828,
      "unit": "ILS",
-     "change_pct": 0.23,
+     "change_pct": 0.19,
      "source_id": "src_ecb",
-     "as_of": "2026-12-09T15:00:00+00:00"
+     "as_of": "2026-12-10T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
-     "actor": "ארצות הברית",
-     "declared": [
-      "מניעת השגת נשק גרעיני בידי איראן בכל תנאי",
-      "המשך המצור והלחץ הכלכלי לייבוש מקורות המימון של מנגנוני הביטחון האיראניים",
-      "הבטחת חופש השיט הבינלאומי במצרי הורמוז"
-     ],
-     "inferred": [
-      "הכנעת המשטר בטהראן והבאתו לוויתורים אסטרטגיים בלי להיגרר להסלמה קרקעית רחבה",
-      "הרתעת שלוחות איראן באזור ומניעת התבססותן מחדש"
-     ],
-     "forecast": [
-      "החרפת הסנקציות והפעולות הימיות לאכיפת המצור",
-      "המשך בחינת תקיפות נקודתיות כנגד מתקנים אסטרטגיים ומתקני אנרגיה באיראן"
-     ]
-    },
-    {
      "actor": "איראן",
      "declared": [
-      "הכחשת השפעת הלחץ האמריקאי והצגת דברי וושינגטון כהתרברבות חסרת שחר",
-      "שימור הזכות לפיתוח תוכניותיה והתנגדות למצור ולניסיונות לפרק את שלוחותיה מנשקן"
+      "מניעת מעבר ספינות הקשורות לישראל במצר הורמוז",
+      "הגנה על המרחב הימי והטריטוריאלי מפני האויב"
      ],
      "inferred": [
-      "שרידות שלטונית תחת מצור אנרגטי וכלכלי חמור באמצעות קיצוב משאבים פנימי",
-      "שימור מנופי לחץ אזוריים דרך שליטה במצרי הורמוז והפעלת שלוחות בעיראק ובתימן",
-      "שיקום ושימור חשאי של רכיבי הגרעין והיכולות האסטרטגיות"
+      "המשך ניסיונות עקיפת סנקציות ולחץ כלכלי",
+      "תפעול רשתות השפעה וטרור בחוץ"
      ],
      "forecast": [
-      "המשך החרפת הקשיים הכלכליים והאנרגטיים הפנימיים במדינה במהלך החורף",
-      "הגברת הפעילות הא-סימטרית בזירה הימית ושימוש בשלוחות אזוריות לגביית מחיר מיריביה"
+      "החמרת המשבר הכלכלי הפנימי באיראן",
+      "הגברת החיכוך הימי במפרץ הפרסי"
      ]
     },
     {
      "actor": "ישראל",
      "declared": [
-      "הפלת המשטר בטהראן ומניעת התעצמותו הגרעינית והאזורית"
+      "מניעת השגת יכולת גרעינית מצד איראן",
+      "לחימה בטרור בכל החזיתות תחת הממשלה החדשה"
      ],
      "inferred": [
-      "שימור התיאום הביטחוני עם ארצות הברית תוך דחיפה לפעולות צבאיות נגד מתקני הגרעין באיראן",
-      "בלימת איומי שלוחות איראן בסוריה, בלבנון וברחבי המזרח התיכון"
+      "חיפוש תיאום הדוק יותר או שותפות עם הממשל בארה\"ב בנושא האיראני",
+      "בחינת אפשרויות תגובה צבאית ומדינית תחת הנהגת איזנקוט"
      ],
      "forecast": [
-      "היערכות לפעולות מנע מודיעיניות וסיכוליות כנגד איומים לא קונבנציונליים ומוקדי כוח איראניים"
+      "התלבטות פנימית מתמשכת סביב עצימות הפעולה מול איראן",
+      "לחץ מצד גורמים פוליטיים באופוזיציה לפעולה צבאית נחרצת"
+     ]
+    },
+    {
+     "actor": "ארה\"ב",
+     "declared": [
+      "אכיפת מצור ימי למניעת ייצוא נפט איראני",
+      "הגנה על נתיבי השיט במצר הורמוז"
+     ],
+     "inferred": [
+      "שמירה על נוכחות צבאית במפרץ למרות ביקורת פנימית בקונגרס",
+      "תיאום אזורי עם ממשלת ישראל החדשה"
+     ],
+     "forecast": [
+      "המשך המאבק הפוליטי הפנימי בין הקונגרס לממשל בנוגע למדיניות המלחמה",
+      "הידוק שיתוף הפעולה הדיפלומטי והביטחוני עם ממשל איזנקוט"
      ]
     }
    ],
    "sources_cited": [
     {
-     "source_id": "src_aljazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-     "accessed_at": "2026-12-10T00:40:30+00:00"
-    },
-    {
      "source_id": "src_almonitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/how-iran-seeking-preserve-iraq-foothold-baghdad-asserts-control",
-     "accessed_at": "2026-12-10T00:40:30+00:00"
-    },
-    {
-     "source_id": "src_bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-     "accessed_at": "2026-12-10T00:40:30+00:00"
-    },
-    {
-     "source_id": "src_fdd",
-     "url": "https://www.fdd.org/analysis/policy-briefs/congress-should-not-restrict-trumps-ability-to-act-against-irans-proliferation-activities/",
-     "accessed_at": "2026-12-10T00:40:30+00:00"
+     "url": "https://www.al-monitor.com/originals/2026/12/us-house-demands-end-iran-war-fresh-rebuke-trump",
+     "accessed_at": "2026-12-11T03:40:25+00:00"
     },
     {
      "source_id": "src_france24",
-     "url": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week",
-     "accessed_at": "2026-12-10T00:40:30+00:00"
+     "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
+     "accessed_at": "2026-12-11T03:40:25+00:00"
     },
     {
      "source_id": "src_guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-     "accessed_at": "2026-12-10T00:40:30+00:00"
-    },
-    {
-     "source_id": "src_iranintl",
-     "url": "https://www.iranintl.com/en/202612094498",
-     "accessed_at": "2026-12-10T00:40:30+00:00"
-    },
-    {
-     "source_id": "src_irna",
-     "url": "https://en.irna.ir/news/86345766/Two-tankers-explode-during-crude-oil-transfer-east-of-Hormuz",
-     "accessed_at": "2026-12-10T00:40:30+00:00"
-    },
-    {
-     "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22033951",
-     "accessed_at": "2026-12-10T00:40:30+00:00"
+     "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+     "accessed_at": "2026-12-11T03:40:25+00:00"
     },
     {
      "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats",
-     "accessed_at": "2026-12-10T00:40:30+00:00"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
+     "accessed_at": "2026-12-11T03:40:25+00:00"
+    },
+    {
+     "source_id": "src_tg_abualiexpress",
+     "url": "https://t.me/abualiexpress/135106",
+     "accessed_at": "2026-12-11T03:40:25+00:00"
+    },
+    {
+     "source_id": "src_tg_carmel",
+     "url": "https://t.me/alexmehacarmel/50340",
+     "accessed_at": "2026-12-11T03:40:25+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-09T03:40:32+00:00",
+  "previous_generated_at": "2026-12-10T00:40:30+00:00",
   "changes": {
-   "IRAN-12100040-01": {
+   "IRAN-12110340-01": {
     "kind": "new"
    },
-   "IRAN-12100040-02": {
+   "IRAN-12110340-02": {
     "kind": "new"
    },
-   "IRAN-12100040-03": {
+   "IRAN-12110340-03": {
     "kind": "new"
    },
-   "IRAN-12100040-04": {
+   "IRAN-12110340-04": {
     "kind": "possible",
-    "prev": "השבתת מערכות באיראן עקב מצוקת דלק",
+    "prev": "התנגדות בעיראק לפירוק מיליציות הנתמכות בידי איראן",
     "score": 0.467
    },
-   "IRAN-12100040-05": {
-    "kind": "down",
-    "from": "verified",
-    "to": "shared_root",
-    "prev": "פגיעת קליע במגדל ממלכתי בערים סעודיות",
-    "score": 1.0
-   },
-   "IRAN-12100040-06": {
+   "IRAN-12110340-05": {
     "kind": "new"
    },
-   "IRAN-12100040-07": {
+   "IRAN-12110340-06": {
     "kind": "new"
    },
-   "IRAN-12100040-08": {
+   "IRAN-12110340-07": {
     "kind": "new"
    }
   }
