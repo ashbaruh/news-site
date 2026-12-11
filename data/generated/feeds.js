@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-11T05:17:10+00:00",
-  "fetched_at": "2026-12-11T05:17:10+00:00"
+  "checked_at": "2026-12-11T06:17:15+00:00",
+  "fetched_at": "2026-12-11T06:17:15+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T05:17:21+00:00",
-  "fetched_at": "2026-12-11T05:17:21+00:00"
+  "checked_at": "2026-12-11T06:17:27+00:00",
+  "fetched_at": "2026-12-11T06:17:27+00:00"
  },
  "av_en": {
   "data": [
@@ -79,15 +79,15 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T05:17:22+00:00",
-  "fetched_at": "2026-12-11T05:17:22+00:00"
+  "checked_at": "2026-12-11T06:17:28+00:00",
+  "fetched_at": "2026-12-11T06:17:28+00:00"
  },
- "generated_at": "2026-12-11T05:17:22+00:00",
+ "generated_at": "2026-12-11T06:17:28+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "הם ניהלו את הקמפיין, רקמו את ההסכמים וגיבשו את המדיניות. זוהי הכוורת של איזנקוט",
+     "title": "שלושה אלופים במיל., פרופסור ודובר על: הכוורת של גדי איזנקוט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567078",
      "date": "2026-12-11T04:42:00+00:00"
     },
@@ -216,8 +216,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T05:17:11+00:00",
-  "fetched_at": "2026-12-11T05:17:11+00:00"
+  "checked_at": "2026-12-11T06:17:16+00:00",
+  "fetched_at": "2026-12-11T06:17:16+00:00"
  },
  "ifa": {
   "data": [
@@ -1861,8 +1861,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T05:17:12+00:00",
-  "fetched_at": "2026-12-11T05:17:12+00:00"
+  "checked_at": "2026-12-11T06:17:17+00:00",
+  "fetched_at": "2026-12-11T06:17:17+00:00"
  },
  "tv": {
   "data": [
@@ -2575,8 +2575,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T05:17:13+00:00",
-  "fetched_at": "2026-12-11T05:17:13+00:00"
+  "checked_at": "2026-12-11T06:17:18+00:00",
+  "fetched_at": "2026-12-11T06:17:18+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2730,8 +2730,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-11T05:17:13+00:00",
-  "fetched_at": "2026-12-11T05:17:13+00:00"
+  "checked_at": "2026-12-11T06:17:18+00:00",
+  "fetched_at": "2026-12-11T06:17:18+00:00"
  },
  "ai": {
   "data": {
@@ -2744,18 +2744,19 @@ window.DB.generated = {
      "title": "\"רוצה לעלות אליי לראות מה בניתי בקלוד?\""
     },
     {
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-     "date": "2026-12-10T17:06:40+00:00",
+     "source": "Google",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "date": "2026-12-10T17:00:00+00:00",
      "launch": false,
-     "title_en": "Accurate, robust transcription for real-world audio",
-     "title_he": "תמלול מדויק ואמין של אודיו מהעולם האמיתי",
-     "translated_by": "mymemory"
+     "title_en": "New updates to SynthID Detector",
+     "title_he": "עדכונים חדשים לגלאי SynthID",
+     "translated_by": "google"
     }
    ],
-   "candidates": 17,
+   "candidates": 14,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
@@ -2769,14 +2770,14 @@ window.DB.generated = {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 418,
+     "likes": 419,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 שיפור בתכונת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 500,
+     "likes": 501,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -2790,7 +2791,7 @@ window.DB.generated = {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 120,
+     "likes": 121,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
@@ -2818,7 +2819,7 @@ window.DB.generated = {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 429,
+     "likes": 430,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -2831,12 +2832,39 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T05:17:21+00:00",
-  "fetched_at": "2026-12-11T05:17:21+00:00"
+  "checked_at": "2026-12-11T06:17:26+00:00",
+  "fetched_at": "2026-12-11T06:17:26+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "באנגליה ביקרו את ענאן חלאילי: \"נתפס לא מוכן\"",
+     "link": "https://www.one.co.il/Article/541371.html?ref=rss",
+     "date": "2026-12-11T06:11:00+00:00",
+     "source": "ONE",
+     "players": [
+      "ענאן חלאילי"
+     ]
+    },
+    {
+     "title": "אבו פאני: זה שער חשוב מאוד עבורי ועבור הקבוצה",
+     "link": "https://www.one.co.il/Article/541369.html?ref=rss",
+     "date": "2026-12-11T06:01:00+00:00",
+     "source": "ONE",
+     "players": [
+      "מוחמד אבו פאני"
+     ]
+    },
+    {
+     "title": "עוד ערב מתסכל לדני אבדיה, פורטלנד הובסה ב-34 הפרש בדאלאס",
+     "link": "https://sports.walla.co.il/item/3879168",
+     "date": "2026-12-11T06:00:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
     {
      "title": "27 נק' לדני אבדיה, פורטלנד הובסה מול דאלאס",
      "link": "https://www.one.co.il/Article/541364.html?ref=rss",
@@ -2875,15 +2903,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "\"הטעות של חלאילי פגעה בפאלאס מבחינה מנטלית\"",
-     "link": "https://www.one.co.il/Article/541360.html?ref=rss",
-     "date": "2026-12-10T20:38:00+00:00",
-     "source": "ONE",
-     "players": [
-      "ענאן חלאילי"
-     ]
-    },
-    {
      "title": "26 דקות לגלוך, אייאקס נכנעה 2:0 לסט. טרוידן",
      "link": "https://www.one.co.il/Article/541276.html?ref=rss",
      "date": "2026-12-10T20:00:00+00:00",
@@ -2893,30 +2912,12 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "6 דקות אחרי שנכנס: אבו פאני כבש בקונפרנס ליג",
-     "link": "https://www.one.co.il/Article/541351.html?ref=rss",
-     "date": "2026-12-10T19:10:00+00:00",
-     "source": "ONE",
-     "players": [
-      "מוחמד אבו פאני"
-     ]
-    },
-    {
      "title": "90 דק' לחלאילי, 2:2 לפאלאס בליגה האירופית",
      "link": "https://www.one.co.il/Article/541295.html?ref=rss",
      "date": "2026-12-10T17:45:00+00:00",
      "source": "ONE",
      "players": [
       "ענאן חלאילי"
-     ]
-    },
-    {
-     "title": "\"וולף עשוי להתברר כגניבה בסוף הסיבוב הראשון\"",
-     "link": "https://www.one.co.il/Article/541333.html?ref=rss",
-     "date": "2026-12-10T15:58:00+00:00",
-     "source": "ONE",
-     "players": [
-      "דני וולף"
      ]
     },
     {
@@ -3174,8 +3175,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-11T05:17:16+00:00",
-  "fetched_at": "2026-12-11T05:17:16+00:00"
+  "checked_at": "2026-12-11T06:17:21+00:00",
+  "fetched_at": "2026-12-11T06:17:21+00:00"
  },
  "idf": {
   "data": [
@@ -3206,58 +3207,58 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T05:17:17+00:00",
-  "fetched_at": "2026-12-11T05:17:17+00:00"
+  "checked_at": "2026-12-11T06:17:22+00:00",
+  "fetched_at": "2026-12-11T06:17:22+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-11T04:48:00+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "newest": "2026-12-11T05:36:00+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-10T21:00:00+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-10T16:53:00+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
-    "newest": "2026-12-10T09:55:00+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "newest": "2026-12-11T06:00:00+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-10T22:54:00+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-10T20:55:00+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "newest": "2026-12-11T07:30:00+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-11T04:40:00+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "newest": "2026-12-11T06:11:00+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-10T17:30:06+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3269,35 +3270,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-10T16:55:40+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-10T20:30:15+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-11T03:54:59+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-10T12:02:05+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "seen_at": "2026-12-11T06:17:28+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-11T05:17:22+00:00"
+  "checked_at": "2026-12-11T06:17:28+00:00"
  },
  "health_news": {
   "data": [
@@ -3453,7 +3454,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T05:17:17+00:00",
-  "fetched_at": "2026-12-11T05:17:17+00:00"
+  "checked_at": "2026-12-11T06:17:22+00:00",
+  "fetched_at": "2026-12-11T06:17:22+00:00"
  }
 };
