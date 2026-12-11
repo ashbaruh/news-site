@@ -1,181 +1,204 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-11T04:00:00+02:00",
- "generated_at": "2026-12-11T02:33:40+00:00",
+ "slot": "2026-12-11T12:00:00+02:00",
+ "generated_at": "2026-12-11T11:10:24+00:00",
  "model": "gemini-3.8-flash",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12110233-01",
-     "title": "בית הנבחרים של ארה\"ב הצביע בעד החלטה לעצירת המלחמה עם איראן",
-     "summary": "בית הנבחרים האמריקאי אישר ברוב דחוק החלטה שמטרתה לעצור את הלחימה מול איראן ללא אישור מהקונגרס.",
+     "id": "IRAN-12111110-01",
+     "title": "תפיסת כלי שיט תת-ימי בלתי מאויש של ארצות הברית במצר הורמוז",
+     "summary": "זרוע הים של משמרות המהפכה הודיעה כי תפסה כלי שיט תת-ימי בלתי מאויש שלישי של צבא ארצות הברית במצר הורמוז.",
      "axis": "iran",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T00:00:00+00:00",
+     "occurred_at": "2026-12-11T07:28:57+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-10T23:30:27+00:00",
-     "last_update_at": "2026-12-10T23:46:32+00:00",
-     "what_is_not_verified": "ההשפעה המעשית של ההחלטה על מדיניות הממשל",
+     "first_reported_at": "2026-12-11T07:28:57+00:00",
+     "last_update_at": "2026-12-11T07:28:57+00:00",
+     "what_is_not_verified": "אין אימות עצמאי ללכידת הכלי או לשיוכו לצבא ארצות הברית מעבר להודעת משמרות המהפכה.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_al_monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/us-house-backs-resolution-seeking-end-iran-war",
-       "published_at": "2026-12-10T23:46:32+00:00"
+       "source_id": "src_irna",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86346677/Iran-captures-third-US-underwater-vehicle-in-Strait-of-Hormuz",
+       "published_at": "2026-12-11T07:28:57+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12111110-02",
+     "title": "יירוט כטב\"ם אמריקאי במרחב המפרץ הפרסי",
+     "summary": "צבא איראן טען כי יירט והשמיד כלי טיס בלתי מאויש אמריקאי באמצעות מערכת לוחמה אלקטרונית מעל המפרץ הפרסי ומצר הורמוז.",
+     "axis": "iran",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T05:47:21+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T05:47:21+00:00",
+     "last_update_at": "2026-12-11T05:47:21+00:00",
+     "what_is_not_verified": "הפלת הכטב\"ם ושיוכו לארצות הברית נמסרו בדיווח צבא איראן בלבד ללא אישור מהצד האמריקאי.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_irna",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86346681/Iranian-Army-says-it-has-downed-US-MQM-170-over-Persian-Gulf",
+       "published_at": "2026-12-11T05:47:21+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "המפרץ הפרסי",
+       "lat": 36.3237,
+       "lon": 50.012
       },
       {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_al_monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/us-house-demands-end-iran-war-fresh-rebuke-trump",
-       "published_at": "2026-12-10T23:30:27+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "וושינגטון, ארצות הברית",
-       "lat": 38.8951,
-       "lon": -77.0364
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
       }
      ]
     },
     {
-     "id": "IRAN-12110233-02",
-     "title": "סגירת מוסדות לימוד בטהראן עקב מחסור באנרגיה",
-     "summary": "הרשויות בטהראן הורו על סגירת חלק מבתי הספר והאוניברסיטאות כדי לחסוך באנרגיה על רקע המחסור שנוצר במהלך המלחמה.",
+     "id": "IRAN-12111110-03",
+     "title": "איום איראני להגבלת מעבר אוניות במצר הורמוז",
+     "summary": "הרשות האיראנית למצר הפרסי הודיעה כי כלי שיט שיעגנו בנמלים בישראל החל מינואר 2027 לא יורשו לחצות את מצר הורמוז במשך שנתיים.",
      "axis": "iran",
-     "claim_type": "incident",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T00:00:00+00:00",
-     "last_update_at": "2026-12-11T00:00:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
-       "published_at": "2026-12-11T00:00:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "טהראן, איראן",
-       "lat": 35.6893,
-       "lon": 51.3896
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12110233-03",
-     "title": "חשיפת ציוד סטארלינק ברשות משמרות המהפכה",
-     "summary": "כלי תקשורת חשף תמונה מערוץ טלגרם המזוהה עם צבא איראן המציגה ציוד אינטרנט לווייני של סטארלינק בידי משמרות המהפכה.",
-     "axis": "iran",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T20:40:32+00:00",
+     "occurred_at": "2026-12-11T02:43:32+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-10T20:40:32+00:00",
-     "last_update_at": "2026-12-10T20:40:32+00:00",
-     "what_is_not_verified": "האם הציוד שימש בפועל לתקיפות נגד כוחות ארה\"ב",
+     "first_reported_at": "2026-12-11T02:43:32+00:00",
+     "last_update_at": "2026-12-11T02:43:32+00:00",
+     "what_is_not_verified": "היכולת והכוונה המעשית לאכוף איסור זה בעתיד אינן ניתנות לאימות.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_france24",
-       "source_root_id": "or_france_24",
-       "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
-       "published_at": "2026-12-10T20:40:32+00:00"
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50363",
+       "published_at": "2026-12-11T02:43:32+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
+      }
+     ]
     }
    ]
   },
   "north": {
    "events": [
     {
-     "id": "NORTH-12110233-01",
-     "title": "גזר דין נוסף לתוקפו של סלמאן רושדי בגין סיוע לחיזבאללה",
-     "summary": "האדי מטר, שתקף בסכין את הסופר סלמאן רושדי, נידון בארה\"ב לעשר שנות מאסר נוספות לאחר שהורשע בפעילות למען חיזבאללה.",
-     "axis": "north",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T22:30:35+00:00",
-     "last_update_at": "2026-12-11T02:23:25+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
-       "published_at": "2026-12-11T02:23:25+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/rushdie-attacker-sentenced-additional-10-years-us-prison",
-       "published_at": "2026-12-10T22:30:35+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12110233-02",
-     "title": "ארה\"ב מסיימת את מעמד ההגנה הזמני לאזרחי לבנון",
-     "summary": "הממשל האמריקאי הודיע על סיום מעמד ההגנה הזמני לאזרחים לבנונים בנימוק של שיפור המצב הביטחוני בדרום לבנון.",
+     "id": "NORTH-12111110-01",
+     "title": "הודעת צה\"ל על תרגיל צבאי באוגדה 91",
+     "summary": "דובר צה\"ל מסר כי אוגדה 91 תפתח ביום ראשון בתרגיל רב-זרועי שיימשך מספר ימים באזור הגליל ובמרחב הפעולה בדרום לבנון.",
      "axis": "north",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T00:00:00+00:00",
+     "occurred_at": "2026-12-11T10:01:20+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-10T22:06:07+00:00",
-     "last_update_at": "2026-12-10T22:06:07+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-11T10:01:20+00:00",
+     "last_update_at": "2026-12-11T10:01:20+00:00",
+     "what_is_not_verified": "לא נמסרו פרטים מעבר להודעת דובר צה\"ל.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_anadolu",
+       "source_id": "src_tg_idf",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/americas/us-to-end-temporary-protected-status-for-lebanese-nationals-citing-improved-security-in-southern-lebanon/4155189",
-       "published_at": "2026-12-10T22:06:07+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12110233-03",
-     "title": "נמל התעופה בקמישלי מתקרב לפתיחה מחודשת",
-     "summary": "ראש רשות התעופה האזרחית בסוריה הודיע כי נמל התעופה הבינלאומי בקמישלי מוכן ביותר מתשעים וחמישה אחוזים וצפוי להיפתח תוך שבועיים.",
-     "axis": "north",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-09T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-10T20:29:38+00:00",
-     "last_update_at": "2026-12-10T20:29:38+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "or_sana",
-       "url": "https://english.enabbaladi.net/archives/2026/12/qamishli-airport-nears-reopening-as-readiness-exceeds-95/",
-       "published_at": "2026-12-10T20:29:38+00:00"
+       "url": "https://t.me/idf_telegram/25811",
+       "published_at": "2026-12-11T10:01:20+00:00"
       }
      ],
      "places": [
       {
-       "name": "קמישלי, סוריה",
-       "lat": 37.0496,
-       "lon": 41.2307
+       "name": "הגליל, ישראל",
+       "lat": 32.8008,
+       "lon": 35.589
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12111110-02",
+     "title": "פשיטה לילית ומעצר תושבים בדרום סוריה",
+     "summary": "כוחות צה\"ל בליווי אווירי פשטו על כפרים באגן הירמוך הסמוך למשולש הגבולות ועצרו לפחות שלושה מקומיים.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T05:48:34+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T05:48:34+00:00",
+     "last_update_at": "2026-12-11T07:16:05+00:00",
+     "what_is_not_verified": "היקף הכוחות ומספר העצורים מבוססים על דיווחים סוריים ולא אומתו רשמית על ידי צה\"ל.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/135119",
+       "published_at": "2026-12-11T07:16:05+00:00"
+      },
+      {
+       "source_id": "src_anadolu",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aa.com.tr/en/middle-east/israeli-army-detains-young-man-after-midnight-incursion-in-southern-syria/4155274",
+       "published_at": "2026-12-11T05:48:34+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ג'מלה, סוריה",
+       "lat": 35.1005,
+       "lon": 36.3496
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12111110-03",
+     "title": "הפגנות תומכי חיזבאללה ואיומים על ממשלת לבנון",
+     "summary": "בכיר בחיזבאללה איים על המשך קיומו של השלטון בלבנון במקביל להפגנות תומכי הארגון במסגרת יום זעם באזור אל-מתן.",
+     "axis": "north",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T07:29:13+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-11T07:29:13+00:00",
+     "last_update_at": "2026-12-11T09:27:01+00:00",
+     "what_is_not_verified": "מידת ההיענות להפגנות וההשלכות על תפקוד הממשלה אינן מאומתות.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/135128",
+       "published_at": "2026-12-11T09:27:01+00:00"
+      },
+      {
+       "source_id": "src_lbci",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.lbcgroup.tv/news/lebanon-news/972089/hezbollah-supporters-gather-in-metn-for-second-friday-of-rage-amid-hea/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972089",
+       "published_at": "2026-12-11T07:29:13+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "אל-מתן, לבנון",
+       "lat": 33.9097,
+       "lon": 35.7168
       }
      ]
     }
@@ -184,30 +207,24 @@ window.DB.war_brief = {
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12110233-01",
-     "title": "תקיפת טילים רוסית על גשרים ותשתיות תחבורה בקייב ובדניפרו",
-     "summary": "כוחות רוסיה שיגרו טילים בליסטיים לעבר ערי אוקראינה, ופגעו בגשר דרום ובתשתיות הרכבת התחתית בקייב וכן באתרים בדניפרו.",
+     "id": "UKRAINE-12111110-01",
+     "title": "מתקפה לילית נרחבת של רוסיה על קייב ו-12 מחוזות",
+     "summary": "רוסיה שיגרה מעל 150 כטב\"מים ו-28 טילים שפגעו במתקני אנרגיה ותשתית ברחבי אוקראינה ובבירה קייב.",
      "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T00:00:00+00:00",
+     "occurred_at": "2026-12-11T10:42:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-10T22:05:00+00:00",
-     "last_update_at": "2026-12-11T01:19:41+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-11T10:42:00+00:00",
+     "last_update_at": "2026-12-11T10:42:00+00:00",
+     "what_is_not_verified": "היקף הנזק המדויק ומספר היירוטים אינם מפורטים במלואם בטקסט.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_guardian",
+       "source_id": "src_ukrinform",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-ballistic-missiles-kyiv-dnipro-putin-annual-conference",
-       "published_at": "2026-12-11T01:19:41+00:00"
-      },
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067185/",
-       "published_at": "2026-12-10T22:05:00+00:00"
+       "url": "https://www.ukrinform.net/rubric-ato/4194175-russia-attacks-kyiv-and-12-ukrainian-regions-overnight-with-over-150-drones-28-missiles.html",
+       "published_at": "2026-12-11T10:42:00+00:00"
       }
      ],
      "places": [
@@ -215,75 +232,76 @@ window.DB.war_brief = {
        "name": "קייב, אוקראינה",
        "lat": 50.45,
        "lon": 30.5241
-      },
-      {
-       "name": "דניפרו, אוקראינה",
-       "lat": 51.5567,
-       "lon": 30.6122
       }
      ]
     },
     {
-     "id": "UKRAINE-12110233-02",
-     "title": "פגיעת כטב\"ם אוקראיני בבניין מגורים בבריאנסק ברוסיה",
-     "summary": "מושל מחוז בריאנסק דיווח כי כטב\"ם אוקראיני פגע בבניין מגורים בן 16 קומות, גרם לפציעת חמישה בני אדם ולנזק לכשבעים דירות.",
+     "id": "UKRAINE-12111110-02",
+     "title": "פיצוץ רכב במרכז קייב שהביא לארבעה הרוגים",
+     "summary": "ארבעה בני אדם נהרגו מפיצוץ מכונית במרכז הבירה קייב, באירוע שראש העיר הודיע כי אינו קשור למתקפה הרוסית.",
      "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T00:00:00+00:00",
+     "occurred_at": "2026-12-11T10:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-10T22:27:01+00:00",
-     "last_update_at": "2026-12-10T23:36:24+00:00",
-     "what_is_not_verified": "אימות עצמאי של חומרת הנזקים ומספר הנפגעים מעבר לדיווח המושל",
+     "first_reported_at": "2026-12-11T10:00:00+00:00",
+     "last_update_at": "2026-12-11T10:59:20+00:00",
+     "what_is_not_verified": "זהות ההרוגים ונסיבות הפיצוץ המדויקות טרם נקבעו סופית על ידי המשטרה.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_meduza",
        "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drone-hits-apartment-building-in-central-bryansk-a-russian-border-city-injuring-five-governor-says",
-       "published_at": "2026-12-10T23:36:24+00:00"
+       "url": "https://meduza.io/en/news/2026/12/11/4-killed-in-central-kyiv-car-explosion",
+       "published_at": "2026-12-11T10:59:20+00:00"
       },
       {
        "source_id": "src_tass",
        "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/politics/2233333",
-       "published_at": "2026-12-10T22:27:01+00:00"
+       "url": "https://tass.com/world/2233579",
+       "published_at": "2026-12-11T10:31:48+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-emergencies/4194152-car-explodes-in-central-kyiv-one-person-killed.html",
+       "published_at": "2026-12-11T10:00:00+00:00"
       }
      ],
      "places": [
       {
-       "name": "בריאנסק, רוסיה",
-       "lat": 53.2789,
-       "lon": 34.3659
+       "name": "קייב, אוקראינה",
+       "lat": 50.45,
+       "lon": 30.5241
       }
      ]
     },
     {
-     "id": "UKRAINE-12110233-03",
-     "title": "התנתקות חוזרת של תחנת הכוח הגרעינית בזפוריז'יה מרשת החשמל החיצונית",
-     "summary": "מנכ\"ל סבא\"א מסר כי תחנת הכוח הגרעינית בזפוריז'יה איבדה שוב את מקור החשמל החיצוני שלה, ארבעה ימים בלבד לאחר תיקונו.",
+     "id": "UKRAINE-12111110-03",
+     "title": "השבתת תחנת הכוח והחימום בחרסון בעקבות הפצצה רוסית",
+     "summary": "רוסיה הטילה שש פצצות דואות על תחנת הכוח המשולבת בחרסון וגרמה לנזק שימנע אספקת חימום לעיר בחורף הנוכחי.",
      "axis": "ukraine",
-     "claim_type": "statement",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T00:04:48+00:00",
-     "last_update_at": "2026-12-11T00:04:48+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "occurred_at": "2026-12-11T10:20:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T10:20:00+00:00",
+     "last_update_at": "2026-12-11T10:20:00+00:00",
+     "what_is_not_verified": "היקף ההרס המדויק מתבסס על הודעת הממשל המקומי בלבד.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_kyivind",
+       "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/",
-       "published_at": "2026-12-11T00:04:48+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067273/",
+       "published_at": "2026-12-11T10:20:00+00:00"
       }
      ],
      "places": [
       {
-       "name": "זפוריז'יה, אוקראינה",
-       "lat": 47.8508,
-       "lon": 35.1183
+       "name": "חרסון, אוקראינה",
+       "lat": 46.6401,
+       "lon": 32.6144
       }
      ]
     }
@@ -292,56 +310,30 @@ window.DB.war_brief = {
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12101710-01",
-     "title": "תיעוד הפרות זכויות אדם מצד החות'ים",
-     "summary": "משרד זכויות האדם בתימן תיעד אלפי הפרות חות'יות במהלך תקופה של ארבעה חודשים.",
+     "id": "YEMEN-12111110-01",
+     "title": "יירוט שני כטב\"מים חות'יים ששוגרו לעבר סעודיה",
+     "summary": "הקואליציה הודיעה על יירוט והשמדה של שני כלי טיס בלתי מאוישים ששיגרו המורדים החות'ים לעבר שטח ערב הסעודית.",
      "axis": "yemen",
-     "claim_type": "data",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T17:02:01+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-10T17:02:01+00:00",
-     "last_update_at": "2026-12-10T17:02:01+00:00",
-     "what_is_not_verified": "הנתונים מתבססות על דיווח רשמי של משרד ממשלתי אחד בתימן.",
+     "occurred_at": "2026-12-11T05:58:11+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T05:58:11+00:00",
+     "last_update_at": "2026-12-11T05:58:11+00:00",
+     "what_is_not_verified": "אין אישור או תגובה מצד החות'ים על שיגור הכטב\"מים או יירוטם מעבר להודעת הקואליציה.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_saba_aden",
-       "source_root_id": "fh_59ac3d5b1d97eee8",
-       "url": "https://www.sabanew.net/viewstory/157508",
-       "published_at": "2026-12-10T17:02:01+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "YEMEN-12101710-02",
-     "title": "קריאה אירופאית להגדרת החות'ים כארגון טרור",
-     "summary": "שרות ממשלתיות בתימן קראו לאיחוד האירופי לסווג את המיליציה החות'ית כארגון טרור ולרדוף אחר רשתות המימון שלה.",
-     "axis": "yemen",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T16:52:06+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-10T16:52:06+00:00",
-     "last_update_at": "2026-12-10T16:52:06+00:00",
-     "what_is_not_verified": "תגובת האיחוד האירופי לקריאה אינה מופיעה בטקסט.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "fh_3c900dfdeb2cc207",
-       "url": "https://www.sabanew.net/viewstory/157507",
-       "published_at": "2026-12-10T16:52:06+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/157522",
+       "published_at": "2026-12-11T05:58:11+00:00"
       }
      ],
      "places": []
     }
-   ],
-   "from_slot": "2026-12-10T18:00:00+02:00"
+   ]
   }
  },
- "skipped": {
-  "yemen": "אין ידיעות"
- }
+ "skipped": {}
 };
