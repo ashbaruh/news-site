@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-11T13:17:20+00:00",
-  "fetched_at": "2026-12-11T13:17:20+00:00"
+  "checked_at": "2026-12-11T14:17:25+00:00",
+  "fetched_at": "2026-12-11T14:17:25+00:00"
  },
  "animals": {
   "data": [
@@ -42,11 +42,18 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T13:17:29+00:00",
-  "fetched_at": "2026-12-11T13:17:29+00:00"
+  "checked_at": "2026-12-11T14:17:36+00:00",
+  "fetched_at": "2026-12-11T14:17:36+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "I've seen Epson's new flagship UST projector – and it could challenge AWOL and Hisense to be your living room TV replacement",
+    "title_he": "ראיתי את מקרן הדגל החדש של Epson UST - והוא יכול לאתגר את AWOL וה-Hisense להיות תחליף לטלוויזיה בסלון שלך",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/tv-home-cinema/projectors/ive-seen-epsons-new-flagship-ust-projector-and-it-could-challenge-awol-and-hisense-to-be-your-living-room-tv-replacement",
+    "date": "2026-12-11T14:00:00+00:00"
+   },
    {
     "title_en": "Music is the main character in GTA VI – here are my top 5 needle drops and musical moments",
     "title_he": "מוזיקה היא הדמות הראשית ב-GTA VI - הנה 5 טיפות המחט והרגעים המוזיקליים המובילים שלי",
@@ -67,35 +74,33 @@
     "translated_by": "mymemory",
     "link": "https://www.whathifi.com/streaming-entertainment/how-to-watch/pdc-world-darts-championship-2027-free",
     "date": "2026-12-11T09:00:00+00:00"
-   },
-   {
-    "title_en": "Bowers & Wilkins 803 D5 floorstanding speakers [Australian review]",
-    "title_he": "רמקולים עומדים Bowers & Wilkins 803 D5 [ביקורת אוסטרלית]",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/speakers/hi-fi-speakers/bowers-and-wilkins-803-d5-floorstanding-speakers",
-    "date": "2026-12-11T03:54:59+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T13:17:31+00:00",
-  "fetched_at": "2026-12-11T13:17:31+00:00"
+  "checked_at": "2026-12-11T14:17:37+00:00",
+  "fetched_at": "2026-12-11T14:17:37+00:00"
  },
- "generated_at": "2026-12-11T13:17:31+00:00",
+ "generated_at": "2026-12-11T14:17:37+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "הכנסות שנתיות של יותר ממיליארד דולר: אחרי 30 שנה מתחת לרדאר, חברת התרופות הישראלית נחשפת",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567080",
-     "date": "2026-12-11T09:54:00+00:00"
+     "title": "האיש שמאחורי הסנקציות נגד איראן מתריע: לישראל יש שנתיים להיערך",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566792",
+     "date": "2026-12-11T13:30:00+00:00"
     },
     {
      "title": "המהלך הראשון של שר הביטחון ליברמן: החזרת צווי המעצר המנהליים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567134",
-     "date": "2026-12-11T12:14:00+00:00"
+     "date": "2026-12-11T13:46:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "צפי לעליות בפתיחת המסחר בוול סטריט; הנפט בשפל של 4 חודשים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567145",
+     "date": "2026-12-11T12:58:00+00:00"
+    },
     {
      "title": "הבורסה ננעלה בעליות של כ-1%; מדד נפט וגז נפל",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567072",
@@ -202,11 +207,6 @@
      "date": "2026-12-09T21:08:00+00:00"
     },
     {
-     "title": "הפד העלה את ריבית ארה\"ב וצופה עוד שתי העלאות ב-2027",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566722",
-     "date": "2026-12-09T20:02:00+00:00"
-    },
-    {
      "title": "אנבידיה במוקד, מניות רבות לא נסחרו: מה קרה בלילה הארוך הראשון בוול סטריט?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566952",
      "date": "2026-12-09T03:51:00+00:00"
@@ -214,8 +214,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T13:17:21+00:00",
-  "fetched_at": "2026-12-11T13:17:21+00:00"
+  "checked_at": "2026-12-11T14:17:26+00:00",
+  "fetched_at": "2026-12-11T14:17:26+00:00"
  },
  "ifa": {
   "data": [
@@ -1044,7 +1044,7 @@
     "home": "הפועל פ\"ת",
     "away": "עירוני טבריה",
     "round": "מחזור 14",
-    "score": "",
+    "score": "3-3",
     "link": "https://www.one.co.il/Soccer/League/1"
    },
    {
@@ -1859,8 +1859,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T13:17:22+00:00",
-  "fetched_at": "2026-12-11T13:17:22+00:00"
+  "checked_at": "2026-12-11T14:17:27+00:00",
+  "fetched_at": "2026-12-11T14:17:27+00:00"
  },
  "tv": {
   "data": [
@@ -2895,8 +2895,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T13:17:23+00:00",
-  "fetched_at": "2026-12-11T13:17:23+00:00"
+  "checked_at": "2026-12-11T14:17:28+00:00",
+  "fetched_at": "2026-12-11T14:17:28+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2983,66 +2983,12 @@
    ],
    "results": [
     {
-     "date": "2026-12-05",
-     "time": "15:00",
-     "home": "מכבי ת\"א",
-     "away": "עירוני טבריה",
-     "round": "מחזור 13",
-     "score": "2-0",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "17:30",
+     "date": "2026-12-11",
+     "time": "14:00",
      "home": "הפועל פ\"ת",
-     "away": "עירוני ק\"ש",
-     "round": "מחזור 13",
-     "score": "0-0",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "18:00",
-     "home": "הפועל ר\"ג",
-     "away": "הפועל ירושלים",
-     "round": "מחזור 13",
-     "score": "0-0",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "19:30",
-     "home": "הפועל חיפה",
-     "away": "מכבי חיפה",
-     "round": "מחזור 13",
-     "score": "0-2",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "20:30",
-     "home": "בית\"ר ירושלים",
-     "away": "הפועל ב\"ש",
-     "round": "מחזור 13",
-     "score": "0-2",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "19:45",
-     "home": "מכבי נתניה",
-     "away": "מכבי פ\"ת",
-     "round": "מחזור 13",
-     "score": "3-1",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "20:00",
-     "home": "בני סכנין",
-     "away": "הפועל ת\"א",
-     "round": "מחזור 13",
-     "score": "0-0",
+     "away": "עירוני טבריה",
+     "round": "מחזור 14",
+     "score": "3-3",
      "link": "https://www.one.co.il/Soccer/League/1"
     }
    ],
@@ -3050,8 +2996,8 @@
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-11T13:17:23+00:00",
-  "fetched_at": "2026-12-11T13:17:23+00:00"
+  "checked_at": "2026-12-11T14:17:28+00:00",
+  "fetched_at": "2026-12-11T14:17:28+00:00"
  },
  "ai": {
   "data": {
@@ -3064,18 +3010,19 @@
      "title": "המקלדת של הילדות שלנו שולטת עכשיו בסוכני AI"
     },
     {
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-     "date": "2026-12-10T17:06:40+00:00",
+     "source": "Google",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "date": "2026-12-10T17:00:00+00:00",
      "launch": false,
-     "title_en": "Accurate, robust transcription for real-world audio",
-     "title_he": "תמלול מדויק ואמין של אודיו מהעולם האמיתי",
-     "translated_by": "mymemory"
+     "title_en": "New updates to SynthID Detector",
+     "title_he": "עדכונים חדשים לגלאי SynthID",
+     "translated_by": "google"
     }
    ],
-   "candidates": 18,
+   "candidates": 15,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
@@ -3089,7 +3036,7 @@
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 421,
+     "likes": 422,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -3110,15 +3057,8 @@
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 603,
+     "likes": 604,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
-    },
-    {
-     "title": "CellGemma Perturbation Studio",
-     "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
-     "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 217,
-     "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "Wan2.2 14B Fast",
@@ -3126,6 +3066,13 @@
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
      "likes": 3960,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
+    },
+    {
+     "title": "CellGemma Perturbation Studio",
+     "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
+     "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
+     "likes": 217,
+     "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "pi-H3",
@@ -3151,8 +3098,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T13:17:29+00:00",
-  "fetched_at": "2026-12-11T13:17:29+00:00"
+  "checked_at": "2026-12-11T14:17:35+00:00",
+  "fetched_at": "2026-12-11T14:17:35+00:00"
  },
  "abroad": {
   "data": {
@@ -3522,8 +3469,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T13:17:26+00:00",
-  "fetched_at": "2026-12-11T13:17:26+00:00"
+  "checked_at": "2026-12-11T14:17:31+00:00",
+  "fetched_at": "2026-12-11T14:17:31+00:00"
  },
  "idf": {
   "data": [
@@ -3554,58 +3501,58 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T13:17:26+00:00",
-  "fetched_at": "2026-12-11T13:17:26+00:00"
+  "checked_at": "2026-12-11T14:17:32+00:00",
+  "fetched_at": "2026-12-11T14:17:32+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-11T12:31:00+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "newest": "2026-12-11T13:56:00+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-11T12:01:00+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-11T07:53:00+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "newest": "2026-12-11T12:58:00+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-11T06:00:00+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-11T07:21:00+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-11T13:00:00+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "newest": "2026-12-11T15:03:00+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-11T13:05:00+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "newest": "2026-12-11T14:04:00+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-11T12:26:44+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3617,35 +3564,35 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-11T12:14:28+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-10T20:30:15+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-11T12:27:45+00:00",
-    "seen_at": "2026-12-11T13:17:31+00:00",
+    "newest": "2026-12-11T14:00:00+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-10T12:02:05+00:00",
-    "seen_at": "2026-12-11T12:17:31+00:00",
+    "seen_at": "2026-12-11T14:17:37+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-11T13:17:31+00:00"
+  "checked_at": "2026-12-11T14:17:37+00:00"
  },
  "health_news": {
   "data": [
@@ -3800,9 +3747,8 @@
     "date": "2026-11-24T19:32:21+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-11T13:17:26+00:00",
-  "fetched_at": "2026-12-11T12:17:26+00:00"
+  "ok": true,
+  "checked_at": "2026-12-11T14:17:32+00:00",
+  "fetched_at": "2026-12-11T14:17:32+00:00"
  }
 }
