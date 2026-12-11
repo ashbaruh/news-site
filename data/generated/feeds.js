@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-11T17:17:29+00:00",
-  "fetched_at": "2026-12-11T17:17:29+00:00"
+  "checked_at": "2026-12-11T18:17:12+00:00",
+  "fetched_at": "2026-12-11T18:17:12+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T17:17:41+00:00",
-  "fetched_at": "2026-12-11T17:17:41+00:00"
+  "checked_at": "2026-12-11T18:17:21+00:00",
+  "fetched_at": "2026-12-11T18:17:21+00:00"
  },
  "av_en": {
   "data": [
@@ -79,22 +79,22 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T17:17:44+00:00",
-  "fetched_at": "2026-12-11T17:17:44+00:00"
+  "checked_at": "2026-12-11T18:17:22+00:00",
+  "fetched_at": "2026-12-11T18:17:22+00:00"
  },
- "generated_at": "2026-12-11T17:17:44+00:00",
+ "generated_at": "2026-12-11T18:17:22+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "האיש שמאחורי הסנקציות נגד איראן מתריע: לישראל יש שנתיים להיערך",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566792",
-     "date": "2026-12-11T13:30:00+00:00"
+     "title": "מדענים הכריזו על מותה של השנייה המעוברת. עכשיו הם בדרך למהפכה נוספת בזמן",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567104",
+     "date": "2026-12-11T18:01:00+00:00"
     },
     {
      "title": "המהלך הראשון של שר הביטחון ליברמן: החזרת צווי המעצר המנהליים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567134",
-     "date": "2026-12-11T16:20:00+00:00"
+     "date": "2026-12-11T17:19:00+00:00"
     }
    ],
    "market": [
@@ -216,8 +216,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T17:17:30+00:00",
-  "fetched_at": "2026-12-11T17:17:30+00:00"
+  "checked_at": "2026-12-11T18:17:13+00:00",
+  "fetched_at": "2026-12-11T18:17:13+00:00"
  },
  "ifa": {
   "data": [
@@ -1861,8 +1861,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T17:17:31+00:00",
-  "fetched_at": "2026-12-11T17:17:31+00:00"
+  "checked_at": "2026-12-11T18:17:14+00:00",
+  "fetched_at": "2026-12-11T18:17:14+00:00"
  },
  "tv": {
   "data": [
@@ -2897,8 +2897,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T17:17:32+00:00",
-  "fetched_at": "2026-12-11T17:17:32+00:00"
+  "checked_at": "2026-12-11T18:17:14+00:00",
+  "fetched_at": "2026-12-11T18:17:14+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2998,8 +2998,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-11T17:17:32+00:00",
-  "fetched_at": "2026-12-11T17:17:32+00:00"
+  "checked_at": "2026-12-11T18:17:14+00:00",
+  "fetched_at": "2026-12-11T18:17:14+00:00"
  },
  "ai": {
   "data": {
@@ -3030,28 +3030,28 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 774,
+     "likes": 775,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 423,
+     "likes": 424,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 126,
+     "likes": 127,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "title": "LTX 2.3 10Eros Image-to-Video",
      "desc_en": "ltx 2.3 improved image-to-video with 10eros & native audio",
      "desc_he": "ltx 2.3 שיפור בתכונת תמונה לווידאו עם 10eros ואודיו מקורי",
-     "likes": 506,
+     "likes": 508,
      "link": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros"
     },
     {
@@ -3065,7 +3065,7 @@ window.DB.generated = {
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 3962,
+     "likes": 3963,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
@@ -3086,7 +3086,7 @@ window.DB.generated = {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 431,
+     "likes": 432,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -3099,8 +3099,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T17:17:39+00:00",
-  "fetched_at": "2026-12-11T17:17:39+00:00"
+  "checked_at": "2026-12-11T18:17:20+00:00",
+  "fetched_at": "2026-12-11T18:17:20+00:00"
  },
  "abroad": {
   "data": {
@@ -3206,15 +3206,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "27 נק' לדני אבדיה, פורטלנד הובסה מול דאלאס",
-     "link": "https://www.one.co.il/Article/541364.html?ref=rss",
-     "date": "2026-12-11T04:00:00+00:00",
-     "source": "ONE",
-     "players": [
-      "דני אבדיה"
-     ]
-    },
-    {
      "title": "עוד הצגה לוולף, ברוקלין המשיכה ברצף הניצחונות",
      "link": "https://www.one.co.il/Article/541365.html?ref=rss",
      "date": "2026-12-11T04:00:00+00:00",
@@ -3240,6 +3231,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "ענאן חלאילי"
+     ]
+    },
+    {
+     "title": "בן שרף יפלס את דרכו בחזרה ל-NBA? \"נלחם על הדקות\"",
+     "link": "https://sports.walla.co.il/item/3879080",
+     "date": "2026-12-10T09:55:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "בן שרף"
      ]
     }
    ],
@@ -3471,8 +3471,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T17:17:35+00:00",
-  "fetched_at": "2026-12-11T17:17:35+00:00"
+  "checked_at": "2026-12-11T18:17:17+00:00",
+  "fetched_at": "2026-12-11T18:17:17+00:00"
  },
  "idf": {
   "data": [
@@ -3504,7 +3504,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-11T17:17:35+00:00",
+  "checked_at": "2026-12-11T18:17:17+00:00",
   "fetched_at": "2026-12-11T16:17:26+00:00"
  },
  "feed_health": {
@@ -3512,44 +3512,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-11T16:20:00+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "newest": "2026-12-11T18:01:00+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-11T12:01:00+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-11T15:09:00+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-11T17:20:00+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-11T18:15:00+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "newest": "2026-12-11T18:37:00+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-11T17:44:00+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-11T16:45:00+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "newest": "2026-12-11T17:56:00+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3561,31 +3561,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-11T14:59:34+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-11T14:23:40+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-11T16:51:40+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-11T17:00:00+00:00",
-    "seen_at": "2026-12-11T17:17:44+00:00",
+    "seen_at": "2026-12-11T18:17:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3595,7 +3595,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-11T17:17:44+00:00"
+  "checked_at": "2026-12-11T18:17:22+00:00"
  },
  "health_news": {
   "data": [
@@ -3750,8 +3750,9 @@ window.DB.generated = {
     "date": "2026-11-24T19:32:21+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-11T17:17:36+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-11T18:17:17+00:00",
   "fetched_at": "2026-12-11T17:17:36+00:00"
  }
 };
