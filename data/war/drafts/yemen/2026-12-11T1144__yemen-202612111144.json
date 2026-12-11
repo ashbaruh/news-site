@@ -1,0 +1,307 @@
+{
+ "status": "draft",
+ "received_sha256_12": "9c1e889e4290",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 1,
+   "initial": 3,
+   "assessment": 2,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-11T11:44:12+00:00",
+  "window": {
+   "from": "2026-12-10T11:44:12+00:00",
+   "to": "2026-12-11T11:44:12+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "yemen-202612111144"
+  },
+  "summary": "הלחימה בתימן מסלימה בעקבות התחדשות העימותים הישירים בין כוחות ממשלת תימן והקואליציה לבין המיליציה החות'ית, כאשר מוקדי האש העיקריים מתרכזים במחוז תעז ובאזור החוף המערבי. המערך הצבאי של מתנגדי החות'ים מתמודד עם נסיגה טריטוריאלית משמעותית בעיר הנמל מוח'א הסמוכה למצר באב אל-מנדב ועם תקיפות כטב\"מים המופנות לעבר סעודיה. במקביל למאמצים הצבאיים, הממשלה מנסה לערער את שליטת החות'ים באמצעות מהלכים כלכליים ודפלומטיים מול הקהילה הבינלאומית.",
+  "fronts": [
+   {
+    "name": "חזית תעז והדרום",
+    "status": "קרבות עזים, מצור על העיר וריבוי נפגעים צבאיים ואזרחיים"
+   },
+   {
+    "name": "חזית החוף המערבי ומצר באב אל-מנדב",
+    "status": "השתלטות חות'ית על עמדות מפתח במוח'א ונסיגת כוחות ההתנגדות הלאומית"
+   },
+   {
+    "name": "חזית תימן מול ערב הסעודית",
+    "status": "שיגור כטב\"מים לעבר שטחי הממלכה ויירוטם בידי כוחות הקואליציה"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12111144-01",
+    "title": "הלוויית עשרים לוחמי צבא תימן שנפלו בקרבות מול החות'ים במחוז תעז",
+    "summary": "בעיר תעז נערך טקס הלוויה לעשרים אנשי כוחות הצבא שנהרגו במהלך עימותים עם המיליציה החות'ית.",
+    "axis": "חזית תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T07:46:31+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T07:46:31+00:00",
+    "last_update_at": "2026-12-11T11:37:33+00:00",
+    "what_is_not_verified": "נסיבות הנפילה המדויקות והמועד הספציפי של כל תקרית לא פורטו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157536",
+      "published_at": "2026-12-11T11:37:33+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-seeks-save-energy-new-israel-govt-sworn",
+      "published_at": "2026-12-11T07:46:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12111144-02",
+    "title": "יירוט שני כלי טיס בלתי מאוישים ששוגרו לעבר ערב הסעודית",
+    "summary": "הקואליציה הודיעה על יירוט והשמדה של שני כטב\"מים ששיגרו החות'ים לכיוון שטח ערב הסעודית.",
+    "axis": "חזית סעודיה - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T05:58:11+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T05:58:11+00:00",
+    "last_update_at": "2026-12-11T05:58:11+00:00",
+    "what_is_not_verified": "מיקום היירוט המדויק ואופי הנזק בשטח אינם מצוינים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_2877542e1dc95cc7",
+      "url": "https://www.sabanew.net/viewstory/157522",
+      "published_at": "2026-12-11T05:58:11+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12111144-03",
+    "title": "פגיעה באזרחים ובילדים בתקיפה אווירית בדרום תימן",
+    "summary": "תקיפה אווירית בעיירה תורבה שבדרום המדינה גרמה לפיצוץ בשכונת מגורים ולמותם של מוכרי גלידה צעירים, על רקע התחדשות הלחימה בין החות'ים לכוחות הממשלה.",
+    "axis": "דרום תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-11-27T05:30:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T05:00:48+00:00",
+    "last_update_at": "2026-12-11T05:00:48+00:00",
+    "what_is_not_verified": "זהות הגורם המבצע המדויק של התקיפה האווירית לא נמסרה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers",
+      "published_at": "2026-12-11T05:00:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תורבה, תימן",
+      "lat": 13.0377,
+      "lon": 43.8949
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12111144-04",
+    "title": "נסיגת כוחות ההתנגדות הלאומית ממעוזיהם בחוף המערבי ובמוח'א",
+    "summary": "כוחות ההתנגדות הלאומית בפיקוד טארק סאלח ספגו מפלה צבאית וארגונית חמורה לאחר שאיבדו את עיר החוף מוח'א סמוך למצר באב אל-מנדב בעקבות מתקפה חות'ית נרחבת.",
+    "axis": "חוף הים האדום ובאב אל-מנדב",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T13:56:40+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T13:56:40+00:00",
+    "last_update_at": "2026-12-10T13:56:40+00:00",
+    "what_is_not_verified": "היקף האבדות המדויק ומספר הלוחמים שערקו לשורות אחרות אינם מאומתים במלואם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-national-resistance-forces-limbo-after-losing-bases",
+      "published_at": "2026-12-10T13:56:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוח'א, תימן",
+      "lat": 13.3179,
+      "lon": 43.2501
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12111144-05",
+    "title": "הכחשת תקיפת מוסדות חינוך באוניברסיטת צנעא",
+    "summary": "הקואליציה הכחישה את טענות החות'ים על כך שמתקני חינוך באוניברסיטת צנעא הותקפו על ידה.",
+    "axis": "צנעא",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T21:59:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T21:59:00+00:00",
+    "last_update_at": "2026-12-10T21:59:00+00:00",
+    "what_is_not_verified": "מידת הנזק הפיזי בפועל במתחם האוניברסיטה לא אומתה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_dd4941944190ddc2",
+      "url": "https://www.sabanew.net/viewstory/157518",
+      "published_at": "2026-12-10T21:59:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12111144-06",
+    "title": "הפעלת מאות פעולות תקיפה של הצבא נגד יעדים חות'יים",
+    "summary": "הכוחות המזוינים דיווחו על ביצוע תשע מאות פעולות פגיעה ממוקדות נגד עמדות ואתרים של החות'ים.",
+    "axis": "פנים תימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T16:10:54+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T16:10:54+00:00",
+    "last_update_at": "2026-12-10T16:10:54+00:00",
+    "what_is_not_verified": "המיקומים המדויקים, המועדים ותוצאות התקיפות אינם מפורטים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_209eaa2b54b2eb11",
+      "url": "https://www.sabanew.net/viewstory/157501",
+      "published_at": "2026-12-10T16:10:54+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12111144-07",
+    "title": "הקמת חברת תקשורת במימון סעודי להחלשת השליטה החות'ית",
+    "summary": "ממשלת תימן מקדמת הקמת חברת תקשורת חדשה בעלות של שמונה מאות ועשרה מיליון דולר בגיבוי סעודי במטרה לאתגר את האחיזה החות'ית במגזר זה.",
+    "axis": "הזירה הכלכלית-טכנולוגית בתימן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T05:04:56+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T05:04:56+00:00",
+    "last_update_at": "2026-12-11T05:04:56+00:00",
+    "what_is_not_verified": "שלב היישום בפועל של התשתית החדשה ולוח הזמנים להפעלתה אינם ברורים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+      "published_at": "2026-12-11T05:04:56+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות החות'ים בדבר תקיפת יעדים אקדמיים באוניברסיטת צנעא",
+   "המספר המדויק של הנפגעים וההיקף המלא של תשע מאות תקיפות הצבא המדווחות",
+   "מידת התפרקותם המלאה של עשרים וארבעה חטיבות כוחות ההתנגדות הלאומית"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2828,
+    "unit": "ILS",
+    "change_pct": 0.19,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-10T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ממשלת תימן והקואליציה בראשות סעודיה",
+    "declared": [
+     "הכרזת החות'ים כארגון טרור באיחוד האירופי ופגיעה ברשתות המימון שלהם",
+     "יירוט מתקפות אוויריות והגנה על שטח סעודיה"
+    ],
+    "inferred": [
+     "בנייה מחדש של כוחות קרקעיים מפורקים במזרח המדינה לשיקום ההרתעה",
+     "צמצום המונופול הכלכלי של החות'ים בתחומי התקשורת והתשתיות"
+    ],
+    "forecast": [
+     "המשך הסתמכות על תקיפות מהאוויר וסיוע סעודי לצד קושי להשיב שטחים שאבדו בחוף המערבי"
+    ]
+   },
+   {
+    "actor": "תנועת החות'ים",
+    "declared": [
+     "פגיעה ביעדים סעודיים וטענות לפגיעה במוסדות אזרחיים"
+    ],
+    "inferred": [
+     "ביסוס השליטה הצבאית בנתיבי שיט מרכזיים סמוך למצר באב אל-מנדב",
+     "הגברת הלחץ הקרקעי על מוקדי התנגדות מבודדים בעיר תעז"
+    ],
+    "forecast": [
+     "החרפת הלחץ הצבאי בקו החוף ושיגורים נוספים לעבר מרחבים אזוריים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+    "accessed_at": "2026-12-11T11:44:12+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers",
+    "accessed_at": "2026-12-11T11:44:12+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/yemens-national-resistance-forces-limbo-after-losing-bases",
+    "accessed_at": "2026-12-11T11:44:12+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157501",
+    "accessed_at": "2026-12-11T11:44:12+00:00"
+   }
+  ]
+ }
+}

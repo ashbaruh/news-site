@@ -1,0 +1,519 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ac1576079eab",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "initial": 6,
+   "verified": 2,
+   "shared_root": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-11T11:45:54+00:00",
+  "window": {
+   "from": "2026-12-10T11:45:54+00:00",
+   "to": "2026-12-11T11:45:54+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "north-202612111145"
+  },
+  "summary": "בגזרה הצפונית נמשכת פעילות צבאית ישראלית מקומית בדרום לבנון הכוללת פיצוץ מבנים והפגזות, לצד שיגור מיירטים ופשיטות מעצר בדרום סוריה. במקביל, בתוך לבנון מתפתח עימות פנימי חריף בין ממשלת לבנון לחזבאללה, שמקיים הפגנות ימי זעם ומאיים להפיל את השלטון על רקע תפיסת חומרי נפץ. בסוריה, הממשל החדש ממשיך בהסדרת התשתיות ובניית קשרים עם טורקיה, ששבה ומצהירה על תמיכה באחדות המדינה.",
+  "fronts": [
+   {
+    "name": "דרום לבנון (ישראל מול חזבאללה)",
+    "status": "חיכוך צבאי מתמשך; צה\"ל פועל קרקעית במרחב האבטחה, מבצע פיצוץ מבנים וירי ארטילרי, ומתרגל תרחישי פשיטה"
+   },
+   {
+    "name": "פנים לבנון (ממשלת לבנון מול חזבאללה)",
+    "status": "הסלמה פוליטית ואזרחית חריפה; חסימות כבישים, הפגנות 'יום זעם' ואיומים ישירים של חזבאללה על סמכויות הממשלה"
+   },
+   {
+    "name": "דרום סוריה (ישראל מול איומים בסוריה)",
+    "status": "כוננות ביטחונית גבוהה; שיגור מיירטים לעבר מטרות חשודות ופשיטות מעצר קרקעיות של צה\"ל"
+   },
+   {
+    "name": "סוריה - טורקיה",
+    "status": "הידוק יחסים ומעורבות מדינית; ביקור משלחת פרלמנטרית מאנקרה ותמיכה טורקית בשיקום ובמעבר הפוליטי"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12111145-01",
+    "title": "פיצוץ יזום של מבנה בדרום לבנון על ידי כוחות צה\"ל",
+    "summary": "חיילי צה\"ל ביצעו פיצוץ יזום של מבנה בכפר זוטר א-שרקיה בדרום לבנון, על פי תיעוד מלבנון.",
+    "axis": "ישראל–חזבאללה / לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T11:34:41+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T11:34:41+00:00",
+    "last_update_at": "2026-12-11T11:34:41+00:00",
+    "what_is_not_verified": "האימות מבוסס על תיעוד לבנוני בלבד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135131",
+      "published_at": "2026-12-11T11:34:41+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12111145-02",
+    "title": "ירי ארטילרי של צה\"ל לעבר חדת'א בדרום לבנון",
+    "summary": "ארטילריה ישראלית הפגיזה את העיירה חדת'א שבדרום לבנון, על פי דיווח כתב מקומי.",
+    "axis": "ישראל–חזבאללה / לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T11:07:29+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T11:07:29+00:00",
+    "last_update_at": "2026-12-11T11:07:29+00:00",
+    "what_is_not_verified": "אין אימות מצה\"ל לירי הארטילרי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_8a19b0ae24318c73",
+      "url": "https://english.almanar.com.lb/article/161597/",
+      "published_at": "2026-12-11T11:07:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חדת'א, לבנון",
+      "lat": 33.165,
+      "lon": 35.3916
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12111145-03",
+    "title": "הדלקת נרות חנוכה בבית הכנסת בדמשק",
+    "summary": "חגיגות חג החנוכה והדלקת נרות התקיימו בבית הכנסת אלפרנג' שבאזור העיר העתיקה של דמשק.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T10:38:58+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T10:38:58+00:00",
+    "last_update_at": "2026-12-11T10:38:58+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135130",
+      "published_at": "2026-12-11T10:38:58+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12111145-04",
+    "title": "הכרזה על תרגיל צבאי נרחב של צה\"ל בצפון ובדרום לבנון",
+    "summary": "דובר צה\"ל הודיע כי אוגדה 91 תפתח בתרגיל צבאי שיחל ביום ראשון בגליל ובמרחב הביטחוני שבו פועלים כוחות צה\"ל בדרום לבנון, לתרגול חדירה והגנה מפני כטב\"מים וטילים.",
+    "axis": "ישראל–חזבאללה / לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T10:01:20+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T10:01:20+00:00",
+    "last_update_at": "2026-12-11T10:01:20+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25811",
+      "published_at": "2026-12-11T10:01:20+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום לבנון",
+      "lat": 33.2481,
+      "lon": 35.5119
+     },
+     {
+      "name": "הגליל המערבי",
+      "lat": 32.9371,
+      "lon": 35.0838
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12111145-05",
+    "title": "הצהרת תמיכה טורקית בריבונות סוריה ובהתפתחותה",
+    "summary": "יו\"ר הפרלמנט הטורקי הצהיר על מחויבותה של אנקרה לסייע למעבר הפוליטי, לאחדות הטריטוריאלית ולמוסדות בסוריה לקראת ביקורו במדינה.",
+    "axis": "סוריה–טורקיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T19:53:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T19:53:00+00:00",
+    "last_update_at": "2026-12-11T09:44:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.dailysabah.com/politics/we-will-stand-side-by-side-turkiye-reaffirms-support-for-syria/news",
+      "published_at": "2026-12-11T09:44:00+00:00"
+     },
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.dailysabah.com/politics/turkish-parliamentary-speaker-lawmakers-set-to-visit-syria/news",
+      "published_at": "2026-12-10T19:53:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אנקרה, טורקיה",
+      "lat": 39.9208,
+      "lon": 32.854
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12111145-06",
+    "title": "איומי חזבאללה על ממשלת לבנון והפגנות יום הזעם השני",
+    "summary": "בכיר חזבאללה ח'ליל רזק איים כי אם הארגון יחליט לצאת לרחובות כדי להשיב את כוח ההכרעה, לא תישאר סמכות שלטונית במדינה, זאת במקביל להפגנות וחסימות כבישים במחוז אל-מתן ובביירות עקב פרשת חומרי הנפץ בדהר אל-בידר.",
+    "axis": "פנים-לבנון / חזבאללה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T12:39:40+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T12:39:40+00:00",
+    "last_update_at": "2026-12-11T09:27:01+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135128",
+      "published_at": "2026-12-11T09:27:01+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-seeks-save-energy-new-israel-govt-sworn",
+      "published_at": "2026-12-11T07:46:31+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/972089/hezbollah-supporters-gather-in-metn-for-second-friday-of-rage-amid-hea/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972089",
+      "published_at": "2026-12-11T07:29:13+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/972074/hezbollah-official-warns-no-authority-will-remain-if-leadership-calls/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972074",
+      "published_at": "2026-12-11T06:02:07+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+      "published_at": "2026-12-11T05:11:05+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50355",
+      "published_at": "2026-12-10T17:54:11+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50344",
+      "published_at": "2026-12-10T12:39:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "מחוז אל-מתן, לבנון",
+      "lat": 33.9336,
+      "lon": 35.5993
+     },
+     {
+      "name": "אנסאריה, לבנון",
+      "lat": 33.4103,
+      "lon": 35.2791
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12111145-07",
+    "title": "מעצר צעיר בפשיטה לילית של צה\"ל בדרום סוריה",
+    "summary": "כוחות צה\"ל נכנסו באישון לילה למרחב דרום סוריה ועצרו צעיר מקומי.",
+    "axis": "ישראל–סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T05:48:34+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T05:48:34+00:00",
+    "last_update_at": "2026-12-11T05:48:34+00:00",
+    "what_is_not_verified": "פרטי העצור והמיקום המדויק אינם מפורטים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-army-detains-young-man-after-midnight-incursion-in-southern-syria/4155274",
+      "published_at": "2026-12-11T05:48:34+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12111145-08",
+    "title": "נאום ראש ממשלת לבנון על ריבונות המדינה וסוגיית חומרי הנפץ",
+    "summary": "ראש ממשלת לבנון נואף סלאם הדגיש כי החלטות מלחמה ושלום מסורות אך ורק למוסדות המדינה ודחה טענות לאי-חוקיות החלטת הממשלה להעביר את תיק חומרי הנפץ למועצה המשפטית.",
+    "axis": "פנים-לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T15:48:03+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T15:48:03+00:00",
+    "last_update_at": "2026-12-10T15:48:03+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/972007/pm-salam-reaffirms-governments-commitment-to-state-sovereignty-rejects/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972007",
+      "published_at": "2026-12-10T15:48:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12111145-09",
+    "title": "שיגור מיירט צה\"ל לעבר מטרה אווירית חשודה בדרום סוריה",
+    "summary": "דובר צה\"ל עדכן כי שוגר מיירט לעבר מטרה אווירית חשודה שזוהתה בשמי דרום סוריה ללא הפעלת התרעות. במקביל דווח על תגבור כוננות ביישובים סמוכים.",
+    "axis": "ישראל–סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T14:44:50+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T14:44:50+00:00",
+    "last_update_at": "2026-12-10T15:11:21+00:00",
+    "what_is_not_verified": "סוג המטרה האווירית והאם היירוט הצליח לא צוינו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95302",
+      "published_at": "2026-12-10T15:11:21+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95301",
+      "published_at": "2026-12-10T14:46:16+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25805",
+      "published_at": "2026-12-10T14:44:50+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12111145-10",
+    "title": "היערכות לפתיחת שדה התעופה בקמישלי בצפון-מזרח סוריה",
+    "summary": "רשות התעופה האזרחית בסוריה הודיעה כי שדה התעופה הבינלאומי בקמישלי מוכן ביותר מ-95% לקראת פתיחה רשמית לטיסות פנים וטיסות בינלאומיות.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T20:29:38+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T20:29:38+00:00",
+    "last_update_at": "2026-12-10T20:29:38+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/qamishli-airport-nears-reopening-as-readiness-exceeds-95/",
+      "published_at": "2026-12-10T20:29:38+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קמישלי, סוריה",
+      "lat": 37.0496,
+      "lon": 41.2307
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "סוג המטרה האווירית שיורטה בדרום סוריה ותוצאות היירוט",
+   "זהות הצעיר שנעצר בפשיטת צה\"ל בדרום סוריה ומניע המעצר",
+   "היקף הנזק או הנפגעים בהפגזה בחדת'א ובפיצוץ בזוטר א-שרקיה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.2828,
+    "unit": "ILS",
+    "change_pct": 0.19,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-10T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "קיום תרגיל אוגדתי מתוכנן מראש לבחינת מוכנות לאיומי חדירה, רקטות וכטב\"מים בצפון",
+     "שיגור מיירט לעבר מטרה חשודה שנצפתה בדרום סוריה להסרת איום מיידי"
+    ],
+    "inferred": [
+     "שימור חופש הפעולה הצבאי ומרחב החיץ בדרום לבנון ובדרום סוריה למניעת התבססות מחודשת של גורמי טרור"
+    ],
+    "forecast": [
+     "המשך פעילות סיכול נקודתית קרקעית ואווירית לאורך גבולות סוריה ולבנון תוך הגברת מוכנות כוחות צה\"ל בצפון"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "התרעה לממשלת לבנון כי כוח ההכרעה יוחזר לרחוב ואי-הישארות אף גורם שלטוני בכיסאו אם תתקבלנה החלטות נגד ההתנגדות",
+     "המשך מחאות 'יום הזעם' עקב העברת חקירת חומרי הנפץ למועצה המשפטית"
+    ],
+    "inferred": [
+     "הפעלת לחץ אזרחי וצבאי על הממשלה הלבנונית כדי למנוע את פירוקו מנכסיו ומחופש פעולתו לאחר המלחמה"
+    ],
+    "forecast": [
+     "החרפת העימותים הפנימיים ברחובות ביירות וסביבתה מול כוחות הביטחון של צבא לבנון"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "השארת סמכויות מלחמה ושלום בלעדית בידי מוסדות המדינה והחלת ריבונות על כל השטח לפי הסכם טאיף",
+     "העברת תיק חומרי הנפץ בדהר אל-בידר לטיפול מערכת המשפט ושמירה על ביטחון הציבור"
+    ],
+    "inferred": [
+     "ניסיון לדחוק את מעמדו העצמאי של חזבאללה ולהפגין משילות מול לחצים בינלאומיים ופנימיים"
+    ],
+    "forecast": [
+     "קושי ממשי באכיפת סמכויות מול התנגדות עממית ומאורגנת של חזבאללה ללא גלישה להתנגשות אלימה"
+    ]
+   },
+   {
+    "actor": "טורקיה",
+    "declared": [
+     "תמיכה מלאה במעבר הפוליטי בסוריה, באחדותה הטריטוריאלית ובבניית מוסדותיה השלטוניים"
+    ],
+    "inferred": [
+     "הבטחת השפעה גיאו-פוליטית מרכזית בעיצוב המשטר והשלטון החדש בסוריה ומניעת התבססות גורמים עוינים לאנקרה"
+    ],
+    "forecast": [
+     "המשך ביקורים רשמיים והעמקת הסיוע המוסדי והכלכלי לממשל החדש בסוריה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/161597/",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/israeli-army-detains-young-man-after-midnight-incursion-in-southern-syria/4155274",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/turkish-parliamentary-speaker-lawmakers-set-to-visit-syria/news",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/qamishli-airport-nears-reopening-as-readiness-exceeds-95/",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/972007/pm-salam-reaffirms-governments-commitment-to-state-sovereignty-rejects/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972007",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/iran-seeks-save-energy-new-israel-govt-sworn",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135128",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50344",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25805",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95301",
+    "accessed_at": "2026-12-11T11:45:54+00:00"
+   }
+  ]
+ }
+}

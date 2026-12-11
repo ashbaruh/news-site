@@ -1,0 +1,488 @@
+{
+ "status": "draft",
+ "received_sha256_12": "d340f5b512aa",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 3,
+   "initial": 4,
+   "verified": 1,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-11T11:40:25+00:00",
+  "window": {
+   "from": "2026-12-10T11:40:25+00:00",
+   "to": "2026-12-11T11:40:25+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612111140"
+  },
+  "summary": "רוסיה מנהלת מתקפת פגיעה נרחבת באמצעות טילים, פצצות דואות וכטבמים נגד תשתיות האנרגיה, תחנות הכוח והגשרים ב-12 מחוזות באוקראינה ובקייב. מנגד, אוקראינה מפעילה מערכי יירוט וממשיכה בתקיפות בעומק השטח הרוסי, בעוד שבחזית הקרקעית נמשכת מלחמת התשה בתנאי שטח קשים. במקביל נרשמות מתיחויות פנימיות וביטחוניות בקייב בעקבות פיצוץ רכב קטלני, לצד מאמצי מדינות אירופה לעבות מערכי הגנה והתרעה במזרח היבשת.",
+  "fronts": [
+   {
+    "name": "חזית האוויר והעורף האוקראיני",
+    "status": "מתקפות רוסיות כבדות של טילים וכטבמים נגד תשתיות קריטיות וגשרים, מלוות בפעילות יירוט אינטנסיבית"
+   },
+   {
+    "name": "חזית חרסון",
+    "status": "הפצצות דואות רוסיות השביתו את תחנת הכוח והחום המקומית ופגעו במבני מגורים"
+   },
+   {
+    "name": "חזית דונבאס",
+    "status": "קרבות עמדה בתנאים תברואתיים ירודים ומכת מכרסמים בשוחות"
+   },
+   {
+    "name": "חזית חרקוב",
+    "status": "פגיעות של יחידות כטבמים רוסיות בעמדות תקשורת לוויינית אוקראיניות"
+   },
+   {
+    "name": "העורף הרוסי",
+    "status": "תקיפות אוקראיניות נגד יעדים עירוניים, בהם טגנרוג שבה נרשמו אבדות בנפש"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12111140-01",
+    "title": "מתקפה רוסית נרחבת באמצעות טילים וכטבמים על קייב ו-12 מחוזות באוקראינה",
+    "summary": "כוחות רוסיים שיגרו עשרות טילים ולמעלה ממאה כטבמים לעבר מטרות תשתית אנרגיה, גשרים ומבנים אזרחיים בבירה קייב וב-12 מחוזות נוספים, כולל פגיעה בגשרים ובמתקני חשמל.",
+    "axis": "חזית האוויר והעורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T18:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-10T23:10:24+00:00",
+    "last_update_at": "2026-12-11T11:19:00+00:00",
+    "what_is_not_verified": "המספר המדויק של הטילים והכטבמים ששוגרו ושיעור היירוטים שנויים במחלוקת בין הדיווחים השונים, וכן נבדק מידע לגבי שבעה טילים נוספים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4194191-air-defenses-down-34-missiles-130-drones-in-russian-overnight-attack-on-ukraine.html",
+      "published_at": "2026-12-11T11:19:00+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2233615",
+      "published_at": "2026-12-11T11:12:42+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4194175-russia-attacks-kyiv-and-12-ukrainian-regions-overnight-with-over-150-drones-28-missiles.html",
+      "published_at": "2026-12-11T10:42:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067277/",
+      "published_at": "2026-12-11T10:38:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067274/",
+      "published_at": "2026-12-11T10:26:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russia-launches-missile-attack-on-ukraine-explosions-reported-in-cherkasy-oblast/",
+      "published_at": "2026-12-11T09:22:12+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-ballistic-missiles-kyiv-dnipro-putin-annual-conference",
+      "published_at": "2026-12-11T01:19:41+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50362",
+      "published_at": "2026-12-10T23:10:24+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     },
+     {
+      "name": "דניפרו, אוקראינה",
+      "lat": 51.5567,
+      "lon": 30.6122
+     },
+     {
+      "name": "סומי, אוקראינה",
+      "lat": 50.912,
+      "lon": 34.8028
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12111140-02",
+    "title": "פגיעות בפצצות דואות בתחנת הכוח והחום בחרסון",
+    "summary": "הפצצות רוסיות גרמו נזק כבד לתחנת הכוח והחום בעיר חרסון, והשביתו את יכולתה לספק חימום לתושבי האזור במהלך החורף.",
+    "axis": "חזית חרסון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T18:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T10:04:00+00:00",
+    "last_update_at": "2026-12-11T11:27:06+00:00",
+    "what_is_not_verified": "קיים חוסר התאמה לגבי כמות הפצצות הדואות שפגעו במתקן (שש לעומת שבע פצצות).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-glide-bomb-strikes-leave-kherson-power-plant-out-of-service-at-least-until-end-of-winter/",
+      "published_at": "2026-12-11T11:27:06+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067273/",
+      "published_at": "2026-12-11T10:20:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067269/",
+      "published_at": "2026-12-11T10:04:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרסון, אוקראינה",
+      "lat": 46.6401,
+      "lon": 32.6144
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12111140-03",
+    "title": "פיצוץ מכונית תופת במרכז קייב",
+    "summary": "פיצוץ רכב ברחוב וליקה ז'יטומירסקה במרכז קייב גרם למותם של ארבעה בני אדם ולפציעת אדם נוסף. הרשויות חוקרות את המקרה בחשד לפעולת טרור שאינה קשורה לתקיפות הטילים הרוסיות.",
+    "axis": "העורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T09:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T09:47:00+00:00",
+    "last_update_at": "2026-12-11T11:32:36+00:00",
+    "what_is_not_verified": "זהות הקורבנות והיעד טרם אומתו סופית; טענות בערוצי טלגרם לפיהן מפקד חטיבה 56 נפגע או נהרג הוכחשו על ידי גורמים רשמיים באוקראינה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T11:32:36+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/11/4-killed-in-central-kyiv-car-explosion",
+      "published_at": "2026-12-11T10:59:20+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
+      "published_at": "2026-12-11T09:54:04+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/11/explosion-in-central-kyiv-kills-several-people",
+      "published_at": "2026-12-11T09:47:54+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067260/",
+      "published_at": "2026-12-11T09:47:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12111140-04",
+    "title": "השמדת עמדות סטארלינק אוקראיניות במחוז חרקוב",
+    "summary": "מפקד יחידת כטבמים של קבוצת הכוחות הרוסית צפון טען כי כוחותיו השמידו יותר מ-20 תחנות תקשורת לוויינית סטארלינק במחוז חרקוב.",
+    "axis": "חזית חרקוב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T11:01:54+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T11:01:54+00:00",
+    "last_update_at": "2026-12-11T11:01:54+00:00",
+    "what_is_not_verified": "אין אימות עצמאי או תיעוד רשמי מצד אוקראינה לגבי כמות התחנות שהושמדו בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2233595",
+      "published_at": "2026-12-11T11:01:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12111140-05",
+    "title": "מכת מכרסמים בעמדות הצבא בחזית דונבאס",
+    "summary": "צילומים תרמיים מרחפנים חשפו ריכוזים עצומים של עכברים בעמדות צבאיות בדונבאס בעקבות שדות שלא נקצרו, תנאי תברואה לקויים והימצאות גופות חללים.",
+    "axis": "חזית דונבאס",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T02:46:33+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T02:46:33+00:00",
+    "last_update_at": "2026-12-11T02:46:33+00:00",
+    "what_is_not_verified": "היקף התופעה המלא והשפעתה התפעולית על היחידות הלוחמות לא נבדקו מעבר לתיעוד המצולם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_fpv",
+      "url": "https://t.me/alexmehacarmel/50364",
+      "published_at": "2026-12-11T02:46:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דונבאס, אוקראינה",
+      "lat": 47.9864,
+      "lon": 37.2746
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12111140-06",
+    "title": "פגיעה אוקראינית בעיר טגנרוג ברוסיה",
+    "summary": "רשויות מקומיות ברוסיה דיווחו כי 14 בני אדם נהרגו ותשעה נוספים נעדרים בעקבות תקיפה שיוחסה לאוקראינה בעיר טגנרוג.",
+    "axis": "העורף הרוסי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-10T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-10T19:23:11+00:00",
+    "last_update_at": "2026-12-10T19:23:11+00:00",
+    "what_is_not_verified": "הפרטים על סוג החימוש שפגע בעיר והיקף הנפגעים המדויק מסתמכים אך ורק על דיווחי הרשויות המקומיות ברוסיה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-10T19:23:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טגנרוג, רוסיה",
+      "lat": 47.2155,
+      "lon": 38.9284
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12111140-07",
+    "title": "שגרירות ארצות הברית בקייב עברה למתכונת עבודה מרחוק",
+    "summary": "שגרירות ארצות הברית באוקראינה הודיעה כי צוותה יעבור לעבודה מרחוק מלאה בעקבות המשך התקיפות על הבירה, ותישאר סגורה לקהל עד 14 בדצמבר.",
+    "axis": "הזירה המדינית-דיפלומטית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T09:50:06+00:00",
+    "last_update_at": "2026-12-11T09:50:06+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/",
+      "published_at": "2026-12-11T09:50:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12111140-08",
+    "title": "חשיפת נתוני אבדות של אזרחי מרכז אסיה בצבא רוסיה",
+    "summary": "תחקיר שהתבסס על פריצת מאגרי מידע של רוססטט העלה שלפחות 2,648 אזרחי מדינות מרכז אסיה נהרגו בעת ששירתו בצבא הרוסי במלחמה, רובם מאוזבקיסטן ומטג'יקיסטן.",
+    "axis": "גיוס וכוח אדם בצבא רוסיה",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T09:31:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T09:31:00+00:00",
+    "last_update_at": "2026-12-11T09:31:00+00:00",
+    "what_is_not_verified": "הנתונים מתבססים על הדלפה ממאגר מידע ממשלתי שטרם אומת באופן רשמי בידי ממשלת רוסיה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_bbc",
+      "url": "https://meduza.io/en/news/2026/12/11/more-than-2-500-central-asian-citizens-died-fighting-for-russia-against-ukraine-bbc-russia-reports",
+      "published_at": "2026-12-11T09:31:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12111140-09",
+    "title": "מגעים לפריסת מכמי התרעה של נאטו במזרח אירופה",
+    "summary": "גרמניה מקיימת מגעים עם פולין ורומניה לפריסת תחנות מכם לגילוי טילים בליסטיים בשטחן, במטרה לבסס מערכת התרעה מוקדמת אירופית.",
+    "axis": "סיוע ביטחוני והגנת מזרח אירופה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T09:37:36+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T09:37:36+00:00",
+    "last_update_at": "2026-12-11T09:37:36+00:00",
+    "what_is_not_verified": "ההסכמים טרם נחתמו ונמצאים בשלבי משא ומתן בלבד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/11/germany-wants-to-deploy-radars-capable-of-detecting-ballistic-missiles-on-nato-s-eastern-flank",
+      "published_at": "2026-12-11T09:37:36+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספר הפצצות הדואות שפגעו בתחנת הכוח בחרסון (שש מול שבע)",
+   "דיווחים על נוכחותו או מותו של מפקד חטיבה 56 בפיצוץ הרכב בקייב (הוכחשו רשמית)",
+   "נתוני היירוט והמספר הכולל של טילים וכטבמים ששוגרו במתקפה הלילית",
+   "מספר תחנות הסטארלינק שהושמדו במחוז חרקוב לפי טענת הצבא הרוסי",
+   "אבדות בנפש בקרב אזרחי מדינות מרכז אסיה בצבא רוסיה לפי נתוני פריצת ההאקרים"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0855,
+    "unit": "USD",
+    "change_pct": -0.23,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-10T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "השלמת כיבוש כל מחוז דונצק",
+     "המשך המלחמה עד להשגת כלל היעדים שהוגדרו",
+     "חיזוק הנוכחות הצבאית במובלעת קלינינגרד"
+    ],
+    "inferred": [
+     "השבתת מערכות החימום, החשמל והתחבורה באוקראינה כדי להתיש את האוכלוסייה בחורף",
+     "גיוס מהגרים וזרים לצמצום מחסור בכוח אדם לוחם"
+    ],
+    "forecast": [
+     "המשך גלי תקיפות מרוכזים נגד מתקני אנרגיה בערים המרכזיות",
+     "מאמץ קרקעי מוגבר להרחבת האחיזה במזרח אוקראינה"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגנה על שטח המדינה ואזרחיה מפני תקיפות אוויריות ופגיעה בתשתיות",
+     "דרישה לעמת את מוסקבה בפורומים בינלאומיים (כגון ה-G20) על המשך הלחימה",
+     "שמירה על רפורמות הנדרשות להצטרפות לאיחוד האירופי"
+    ],
+    "inferred": [
+     "שמירה על רציפות השירותים החיוניים בערים תחת תנאי חורף קשים",
+     "הרתעת רוסיה באמצעות תקיפות בעומק שטחה הריבוני"
+    ],
+    "forecast": [
+     "הגברת הלחץ על בעלות הברית לאספקת מערכות הגנה אווירית ויירוט נוספות",
+     "פינוי מוגבר של אוכלוסיות מאזורים שבהם הושבתו מערכות החימום כמו חרסון"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-11T11:40:25+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-ballistic-missiles-kyiv-dnipro-putin-annual-conference",
+    "accessed_at": "2026-12-11T11:40:25+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/",
+    "accessed_at": "2026-12-11T11:40:25+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/11/germany-wants-to-deploy-radars-capable-of-detecting-ballistic-missiles-on-nato-s-eastern-flank",
+    "accessed_at": "2026-12-11T11:40:25+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067260/",
+    "accessed_at": "2026-12-11T11:40:25+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2233595",
+    "accessed_at": "2026-12-11T11:40:25+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50364",
+    "accessed_at": "2026-12-11T11:40:25+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4194175-russia-attacks-kyiv-and-12-ukrainian-regions-overnight-with-over-150-drones-28-missiles.html",
+    "accessed_at": "2026-12-11T11:40:25+00:00"
+   }
+  ]
+ }
+}

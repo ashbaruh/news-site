@@ -350,6 +350,10 @@
 32.854
 ],
 "annopolye, ukraine": null,
+"ansariyeh, lebanon": [
+33.4103,
+35.2791
+],
 "antalya, turkey": [
 36.8866,
 30.703
@@ -2353,6 +2357,10 @@
 49.8183,
 36.0629
 ],
+"metn district, lebanon": [
+33.9336,
+35.5993
+],
 "metn, lebanon": [
 33.9097,
 35.7168
@@ -2948,6 +2956,7 @@
 24.6389,
 46.716
 ],
+"romania": null,
 "rome, italy": [
 41.8933,
 12.4829
@@ -3525,6 +3534,10 @@
 12.9995,
 44.4645
 ],
+"turbah, yemen": [
+13.0377,
+43.8949
+],
 "turkey": null,
 "tver oblast, russia": null,
 "tver, russia": [
@@ -3714,6 +3727,10 @@
 "washington, usa": [
 38.8951,
 -77.0364
+],
+"western galilee, israel": [
+32.9371,
+35.0838
 ],
 "white house, united states": [
 38.8976,
