@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-11T08:17:25+00:00",
-  "fetched_at": "2026-12-11T08:17:25+00:00"
+  "checked_at": "2026-12-11T09:17:30+00:00",
+  "fetched_at": "2026-12-11T09:17:30+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,18 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T08:17:36+00:00",
-  "fetched_at": "2026-12-11T08:17:36+00:00"
+  "checked_at": "2026-12-11T09:17:40+00:00",
+  "fetched_at": "2026-12-11T09:17:40+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "How to watch PDC World Darts Championship 2027: live stream for FREE",
+    "title_he": "איך לצפות באליפות העולם בדארטס של PDC לשנת 2027: שידור חי בחינם",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/streaming-entertainment/how-to-watch/pdc-world-darts-championship-2027-free",
+    "date": "2026-12-11T09:00:00+00:00"
+   },
    {
     "title_en": "Bowers & Wilkins 803 D5 floorstanding speakers [Australian review]",
     "title_he": "רמקולים עומדים Bowers & Wilkins 803 D5 [ביקורת אוסטרלית]",
@@ -69,39 +76,37 @@ window.DB.generated = {
     "translated_by": "google",
     "link": "https://www.whathifi.com/hi-fi/vinyl/ozzy-osbournes-final-concert-is-coming-to-4k-blu-ray-with-dolby-atmos",
     "date": "2026-12-10T15:19:43+00:00"
-   },
-   {
-    "title_en": "KEF Muo 2",
-    "title_he": null,
-    "translated_by": null,
-    "link": "https://www.whathifi.com/speakers/wireless-speakers/kef-muo-2",
-    "date": "2026-12-10T15:17:17+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T08:17:37+00:00",
-  "fetched_at": "2026-12-11T08:17:37+00:00"
+  "checked_at": "2026-12-11T09:17:42+00:00",
+  "fetched_at": "2026-12-11T09:17:42+00:00"
  },
- "generated_at": "2026-12-11T08:17:37+00:00",
+ "generated_at": "2026-12-11T09:17:42+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "ירידות בפתיחת המסחר בת\"א: המדדים המובילים יורדים במעל ל-1%",
+     "title": "ירידות בת\"א בהובלת מניות השבבים: מדד ת\"א 125 נופל ב-1.3%",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567072",
-     "date": "2026-12-11T08:00:00+00:00"
+     "date": "2026-12-11T08:48:00+00:00"
     },
     {
      "title": "טראמפ: הזמנתי את איזנקוט לבית הלבן",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567134",
-     "date": "2026-12-11T07:16:00+00:00"
+     "date": "2026-12-11T08:51:00+00:00"
     }
    ],
    "market": [
     {
-     "title": "ירידות בפתיחת המסחר בת\"א: המדדים המובילים יורדים במעל ל-1%",
+     "title": "ירידות בת\"א בהובלת מניות השבבים: מדד ת\"א 125 נופל ב-1.3%",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567072",
-     "date": "2026-12-11T08:00:00+00:00"
+     "date": "2026-12-11T08:48:00+00:00"
+    },
+    {
+     "title": "\"סוף עידן\": הכותרות המרכזיות בעולם על חילופי השלטון בישראל",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567137",
+     "date": "2026-12-11T07:53:00+00:00"
     },
     {
      "title": "הסדקים במהפכת ה-AI מתרחבים: מי ישלם את החשבון?",
@@ -119,7 +124,7 @@ window.DB.generated = {
      "date": "2026-12-11T04:45:00+00:00"
     },
     {
-     "title": "אילו עשירונים ירוויחו מההצעה לשינוי משטר המס בישראל?",
+     "title": "איזה קניון בישראל צפוי להיפתח בקרוב בשבתות?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566867",
      "date": "2026-12-11T04:44:00+00:00"
     },
@@ -199,24 +204,9 @@ window.DB.generated = {
      "date": "2026-12-09T20:02:00+00:00"
     },
     {
-     "title": "מחקר שממחיש את האיום הקוונטי דווקא עשוי להרגיע את המשקיעים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566960",
-     "date": "2026-12-09T15:51:00+00:00"
-    },
-    {
      "title": "הבורסה בתל אביב ננעלה בירידות על רקע החתימה על הסכמים קואליציוניים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566768",
      "date": "2026-12-09T15:37:00+00:00"
-    },
-    {
-     "title": "לראשונה ב-20 שנה: הנתון שחושף את עומק המשבר באיראן",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566852",
-     "date": "2026-12-09T10:05:00+00:00"
-    },
-    {
-     "title": "\"איבדנו שליטה על ה-AI\": האזהרה החריגה של נשיא מיקרוסופט",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566818",
-     "date": "2026-12-09T05:08:00+00:00"
     },
     {
      "title": "אנבידיה במוקד, מניות רבות לא נסחרו: מה קרה בלילה הארוך הראשון בוול סטריט?",
@@ -226,8 +216,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T08:17:25+00:00",
-  "fetched_at": "2026-12-11T08:17:25+00:00"
+  "checked_at": "2026-12-11T09:17:31+00:00",
+  "fetched_at": "2026-12-11T09:17:31+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1861,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T08:17:26+00:00",
-  "fetched_at": "2026-12-11T08:17:26+00:00"
+  "checked_at": "2026-12-11T09:17:32+00:00",
+  "fetched_at": "2026-12-11T09:17:32+00:00"
  },
  "tv": {
   "data": [
@@ -2627,8 +2617,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T08:17:27+00:00",
-  "fetched_at": "2026-12-11T08:17:27+00:00"
+  "checked_at": "2026-12-11T09:17:34+00:00",
+  "fetched_at": "2026-12-11T09:17:34+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2782,8 +2772,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-11T08:17:27+00:00",
-  "fetched_at": "2026-12-11T08:17:27+00:00"
+  "checked_at": "2026-12-11T09:17:34+00:00",
+  "fetched_at": "2026-12-11T09:17:34+00:00"
  },
  "ai": {
   "data": {
@@ -2835,15 +2825,22 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 601,
+     "likes": 603,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 121,
+     "likes": 122,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
+    },
+    {
+     "title": "CellGemma Perturbation Studio",
+     "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
+     "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
+     "likes": 216,
+     "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "Полное руководство по обучению MoE (RU)",
@@ -2851,13 +2848,6 @@ window.DB.generated = {
      "desc_he": "תרגום רוסי של מדריך HF להדרכת מודלים של MoE",
      "likes": 93,
      "link": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru"
-    },
-    {
-     "title": "CellGemma Perturbation Studio",
-     "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
-     "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 215,
-     "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "Qwen4 WebGPU",
@@ -2877,14 +2867,14 @@ window.DB.generated = {
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 3954,
+     "likes": 3955,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T08:17:35+00:00",
-  "fetched_at": "2026-12-11T08:17:35+00:00"
+  "checked_at": "2026-12-11T09:17:40+00:00",
+  "fetched_at": "2026-12-11T09:17:40+00:00"
  },
  "abroad": {
   "data": {
@@ -2990,15 +2980,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "קאמבק של דיא סבע לנבחרת ישראל? \"הסיטואציה בלתי אפשרית\"",
-     "link": "https://sports.walla.co.il/item/3879072",
-     "date": "2026-12-10T08:46:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דיא סבע"
-     ]
-    },
-    {
      "title": "\"גם פורטלנד לא חשבה שדני אבדיה יהיה כל כך טוב\". אז מה צריך לשפר?",
      "link": "https://sports.walla.co.il/item/3879060",
      "date": "2026-12-10T06:57:00+00:00",
@@ -3023,6 +3004,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דניאל פרץ"
+     ]
+    },
+    {
+     "title": "כוכב ה-NBA החמיא לדני אבדיה: \"משחק ברמה של MVP כרגע\"",
+     "link": "https://sports.walla.co.il/item/3878924",
+     "date": "2026-12-08T17:35:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3226,8 +3216,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-11T08:17:30+00:00",
-  "fetched_at": "2026-12-11T08:17:30+00:00"
+  "checked_at": "2026-12-11T09:17:37+00:00",
+  "fetched_at": "2026-12-11T09:17:37+00:00"
  },
  "idf": {
   "data": [
@@ -3257,8 +3247,9 @@ window.DB.generated = {
     "date": "2026-12-08T19:48:13+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-11T08:17:31+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-11T09:17:37+00:00",
   "fetched_at": "2026-12-11T08:17:31+00:00"
  },
  "feed_health": {
@@ -3266,44 +3257,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-11T08:00:00+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "newest": "2026-12-11T08:51:00+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-11T08:00:00+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "newest": "2026-12-11T08:48:00+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-10T21:00:00+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "newest": "2026-12-11T07:53:00+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-11T06:00:00+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-11T07:21:00+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-11T07:50:00+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "newest": "2026-12-11T10:00:00+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-11T08:05:00+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "newest": "2026-12-11T09:07:00+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3315,41 +3306,41 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-10T17:06:40+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-11T07:35:45+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "newest": "2026-12-11T08:45:08+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-10T20:30:15+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-11T03:54:59+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "newest": "2026-12-11T09:00:00+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-10T12:02:05+00:00",
-    "seen_at": "2026-12-11T08:17:37+00:00",
+    "seen_at": "2026-12-11T09:17:42+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-11T08:17:37+00:00"
+  "checked_at": "2026-12-11T09:17:42+00:00"
  },
  "health_news": {
   "data": [
@@ -3505,7 +3496,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T08:17:31+00:00",
-  "fetched_at": "2026-12-11T08:17:31+00:00"
+  "checked_at": "2026-12-11T09:17:37+00:00",
+  "fetched_at": "2026-12-11T09:17:37+00:00"
  }
 };
