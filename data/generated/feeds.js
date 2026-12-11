@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-11T06:17:15+00:00",
-  "fetched_at": "2026-12-11T06:17:15+00:00"
+  "checked_at": "2026-12-11T07:17:20+00:00",
+  "fetched_at": "2026-12-11T07:17:20+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T06:17:27+00:00",
-  "fetched_at": "2026-12-11T06:17:27+00:00"
+  "checked_at": "2026-12-11T07:17:27+00:00",
+  "fetched_at": "2026-12-11T07:17:27+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T06:17:28+00:00",
-  "fetched_at": "2026-12-11T06:17:28+00:00"
+  "checked_at": "2026-12-11T07:17:28+00:00",
+  "fetched_at": "2026-12-11T07:17:28+00:00"
  },
- "generated_at": "2026-12-11T06:17:28+00:00",
+ "generated_at": "2026-12-11T07:17:28+00:00",
  "globes": {
   "data": {
    "top": [
@@ -99,14 +99,34 @@ window.DB.generated = {
    ],
    "market": [
     {
-     "title": "יום אדום בוול סטריט: הנאסד\"ק וה-S&P 500 צנחו ביותר מ-2.5%",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566970",
-     "date": "2026-12-10T21:00:00+00:00"
+     "title": "הסדקים במהפכת ה-AI מתרחבים: מי ישלם את החשבון?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567136",
+     "date": "2026-12-11T06:17:00+00:00"
+    },
+    {
+     "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567072",
+     "date": "2026-12-11T05:14:00+00:00"
+    },
+    {
+     "title": "החברה שהבהילה את וול סטריט הוקמה לפני כשנתיים ומעולם לא הרוויחה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567132",
+     "date": "2026-12-11T04:48:00+00:00"
+    },
+    {
+     "title": "\"ברכה וגם ביזנס\": הרוכש של אייס וביתילי מסביר למה הוא לא פותח בשבת",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567062",
+     "date": "2026-12-11T04:45:00+00:00"
     },
     {
      "title": "אילו עשירונים ירוויחו מההצעה לשינוי משטר המס בישראל?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566867",
-     "date": "2026-12-10T16:39:00+00:00"
+     "date": "2026-12-11T04:44:00+00:00"
+    },
+    {
+     "title": "יום אדום בוול סטריט: נאסד\"ק צנח ב-3%, S&P 500 ב-2.7%",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001566970",
+     "date": "2026-12-10T21:00:00+00:00"
     },
     {
      "title": "יו\"ר הפד שטראמפ בחר לא רוקד לפי החליל שלו",
@@ -179,11 +199,6 @@ window.DB.generated = {
      "date": "2026-12-09T20:02:00+00:00"
     },
     {
-     "title": "קרפור העולמית בולמת את ההנפקה בישראל",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566977",
-     "date": "2026-12-09T18:40:00+00:00"
-    },
-    {
      "title": "מחקר שממחיש את האיום הקוונטי דווקא עשוי להרגיע את המשקיעים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566960",
      "date": "2026-12-09T15:51:00+00:00"
@@ -192,11 +207,6 @@ window.DB.generated = {
      "title": "הבורסה בתל אביב ננעלה בירידות על רקע החתימה על הסכמים קואליציוניים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566768",
      "date": "2026-12-09T15:37:00+00:00"
-    },
-    {
-     "title": "כדור השלג של חיים כצמן: ג'י סיטי מתחת לשווי של מיליארד שקל, והאג\"ח בתשואות זבל",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566854",
-     "date": "2026-12-09T12:24:00+00:00"
     },
     {
      "title": "לראשונה ב-20 שנה: הנתון שחושף את עומק המשבר באיראן",
@@ -216,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T06:17:16+00:00",
-  "fetched_at": "2026-12-11T06:17:16+00:00"
+  "checked_at": "2026-12-11T07:17:21+00:00",
+  "fetched_at": "2026-12-11T07:17:21+00:00"
  },
  "ifa": {
   "data": [
@@ -1861,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T06:17:17+00:00",
-  "fetched_at": "2026-12-11T06:17:17+00:00"
+  "checked_at": "2026-12-11T07:17:21+00:00",
+  "fetched_at": "2026-12-11T07:17:21+00:00"
  },
  "tv": {
   "data": [
@@ -2575,8 +2585,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-11T06:17:18+00:00",
-  "fetched_at": "2026-12-11T06:17:18+00:00"
+  "checked_at": "2026-12-11T07:17:22+00:00",
+  "fetched_at": "2026-12-11T07:17:22+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2730,8 +2740,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-11T06:17:18+00:00",
-  "fetched_at": "2026-12-11T06:17:18+00:00"
+  "checked_at": "2026-12-11T07:17:22+00:00",
+  "fetched_at": "2026-12-11T07:17:22+00:00"
  },
  "ai": {
   "data": {
@@ -2744,26 +2754,25 @@ window.DB.generated = {
      "title": "\"רוצה לעלות אליי לראות מה בניתי בקלוד?\""
     },
     {
-     "source": "Google",
-     "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-     "date": "2026-12-10T17:00:00+00:00",
+     "source": "Google DeepMind",
+     "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+     "date": "2026-12-10T17:06:40+00:00",
      "launch": false,
-     "title_en": "New updates to SynthID Detector",
-     "title_he": "עדכונים חדשים לגלאי SynthID",
-     "translated_by": "google"
+     "title_en": "Accurate, robust transcription for real-world audio",
+     "title_he": "תמלול מדויק ואמין של אודיו מהעולם האמיתי",
+     "translated_by": "mymemory"
     }
    ],
-   "candidates": 14,
+   "candidates": 16,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind"
+    "Anthropic"
    ],
    "tools": [
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 764,
+     "likes": 766,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2802,18 +2811,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
+     "title": "Qwen4 WebGPU",
+     "desc_en": "Run Qwen4-35B-A3B entirely locally in your browser on WebGPU",
+     "desc_he": "הפעל את Qwen4-35B-A3B באופן מקומי לחלוטין בדפדפן שלך ב-WebGPU",
+     "likes": 103,
+     "link": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU"
+    },
+    {
      "title": "Полное руководство по обучению MoE (RU)",
      "desc_en": "Русский перевод руководства HF по обучению MoE-моделей",
      "desc_he": "תרגום רוסי של מדריך HF להדרכת מודלים של MoE",
      "likes": 93,
      "link": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru"
-    },
-    {
-     "title": "Qwen4 WebGPU",
-     "desc_en": "Run Qwen4-35B-A3B entirely locally in your browser on WebGPU",
-     "desc_he": "הפעל את Qwen4-35B-A3B באופן מקומי לחלוטין בדפדפן שלך ב-WebGPU",
-     "likes": 102,
-     "link": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU"
     },
     {
      "title": "pi-H3",
@@ -2832,8 +2841,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-11T06:17:26+00:00",
-  "fetched_at": "2026-12-11T06:17:26+00:00"
+  "checked_at": "2026-12-11T07:17:27+00:00",
+  "fetched_at": "2026-12-11T07:17:27+00:00"
  },
  "abroad": {
   "data": {
@@ -2903,15 +2912,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "26 דקות לגלוך, אייאקס נכנעה 2:0 לסט. טרוידן",
-     "link": "https://www.one.co.il/Article/541276.html?ref=rss",
-     "date": "2026-12-10T20:00:00+00:00",
-     "source": "ONE",
-     "players": [
-      "אוסקר גלוך"
-     ]
-    },
-    {
      "title": "90 דק' לחלאילי, 2:2 לפאלאס בליגה האירופית",
      "link": "https://www.one.co.il/Article/541295.html?ref=rss",
      "date": "2026-12-10T17:45:00+00:00",
@@ -2969,6 +2969,15 @@ window.DB.generated = {
      "title": "כוכב ה-NBA החמיא לדני אבדיה: \"משחק ברמה של MVP כרגע\"",
      "link": "https://sports.walla.co.il/item/3878924",
      "date": "2026-12-08T17:35:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
+    {
+     "title": "\"לפעמים צריך להעמיד את דני אבדיה במקום ולהבהיר לו - אנחנו לא עושים את זה\"",
+     "link": "https://sports.walla.co.il/item/3878901",
+     "date": "2026-12-08T15:22:00+00:00",
      "source": "וואלה",
      "players": [
       "דני אבדיה"
@@ -3175,8 +3184,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-11T06:17:21+00:00",
-  "fetched_at": "2026-12-11T06:17:21+00:00"
+  "checked_at": "2026-12-11T07:17:24+00:00",
+  "fetched_at": "2026-12-11T07:17:24+00:00"
  },
  "idf": {
   "data": [
@@ -3206,8 +3215,9 @@ window.DB.generated = {
     "date": "2026-12-08T19:18:37+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-11T06:17:22+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-11T07:17:24+00:00",
   "fetched_at": "2026-12-11T06:17:22+00:00"
  },
  "feed_health": {
@@ -3215,44 +3225,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-11T05:36:00+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "newest": "2026-12-11T06:17:00+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-10T21:00:00+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "newest": "2026-12-11T06:17:00+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-10T16:53:00+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-11T06:00:00+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-10T22:54:00+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-11T07:30:00+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "newest": "2026-12-11T07:50:00+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-11T06:11:00+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "newest": "2026-12-11T06:51:00+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3264,31 +3274,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-10T17:06:40+00:00",
-    "seen_at": "2026-12-11T05:17:22+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-10T16:55:40+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-10T20:30:15+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-11T03:54:59+00:00",
-    "seen_at": "2026-12-11T06:17:28+00:00",
+    "seen_at": "2026-12-11T07:17:28+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3298,7 +3308,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-11T06:17:28+00:00"
+  "checked_at": "2026-12-11T07:17:28+00:00"
  },
  "health_news": {
   "data": [
@@ -3453,8 +3463,9 @@ window.DB.generated = {
     "date": "2026-11-24T19:32:21+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-11T06:17:22+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-11T07:17:24+00:00",
   "fetched_at": "2026-12-11T06:17:22+00:00"
  }
 };
