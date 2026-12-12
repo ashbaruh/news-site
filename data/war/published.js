@@ -470,185 +470,80 @@ window.DB.war_published = {
   }
  },
  "iran": {
-  "draft": "drafts/iran/2026-12-12T0340__iran-202612120340.json",
+  "draft": "drafts/iran/2026-12-12T1717__iran-202612121717.json",
   "analysis": {
    "contract_version": 1,
    "arena": "iran",
-   "generated_at": "2026-12-12T03:40:27+00:00",
+   "generated_at": "2026-12-12T17:17:24+00:00",
    "window": {
-    "from": "2026-12-11T03:40:27+00:00",
-    "to": "2026-12-12T03:40:27+00:00"
+    "from": "2026-12-11T17:17:24+00:00",
+    "to": "2026-12-12T17:17:24+00:00"
    },
    "model": {
-    "name": "gemini-3.7-flash",
-    "run_id": "iran-202612120340"
+    "name": "gemini-3.8-flash",
+    "run_id": "iran-202612121717"
    },
-   "summary": "העימות בין איראן לבין ארה\"ב וישראל מתאפיין בהמשך לחימה ישירה, הכוללת סגר ימי אמריקני מתמשך בים הערבי וטענות איראניות ליירוט כלי טיס של ארה\"ב. הזירה הימית במצר הורמוז מתוחה עם תקריות ירי ואיומים מצד איראן על נתיבי השיט, לצד סגירת מעברי גבול מצידה של עיראק. בישראל חל חילוף שלטוני המלווה בדיונים על נחיצות תקיפה מיידית באיראן, בעוד המשטר בטהראן מתמודד עם השלכות תשתיתיות ונזקים כלכליים של המלחמה.",
+   "summary": "העימות בין איראן לבין ארצות הברית וישראל מתמקד בלחץ כלכלי ומצור ימי אמריקני שפגעו ביצוא הנפט, לצד משבר אנרגיה פנימי חמור ברפובליקה האסלאמית. בישראל נכנסה הנהגה חדשה שמגדירה את הפלת המשטר כיעד מרכזי אך שוקלת את עיתוי הפעולות הצבאיות והאפשרות להסדר הוצאת האורניום. במקביל, שלוחותיה של איראן באזור ממשיכות בשיגורים ופעולות תקיפה בים האדום ובחצי האי ערב.",
    "fronts": [
     {
-     "name": "מצר הורמוז והמפרץ",
-     "status": "מתיחות ביטחונית גבוהה ואיומים על ספינות סוחר לצד פגיעה במכלית"
+     "name": "המצור הימי והסנקציות הכלכליות נגד איראן",
+     "status": "ארה\"ב מפעילה מצור ימי שעצר את ייצוא הנפט לסין, והקונגרס השאיר חופש פעולה התקפי לממשל"
     },
     {
-     "name": "המערכה הימית מול ארה\"ב",
-     "status": "אכיפת מצור ימי פעיל של צבא ארה\"ב והסטת עשרות כלי שיט מסחריים"
+     "name": "הזירה הפנימית והאנרגטית באיראן",
+     "status": "משבר אנרגיה חמור הוביל להשבתת מוסדות חינוך וממשל, במקביל למאמצי שיקום חלקיים של מתקני גז שנפגעו במלחמה"
     },
     {
-     "name": "הזירה האווירית בדרום איראן",
-     "status": "הפלת כטבמים על פי טענות איראניות"
+     "name": "החזית הישראלית מול איראן",
+     "status": "הצהרות בירושלים על חתירה לסיום שלטון המשטר בטהראן מול הימנעות מהחלטה על תקיפה מיידית"
+    },
+    {
+     "name": "שלוחות איראן בתימן והמפרץ",
+     "status": "החות'ים תוקפים יעדים של משמר החופים בתימן ומשגרים טילים וכטב\"מים לעבר ערב הסעודית"
     },
     {
      "name": "ציר עיראק-איראן",
-     "status": "צעדי הגבלה עיראקיים על הגבול וסגירת מעברים תחת לחץ אמריקני"
+     "status": "עיראק סוגרת מעברי גבול באזור כורדיסטן תחת לחץ אמריקני להגבלת מיליציות פרו-איראניות"
     }
    ],
    "events": [
     {
-     "id": "IRAN-12120340-01",
-     "title": "פגיעת קליע לא מזוהה במכלית במצר הורמוז",
-     "summary": "מכלית שיצאה ממצר הורמוז נפגעה מקליע לא ידוע מול חופי עומאן, לא דווח על נפגעים או נזק סביבתי.",
-     "axis": "איראן - שיט בינלאומי",
+     "id": "IRAN-12121717-01",
+     "title": "השבתת מוסדות באיראן בעקבות משבר אנרגיה ונזקי מלחמה",
+     "summary": "רשויות השלטון באיראן השביתו בתי ספר, אוניברסיטאות ומשרדי ממשלה עקב מחסור חריף בגז וחשמל, הנובע מפגיעות מלחמה בסנקציות.",
+     "axis": "איראן - פנים ומערב",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-12T00:45:45+00:00",
-     "last_update_at": "2026-12-12T00:45:45+00:00",
-     "what_is_not_verified": "זהות הקליע והגורם ששיגר אותו אינם ידועים",
+     "occurred_at": "2026-12-11T20:46:33+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-11T20:46:33+00:00",
+     "last_update_at": "2026-12-12T17:02:40+00:00",
+     "what_is_not_verified": "היקף ההשפעה המדויק על משק האנרגיה ומשך ההשבתות",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
+       "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says",
-       "published_at": "2026-12-12T00:45:45+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ח'סב, עומאן",
-       "lat": 26.1841,
-       "lon": 56.247
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+       "published_at": "2026-12-12T17:02:40+00:00"
       },
       {
-       "name": "מצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12120340-02",
-     "title": "הפלת כטבמים אמריקניים בדרום איראן",
-     "summary": "משמרות המהפכה הודיעו כי יירטו שלושה כטבמי תקיפה מתקדמים של ארצות הברית בדרום המדינה.",
-     "axis": "איראן - ארה\"ב",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T22:15:36+00:00",
-     "last_update_at": "2026-12-11T22:15:36+00:00",
-     "what_is_not_verified": "אין אימות עצמאי להפלת הכטבמים מעבר לטענת משמרות המהפכה",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
+       "source_id": "src_ynet",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-it-downed-us-drones-southern-iran",
-       "published_at": "2026-12-11T22:15:36+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12120340-03",
-     "title": "אכיפת סגר ימי אמריקני על איראן",
-     "summary": "פיקוד המרכז האמריקני הודיע כי הסיט 170 כלי שיט מסחריים מאז החלת הסגר הימי ביולי.",
-     "axis": "איראן - ארה\"ב",
-     "claim_type": "data",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-12T00:01:18+00:00",
-     "last_update_at": "2026-12-12T00:01:18+00:00",
-     "what_is_not_verified": "אין אימות עצמאי לנתוני ההסטה של פיקוד המרכז",
-     "is_new_in_window": true,
-     "reports": [
+       "url": "https://www.ynet.co.il/news/article/hjallcql7l",
+       "published_at": "2026-12-12T16:20:15+00:00"
+      },
       {
-       "source_id": "src_mee",
-       "source_root_id": "fh_3058d60e815e3182",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-claims-170-vessels-redirected-during-iran-naval-blockade",
-       "published_at": "2026-12-12T00:01:18+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "הים הערבי",
-       "lat": 20.0,
-       "lon": 65.0
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12120340-04",
-     "title": "איום איראני לחסימת מצר הורמוז לספינות הפוקדות נמלים בישראל",
-     "summary": "רשות מצר המפרץ של איראן הודיעה כי ספינות שיעגנו בישראל מינואר 2027 לא יורשו לעבור במצר הורמוז למשך שנתיים.",
-     "axis": "איראן - ישראל",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T02:43:32+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T02:43:32+00:00",
-     "last_update_at": "2026-12-11T03:40:27+00:00",
-     "what_is_not_verified": "מידת יכולת האכיפה בפועל של האיסור המתוכנן",
-     "is_new_in_window": false,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
+       "source_id": "src_iranintl",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50363",
-       "published_at": "2026-12-11T02:43:32+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12120340-05",
-     "title": "השבתת מוסדות באיראן בעקבות משבר אנרגיה ונזקי מלחמה",
-     "summary": "הרשויות באיראן הכריזו על ימי השבתה למערכת החינוך ולמוסדות ציבוריים עקב מחסור בגז שמקורו בנזקי מלחמה ועיצומים.",
-     "axis": "איראן - פנים",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T14:27:28+00:00",
-     "last_update_at": "2026-12-11T20:46:33+00:00",
-     "what_is_not_verified": "היקף ההשפעה המדויק של נזקי המלחמה מול גורמי מזג האוויר",
-     "is_new_in_window": true,
-     "reports": [
+       "url": "https://www.iranintl.com/en/202612121794",
+       "published_at": "2026-12-12T09:22:45+00:00"
+      },
       {
        "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
        "url": "https://www.al-monitor.com/originals/2026/12/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread",
        "published_at": "2026-12-11T20:46:33+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread",
-       "published_at": "2026-12-11T20:32:13+00:00"
-      },
-      {
-       "source_id": "src_france24",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
-       "published_at": "2026-12-11T14:27:28+00:00"
       }
      ],
      "places": [
@@ -660,52 +555,209 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "IRAN-12120340-06",
-     "title": "דיוני חפיפה בישראל בנושא תקיפה באיראן",
-     "summary": "נתניהו הפעיל לחץ על איזנקוט לבצע תקיפה מיידית באיראן, אך ראש הממשלה הנכנס לא השתכנע מהצורך המיידי לפעולה כזו.",
-     "axis": "ישראל - איראן",
+     "id": "IRAN-12121717-02",
+     "title": "מנהיג איראן מוג'תבא ח'אמנאי דחה פניות לקבלת תואר סמכות הלכתית עליונה",
+     "summary": "המנהיג העליון של איראן פרסם הודעה לפיה הוא מסרב לקבל על עצמו את מעמד המראג' א-תקליד, בציינו כי ישנם חכמי דת בכירים וראויים אחרים.",
+     "axis": "איראן - פנים",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "occurred_at": "2026-12-12T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-11T14:16:14+00:00",
-     "last_update_at": "2026-12-12T02:15:33+00:00",
-     "what_is_not_verified": "פרטי השיחות הסגורות מבוססים על הדלפות עיתונאיות ולא על הודעה רשמית",
+     "first_reported_at": "2026-12-12T15:46:31+00:00",
+     "last_update_at": "2026-12-12T16:57:05+00:00",
+     "what_is_not_verified": "המניעים הפוליטיים המלאים מאחורי ההחלטה והשפעתה על יציבות שלטונו",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
+       "source_id": "src_tg_carmel",
+       "source_root_id": "fh_ffc5d1681fc10377",
+       "url": "https://t.me/alexmehacarmel/50419",
+       "published_at": "2026-12-12T16:57:05+00:00"
+      },
+      {
+       "source_id": "src_irna",
+       "source_root_id": "fh_ffc5d1681fc10377",
+       "url": "https://en.irna.ir/news/86347961/Leader-says-would-not-accept-Marja-iyyah-responsibility",
+       "published_at": "2026-12-12T16:10:44+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "fh_ffc5d1681fc10377",
+       "url": "https://www.al-monitor.com/originals/2026/12/irans-khamenei-rejects-calls-act-top-shiite-muslim-authority-state-media-reports",
+       "published_at": "2026-12-12T15:46:31+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "טהראן, איראן",
+       "lat": 35.6893,
+       "lon": 51.3896
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12121717-03",
+     "title": "הצהרות בישראל על הגדרת הפלת המשטר האיראני כיעד מרכזי",
+     "summary": "סגנית שר החוץ של ישראל ציינה בראיון כי ראש הממשלה הנכנס איזנקוט קבע שקץ המשטר בטהראן הוא המטרה החשובה ביותר, בעוד הערכות אחרות מצביעות על ריסון בנוגע לתקיפה מיידית.",
+     "axis": "ישראל - איראן",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-12T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-12T00:55:00+00:00",
+     "last_update_at": "2026-12-12T16:34:01+00:00",
+     "what_is_not_verified": "המדיניות המבצעית והצבאית המעשית שתינקט בפועל להשגת יעד זה",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/handover-meeting-netanyahu-urges-eisenkot-attack-iran-immediately",
-       "published_at": "2026-12-12T02:15:33+00:00"
+       "url": "https://t.me/abualiexpress/135175",
+       "published_at": "2026-12-12T16:34:01+00:00"
+      },
+      {
+       "source_id": "src_israelhayom",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.israelhayom.co.il/news/geopolitics/article/22049099",
+       "published_at": "2026-12-12T16:30:13+00:00"
       },
       {
        "source_id": "src_iranintl",
        "source_root_id": "or_unknown_origin",
        "url": "https://www.iranintl.com/en/202612112068",
-       "published_at": "2026-12-11T19:46:11+00:00"
-      },
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/politics/article/22045822",
-       "published_at": "2026-12-11T14:16:14+00:00"
+       "published_at": "2026-12-12T00:55:00+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "IRAN-12120340-07",
-     "title": "סגירת מעברי גבול בין עיראק לאיראן",
-     "summary": "עיראק החלה בסגירת מעברי גבול עם איראן באזור כורדיסטן, פעולה שבאיראן מפרשים כלחץ בהובלה אמריקנית.",
-     "axis": "איראן - עיראק / ארה\"ב",
+     "id": "IRAN-12121717-04",
+     "title": "הסגר הימי האמריקני חסם את יצוא הנפט של איראן לסין",
+     "summary": "שר האוצר של ארצות הברית הודיע כי המצור הימי האמריקני הביא לקטיעה מוחלטת של משלוחי הנפט מאיראן לסין.",
+     "axis": "ארה\"ב - איראן",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-12T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-12T15:17:13+00:00",
+     "last_update_at": "2026-12-12T15:17:13+00:00",
+     "what_is_not_verified": "האם היקף היצוא האיראני לסין אכן ירד לאפס באופן מלא",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "fh_9567097735dfd65e",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-no-longer-exporting-oil-china-says-us-treasury-secretary",
+       "published_at": "2026-12-12T15:17:13+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12121717-05",
+     "title": "שיקום מחצית מיכולת ייצור הגז באיראן שניזוקה במלחמה",
+     "summary": "בכיר בחברת הגז הלאומית של איראן דיווח כי כ-50 אחוזים מכושר ייצור הגז שנפגע מאז תחילת הלחימה בפברואר הוחזרו לפעילות.",
+     "axis": "איראן - מערב",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-12T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-12T13:50:43+00:00",
+     "last_update_at": "2026-12-12T13:50:43+00:00",
+     "what_is_not_verified": "נתוני השיקום המדויקים בשטח שלא אומתו באופן בלתי תלוי",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/50-percent-irans-gas-production-capacity-restored-after-damage-during",
+       "published_at": "2026-12-12T13:50:43+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12121717-06",
+     "title": "תקיפת כטב\"מים חות'ית נגד מפקדת משמר החופים בתימן עקב סיכול הברחות נשק איראני",
+     "summary": "כוחות החות'ים שיגרו כטב\"מים מתאבדים לעבר מפקדת משמר החופים בעדן וגרמו לנפגעים, יומיים לאחר שנתפסה ספינה שנחשדה בהברחת אמצעי לחימה מאיראן.",
+     "axis": "תימן - שלוחות איראן",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T17:25:59+00:00",
+     "occurred_at": "2026-12-12T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-12T13:04:13+00:00",
+     "last_update_at": "2026-12-12T15:24:14+00:00",
+     "what_is_not_verified": "מספר הנפגעים והנעדרים הסופי בתקיפה",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-coastguard-seizes-another-another-tanker-gulf-aden-after-four",
+       "published_at": "2026-12-12T15:24:14+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-explosions-reported-yemens-aden-fighting-houthis-escalates",
+       "published_at": "2026-12-12T13:04:13+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "עדן, תימן",
+       "lat": 12.7896,
+       "lon": 45.0285
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12121717-07",
+     "title": "יירוט טילים וכטב\"מים של החות'ים שכוונו לריאד",
+     "summary": "הקואליציה בראשות סעודיה הודיעה כי יירטה טילים בליסטיים וכטב\"מים ששוגרו על ידי החות'ים לעבר בירת הממלכה.",
+     "axis": "שלוחות איראן - המפרץ",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T21:46:31+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T21:46:31+00:00",
+     "last_update_at": "2026-12-12T00:30:24+00:00",
+     "what_is_not_verified": "מספר הטילים והכטב\"מים המדויק ששוגרו ויורטו",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-riyadh",
+       "published_at": "2026-12-12T00:30:24+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+       "published_at": "2026-12-11T21:46:31+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ריאד, ערב הסעודית",
+       "lat": 24.6389,
+       "lon": 46.716
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12121717-08",
+     "title": "סגירת מעברי הגבול בין עיראק לאיראן באזור כורדיסטן",
+     "summary": "ממשלת עיראק הודיעה על סגירת מעברי גבול עם איראן ואיטום קטעי גבול בטענה של מאבק בהברחות, מהלך שנתפס בטהראן כלחץ אמריקני.",
+     "axis": "עיראק - איראן - ארה\"ב",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
      "is_ongoing": true,
      "first_reported_at": "2026-12-11T17:25:59+00:00",
      "last_update_at": "2026-12-11T17:25:59+00:00",
-     "what_is_not_verified": "מידת המעורבות האמריקנית הישירה בהחלטה העיראקית",
+     "what_is_not_verified": "מידת התיאום הישיר בין הממשל האמריקני לממשלת בגדאד בנוגע לסגירה",
      "is_new_in_window": true,
      "reports": [
       {
@@ -716,36 +768,13 @@ window.DB.war_published = {
       }
      ],
      "places": []
-    },
-    {
-     "id": "IRAN-12120340-08",
-     "title": "הערכת סבא\"א לגבי מצב תוכנית הגרעין האיראנית",
-     "summary": "מנכ\"ל סוכנות האנרגיה האטומית טען כי התקיפות שהחלו בפברואר לא פגעו מהותית בתוכנית הגרעין וכי המגעים לפינוי האורניום הוקפאו.",
-     "axis": "איראן - ישראל / ארה\"ב",
-     "claim_type": "assessment",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T16:46:17+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T16:46:17+00:00",
-     "last_update_at": "2026-12-11T16:46:17+00:00",
-     "what_is_not_verified": "סטטוס המגעים בפועל ומצב מתקני הגרעין במדויק",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046254",
-       "published_at": "2026-12-11T16:46:17+00:00"
-      }
-     ],
-     "places": []
     }
    ],
    "not_verified": [
-    "מקור הקליע שפגע במכלית ליד מצר הורמוז",
-    "טענת משמרות המהפכה בדבר יירוט שלושה כטבמים אמריקניים מדגם דרקון אדום",
-    "הדיווחים על חילופי הדברים המדויקים בשיחת החפיפה בין נתניהו לאיזנקוט",
-    "ההקפאה המלאה של המגעים לפינוי האורניום המועשר מאיראן"
+    "טענת שר האוצר האמריקני על קטיעה מוחלטת של כלל יצוא הנפט האיראני לסין",
+    "מידת ההתקדמות בשיקום 50 אחוזים מכושר ייצור הגז באיראן",
+    "מספר הנפגעים וההרוגים המדויק בתקיפת החות'ים על מפקדת משמר החופים בעדן",
+    "ההערכות וההדלפות לגבי עמדותיו של איזנקוט בנוגע להסדר פינוי האורניום המועשר או תקיפה באיראן"
    ],
    "map": {
     "confidence": "medium",
@@ -767,123 +796,144 @@ window.DB.war_published = {
     {
      "actor": "איראן",
      "declared": [
-      "שמירה על גבולות המדינה והגנה על הריבונות הטריטוריאלית מפני תוקפנות",
-      "איסור מעבר במצר הורמוז לספינות שסוחרות עם נמלים ישראליים"
+      "המשך שמירה על הנהגת המהפכה תוך הפרדת הסמכות ההלכתית העליונה",
+      "שיקום תשתיות האנרגיה ומתקני הגז שנפגעו בלחימה"
      ],
      "inferred": [
-      "הפעלת לחץ כלכלי וביטחוני במרחב הימי כדי לסדוק את הסגר האמריקני",
-      "בלימת שחיקת השפעתה הפוליטית והביטחונית בשטחי עיראק"
+      "שימור הכלכלה והיציבות הפנימית מול לחץ סנקציות ומצור ימי",
+      "שמירה על נתיבי הברחה והשפעה אזורית דרך עיראק ותימן"
      ],
      "forecast": [
-      "המשך ניסיונות תקיפה ושיבוש של כלי שיט במצר הורמוז ובסביבתו",
-      "החרפת אמצעי החיסכון וההשבתות במשק המקומי עקב המחסור בדלקים"
+      "המשך התמודדות עם תסיסה חברתית בשל קריסת תשתיות החשמל והחימום",
+      "ניסיונות לעקוף את המצור הימי באמצעות נתיבים חלופיים"
      ]
     },
     {
      "actor": "ארצות הברית",
      "declared": [
-      "אכיפת סגר ימי הדוק ומניעת מעבר כלי שיט להבטחת הציות להנחיות",
-      "הגבלת גישת מפעלי תעשייה באיראן להון ולחומרי גלם"
+      "חסימת הכנסות הנפט של איראן וניתוק קשרי הסחר שלה עם סין",
+      "דרישה מעיראק לפרק מנשקן מיליציות הנתמכות בידי טהראן"
      ],
      "inferred": [
-      "החלשת יכולתה הכלכלית והצבאית של איראן מבלי להגיע להכרעה יבשתית כוללת",
-      "ניתוק הקשרים הכלכליים והביטחוניים בין בגדאד לטהראן"
+      "הפעלת מקסימום לחץ כלכלי ותשתיותי כדי לערער את יציבות המשטר האיראני",
+      "הימנעות זמנית מהסלמה צבאית רחבה תוך השארת אופציות התקפיות פתוחות"
      ],
      "forecast": [
-      "המשך פעילות אכיפה ימית מוגברת בים הערבי ובמפרץ",
-      "הפעלת סנקציות ממוקדות נוספות על מפרי עיצומים ורשתות הברחה"
+      "החרפת הסנקציות על נתיבי סחר ורשתות פיננסיות המסייעות לטהראן",
+      "הגברת הלחץ הדיפלומטי על מדינות האזור לחסום הברחות איראניות"
      ]
     },
     {
      "actor": "ישראל",
      "declared": [
-      "שמירה על יכולת הרתעה והגנה עצמית מול איומים אזוריים"
+      "הגדרת הפלת המשטר האיראני כמטרה עליונה",
+      "הרתעת גורמים עוינים תוך הדגשת נכונות הממשלה החדשה להגן על המדינה"
      ],
      "inferred": [
-      "שימור אופציית הפעולה הצבאית נגד פרויקט הגרעין האיראני תוך בחינת עיתויה",
-      "המשך תיאום אסטרטגי הדוק עם פיקוד המרכז של צבא ארה\"ב"
+      "בחינת חלופות מדיניות לצמצום איום הגרעין, לרבות הוצאת האורניום המועשר, לפני פנייה לאופציה צבאית",
+      "חתירה לבידוד אזורי של איראן תוך קידום הסכמים עם סעודיה"
      ],
      "forecast": [
-      "המשך היערכות ביטחונית גבוהה מחשש להתלקחות מחודשת עם טהראן",
-      "שקילה מחדש של מועד המהלכים הצבאיים הישירים תחת הממשל החדש"
+      "תיאום הדוק עם הממשל האמריקני לגבי מנופי הלחץ על טהראן",
+      "שמירה על כוננות לפעולה צבאית באם ייכשלו מנגנוני הלחץ האחרים"
      ]
     }
    ],
    "sources_cited": [
     {
+     "source_id": "src_aljazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+     "accessed_at": "2026-12-12T17:17:24+00:00"
+    },
+    {
      "source_id": "src_almonitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread",
-     "accessed_at": "2026-12-12T03:40:27+00:00"
+     "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+     "accessed_at": "2026-12-12T17:17:24+00:00"
     },
     {
      "source_id": "src_france24",
      "url": "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran",
-     "accessed_at": "2026-12-12T03:40:27+00:00"
+     "accessed_at": "2026-12-12T17:17:24+00:00"
     },
     {
      "source_id": "src_iranintl",
      "url": "https://www.iranintl.com/en/202612112068",
-     "accessed_at": "2026-12-12T03:40:27+00:00"
+     "accessed_at": "2026-12-12T17:17:24+00:00"
+    },
+    {
+     "source_id": "src_irna",
+     "url": "https://en.irna.ir/news/86347961/Leader-says-would-not-accept-Marja-iyyah-responsibility",
+     "accessed_at": "2026-12-12T17:17:24+00:00"
     },
     {
      "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046254",
-     "accessed_at": "2026-12-12T03:40:27+00:00"
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22049099",
+     "accessed_at": "2026-12-12T17:17:24+00:00"
     },
     {
      "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/handover-meeting-netanyahu-urges-eisenkot-attack-iran-immediately",
-     "accessed_at": "2026-12-12T03:40:27+00:00"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-explosions-reported-yemens-aden-fighting-houthis-escalates",
+     "accessed_at": "2026-12-12T17:17:24+00:00"
+    },
+    {
+     "source_id": "src_tg_abualiexpress",
+     "url": "https://t.me/abualiexpress/135175",
+     "accessed_at": "2026-12-12T17:17:24+00:00"
     },
     {
      "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/50363",
-     "accessed_at": "2026-12-12T03:40:27+00:00"
+     "url": "https://t.me/alexmehacarmel/50419",
+     "accessed_at": "2026-12-12T17:17:24+00:00"
+    },
+    {
+     "source_id": "src_ynet",
+     "url": "https://www.ynet.co.il/news/article/hjallcql7l",
+     "accessed_at": "2026-12-12T17:17:24+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-11T15:40:32+00:00",
+  "previous_generated_at": "2026-12-12T03:40:27+00:00",
   "changes": {
-   "IRAN-12120340-01": {
-    "kind": "possible",
-    "prev": "לגלוג של משמרות המהפכה על פיקוד המרכז האמריקאי בנוגע למצר הורמוז",
-    "score": 0.467
-   },
-   "IRAN-12120340-02": {
-    "kind": "new"
-   },
-   "IRAN-12120340-03": {
-    "kind": "new"
-   },
-   "IRAN-12120340-04": {
-    "kind": "same",
-    "from": "shared_root",
-    "to": "initial",
-    "prev": "הודעת איראן על איסור מעבר במצר הורמוז לאוניות הפוקדות נמלים בישראל",
-    "score": 1.0
-   },
-   "IRAN-12120340-05": {
-    "kind": "new"
-   },
-   "IRAN-12120340-06": {
+   "IRAN-12121717-01": {
     "kind": "same",
     "from": "shared_root",
     "to": "shared_root",
-    "prev": "דיונים בצמרת המדינית והביטחונית בישראל על איום איראן",
+    "prev": "השבתת מוסדות באיראן בעקבות משבר אנרגיה ונזקי מלחמה",
     "score": 1.0
    },
-   "IRAN-12120340-07": {
-    "kind": "possible",
-    "prev": "ביקור שר החוץ של איראן בעיראק לדיון בסוגיות גבולות וביטחון",
-    "score": 0.467
+   "IRAN-12121717-02": {
+    "kind": "new"
    },
-   "IRAN-12120340-08": {
+   "IRAN-12121717-03": {
     "kind": "same",
-    "from": "assessment",
-    "to": "assessment",
-    "prev": "הערכת סבא\"א בנוגע לתוכנית הגרעין האיראנית בעקבות המלחמה",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "דיוני חפיפה בישראל בנושא תקיפה באיראן",
+    "score": 1.0
+   },
+   "IRAN-12121717-04": {
+    "kind": "down",
+    "from": "verified",
+    "to": "initial",
+    "prev": "אכיפת סגר ימי אמריקני על איראן",
     "score": 0.65
+   },
+   "IRAN-12121717-05": {
+    "kind": "new"
+   },
+   "IRAN-12121717-06": {
+    "kind": "new"
+   },
+   "IRAN-12121717-07": {
+    "kind": "new"
+   },
+   "IRAN-12121717-08": {
+    "kind": "same",
+    "from": "initial",
+    "to": "initial",
+    "prev": "סגירת מעברי גבול בין עיראק לאיראן",
+    "score": 1.0
    }
   }
  },
