@@ -2,60 +2,155 @@
 window.DB = window.DB || {};
 window.DB.war_published = {
  "yemen": {
-  "draft": "drafts/yemen/2026-12-11T1144__yemen-202612111144.json",
+  "draft": "drafts/yemen/2026-12-12T0041__yemen-202612120041.json",
   "analysis": {
    "contract_version": 1,
    "arena": "yemen",
-   "generated_at": "2026-12-11T11:44:12+00:00",
+   "generated_at": "2026-12-12T00:41:45+00:00",
    "window": {
-    "from": "2026-12-10T11:44:12+00:00",
-    "to": "2026-12-11T11:44:12+00:00"
+    "from": "2026-12-11T00:41:45+00:00",
+    "to": "2026-12-12T00:41:45+00:00"
    },
    "model": {
-    "name": "gemini-3.7-flash",
-    "run_id": "yemen-202612111144"
+    "name": "gemini-3.5-flash-lite",
+    "run_id": "yemen-202612120041"
    },
-   "summary": "הלחימה בתימן מסלימה בעקבות התחדשות העימותים הישירים בין כוחות ממשלת תימן והקואליציה לבין המיליציה החות'ית, כאשר מוקדי האש העיקריים מתרכזים במחוז תעז ובאזור החוף המערבי. המערך הצבאי של מתנגדי החות'ים מתמודד עם נסיגה טריטוריאלית משמעותית בעיר הנמל מוח'א הסמוכה למצר באב אל-מנדב ועם תקיפות כטב\"מים המופנות לעבר סעודיה. במקביל למאמצים הצבאיים, הממשלה מנסה לערער את שליטת החות'ים באמצעות מהלכים כלכליים ודפלומטיים מול הקהילה הבינלאומית.",
+   "summary": "הלחימה בתימן ובחזית מול סעודיה התחדשה והסלימה משמעותית, עם שיגור טילים ומל\"טים מצד החות'ים לעבר יעדים בסעודיה ותקיפות נגד של הקואליציה בראשות סעודיה בתוך תימן. במקביל, מתנהלים קרבות קשים ומצור סביב העיר הסטרטגית תעז, היוצרים משבר הומניטרי חמור.",
    "fronts": [
     {
-     "name": "חזית תעז והדרום",
-     "status": "קרבות עזים, מצור על העיר וריבוי נפגעים צבאיים ואזרחיים"
+     "name": "החזית הסעודית-חות'ית",
+     "status": "פעילה ומתלקחת"
     },
     {
-     "name": "חזית החוף המערבי ומצר באב אל-מנדב",
-     "status": "השתלטות חות'ית על עמדות מפתח במוח'א ונסיגת כוחות ההתנגדות הלאומית"
-    },
-    {
-     "name": "חזית תימן מול ערב הסעודית",
-     "status": "שיגור כטב\"מים לעבר שטחי הממלכה ויירוטם בידי כוחות הקואליציה"
+     "name": "החזית הפנים-תימנית בתעז",
+     "status": "פעילה ומוסלמת"
     }
    ],
    "events": [
     {
-     "id": "YEMEN-12111144-01",
-     "title": "הלוויית עשרים לוחמי צבא תימן שנפלו בקרבות מול החות'ים במחוז תעז",
-     "summary": "בעיר תעז נערך טקס הלוויה לעשרים אנשי כוחות הצבא שנהרגו במהלך עימותים עם המיליציה החות'ית.",
-     "axis": "חזית תעז",
+     "id": "YEMEN-12120041-01",
+     "title": "יירוט טילים לעבר ריאד",
+     "summary": "הקואליציה בהובלת סעודיה הודיעה כי כוחותיה יירו והשמידו שני טילים בליסטיים שנורו לעבר הבירה ריאד.",
+     "axis": "הזירה הסעודית",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T07:46:31+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T07:46:31+00:00",
-     "last_update_at": "2026-12-11T11:37:33+00:00",
-     "what_is_not_verified": "נסיבות הנפילה המדויקות והמועד הספציפי של כל תקרית לא פורטו.",
+     "occurred_at": "2026-12-11T22:09:41+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T22:09:41+00:00",
+     "last_update_at": "2026-12-12T00:30:24+00:00",
+     "what_is_not_verified": "האם שוגרו טילים נוספים שאינם מדווחים רשמית.",
      "is_new_in_window": true,
      "reports": [
       {
+       "source_id": "src_almonitor",
+       "source_root_id": "fh_b4f5a87f3ff29aa6",
+       "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-fired-riyadh",
+       "published_at": "2026-12-12T00:30:24+00:00"
+      },
+      {
+       "source_id": "src_aljazeera",
+       "source_root_id": "fh_b4f5a87f3ff29aa6",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+       "published_at": "2026-12-12T00:00:00+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "fh_b4f5a87f3ff29aa6",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-says-missiles-intercepted-near-riyadh",
+       "published_at": "2026-12-11T23:11:35+00:00"
+      },
+      {
        "source_id": "src_saba_aden",
+       "source_root_id": "fh_c3c182fdf80c7114",
+       "url": "https://www.sabanew.net/viewstory/157556",
+       "published_at": "2026-12-11T22:09:41+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ריאד, סעודיה",
+       "lat": 24.6389,
+       "lon": 46.716
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12120041-02",
+     "title": "איומי פינוי ואזהרות חות'יות נגד סעודיה",
+     "summary": "החות'ים קראו לפינוי של אזורים שונים בריאד ובנמל ג'דה לקენת פעולות צבאיות מתוכננות.",
+     "axis": "הזירה הסעודית",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T17:09:44+00:00",
+     "last_update_at": "2026-12-12T00:30:24+00:00",
+     "what_is_not_verified": "היקף הנזקים האמיתי במטרות שהותקפו בסעודיה.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/157536",
-       "published_at": "2026-12-11T11:37:33+00:00"
+       "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-fired-riyadh",
+       "published_at": "2026-12-12T00:30:24+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+       "published_at": "2026-12-11T21:46:31+00:00"
       },
       {
        "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/iran-seeks-save-energy-new-israel-govt-sworn",
-       "published_at": "2026-12-11T07:46:31+00:00"
+       "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+       "published_at": "2026-12-11T17:09:44+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ריאד, סעודיה",
+       "lat": 24.6389,
+       "lon": 46.716
+      },
+      {
+       "name": "ג'דה, סעודיה",
+       "lat": 21.5504,
+       "lon": 39.1742
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12120041-03",
+     "title": "לחימה והסלמה סביב העיר תעז",
+     "summary": "עימותים קשים התרחשו בפריפריה של העיר תעז, והביאו לנפגעים רבים בקרב כוחות הממשלה והחות'ים.",
+     "axis": "הזירה הפנים-תימנית",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-11T12:14:19+00:00",
+     "last_update_at": "2026-12-12T00:00:00+00:00",
+     "what_is_not_verified": "מספר האבדות המדויק לכל צד.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+       "published_at": "2026-12-12T00:00:00+00:00"
+      },
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.sabanew.net/viewstory/157555",
+       "published_at": "2026-12-11T22:02:45+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/100-dead-clashes-besieged-yemens-taiz-military-sources",
+       "published_at": "2026-12-11T12:14:19+00:00"
       }
      ],
      "places": [
@@ -67,108 +162,38 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "YEMEN-12111144-02",
-     "title": "יירוט שני כלי טיס בלתי מאוישים ששוגרו לעבר ערב הסעודית",
-     "summary": "הקואליציה הודיעה על יירוט והשמדה של שני כטב\"מים ששיגרו החות'ים לכיוון שטח ערב הסעודית.",
-     "axis": "חזית סעודיה - תימן",
+     "id": "YEMEN-12120041-04",
+     "title": "תקיפות אוויריות של הקואליציה בתימן",
+     "summary": "מטוסי הקואליציה בהובלת סעודיה תקפו מספר מחוזות ואזורים בתימן, וגרמו לנפגעים אזרחיים לפי גורמים שונים.",
+     "axis": "הזירה הפנים-תימנית",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T05:58:11+00:00",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-11T05:58:11+00:00",
-     "last_update_at": "2026-12-11T05:58:11+00:00",
-     "what_is_not_verified": "מיקום היירוט המדויק ואופי הנזק בשטח אינם מצוינים.",
+     "first_reported_at": "2026-12-11T18:48:15+00:00",
+     "last_update_at": "2026-12-11T18:50:01+00:00",
+     "what_is_not_verified": "המספר המדויק של התקיפות והאם כל המטרות היו אזרחיות.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_saba_aden",
-       "source_root_id": "fh_2877542e1dc95cc7",
-       "url": "https://www.sabanew.net/viewstory/157522",
-       "published_at": "2026-12-11T05:58:11+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "YEMEN-12111144-03",
-     "title": "פגיעה באזרחים ובילדים בתקיפה אווירית בדרום תימן",
-     "summary": "תקיפה אווירית בעיירה תורבה שבדרום המדינה גרמה לפיצוץ בשכונת מגורים ולמותם של מוכרי גלידה צעירים, על רקע התחדשות הלחימה בין החות'ים לכוחות הממשלה.",
-     "axis": "דרום תימן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-11-27T05:30:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T05:00:48+00:00",
-     "last_update_at": "2026-12-11T05:00:48+00:00",
-     "what_is_not_verified": "זהות הגורם המבצע המדויק של התקיפה האווירית לא נמסרה.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_guardian",
+       "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers",
-       "published_at": "2026-12-11T05:00:48+00:00"
-      }
-     ],
-     "places": [
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-launching-more-100-strikes-civilian-areas",
+       "published_at": "2026-12-11T18:50:01+00:00"
+      },
       {
-       "name": "תורבה, תימן",
-       "lat": 13.0377,
-       "lon": 43.8949
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12111144-04",
-     "title": "נסיגת כוחות ההתנגדות הלאומית ממעוזיהם בחוף המערבי ובמוח'א",
-     "summary": "כוחות ההתנגדות הלאומית בפיקוד טארק סאלח ספגו מפלה צבאית וארגונית חמורה לאחר שאיבדו את עיר החוף מוח'א סמוך למצר באב אל-מנדב בעקבות מתקפה חות'ית נרחבת.",
-     "axis": "חוף הים האדום ובאב אל-מנדב",
-     "claim_type": "assessment",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T13:56:40+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-10T13:56:40+00:00",
-     "last_update_at": "2026-12-10T13:56:40+00:00",
-     "what_is_not_verified": "היקף האבדות המדויק ומספר הלוחמים שערקו לשורות אחרות אינם מאומתים במלואם.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_newarab",
+       "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/yemens-national-resistance-forces-limbo-after-losing-bases",
-       "published_at": "2026-12-10T13:56:40+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-detention-centre-kill-28-people-yemens-saada-report",
+       "published_at": "2026-12-11T18:48:15+00:00"
       }
      ],
      "places": [
       {
-       "name": "מוח'א, תימן",
-       "lat": 13.3179,
-       "lon": 43.2501
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12111144-05",
-     "title": "הכחשת תקיפת מוסדות חינוך באוניברסיטת צנעא",
-     "summary": "הקואליציה הכחישה את טענות החות'ים על כך שמתקני חינוך באוניברסיטת צנעא הותקפו על ידה.",
-     "axis": "צנעא",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T21:59:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T21:59:00+00:00",
-     "last_update_at": "2026-12-10T21:59:00+00:00",
-     "what_is_not_verified": "מידת הנזק הפיזי בפועל במתחם האוניברסיטה לא אומתה.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "fh_dd4941944190ddc2",
-       "url": "https://www.sabanew.net/viewstory/157518",
-       "published_at": "2026-12-10T21:59:00+00:00"
-      }
-     ],
-     "places": [
+       "name": "צעדה, תימן",
+       "lat": 16.9409,
+       "lon": 43.763
+      },
       {
        "name": "צנעא, תימן",
        "lat": 15.3539,
@@ -177,56 +202,45 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "YEMEN-12111144-06",
-     "title": "הפעלת מאות פעולות תקיפה של הצבא נגד יעדים חות'יים",
-     "summary": "הכוחות המזוינים דיווחו על ביצוע תשע מאות פעולות פגיעה ממוקדות נגד עמדות ואתרים של החות'ים.",
-     "axis": "פנים תימן",
-     "claim_type": "data",
+     "id": "YEMEN-12120041-05",
+     "title": "יירוט כלי טיס בלתי מאויש מעל מערב סעודיה",
+     "summary": "הקואליציה בהובלת סעודיה דיווחה על יירוט מל\"ט חות'י מעל מערב סעודיה.",
+     "axis": "הזירה הסעודית",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T16:10:54+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-10T16:10:54+00:00",
-     "last_update_at": "2026-12-10T16:10:54+00:00",
-     "what_is_not_verified": "המיקומים המדויקים, המועדים ותוצאות התקיפות אינם מפורטים.",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T05:58:11+00:00",
+     "last_update_at": "2026-12-11T17:09:44+00:00",
+     "what_is_not_verified": "פרטים נוספים על סוג המל\"ט ומקום נפילת החלקים.",
      "is_new_in_window": true,
      "reports": [
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "fh_2877542e1dc95cc7",
+       "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+       "published_at": "2026-12-11T17:09:44+00:00"
+      },
       {
        "source_id": "src_saba_aden",
-       "source_root_id": "fh_209eaa2b54b2eb11",
-       "url": "https://www.sabanew.net/viewstory/157501",
-       "published_at": "2026-12-10T16:10:54+00:00"
+       "source_root_id": "fh_2877542e1dc95cc7",
+       "url": "https://www.sabanew.net/viewstory/157522",
+       "published_at": "2026-12-11T05:58:11+00:00"
       }
      ],
-     "places": []
-    },
-    {
-     "id": "YEMEN-12111144-07",
-     "title": "הקמת חברת תקשורת במימון סעודי להחלשת השליטה החות'ית",
-     "summary": "ממשלת תימן מקדמת הקמת חברת תקשורת חדשה בעלות של שמונה מאות ועשרה מיליון דולר בגיבוי סעודי במטרה לאתגר את האחיזה החות'ית במגזר זה.",
-     "axis": "הזירה הכלכלית-טכנולוגית בתימן",
-     "claim_type": "assessment",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T05:04:56+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T05:04:56+00:00",
-     "last_update_at": "2026-12-11T05:04:56+00:00",
-     "what_is_not_verified": "שלב היישום בפועל של התשתית החדשה ולוח הזמנים להפעלתה אינם ברורים.",
-     "is_new_in_window": true,
-     "reports": [
+     "places": [
       {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-       "published_at": "2026-12-11T05:04:56+00:00"
+       "name": "מערב סעודיה",
+       "lat": 6.9117,
+       "lon": 79.8688
       }
-     ],
-     "places": []
+     ]
     }
    ],
    "not_verified": [
-    "טענות החות'ים בדבר תקיפת יעדים אקדמיים באוניברסיטת צנעא",
-    "המספר המדויק של הנפגעים וההיקף המלא של תשע מאות תקיפות הצבא המדווחות",
-    "מידת התפרקותם המלאה של עשרים וארבעה חטיבות כוחות ההתנגדות הלאומית"
+    "מספר הנפגעים המדויק בתקיפות האוויריות והקרקעיות",
+    "היקף הנזק המדויק במתקנים הכלכליים בריאד ובג'דה",
+    "טענות החות'ים על סוגי החימוש המדויקים ששימשו את הקואליציה"
    ],
    "map": {
     "confidence": "low",
@@ -237,92 +251,96 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.2828,
+     "value": 3.3212,
      "unit": "ILS",
-     "change_pct": 0.19,
+     "change_pct": 1.17,
      "source_id": "src_ecb",
-     "as_of": "2026-12-10T15:00:00+00:00"
+     "as_of": "2026-12-11T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
-     "actor": "ממשלת תימן והקואליציה בראשות סעודיה",
+     "actor": "החות'ים",
      "declared": [
-      "הכרזת החות'ים כארגון טרור באיחוד האירופי ופגיעה ברשתות המימון שלהם",
-      "יירוט מתקפות אוויריות והגנה על שטח סעודיה"
+      "תגובה על תקיפות הקואליציה במידה שווה (נמל תמורת נמל, שדה תעופה תמורת שדה תעופה)",
+      "המשך המבצעים הצבאיים נגד סעודיה ומטרותיה"
      ],
      "inferred": [
-      "בנייה מחדש של כוחות קרקעיים מפורקים במזרח המדינה לשיקום ההרתעה",
-      "צמצום המונופול הכלכלי של החות'ים בתחומי התקשורת והתשתיות"
+      "יצירת לחץ צבאי וכלכלי על סעודיה כדי להפסיק את תקיפותיה בתימן",
+      "הרחבת השליטה הקרקעית בתוך תימן, בדגש על ערים מפתח כמו תעז"
      ],
      "forecast": [
-      "המשך הסתמכות על תקיפות מהאוויר וסיוע סעודי לצד קושי להשיב שטחים שאבדו בחוף המערבי"
+      "המשך שיגורים לעבר עומק סעודיה",
+      "החמרת המצור והלחימה סביב תעז"
      ]
     },
     {
-     "actor": "תנועת החות'ים",
+     "actor": "הקואליציה בהובלת סעודיה",
      "declared": [
-      "פגיעה ביעדים סעודיים וטענות לפגיעה במוסדות אזרחיים"
+      "הגנה על שטחי סעודיה ויירוט איומים אוויריים",
+      "בלימת התקדמות והתקפות החות'ים בתימן"
      ],
      "inferred": [
-      "ביסוס השליטה הצבאית בנתיבי שיט מרכזיים סמוך למצר באב אל-מנדב",
-      "הגברת הלחץ הקרקעי על מוקדי התנגדות מבודדים בעיר תעז"
+      "פגיעה ביכולות הצבאיות של החות'ים באמצעות תקיפות אוויריות נרחבות",
+      "תמיכה בכוחות הממשלה התימנית באזורים המותקפים"
      ],
      "forecast": [
-      "החרפת הלחץ הצבאי בקו החוף ושיגורים נוספים לעבר מרחבים אזוריים"
+      "המשך תקיפות אוויריות נגד תשתיות וריכוזי כוחות חות'יים",
+      "הגברת ההגנה האווירית על מתקנים אסטרטגיים בסעודיה"
      ]
     }
    ],
    "sources_cited": [
     {
      "source_id": "src_aljazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-     "accessed_at": "2026-12-11T11:44:12+00:00"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+     "accessed_at": "2026-12-12T00:41:45+00:00"
     },
     {
-     "source_id": "src_guardian",
-     "url": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers",
-     "accessed_at": "2026-12-11T11:44:12+00:00"
+     "source_id": "src_almonitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+     "accessed_at": "2026-12-12T00:41:45+00:00"
+    },
+    {
+     "source_id": "src_mee",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-detention-centre-kill-28-people-yemens-saada-report",
+     "accessed_at": "2026-12-12T00:41:45+00:00"
     },
     {
      "source_id": "src_newarab",
-     "url": "https://www.newarab.com/news/yemens-national-resistance-forces-limbo-after-losing-bases",
-     "accessed_at": "2026-12-11T11:44:12+00:00"
+     "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+     "accessed_at": "2026-12-12T00:41:45+00:00"
     },
     {
      "source_id": "src_saba_aden",
-     "url": "https://www.sabanew.net/viewstory/157501",
-     "accessed_at": "2026-12-11T11:44:12+00:00"
+     "url": "https://www.sabanew.net/viewstory/157522",
+     "accessed_at": "2026-12-12T00:41:45+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-10T00:44:05+00:00",
+  "previous_generated_at": "2026-12-11T11:44:12+00:00",
   "changes": {
-   "YEMEN-12111144-01": {
+   "YEMEN-12120041-01": {
+    "kind": "new"
+   },
+   "YEMEN-12120041-02": {
+    "kind": "new"
+   },
+   "YEMEN-12120041-03": {
+    "kind": "possible",
+    "prev": "הלוויית עשרים לוחמי צבא תימן שנפלו בקרבות מול החות'ים במחוז תעז",
+    "score": 0.633
+   },
+   "YEMEN-12120041-04": {
+    "kind": "new"
+   },
+   "YEMEN-12120041-05": {
     "kind": "same",
     "from": "initial",
     "to": "shared_root",
-    "prev": "פציעת ילד מירי ארטילרי של החות'ים מדרום לתעז",
-    "score": 0.817
-   },
-   "YEMEN-12111144-02": {
-    "kind": "new"
-   },
-   "YEMEN-12111144-03": {
-    "kind": "new"
-   },
-   "YEMEN-12111144-04": {
-    "kind": "new"
-   },
-   "YEMEN-12111144-05": {
-    "kind": "new"
-   },
-   "YEMEN-12111144-06": {
-    "kind": "new"
-   },
-   "YEMEN-12111144-07": {
-    "kind": "new"
+    "prev": "יירוט שני כלי טיס בלתי מאוישים ששוגרו לעבר ערב הסעודית",
+    "score": 1.0
    }
   }
  },
@@ -766,104 +784,322 @@ window.DB.war_published = {
   }
  },
  "ukraine": {
-  "draft": "drafts/ukraine/2026-12-11T1140__ukraine-202612111140.json",
+  "draft": "drafts/ukraine/2026-12-12T0040__ukraine-202612120040.json",
   "analysis": {
    "contract_version": 1,
    "arena": "ukraine",
-   "generated_at": "2026-12-11T11:40:25+00:00",
+   "generated_at": "2026-12-12T00:40:27+00:00",
    "window": {
-    "from": "2026-12-10T11:40:25+00:00",
-    "to": "2026-12-11T11:40:25+00:00"
+    "from": "2026-12-11T00:40:27+00:00",
+    "to": "2026-12-12T00:40:27+00:00"
    },
    "model": {
     "name": "gemini-3.8-flash",
-    "run_id": "ukraine-202612111140"
+    "run_id": "ukraine-202612120040"
    },
-   "summary": "רוסיה מנהלת מתקפת פגיעה נרחבת באמצעות טילים, פצצות דואות וכטבמים נגד תשתיות האנרגיה, תחנות הכוח והגשרים ב-12 מחוזות באוקראינה ובקייב. מנגד, אוקראינה מפעילה מערכי יירוט וממשיכה בתקיפות בעומק השטח הרוסי, בעוד שבחזית הקרקעית נמשכת מלחמת התשה בתנאי שטח קשים. במקביל נרשמות מתיחויות פנימיות וביטחוניות בקייב בעקבות פיצוץ רכב קטלני, לצד מאמצי מדינות אירופה לעבות מערכי הגנה והתרעה במזרח היבשת.",
+   "summary": "הלחימה בין רוסיה לאוקראינה נמשכת בעוצמה גבוהה עם פגיעות מסיביות בתשתיות אנרגיה, הרג אזרחים במתקפות על תחבורה בזפוריז'יה ופעולות סיכול ממוקדות בלב קייב. לצד זאת, מתנהלים מגעים אינטנסיביים בתיווך אמריקני שהובילו לסיכום על עסקת חילופי שבויים נרחבת ולהצעות להפסקות אש זמניות לרגל החגים. במקביל, האיחוד האירופי מקדם עיצומים ארוכי טווח שנועדו להגביר את הלחץ הכלכלי על מוסקבה.",
    "fronts": [
     {
-     "name": "חזית האוויר והעורף האוקראיני",
-     "status": "מתקפות רוסיות כבדות של טילים וכטבמים נגד תשתיות קריטיות וגשרים, מלוות בפעילות יירוט אינטנסיבית"
+     "name": "חזית העורף האוקראיני והבירה",
+     "status": "ספיגת תקיפות בליסטיות נגד תשתיות ופיגועי מכוניות תופת ממוקדים"
     },
     {
-     "name": "חזית חרסון",
-     "status": "הפצצות דואות רוסיות השביתו את תחנת הכוח והחום המקומית ופגעו במבני מגורים"
+     "name": "חזית הדרום (זפוריז'יה וחרסון)",
+     "status": "הפצצות כבדות על מתקני אנרגיה ואוטובוסים אזרחיים"
     },
     {
-     "name": "חזית דונבאס",
-     "status": "קרבות עמדה בתנאים תברואתיים ירודים ומכת מכרסמים בשוחות"
+     "name": "חזית מזרח אוקראינה (דונצק)",
+     "status": "המשך לחץ צבאי רוסי לכיבוש מלא של המחוז"
     },
     {
-     "name": "חזית חרקוב",
-     "status": "פגיעות של יחידות כטבמים רוסיות בעמדות תקשורת לוויינית אוקראיניות"
-    },
-    {
-     "name": "העורף הרוסי",
-     "status": "תקיפות אוקראיניות נגד יעדים עירוניים, בהם טגנרוג שבה נרשמו אבדות בנפש"
+     "name": "חזית העומק ברוסיה",
+     "status": "תקיפות כטב\"מים אוקראיניות נגד מתקנים ביטחוניים ושדות תעופה"
     }
    ],
    "events": [
     {
-     "id": "UKRAINE-12111140-01",
-     "title": "מתקפה רוסית נרחבת באמצעות טילים וכטבמים על קייב ו-12 מחוזות באוקראינה",
-     "summary": "כוחות רוסיים שיגרו עשרות טילים ולמעלה ממאה כטבמים לעבר מטרות תשתית אנרגיה, גשרים ומבנים אזרחיים בבירה קייב וב-12 מחוזות נוספים, כולל פגיעה בגשרים ובמתקני חשמל.",
-     "axis": "חזית האוויר והעורף האוקראיני",
+     "id": "UKRAINE-12120040-01",
+     "title": "פיצוץ מכונית תופת בקייב שבו נהרגו קצינים בכירים",
+     "summary": "רכב ממולכד התפוצץ במרכז קייב וגרם למותם של ארבעה בני אדם, בהם גנרל בכיר ושני קצינים נוספים בצבא אוקראינה.",
+     "axis": "חזית פנים אוקראינה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T18:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-10T23:10:24+00:00",
-     "last_update_at": "2026-12-11T11:19:00+00:00",
-     "what_is_not_verified": "המספר המדויק של הטילים והכטבמים ששוגרו ושיעור היירוטים שנויים במחלוקת בין הדיווחים השונים, וכן נבדק מידע לגבי שבעה טילים נוספים.",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T15:48:47+00:00",
+     "last_update_at": "2026-12-11T22:41:47+00:00",
+     "what_is_not_verified": "זהות המבצעים המדויקת ומידת הקשר הישיר למנגנוני הביטחון הרוסיים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4194191-air-defenses-down-34-missiles-130-drones-in-russian-overnight-attack-on-ukraine.html",
-       "published_at": "2026-12-11T11:19:00+00:00"
+       "source_id": "src_ynet",
+       "source_root_id": "fh_252b07674be681cb",
+       "url": "https://www.ynet.co.il/news/article/b1sqwjfe7l",
+       "published_at": "2026-12-11T22:41:47+00:00"
       },
       {
-       "source_id": "src_tass",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/world/2233615",
-       "published_at": "2026-12-11T11:12:42+00:00"
+       "source_id": "src_bbc",
+       "source_root_id": "fh_252b07674be681cb",
+       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-11T22:21:56+00:00"
       },
       {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4194175-russia-attacks-kyiv-and-12-ukrainian-regions-overnight-with-over-150-drones-28-missiles.html",
-       "published_at": "2026-12-11T10:42:00+00:00"
+       "source_id": "src_kyivind",
+       "source_root_id": "fh_252b07674be681cb",
+       "url": "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/",
+       "published_at": "2026-12-11T18:55:38+00:00"
       },
       {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067277/",
-       "published_at": "2026-12-11T10:38:00+00:00"
+       "source_id": "src_bbc",
+       "source_root_id": "fh_252b07674be681cb",
+       "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-11T16:43:48+00:00"
       },
       {
-       "source_id": "src_pravda_ua",
+       "source_id": "src_guardian",
+       "source_root_id": "fh_252b07674be681cb",
+       "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+       "published_at": "2026-12-11T15:48:47+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קייב, אוקראינה",
+       "lat": 50.45,
+       "lon": 30.5241
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12120040-02",
+     "title": "פגיעת טיל רוסי באוטובוס נוסעים בזפוריז'יה",
+     "summary": "מתקפת טילים רוסית פגעה באוטובוס בעיר זפוריז'יה והביאה למותם של עשרים עד עשרים וחמישה בני אדם ולפציעת נוספים.",
+     "axis": "חזית הדרום",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T15:48:47+00:00",
+     "last_update_at": "2026-12-11T22:41:47+00:00",
+     "what_is_not_verified": "מספר ההרוגים המדויק, שנע בדיווחים בין עשרים לעשרים וחמישה.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ynet",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067274/",
-       "published_at": "2026-12-11T10:26:00+00:00"
+       "url": "https://www.ynet.co.il/news/article/b1sqwjfe7l",
+       "published_at": "2026-12-11T22:41:47+00:00"
+      },
+      {
+       "source_id": "src_bbc",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-11T22:21:56+00:00"
       },
       {
        "source_id": "src_kyivind",
        "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/russia-launches-missile-attack-on-ukraine-explosions-reported-in-cherkasy-oblast/",
-       "published_at": "2026-12-11T09:22:12+00:00"
+       "url": "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/",
+       "published_at": "2026-12-11T18:55:38+00:00"
       },
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+       "published_at": "2026-12-11T15:48:47+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "זפוריז'יה, אוקראינה",
+       "lat": 47.8508,
+       "lon": 35.1183
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12120040-03",
+     "title": "הסכם עקרוני על חילופי שבויים בהיקף נרחב והפסקות אש עונתיות",
+     "summary": "הושגו הבנות לקראת שחרור הדדי של 1,702 שבויים מכל צד, לצד הצעות להפסקת אש זמנית לתקופת השנה החדשה וחג המולד.",
+     "axis": "מגעים מדיניים ומשא ומתן",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-11T17:32:45+00:00",
+     "last_update_at": "2026-12-11T23:28:01+00:00",
+     "what_is_not_verified": "מועדי הביצוע הסופיים של חילופי השבויים ומידת היישום המעשי של הפסקות האש.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tass",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://tass.com/world/2233979",
+       "published_at": "2026-12-11T23:28:01+00:00"
+      },
+      {
+       "source_id": "src_kyivind",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/",
+       "published_at": "2026-12-11T22:42:44+00:00"
+      },
+      {
+       "source_id": "src_tass",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://tass.com/politics/2233969",
+       "published_at": "2026-12-11T22:06:38+00:00"
+      },
+      {
+       "source_id": "src_kyivind",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/",
+       "published_at": "2026-12-11T19:51:53+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067380/",
+       "published_at": "2026-12-11T19:15:00+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067373/",
+       "published_at": "2026-12-11T17:56:00+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/135141",
+       "published_at": "2026-12-11T17:46:31+00:00"
+      },
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50386",
+       "published_at": "2026-12-11T17:32:45+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "UKRAINE-12120040-04",
+     "title": "אישור חבילת סנקציות חדשה של האיחוד האירופי נגד רוסיה",
+     "summary": "שגרירי מדינות האיחוד האירופי סיכמו את חבילת הסנקציות העשרים ושתיים, הכוללת מגבלות אנרגיה, חסימות קריפטו ואיסור כניסה לאנשי צבא רוסים לשלוש שנים.",
+     "axis": "הזירה המדינית-כלכלית",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T18:26:00+00:00",
+     "last_update_at": "2026-12-11T19:54:53+00:00",
+     "what_is_not_verified": "פרטי האישור הסופי של שרי החוץ שנקבע למועד מאוחר יותר.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_meduza",
+       "source_root_id": "fh_ed0e1911f3781495",
+       "url": "https://meduza.io/en/news/2026/12/11/denmark-wanted-tougher-limits-on-visas-for-russian-tourists-euronews-reports-but-the-eu-s-new-sanctions-package-bans-only-russian-soldiers-for-now",
+       "published_at": "2026-12-11T19:54:53+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "fh_ed0e1911f3781495",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067377/",
+       "published_at": "2026-12-11T18:26:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "בריסל, בלגיה",
+       "lat": 50.8467,
+       "lon": 4.3525
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12120040-05",
+     "title": "תקיפות והשבתת תחנת הכוח המשולבת בחרסון",
+     "summary": "הפצצות כבדות של כוחות רוסיים על תחנת הכוח בחרסון גרמו להשבתתה המלאה לקראת עונת החורף, והרשויות המקומיות קראו למשפחות להתפנות מהאזור.",
+     "axis": "חזית הדרום",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T19:23:48+00:00",
+     "last_update_at": "2026-12-11T23:55:00+00:00",
+     "what_is_not_verified": "היקף הנזק המוחלט ויכולת השיקום בפועל.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tass",
+       "source_root_id": "fh_770898d2911849ec",
+       "url": "https://tass.com/politics/2233981",
+       "published_at": "2026-12-11T23:55:00+00:00"
+      },
+      {
+       "source_id": "src_meduza",
+       "source_root_id": "fh_770898d2911849ec",
+       "url": "https://meduza.io/en/news/2026/12/11/kherson-s-governor-urges-families-with-children-to-leave-after-russian-attacks-damage-the-city-s-main-source-of-heat",
+       "published_at": "2026-12-11T19:23:48+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "חרסון, אוקראינה",
+       "lat": 46.6401,
+       "lon": 32.6144
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12120040-06",
+     "title": "מתקפת כטב\"מים אוקראינית על מפעל טילים בווליקי נובגורוד",
+     "summary": "מפעל לייצור טילים בעיר הרוסית וליקי נובגורוד הותקף בידי כוחות אוקראיניים.",
+     "axis": "חזית העומק ברוסיה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T21:36:55+00:00",
+     "last_update_at": "2026-12-11T21:36:55+00:00",
+     "what_is_not_verified": "היקף הנזק המדויק שנגרם למתקן הצבאי.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50391",
+       "published_at": "2026-12-11T21:36:55+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "וליקי נובגורוד, רוסיה",
+       "lat": 58.521,
+       "lon": 31.2758
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12120040-07",
+     "title": "פגיעות ברשת התשתיות ובגשרים בקייב ובדניפרו",
+     "summary": "מטחי טילים בליסטיים רוסיים פגעו במטרות תשתית וגשרים מרכזיים בקייב ובדניפרו, וגרמו לשיבושים באספקת המים והחשמל.",
+     "axis": "חזית העורף האוקראיני",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T01:19:41+00:00",
+     "last_update_at": "2026-12-11T01:19:41+00:00",
+     "what_is_not_verified": "משך הזמן שיידרש לתיקון הפגיעה בגשר הדרומי.",
+     "is_new_in_window": true,
+     "reports": [
       {
        "source_id": "src_guardian",
        "source_root_id": "or_unknown_origin",
        "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-ballistic-missiles-kyiv-dnipro-putin-annual-conference",
        "published_at": "2026-12-11T01:19:41+00:00"
-      },
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50362",
-       "published_at": "2026-12-10T23:10:24+00:00"
       }
      ],
      "places": [
@@ -876,277 +1112,15 @@ window.DB.war_published = {
        "name": "דניפרו, אוקראינה",
        "lat": 51.5567,
        "lon": 30.6122
-      },
-      {
-       "name": "סומי, אוקראינה",
-       "lat": 50.912,
-       "lon": 34.8028
       }
      ]
-    },
-    {
-     "id": "UKRAINE-12111140-02",
-     "title": "פגיעות בפצצות דואות בתחנת הכוח והחום בחרסון",
-     "summary": "הפצצות רוסיות גרמו נזק כבד לתחנת הכוח והחום בעיר חרסון, והשביתו את יכולתה לספק חימום לתושבי האזור במהלך החורף.",
-     "axis": "חזית חרסון",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T18:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T10:04:00+00:00",
-     "last_update_at": "2026-12-11T11:27:06+00:00",
-     "what_is_not_verified": "קיים חוסר התאמה לגבי כמות הפצצות הדואות שפגעו במתקן (שש לעומת שבע פצצות).",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/russian-glide-bomb-strikes-leave-kherson-power-plant-out-of-service-at-least-until-end-of-winter/",
-       "published_at": "2026-12-11T11:27:06+00:00"
-      },
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067273/",
-       "published_at": "2026-12-11T10:20:00+00:00"
-      },
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067269/",
-       "published_at": "2026-12-11T10:04:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "חרסון, אוקראינה",
-       "lat": 46.6401,
-       "lon": 32.6144
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12111140-03",
-     "title": "פיצוץ מכונית תופת במרכז קייב",
-     "summary": "פיצוץ רכב ברחוב וליקה ז'יטומירסקה במרכז קייב גרם למותם של ארבעה בני אדם ולפציעת אדם נוסף. הרשויות חוקרות את המקרה בחשד לפעולת טרור שאינה קשורה לתקיפות הטילים הרוסיות.",
-     "axis": "העורף האוקראיני",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T09:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T09:47:00+00:00",
-     "last_update_at": "2026-12-11T11:32:36+00:00",
-     "what_is_not_verified": "זהות הקורבנות והיעד טרם אומתו סופית; טענות בערוצי טלגרם לפיהן מפקד חטיבה 56 נפגע או נהרג הוכחשו על ידי גורמים רשמיים באוקראינה.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_bbc",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-11T11:32:36+00:00"
-      },
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/11/4-killed-in-central-kyiv-car-explosion",
-       "published_at": "2026-12-11T10:59:20+00:00"
-      },
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
-       "published_at": "2026-12-11T09:54:04+00:00"
-      },
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/11/explosion-in-central-kyiv-kills-several-people",
-       "published_at": "2026-12-11T09:47:54+00:00"
-      },
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067260/",
-       "published_at": "2026-12-11T09:47:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "קייב, אוקראינה",
-       "lat": 50.45,
-       "lon": 30.5241
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12111140-04",
-     "title": "השמדת עמדות סטארלינק אוקראיניות במחוז חרקוב",
-     "summary": "מפקד יחידת כטבמים של קבוצת הכוחות הרוסית צפון טען כי כוחותיו השמידו יותר מ-20 תחנות תקשורת לוויינית סטארלינק במחוז חרקוב.",
-     "axis": "חזית חרקוב",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T11:01:54+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T11:01:54+00:00",
-     "last_update_at": "2026-12-11T11:01:54+00:00",
-     "what_is_not_verified": "אין אימות עצמאי או תיעוד רשמי מצד אוקראינה לגבי כמות התחנות שהושמדו בפועל.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tass",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/politics/2233595",
-       "published_at": "2026-12-11T11:01:54+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "חרקוב, אוקראינה",
-       "lat": 49.9923,
-       "lon": 36.231
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12111140-05",
-     "title": "מכת מכרסמים בעמדות הצבא בחזית דונבאס",
-     "summary": "צילומים תרמיים מרחפנים חשפו ריכוזים עצומים של עכברים בעמדות צבאיות בדונבאס בעקבות שדות שלא נקצרו, תנאי תברואה לקויים והימצאות גופות חללים.",
-     "axis": "חזית דונבאס",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T02:46:33+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T02:46:33+00:00",
-     "last_update_at": "2026-12-11T02:46:33+00:00",
-     "what_is_not_verified": "היקף התופעה המלא והשפעתה התפעולית על היחידות הלוחמות לא נבדקו מעבר לתיעוד המצולם.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_fpv",
-       "url": "https://t.me/alexmehacarmel/50364",
-       "published_at": "2026-12-11T02:46:33+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דונבאס, אוקראינה",
-       "lat": 47.9864,
-       "lon": 37.2746
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12111140-06",
-     "title": "פגיעה אוקראינית בעיר טגנרוג ברוסיה",
-     "summary": "רשויות מקומיות ברוסיה דיווחו כי 14 בני אדם נהרגו ותשעה נוספים נעדרים בעקבות תקיפה שיוחסה לאוקראינה בעיר טגנרוג.",
-     "axis": "העורף הרוסי",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T19:23:11+00:00",
-     "last_update_at": "2026-12-10T19:23:11+00:00",
-     "what_is_not_verified": "הפרטים על סוג החימוש שפגע בעיר והיקף הנפגעים המדויק מסתמכים אך ורק על דיווחי הרשויות המקומיות ברוסיה.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_bbc",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-10T19:23:11+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "טגנרוג, רוסיה",
-       "lat": 47.2155,
-       "lon": 38.9284
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12111140-07",
-     "title": "שגרירות ארצות הברית בקייב עברה למתכונת עבודה מרחוק",
-     "summary": "שגרירות ארצות הברית באוקראינה הודיעה כי צוותה יעבור לעבודה מרחוק מלאה בעקבות המשך התקיפות על הבירה, ותישאר סגורה לקהל עד 14 בדצמבר.",
-     "axis": "הזירה המדינית-דיפלומטית",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T09:50:06+00:00",
-     "last_update_at": "2026-12-11T09:50:06+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/",
-       "published_at": "2026-12-11T09:50:06+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "קייב, אוקראינה",
-       "lat": 50.45,
-       "lon": 30.5241
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12111140-08",
-     "title": "חשיפת נתוני אבדות של אזרחי מרכז אסיה בצבא רוסיה",
-     "summary": "תחקיר שהתבסס על פריצת מאגרי מידע של רוססטט העלה שלפחות 2,648 אזרחי מדינות מרכז אסיה נהרגו בעת ששירתו בצבא הרוסי במלחמה, רובם מאוזבקיסטן ומטג'יקיסטן.",
-     "axis": "גיוס וכוח אדם בצבא רוסיה",
-     "claim_type": "data",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T09:31:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T09:31:00+00:00",
-     "last_update_at": "2026-12-11T09:31:00+00:00",
-     "what_is_not_verified": "הנתונים מתבססים על הדלפה ממאגר מידע ממשלתי שטרם אומת באופן רשמי בידי ממשלת רוסיה.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_bbc",
-       "url": "https://meduza.io/en/news/2026/12/11/more-than-2-500-central-asian-citizens-died-fighting-for-russia-against-ukraine-bbc-russia-reports",
-       "published_at": "2026-12-11T09:31:00+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12111140-09",
-     "title": "מגעים לפריסת מכמי התרעה של נאטו במזרח אירופה",
-     "summary": "גרמניה מקיימת מגעים עם פולין ורומניה לפריסת תחנות מכם לגילוי טילים בליסטיים בשטחן, במטרה לבסס מערכת התרעה מוקדמת אירופית.",
-     "axis": "סיוע ביטחוני והגנת מזרח אירופה",
-     "claim_type": "assessment",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T09:37:36+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T09:37:36+00:00",
-     "last_update_at": "2026-12-11T09:37:36+00:00",
-     "what_is_not_verified": "ההסכמים טרם נחתמו ונמצאים בשלבי משא ומתן בלבד.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/11/germany-wants-to-deploy-radars-capable-of-detecting-ballistic-missiles-on-nato-s-eastern-flank",
-       "published_at": "2026-12-11T09:37:36+00:00"
-      }
-     ],
-     "places": []
     }
    ],
    "not_verified": [
-    "מספר הפצצות הדואות שפגעו בתחנת הכוח בחרסון (שש מול שבע)",
-    "דיווחים על נוכחותו או מותו של מפקד חטיבה 56 בפיצוץ הרכב בקייב (הוכחשו רשמית)",
-    "נתוני היירוט והמספר הכולל של טילים וכטבמים ששוגרו במתקפה הלילית",
-    "מספר תחנות הסטארלינק שהושמדו במחוז חרקוב לפי טענת הצבא הרוסי",
-    "אבדות בנפש בקרב אזרחי מדינות מרכז אסיה בצבא רוסיה לפי נתוני פריצת ההאקרים"
+    "{'text': 'זהות מבצעי פיצוץ הרכב הממולכד בקייב והנתיב המדויק שבו הופעלו.'}",
+    "{'text': \"מספר הנפגעים המדויק בתקיפת האוטובוס בזפוריז'יה.\"}",
+    "{'text': 'המועד הסופי וההסכמה ההדדית המלאה ליישום הפסקות האש סביב מועדי החגים.'}",
+    "{'text': 'היקף הנזק במפעל הטילים בווליקי נובגורוד.'}"
    ],
    "map": {
     "confidence": "high",
@@ -1157,363 +1131,174 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "אירו/דולר",
-     "value": 1.0855,
+     "value": 1.082,
      "unit": "USD",
-     "change_pct": -0.23,
+     "change_pct": -0.32,
      "source_id": "src_ecb",
-     "as_of": "2026-12-10T15:00:00+00:00"
+     "as_of": "2026-12-11T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
      "actor": "רוסיה",
      "declared": [
-      "השלמת כיבוש כל מחוז דונצק",
-      "המשך המלחמה עד להשגת כלל היעדים שהוגדרו",
-      "חיזוק הנוכחות הצבאית במובלעת קלינינגרד"
+      "שחרור מלא ושליטה מוחלטת במחוז דונצק",
+      "שימור היוזמה האסטרטגית בשדה הקרב והמשך המערכה הצבאית עד השגת יעדיה"
      ],
      "inferred": [
-      "השבתת מערכות החימום, החשמל והתחבורה באוקראינה כדי להתיש את האוכלוסייה בחורף",
-      "גיוס מהגרים וזרים לצמצום מחסור בכוח אדם לוחם"
+      "פגיעה שיטתית במערך האנרגיה האוקראיני כדי לכפות ויתורים בחורף",
+      "שימוש בערוצי משא ומתן מול ארצות הברית לשבירת הבידוד המדיני"
      ],
      "forecast": [
-      "המשך גלי תקיפות מרוכזים נגד מתקני אנרגיה בערים המרכזיות",
-      "מאמץ קרקעי מוגבר להרחבת האחיזה במזרח אוקראינה"
+      "המשך ריכוז מאמץ התקפי במזרח תוך תקיפות מרוחקות על רשת החשמל והמים"
      ]
     },
     {
      "actor": "אוקראינה",
      "declared": [
-      "הגנה על שטח המדינה ואזרחיה מפני תקיפות אוויריות ופגיעה בתשתיות",
-      "דרישה לעמת את מוסקבה בפורומים בינלאומיים (כגון ה-G20) על המשך הלחימה",
-      "שמירה על רפורמות הנדרשות להצטרפות לאיחוד האירופי"
+      "החזרת כלל השבויים המוחזקים בידי רוסיה",
+      "החרפת הסנקציות הבינלאומיות על מוסקבה לעצירת המלחמה"
      ],
      "inferred": [
-      "שמירה על רציפות השירותים החיוניים בערים תחת תנאי חורף קשים",
-      "הרתעת רוסיה באמצעות תקיפות בעומק שטחה הריבוני"
+      "העברת הלחימה לעומק השטח הרוסי באמצעות פגיעה בבסיסים ובמפעלי נשק",
+      "רתימת הממשל האמריקני להפעלת לחץ ישיר להפסקות אש זמניות"
      ],
      "forecast": [
-      "הגברת הלחץ על בעלות הברית לאספקת מערכות הגנה אווירית ויירוט נוספות",
-      "פינוי מוגבר של אוכלוסיות מאזורים שבהם הושבתו מערכות החימום כמו חרסון"
+      "המשך הגנה על מרכזי האוכלוסייה והתשתיות לצד ניסיונות לשמר ערוצי תמיכה מערביים"
      ]
     }
    ],
    "sources_cited": [
     {
      "source_id": "src_bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-     "accessed_at": "2026-12-11T11:40:25+00:00"
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+     "accessed_at": "2026-12-12T00:40:27+00:00"
     },
     {
      "source_id": "src_guardian",
      "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-ballistic-missiles-kyiv-dnipro-putin-annual-conference",
-     "accessed_at": "2026-12-11T11:40:25+00:00"
+     "accessed_at": "2026-12-12T00:40:27+00:00"
     },
     {
      "source_id": "src_kyivind",
-     "url": "https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/",
-     "accessed_at": "2026-12-11T11:40:25+00:00"
+     "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/",
+     "accessed_at": "2026-12-12T00:40:27+00:00"
     },
     {
      "source_id": "src_meduza",
-     "url": "https://meduza.io/en/news/2026/12/11/germany-wants-to-deploy-radars-capable-of-detecting-ballistic-missiles-on-nato-s-eastern-flank",
-     "accessed_at": "2026-12-11T11:40:25+00:00"
+     "url": "https://meduza.io/en/news/2026/12/11/kherson-s-governor-urges-families-with-children-to-leave-after-russian-attacks-damage-the-city-s-main-source-of-heat",
+     "accessed_at": "2026-12-12T00:40:27+00:00"
     },
     {
      "source_id": "src_pravda_ua",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067260/",
-     "accessed_at": "2026-12-11T11:40:25+00:00"
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067377/",
+     "accessed_at": "2026-12-12T00:40:27+00:00"
     },
     {
      "source_id": "src_tass",
-     "url": "https://tass.com/politics/2233595",
-     "accessed_at": "2026-12-11T11:40:25+00:00"
+     "url": "https://tass.com/politics/2233981",
+     "accessed_at": "2026-12-12T00:40:27+00:00"
+    },
+    {
+     "source_id": "src_tg_abualiexpress",
+     "url": "https://t.me/abualiexpress/135141",
+     "accessed_at": "2026-12-12T00:40:27+00:00"
     },
     {
      "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/50364",
-     "accessed_at": "2026-12-11T11:40:25+00:00"
+     "url": "https://t.me/alexmehacarmel/50391",
+     "accessed_at": "2026-12-12T00:40:27+00:00"
     },
     {
-     "source_id": "src_ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4194175-russia-attacks-kyiv-and-12-ukrainian-regions-overnight-with-over-150-drones-28-missiles.html",
-     "accessed_at": "2026-12-11T11:40:25+00:00"
+     "source_id": "src_ynet",
+     "url": "https://www.ynet.co.il/news/article/b1sqwjfe7l",
+     "accessed_at": "2026-12-12T00:40:27+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-10T17:14:36+00:00",
+  "previous_generated_at": "2026-12-11T11:40:25+00:00",
   "changes": {
-   "UKRAINE-12111140-01": {
+   "UKRAINE-12120040-01": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "פיצוץ מכונית תופת במרכז קייב",
+    "score": 1.0
+   },
+   "UKRAINE-12120040-02": {
     "kind": "new"
    },
-   "UKRAINE-12111140-02": {
+   "UKRAINE-12120040-03": {
     "kind": "new"
    },
-   "UKRAINE-12111140-03": {
+   "UKRAINE-12120040-04": {
     "kind": "new"
    },
-   "UKRAINE-12111140-04": {
+   "UKRAINE-12120040-05": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "פגיעות בפצצות דואות בתחנת הכוח והחום בחרסון",
+    "score": 1.0
+   },
+   "UKRAINE-12120040-06": {
     "kind": "new"
    },
-   "UKRAINE-12111140-05": {
-    "kind": "new"
-   },
-   "UKRAINE-12111140-06": {
-    "kind": "possible",
-    "prev": "מתקפה אוקראינית על טגאנרוג",
-    "score": 0.633
-   },
-   "UKRAINE-12111140-07": {
-    "kind": "new"
-   },
-   "UKRAINE-12111140-08": {
-    "kind": "new"
-   },
-   "UKRAINE-12111140-09": {
-    "kind": "new"
+   "UKRAINE-12120040-07": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "initial",
+    "prev": "מתקפה רוסית נרחבת באמצעות טילים וכטבמים על קייב ו-12 מחוזות באוקראינה",
+    "score": 1.0
    }
   }
  },
  "north": {
-  "draft": "drafts/north/2026-12-11T1145__north-202612111145.json",
+  "draft": "drafts/north/2026-12-12T0043__north-202612120043.json",
   "analysis": {
    "contract_version": 1,
    "arena": "north",
-   "generated_at": "2026-12-11T11:45:54+00:00",
+   "generated_at": "2026-12-12T00:43:00+00:00",
    "window": {
-    "from": "2026-12-10T11:45:54+00:00",
-    "to": "2026-12-11T11:45:54+00:00"
+    "from": "2026-12-11T00:43:00+00:00",
+    "to": "2026-12-12T00:43:00+00:00"
    },
    "model": {
-    "name": "gemini-3.7-flash",
-    "run_id": "north-202612111145"
+    "name": "gemini-3.5-flash-lite",
+    "run_id": "north-202612120043"
    },
-   "summary": "בגזרה הצפונית נמשכת פעילות צבאית ישראלית מקומית בדרום לבנון הכוללת פיצוץ מבנים והפגזות, לצד שיגור מיירטים ופשיטות מעצר בדרום סוריה. במקביל, בתוך לבנון מתפתח עימות פנימי חריף בין ממשלת לבנון לחזבאללה, שמקיים הפגנות ימי זעם ומאיים להפיל את השלטון על רקע תפיסת חומרי נפץ. בסוריה, הממשל החדש ממשיך בהסדרת התשתיות ובניית קשרים עם טורקיה, ששבה ומצהירה על תמיכה באחדות המדינה.",
+   "summary": "בזירה הצפונית מתנהל עימות מתמשך בדרום לבנון הכולל תקיפות של צה\"ל, לצד מחאות רחבות של חיזבאללה ותומכיו נאחע החלטות ממשלת לבנון נגד פעילותו הצבאית. בסוריה, נרשמות פעילויות צבאיות קרקעיות של צה\"ל בדרום המדינה המגונות על ידי דמשק, וכן הידוק שיתוף פעולה בין סוריה, ירדן וארצות הברית סביב המצב באזור.",
    "fronts": [
     {
-     "name": "דרום לבנון (ישראל מול חזבאללה)",
-     "status": "חיכוך צבאי מתמשך; צה\"ל פועל קרקעית במרחב האבטחה, מבצע פיצוץ מבנים וירי ארטילרי, ומתרגל תרחישי פשיטה"
+     "name": "החזית הלבנונית",
+     "status": "פעיל - הפגנות, עימותים פנימיים ותקיפות צה\"ל"
     },
     {
-     "name": "פנים לבנון (ממשלת לבנון מול חזבאללה)",
-     "status": "הסלמה פוליטית ואזרחית חריפה; חסימות כבישים, הפגנות 'יום זעם' ואיומים ישירים של חזבאללה על סמכויות הממשלה"
-    },
-    {
-     "name": "דרום סוריה (ישראל מול איומים בסוריה)",
-     "status": "כוננות ביטחונית גבוהה; שיגור מיירטים לעבר מטרות חשודות ופשיטות מעצר קרקעיות של צה\"ל"
-    },
-    {
-     "name": "סוריה - טורקיה",
-     "status": "הידוק יחסים ומעורבות מדינית; ביקור משלחת פרלמנטרית מאנקרה ותמיכה טורקית בשיקום ובמעבר הפוליטי"
+     "name": "החזית הסורית",
+     "status": "פעיל - פשיטות צה\"ל, דרישות נסיגה ופעילות מטה משותף"
     }
    ],
    "events": [
     {
-     "id": "NORTH-12111145-01",
-     "title": "פיצוץ יזום של מבנה בדרום לבנון על ידי כוחות צה\"ל",
-     "summary": "חיילי צה\"ל ביצעו פיצוץ יזום של מבנה בכפר זוטר א-שרקיה בדרום לבנון, על פי תיעוד מלבנון.",
-     "axis": "ישראל–חזבאללה / לבנון",
+     "id": "NORTH-12120043-01",
+     "title": "רכב דורס מפגיני חיזבאללה בביירות",
+     "summary": "…",
+     "axis": "לבנון",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T11:34:41+00:00",
+     "occurred_at": "2026-12-12T00:03:47+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-11T11:34:41+00:00",
-     "last_update_at": "2026-12-11T11:34:41+00:00",
-     "what_is_not_verified": "האימות מבוסס על תיעוד לבנוני בלבד",
+     "first_reported_at": "2026-12-12T00:03:47+00:00",
+     "last_update_at": "2026-12-12T00:03:47+00:00",
+     "what_is_not_verified": "הפרטים המלאים על מצב הנפגעים אינם מאומתים במלואם.",
      "is_new_in_window": true,
      "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135131",
-       "published_at": "2026-12-11T11:34:41+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12111145-02",
-     "title": "ירי ארטילרי של צה\"ל לעבר חדת'א בדרום לבנון",
-     "summary": "ארטילריה ישראלית הפגיזה את העיירה חדת'א שבדרום לבנון, על פי דיווח כתב מקומי.",
-     "axis": "ישראל–חזבאללה / לבנון",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T11:07:29+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T11:07:29+00:00",
-     "last_update_at": "2026-12-11T11:07:29+00:00",
-     "what_is_not_verified": "אין אימות מצה\"ל לירי הארטילרי",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "fh_8a19b0ae24318c73",
-       "url": "https://english.almanar.com.lb/article/161597/",
-       "published_at": "2026-12-11T11:07:29+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "חדת'א, לבנון",
-       "lat": 33.165,
-       "lon": 35.3916
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12111145-03",
-     "title": "הדלקת נרות חנוכה בבית הכנסת בדמשק",
-     "summary": "חגיגות חג החנוכה והדלקת נרות התקיימו בבית הכנסת אלפרנג' שבאזור העיר העתיקה של דמשק.",
-     "axis": "סוריה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T10:38:58+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T10:38:58+00:00",
-     "last_update_at": "2026-12-11T10:38:58+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135130",
-       "published_at": "2026-12-11T10:38:58+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דמשק, סוריה",
-       "lat": 33.5131,
-       "lon": 36.3096
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12111145-04",
-     "title": "הכרזה על תרגיל צבאי נרחב של צה\"ל בצפון ובדרום לבנון",
-     "summary": "דובר צה\"ל הודיע כי אוגדה 91 תפתח בתרגיל צבאי שיחל ביום ראשון בגליל ובמרחב הביטחוני שבו פועלים כוחות צה\"ל בדרום לבנון, לתרגול חדירה והגנה מפני כטב\"מים וטילים.",
-     "axis": "ישראל–חזבאללה / לבנון",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T10:01:20+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T10:01:20+00:00",
-     "last_update_at": "2026-12-11T10:01:20+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_idf",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/idf_telegram/25811",
-       "published_at": "2026-12-11T10:01:20+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דרום לבנון",
-       "lat": 33.2481,
-       "lon": 35.5119
-      },
-      {
-       "name": "הגליל המערבי",
-       "lat": 32.9371,
-       "lon": 35.0838
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12111145-05",
-     "title": "הצהרת תמיכה טורקית בריבונות סוריה ובהתפתחותה",
-     "summary": "יו\"ר הפרלמנט הטורקי הצהיר על מחויבותה של אנקרה לסייע למעבר הפוליטי, לאחדות הטריטוריאלית ולמוסדות בסוריה לקראת ביקורו במדינה.",
-     "axis": "סוריה–טורקיה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T19:53:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T19:53:00+00:00",
-     "last_update_at": "2026-12-11T09:44:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_dailysabah",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.dailysabah.com/politics/we-will-stand-side-by-side-turkiye-reaffirms-support-for-syria/news",
-       "published_at": "2026-12-11T09:44:00+00:00"
-      },
-      {
-       "source_id": "src_dailysabah",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.dailysabah.com/politics/turkish-parliamentary-speaker-lawmakers-set-to-visit-syria/news",
-       "published_at": "2026-12-10T19:53:00+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "אנקרה, טורקיה",
-       "lat": 39.9208,
-       "lon": 32.854
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12111145-06",
-     "title": "איומי חזבאללה על ממשלת לבנון והפגנות יום הזעם השני",
-     "summary": "בכיר חזבאללה ח'ליל רזק איים כי אם הארגון יחליט לצאת לרחובות כדי להשיב את כוח ההכרעה, לא תישאר סמכות שלטונית במדינה, זאת במקביל להפגנות וחסימות כבישים במחוז אל-מתן ובביירות עקב פרשת חומרי הנפץ בדהר אל-בידר.",
-     "axis": "פנים-לבנון / חזבאללה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T12:39:40+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-10T12:39:40+00:00",
-     "last_update_at": "2026-12-11T09:27:01+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135128",
-       "published_at": "2026-12-11T09:27:01+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/iran-seeks-save-energy-new-israel-govt-sworn",
-       "published_at": "2026-12-11T07:46:31+00:00"
-      },
-      {
-       "source_id": "src_lbci",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/972089/hezbollah-supporters-gather-in-metn-for-second-friday-of-rage-amid-hea/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972089",
-       "published_at": "2026-12-11T07:29:13+00:00"
-      },
-      {
-       "source_id": "src_lbci",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/972074/hezbollah-official-warns-no-authority-will-remain-if-leadership-calls/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972074",
-       "published_at": "2026-12-11T06:02:07+00:00"
-      },
-      {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
-       "published_at": "2026-12-11T05:11:05+00:00"
-      },
       {
        "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50355",
-       "published_at": "2026-12-10T17:54:11+00:00"
-      },
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50344",
-       "published_at": "2026-12-10T12:39:40+00:00"
+       "source_root_id": "or_src_tg_carmel",
+       "url": "https://t.me/alexmehacarmel/50398",
+       "published_at": "2026-12-12T00:03:47+00:00"
       }
      ],
      "places": [
@@ -1521,61 +1306,52 @@ window.DB.war_published = {
        "name": "ביירות, לבנון",
        "lat": 33.8892,
        "lon": 35.5026
-      },
-      {
-       "name": "מחוז אל-מתן, לבנון",
-       "lat": 33.9336,
-       "lon": 35.5993
-      },
-      {
-       "name": "אנסאריה, לבנון",
-       "lat": 33.4103,
-       "lon": 35.2791
       }
      ]
     },
     {
-     "id": "NORTH-12111145-07",
-     "title": "מעצר צעיר בפשיטה לילית של צה\"ל בדרום סוריה",
-     "summary": "כוחות צה\"ל נכנסו באישון לילה למרחב דרום סוריה ועצרו צעיר מקומי.",
-     "axis": "ישראל–סוריה",
+     "id": "NORTH-12120043-02",
+     "title": "הפגנות ועימותים של תומכי חיזבאללה בלבנון",
+     "summary": "תומכי חיזבאללה מוחים במוקדים שונים בלבנון, כולל מול מטה ממשלת לבנון בביירות ובפרברים נגד החלטות הממשלה.",
+     "axis": "לבנון",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T05:48:34+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T05:48:34+00:00",
-     "last_update_at": "2026-12-11T05:48:34+00:00",
-     "what_is_not_verified": "פרטי העצור והמיקום המדויק אינם מפורטים",
+     "occurred_at": "2026-12-11T17:44:28+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-11T17:44:28+00:00",
+     "last_update_at": "2026-12-11T20:39:16+00:00",
+     "what_is_not_verified": "היקף הנזק המדויק מזיקוקי התבערה והעימותים אינו מאומת לחלוטין.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/israeli-army-detains-young-man-after-midnight-incursion-in-southern-syria/4155274",
-       "published_at": "2026-12-11T05:48:34+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12111145-08",
-     "title": "נאום ראש ממשלת לבנון על ריבונות המדינה וסוגיית חומרי הנפץ",
-     "summary": "ראש ממשלת לבנון נואף סלאם הדגיש כי החלטות מלחמה ושלום מסורות אך ורק למוסדות המדינה ודחה טענות לאי-חוקיות החלטת הממשלה להעביר את תיק חומרי הנפץ למועצה המשפטית.",
-     "axis": "פנים-לבנון",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T15:48:03+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T15:48:03+00:00",
-     "last_update_at": "2026-12-10T15:48:03+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
+       "source_root_id": "fh_50ded9dda04cc1f6",
+       "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-clash-with-security-forces-outside-lebanon-s-government-headquarters/4156319",
+       "published_at": "2026-12-11T20:39:16+00:00"
+      },
       {
-       "source_id": "src_lbci",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.lbcgroup.tv/news/lebanon-news/972007/pm-salam-reaffirms-governments-commitment-to-state-sovereignty-rejects/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972007",
-       "published_at": "2026-12-10T15:48:03+00:00"
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "fh_50ded9dda04cc1f6",
+       "url": "https://t.me/abualiexpress/135145",
+       "published_at": "2026-12-11T19:23:47+00:00"
+      },
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "fh_50ded9dda04cc1f6",
+       "url": "https://english.almanar.com.lb/article/161837/",
+       "published_at": "2026-12-11T18:34:31+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "fh_50ded9dda04cc1f6",
+       "url": "https://www.newarab.com/news/hezbollah-protests-spread-christian-suburbs-beirut",
+       "published_at": "2026-12-11T17:55:03+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "fh_50ded9dda04cc1f6",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-escalates-amal-closes-ranks-upending-beiruts-bet-its-isolation",
+       "published_at": "2026-12-11T17:44:28+00:00"
       }
      ],
      "places": [
@@ -1583,78 +1359,100 @@ window.DB.war_published = {
        "name": "ביירות, לבנון",
        "lat": 33.8892,
        "lon": 35.5026
+      },
+      {
+       "name": "צור, לבנון",
+       "lat": 33.2721,
+       "lon": 35.1964
       }
      ]
     },
     {
-     "id": "NORTH-12111145-09",
-     "title": "שיגור מיירט צה\"ל לעבר מטרה אווירית חשודה בדרום סוריה",
-     "summary": "דובר צה\"ל עדכן כי שוגר מיירט לעבר מטרה אווירית חשודה שזוהתה בשמי דרום סוריה ללא הפעלת התרעות. במקביל דווח על תגבור כוננות ביישובים סמוכים.",
-     "axis": "ישראל–סוריה",
+     "id": "NORTH-12120043-03",
+     "title": "תקיפות אוויריות וארטילריות של צה\"ל בדרום לבנון",
+     "summary": "חיל האוויר הישראלי וכוחות הארטילריה תקפו מספר עיירות וכפרים בדרום לבנון.",
+     "axis": "ישראל-לבנון",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T14:44:50+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T14:44:50+00:00",
-     "last_update_at": "2026-12-10T15:11:21+00:00",
-     "what_is_not_verified": "סוג המטרה האווירית והאם היירוט הצליח לא צוינו",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_lelotsenzura",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/lelotsenzura/95302",
-       "published_at": "2026-12-10T15:11:21+00:00"
-      },
-      {
-       "source_id": "src_tg_lelotsenzura",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/lelotsenzura/95301",
-       "published_at": "2026-12-10T14:46:16+00:00"
-      },
-      {
-       "source_id": "src_tg_idf",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/idf_telegram/25805",
-       "published_at": "2026-12-10T14:44:50+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12111145-10",
-     "title": "היערכות לפתיחת שדה התעופה בקמישלי בצפון-מזרח סוריה",
-     "summary": "רשות התעופה האזרחית בסוריה הודיעה כי שדה התעופה הבינלאומי בקמישלי מוכן ביותר מ-95% לקראת פתיחה רשמית לטיסות פנים וטיסות בינלאומיות.",
-     "axis": "סוריה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T20:29:38+00:00",
+     "occurred_at": "2026-12-11T16:16:59+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-10T20:29:38+00:00",
-     "last_update_at": "2026-12-10T20:29:38+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-11T16:16:59+00:00",
+     "last_update_at": "2026-12-11T20:07:51+00:00",
+     "what_is_not_verified": "מלוא היקף הנזקים והנפגעים בצד הלבנוני אינו מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/12/qamishli-airport-nears-reopening-as-readiness-exceeds-95/",
-       "published_at": "2026-12-10T20:29:38+00:00"
+       "source_id": "src_almanar",
+       "source_root_id": "fh_5d8b9d711fbbbc4e",
+       "url": "https://english.almanar.com.lb/article/161877/",
+       "published_at": "2026-12-11T20:07:51+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "fh_5d8b9d711fbbbc4e",
+       "url": "https://t.me/abualiexpress/135144",
+       "published_at": "2026-12-11T19:22:08+00:00"
+      },
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "fh_a92c57f118df1ce3",
+       "url": "https://english.almanar.com.lb/article/161817/",
+       "published_at": "2026-12-11T16:16:59+00:00"
       }
      ],
      "places": [
       {
-       "name": "קמישלי, סוריה",
-       "lat": 37.0496,
-       "lon": 41.2307
+       "name": "טלוסה, לבנון",
+       "lat": 33.2284,
+       "lon": 35.4885
+      },
+      {
+       "name": "ברעשית, לבנון",
+       "lat": 33.1785,
+       "lon": 35.4372
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12120043-04",
+     "title": "כוחות צה\"ל ביצעו פשיטות ומעצרים בדרום סוריה",
+     "summary": "כוחות צה\"ל נכנסו לכפר עאבידין בדראע ולאזורים בקוניטרה, ביצעו חיפושים בבתים ועצרו אזרחים סורים ששוחררו בהמשך.",
+     "axis": "ישראל-סוריה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T13:00:09+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T13:00:09+00:00",
+     "last_update_at": "2026-12-11T17:40:21+00:00",
+     "what_is_not_verified": "תנאי המעצר המדויקים של העצורים טרם שחרורם אינם מאומתים.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_enabbaladi",
+       "source_root_id": "or_src_enabbaladi",
+       "url": "https://english.enabbaladi.net/archives/2026/12/damascus-condemns-israeli-raids-calls-for-detainees-release/",
+       "published_at": "2026-12-11T17:40:21+00:00"
+      },
+      {
+       "source_id": "src_enabbaladi",
+       "source_root_id": "or_src_enabbaladi",
+       "url": "https://english.enabbaladi.net/archives/2026/12/israel-frees-three-brothers-hours-after-arrest-in-daraa/",
+       "published_at": "2026-12-11T13:00:09+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "עאבידין, סוריה",
+       "lat": 32.7841,
+       "lon": 35.8706
       }
      ]
     }
    ],
    "not_verified": [
-    "סוג המטרה האווירית שיורטה בדרום סוריה ותוצאות היירוט",
-    "זהות הצעיר שנעצר בפשיטת צה\"ל בדרום סוריה ומניע המעצר",
-    "היקף הנזק או הנפגעים בהפגזה בחדת'א ובפיצוץ בזוטר א-שרקיה"
+    "פרטים מלאים על היקף הנפגעים והנזקים בתקיפות בדרום לבנון",
+    "תנאי המעצר המדויקים של התושבים שנעצרו על ידי צה\"ל בדרום סוריה",
+    "פרטי היוזמה האמריקאית החדשה לריבונות לבנון"
    ],
    "map": {
     "confidence": "medium",
@@ -1665,168 +1463,122 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.2828,
+     "value": 3.3212,
      "unit": "ILS",
-     "change_pct": 0.19,
+     "change_pct": 1.17,
      "source_id": "src_ecb",
-     "as_of": "2026-12-10T15:00:00+00:00"
+     "as_of": "2026-12-11T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
      "actor": "ישראל",
      "declared": [
-      "קיום תרגיל אוגדתי מתוכנן מראש לבחינת מוכנות לאיומי חדירה, רקטות וכטב\"מים בצפון",
-      "שיגור מיירט לעבר מטרה חשודה שנצפתה בדרום סוריה להסרת איום מיידי"
+      "מניעת פעילות צבאית של חיזבאללה",
+      "שמירת הישגים מרחביים בגבול הצפון"
      ],
      "inferred": [
-      "שימור חופש הפעולה הצבאי ומרחב החיץ בדרום לבנון ובדרום סוריה למניעת התבססות מחודשת של גורמי טרור"
+      "שמירה על חופש פעולה מבצעי בלבנון ובסוריה",
+      "הגנה על יישובים באמצעות תרגילים צבאיים נרחבים ותגובה להתפתחויות"
      ],
      "forecast": [
-      "המשך פעילות סיכול נקודתית קרקעית ואווירית לאורך גבולות סוריה ולבנון תוך הגברת מוכנות כוחות צה\"ל בצפון"
+      "המשך כוננות גבוהה בגבול הצפון ותרגול כוחות",
+      "המשך החיכוך עם פעילי חיזבאללה במרחב הפנימי בלבנון"
      ]
     },
     {
-     "actor": "חזבאללה",
+     "actor": "חיזבאללה",
      "declared": [
-      "התרעה לממשלת לבנון כי כוח ההכרעה יוחזר לרחוב ואי-הישארות אף גורם שלטוני בכיסאו אם תתקבלנה החלטות נגד ההתנגדות",
-      "המשך מחאות 'יום הזעם' עקב העברת חקירת חומרי הנפץ למועצה המשפטית"
+      "הגנה על קיומו ועל זכויות ההתנגדות",
+      "ביטול החלטות הממשלה המפלילות את הפעילות הצבאית של הארגון"
      ],
      "inferred": [
-      "הפעלת לחץ אזרחי וצבאי על הממשלה הלבנונית כדי למנוע את פירוקו מנכסיו ומחופש פעולתו לאחר המלחמה"
+      "הפעלת לחץ ציבורי ורחוב בלבנון כדי למנוע את יישום החלטות הריבונות והפירוק מנשק",
+      "שימור יכולות והפגנת נוכחות מול ממשלת לבנון וצה\"ל"
      ],
      "forecast": [
-      "החרפת העימותים הפנימיים ברחובות ביירות וסביבתה מול כוחות הביטחון של צבא לבנון"
+      "המשך המחאות ופעולות השיבוש בביירות ובאזורים נוספים",
+      "שמירת מתח מול הממסד הפוליטי בלבנון"
      ]
     },
     {
-     "actor": "ממשלת לבנון",
+     "actor": "סוריה",
      "declared": [
-      "השארת סמכויות מלחמה ושלום בלעדית בידי מוסדות המדינה והחלת ריבונות על כל השטח לפי הסכם טאיף",
-      "העברת תיק חומרי הנפץ בדהר אל-בידר לטיפול מערכת המשפט ושמירה על ביטחון הציבור"
+      "שמירה על ריבונות טריטוריאלית ודרישה לנסיגת כוחות זרים",
+      "חיזוק מעבר פוליטי, כלכלי וחברתי בתמיכת גורמים בינלאומיים ואזוריים"
      ],
      "inferred": [
-      "ניסיון לדחוק את מעמדו העצמאי של חזבאללה ולהפגין משילות מול לחצים בינלאומיים ופנימיים"
+      "הידוק שיתופי פעולה אזוריים (כגון עם ירדן וארה\"ב) לייצוב דרום סוריה",
+      "התנגדות מדינית ודיפלומטית לפעולות צה\"ל בשטח סוריה"
      ],
      "forecast": [
-      "קושי ממשי באכיפת סמכויות מול התנגדות עממית ומאורגנת של חזבאללה ללא גלישה להתנגשות אלימה"
-     ]
-    },
-    {
-     "actor": "טורקיה",
-     "declared": [
-      "תמיכה מלאה במעבר הפוליטי בסוריה, באחדותה הטריטוריאלית ובבניית מוסדותיה השלטוניים"
-     ],
-     "inferred": [
-      "הבטחת השפעה גיאו-פוליטית מרכזית בעיצוב המשטר והשלטון החדש בסוריה ומניעת התבססות גורמים עוינים לאנקרה"
-     ],
-     "forecast": [
-      "המשך ביקורים רשמיים והעמקת הסיוע המוסדי והכלכלי לממשל החדש בסוריה"
+      "הגשת פניות לגורמים בינלאומיים לאכיפת הסכמי הפרדת הכוחות",
+      "המשך תהליכי שיקום והתארגנות של ממשלת המעבר"
      ]
     }
    ],
    "sources_cited": [
     {
-     "source_id": "src_aljazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
-    },
-    {
      "source_id": "src_almanar",
-     "url": "https://english.almanar.com.lb/article/161597/",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
+     "url": "https://english.almanar.com.lb/article/161817/",
+     "accessed_at": "2026-12-12T00:43:00+00:00"
     },
     {
      "source_id": "src_anadolu",
-     "url": "https://www.aa.com.tr/en/middle-east/israeli-army-detains-young-man-after-midnight-incursion-in-southern-syria/4155274",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
-    },
-    {
-     "source_id": "src_dailysabah",
-     "url": "https://www.dailysabah.com/politics/turkish-parliamentary-speaker-lawmakers-set-to-visit-syria/news",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
+     "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-clash-with-security-forces-outside-lebanon-s-government-headquarters/4156319",
+     "accessed_at": "2026-12-12T00:43:00+00:00"
     },
     {
      "source_id": "src_enabbaladi",
-     "url": "https://english.enabbaladi.net/archives/2026/12/qamishli-airport-nears-reopening-as-readiness-exceeds-95/",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
+     "url": "https://english.enabbaladi.net/archives/2026/12/israel-frees-three-brothers-hours-after-arrest-in-daraa/",
+     "accessed_at": "2026-12-12T00:43:00+00:00"
     },
     {
-     "source_id": "src_lbci",
-     "url": "https://www.lbcgroup.tv/news/lebanon-news/972007/pm-salam-reaffirms-governments-commitment-to-state-sovereignty-rejects/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972007",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
+     "source_id": "src_mee",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-escalates-amal-closes-ranks-upending-beiruts-bet-its-isolation",
+     "accessed_at": "2026-12-12T00:43:00+00:00"
     },
     {
      "source_id": "src_newarab",
-     "url": "https://www.newarab.com/news/iran-seeks-save-energy-new-israel-govt-sworn",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
+     "url": "https://www.newarab.com/news/hezbollah-protests-spread-christian-suburbs-beirut",
+     "accessed_at": "2026-12-12T00:43:00+00:00"
     },
     {
      "source_id": "src_tg_abualiexpress",
-     "url": "https://t.me/abualiexpress/135128",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
+     "url": "https://t.me/abualiexpress/135144",
+     "accessed_at": "2026-12-12T00:43:00+00:00"
     },
     {
      "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/50344",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
-    },
-    {
-     "source_id": "src_tg_idf",
-     "url": "https://t.me/idf_telegram/25805",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
-    },
-    {
-     "source_id": "src_tg_lelotsenzura",
-     "url": "https://t.me/lelotsenzura/95301",
-     "accessed_at": "2026-12-11T11:45:54+00:00"
+     "url": "https://t.me/alexmehacarmel/50398",
+     "accessed_at": "2026-12-12T00:43:00+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-10T17:23:54+00:00",
+  "previous_generated_at": "2026-12-11T11:45:54+00:00",
   "changes": {
-   "NORTH-12111145-01": {
+   "NORTH-12120043-01": {
     "kind": "new"
    },
-   "NORTH-12111145-02": {
+   "NORTH-12120043-02": {
     "kind": "possible",
-    "prev": "תקיפות והפצצות של ישראל באזור זואר אל-שרקיא בדרום לבנון",
-    "score": 0.467
-   },
-   "NORTH-12111145-03": {
-    "kind": "new"
-   },
-   "NORTH-12111145-04": {
-    "kind": "possible",
-    "prev": "חידוש שיחות צבאיות בחסות אמריקאית בין לבנון לישראל",
+    "prev": "איומי חזבאללה על ממשלת לבנון והפגנות יום הזעם השני",
     "score": 0.633
    },
-   "NORTH-12111145-05": {
-    "kind": "new"
-   },
-   "NORTH-12111145-06": {
-    "kind": "new"
-   },
-   "NORTH-12111145-07": {
-    "kind": "new"
-   },
-   "NORTH-12111145-08": {
-    "kind": "same",
-    "from": "shared_root",
-    "to": "initial",
-    "prev": "דחיית ישיבת ממשלת לבנון בעקבות חסימות כבישים על ידי תומכי חיזבאללה",
-    "score": 0.817
-   },
-   "NORTH-12111145-09": {
+   "NORTH-12120043-03": {
     "kind": "same",
     "from": "verified",
     "to": "verified",
-    "prev": "שיגור מיירט לעבר מטרה אווירית בדרום סוריה",
-    "score": 1.0
+    "prev": "הכרזה על תרגיל צבאי נרחב של צה\"ל בצפון ובדרום לבנון",
+    "score": 0.65
    },
-   "NORTH-12111145-10": {
-    "kind": "new"
+   "NORTH-12120043-04": {
+    "kind": "down",
+    "from": "verified",
+    "to": "shared_root",
+    "prev": "שיגור מיירט צה\"ל לעבר מטרה אווירית חשודה בדרום סוריה",
+    "score": 0.65
    }
   }
  }

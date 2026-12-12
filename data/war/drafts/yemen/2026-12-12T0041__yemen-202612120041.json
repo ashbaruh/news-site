@@ -1,0 +1,327 @@
+{
+ "status": "draft",
+ "received_sha256_12": "f73cffc285b7",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 1,
+   "shared_root": 4
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-12T00:41:45+00:00",
+  "window": {
+   "from": "2026-12-11T00:41:45+00:00",
+   "to": "2026-12-12T00:41:45+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612120041"
+  },
+  "summary": "הלחימה בתימן ובחזית מול סעודיה התחדשה והסלימה משמעותית, עם שיגור טילים ומל\"טים מצד החות'ים לעבר יעדים בסעודיה ותקיפות נגד של הקואליציה בראשות סעודיה בתוך תימן. במקביל, מתנהלים קרבות קשים ומצור סביב העיר הסטרטגית תעז, היוצרים משבר הומניטרי חמור.",
+  "fronts": [
+   {
+    "name": "החזית הסעודית-חות'ית",
+    "status": "פעילה ומתלקחת"
+   },
+   {
+    "name": "החזית הפנים-תימנית בתעז",
+    "status": "פעילה ומוסלמת"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12120041-01",
+    "title": "יירוט טילים לעבר ריאד",
+    "summary": "הקואליציה בהובלת סעודיה הודיעה כי כוחותיה יירו והשמידו שני טילים בליסטיים שנורו לעבר הבירה ריאד.",
+    "axis": "הזירה הסעודית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T22:09:41+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T22:09:41+00:00",
+    "last_update_at": "2026-12-12T00:30:24+00:00",
+    "what_is_not_verified": "האם שוגרו טילים נוספים שאינם מדווחים רשמית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_b4f5a87f3ff29aa6",
+      "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-fired-riyadh",
+      "published_at": "2026-12-12T00:30:24+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_b4f5a87f3ff29aa6",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+      "published_at": "2026-12-12T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_b4f5a87f3ff29aa6",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-says-missiles-intercepted-near-riyadh",
+      "published_at": "2026-12-11T23:11:35+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_c3c182fdf80c7114",
+      "url": "https://www.sabanew.net/viewstory/157556",
+      "published_at": "2026-12-11T22:09:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12120041-02",
+    "title": "איומי פינוי ואזהרות חות'יות נגד סעודיה",
+    "summary": "החות'ים קראו לפינוי של אזורים שונים בריאד ובנמל ג'דה לקენת פעולות צבאיות מתוכננות.",
+    "axis": "הזירה הסעודית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T17:09:44+00:00",
+    "last_update_at": "2026-12-12T00:30:24+00:00",
+    "what_is_not_verified": "היקף הנזקים האמיתי במטרות שהותקפו בסעודיה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-fired-riyadh",
+      "published_at": "2026-12-12T00:30:24+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+      "published_at": "2026-12-11T21:46:31+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+      "published_at": "2026-12-11T17:09:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12120041-03",
+    "title": "לחימה והסלמה סביב העיר תעז",
+    "summary": "עימותים קשים התרחשו בפריפריה של העיר תעז, והביאו לנפגעים רבים בקרב כוחות הממשלה והחות'ים.",
+    "axis": "הזירה הפנים-תימנית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T12:14:19+00:00",
+    "last_update_at": "2026-12-12T00:00:00+00:00",
+    "what_is_not_verified": "מספר האבדות המדויק לכל צד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+      "published_at": "2026-12-12T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157555",
+      "published_at": "2026-12-11T22:02:45+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/100-dead-clashes-besieged-yemens-taiz-military-sources",
+      "published_at": "2026-12-11T12:14:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12120041-04",
+    "title": "תקיפות אוויריות של הקואליציה בתימן",
+    "summary": "מטוסי הקואליציה בהובלת סעודיה תקפו מספר מחוזות ואזורים בתימן, וגרמו לנפגעים אזרחיים לפי גורמים שונים.",
+    "axis": "הזירה הפנים-תימנית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T18:48:15+00:00",
+    "last_update_at": "2026-12-11T18:50:01+00:00",
+    "what_is_not_verified": "המספר המדויק של התקיפות והאם כל המטרות היו אזרחיות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-launching-more-100-strikes-civilian-areas",
+      "published_at": "2026-12-11T18:50:01+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-detention-centre-kill-28-people-yemens-saada-report",
+      "published_at": "2026-12-11T18:48:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צעדה, תימן",
+      "lat": 16.9409,
+      "lon": 43.763
+     },
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12120041-05",
+    "title": "יירוט כלי טיס בלתי מאויש מעל מערב סעודיה",
+    "summary": "הקואליציה בהובלת סעודיה דיווחה על יירוט מל\"ט חות'י מעל מערב סעודיה.",
+    "axis": "הזירה הסעודית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T05:58:11+00:00",
+    "last_update_at": "2026-12-11T17:09:44+00:00",
+    "what_is_not_verified": "פרטים נוספים על סוג המל\"ט ומקום נפילת החלקים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_2877542e1dc95cc7",
+      "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+      "published_at": "2026-12-11T17:09:44+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_2877542e1dc95cc7",
+      "url": "https://www.sabanew.net/viewstory/157522",
+      "published_at": "2026-12-11T05:58:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מערב סעודיה",
+      "lat": 6.9117,
+      "lon": 79.8688
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים המדויק בתקיפות האוויריות והקרקעיות",
+   "היקף הנזק המדויק במתקנים הכלכליים בריאד ובג'דה",
+   "טענות החות'ים על סוגי החימוש המדויקים ששימשו את הקואליציה"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3212,
+    "unit": "ILS",
+    "change_pct": 1.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "תגובה על תקיפות הקואליציה במידה שווה (נמל תמורת נמל, שדה תעופה תמורת שדה תעופה)",
+     "המשך המבצעים הצבאיים נגד סעודיה ומטרותיה"
+    ],
+    "inferred": [
+     "יצירת לחץ צבאי וכלכלי על סעודיה כדי להפסיק את תקיפותיה בתימן",
+     "הרחבת השליטה הקרקעית בתוך תימן, בדגש על ערים מפתח כמו תעז"
+    ],
+    "forecast": [
+     "המשך שיגורים לעבר עומק סעודיה",
+     "החמרת המצור והלחימה סביב תעז"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה",
+    "declared": [
+     "הגנה על שטחי סעודיה ויירוט איומים אוויריים",
+     "בלימת התקדמות והתקפות החות'ים בתימן"
+    ],
+    "inferred": [
+     "פגיעה ביכולות הצבאיות של החות'ים באמצעות תקיפות אוויריות נרחבות",
+     "תמיכה בכוחות הממשלה התימנית באזורים המותקפים"
+    ],
+    "forecast": [
+     "המשך תקיפות אוויריות נגד תשתיות וריכוזי כוחות חות'יים",
+     "הגברת ההגנה האווירית על מתקנים אסטרטגיים בסעודיה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+    "accessed_at": "2026-12-12T00:41:45+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+    "accessed_at": "2026-12-12T00:41:45+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-detention-centre-kill-28-people-yemens-saada-report",
+    "accessed_at": "2026-12-12T00:41:45+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+    "accessed_at": "2026-12-12T00:41:45+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157522",
+    "accessed_at": "2026-12-12T00:41:45+00:00"
+   }
+  ]
+ }
+}

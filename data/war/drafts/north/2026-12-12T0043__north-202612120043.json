@@ -1,0 +1,312 @@
+{
+ "status": "draft",
+ "received_sha256_12": "95e4961b078f",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "initial": 1,
+   "shared_root": 2,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-12T00:43:00+00:00",
+  "window": {
+   "from": "2026-12-11T00:43:00+00:00",
+   "to": "2026-12-12T00:43:00+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612120043"
+  },
+  "summary": "בזירה הצפונית מתנהל עימות מתמשך בדרום לבנון הכולל תקיפות של צה\"ל, לצד מחאות רחבות של חיזבאללה ותומכיו נאחע החלטות ממשלת לבנון נגד פעילותו הצבאית. בסוריה, נרשמות פעילויות צבאיות קרקעיות של צה\"ל בדרום המדינה המגונות על ידי דמשק, וכן הידוק שיתוף פעולה בין סוריה, ירדן וארצות הברית סביב המצב באזור.",
+  "fronts": [
+   {
+    "name": "החזית הלבנונית",
+    "status": "פעיל - הפגנות, עימותים פנימיים ותקיפות צה\"ל"
+   },
+   {
+    "name": "החזית הסורית",
+    "status": "פעיל - פשיטות צה\"ל, דרישות נסיגה ופעילות מטה משותף"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12120043-01",
+    "title": "רכב דורס מפגיני חיזבאללה בביירות",
+    "summary": "…",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:03:47+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T00:03:47+00:00",
+    "last_update_at": "2026-12-12T00:03:47+00:00",
+    "what_is_not_verified": "הפרטים המלאים על מצב הנפגעים אינם מאומתים במלואם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_src_tg_carmel",
+      "url": "https://t.me/alexmehacarmel/50398",
+      "published_at": "2026-12-12T00:03:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12120043-02",
+    "title": "הפגנות ועימותים של תומכי חיזבאללה בלבנון",
+    "summary": "תומכי חיזבאללה מוחים במוקדים שונים בלבנון, כולל מול מטה ממשלת לבנון בביירות ובפרברים נגד החלטות הממשלה.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T17:44:28+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T17:44:28+00:00",
+    "last_update_at": "2026-12-11T20:39:16+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק מזיקוקי התבערה והעימותים אינו מאומת לחלוטין.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_50ded9dda04cc1f6",
+      "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-clash-with-security-forces-outside-lebanon-s-government-headquarters/4156319",
+      "published_at": "2026-12-11T20:39:16+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_50ded9dda04cc1f6",
+      "url": "https://t.me/abualiexpress/135145",
+      "published_at": "2026-12-11T19:23:47+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_50ded9dda04cc1f6",
+      "url": "https://english.almanar.com.lb/article/161837/",
+      "published_at": "2026-12-11T18:34:31+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_50ded9dda04cc1f6",
+      "url": "https://www.newarab.com/news/hezbollah-protests-spread-christian-suburbs-beirut",
+      "published_at": "2026-12-11T17:55:03+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_50ded9dda04cc1f6",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-escalates-amal-closes-ranks-upending-beiruts-bet-its-isolation",
+      "published_at": "2026-12-11T17:44:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "צור, לבנון",
+      "lat": 33.2721,
+      "lon": 35.1964
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12120043-03",
+    "title": "תקיפות אוויריות וארטילריות של צה\"ל בדרום לבנון",
+    "summary": "חיל האוויר הישראלי וכוחות הארטילריה תקפו מספר עיירות וכפרים בדרום לבנון.",
+    "axis": "ישראל-לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T16:16:59+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T16:16:59+00:00",
+    "last_update_at": "2026-12-11T20:07:51+00:00",
+    "what_is_not_verified": "מלוא היקף הנזקים והנפגעים בצד הלבנוני אינו מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_5d8b9d711fbbbc4e",
+      "url": "https://english.almanar.com.lb/article/161877/",
+      "published_at": "2026-12-11T20:07:51+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_5d8b9d711fbbbc4e",
+      "url": "https://t.me/abualiexpress/135144",
+      "published_at": "2026-12-11T19:22:08+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_a92c57f118df1ce3",
+      "url": "https://english.almanar.com.lb/article/161817/",
+      "published_at": "2026-12-11T16:16:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טלוסה, לבנון",
+      "lat": 33.2284,
+      "lon": 35.4885
+     },
+     {
+      "name": "ברעשית, לבנון",
+      "lat": 33.1785,
+      "lon": 35.4372
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12120043-04",
+    "title": "כוחות צה\"ל ביצעו פשיטות ומעצרים בדרום סוריה",
+    "summary": "כוחות צה\"ל נכנסו לכפר עאבידין בדראע ולאזורים בקוניטרה, ביצעו חיפושים בבתים ועצרו אזרחים סורים ששוחררו בהמשך.",
+    "axis": "ישראל-סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T13:00:09+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T13:00:09+00:00",
+    "last_update_at": "2026-12-11T17:40:21+00:00",
+    "what_is_not_verified": "תנאי המעצר המדויקים של העצורים טרם שחרורם אינם מאומתים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_src_enabbaladi",
+      "url": "https://english.enabbaladi.net/archives/2026/12/damascus-condemns-israeli-raids-calls-for-detainees-release/",
+      "published_at": "2026-12-11T17:40:21+00:00"
+     },
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_src_enabbaladi",
+      "url": "https://english.enabbaladi.net/archives/2026/12/israel-frees-three-brothers-hours-after-arrest-in-daraa/",
+      "published_at": "2026-12-11T13:00:09+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עאבידין, סוריה",
+      "lat": 32.7841,
+      "lon": 35.8706
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "פרטים מלאים על היקף הנפגעים והנזקים בתקיפות בדרום לבנון",
+   "תנאי המעצר המדויקים של התושבים שנעצרו על ידי צה\"ל בדרום סוריה",
+   "פרטי היוזמה האמריקאית החדשה לריבונות לבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3212,
+    "unit": "ILS",
+    "change_pct": 1.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת פעילות צבאית של חיזבאללה",
+     "שמירת הישגים מרחביים בגבול הצפון"
+    ],
+    "inferred": [
+     "שמירה על חופש פעולה מבצעי בלבנון ובסוריה",
+     "הגנה על יישובים באמצעות תרגילים צבאיים נרחבים ותגובה להתפתחויות"
+    ],
+    "forecast": [
+     "המשך כוננות גבוהה בגבול הצפון ותרגול כוחות",
+     "המשך החיכוך עם פעילי חיזבאללה במרחב הפנימי בלבנון"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "הגנה על קיומו ועל זכויות ההתנגדות",
+     "ביטול החלטות הממשלה המפלילות את הפעילות הצבאית של הארגון"
+    ],
+    "inferred": [
+     "הפעלת לחץ ציבורי ורחוב בלבנון כדי למנוע את יישום החלטות הריבונות והפירוק מנשק",
+     "שימור יכולות והפגנת נוכחות מול ממשלת לבנון וצה\"ל"
+    ],
+    "forecast": [
+     "המשך המחאות ופעולות השיבוש בביירות ובאזורים נוספים",
+     "שמירת מתח מול הממסד הפוליטי בלבנון"
+    ]
+   },
+   {
+    "actor": "סוריה",
+    "declared": [
+     "שמירה על ריבונות טריטוריאלית ודרישה לנסיגת כוחות זרים",
+     "חיזוק מעבר פוליטי, כלכלי וחברתי בתמיכת גורמים בינלאומיים ואזוריים"
+    ],
+    "inferred": [
+     "הידוק שיתופי פעולה אזוריים (כגון עם ירדן וארה\"ב) לייצוב דרום סוריה",
+     "התנגדות מדינית ודיפלומטית לפעולות צה\"ל בשטח סוריה"
+    ],
+    "forecast": [
+     "הגשת פניות לגורמים בינלאומיים לאכיפת הסכמי הפרדת הכוחות",
+     "המשך תהליכי שיקום והתארגנות של ממשלת המעבר"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/161817/",
+    "accessed_at": "2026-12-12T00:43:00+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-clash-with-security-forces-outside-lebanon-s-government-headquarters/4156319",
+    "accessed_at": "2026-12-12T00:43:00+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/israel-frees-three-brothers-hours-after-arrest-in-daraa/",
+    "accessed_at": "2026-12-12T00:43:00+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-escalates-amal-closes-ranks-upending-beiruts-bet-its-isolation",
+    "accessed_at": "2026-12-12T00:43:00+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/hezbollah-protests-spread-christian-suburbs-beirut",
+    "accessed_at": "2026-12-12T00:43:00+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135144",
+    "accessed_at": "2026-12-12T00:43:00+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50398",
+    "accessed_at": "2026-12-12T00:43:00+00:00"
+   }
+  ]
+ }
+}
