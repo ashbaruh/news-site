@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-12T09:17:32+00:00",
-  "fetched_at": "2026-12-12T09:17:32+00:00"
+  "checked_at": "2026-12-12T10:17:14+00:00",
+  "fetched_at": "2026-12-12T10:17:14+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-12T09:17:41+00:00",
-  "fetched_at": "2026-12-12T09:17:41+00:00"
+  "checked_at": "2026-12-12T10:17:24+00:00",
+  "fetched_at": "2026-12-12T10:17:24+00:00"
  },
  "av_en": {
   "data": [
@@ -79,22 +79,22 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-12T09:17:41+00:00",
-  "fetched_at": "2026-12-12T09:17:41+00:00"
+  "checked_at": "2026-12-12T10:17:24+00:00",
+  "fetched_at": "2026-12-12T10:17:24+00:00"
  },
- "generated_at": "2026-12-12T09:17:41+00:00",
+ "generated_at": "2026-12-12T10:17:24+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "היא הייתה אלופת ישראל בקליעה למטרה. היום היא מנכ\"לית בחברה שמגלגלת מיליארדים",
+     "title": "היא חלמה להגיע לאולימפיאדה. היום היא מנכ\"לית בחברה שמגלגלת מיליארדים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001566798",
      "date": "2026-12-12T08:30:00+00:00"
     },
     {
      "title": "בכירים אמריקאים: משמרות המהפכה דחו הצעת סיוע הומניטרי של ממשל טראמפ",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567146",
-     "date": "2026-12-12T09:09:00+00:00"
+     "date": "2026-12-12T10:06:00+00:00"
     }
    ],
    "market": [
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-12T09:17:33+00:00",
-  "fetched_at": "2026-12-12T09:17:33+00:00"
+  "checked_at": "2026-12-12T10:17:15+00:00",
+  "fetched_at": "2026-12-12T10:17:15+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-12T09:17:34+00:00",
-  "fetched_at": "2026-12-12T09:17:34+00:00"
+  "checked_at": "2026-12-12T10:17:16+00:00",
+  "fetched_at": "2026-12-12T10:17:16+00:00"
  },
  "tv": {
   "data": [
@@ -2865,8 +2865,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-12T09:17:35+00:00",
-  "fetched_at": "2026-12-12T09:17:35+00:00"
+  "checked_at": "2026-12-12T10:17:17+00:00",
+  "fetched_at": "2026-12-12T10:17:17+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2957,8 +2957,8 @@ window.DB.generated = {
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-12T09:17:35+00:00",
-  "fetched_at": "2026-12-12T09:17:35+00:00"
+  "checked_at": "2026-12-12T10:17:17+00:00",
+  "fetched_at": "2026-12-12T10:17:17+00:00"
  },
  "ai": {
   "data": {
@@ -2973,20 +2973,16 @@ window.DB.generated = {
      "translated_by": "mymemory"
     },
     {
-     "source": "Google",
-     "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-     "date": "2026-12-10T17:00:00+00:00",
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/israeli-dev-and-founder-turns-kiddie-gadget-to-a-super-dev-tool/",
+     "date": "2026-12-11T12:14:28+00:00",
      "launch": false,
-     "title_en": "New updates to SynthID Detector",
-     "title_he": "עדכונים חדשים לגלאי SynthID",
-     "translated_by": "google"
+     "title": "המקלדת של הילדות שלנו שולטת עכשיו בסוכני AI"
     }
    ],
-   "candidates": 8,
+   "candidates": 16,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind",
-    "גיקטיים"
+    "Anthropic"
    ],
    "tools": [
     {
@@ -3007,14 +3003,14 @@ window.DB.generated = {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 133,
+     "likes": 135,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 608,
+     "likes": 609,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -3062,8 +3058,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-12T09:17:40+00:00",
-  "fetched_at": "2026-12-12T09:17:40+00:00"
+  "checked_at": "2026-12-12T10:17:23+00:00",
+  "fetched_at": "2026-12-12T10:17:23+00:00"
  },
  "abroad": {
   "data": {
@@ -3150,15 +3146,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "נשיא בטיס: ברצלונה תהיה חלק מהמו\"מ על עבדה",
-     "link": "https://www.one.co.il/Article/541407.html?ref=rss",
-     "date": "2026-12-11T15:13:00+00:00",
-     "source": "ONE",
-     "players": [
-      "ליאל עבדה"
-     ]
-    },
-    {
      "title": "פליק וגורן שוב שוחחו, הישראלי נכלל בסגל למלאגה",
      "link": "https://www.one.co.il/Article/541405.html?ref=rss",
      "date": "2026-12-11T13:05:00+00:00",
@@ -3202,6 +3189,15 @@ window.DB.generated = {
      "players": [
       "אוסקר גלוך",
       "מוחמד אבו פאני"
+     ]
+    },
+    {
+     "title": "חלאילי חזר להרכב וגרם לפנדל, קריסטל פאלאס ניצלה מהפסד",
+     "link": "https://sports.walla.co.il/item/3879011",
+     "date": "2026-12-10T22:53:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "ענאן חלאילי"
      ]
     }
    ],
@@ -3424,8 +3420,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-12T09:17:38+00:00",
-  "fetched_at": "2026-12-12T09:17:38+00:00"
+  "checked_at": "2026-12-12T10:17:20+00:00",
+  "fetched_at": "2026-12-12T10:17:20+00:00"
  },
  "idf": {
   "data": [
@@ -3457,7 +3453,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-12T09:17:39+00:00",
+  "checked_at": "2026-12-12T10:17:20+00:00",
   "fetched_at": "2026-12-12T08:17:29+00:00"
  },
  "feed_health": {
@@ -3465,44 +3461,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-12T09:09:00+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "newest": "2026-12-12T10:15:00+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-11T12:01:00+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-12T08:26:00+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-12T06:40:00+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-12T09:55:00+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "newest": "2026-12-12T11:00:00+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-12T09:47:00+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-12T09:05:00+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "newest": "2026-12-12T09:53:00+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3514,41 +3510,41 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-11T14:59:34+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-12T08:12:24+00:00",
-    "seen_at": "2026-12-12T08:17:34+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-11T16:51:40+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-11T22:07:40+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-10T12:02:05+00:00",
-    "seen_at": "2026-12-12T09:17:41+00:00",
+    "seen_at": "2026-12-12T10:17:24+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-12T09:17:41+00:00"
+  "checked_at": "2026-12-12T10:17:24+00:00"
  },
  "health_news": {
   "data": [
@@ -3704,7 +3700,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-12T09:17:40+00:00",
-  "fetched_at": "2026-12-12T09:17:40+00:00"
+  "checked_at": "2026-12-12T10:17:20+00:00",
+  "fetched_at": "2026-12-12T10:17:20+00:00"
  }
 };
