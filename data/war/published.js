@@ -345,59 +345,139 @@ window.DB.war_published = {
   }
  },
  "iran": {
-  "draft": "drafts/iran/2026-12-11T1540__iran-202612111540.json",
+  "draft": "drafts/iran/2026-12-12T0340__iran-202612120340.json",
   "analysis": {
    "contract_version": 1,
    "arena": "iran",
-   "generated_at": "2026-12-11T15:40:32+00:00",
+   "generated_at": "2026-12-12T03:40:27+00:00",
    "window": {
-    "from": "2026-12-10T15:40:32+00:00",
-    "to": "2026-12-11T15:40:32+00:00"
+    "from": "2026-12-11T03:40:27+00:00",
+    "to": "2026-12-12T03:40:27+00:00"
    },
    "model": {
     "name": "gemini-3.7-flash",
-    "run_id": "iran-202612111540"
+    "run_id": "iran-202612120340"
    },
-   "summary": "העימות בין איראן לבין ארצות הברית וישראל נמשך במתכונת של מתיחות צבאית, חילופי איומים והשפעות כלכליות ישירות של מצב הלחימה בתוך איראן. במקביל להכרזת טהראן על הגבלות שיט עתידיות במצר הורמוז, המערכת הישראלית מתארגנת מחדש תחת הנהגה חדשה שדנה באפשרויות הפעולה. בארצות הברית נרשם לחץ פרלמנטרי לקטוע את פעולות הלחימה, בעוד הסוכנות הבינלאומית לאנרגיה אטומית מעריכה כי יכולות הגרעין האיראניות נותרו ברובן ללא פגע.",
+   "summary": "העימות בין איראן לבין ארה\"ב וישראל מתאפיין בהמשך לחימה ישירה, הכוללת סגר ימי אמריקני מתמשך בים הערבי וטענות איראניות ליירוט כלי טיס של ארה\"ב. הזירה הימית במצר הורמוז מתוחה עם תקריות ירי ואיומים מצד איראן על נתיבי השיט, לצד סגירת מעברי גבול מצידה של עיראק. בישראל חל חילוף שלטוני המלווה בדיונים על נחיצות תקיפה מיידית באיראן, בעוד המשטר בטהראן מתמודד עם השלכות תשתיתיות ונזקים כלכליים של המלחמה.",
    "fronts": [
     {
-     "name": "המפרץ הפרסי ומצר הורמוז",
-     "status": "מתיחות ואיומים בהטלת הגבלות שיט בנתיבי הסחר הימיים"
+     "name": "מצר הורמוז והמפרץ",
+     "status": "מתיחות ביטחונית גבוהה ואיומים על ספינות סוחר לצד פגיעה במכלית"
     },
     {
-     "name": "חזית ישראל - איראן",
-     "status": "דיונים ביטחוניים ישראליים על היערכות לתקיפה לצד חילופי האשמות מטהראן בעקבות חילופי השלטון"
+     "name": "המערכה הימית מול ארה\"ב",
+     "status": "אכיפת מצור ימי פעיל של צבא ארה\"ב והסטת עשרות כלי שיט מסחריים"
     },
     {
-     "name": "חזית ארה\"ב - איראן",
-     "status": "המשך לחימה ברקע מאמצי חקיקה בקונגרס להפסקתה ומתיחות צבאית במפרץ"
+     "name": "הזירה האווירית בדרום איראן",
+     "status": "הפלת כטבמים על פי טענות איראניות"
     },
     {
-     "name": "גבול איראן - עיראק",
-     "status": "לחץ דיפלומטי וביטחוני איראני למניעת התבססות אופוזיציה כורדית"
+     "name": "ציר עיראק-איראן",
+     "status": "צעדי הגבלה עיראקיים על הגבול וסגירת מעברים תחת לחץ אמריקני"
     }
    ],
    "events": [
     {
-     "id": "IRAN-12111540-01",
-     "title": "הודעת איראן על איסור מעבר במצר הורמוז לאוניות הפוקדות נמלים בישראל",
-     "summary": "הרשות האיראנית למצר הפרסי הודיעה כי ספינות שיגיעו לנמלים בישראל החל מראשית שנת 2027 לא יורשו לעבור במצר הורמוז לתקופה של שנתיים, לצד המשך האיסור הקיים על ספינות בעלות זיקה לישראל.",
-     "axis": "איראן - ישראל / ימי",
-     "claim_type": "statement",
+     "id": "IRAN-12120340-01",
+     "title": "פגיעת קליע לא מזוהה במכלית במצר הורמוז",
+     "summary": "מכלית שיצאה ממצר הורמוז נפגעה מקליע לא ידוע מול חופי עומאן, לא דווח על נפגעים או נזק סביבתי.",
+     "axis": "איראן - שיט בינלאומי",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T02:43:32+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T02:43:32+00:00",
-     "last_update_at": "2026-12-11T11:05:38+00:00",
-     "what_is_not_verified": "אופן האכיפה המעשי של ההנחיה בנתיב השיט הבינלאומי",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-12T00:45:45+00:00",
+     "last_update_at": "2026-12-12T00:45:45+00:00",
+     "what_is_not_verified": "זהות הקליע והגורם ששיגר אותו אינם ידועים",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
+       "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
-       "published_at": "2026-12-11T11:05:38+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says",
+       "published_at": "2026-12-12T00:45:45+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ח'סב, עומאן",
+       "lat": 26.1841,
+       "lon": 56.247
       },
+      {
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12120340-02",
+     "title": "הפלת כטבמים אמריקניים בדרום איראן",
+     "summary": "משמרות המהפכה הודיעו כי יירטו שלושה כטבמי תקיפה מתקדמים של ארצות הברית בדרום המדינה.",
+     "axis": "איראן - ארה\"ב",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T22:15:36+00:00",
+     "last_update_at": "2026-12-11T22:15:36+00:00",
+     "what_is_not_verified": "אין אימות עצמאי להפלת הכטבמים מעבר לטענת משמרות המהפכה",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-it-downed-us-drones-southern-iran",
+       "published_at": "2026-12-11T22:15:36+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12120340-03",
+     "title": "אכיפת סגר ימי אמריקני על איראן",
+     "summary": "פיקוד המרכז האמריקני הודיע כי הסיט 170 כלי שיט מסחריים מאז החלת הסגר הימי ביולי.",
+     "axis": "איראן - ארה\"ב",
+     "claim_type": "data",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-12T00:01:18+00:00",
+     "last_update_at": "2026-12-12T00:01:18+00:00",
+     "what_is_not_verified": "אין אימות עצמאי לנתוני ההסטה של פיקוד המרכז",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "fh_3058d60e815e3182",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-claims-170-vessels-redirected-during-iran-naval-blockade",
+       "published_at": "2026-12-12T00:01:18+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "הים הערבי",
+       "lat": 20.0,
+       "lon": 65.0
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12120340-04",
+     "title": "איום איראני לחסימת מצר הורמוז לספינות הפוקדות נמלים בישראל",
+     "summary": "רשות מצר המפרץ של איראן הודיעה כי ספינות שיעגנו בישראל מינואר 2027 לא יורשו לעבור במצר הורמוז למשך שנתיים.",
+     "axis": "איראן - ישראל",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-11T02:43:32+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T02:43:32+00:00",
+     "last_update_at": "2026-12-11T03:40:27+00:00",
+     "what_is_not_verified": "מידת יכולת האכיפה בפועל של האיסור המתוכנן",
+     "is_new_in_window": false,
+     "reports": [
       {
        "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
@@ -405,114 +485,45 @@ window.DB.war_published = {
        "published_at": "2026-12-11T02:43:32+00:00"
       }
      ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12111540-02",
-     "title": "לגלוג של משמרות המהפכה על פיקוד המרכז האמריקאי בנוגע למצר הורמוז",
-     "summary": "דובר משמרות המהפכה הגיב בביטול לשימוש בסרטוני ארכיון מצד מפקדת פיקוד המרכז של צבא ארצות הברית שניסו להמחיש תנועה ימית רגילה במצר, ופנה ישירות למפקד הפיקוד.",
-     "axis": "איראן - ארה\"ב / ימי",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T13:57:58+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T13:57:58+00:00",
-     "last_update_at": "2026-12-11T13:57:58+00:00",
-     "what_is_not_verified": "ההקשר המדויק של הפנייה בנוגע למערכת רמוס 600",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_irna",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86347029/Your-second-REMUS-600-says-hi-IRGC-mocks-CENTCOM-chief",
-       "published_at": "2026-12-11T13:57:58+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12111540-03",
-     "title": "הערכת סבא\"א בנוגע לתוכנית הגרעין האיראנית בעקבות המלחמה",
-     "summary": "יושב ראש הסוכנות הבינלאומית לאנרגיה אטומית ציין כי הלחימה שהתרחשה לא פגעה באופן משמעותי בתוכנית הגרעין של איראן, וכי המגעים הדיפלומטיים בסוגיית האורניום המועשר תקועים.",
-     "axis": "איראן - גרעין",
-     "claim_type": "assessment",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-11T08:44:15+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T08:44:15+00:00",
-     "last_update_at": "2026-12-11T08:44:15+00:00",
-     "what_is_not_verified": "רמת הפגיעה המדויקת במתקנים ספציפיים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_iranintl",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612116150",
-       "published_at": "2026-12-11T08:44:15+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12111540-04",
-     "title": "הצבעת בית הנבחרים בארה\"ב לעצירת המלחמה מול איראן",
-     "summary": "בית הנבחרים של ארצות הברית תמך ברוב דחוק בהחלטה שנועדה לעצור את המלחמה מול איראן ללא אישור מפורש מהקונגרס.",
-     "axis": "איראן - ארה\"ב",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-10T23:19:49+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T23:19:49+00:00",
-     "last_update_at": "2026-12-10T23:19:49+00:00",
-     "what_is_not_verified": "האם ההחלטה תחייב בפועל את הממשל האמריקאי",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
-       "published_at": "2026-12-10T23:19:49+00:00"
-      }
-     ],
      "places": [
       {
-       "name": "וושינגטון, ארצות הברית",
-       "lat": 38.8951,
-       "lon": -77.0364
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
       }
      ]
     },
     {
-     "id": "IRAN-12111540-05",
-     "title": "התייחסויות בטהראן לחילופי השלטון בישראל",
-     "summary": "בכירים במשרד ההגנה האיראני, יועץ למנהיג העליון ומזכיר המועצה העליונה לביטחון לאומי תקפו את ראש ממשלת ישראל היוצא והגדירו את תקופתו כשרשרת פשעים, תוך הדגשה כי הדחתו לא תמנע הליכים משפטיים נגדו.",
-     "axis": "איראן - ישראל",
-     "claim_type": "statement",
+     "id": "IRAN-12120340-05",
+     "title": "השבתת מוסדות באיראן בעקבות משבר אנרגיה ונזקי מלחמה",
+     "summary": "הרשויות באיראן הכריזו על ימי השבתה למערכת החינוך ולמוסדות ציבוריים עקב מחסור בגז שמקורו בנזקי מלחמה ועיצומים.",
+     "axis": "איראן - פנים",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T08:21:01+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-11T08:21:01+00:00",
-     "last_update_at": "2026-12-11T15:36:35+00:00",
-     "what_is_not_verified": "היתכנות משפטית של הליכים בינלאומיים נגד נתניהו",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-11T14:27:28+00:00",
+     "last_update_at": "2026-12-11T20:46:33+00:00",
+     "what_is_not_verified": "היקף ההשפעה המדויק של נזקי המלחמה מול גורמי מזג האוויר",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_irna",
+       "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86347043/Netanyahu-s-record-is-nothing-but-war-crimes-Iran-s-defense",
-       "published_at": "2026-12-11T15:36:35+00:00"
+       "url": "https://www.al-monitor.com/originals/2026/12/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread",
+       "published_at": "2026-12-11T20:46:33+00:00"
       },
       {
-       "source_id": "src_irna",
+       "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86347042/Netanyahu-is-gone-his-prosecution-remains-in-force-Iran-Leader-s",
-       "published_at": "2026-12-11T15:03:59+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread",
+       "published_at": "2026-12-11T20:32:13+00:00"
       },
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_france24",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135125",
-       "published_at": "2026-12-11T08:21:01+00:00"
+       "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
+       "published_at": "2026-12-11T14:27:28+00:00"
       }
      ],
      "places": [
@@ -524,104 +535,92 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "IRAN-12111540-06",
-     "title": "דיונים בצמרת המדינית והביטחונית בישראל על איום איראן",
-     "summary": "סוגיית ההיערכות והפעולה מול איראן עמדה במוקד פגישות החפיפה של ראש הממשלה הנכנס גדי איזנקוט, וכן בדיוני שר הביטחון ליברמן עם פורום המטה הכללי של צה\"ל.",
-     "axis": "איראן - ישראל",
-     "claim_type": "incident",
+     "id": "IRAN-12120340-06",
+     "title": "דיוני חפיפה בישראל בנושא תקיפה באיראן",
+     "summary": "נתניהו הפעיל לחץ על איזנקוט לבצע תקיפה מיידית באיראן, אך ראש הממשלה הנכנס לא השתכנע מהצורך המיידי לפעולה כזו.",
+     "axis": "ישראל - איראן",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-11T02:30:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-11T02:30:00+00:00",
-     "last_update_at": "2026-12-11T14:16:14+00:00",
-     "what_is_not_verified": "האם התקבלה החלטה אופרטיבית על תקיפה ישראלית",
+     "occurred_at": "2026-12-11T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-11T14:16:14+00:00",
+     "last_update_at": "2026-12-12T02:15:33+00:00",
+     "what_is_not_verified": "פרטי השיחות הסגורות מבוססים על הדלפות עיתונאיות ולא על הודעה רשמית",
      "is_new_in_window": true,
      "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/handover-meeting-netanyahu-urges-eisenkot-attack-iran-immediately",
+       "published_at": "2026-12-12T02:15:33+00:00"
+      },
+      {
+       "source_id": "src_iranintl",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.iranintl.com/en/202612112068",
+       "published_at": "2026-12-11T19:46:11+00:00"
+      },
       {
        "source_id": "src_israelhayom",
        "source_root_id": "or_unknown_origin",
        "url": "https://www.israelhayom.co.il/news/politics/article/22045822",
        "published_at": "2026-12-11T14:16:14+00:00"
-      },
-      {
-       "source_id": "src_ynet",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ynet.co.il/news/article/ryahyrflmx",
-       "published_at": "2026-12-11T11:03:48+00:00"
-      },
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/politics/article/22042570",
-       "published_at": "2026-12-11T02:30:00+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "IRAN-12111540-07",
-     "title": "טענה להימצאות ציוד תקשורת לוויינית אצל משמרות המהפכה",
-     "summary": "כלי תקשורת חשף צילום שהופיע ברשתות ועליו ציוד תקשורת לוויינית מסוג סטארלינק בשורות משמרות המהפכה של איראן, מבלי שהוכח כי שימש לפעילות נגד כוחות ארצות הברית.",
-     "axis": "איראן - ארה\"ב",
-     "claim_type": "statement",
+     "id": "IRAN-12120340-07",
+     "title": "סגירת מעברי גבול בין עיראק לאיראן",
+     "summary": "עיראק החלה בסגירת מעברי גבול עם איראן באזור כורדיסטן, פעולה שבאיראן מפרשים כלחץ בהובלה אמריקנית.",
+     "axis": "איראן - עיראק / ארה\"ב",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-10T20:40:32+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-10T20:40:32+00:00",
-     "last_update_at": "2026-12-10T20:40:32+00:00",
-     "what_is_not_verified": "האם הציוד שימש בפועל לתקיפת כוחות אמריקאיים כפי שנטען בדיווחים קודמים",
+     "occurred_at": "2026-12-11T17:25:59+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-11T17:25:59+00:00",
+     "last_update_at": "2026-12-11T17:25:59+00:00",
+     "what_is_not_verified": "מידת המעורבות האמריקנית הישירה בהחלטה העיראקית",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_france24",
-       "source_root_id": "fh_f721ae96afa4b2dd",
-       "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
-       "published_at": "2026-12-10T20:40:32+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran",
+       "published_at": "2026-12-11T17:25:59+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "IRAN-12111540-08",
-     "title": "ביקור שר החוץ של איראן בעיראק לדיון בסוגיות גבולות וביטחון",
-     "summary": "שר החוץ האיראני עבאס עראקצ'י ביקר בבגדאד ובחבל כורדיסטן העיראקי, והציב קו אדום מפני איומים ופעילות של קבוצות אופוזיציה כורדיות-איראניות בסמוך לגבול.",
-     "axis": "איראן - עיראק",
-     "claim_type": "incident",
+     "id": "IRAN-12120340-08",
+     "title": "הערכת סבא\"א לגבי מצב תוכנית הגרעין האיראנית",
+     "summary": "מנכ\"ל סוכנות האנרגיה האטומית טען כי התקיפות שהחלו בפברואר לא פגעו מהותית בתוכנית הגרעין וכי המגעים לפינוי האורניום הוקפאו.",
+     "axis": "איראן - ישראל / ארה\"ב",
+     "claim_type": "assessment",
      "lifecycle": "active",
-     "occurred_at": "2026-12-09T00:00:00+00:00",
+     "occurred_at": "2026-12-11T16:46:17+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-11T14:21:04+00:00",
-     "last_update_at": "2026-12-11T14:34:30+00:00",
-     "what_is_not_verified": "מידת ההיענות בפועל של השלטונות בבגדאד ובארביל לדרישות הפינוי האיראניות",
+     "first_reported_at": "2026-12-11T16:46:17+00:00",
+     "last_update_at": "2026-12-11T16:46:17+00:00",
+     "what_is_not_verified": "סטטוס המגעים בפועל ומצב מתקני הגרעין במדויק",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_fdd",
-       "source_root_id": "or_fdd",
-       "url": "https://www.fdd.org/analysis/irans-foreign-minister-visits-iraq-for-talks-on-border-security-and-regional-tensions/",
-       "published_at": "2026-12-11T14:34:30+00:00"
-      },
-      {
-       "source_id": "src_lwj",
-       "source_root_id": "or_fdd",
-       "url": "https://www.longwarjournal.org/archives/2026/12/irans-foreign-minister-visits-iraq-for-talks-on-border-security-and-regional-tensions.php",
-       "published_at": "2026-12-11T14:21:04+00:00"
+       "source_id": "src_israelhayom",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046254",
+       "published_at": "2026-12-11T16:46:17+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "בגדאד, עיראק",
-       "lat": 33.3062,
-       "lon": 44.3872
-      }
-     ]
+     "places": []
     }
    ],
    "not_verified": [
-    "הטענה לשימוש בציוד סטארלינק לתקיפות בפועל נגד כוחות אמריקאיים",
-    "מידת הנזק המוחלט שנגרם לתשתיות הגרעין באיראן",
-    "ההיתכנות של הוצאת צווי מעצר או העמדה לדין בינלאומי של בנימין נתניהו",
-    "האפשרות להוצאה לפועל של מתקפה ישראלית או אמריקאית משותפת בטווח המיידי"
+    "מקור הקליע שפגע במכלית ליד מצר הורמוז",
+    "טענת משמרות המהפכה בדבר יירוט שלושה כטבמים אמריקניים מדגם דרקון אדום",
+    "הדיווחים על חילופי הדברים המדויקים בשיחת החפיפה בין נתניהו לאיזנקוט",
+    "ההקפאה המלאה של המגעים לפינוי האורניום המועשר מאיראן"
    ],
    "map": {
     "confidence": "medium",
@@ -643,143 +642,123 @@ window.DB.war_published = {
     {
      "actor": "איראן",
      "declared": [
-      "מניעת מעבר במצר הורמוז מכלי שיט שיעגנו בישראל",
-      "הגדרת ביטחון הגבול עם עיראק כקו אדום וסילוק גורמי אופוזיציה כורדיים",
-      "העמדה לדין של מנהיגי ישראל על פשעי מלחמה"
+      "שמירה על גבולות המדינה והגנה על הריבונות הטריטוריאלית מפני תוקפנות",
+      "איסור מעבר במצר הורמוז לספינות שסוחרות עם נמלים ישראליים"
      ],
      "inferred": [
-      "שמירה על שרידות תוכנית הגרעין והשפעתה האזורית למרות הלחץ הצבאי והכלכלי",
-      "שימוש בקלף חופש השיט כמנוף לחץ בינלאומי להפסקת המלחמה"
+      "הפעלת לחץ כלכלי וביטחוני במרחב הימי כדי לסדוק את הסגר האמריקני",
+      "בלימת שחיקת השפעתה הפוליטית והביטחונית בשטחי עיראק"
      ],
      "forecast": [
-      "המשך פעילות אכיפה ואיומים ימיים במפרץ הפרסי לצד ניסיונות להדק את השליטה בגבול עיראק"
-     ]
-    },
-    {
-     "actor": "ישראל",
-     "declared": [
-      "המשך המאבק במשטר האיראני",
-      "תיאום עם ארצות הברית לבלימת התוקפנות האיראנית"
-     ],
-     "inferred": [
-      "שקילת פעולות צבאיות ממוקדות להסרת איומים ישירים מאיראן",
-      "שמירה על חופש פעולה ביטחוני תוך גיבוש מדיניות הממשלה החדשה"
-     ],
-     "forecast": [
-      "המשך היערכות ביטחונית גבוהה של צה\"ל לאפשרות של הסלמה מחודשת מול טהראן"
+      "המשך ניסיונות תקיפה ושיבוש של כלי שיט במצר הורמוז ובסביבתו",
+      "החרפת אמצעי החיסכון וההשבתות במשק המקומי עקב המחסור בדלקים"
      ]
     },
     {
      "actor": "ארצות הברית",
      "declared": [
-      "המשך תיאום מאמצים לבלימת תוקפנותה של איראן",
-      "הצגת תנועת שיט סדירה במצר הורמוז"
+      "אכיפת סגר ימי הדוק ומניעת מעבר כלי שיט להבטחת הציות להנחיות",
+      "הגבלת גישת מפעלי תעשייה באיראן להון ולחומרי גלם"
      ],
      "inferred": [
-      "שאיפה לבלום את ההסלמה הצבאית לנוכח התנגדות פוליטית גוברת בקונגרס להמשך המלחמה",
-      "בחינת ערוצים דיפלומטיים אפשריים בעקבות חילופי ההנהגה בישראל"
+      "החלשת יכולתה הכלכלית והצבאית של איראן מבלי להגיע להכרעה יבשתית כוללת",
+      "ניתוק הקשרים הכלכליים והביטחוניים בין בגדאד לטהראן"
      ],
      "forecast": [
-      "גרירת רגליים מדינית עד להתכנסות הקונגרס החדש והגברת הלחץ החקיקתי לסיום הפעולות"
+      "המשך פעילות אכיפה ימית מוגברת בים הערבי ובמפרץ",
+      "הפעלת סנקציות ממוקדות נוספות על מפרי עיצומים ורשתות הברחה"
+     ]
+    },
+    {
+     "actor": "ישראל",
+     "declared": [
+      "שמירה על יכולת הרתעה והגנה עצמית מול איומים אזוריים"
+     ],
+     "inferred": [
+      "שימור אופציית הפעולה הצבאית נגד פרויקט הגרעין האיראני תוך בחינת עיתויה",
+      "המשך תיאום אסטרטגי הדוק עם פיקוד המרכז של צבא ארה\"ב"
+     ],
+     "forecast": [
+      "המשך היערכות ביטחונית גבוהה מחשש להתלקחות מחודשת עם טהראן",
+      "שקילה מחדש של מועד המהלכים הצבאיים הישירים תחת הממשל החדש"
      ]
     }
    ],
    "sources_cited": [
     {
-     "source_id": "src_aljazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
-    },
-    {
-     "source_id": "src_fdd",
-     "url": "https://www.fdd.org/analysis/irans-foreign-minister-visits-iraq-for-talks-on-border-security-and-regional-tensions/",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
+     "source_id": "src_almonitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-announces-second-shutdown-saturday-face-gas-shortages-flu-spread",
+     "accessed_at": "2026-12-12T03:40:27+00:00"
     },
     {
      "source_id": "src_france24",
-     "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
+     "url": "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran",
+     "accessed_at": "2026-12-12T03:40:27+00:00"
     },
     {
      "source_id": "src_iranintl",
-     "url": "https://www.iranintl.com/en/202612116150",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
-    },
-    {
-     "source_id": "src_irna",
-     "url": "https://en.irna.ir/news/86347042/Netanyahu-is-gone-his-prosecution-remains-in-force-Iran-Leader-s",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
+     "url": "https://www.iranintl.com/en/202612112068",
+     "accessed_at": "2026-12-12T03:40:27+00:00"
     },
     {
      "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/politics/article/22042570",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
-    },
-    {
-     "source_id": "src_lwj",
-     "url": "https://www.longwarjournal.org/archives/2026/12/irans-foreign-minister-visits-iraq-for-talks-on-border-security-and-regional-tensions.php",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046254",
+     "accessed_at": "2026-12-12T03:40:27+00:00"
     },
     {
      "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-backs-resolution-seeking-end-iran-war",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
-    },
-    {
-     "source_id": "src_tg_abualiexpress",
-     "url": "https://t.me/abualiexpress/135125",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/handover-meeting-netanyahu-urges-eisenkot-attack-iran-immediately",
+     "accessed_at": "2026-12-12T03:40:27+00:00"
     },
     {
      "source_id": "src_tg_carmel",
      "url": "https://t.me/alexmehacarmel/50363",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
-    },
-    {
-     "source_id": "src_ynet",
-     "url": "https://www.ynet.co.il/news/article/ryahyrflmx",
-     "accessed_at": "2026-12-11T15:40:32+00:00"
+     "accessed_at": "2026-12-12T03:40:27+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-11T03:40:25+00:00",
+  "previous_generated_at": "2026-12-11T15:40:32+00:00",
   "changes": {
-   "IRAN-12111540-01": {
+   "IRAN-12120340-01": {
+    "kind": "possible",
+    "prev": "לגלוג של משמרות המהפכה על פיקוד המרכז האמריקאי בנוגע למצר הורמוז",
+    "score": 0.467
+   },
+   "IRAN-12120340-02": {
+    "kind": "new"
+   },
+   "IRAN-12120340-03": {
+    "kind": "new"
+   },
+   "IRAN-12120340-04": {
     "kind": "same",
-    "from": "initial",
+    "from": "shared_root",
+    "to": "initial",
+    "prev": "הודעת איראן על איסור מעבר במצר הורמוז לאוניות הפוקדות נמלים בישראל",
+    "score": 1.0
+   },
+   "IRAN-12120340-05": {
+    "kind": "new"
+   },
+   "IRAN-12120340-06": {
+    "kind": "same",
+    "from": "shared_root",
     "to": "shared_root",
-    "prev": "איום איראני על מצר הורמוז",
+    "prev": "דיונים בצמרת המדינית והביטחונית בישראל על איום איראן",
     "score": 1.0
    },
-   "IRAN-12111540-02": {
-    "kind": "new"
+   "IRAN-12120340-07": {
+    "kind": "possible",
+    "prev": "ביקור שר החוץ של איראן בעיראק לדיון בסוגיות גבולות וביטחון",
+    "score": 0.467
    },
-   "IRAN-12111540-03": {
-    "kind": "new"
-   },
-   "IRAN-12111540-04": {
-    "kind": "down",
-    "from": "verified",
-    "to": "initial",
-    "prev": "החלטת בית הנבחרים האמריקאי על מלחמת איראן",
-    "score": 1.0
-   },
-   "IRAN-12111540-05": {
-    "kind": "new"
-   },
-   "IRAN-12111540-06": {
-    "kind": "new"
-   },
-   "IRAN-12111540-07": {
+   "IRAN-12120340-08": {
     "kind": "same",
-    "from": "initial",
-    "to": "initial",
-    "prev": "הצבת ציוד סטארלינק בידי משמרות המהפכה באיראן",
-    "score": 1.0
-   },
-   "IRAN-12111540-08": {
-    "kind": "new"
+    "from": "assessment",
+    "to": "assessment",
+    "prev": "הערכת סבא\"א בנוגע לתוכנית הגרעין האיראנית בעקבות המלחמה",
+    "score": 0.65
    }
   }
  },
