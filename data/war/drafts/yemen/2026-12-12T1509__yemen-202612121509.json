@@ -1,0 +1,439 @@
+{
+ "status": "draft",
+ "received_sha256_12": "66fc36b312ac",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 3,
+   "verified": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-12T15:09:21+00:00",
+  "window": {
+   "from": "2026-12-11T15:09:21+00:00",
+   "to": "2026-12-12T15:09:21+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612121509"
+  },
+  "summary": "הלחימה בין הממשלה המוכרת בתימן והקואליציה בהובלת סעודיה לבין החות'ים חזרה להסלמה רחבה הכוללת חילופי מהלומות אוויריות וקרבות קרקעיים. החות'ים פועלים בשיגורי טילים וכטב\"מים לעבר מרכזים עירוניים ותשתיות בסעודיה, וכן תוקפים מטרות ממשלתיות בעדן. במקביל, הקואליציה תוקפת מטרות בצנעא, בסעדה ובחודיידה, לצד התגברות הקרבות והמצור סביב העיר תעז.",
+  "fronts": [
+   {
+    "name": "חזית סעודיה והחות'ים",
+    "status": "חילופי אש שכוללים שיגור טילים וכטב\"מים לעבר ריאד ומערב סעודיה, מול תקיפות אוויריות אינטנסיביות של הקואליציה בצנעא, סעדה וחודיידה."
+   },
+   {
+    "name": "חזית תעז",
+    "status": "קרבות קרקעיים בין כוחות הממשלה לחות'ים, תקיפות אוויריות והידוק מצור שנמשך עשרות ימים."
+   },
+   {
+    "name": "חזית עדן ודרום תימן",
+    "status": "פגיעות בכוחות ביטחון ממשלתיים בעדן באמצעות כטב\"מים מתאבדים ברקע סיכול הברחות נשק בים."
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12121509-01",
+    "title": "תקיפה אווירית של הקואליציה על מתקן כליאה בסעדה",
+    "summary": "מתקן כליאה של שירותי הביטחון והמודיעין בסעדה הותקף מהאוויר, ועל פי דיווחי החות'ים נהרגו במקום 55 בני אדם ועשרות נוספים נפצעו.",
+    "axis": "תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T17:09:44+00:00",
+    "last_update_at": "2026-12-12T15:01:57+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק מבוסס על טענות החות'ים בלבד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
+      "published_at": "2026-12-12T15:01:57+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen",
+      "published_at": "2026-12-12T14:35:41+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+      "published_at": "2026-12-11T17:09:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סעדה, תימן",
+      "lat": 16.9409,
+      "lon": 43.763
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12121509-02",
+    "title": "מתקפת כטב\"מים על מפקדת משמר החופים בעדן",
+    "summary": "החות'ים תקפו באמצעות שלושה כלי טיס בלתי מאוישים מתאבדים את מטה משמר החופים במחוז א-תוואחי בעדן, יומיים לאחר יירוט ספינה שחשודה בהברחת נשק.",
+    "axis": "תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T12:27:48+00:00",
+    "last_update_at": "2026-12-12T14:24:27+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק אינו אחיד בין הדיווחים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_ea1f9cdcb4e97578",
+      "url": "https://www.sabanew.net/viewstory/157589",
+      "published_at": "2026-12-12T14:24:27+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_009935f3955b4a45",
+      "url": "https://www.sabanew.net/viewstory/157587",
+      "published_at": "2026-12-12T13:55:28+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_ea1f9cdcb4e97578",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-explosions-reported-yemens-aden-fighting-houthis-escalates",
+      "published_at": "2026-12-12T13:04:13+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_670ccfe9628cb066",
+      "url": "https://www.sabanew.net/viewstory/157581",
+      "published_at": "2026-12-12T12:27:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עדן, תימן",
+      "lat": 12.7896,
+      "lon": 45.0285
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12121509-03",
+    "title": "יירוט טילים וכטב\"מים ששוגרו לעבר ריאד ומערב סעודיה",
+    "summary": "כוחות ההגנה האווירית של הקואליציה בהובלת סעודיה יירטו טילים בליסטיים וכלי טיס בלתי מאוישים ששוגרו על ידי החות'ים לעבר הבירה ריאד ואזור מערב סעודיה.",
+    "axis": "סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T17:09:44+00:00",
+    "last_update_at": "2026-12-12T14:35:41+00:00",
+    "what_is_not_verified": "המספר המדויק של הטילים והמל\"טים שיורטו משתנה בין הודעות שונות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_f06eef2e615dd4eb",
+      "url": "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen",
+      "published_at": "2026-12-12T14:35:41+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_f06eef2e615dd4eb",
+      "url": "https://www.newarab.com/news/explosion-heard-sanaa-houthis-report-saudi-strike",
+      "published_at": "2026-12-12T08:31:56+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_f06eef2e615dd4eb",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-179",
+      "published_at": "2026-12-12T07:54:59+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_f06eef2e615dd4eb",
+      "url": "https://www.sabanew.net/viewstory/157558",
+      "published_at": "2026-12-12T04:59:32+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_f06eef2e615dd4eb",
+      "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-riyadh",
+      "published_at": "2026-12-12T00:30:24+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_c3c182fdf80c7114",
+      "url": "https://www.sabanew.net/viewstory/157556",
+      "published_at": "2026-12-11T22:09:41+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_f06eef2e615dd4eb",
+      "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+      "published_at": "2026-12-11T17:09:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12121509-04",
+    "title": "תקיפות אוויריות בצנעא ובמחוזות נוספים",
+    "summary": "הקואליציה ביצעה תקיפות מהאוויר באזור צנעא, לרבות בשכונת ארטל ובמנאח'ה, וכן דווח על פגיעה במשחטת עופות שבה נהרג אדם אחד.",
+    "axis": "תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T08:31:56+00:00",
+    "last_update_at": "2026-12-12T14:35:41+00:00",
+    "what_is_not_verified": "מספרי ההרוגים מבוססים על גורמים מקומיים ורשת אל-מסירה החות'ית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen",
+      "published_at": "2026-12-12T14:35:41+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/11-people-killed-air-strikes-sanaas-artel-neighbourhood-houthis-say",
+      "published_at": "2026-12-12T14:03:52+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/explosion-heard-sanaa-houthis-report-saudi-strike",
+      "published_at": "2026-12-12T08:31:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12121509-05",
+    "title": "הסלמה צבאית וקרבות במחוז תעז",
+    "summary": "כוחות ממשלת תימן בלמו ניסיונות התקדמות של החות'ים בחזיתות שונות בתעז, ביצעו גיחות אוויריות על התכנסויות של הארגון, ודיווחו על פגיעות באזרחים ובתי מגורים בעקבות הפגזות.",
+    "axis": "תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T18:54:05+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T18:54:05+00:00",
+    "last_update_at": "2026-12-12T13:00:41+00:00",
+    "what_is_not_verified": "היקף הנפגעים האזרחיים וההפגזות נמסר מטעם צד אחד בלבד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_645bd12dd43f3079",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-children-wounded-fighting-between-yemeni-government-forces-and",
+      "published_at": "2026-12-12T13:00:41+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_645bd12dd43f3079",
+      "url": "https://www.sabanew.net/viewstory/157572",
+      "published_at": "2026-12-12T09:30:57+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_645bd12dd43f3079",
+      "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+      "published_at": "2026-12-12T09:13:31+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_645bd12dd43f3079",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-179",
+      "published_at": "2026-12-12T07:54:59+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_e350ab85247293eb",
+      "url": "https://www.sabanew.net/viewstory/157555",
+      "published_at": "2026-12-11T22:02:45+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_ed89c934f38bde77",
+      "url": "https://www.sabanew.net/viewstory/157554",
+      "published_at": "2026-12-11T19:51:40+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_15b7ebf0e272c71c",
+      "url": "https://www.sabanew.net/viewstory/157553",
+      "published_at": "2026-12-11T18:54:05+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12121509-06",
+    "title": "אזהרות פינוי חות'יות ליעדים בסעודיה",
+    "summary": "החות'ים פרסמו אזהרות הדורשות לפנות מגדלים במרכז הפיננסי של ריאד וכן את נמל ג'דה, בטענה שמדובר ביעדים צבאיים לגיטימיים בתגובה לתקיפות הקואליציה.",
+    "axis": "סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T17:09:44+00:00",
+    "last_update_at": "2026-12-12T14:35:41+00:00",
+    "what_is_not_verified": "אין אימות עצמאי למידת היכולת לממש את האזהרות בכל האתרים שצוינו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen",
+      "published_at": "2026-12-12T14:35:41+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-drones-fired-riyadh",
+      "published_at": "2026-12-12T00:30:24+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+      "published_at": "2026-12-11T21:46:31+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+      "published_at": "2026-12-11T17:09:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "נתוני הנפגעים מהתקיפה בסעדה (55 הרוגים) נמסרו מגורמי ביטחון חות'יים בלבד.",
+   "מספר ההרוגים המדויק בתקיפות על צנעא ומנאח'ה אינו מאומת ממקור עצמאי.",
+   "טענת החות'ים לפגיעה בשני גורדי שחקים בריאד בימים שקדמו לאירועים אינה מאומתת בפרטים רשמיים נוספים מעבר לדיווחים.",
+   "הדיווח הקצר על צלפים חות'ים שיורים על קצינים סעודים אינו מפרט מקום, זמן או הקשר הניתן לאימות."
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3212,
+    "unit": "ILS",
+    "change_pct": 1.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "התנועה החות'ית",
+    "declared": [
+     "תגובה של הסלמה מול הסלמה וגביית מחיר ישיר מסעודיה בנוסחה של נמל מול נמל ושדה תעופה מול שדה תעופה.",
+     "הרתעת הקואליציה מתקיפת תשתיות ונמלים שבשליטתם באמצעות איומים על מרכזים כלכליים כמו ריאד וג'דה."
+    ],
+    "inferred": [
+     "ערעור המשילות של הממשלה המוכרת באזורי שליטתה בדרום כמו עדן.",
+     "הגברת הלחץ הקרקעי בתעז כדי לכפות תנאי שליטה נוחים יותר."
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור של אמצעי לחימה ארוכי טווח לשטח סעודיה.",
+     "החרפת פעולות התגמול נגד יעדי ממשל ומנגנוני אכיפה ימיים בדרום תימן."
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה וממשלת תימן",
+    "declared": [
+     "הגנה על שטח סעודיה מפני טילים וכטב\"מים וסיכול איומים מתימן.",
+     "הגנה על מוסדות המדינה התימנית, אבטחת מימיה הטריטוריאליים והמשך סיכול הברחות נשק."
+    ],
+    "inferred": [
+     "פגיעה בריכוזי כוח של החות'ים ושיבוש יכולות הפיקוד והשיגור שלהם בצפון תימן.",
+     "בלימת ההתקדמות הקרקעית של החות'ים בתעז ובמאריב ומניעת קריסת קווי ההגנה."
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות של מטרות חות'יות מהאוויר בצנעא ובמעוזי התנועה.",
+     "הידוק הפיקוח והפעילות הביטחונית בנתיבי השיט סביב עדן ודרום תימן."
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+    "accessed_at": "2026-12-12T15:09:21+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+    "accessed_at": "2026-12-12T15:09:21+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
+    "accessed_at": "2026-12-12T15:09:21+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-179",
+    "accessed_at": "2026-12-12T15:09:21+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+    "accessed_at": "2026-12-12T15:09:21+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157553",
+    "accessed_at": "2026-12-12T15:09:21+00:00"
+   }
+  ]
+ }
+}

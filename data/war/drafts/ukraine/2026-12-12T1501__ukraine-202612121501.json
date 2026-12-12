@@ -1,0 +1,488 @@
+{
+ "status": "draft",
+ "received_sha256_12": "1c72a4757dac",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 5,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-12T15:01:55+00:00",
+  "window": {
+   "from": "2026-12-11T15:01:55+00:00",
+   "to": "2026-12-12T15:01:55+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612121501"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה מתאפיינת בפגיעות עמוקות של אוקראינה בתעשיית הטילים בתוך שטח רוסיה, מול הפצצות רוסיות קטלניות על ריכוזי אוכלוסין ותשתיות אנרגיה וחימום באוקראינה. בעורף האוקראיני גובר השימוש במטעני חבלה ובחיסולים ממוקדים נגד קצינים בכירים, במקביל למגעים בינלאומיים מתקדמים לקידום הפוגת חגים ועסקת שבויים רחבה.",
+  "fronts": [
+   {
+    "name": "עומק רוסיה (נובגורוד ואוריול)",
+    "status": "ספיגת תקיפות כטב\"מים אוקראיניים ארוכי טווח נגד מפעלי אלקטרוניקה וטילים"
+   },
+   {
+    "name": "חזית זפוריז'יה",
+    "status": "תקיפות רוסיות חוזרות על מטרות עירוניות ואוטובוסים עם נפגעים אזרחיים רבים"
+   },
+   {
+    "name": "חזית חרסון",
+    "status": "השבתת מערך החימום העירוני בעקבות הטלת פצצות מונחות רוסיות ופינוי תושבים"
+   },
+   {
+    "name": "העורף בקייב",
+    "status": "פגיעות בהנהגה הצבאית באמצעות הפעלת מכוניות תופת והתנקשויות"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12121501-01",
+    "title": "תקיפה אוקראינית על מפעל רכיבי טילים בווליקי נובגורוד",
+    "summary": "כוחות אוקראינה תקפו באמצעות כטב\"מים ארוכי טווח את מפעל פלאנטה בווליקי נובגורוד ברוסיה, המייצר רכיבים אלקטרוניים לטילי איסקנדר וקינז'אל, וגרמו לפיצוצים ולשריפה.",
+    "axis": "עומק רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T21:36:55+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T21:36:55+00:00",
+    "last_update_at": "2026-12-12T13:27:00+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק ורמת הפגיעה בייצור הטילים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067453/",
+      "published_at": "2026-12-12T13:27:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4194559-ukraine-strikes-russian-plant-supplying-electronics-for-iskander-and-kinzhal-missiles.html",
+      "published_at": "2026-12-12T12:58:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067447/",
+      "published_at": "2026-12-12T12:30:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50391",
+      "published_at": "2026-12-11T21:36:55+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וליקי נובגורוד, רוסיה",
+      "lat": 58.521,
+      "lon": 31.2758
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12121501-02",
+    "title": "תקיפה רוסית נוספת בעיר זפוריז'יה ופציעת אזרחים",
+    "summary": "שני אזרחים נפצעו בתקיפה רוסית על מחוז ווזנסניבסקי בעיר זפוריז'יה, יום לאחר תקיפה קטלנית שבה נהרגו עשרות בני אדם בפגיעה בתחבורה ציבורית.",
+    "axis": "חזית זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T13:30:00+00:00",
+    "last_update_at": "2026-12-12T13:45:00+00:00",
+    "what_is_not_verified": "סוג החימוש שבו השתמשו הרוסים בתקיפה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067456/",
+      "published_at": "2026-12-12T13:45:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4194572-russian-forces-strike-zaporizhzhia-again-causing-casualties.html",
+      "published_at": "2026-12-12T13:30:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12121501-03",
+    "title": "פגיעות קטלניות בתחבורה ציבורית בזפוריז'יה",
+    "summary": "לפחות 27 בני אדם נהרגו מתקיפות רוסיות שפגעו באוטובוסים בזפוריז'יה, ובהם שתי עובדות השירות המטאורולוגי הממשלתי.",
+    "axis": "חזית זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T15:48:47+00:00",
+    "last_update_at": "2026-12-12T13:45:00+00:00",
+    "what_is_not_verified": "המספר הסופי של הפצועים במצב קשה והרוגים נוספים שטרם זוהו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067456/",
+      "published_at": "2026-12-12T13:45:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067451/",
+      "published_at": "2026-12-12T13:20:00+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/b1sqwjfe7l",
+      "published_at": "2026-12-11T22:41:47+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T22:21:56+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+      "published_at": "2026-12-11T15:48:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12121501-04",
+    "title": "התנקשות בגנרל אוקראיני ובקצינים בפיצוץ רכב בקייב",
+    "summary": "בריגדיר גנרל סרגיי סירצ'נקו ושלושה אנשי צבא נוספים נהרגו בפיצוץ מכונית תופת במרכז קייב; בעל הרכב, בעל אזרחות רוסית, נמלט מהמדינה לכיוון פולין, בלארוס ורוסיה.",
+    "axis": "העורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T15:48:47+00:00",
+    "last_update_at": "2026-12-12T11:59:09+00:00",
+    "what_is_not_verified": "מעורבות ישירה של שירותי הביטחון הרוסיים בהפעלת המטען",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_252b07674be681cb",
+      "url": "https://t.me/alexmehacarmel/50409",
+      "published_at": "2026-12-12T11:59:09+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_252b07674be681cb",
+      "url": "https://kyivindependent.com/owner-of-car-in-deadly-kyiv-car-bombing-holds-russian-citizenship-slidstvo-info-reports/",
+      "published_at": "2026-12-12T10:12:17+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_252b07674be681cb",
+      "url": "https://www.ynet.co.il/news/article/b1sqwjfe7l",
+      "published_at": "2026-12-11T22:41:47+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_252b07674be681cb",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T22:21:56+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_252b07674be681cb",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T16:43:48+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_252b07674be681cb",
+      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+      "published_at": "2026-12-11T15:48:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12121501-05",
+    "title": "השבתת תחנת הכוח והחימום המרכזית בחרסון בעקבות תקיפות רוסיות",
+    "summary": "הפצצות כבדות של חיל האוויר הרוסי באמצעות פצצות מונחות השביתו כליל את תחנת הכוח והחימום בחרסון, והשלטונות קראו למשפחות עם ילדים להתפנות מהעיר לקראת החורף.",
+    "axis": "חזית חרסון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T19:23:48+00:00",
+    "last_update_at": "2026-12-11T19:23:48+00:00",
+    "what_is_not_verified": "לוח הזמנים לאפשרות שיקום התחנה או חלופות אספקה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/11/kherson-s-governor-urges-families-with-children-to-leave-after-russian-attacks-damage-the-city-s-main-source-of-heat",
+      "published_at": "2026-12-11T19:23:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרסון, אוקראינה",
+      "lat": 46.6401,
+      "lon": 32.6144
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12121501-06",
+    "title": "הסכמה עקרונית על הפוגות אש בחגים ועסקת חילופי שבויים",
+    "summary": "בשיחות בין פוטין, טראמפ וזלנסקי הושגה הסכמה על הפסקות אש בימי השנה החדשה וחג המולד האורתודוקסי, לצד סיכום על שחרור הדדי של 3,404 שבויים.",
+    "axis": "מגעים דיפלומטיים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T17:46:31+00:00",
+    "last_update_at": "2026-12-12T14:15:41+00:00",
+    "what_is_not_verified": "יישומה המעשי של הפסקת האש בשטח והמועד המדויק לביצוע עסקת השבויים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2234111",
+      "published_at": "2026-12-12T14:15:41+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4194550-costa-welcomes-possible-new-year-ceasefire-between-ukraine-and-russia.html",
+      "published_at": "2026-12-12T12:12:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call",
+      "published_at": "2026-12-12T02:56:14+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/b1sqwjfe7l",
+      "published_at": "2026-12-11T22:41:47+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50389",
+      "published_at": "2026-12-11T19:46:13+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135141",
+      "published_at": "2026-12-11T17:46:31+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12121501-07",
+    "title": "אישור חבילת הסנקציות ה-22 של האיחוד האירופי נגד רוסיה",
+    "summary": "שגרירי מדינות האיחוד האירופי סיכמו על חבילת סנקציות חדשה לתקופה של שלוש שנים, הכוללת הגבלות על אנרגיה, קריפטו ואיסור כניסה לאנשי צבא רוסים.",
+    "axis": "זירה בינלאומית וסנקציות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T19:54:53+00:00",
+    "last_update_at": "2026-12-11T19:54:53+00:00",
+    "what_is_not_verified": "האם יוטלו בהמשך הגבלות ויזה כוללות על כלל אזרחי רוסיה כפי שדרשה דנמרק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/11/denmark-wanted-tougher-limits-on-visas-for-russian-tourists-euronews-reports-but-the-eu-s-new-sanctions-package-bans-only-russian-soldiers-for-now",
+      "published_at": "2026-12-11T19:54:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסל, בלגיה",
+      "lat": 50.8467,
+      "lon": 4.3525
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12121501-08",
+    "title": "הקמת יחידה נורבגית לסיכול חבלות רוסיות",
+    "summary": "שירות ביטחון המשטרה של נורבגיה הודיע על הקמת יחידה מיוחדת באוסלו שתפעל למניעת פעולות חבלה וגיוס סוכנים מצד המודיעין הרוסי, על רקע התמיכה באוקראינה.",
+    "axis": "הזירה האירופית וביטחון פנים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T12:30:59+00:00",
+    "last_update_at": "2026-12-12T12:30:59+00:00",
+    "what_is_not_verified": "קיומן של פעולות חבלה רוסיות שיצאו לפועל פיזית על אדמת נורבגיה בעבר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50410",
+      "published_at": "2026-12-12T12:30:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אוסלו, נורבגיה",
+      "lat": 59.9133,
+      "lon": 10.739
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "היקף הפגיעה המדויק בייצור טילי איסקנדר וקינז'אל במפעל פלאנטה",
+   "מידת המעורבות הישירה של שירותי הביון הרוסיים בהפעלת הרכב שהתפוצץ בקייב",
+   "היתכנות השמירה המעשית על הפסקת האש בחגים על ידי שני הצבאות בשטח",
+   "טענות נורבגיה לגבי ניסיונות גיוס אזרחים על ידי המודיעין הרוסי (הוכחשו בידי רוסיה)"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.082,
+    "unit": "USD",
+    "change_pct": -0.32,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "פגיעה בשרשרת הייצור של טילים בליסטיים רוסיים להאטת קצב התקיפות",
+     "השלמת פתיחת שני אשכולות המשא ומתן האחרונים להצטרפות לאיחוד האירופי עד סוף השנה",
+     "הוצאה לפועל של עסקת חילופי השבויים ומינוף ההפוגה לעצירת המלחמה"
+    ],
+    "inferred": [
+     "הרתעת מוסקבה באמצעות תקיפות איכותיות בעומק השטח הרוסי",
+     "חיזוק מערכי האבטחה הפנימיים נוכח חדירת גורמים עוינים וסיכול חיסולים בקייב"
+    ],
+    "forecast": [
+     "המשך מיקוד במבצעי כטב\"מים נגד תשתיות צבאיות רוסיות לקראת החורף",
+     "מאמץ דיפלומטי מואץ מול בריסל וושינגטון לפני חילופי הממשל בארצות הברית"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "פגיעה במתקני אנרגיה, דלק ורכבות המובילות אספקה צבאית לצבא אוקראינה",
+     "נכונות להפסקת אש זמנית בתקופת חגי השנה החדשה וחג המולד",
+     "דרישה מהאיחוד האירופי לחדול לחלוטין מסיוע צבאי ומדיני לקייב"
+    ],
+    "inferred": [
+     "שבירת כושר העמידה של העורף האוקראיני באמצעות שלילת חשמל וחימום בחורף",
+     "שיבוש שרשרת הפיקוד האוקראינית בעזרת התנקשויות ממוקדות בבכירים"
+    ],
+    "forecast": [
+     "הגברת לחץ התקיפות על ערי החזית לקראת כניסת הפסקת האש לתוקף",
+     "ניסיונות לעקוף את חבילת הסנקציות האירופית החדשה בערוצים חלופיים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-12T15:01:55+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call",
+    "accessed_at": "2026-12-12T15:01:55+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/owner-of-car-in-deadly-kyiv-car-bombing-holds-russian-citizenship-slidstvo-info-reports/",
+    "accessed_at": "2026-12-12T15:01:55+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/11/denmark-wanted-tougher-limits-on-visas-for-russian-tourists-euronews-reports-but-the-eu-s-new-sanctions-package-bans-only-russian-soldiers-for-now",
+    "accessed_at": "2026-12-12T15:01:55+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067451/",
+    "accessed_at": "2026-12-12T15:01:55+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2234111",
+    "accessed_at": "2026-12-12T15:01:55+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135141",
+    "accessed_at": "2026-12-12T15:01:55+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50410",
+    "accessed_at": "2026-12-12T15:01:55+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4194550-costa-welcomes-possible-new-year-ceasefire-between-ukraine-and-russia.html",
+    "accessed_at": "2026-12-12T15:01:55+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/b1sqwjfe7l",
+    "accessed_at": "2026-12-12T15:01:55+00:00"
+   }
+  ]
+ }
+}

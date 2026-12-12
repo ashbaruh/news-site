@@ -1,0 +1,423 @@
+{
+ "status": "draft",
+ "received_sha256_12": "438ab6e5e905",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 3,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-12T15:11:15+00:00",
+  "window": {
+   "from": "2026-12-11T15:11:15+00:00",
+   "to": "2026-12-12T15:11:15+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612121511"
+  },
+  "summary": "בדרום לבנון נמשכות פעולות תקיפה והריסה של כוחות צה\"ל לצד תסיסה פנימית חריפה ועימותי רחוב בין תומכי חיזבאללה למתנגדיהם בביירות על רקע צעדי הממשלה להגבלת הנשק. במקביל, ארצות הברית ובעלות בריתה מגבשות מהלך מדיני להעברת סמכויות הביטחון לממשלת לבנון לקראת סיום מנדט יוניפי\"ל. בגזרה הסורית נרשמת מתיחות בעקבות פעילות קרקעית של ישראל בדרום המדינה, לצד תיאום ביטחוני מוגבר בין המשטר הסורי החדש לבין ירדן וארצות הברית.",
+  "fronts": [
+   {
+    "name": "דרום לבנון",
+    "status": "פעילות התקפית מתמשכת של צה\"ל הכוללת תקיפות אוויריות, רחפנים ופעולות הריסה קרקעיות"
+   },
+   {
+    "name": "הזירה הפנים-לבנונית (ביירות והפרברים)",
+    "status": "מתיחות והפגנות אלימות של תומכי חיזבאללה מול כוחות הביטחון ואוכלוסייה מקומית סביב מאמצי פירוק הנשק"
+   },
+   {
+    "name": "דרום סוריה (קוניטרה ודרעא)",
+    "status": "חיכוך קרקעי בעקבות פעילות צה\"ל ומעצרים מול דרישות המשטר הסורי לנסיגה ושמירת הריבונות"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12121511-01",
+    "title": "תקיפות והריסות של צה\"ל בדרום לבנון",
+    "summary": "כוחות צה\"ל ביצעו פעולות הריסה נרחבות, הפגזות ותקיפות מהאוויר במספר מוקדים בדרום לבנון, כולל זווטר א-שרקיה, ג'דידת מרג'עיון, כפר תבנית ומנסורי.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-12T00:44:05+00:00",
+    "last_update_at": "2026-12-12T14:47:23+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק ומספר התקיפות הכולל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_dc322839ce8508b3",
+      "url": "https://english.almanar.com.lb/article/162217/",
+      "published_at": "2026-12-12T14:47:23+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_dc322839ce8508b3",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-carries-out-demolitions-launches-raids-southern-lebanon",
+      "published_at": "2026-12-12T13:31:40+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_dc322839ce8508b3",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-army-launches-renewed-strikes-demolition-operations-in-southern-lebanon/4156684",
+      "published_at": "2026-12-12T10:29:01+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_dc322839ce8508b3",
+      "url": "https://t.me/abualiexpress/135155",
+      "published_at": "2026-12-12T09:45:59+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_dc322839ce8508b3",
+      "url": "https://t.me/alexmehacarmel/50399",
+      "published_at": "2026-12-12T00:44:05+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "כפר תבנית, לבנון",
+      "lat": 33.3519,
+      "lon": 35.5186
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12121511-02",
+    "title": "הטלת חומרי נפץ מרחפן ישראלי בוואדי זיבקין",
+    "summary": "רחפן תקיפה ישראלי קטן הטיל חומרי נפץ באזור ואדי זיבקין שבדרום לבנון.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T13:19:11+00:00",
+    "last_update_at": "2026-12-12T13:19:11+00:00",
+    "what_is_not_verified": "מהות המטרה שהותקפה בוואדי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_757283cc0b5d3445",
+      "url": "https://english.almanar.com.lb/article/162182/",
+      "published_at": "2026-12-12T13:19:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זיבקין, לבנון",
+      "lat": 33.1644,
+      "lon": 35.2665
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12121511-03",
+    "title": "הפגנות וחסימות צירים של תומכי חיזבאללה בביירות וסביבתה",
+    "summary": "תומכי חיזבאללה חסמו צירים מרכזיים בביירות ובפרבריה, כולל כביש סלים סלאם ואזור נמל התעופה, במחאה על החלטות הממשלה בעניין הברחת חומרי נפץ לבית דין צבאי. במהלך האירועים נרשמו עימותים ודריסת מפגינים בידי כלי רכב.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T17:55:03+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T17:55:03+00:00",
+    "last_update_at": "2026-12-12T14:37:13+00:00",
+    "what_is_not_verified": "זהות הנהג הדורס ומספר הנפגעים בעימותים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_4bb23f339d3a8ef2",
+      "url": "https://english.almanar.com.lb/article/162207/",
+      "published_at": "2026-12-12T14:37:13+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_4bb23f339d3a8ef2",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-roads-beirut-ahead-12th-day-demonstrations",
+      "published_at": "2026-12-12T13:33:29+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_4bb23f339d3a8ef2",
+      "url": "https://english.almanar.com.lb/article/162162/",
+      "published_at": "2026-12-12T13:12:51+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "fh_4bb23f339d3a8ef2",
+      "url": "https://t.me/lelotsenzura/95323",
+      "published_at": "2026-12-12T02:53:21+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_4bb23f339d3a8ef2",
+      "url": "https://t.me/alexmehacarmel/50398",
+      "published_at": "2026-12-12T00:03:47+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_4bb23f339d3a8ef2",
+      "url": "https://www.newarab.com/news/hezbollah-protests-spread-christian-suburbs-beirut",
+      "published_at": "2026-12-11T17:55:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "בורג' חמוד, לבנון",
+      "lat": 33.8889,
+      "lon": 35.539
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12121511-04",
+    "title": "גיבוש יוזמה בין-לאומית לחיזוק ריבונות ממשלת לבנון",
+    "summary": "ארצות הברית מקדמת יוזמה לחיזוק סמכויות ממשלת לבנון והצבא והכפפת כלל הנשק במדינה לפיקוח רשמי, לקראת סיום מנדט יוניפי\"ל בסוף דצמבר 2026. במקביל, צרפת הפיצה טיוטת החלטה במועצת הביטחון לקראת שלב זה.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-11T16:23:33+00:00",
+    "last_update_at": "2026-12-12T13:36:54+00:00",
+    "what_is_not_verified": "הסכמת כל המדינות המוזמנות לחתום על היוזמה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22048160",
+      "published_at": "2026-12-12T13:36:54+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/what-lebanon-sovereignty-initiative-us-leading",
+      "published_at": "2026-12-12T13:26:14+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/972189/us-prepares-to-launch-lebanon-sovereignty-initiative-invites-several-c/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972189",
+      "published_at": "2026-12-11T17:40:44+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/972181/france-circulates-revised-un-draft-resolution-on-post-unifil-phase-lbc/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972181",
+      "published_at": "2026-12-11T16:23:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12121511-05",
+    "title": "גינוי סורי לפעילות צה\"ל בדרעא ובקוניטרה",
+    "summary": "משרד החוץ של סוריה גינה פשיטות ומעצרים שביצע צה\"ל בכפרים בדרום ובדרום-מערב המדינה, ודרש את שחרור העצורים ונסיגה לקווי 1974.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T17:40:21+00:00",
+    "last_update_at": "2026-12-11T17:40:21+00:00",
+    "what_is_not_verified": "מספר העצורים המדויק ומיקומם הנוכחי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_37dfe34525953e9b",
+      "url": "https://english.enabbaladi.net/archives/2026/12/damascus-condemns-israeli-raids-calls-for-detainees-release/",
+      "published_at": "2026-12-11T17:40:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עאבדין, סוריה",
+      "lat": 32.7841,
+      "lon": 35.8706
+     },
+     {
+      "name": "אל-מושריפה, סוריה",
+      "lat": 36.4152,
+      "lon": 38.1751
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12121511-06",
+    "title": "הידוק שיתוף הפעולה במטה המבצעי המשותף בדמשק",
+    "summary": "נציגים צבאיים מסוריה, ירדן וארצות הברית נועדו בבסיס אל-מזה בדמשק וסיכמו להרחיב את פעילות החפ\"ק המשותף למעקב אחר ההתפתחויות בדרום סוריה, בלימת הברחות והתמודדות עם חמושים.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-11T15:41:35+00:00",
+    "last_update_at": "2026-12-11T15:41:35+00:00",
+    "what_is_not_verified": "הרכב הכוחות והאמצעים שיוקצו למטה בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50383",
+      "published_at": "2026-12-11T15:41:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת גורמים סוריים לגבי אולטימטום של שלושה חודשים שהוצב לישראל",
+   "מספר התקיפות האוויריות המדויק שבוצעו בדרום לבנון ביממה האחרונה",
+   "היקף הנפגעים המדויק בתקריות דריסת המפגינים בביירות"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3212,
+    "unit": "ILS",
+    "change_pct": 1.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "שמירה על הביטחון בגבולות הצפון ומניעת התבססות איומים"
+    ],
+    "inferred": [
+     "פגיעה בתשתיות חיזבאללה בדרום לבנון באמצעות הריסות ממוקדות",
+     "יצירת חיץ ביטחוני בדרום סוריה לסיכול התארגנויות עוינות"
+    ],
+    "forecast": [
+     "המשך סיכולים ותקיפות סביב קו הגבול בלבנון ובסוריה לצד מעקב אחר המהלכים המדיניים בביירות"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "שמירה על מעמד ההתנגדות ונשקה והגנה על צעירים הנאבקים בכיבוש"
+    ],
+    "inferred": [
+     "הפעלת לחץ פוליטי וציבורי ברחובות ביירות לסיכול החלטות ממשלת לבנון בנוגע לחומרי הנפץ ולפירוק הנשק"
+    ],
+    "forecast": [
+     "החרפת צעדי המחאה וחסימות הצירים בלבנון כדי למנוע החלטות ממשלתיות נגדו"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון וארצות הברית",
+    "declared": [
+     "החלת ריבונות המדינה ופיקוח על כלל הנשק באמצעות יוזמת ריבונות לבנון",
+     "היערכות מסודרת לסיום מנדט יוניפי\"ל במועצת הביטחון"
+    ],
+    "inferred": [
+     "דחיקת חיזבאללה מהשפעה ביטחונית וחיזוק צבא לבנון כגורם החמוש היחיד בשטח"
+    ],
+    "forecast": [
+     "התקדמות לחתימה על ההסכם הבין-לאומי בתוך שבועיים תוך חיכוך מתמשך עם תומכי חיזבאללה"
+    ]
+   },
+   {
+    "actor": "הממשל הסורי",
+    "declared": [
+     "עמידה על ריבונות סוריה ודרישה לנסיגת ישראל לקווי 1974 ושחרור העצורים"
+    ],
+    "inferred": [
+     "הידוק התיאום עם ירדן וארצות הברית לצורך השגת יציבות בדרום סוריה ובלימת הברחות"
+    ],
+    "forecast": [
+     "המשך פעילות המטה המבצעי המשותף בדמשק תוך ניסיונות בלימה דיפלומטיים לפעילות ישראל באזור"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/162162/",
+    "accessed_at": "2026-12-12T15:11:15+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/israeli-army-launches-renewed-strikes-demolition-operations-in-southern-lebanon/4156684",
+    "accessed_at": "2026-12-12T15:11:15+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/damascus-condemns-israeli-raids-calls-for-detainees-release/",
+    "accessed_at": "2026-12-12T15:11:15+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22048160",
+    "accessed_at": "2026-12-12T15:11:15+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/972181/france-circulates-revised-un-draft-resolution-on-post-unifil-phase-lbc/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972181",
+    "accessed_at": "2026-12-12T15:11:15+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-roads-beirut-ahead-12th-day-demonstrations",
+    "accessed_at": "2026-12-12T15:11:15+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/what-lebanon-sovereignty-initiative-us-leading",
+    "accessed_at": "2026-12-12T15:11:15+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135155",
+    "accessed_at": "2026-12-12T15:11:15+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50383",
+    "accessed_at": "2026-12-12T15:11:15+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95323",
+    "accessed_at": "2026-12-12T15:11:15+00:00"
+   }
+  ]
+ }
+}

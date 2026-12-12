@@ -232,6 +232,10 @@
 14.5425,
 49.1231
 ],
+"al-mushrifah, syria": [
+36.4152,
+38.1751
+],
 "al-nabi shayth, lebanon": [
 33.8887,
 36.1181
@@ -810,6 +814,10 @@
 "bulgaria coast": [
 43.3651,
 28.0192
+],
+"burj hammoud, lebanon": [
+33.8889,
+35.539
 ],
 "burj qalaway, lebanon": null,
 "bushehr, iran": [
@@ -1605,6 +1613,7 @@
 42.558
 ],
 "jbessa, syria": null,
+"jdeidet marjayoun, lebanon": null,
 "jeddah islamic port, saudi arabia": [
 21.4692,
 39.168
