@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-12T07:17:16+00:00",
-  "fetched_at": "2026-12-12T07:17:16+00:00"
+  "checked_at": "2026-12-12T08:17:22+00:00",
+  "fetched_at": "2026-12-12T08:17:22+00:00"
  },
  "animals": {
   "data": [
@@ -42,8 +42,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-12T07:17:25+00:00",
-  "fetched_at": "2026-12-12T07:17:25+00:00"
+  "checked_at": "2026-12-12T08:17:34+00:00",
+  "fetched_at": "2026-12-12T08:17:34+00:00"
  },
  "av_en": {
   "data": [
@@ -77,10 +77,10 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-12T07:17:25+00:00",
-  "fetched_at": "2026-12-12T07:17:25+00:00"
+  "checked_at": "2026-12-12T08:17:34+00:00",
+  "fetched_at": "2026-12-12T08:17:34+00:00"
  },
- "generated_at": "2026-12-12T07:17:25+00:00",
+ "generated_at": "2026-12-12T08:17:34+00:00",
  "globes": {
   "data": {
    "top": [
@@ -224,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-12T07:17:17+00:00",
-  "fetched_at": "2026-12-12T07:17:17+00:00"
+  "checked_at": "2026-12-12T08:17:23+00:00",
+  "fetched_at": "2026-12-12T08:17:23+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-12T07:17:17+00:00",
-  "fetched_at": "2026-12-12T07:17:17+00:00"
+  "checked_at": "2026-12-12T08:17:24+00:00",
+  "fetched_at": "2026-12-12T08:17:24+00:00"
  },
  "tv": {
   "data": [
@@ -2542,6 +2542,13 @@
    {
     "date": "2026-12-15",
     "time": "21:30",
+    "channel": "ספורט 5+ לייב",
+    "sport": "כדורסל",
+    "title": "וירטוס בולוניה - ליון-וילרבאן"
+   },
+   {
+    "date": "2026-12-15",
+    "time": "21:30",
     "channel": "ספורט 5 מקס",
     "sport": "כדורסל",
     "title": "ולנסיה - בי.סי דובאי"
@@ -2829,16 +2836,16 @@
    {
     "date": "2026-12-18",
     "time": "21:00",
-    "channel": "ספורט 5 מקס",
-    "sport": "כדורגל",
-    "title": "אספרנסה - פטרו אתלטיקו"
+    "channel": "5 סטארס",
+    "sport": "כדורסל",
+    "title": "באיירן מינכן - פנאתינאיקוס"
    },
    {
     "date": "2026-12-18",
     "time": "21:00",
-    "channel": "5 סטארס",
-    "sport": "כדורסל",
-    "title": "באיירן מינכן - פנאתינאיקוס"
+    "channel": "ספורט 5 מקס",
+    "sport": "כדורגל",
+    "title": "אספרנסה - פטרו אתלטיקו"
    },
    {
     "date": "2026-12-18",
@@ -2856,8 +2863,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-12T07:17:18+00:00",
-  "fetched_at": "2026-12-12T07:17:18+00:00"
+  "checked_at": "2026-12-12T08:17:25+00:00",
+  "fetched_at": "2026-12-12T08:17:25+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2948,8 +2955,8 @@
    "one_sided_tv": []
   },
   "ok": true,
-  "checked_at": "2026-12-12T07:17:18+00:00",
-  "fetched_at": "2026-12-12T07:17:18+00:00"
+  "checked_at": "2026-12-12T08:17:25+00:00",
+  "fetched_at": "2026-12-12T08:17:25+00:00"
  },
  "ai": {
   "data": {
@@ -2971,9 +2978,10 @@
      "title": "המקלדת של הילדות שלנו שולטת עכשיו בסוכני AI"
     }
    ],
-   "candidates": 17,
+   "candidates": 13,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
@@ -3015,22 +3023,29 @@
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 3976,
+     "likes": 3977,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
      "title": "CellGemma Perturbation Studio",
      "desc_en": "Single-cell drug & CRISPR predictions with CellGemma",
      "desc_he": "חיזוי תרופות ותוצאות CRISPR בתא יחיד עם CellGemma",
-     "likes": 222,
+     "likes": 223,
      "link": "https://huggingface.co/spaces/google/cellgemma"
     },
     {
      "title": "Ideogram 4.6",
      "desc_en": "Ideogram 4.6 text-to-image and iterative editing",
      "desc_he": "Ideogram 4.6 טקסט לתמונה ועריכה איטרטיבית",
-     "likes": 47,
+     "likes": 48,
      "link": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6"
+    },
+    {
+     "title": "Krea 2 Turbo Revamped: Image Editor",
+     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
+     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
+     "likes": 366,
+     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     },
     {
      "title": "Qwen4 WebGPU",
@@ -3038,19 +3053,12 @@
      "desc_he": "הפעל את Qwen4-35B-A3B באופן מקומי לחלוטין בדפדפן שלך ב-WebGPU",
      "likes": 111,
      "link": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU"
-    },
-    {
-     "title": "Krea 2 Turbo Revamped: Image Editor",
-     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
-     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 365,
-     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-12T07:17:23+00:00",
-  "fetched_at": "2026-12-12T07:17:23+00:00"
+  "checked_at": "2026-12-12T08:17:33+00:00",
+  "fetched_at": "2026-12-12T08:17:33+00:00"
  },
  "abroad": {
   "data": {
@@ -3420,8 +3428,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-12T07:17:20+00:00",
-  "fetched_at": "2026-12-12T07:17:20+00:00"
+  "checked_at": "2026-12-12T08:17:28+00:00",
+  "fetched_at": "2026-12-12T08:17:28+00:00"
  },
  "idf": {
   "data": [
@@ -3451,60 +3459,59 @@
     "date": "2026-12-08T19:48:13+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-12T07:17:21+00:00",
-  "fetched_at": "2026-12-12T06:17:22+00:00"
+  "ok": true,
+  "checked_at": "2026-12-12T08:17:29+00:00",
+  "fetched_at": "2026-12-12T08:17:29+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-12T07:00:00+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "newest": "2026-12-12T07:55:00+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-11T12:01:00+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-12T06:55:00+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-12T06:40:00+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-12T07:09:00+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-12T06:50:00+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "newest": "2026-12-12T08:30:00+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-12T06:50:00+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "newest": "2026-12-12T08:07:00+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-11T17:53:38+00:00",
-    "seen_at": "2026-12-12T06:17:28+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3516,35 +3523,35 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-11T14:23:40+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "newest": "2026-12-12T08:12:24+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-11T16:51:40+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-11T22:07:40+00:00",
-    "seen_at": "2026-12-12T07:17:25+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-10T12:02:05+00:00",
-    "seen_at": "2026-12-12T06:17:28+00:00",
+    "seen_at": "2026-12-12T08:17:34+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-12T07:17:25+00:00"
+  "checked_at": "2026-12-12T08:17:34+00:00"
  },
  "health_news": {
   "data": [
@@ -3699,9 +3706,8 @@
     "date": "2026-11-24T19:32:21+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-12T07:17:21+00:00",
-  "fetched_at": "2026-12-12T06:17:22+00:00"
+  "ok": true,
+  "checked_at": "2026-12-12T08:17:30+00:00",
+  "fetched_at": "2026-12-12T08:17:30+00:00"
  }
 }
