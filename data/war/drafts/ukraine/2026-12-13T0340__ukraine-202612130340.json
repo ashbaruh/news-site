@@ -1,0 +1,586 @@
+{
+ "status": "draft",
+ "received_sha256_12": "69d58ce4bc70",
+ "preview": {
+  "events": 14,
+  "levels": {
+   "shared_root": 5,
+   "initial": 8,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-13T03:40:39+00:00",
+  "window": {
+   "from": "2026-12-12T03:40:39+00:00",
+   "to": "2026-12-13T03:40:39+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612130340"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה נמשכת בעצימות גבוהה במקביל למגעים מדיניים וללחץ דיפלומטי גובר מצד הממשל האמריקני החדש להגעה להפסקת אש. כוחות רוסיה מגבירים את התקיפות על תשתיות אנרגיה וריכוזי אוכלוסייה בדרום ובמזרח, בעוד קייב מתמודדת עם קשיים בהשגת חימוש מתקדם לצד עיכובים פוליטיים בהליכי הצטרפותה לאיחוד האירופי.",
+  "fronts": [
+   {
+    "name": "חזית חרסון והדרום",
+    "status": "החרפת תקיפות ארטילריה וכטב\"מים על רקע הפוגות הומניטריות ופגיעה בתשתיות חשמל וחימום"
+   },
+   {
+    "name": "חזית חרקוב",
+    "status": "פגיעות של כלי טיס בלתי מאוישים בכלי רכב ותשתיות אזרחיות"
+   },
+   {
+    "name": "גבול מחוז בלגורוד ועורף רוסיה",
+    "status": "תקיפות כטב\"מים אוקראיניות נגד מטרות מעבר לגבול ושיבוש תנועת משאיות"
+   },
+   {
+    "name": "הזירה המדינית והבין-לאומית",
+    "status": "הפעלת לחץ אמריקני כבד להסדר, ויכוחים על אספקת מערכות הגנה וחסימות סביב שילוב אוקראינה באיחוד האירופי"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12130340-01",
+    "title": "הסכם על הפסקת אש לחגים ועסקת חילופי שבויים",
+    "summary": "נשיא ארצות הברית דונלד טראמפ הודיע כי נשיא רוסיה ולדימיר פוטין הסכים להפוגת אש בימי השנה האזרחית החדשה וחג המולד האורתודוקסי, לצד חילופי 3,404 שבויים בין הצדדים, מהלך שזכה לגיבוי מצידו של נשיא אוקראינה וולודימיר זלנסקי.",
+    "axis": "משא ומתן ומגעים דיפלומטיים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T02:56:14+00:00",
+    "last_update_at": "2026-12-12T17:40:00+00:00",
+    "what_is_not_verified": "פרטי יישום הפסקת האש ומועדי הביצוע המדויקים של שחרור השבויים טרם פורסמו במלואם.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067477/",
+      "published_at": "2026-12-12T17:40:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call",
+      "published_at": "2026-12-12T02:56:14+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12130340-02",
+    "title": "שיחת טלפון מתוחה בין טראמפ לזלנסקי ודרישה למשא ומתן במוסקבה",
+    "summary": "נשיא ארצות הברית קיים שיחה בת כחמישים דקות עם נשיא אוקראינה, שבה הפעיל עליו לחץ לנסוע למוסקבה כדי לנהל מגעים ישירים עם ולדימיר פוטין, מתח ביקורת על נכונות קייב להגיע להסדר, והבהיר כי אין לצפות לאספקת מיירטי פטריוט נוספים.",
+    "axis": "משא ומתן ומדיניות בינלאומית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T17:35:20+00:00",
+    "last_update_at": "2026-12-13T03:20:49+00:00",
+    "what_is_not_verified": "הציטוטים המדויקים מתוך השיחה נשענים על הדלפות של פקידים אוקראינים ואירופים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence",
+      "published_at": "2026-12-13T03:20:49+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4194646-trump-demanded-zelensky-travel-to-moscow-for-talks-with-putin-reuters-reports.html",
+      "published_at": "2026-12-12T20:21:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+      "published_at": "2026-12-12T20:15:54+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22049709",
+      "published_at": "2026-12-12T18:02:51+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067477/",
+      "published_at": "2026-12-12T17:40:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50420",
+      "published_at": "2026-12-12T17:35:20+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12130340-03",
+    "title": "דחיית הזמנת זלנסקי לביקור בקייב ואי-הזמנתו לפסגת הכלכלות המובילות",
+    "summary": "נשיא ארצות הברית ציין כי יבקר באוקראינה רק לאחר השגת שלום, והסביר כי אוקראינה אינה חברה בפורום עשרים הכלכלות ולכן זלנסקי לא הוזמן לפסגה בפלורידה, בעוד ולדימיר פוטין ישתתף בה באמצעות שיחת וידאו.",
+    "axis": "מדיניות חוץ ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T20:36:55+00:00",
+    "last_update_at": "2026-12-13T03:27:27+00:00",
+    "what_is_not_verified": "אין אימות עצמאי לגבי מתכונת ההשתתפות הסופית של מנהיגי המדינות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2234173",
+      "published_at": "2026-12-13T03:27:27+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence",
+      "published_at": "2026-12-13T03:20:49+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/as-soon-as-they-have-peace-ill-go-trump-responds-to-zelensky-invitation-to-visit-ukraine/",
+      "published_at": "2026-12-12T20:36:55+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוראל, פלורידה, ארצות הברית",
+      "lat": 25.8195,
+      "lon": -80.3553
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12130340-04",
+    "title": "הסלמת התקיפות הרוסיות בחרסון בעקבות הפסקת האש באולשקי",
+    "summary": "נשיא אוקראינה טען כי הצבא הרוסי ניצל הפוגה הומניטרית באולשקי לשינוע אמצעי לחימה, והעלה את היקף התקיפות נגד אזרחים ומטרות בעיר חרסון בכעשרים וחמישה עד שלושים אחוזים.",
+    "axis": "חזית הדרום - חרסון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-12T16:13:00+00:00",
+    "last_update_at": "2026-12-12T22:45:17+00:00",
+    "what_is_not_verified": "היקף התקיפות המדויק ושינוע הנשק מבוססים על טענת הנשיא האוקראיני בלבד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-forces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/",
+      "published_at": "2026-12-12T22:45:17+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067470/",
+      "published_at": "2026-12-12T16:13:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרסון, אוקראינה",
+      "lat": 46.6401,
+      "lon": 32.6144
+     },
+     {
+      "name": "אולשקי, אוקראינה",
+      "lat": 46.6261,
+      "lon": 32.722
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12130340-05",
+    "title": "פגיעה קשה בתחנת כוח תרמית בחרסון",
+    "summary": "ראש המנהל הצבאי במחוז חרסון עדכן כי מתקפות רוסיות פגעו קשות בתחנת כוח תרמית באזור וגרמו לקשיים חמורים באספקת חשמל וחימום לתושבים.",
+    "axis": "תשתיות ואנרגיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T19:55:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-12T19:55:00+00:00",
+    "last_update_at": "2026-12-12T19:55:00+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק ולוחות הזמנים לתיקון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_8f4b085b30394867",
+      "url": "https://www.ukrinform.net/rubric-ato/4194643-kherson-chp-plant-devastated-by-russian-strikes-prokudin-explains-heating-and-electricity-problems.html",
+      "published_at": "2026-12-12T19:55:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרסון, אוקראינה",
+      "lat": 46.6401,
+      "lon": 32.6144
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12130340-06",
+    "title": "תקיפת כלי רכב אזרחי בכטב\"ם במחוז חרקוב",
+    "summary": "אזרח בן 78 נהרג כאשר רחפן רוסי חמוש פגע במכוניתו בכפר סטרוביריבקה שבמחוז חרקוב.",
+    "axis": "חזית חרקוב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T19:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T19:00:00+00:00",
+    "last_update_at": "2026-12-12T19:00:00+00:00",
+    "what_is_not_verified": "אין פרטים נוספים על נסיבות התקיפה המדויקות מעבר לדיווח הרשמי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4194638-russian-drone-hits-car-in-kharkiv-region-killing-78yearold-man.html",
+      "published_at": "2026-12-12T19:00:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12130340-07",
+    "title": "פגיעת כטב\"ם אוקראיני באזור ולויקי במחוז בלגורוד",
+    "summary": "שנים עשר בני אדם נפצעו, בהם אישה וילד במצב קשה, במתקפת כלי טיס בלתי מאויש שביצעו כוחות אוקראינה במחוז בלגורוד שבשטח רוסיה.",
+    "axis": "עורף רוסיה וגבול בלגורוד",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T20:08:58+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T20:08:58+00:00",
+    "last_update_at": "2026-12-12T20:08:58+00:00",
+    "what_is_not_verified": "זהות הנפגעים ומידת הנזק התשתיתי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/emergencies/2234145",
+      "published_at": "2026-12-12T20:08:58+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12130340-08",
+    "title": "התנקשות בקצין בכיר במרכז קייב",
+    "summary": "בפיצוץ מכונית במרכז הבירה נהרגו בריגדיר גנרל סרגיי סירצ'נקו ושלושה אנשי צבא נוספים; החקירה העלתה כי בעל הרכב מחזיק באזרחות כפולה ונמלט מחוץ לגבולות המדינה זמן קצר קודם לפיצוץ.",
+    "axis": "ביטחון פנים - קייב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T11:59:09+00:00",
+    "last_update_at": "2026-12-12T11:59:09+00:00",
+    "what_is_not_verified": "נתיב בריחתו הסופי של החשוד והמניעים המדויקים טרם אומתו באופן עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50409",
+      "published_at": "2026-12-12T11:59:09+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12130340-09",
+    "title": "מבצעים קרקעיים מבוססי בינה מלאכותית בצבא אוקראינה",
+    "summary": "כוחות הביטחון של אוקראינה השלימו סדרת פעולות לחימה ולוגיסטיקה תוך שימוש במערכות רובוטיות קרקעיות המופעלות בינה מלאכותית.",
+    "axis": "טכנולוגיה צבאית ולוחמה יבשתית",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T21:27:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T21:27:00+00:00",
+    "last_update_at": "2026-12-12T21:27:00+00:00",
+    "what_is_not_verified": "היקף השימוש המדויק והישגי המערכות בשטח לא אומתו באופן בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4194456-ukrainian-military-become-first-in-the-world-to-conduct-series-of-aiassisted-ground-operations.html",
+      "published_at": "2026-12-12T21:27:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12130340-10",
+    "title": "התקדמות בתכנון מפעל עצמאי לייצור דלק גרעיני באוקראינה",
+    "summary": "ממשלת אוקראינה החלה בתכנון מתקן ייצור לדלק גרעיני בהתבסס על מרבצי האורניום במדינה ובשיתוף פעולה עם תאגיד קנדי, כחלק מעדכון האסטרטגיה האנרגטית.",
+    "axis": "אנרגיה ותעשייה ביטחונית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T02:31:52+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-13T02:31:52+00:00",
+    "last_update_at": "2026-12-13T02:31:52+00:00",
+    "what_is_not_verified": "מועדי תחילת הבנייה והתקציב המאושר למפעל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-begins-designing-its-own-nuclear-fuel-production-plant/",
+      "published_at": "2026-12-13T02:31:52+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12130340-11",
+    "title": "התנגדות פולין והונגריה לקידום משא ומתן חקלאי להצטרפות אוקראינה לאיחוד האירופי",
+    "summary": "פולין והונגריה, לצד מדינות נוספות שהביעו הסתייגות, פועלות לחסימת פתיחת פרק החקלאות בשיחות ההצטרפות של אוקראינה לאיחוד האירופי במטרה להגן על החקלאים המקומיים.",
+    "axis": "מדיניות בינלאומית והאיחוד האירופי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-12T16:29:00+00:00",
+    "last_update_at": "2026-12-13T02:14:38+00:00",
+    "what_is_not_verified": "האם יושג מתווה פשרה שיאפשר פתיחת אשכולות המשא ומתן עד סוף השנה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2234169",
+      "published_at": "2026-12-13T02:14:38+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067474/",
+      "published_at": "2026-12-12T17:10:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067472/",
+      "published_at": "2026-12-12T16:29:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12130340-12",
+    "title": "הבטחה גרמנית להרחבת מערכות ההגנה האווירית לאוקראינה",
+    "summary": "שר החוץ של גרמניה הצהיר כי אוקראינה צפויה לקבל בקרוב אספקה נוספת של מערכות הגנה אווירית כתוצאה מהתקדמות מגעים באירופה ומחוצה לה.",
+    "axis": "סיוע צבאי בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T17:25:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T17:25:00+00:00",
+    "last_update_at": "2026-12-12T17:25:00+00:00",
+    "what_is_not_verified": "סוגי המערכות ומדינות המקור הנוספות נותרו חסויים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067476/",
+      "published_at": "2026-12-12T17:25:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12130340-13",
+    "title": "תגבור צבאי רוסי במובלעת קלינינגרד וחשש מנשק גרעיני",
+    "summary": "נשיא רוסיה הורה על תגבור הכוחות בקלינינגרד למניעת מצור, בעוד פולין התריעה מפני הימצאות נשק גרעיני טקטי במחוז ודיווחה על עלייה חדה בטיסות תובלה צבאיות רוסיות לאזור.",
+    "axis": "הזירה הצפון-מזרחית והים הבלטי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T16:10:07+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-12T16:10:07+00:00",
+    "last_update_at": "2026-12-12T16:10:07+00:00",
+    "what_is_not_verified": "אימות רשמי לגבי נוכחות ראשי קרב גרעיניים פעילים במחוז.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50416",
+      "published_at": "2026-12-12T16:10:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קלינינגרד, רוסיה",
+      "lat": 54.7046,
+      "lon": 20.4566
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12130340-14",
+    "title": "הקמת יחידה נורבגית למאבק בחבלה רוסית",
+    "summary": "שירות ביטחון המשטרה בנורבגיה הקים יחידה ייעודית באוסלו לסיכול ניסיונות חבלה רוסיים שנועדו לפגוע בתמיכה באוקראינה, אף שלא זוהתה פעולת חבלה בפועל.",
+    "axis": "ביטחון אזורי באירופה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T12:30:59+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-12T12:30:59+00:00",
+    "last_update_at": "2026-12-12T12:30:59+00:00",
+    "what_is_not_verified": "היקף מאמצי הגיוס של סוכנים בידי המודיעין הרוסי בנורבגיה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50410",
+      "published_at": "2026-12-12T12:30:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אוסלו, נורבגיה",
+      "lat": 59.9133,
+      "lon": 10.739
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות על הטחת צעקות ואופי השיחה הסגורה בין טראמפ לזלנסקי",
+   "ההיקף המדויק של שינוע אמצעי לחימה רוסיים בזמן ההפוגה באולשקי",
+   "הימצאות נשק גרעיני טקטי מוכן להפעלה במחוז קלינינגרד",
+   "מעורבות ישירה של גורמי ביון רוסיים ברכב התופת שהופעל בקייב"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.082,
+    "unit": "USD",
+    "change_pct": -0.32,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגנה על ריבונות המדינה ושחרור כל השטחים שנכבשו מאז 2014",
+     "השגת שילוב מלא באיחוד האירופי ופתיחת כל אשכולות המשא ומתן עד שנת 2027",
+     "הבטחת אספקה רציפה של מערכות הגנה אווירית ומיירטים להגנת האזרחים"
+    ],
+    "inferred": [
+     "הימנעות מנחיתות אסטרטגית מול לחצי הממשל האמריקני להתפשר על תנאי כניעה במוסקבה",
+     "ביסוס עצמאות בתחום האנרגיה הגרעינית והנשק לאור אי-הוודאות בסיוע החיצוני"
+    ],
+    "forecast": [
+     "המשך התעקשות על ערבויות ביטחון ממשיות לפני הסכמה לכל הפסקת אש ארוכת טווח",
+     "החרפת החיכוך המדיני מול מדינות שכנות באירופה סביב סוגיות סחר וחקלאות"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "הסכמה להפוגות אש הומניטריות מוגבלות בתקופת החגים",
+     "חיזוק המוכנות הצבאית במובלעת קלינינגרד למניעת מצור או ניסיונות סיפוח",
+     "הפסקת הסיוע הצבאי המערבי לקייב כתנאי להסדר"
+    ],
+    "inferred": [
+     "ניצול הפוגות מוגבלות לשיפור עמדות טקטיות ולשינוע נשק לחזיתות השונות",
+     "המשך שחיקת תשתיות האנרגיה של אוקראינה במטרה להכניע את הממשל בקייב",
+     "הישענות על לחץ אמריקני שיכפה על אוקראינה הגעה למשא ומתן במוסקבה בתנאים רוסיים"
+    ],
+    "forecast": [
+     "חידוש המתקפות בעצימות מלאה מיד בתום ימי הפסקת האש המוסכמים לחגים",
+     "המשך שימוש במינוף צבאי באזור הבלטי כדי לאיים על מדינות ברית נאט\"ו"
+    ]
+   },
+   {
+    "actor": "ארצות הברית (ממשל טראמפ)",
+    "declared": [
+     "סיום מהיר של המלחמה כדי לעצור את מעגל ההרג ההמוני",
+     "קידום עסקאות חילופי שבויים והפוגות אש לחגים",
+     "אי-הזמנת אוקראינה לוועידת עשרים הכלכלות בהיעדר חברות רשמית"
+    ],
+    "inferred": [
+     "רצון לכפות הסדר מדיני מהיר גם במחיר ויתורים אוקראיניים משמעותיים",
+     "שימוש בעצירת אספקת מיירטי פטריוט כמנוף לחץ ישיר על זלנסקי"
+    ],
+    "forecast": [
+     "הגברת הלחץ הדיפלומטי והכלכלי על קייב לנסיעה לשיחות ישירות מול פוטין",
+     "הסתייגות מהרחבת ההתחייבויות הביטחוניות האמריקניות באירופה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence",
+    "accessed_at": "2026-12-13T03:40:39+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22049709",
+    "accessed_at": "2026-12-13T03:40:39+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/ukraine-begins-designing-its-own-nuclear-fuel-production-plant/",
+    "accessed_at": "2026-12-13T03:40:39+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067476/",
+    "accessed_at": "2026-12-13T03:40:39+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2234169",
+    "accessed_at": "2026-12-13T03:40:39+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50410",
+    "accessed_at": "2026-12-13T03:40:39+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4194456-ukrainian-military-become-first-in-the-world-to-conduct-series-of-aiassisted-ground-operations.html",
+    "accessed_at": "2026-12-13T03:40:39+00:00"
+   }
+  ]
+ }
+}

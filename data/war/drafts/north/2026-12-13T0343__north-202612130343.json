@@ -1,0 +1,451 @@
+{
+ "status": "draft",
+ "received_sha256_12": "4e6f00d9c73a",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 2,
+   "initial": 7
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-13T03:43:23+00:00",
+  "window": {
+   "from": "2026-12-12T03:43:23+00:00",
+   "to": "2026-12-13T03:43:23+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612130343"
+  },
+  "summary": "בגזרה הצפונית מתמודדת ממשלת ישראל הנכנסת עם לחימה וחיכוך מתמשך בדרום לבנון ובדרום סוריה, לצד פעילות קרקעית באזור קוניטרה. במקביל, בתוך לבנון מחריף המתח הפנימי עקב לחץ אמריקאי ובינלאומי לפרוק את חזבאללה מנשקו, צעד שמעורר גל מחאות וחסימות כבישים מצד פעילי הארגון. בזירה האזורית טורקיה דורשת נסיגה ישראלית משטחים שנתפסו ומחזקת את התיאום הביטחוני שלה במזרח התיכון.",
+  "fronts": [
+   {
+    "name": "חזית דרום לבנון",
+    "status": "פעילות מבצעית ישראלית מקומית הכוללת הריסות והפעלת רחפנים לצד דיווחים על חשיפת תשתיות תת-קרקעיות"
+   },
+   {
+    "name": "הזירה הפנים-לבנונית מול חזבאללה",
+    "status": "עימות פוליטי ומחאות רחוב של תומכי הארגון בעקבות כוונה לפרקו מנשקו והעברת תיק חומרי נפץ למועצה השיפוטית"
+   },
+   {
+    "name": "חזית דרום סוריה והחיץ",
+    "status": "פשיטות ומעצרים של צה\"ל במרחב קוניטרה לצד טענות גורמים חמושים על תקיפת כוחות ישראליים"
+   },
+   {
+    "name": "הציר המדיני טורקיה-ישראל",
+    "status": "עוינות הצהרתית טורקית מול ממשלת ישראל החדשה ודרישה לנסיגה משטחים תפוסים"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12130343-01",
+    "title": "יוזמה דיפלומטית אמריקאית לפירוק חזבאללה מנשקו",
+    "summary": "ממשל ארצות הברית גיבש טיוטת יוזמה בינלאומית המיועדת לתמוך בממשלת לבנון ובצבאה לפירוק ארגונים חמושים מנשקם, לרבות חזבאללה, לצד נסיגה ישראלית וסיוע בשיקום.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T13:26:14+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-12T13:26:14+00:00",
+    "last_update_at": "2026-12-13T00:29:27+00:00",
+    "what_is_not_verified": "פרטי המסמך הסופיים ורשימת המדינות שיחתמו עליו בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_e63cae6b5eab3cae",
+      "url": "https://www.aa.com.tr/en/middle-east/draft-us-initiative-proposes-international-effort-to-disarm-hezbollah-support-lebanon-report/4157151",
+      "published_at": "2026-12-13T00:29:27+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_e63cae6b5eab3cae",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-hands-lebanon-plan-disarm-hezbollah",
+      "published_at": "2026-12-12T19:46:04+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_e63cae6b5eab3cae",
+      "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/972272/lebanon-sovereignty-initiative-washingtons-plan-and-six-key-objectives/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972272",
+      "published_at": "2026-12-12T15:15:00+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "fh_e63cae6b5eab3cae",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/972273/lbci-obtains-draft-of-us-led-lebanon-sovereignty-initiative/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972273",
+      "published_at": "2026-12-12T14:36:50+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_e63cae6b5eab3cae",
+      "url": "https://www.newarab.com/news/what-lebanon-sovereignty-initiative-us-leading",
+      "published_at": "2026-12-12T13:26:14+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12130343-02",
+    "title": "הפגנות וחסימות צירים בידי תומכי חזבאללה בלבנון",
+    "summary": "תומכי חזבאללה חוסמים כבישים בביירות וברחבי המדינה ומפגינים יום תריסר ברציפות במחאה על העברת תיק משאית חומרי הנפץ שנתפסה בדהר אל-בידר למועצה השיפוטית.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-12T02:53:21+00:00",
+    "last_update_at": "2026-12-12T20:56:52+00:00",
+    "what_is_not_verified": "היקף האירועים המלא וזהות הנהג שדרס מפגינים לפי הדיווח",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_4bb23f339d3a8ef2",
+      "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-beirut-as-protests-enter-12th-day/4157115",
+      "published_at": "2026-12-12T20:56:52+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_4bb23f339d3a8ef2",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-hands-lebanon-plan-disarm-hezbollah",
+      "published_at": "2026-12-12T19:46:04+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_4bb23f339d3a8ef2",
+      "url": "https://english.almanar.com.lb/article/162207/",
+      "published_at": "2026-12-12T14:37:13+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "fh_4bb23f339d3a8ef2",
+      "url": "https://t.me/lelotsenzura/95323",
+      "published_at": "2026-12-12T02:53:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "דהר אל-בידר, לבנון",
+      "lat": 33.8109,
+      "lon": 35.7661
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12130343-03",
+    "title": "הפגנת פעילי חזבאללה בעיר צור ודריכה על דגל ישראל",
+    "summary": "פעילי חזבאללה שהפגינו בעיר צור בדרום לבנון פרסו דגל ישראל ארוך במיוחד ודרכו עליו.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T20:25:11+00:00",
+    "last_update_at": "2026-12-12T20:25:11+00:00",
+    "what_is_not_verified": "היקף המשתתפים באירוע",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135189",
+      "published_at": "2026-12-12T20:25:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צור, לבנון",
+      "lat": 33.2721,
+      "lon": 35.1964
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12130343-04",
+    "title": "הטלת חומרי נפץ מרחפן ישראלי בוואדי זיבקין",
+    "summary": "רחפן תקיפה ישראלי קטן הטיל חומרי נפץ באזור ואדי זיבקין בדרום לבנון.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T13:19:11+00:00",
+    "last_update_at": "2026-12-12T13:19:11+00:00",
+    "what_is_not_verified": "מידת הנזק או הנפגעים בהטלה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_757283cc0b5d3445",
+      "url": "https://english.almanar.com.lb/article/162182/",
+      "published_at": "2026-12-12T13:19:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זיבקין, לבנון",
+      "lat": 33.1644,
+      "lon": 35.2665
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12130343-05",
+    "title": "פעולת הריסה נרחבת של כוחות ישראליים בזוטר א-שרקיה",
+    "summary": "כוחות ישראליים ביצעו פעולת הריסה נרחבת בפאתי העיירה זוטר א-שרקיה שבדרום לבנון.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T14:47:23+00:00",
+    "last_update_at": "2026-12-12T14:47:23+00:00",
+    "what_is_not_verified": "מהות המבנים שנהרסו והאם היו מאוישים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_dc322839ce8508b3",
+      "url": "https://english.almanar.com.lb/article/162217/",
+      "published_at": "2026-12-12T14:47:23+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12130343-06",
+    "title": "תקיפה נגד כוחות צה\"ל באזור החיץ בדרום סוריה",
+    "summary": "ארגון המכנה עצמו 'אל-מוהאג'רין האוזבקי' טען כי ביצע פעולה חמושה בהשתתפות שישה פעילים נגד כוחות צבא ישראליים באזור החיץ בדרום סוריה.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T15:21:43+00:00",
+    "last_update_at": "2026-12-12T15:21:43+00:00",
+    "what_is_not_verified": "אמיתות טענת הארגון בדבר ביצוע התקיפה ותוצאותיה בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50415",
+      "published_at": "2026-12-12T15:21:43+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12130343-07",
+    "title": "מעצר חמישה אזרחים סורים בידי כוחות ישראליים בקוניטרה",
+    "summary": "כוחות צה\"ל ביצעו פשיטה קרקעית בדרום מחוז קוניטרה בסוריה ועצרו חמישה צעירים סורים.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T17:57:27+00:00",
+    "last_update_at": "2026-12-12T17:57:27+00:00",
+    "what_is_not_verified": "זהות העצורים והסיבה למעצרם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-army-abducts-5-young-syrians-in-southern-quneitra-province/4157036",
+      "published_at": "2026-12-12T17:57:27+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12130343-08",
+    "title": "טורקיה דורשת מישראל לסגת משטחים שכבשה",
+    "summary": "לאחר חילופי השלטון בישראל פרסמה טורקיה הודעות המבקרות את הממשלה החדשה ודורשות נסיגה מהשטחים שנתפסו.",
+    "axis": "מעורבות טורקיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T15:35:00+00:00",
+    "last_update_at": "2026-12-12T15:35:00+00:00",
+    "what_is_not_verified": "האם המסר הועבר בצינורות ישירים מעבר להודעות פומביות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_ynet",
+      "url": "https://www.ynet.co.il/news/article/hkuszacxqe",
+      "published_at": "2026-12-12T15:35:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12130343-09",
+    "title": "מעצר בכיר בארגון דאעש בסוריה",
+    "summary": "שירותי המודיעין בסוריה עצרו בכיר בארגון דאעש במסגרת מבצעים לאיתור מפקדי הארגון.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T21:29:27+00:00",
+    "last_update_at": "2026-12-12T21:29:27+00:00",
+    "what_is_not_verified": "זהות הבכיר והמיקום המדויק שבו נתפס",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-arrests-senior-member-of-daesh-terrorist-group/4157132",
+      "published_at": "2026-12-12T21:29:27+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת ארגון אל-מוהאג'רין האוזבקי בדבר תקיפת כוחות צה\"ל באזור החיץ",
+   "זהות העצורים הסורים במחוז קוניטרה ומטרת שהותם",
+   "זהות הדורס באירוע דריסת מפגיני חזבאללה בביירות",
+   "פרטי הטיוטה המלאים וההסכמות הבינלאומיות של יוזמת הריבונות הלבנונית"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3212,
+    "unit": "ILS",
+    "change_pct": 1.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הגנה על גבולות המדינה והתמודדות עם חזיתות הלחימה השונות",
+     "הגדלת היקף הגיוס לצבא כדי לתת מענה למצוקת כוח האדם"
+    ],
+    "inferred": [
+     "שימור אזורי חיץ ביטחוניים לאורך הגבולות הצפוניים למניעת התקפות",
+     "סיכול התבססות חמושים ותשתיות טרור בדרום לבנון ובדרום סוריה"
+    ],
+    "forecast": [
+     "המשך פעילות ממוקדת של כוחות קרקעיים ואוויריים בדרום סוריה ודרום לבנון",
+     "הכרעה במחלוקות הפנימיות בממשלה בנוגע לעתיד רצועות הביטחון בגבולות"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "התנגדות להחלטות ממשלת לבנון המגבילות את פעילותו הצבאית",
+     "דרישה לביטול העברת תיק חומרי הנפץ למועצה השיפוטית ושחרור עצוריו"
+    ],
+    "inferred": [
+     "שמירה על מאגרי הנשק והמעמד הצבאי מול לחצים בינלאומיים ומקומיים",
+     "הפעלת לחץ אזרחי ורחוב בביירות כדי להרתיע את הממשלה הלבנונית"
+    ],
+    "forecast": [
+     "המשך החרפת מחאות הרחוב וחסימות הצירים במוקדי הכוח שלו בלבנון"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "החלת סמכות המדינה וצבאה על כלל שטח המדינה"
+    ],
+    "inferred": [
+     "הסתמכות על תמיכה ויוזמות בינלאומיות לצורך ריסון חזבאללה והשגת נסיגה ישראלית",
+     "ניסיון להימנע מהידרדרות למלחמת אזרחים פנימית"
+    ],
+    "forecast": [
+     "התגברות המתיחות השלטונית אל מול התנגדות גוברת מצד חזבאללה"
+    ]
+   },
+   {
+    "actor": "טורקיה",
+    "declared": [
+     "דרישה מישראל לסגת מהשטחים שכבשה",
+     "חיזוק הסכמי הגנה אזוריים ושיתופי פעולה צבאיים ותעשייתיים"
+    ],
+    "inferred": [
+     "הפעלת לחץ דיפלומטי על ישראל בזירה האזורית והסורית",
+     "ביסוס השפעה ביטחונית ומדינית מול אתגרים אזוריים"
+    ],
+    "forecast": [
+     "המשך הקו הלעומתי כלפי צעדי ישראל בגבול הצפוני ובסוריה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/162217/",
+    "accessed_at": "2026-12-13T03:43:23+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/syria-arrests-senior-member-of-daesh-terrorist-group/4157132",
+    "accessed_at": "2026-12-13T03:43:23+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/972273/lbci-obtains-draft-of-us-led-lebanon-sovereignty-initiative/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972273",
+    "accessed_at": "2026-12-13T03:43:23+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-hands-lebanon-plan-disarm-hezbollah",
+    "accessed_at": "2026-12-13T03:43:23+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/what-lebanon-sovereignty-initiative-us-leading",
+    "accessed_at": "2026-12-13T03:43:23+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135189",
+    "accessed_at": "2026-12-13T03:43:23+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50415",
+    "accessed_at": "2026-12-13T03:43:23+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95323",
+    "accessed_at": "2026-12-13T03:43:23+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/hkuszacxqe",
+    "accessed_at": "2026-12-13T03:43:23+00:00"
+   }
+  ]
+ }
+}
