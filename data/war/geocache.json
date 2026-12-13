@@ -2471,6 +2471,10 @@
 33.3242,
 44.4573
 ],
+"mykonos, greece": [
+37.4514,
+25.3923
+],
 "nabatieh al-fawqa, lebanon": [
 33.3619,
 35.4987
@@ -2729,6 +2733,10 @@
 48.5317,
 35.8704
 ],
+"peki'in, israel": [
+32.9772,
+35.334
+],
 "perm, russia": [
 58.0109,
 56.2319
@@ -2917,6 +2925,7 @@
 49.5895
 ],
 "rasm al-haydarah, syria": null,
+"ravnopolye, ukraine": null,
 "rawalpindi, pakistan": [
 33.5915,
 73.0537
@@ -3613,6 +3622,10 @@
 22.3023
 ],
 "valuyki, belgorod region, russia": null,
+"valuyki, russia": [
+50.2113,
+38.1002
+],
 "vasylivka, donetsk oblast, ukraine": [
 48.1717,
 37.8597
@@ -3728,6 +3741,7 @@
 35.8268
 ],
 "wadi al-salouqi, lebanon": null,
+"wadi al-slouki, lebanon": null,
 "wadi al-slouqi, lebanon": null,
 "wadi jilu, lebanon": null,
 "wadi khaled, lebanon": [

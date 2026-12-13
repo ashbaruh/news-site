@@ -1,0 +1,441 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ecca2a53b6d6",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 4,
+   "verified": 1,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-13T16:37:27+00:00",
+  "window": {
+   "from": "2026-12-12T16:37:27+00:00",
+   "to": "2026-12-13T16:37:27+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612131637"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה מתאפיינת בגל תקיפות רוסי מתמשך נגד מתקני אנרגיה, תחנות כוח ותשתיות אזרחיות ברחבי אוקראינה במטרה להוביל לעלטה ופגיעה באספקת החימום. במקביל, כוחות אוקראינה מפעילים רחפנים מתקדמים לפגיעה בצירי תנועה ולוגיסטיקה עמוק בעורף הרוסי, וכן גובר הלחץ המדיני של ארצות הברית לקדם משא ומתן לסיום המלחמה בהקדם.",
+  "fronts": [
+   {
+    "name": "חזית הדרום (זפוריז'יה וחרסון)",
+    "status": "תקיפות אוויריות רוסיות על מוסדות בריאות ותחנות אנרגיה; פעילות רחפנים אוקראינית נגד צירי אספקה"
+   },
+   {
+    "name": "חזית מזרח רוסיה והגבול (בלגורוד, בריאנסק וקורסק)",
+    "status": "חילופי אש ותקיפות כטב\"מים דו-צדדיות עם נפגעים בצד הרוסי"
+   },
+   {
+    "name": "חזית הים השחור",
+    "status": "תקיפות רוסיות על ספינות משא ויעדים ימיים ליד אודסה"
+   },
+   {
+    "name": "חזית המזרח (קופיאנסק ודונצק)",
+    "status": "פעילות מבצעית של יחידות המשמר הלאומי האוקראיני ושימוש נרחב ברחפנים כבדים"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12131637-01",
+    "title": "תקיפה רוסית נרחבת על מוסד רפואי בעיר זפוריז'יה",
+    "summary": "מתקפה רוסית פגעה במתחם של מתקן רפואי ברובע שבצ'נקיבסקי בעיר, גרמה לנזק במבנה ובחלונות ופצעה חמישה בני אדם.",
+    "axis": "זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T15:41:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T15:41:00+00:00",
+    "last_update_at": "2026-12-13T16:12:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_3cfaa5fdf03bae55",
+      "url": "https://www.ukrinform.net/rubric-ato/4194844-russian-strike-on-medical-facility-in-zaporizhzhia-injures-five.html",
+      "published_at": "2026-12-13T16:12:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_3cfaa5fdf03bae55",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067566/",
+      "published_at": "2026-12-13T15:41:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12131637-02",
+    "title": "פגיעות רוסיות בתשתיות קריטיות ואנרגיה בשישה מחוזות ובחרסון",
+    "summary": "הפצצות רוסיות בלילה השביתו את החימום המרכזי לכ-26 אלף תושבים בעקבות פגיעה בתחנת כוח תרמית בחרסון, וגרמו לנזק לתשתיות קריטיות בשישה מחוזות שונים.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T09:50:55+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T09:50:55+00:00",
+    "last_update_at": "2026-12-13T15:25:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_1ca2b0e185e91f3e",
+      "url": "https://www.ukrinform.net/rubric-ato/4194832-russian-strike-on-kherson-chp-plant-leaves-around-26000-residents-without-heating.html",
+      "published_at": "2026-12-13T15:25:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_1ca2b0e185e91f3e",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067556/",
+      "published_at": "2026-12-13T14:00:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_6a4f6873fecba332",
+      "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/",
+      "published_at": "2026-12-13T09:50:55+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרסון, אוקראינה",
+      "lat": 46.6401,
+      "lon": 32.6144
+     },
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12131637-03",
+    "title": "פגיעה אוקראינית ברכב אספקה רוסי במריופול בעומק העורף",
+    "summary": "רחפן קרב אוקראיני מסוג תצפית גוף ראשון תקף והשמיד משאית מטען לוגיסטית רוסית בכביש המהיר ליד מריופול, במרחק של כ-130 קילומטרים מקו החזית.",
+    "axis": "דרום אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T16:40:54+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T16:40:54+00:00",
+    "last_update_at": "2026-12-13T15:48:21+00:00",
+    "what_is_not_verified": "הטווח המדויק ופרטי המערכות הטכנולוגיות ששימשו להפעלת הרחפן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50441",
+      "published_at": "2026-12-13T15:48:21+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135218",
+      "published_at": "2026-12-13T14:45:20+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50418",
+      "published_at": "2026-12-12T16:40:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מריופול, אוקראינה",
+      "lat": 47.0958,
+      "lon": 37.55
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12131637-04",
+    "title": "פגיעת תקיפה אוקראינית בוולוייקי שבמחוז בלגורוד",
+    "summary": "מתקפה אוקראינית פצעה 16 בני אדם, בהם חמישה ילדים, ביישוב ולויקי הממוקם בשטח רוסיה סמוך לגבול.",
+    "axis": "גבול רוסיה-אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T08:41:49+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T08:41:49+00:00",
+    "last_update_at": "2026-12-13T08:41:49+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2234209",
+      "published_at": "2026-12-13T08:41:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ולוייקי, רוסיה",
+      "lat": 50.2113,
+      "lon": 38.1002
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12131637-05",
+    "title": "טענות רוסיות לפגיעה בספינות משא, מפעל תעשייתי ותחנות כוח באוקראינה",
+    "summary": "הצבא הרוסי דיווח כי פגע בשלוש אוניות משא שהובילו אמצעי לחימה באודסה ובים השחור, במתקן תעשייתי ברבנופוליה ובשתי תחנות חלוקת חשמל במחוזות ז'יטומיר וצ'רניהיב.",
+    "axis": "מערב ודרום אוקראינה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T08:25:23+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T08:25:23+00:00",
+    "last_update_at": "2026-12-13T08:26:46+00:00",
+    "what_is_not_verified": "אין אימות עצמאי לדיווחים של הצבא הרוסי על היקף הפגיעות בספינות או במפעלים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2234197",
+      "published_at": "2026-12-13T08:26:46+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2234195",
+      "published_at": "2026-12-13T08:26:09+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2234193",
+      "published_at": "2026-12-13T08:25:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אודסה, אוקראינה",
+      "lat": 46.4843,
+      "lon": 30.7323
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12131637-06",
+    "title": "שיחה מתוחה בין נשיא ארצות הברית לנשיא אוקראינה סביב קידום הסכם",
+    "summary": "נשיא ארצות הברית דונלד טראמפ קיים שיחת טלפון קשה עם נשיא אוקראינה ודרש ממנו להגיע להסכם לסיום המלחמה ואף לנסוע למוסקבה לפגישה עם פוטין, תוך הפעלת לחץ מדיני.",
+    "axis": "מדיני ודיפלומטי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T17:35:20+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T17:35:20+00:00",
+    "last_update_at": "2026-12-13T08:52:45+00:00",
+    "what_is_not_verified": "פרטי הטונים המדויקים בשיחה שצוטטו בעיתונות המערבית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/",
+      "published_at": "2026-12-13T08:52:45+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence",
+      "published_at": "2026-12-13T03:20:49+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+      "published_at": "2026-12-12T20:15:54+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50420",
+      "published_at": "2026-12-12T17:35:20+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12131637-07",
+    "title": "התרעה פולנית בנוגע לחימוש גרעיני ועיבוי כוחות רוסיים בקלינינגרד",
+    "summary": "שר החוץ הפולני הזהיר כי נוכחות נשק גרעיני טקטי רוסי במובלעת קלינינגרד מסכנת את בירות אירופה, בעקבות הוראת נשיא רוסיה לחזק את המערך הצבאי באזור זה.",
+    "axis": "הזירה האזורית והבלטית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T16:10:07+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T16:10:07+00:00",
+    "last_update_at": "2026-12-12T16:37:27+00:00",
+    "what_is_not_verified": "כמות טיסות התובלה הצבאיות בפועל לקלינינגרד",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50416",
+      "published_at": "2026-12-12T16:10:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קלינינגרד, רוסיה",
+      "lat": 54.7046,
+      "lon": 20.4566
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12131637-08",
+    "title": "איתור שרידי כלי טיס ימי עם כיתוב קירילי בחופי יוון",
+    "summary": "שרידים הנראים ככנף של רחפן ימי עם כיתוב קירילי אותרו על חוף באי מיקונוס ביוון ונלקחו לבדיקת הצבא היווני לקביעת מקורם.",
+    "axis": "הים התיכון והזירה הימית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T15:18:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T15:18:00+00:00",
+    "last_update_at": "2026-12-13T15:18:00+00:00",
+    "what_is_not_verified": "שיוך הכלי לצבא רוסיה או לצבא אוקראינה טרם נקבע רשמית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067564/",
+      "published_at": "2026-12-13T15:18:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מיקונוס, יוון",
+      "lat": 37.4514,
+      "lon": 25.3923
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "הדיווחים של הצבא הרוסי על פגיעה מדויקת בשלוש ספינות משא המכילות נשק באודסה",
+   "מידת המעורבות והמקור של שברי הרחפן שאותרו באי מיקונוס ביוון",
+   "הטענה לפיה טיל הסארמט הרוסי נכנס כבר לשירות מבצעי פעיל בפועל",
+   "היקף טיסות התובלה הצבאית לקלינינגרד שנטען בדיווחי מודיעין גלוי"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.082,
+    "unit": "USD",
+    "change_pct": -0.32,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגנה על מרחב האנרגיה ומניעת עלטה באמצעות קבלת טילי הגנה אווירית מתקדמים",
+     "קבלת ערבויות ביטחון בינלאומיות אמינות או הצטרפות מלאה לברית נאט\"ו"
+    ],
+    "inferred": [
+     "פגיעה שיטתית בצירי אספקה יבשתיים לקראת שיבוש הלוגיסטיקה של צבא רוסיה בחצי האי קרים",
+     "התנגדות לוויתורים מדיניים חדים מול מוסקבה חרף לחצים מצד הממשל האמריקאי"
+    ],
+    "forecast": [
+     "המשך הסתמכות גוברת על רחפנים לטווחים ארוכים ופעולות הגנה מקומיות בחזיתות השונות"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "שלילת האפשרות להצטרפות אוקראינה לנאט\"ו כקו אדום ביטחוני",
+     "חיזוק הנוכחות הצבאית בקלינינגרד כדי למנוע מצור או ניסיון סיפוח"
+    ],
+    "inferred": [
+     "הפעלת לחץ אזרחי כבד על אוקראינה בעונת החורף על ידי השבתת רשת החשמל והחימום",
+     "השתלבות מחודשת בבמות בינלאומיות תוך מינוף עמדת הממשל האמריקאי החדש"
+    ],
+    "forecast": [
+     "העמקת הפגיעה במערכות חשמל וגרירת הדיונים הדיפלומטיים לשיפור עמדות בשטח"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "סיום המלחמה באופן מיידי ועצירת מעגל ההרוגים החודשי",
+     "קריאה להנהגת אוקראינה להגיע להסכם חתום מול מוסקבה"
+    ],
+    "inferred": [
+     "הפעלת מנופי לחץ כבדים כולל איום בעצירת מערכות הגנה כדי לאלץ משא ומתן מזורז",
+     "שאיפה לסגירת ההסכם עד תחילת ינואר בטרם חילופי כוחות פוליטיים פנימיים"
+    ],
+    "forecast": [
+     "הגברת החיכוך המדיני מול קייב ואירופה במטרה לכפות פשרה דיפלומטית מהירה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+    "accessed_at": "2026-12-13T16:37:27+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/",
+    "accessed_at": "2026-12-13T16:37:27+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067564/",
+    "accessed_at": "2026-12-13T16:37:27+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/defense/2234193",
+    "accessed_at": "2026-12-13T16:37:27+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135218",
+    "accessed_at": "2026-12-13T16:37:27+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50416",
+    "accessed_at": "2026-12-13T16:37:27+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4194832-russian-strike-on-kherson-chp-plant-leaves-around-26000-residents-without-heating.html",
+    "accessed_at": "2026-12-13T16:37:27+00:00"
+   }
+  ]
+ }
+}

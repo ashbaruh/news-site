@@ -1,0 +1,562 @@
+{
+ "status": "draft",
+ "received_sha256_12": "76081f912a2f",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "shared_root": 7,
+   "initial": 2,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-13T16:42:36+00:00",
+  "window": {
+   "from": "2026-12-12T16:42:36+00:00",
+   "to": "2026-12-13T16:42:36+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612131642"
+  },
+  "summary": "בגזרה הצפונית נמשכת נוכחות צבאית ישראלית קרקעית בעומק דרום לבנון לצד פיצוץ תשתיות, בזמן שמפקדים בשטח מתריעים מפני קריסת הרגיעה ומערכת הביטחון עורכת תרגילי מוכנות. במקביל, הממשל בלבנון מתמודד עם מחאות נרחבות של תומכי חיזבאללה הדוחים דרישות לפירוק נשקם על רקע מגעים ליוזמה בינלאומית בהובלת ארצות הברית. בסוריה, הרשויות פועלות צבאית מול תאי דאעש בצפון המדינה, מסרבות להכיר בחובות כספיים כלפי איראן, ומתמודדות עם מתיחות ופעילות ביטחונית ישראלית בגבול הדרומי.",
+  "fronts": [
+   {
+    "name": "דרום לבנון",
+    "status": "רגיעה שברירית מלווה בפעולות הנדסיות, פשיטות, תקיפות ישראליות יומיומיות ותרגילים צבאיים"
+   },
+   {
+    "name": "פנים לבנון",
+    "status": "מתיחות פנימית גוברת ומחאות רחוב של תומכי חיזבאללה נגד כוונת הממשלה לפרק את הנשק"
+   },
+   {
+    "name": "דרום סוריה וגבול ישראל",
+    "status": "נוכחות ישראלית באזור ביטחון, חיכוך מול חוליות חמושות ומבצעים לסיכול הברחות נשק"
+   },
+   {
+    "name": "צפון סוריה (חלב)",
+    "status": "פעילות ביטחונית סורית ממוקדת ועימותים מול תאי ארגון דאעש"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12131642-01",
+    "title": "חשיפת רשת להברחת אמצעי לחימה מסוריה לישראל בה מעורבים חיילים",
+    "summary": "כוחות הביטחון הישראליים, כולל שב\"כ וימ\"מ, עצרו חיילי צה\"ל בסדיר, בקבע ובמילואים ואזרחים סורים בחשד להברחת טילי RPG, מטענים וכלי נשק מסוריה לתוך שטח ישראל.",
+    "axis": "סוריה - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T09:27:43+00:00",
+    "last_update_at": "2026-12-13T15:48:44+00:00",
+    "what_is_not_verified": "לא מאומת היקף מעורבותם של כל החשודים והאם אמצעי הלחימה שימשו למעשי רצח כפי שנטען על ידי המשטרה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/crime/article/22048291",
+      "published_at": "2026-12-13T15:48:44+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95339",
+      "published_at": "2026-12-13T09:35:17+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/b1n6sciemx",
+      "published_at": "2026-12-13T09:28:19+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383965723",
+      "published_at": "2026-12-13T09:27:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חדר, סוריה",
+      "lat": 35.9644,
+      "lon": 37.0424
+     },
+     {
+      "name": "פקיעין, ישראל",
+      "lat": 32.9772,
+      "lon": 35.334
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12131642-02",
+    "title": "היתקלות כוחות ביטחון סוריים עם חוליית דאעש בחלב",
+    "summary": "איש כוחות הביטחון המיוחדים של סוריה נהרג במהלך פעילות משותפת עם המודיעין הכללי נגד מקום מסתור של דאעש בחלב, במהלכה פעיל בארגון פוצץ את עצמו.",
+    "axis": "פנים-סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T12:00:55+00:00",
+    "last_update_at": "2026-12-13T15:27:10+00:00",
+    "what_is_not_verified": "נסיבות מותו המדויקות של איש כוחות הביטחון הסורי אינן מפורטות במלואן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syrian-security-force-member-killed-operation-against",
+      "published_at": "2026-12-13T15:27:10+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syrian-special-forces-member-killed-in-isis-suicide-blast-in-aleppo/4157490",
+      "published_at": "2026-12-13T14:39:24+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/middleeastnews/972360/syrian-security-force-member-killed-in-operation-against-islamic-state/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972360",
+      "published_at": "2026-12-13T12:00:55+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חלב, סוריה",
+      "lat": 36.1992,
+      "lon": 37.1637
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12131642-03",
+    "title": "לכידת בכיר בארגון דאעש בסוריה",
+    "summary": "שירות המודיעין הכללי בסוריה עצר בכיר בארגון דאעש, אשר על פי גורם ביטחוני סורי היה אחראי להכנות מבצעיות של הארגון בעיראק.",
+    "axis": "פנים-סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T21:29:27+00:00",
+    "last_update_at": "2026-12-13T15:27:10+00:00",
+    "what_is_not_verified": "זהותו ושמו של הבכיר שנעצר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syrian-security-force-member-killed-operation-against",
+      "published_at": "2026-12-13T15:27:10+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383965704",
+      "published_at": "2026-12-13T05:52:59+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-arrests-senior-member-of-daesh-terrorist-group/4157132",
+      "published_at": "2026-12-12T21:29:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12131642-04",
+    "title": "תקיפות והפגזות צה\"ל בדרום לבנון",
+    "summary": "דווח על תקיפות ארטילריה, פיצוצים יזומים והטלת חומרי נפץ מרחפנים על ידי צה\"ל במספר כפרים ואזורים בדרום לבנון.",
+    "axis": "דרום לבנון - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-13T10:36:08+00:00",
+    "last_update_at": "2026-12-13T13:47:34+00:00",
+    "what_is_not_verified": "היקף הנזק והנפגעים המדויקים מההפגזות והפיצוצים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135210",
+      "published_at": "2026-12-13T13:47:34+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/162382/",
+      "published_at": "2026-12-13T10:36:08+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נבטיה אל-פוקא, לבנון",
+      "lat": 33.3619,
+      "lon": 35.4987
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12131642-05",
+    "title": "איתור והשמדת תוואי מנהרה בואדי סלוקי בדרום לבנון",
+    "summary": "כוחות חטיבת כפיר איתרו והשמידו תוואי מנהרה באורך של כשבעים מטרים שנועד לשהייה ממושכת בסבך ההררי של ואדי סלוקי.",
+    "axis": "דרום לבנון - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T07:11:33+00:00",
+    "last_update_at": "2026-12-13T07:11:33+00:00",
+    "what_is_not_verified": "האם המנהרה הייתה פעילה בפועל בשנת 2025 כפי שהוערך.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_ynet",
+      "url": "https://www.ynet.co.il/news/article/yokra14987920",
+      "published_at": "2026-12-13T07:11:33+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12131642-06",
+    "title": "פתיחת תרגיל נרחב של עוצבת הגליל",
+    "summary": "עוצבת הגליל של צה\"ל החלה בתרגיל נרחב בן מספר ימים בגליל ובדרום לבנון לתרגול תרחישי הגנה וחדירה מהאוויר, הים והיבשה.",
+    "axis": "דרום לבנון - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-13T04:38:01+00:00",
+    "last_update_at": "2026-12-13T07:59:24+00:00",
+    "what_is_not_verified": "לא מאומת משך התרגיל המדויק מעבר לאמירה שיימשך מספר ימים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-180",
+      "published_at": "2026-12-13T07:59:24+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-begin-large-scale-exercise-galilee-southern-lebanon",
+      "published_at": "2026-12-13T04:38:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הגליל, ישראל",
+      "lat": 32.8008,
+      "lon": 35.589
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12131642-07",
+    "title": "הפגנות פעילי ותומכי חיזבאללה בלבנון נגד החלטות הממשלה לפירוק הנשק",
+    "summary": "תומכי חיזבאללה מפגינים בביירות ובצור במחאה על החלטת ממשלת לבנון להוציא את נשק הארגון מחוץ לחוק ולפרקו, כאשר בהפגנות נרשמו פציעות של אנשי ביטחון וחסימות כבישים.",
+    "axis": "פנים-לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-13T08:18:02+00:00",
+    "last_update_at": "2026-12-13T12:32:32+00:00",
+    "what_is_not_verified": "מספרם המדויק של אנשי הביטחון הלבנונים שנפצעו בהפגנות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
+      "published_at": "2026-12-13T12:32:32+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/162422/",
+      "published_at": "2026-12-13T12:24:15+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135202",
+      "published_at": "2026-12-13T08:18:02+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "צור, לבנון",
+      "lat": 33.2721,
+      "lon": 35.1964
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12131642-08",
+    "title": "מחלוקת פומבית בין סוריה לאיראן סביב חובות עבר",
+    "summary": "שר האוצר של סוריה הצהיר כי ממשלתו מסרבת להכיר בחובות למשטר האיראני מתקופת המשטר הקודם ומכנה אותם חובות בלתי לגיטימיים, בעוד בטהראן טוענים כי מדובר בהתחייבות בינלאומית מחייבת.",
+    "axis": "סוריה - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-13T10:19:46+00:00",
+    "last_update_at": "2026-12-13T10:19:46+00:00",
+    "what_is_not_verified": "הסכום המדויק של החובות שבמחלוקת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-and-iran-dispute-the-size-and-legitimacy-of-odious-debt/",
+      "published_at": "2026-12-13T10:19:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     },
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12131642-09",
+    "title": "גיבוש יוזמה דיפלומטית אמריקאית לפירוק חיזבאללה ונסיגת צה\"ל",
+    "summary": "ממשל טראמפ מגבש טיוטת יוזמה בינלאומית לסיוע ללבנון, פריסת צבאה, פירוק קבוצות חמושות מנשקן ונסיגה ישראלית הדרגתית, כאשר גורמים בלבנון מציינים כי טרם התקבלה הצעה רשמית.",
+    "axis": "דיפלומטיה אזורית (לבנון)",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T15:15:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-12T15:15:00+00:00",
+    "last_update_at": "2026-12-13T14:50:55+00:00",
+    "what_is_not_verified": "עמדתן הרשמית הסופית של המדינות השותפות והאם היוזמה תוצג רשמית לממשלת לבנון.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/features/lebanon-yet-to-receive-official-us-proposal-on-hezbollah-disarmament-israeli-withdrawal-sources/4157498",
+      "published_at": "2026-12-13T14:50:55+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/draft-us-initiative-proposes-international-effort-to-disarm-hezbollah-support-lebanon-report/4157151",
+      "published_at": "2026-12-13T00:29:27+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/972272/lebanon-sovereignty-initiative-washingtons-plan-and-six-key-objectives/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972272",
+      "published_at": "2026-12-12T15:15:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "וושינגטון, ארצות הברית",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12131642-10",
+    "title": "ארגון חמוש נטל אחריות על פעולה נגד צה\"ל באזור החיץ בסוריה",
+    "summary": "הארגון 'אל-מוהאג'רין האוזבקי' טען כי ביצע תקיפה חמושה נגד כוחות צה\"ל באזור החיץ בדרום סוריה, בעקבות תקרית בה נהרגו שישה חמושים בוואדי א-רוקאד.",
+    "axis": "דרום סוריה - ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-12T15:21:43+00:00",
+    "last_update_at": "2026-12-13T10:44:43+00:00",
+    "what_is_not_verified": "אמיתות הודעת הארגון לגבי זהות ששת החמושים שנהרגו והשתייכותם.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/what-the-wadi-al-ruqad-operation-changed-for-syria-and-israel/",
+      "published_at": "2026-12-13T10:44:43+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50415",
+      "published_at": "2026-12-12T15:21:43+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת המשטרה הישראלית כי חלק מאמצעי הלחימה שהוברחו מסוריה כבר שימשו למעשי רצח בישראל",
+   "טענת ארגון אל-מוהאג'רין האוזבקי בדבר זהות החמושים שנהרגו באזור החיץ בוואדי א-רוקאד",
+   "נסיבות מותו המדויקות של איש כוחות הביטחון המיוחדים של סוריה בפשיטה בחלב",
+   "פרטי וסכומי החובות הנטענים בין סוריה לאיראן מתקופת משטר אסד"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3212,
+    "unit": "ILS",
+    "change_pct": 1.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת חזרת חיזבאללה לאזור דרום לבנון והתניית נסיגה בפירוק הארגון מנשקו",
+     "הגנה על יישובי הצפון וזיהוי איומים מראש באמצעות נוכחות באזורי ביטחון"
+    ],
+    "inferred": [
+     "המשך החזקת שטחים מעבר לקווי הגבול בלבנון ובסוריה לצורך יצירת אזורי חיץ קבועים",
+     "סיכול צירי העברת והברחת אמצעי לחימה דרך הגבול הסורי"
+    ],
+    "forecast": [
+     "כוחות צה\"ל ימשיכו לבצע פיצוצי תשתיות וסריקות בתוך שטח לבנון כל עוד לא נחתם הסכם אכיפה רשמי"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "סירוב מוחלט למסור את אמצעי הלחימה או להתפרק מנשקו"
+    ],
+    "inferred": [
+     "הפעלת לחץ אזרחי ופוליטי ברחובות ביירות ודרום לבנון לבלימת מהלכי ממשלת לבנון נגד הארגון",
+     "שימור תשתיות צבאיות מוסתרות בדרום לבנון חרף הפעילות הישראלית"
+    ],
+    "forecast": [
+     "המשך עימותים ומחאות בערים מרכזיות בלבנון במקרה של ניסיון אכיפה ממשלתי"
+    ]
+   },
+   {
+    "actor": "הממשל הסורי",
+    "declared": [
+     "שמירה על הביטחון והיציבות לאורך קו הפרדת הכוחות בדרום",
+     "התנערות מחובות העבר לאיראן כחובות בלתי לגיטימיים",
+     "המשך מאבק וסיכול מפקדי ותאי ארגון דאעש"
+    ],
+    "inferred": [
+     "בלימת ההשפעה האיראנית על כלכלת המדינה וניתוק מחויבויות למשטר הקודם",
+     "שאיפה ללגיטימציה בינלאומית וחיזוק הריבונות תוך הגבלת חיכוך ישיר מול ישראל"
+    ],
+    "forecast": [
+     "המשך פעולות ביטחוניות נגד חוליות דאעש בצפון והעמקת המשבר הדיפלומטי-כלכלי מול טהראן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/162422/",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/draft-us-initiative-proposes-international-effort-to-disarm-hezbollah-support-lebanon-report/4157151",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/what-the-wadi-al-ruqad-operation-changed-for-syria-and-israel/",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/crime/article/22048291",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/972272/lebanon-sovereignty-initiative-washingtons-plan-and-six-key-objectives/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972272",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-begin-large-scale-exercise-galilee-southern-lebanon",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syrian-security-force-member-killed-operation-against",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135202",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50415",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95339",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383965704",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/yokra14987920",
+    "accessed_at": "2026-12-13T16:42:36+00:00"
+   }
+  ]
+ }
+}
