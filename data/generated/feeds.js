@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-14T17:17:21+00:00",
-  "fetched_at": "2026-12-14T17:17:21+00:00"
+  "checked_at": "2026-12-14T18:17:21+00:00",
+  "fetched_at": "2026-12-14T18:17:21+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-14T17:17:30+00:00",
-  "fetched_at": "2026-12-14T17:17:30+00:00"
+  "checked_at": "2026-12-14T18:17:33+00:00",
+  "fetched_at": "2026-12-14T18:17:33+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-14T17:17:34+00:00",
-  "fetched_at": "2026-12-14T17:17:34+00:00"
+  "checked_at": "2026-12-14T18:17:33+00:00",
+  "fetched_at": "2026-12-14T18:17:33+00:00"
  },
- "generated_at": "2026-12-14T17:17:34+00:00",
+ "generated_at": "2026-12-14T18:17:33+00:00",
  "globes": {
   "data": {
    "top": [
@@ -99,7 +99,12 @@ window.DB.generated = {
    ],
    "market": [
     {
-     "title": "וול סטריט עברה לירידות; אורקל מטפסת לקראת הדוחות, אנתרופיק מזנקת",
+     "title": "עסקת הענק קרובה לקו הסיום: סעודיה וארה\"ב סיכמו על רכישת מטוסי F-35",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567464",
+     "date": "2026-12-14T17:20:00+00:00"
+    },
+    {
+     "title": "וול סטריט עברה לירידות בהובלת מניות הטכנולוגיה, וחוזרת לטריטוריה של תיקון",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567281",
      "date": "2026-12-14T17:10:00+00:00"
     },
@@ -209,11 +214,6 @@ window.DB.generated = {
      "date": "2026-12-13T15:20:00+00:00"
     },
     {
-     "title": "למרות התנגדות חיזבאללה: המהלך שמקדמת ממשלת לבנון",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567178",
-     "date": "2026-12-13T10:05:00+00:00"
-    },
-    {
      "title": "עם קפיצה של 140% ביומיים סוערים: החברה של \"הנסיכים מקורס חובלים\" נחשפת",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567066",
      "date": "2026-12-13T08:10:00+00:00"
@@ -221,8 +221,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-14T17:17:23+00:00",
-  "fetched_at": "2026-12-14T17:17:23+00:00"
+  "checked_at": "2026-12-14T18:17:22+00:00",
+  "fetched_at": "2026-12-14T18:17:22+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,8 +1866,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-14T17:17:24+00:00",
-  "fetched_at": "2026-12-14T17:17:24+00:00"
+  "checked_at": "2026-12-14T18:17:22+00:00",
+  "fetched_at": "2026-12-14T18:17:22+00:00"
  },
  "tv": {
   "data": [
@@ -2713,8 +2713,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-14T17:17:25+00:00",
-  "fetched_at": "2026-12-14T17:17:25+00:00"
+  "checked_at": "2026-12-14T18:17:24+00:00",
+  "fetched_at": "2026-12-14T18:17:24+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2865,8 +2865,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-14T17:17:25+00:00",
-  "fetched_at": "2026-12-14T17:17:25+00:00"
+  "checked_at": "2026-12-14T18:17:24+00:00",
+  "fetched_at": "2026-12-14T18:17:24+00:00"
  },
  "ai": {
   "data": {
@@ -2879,12 +2879,18 @@ window.DB.generated = {
      "title_en": "Introducing GPT‑6.3 Astra",
      "title_he": "הכירו את GPT‑6.3 Astra",
      "translated_by": "mymemory"
+    },
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/anthropic-claude-explore-artifacts-app-gallery/",
+     "date": "2026-12-14T08:32:39+00:00",
+     "launch": false,
+     "title": "אנת'רופיק חשפה \"חנות אפליקציות\" לקלוד"
     }
    ],
-   "candidates": 1,
+   "candidates": 5,
    "failed_sources": [
-    "Anthropic",
-    "גיקטיים"
+    "Anthropic"
    ],
    "tools": [
     {
@@ -2905,7 +2911,7 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 634,
+     "likes": 635,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2919,7 +2925,7 @@ window.DB.generated = {
      "title": "Ideogram 4.6",
      "desc_en": "Ideogram 4.6 text-to-image and iterative editing",
      "desc_he": "Ideogram 4.6 טקסט לתמונה ועריכה איטרטיבית",
-     "likes": 67,
+     "likes": 69,
      "link": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6"
     },
     {
@@ -2937,13 +2943,6 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU"
     },
     {
-     "title": "Krea 2 Turbo Revamped: Image Editor",
-     "desc_en": "Edit one image from a prompt. Keep the look consistent.",
-     "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 386,
-     "link": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped"
-    },
-    {
      "title": "ACE Music V1 Flash",
      "desc_en": "Full songs from a description and lyrics, streamed live",
      "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
@@ -2956,16 +2955,32 @@ window.DB.generated = {
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
      "likes": 3988,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
+    },
+    {
+     "title": "pi-H3",
+     "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
+     "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
+     "likes": 466,
+     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-14T17:17:30+00:00",
-  "fetched_at": "2026-12-14T17:17:30+00:00"
+  "checked_at": "2026-12-14T18:17:31+00:00",
+  "fetched_at": "2026-12-14T18:17:31+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "בר לין בישל, קריוובס ספגה שוויון כואב בדקה ה-95",
+     "link": "https://sports.walla.co.il/item/3879503",
+     "date": "2026-12-14T18:55:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "בר לין"
+     ]
+    },
     {
      "title": "\"אם דני אבדיה ישפר את זה, פורטלנד תהיה הרבה יותר מסוכנת\"",
      "link": "https://sports.walla.co.il/item/3879498",
@@ -2973,6 +2988,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דני אבדיה"
+     ]
+    },
+    {
+     "title": "בר לין בישל ב-2:2 של קריבבס נגד קרפטי לבוב",
+     "link": "https://www.one.co.il/Article/541694.html?ref=rss",
+     "date": "2026-12-14T17:36:00+00:00",
+     "source": "ONE",
+     "players": [
+      "בר לין"
      ]
     },
     {
@@ -3030,15 +3054,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "היסטוריה: מדליית ארד לאלעזר וקוזמיצוב בברזיל",
-     "link": "https://www.one.co.il/Article/541618.html?ref=rss",
-     "date": "2026-12-13T21:47:00+00:00",
-     "source": "ONE",
-     "players": [
-      "עופרי ארד"
-     ]
-    },
-    {
      "title": "14 נק' ו-8 ריב' לבן שרף בניצחון של לונג איילנד",
      "link": "https://www.one.co.il/Article/541615.html?ref=rss",
      "date": "2026-12-13T21:20:00+00:00",
@@ -3087,15 +3102,6 @@ window.DB.generated = {
      "title": "נורת אזהרה: \"היריבות כבר יודעות איך לעצור את דני אבדיה\"",
      "link": "https://sports.walla.co.il/item/3879215",
      "date": "2026-12-12T06:40:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דני אבדיה"
-     ]
-    },
-    {
-     "title": "מדהים: דני אבדיה ממשיך לטפס בדירוג ה-MVP של ה-NBA",
-     "link": "https://sports.walla.co.il/item/3879206",
-     "date": "2026-12-11T17:20:00+00:00",
      "source": "וואלה",
      "players": [
       "דני אבדיה"
@@ -3302,8 +3308,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-14T17:17:29+00:00",
-  "fetched_at": "2026-12-14T17:17:29+00:00"
+  "checked_at": "2026-12-14T18:17:27+00:00",
+  "fetched_at": "2026-12-14T18:17:27+00:00"
  },
  "idf": {
   "data": [
@@ -3335,7 +3341,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-14T17:17:29+00:00",
+  "checked_at": "2026-12-14T18:17:27+00:00",
   "fetched_at": "2026-12-14T16:17:32+00:00"
  },
  "feed_health": {
@@ -3343,44 +3349,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-14T17:10:00+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "newest": "2026-12-14T18:04:00+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-14T17:10:00+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-14T17:10:00+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "newest": "2026-12-14T17:37:00+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-14T17:53:00+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-14T17:24:00+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "newest": "2026-12-14T19:14:00+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-14T18:00:00+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "newest": "2026-12-14T18:47:00+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-14T17:08:00+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "newest": "2026-12-14T18:00:00+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3392,41 +3398,41 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-11T14:59:34+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-14T12:33:52+00:00",
-    "seen_at": "2026-12-14T16:17:39+00:00",
+    "newest": "2026-12-14T16:30:28+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-11T16:51:40+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-14T16:28:14+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-13T12:27:00+00:00",
-    "seen_at": "2026-12-14T17:17:34+00:00",
+    "seen_at": "2026-12-14T18:17:33+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-14T17:17:34+00:00"
+  "checked_at": "2026-12-14T18:17:33+00:00"
  },
  "health_news": {
   "data": [
@@ -3582,7 +3588,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-14T17:17:29+00:00",
-  "fetched_at": "2026-12-14T17:17:29+00:00"
+  "checked_at": "2026-12-14T18:17:28+00:00",
+  "fetched_at": "2026-12-14T18:17:28+00:00"
  }
 };
