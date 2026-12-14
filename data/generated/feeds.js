@@ -4,13 +4,13 @@ window.DB.generated = {
  "boi": {
   "data": {
    "rate": 3.25,
-   "as_of": "2026-12-13",
+   "as_of": "2026-12-14",
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-14T03:17:24+00:00",
-  "fetched_at": "2026-12-14T03:17:24+00:00"
+  "checked_at": "2026-12-14T04:17:15+00:00",
+  "fetched_at": "2026-12-14T04:17:15+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-14T03:17:37+00:00",
-  "fetched_at": "2026-12-14T03:17:37+00:00"
+  "checked_at": "2026-12-14T04:17:23+00:00",
+  "fetched_at": "2026-12-14T04:17:23+00:00"
  },
  "av_en": {
   "data": [
@@ -79,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-14T03:17:38+00:00",
-  "fetched_at": "2026-12-14T03:17:38+00:00"
+  "checked_at": "2026-12-14T04:17:23+00:00",
+  "fetched_at": "2026-12-14T04:17:23+00:00"
  },
- "generated_at": "2026-12-14T03:17:38+00:00",
+ "generated_at": "2026-12-14T04:17:23+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "מה יעשו המניות הדואליות, והאסטרטג שממליץ: כך תגנו על תיקי ההשקעות מקריסה בשווקים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567196",
-     "date": "2026-12-13T19:28:00+00:00"
+     "title": "​ותודה לדולר: אם הרווחתם השנה בוול סטריט, אתם צפויים לשלם מס מופחת",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567250",
+     "date": "2026-12-14T03:53:00+00:00"
     },
     {
      "title": "פרשה חמורה: חיילים ניצלו את הכניסות לסוריה כדי להבריח נשק ותחמושת לישראל",
@@ -98,6 +98,11 @@ window.DB.generated = {
     }
    ],
    "market": [
+    {
+     "title": "​ותודה לדולר: אם הרווחתם השנה בוול סטריט, אתם צפויים לשלם מס מופחת",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567250",
+     "date": "2026-12-14T03:53:00+00:00"
+    },
     {
      "title": "מה יעשו המניות הדואליות, והאסטרטג שממליץ: כך תגנו על תיקי ההשקעות מקריסה בשווקים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567196",
@@ -204,11 +209,6 @@ window.DB.generated = {
      "date": "2026-12-11T12:01:00+00:00"
     },
     {
-     "title": "בזק מתקרבת למהלך היסטורי וצ'ק של 1.2 מיליארד שקל",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567142",
-     "date": "2026-12-11T10:22:00+00:00"
-    },
-    {
      "title": "הסדקים במהפכת ה-AI מתרחבים: מי ישלם את החשבון?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567136",
      "date": "2026-12-11T06:17:00+00:00"
@@ -216,8 +216,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-14T03:17:25+00:00",
-  "fetched_at": "2026-12-14T03:17:25+00:00"
+  "checked_at": "2026-12-14T04:17:16+00:00",
+  "fetched_at": "2026-12-14T04:17:16+00:00"
  },
  "ifa": {
   "data": [
@@ -1861,8 +1861,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-14T03:17:26+00:00",
-  "fetched_at": "2026-12-14T03:17:26+00:00"
+  "checked_at": "2026-12-14T04:17:17+00:00",
+  "fetched_at": "2026-12-14T04:17:17+00:00"
  },
  "tv": {
   "data": [
@@ -2687,8 +2687,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-14T03:17:27+00:00",
-  "fetched_at": "2026-12-14T03:17:27+00:00"
+  "checked_at": "2026-12-14T04:17:17+00:00",
+  "fetched_at": "2026-12-14T04:17:17+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2839,8 +2839,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-14T03:17:27+00:00",
-  "fetched_at": "2026-12-14T03:17:27+00:00"
+  "checked_at": "2026-12-14T04:17:17+00:00",
+  "fetched_at": "2026-12-14T04:17:17+00:00"
  },
  "ai": {
   "data": {
@@ -2892,7 +2892,7 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 625,
+     "likes": 626,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2940,12 +2940,21 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-14T03:17:36+00:00",
-  "fetched_at": "2026-12-14T03:17:36+00:00"
+  "checked_at": "2026-12-14T04:17:22+00:00",
+  "fetched_at": "2026-12-14T04:17:22+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "גלוך נבחר לאיש המשחק והודה: הופתעתי מהחילוף",
+     "link": "https://www.one.co.il/Article/541625.html?ref=rss",
+     "date": "2026-12-14T04:07:00+00:00",
+     "source": "ONE",
+     "players": [
+      "אוסקר גלוך"
+     ]
+    },
     {
      "title": "21 דקות לעבד, ויאדוליד ניצחה 1:2 את טנריפה",
      "link": "https://www.one.co.il/Article/541586.html?ref=rss",
@@ -3070,15 +3079,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "ליאל עבדה"
-     ]
-    },
-    {
-     "title": "הגאולה של מנור סולומון: \"כל מה שהוא נוגע בו הופך לזהב\"",
-     "link": "https://sports.walla.co.il/item/3879289",
-     "date": "2026-12-13T05:58:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "מנור סולומון"
      ]
     }
    ],
@@ -3292,8 +3292,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-14T03:17:31+00:00",
-  "fetched_at": "2026-12-14T03:17:31+00:00"
+  "checked_at": "2026-12-14T04:17:20+00:00",
+  "fetched_at": "2026-12-14T04:17:20+00:00"
  },
  "idf": {
   "data": [
@@ -3323,8 +3323,9 @@ window.DB.generated = {
     "date": "2026-12-13T04:00:00+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-14T03:17:31+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-14T04:17:20+00:00",
   "fetched_at": "2026-12-14T03:17:31+00:00"
  },
  "feed_health": {
@@ -3332,44 +3333,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-13T19:49:00+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "newest": "2026-12-14T03:59:00+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-13T19:28:00+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "newest": "2026-12-14T03:53:00+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-13T18:10:00+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "newest": "2026-12-13T19:28:00+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-13T09:09:00+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-13T22:54:00+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-13T20:40:00+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-13T22:32:00+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "newest": "2026-12-14T04:07:00+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3381,31 +3382,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-11T14:59:34+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-13T12:00:28+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-11T16:51:40+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-13T09:00:00+00:00",
-    "seen_at": "2026-12-14T03:17:38+00:00",
+    "seen_at": "2026-12-14T04:17:23+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3415,7 +3416,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-14T03:17:38+00:00"
+  "checked_at": "2026-12-14T04:17:23+00:00"
  },
  "health_news": {
   "data": [
@@ -3570,8 +3571,9 @@ window.DB.generated = {
     "date": "2026-11-26T08:58:48+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-14T03:17:32+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-14T04:17:20+00:00",
   "fetched_at": "2026-12-14T03:17:32+00:00"
  }
 };
