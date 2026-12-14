@@ -1,0 +1,364 @@
+{
+ "status": "draft",
+ "received_sha256_12": "8f3b337f9035",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "initial": 3,
+   "shared_root": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-14T11:02:15+00:00",
+  "window": {
+   "from": "2026-12-13T11:02:15+00:00",
+   "to": "2026-12-14T11:02:15+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612141102"
+  },
+  "summary": "הלחימה בתימן ובחזית מול סעודיה חוותה הסלמה חריפה הכוללת פגיעות ישירות של טילים חות'יים בסמלי שלטון ומסחר בריאד ותקיפות אוויריות נרחבות של הקואליציה הסעודית בצנעא, בצעדה ובתעז. בתוך שטח תימן מתנהלים קרבות עזים במוקדי חיכוך עיקריים, במיוחד סביב המצור וההפגזות בעיר תעז ושיגור טילים לעבר מארב. במקביל למערכה הצבאית הקרקעית והאווירית, האיום המתמשך של החות'ים משבש את חיי השגרה והאירועים הבינלאומיים של ההנהגה הסעודית.",
+  "fronts": [
+   {
+    "name": "חזית סעודיה - תימן",
+    "status": "הסלמה חריפה הכוללת פגיעות טילים בריאד ותקיפות אוויריות של הקואליציה בעומק תימן"
+   },
+   {
+    "name": "חזית תעז",
+    "status": "קרבות עזים, הפגזות הדדיות, פגיעה במתקנים אזרחיים ומבצע צבאי יזום של כוחות הממשלה"
+   },
+   {
+    "name": "חזית מארב",
+    "status": "ירי טילים בליסטיים של החות'ים ופעילות סיכול של כוחות הממשלה"
+   },
+   {
+    "name": "חזית צעדה וצנעא",
+    "status": "תקיפות אוויריות כבדות של מטוסי הקואליציה נגד מטרות חות'יות ומתקני כליאה"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12141102-01",
+    "title": "פגיעות טילים של החות'ים בגורדי שחקים ואיומי טילים בריאד",
+    "summary": "החות'ים פגעו במגדל הממלכה בריאד וגרמו לפציעת 13 בני אדם, לאחר פגיעה מוקדמת יותר במגדל אל-פייסליה, לצד הפעלת אזעקות טילים בעיר במהלך אירועי תרבות.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T15:47:18+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-13T15:47:18+00:00",
+    "last_update_at": "2026-12-13T15:47:18+00:00",
+    "what_is_not_verified": "סוג הטילים המדויק ומלוא היקף הנזק במבנים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/13/houthi-strikes-saudi-arabia-grand-plans-future-jeopardy",
+      "published_at": "2026-12-13T15:47:18+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12141102-02",
+    "title": "תקיפה אווירית סעודית על מתקן מעצר במחוז צעדה",
+    "summary": "התקפה אווירית של הקואליציה בהובלת סעודיה פגעה במתקן כליאה המנוהל בידי החות'ים במחוז צעדה, גרמה למותם של לפחות 57 בני אדם, תוך שימוש לכאורה בחימוש מונחה מתוצרת בריטית.",
+    "axis": "צפון תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T05:00:25+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T05:00:25+00:00",
+    "last_update_at": "2026-12-14T05:00:25+00:00",
+    "what_is_not_verified": "האימות המוחלט לגבי מקור החימוש הספציפי והרכב ההרוגים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+      "published_at": "2026-12-14T05:00:25+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צעדה, תימן",
+      "lat": 16.9409,
+      "lon": 43.763
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12141102-03",
+    "title": "שיגור טילים בליסטיים לעבר העיר מארב",
+    "summary": "כוחות החות'ים שיגרו טילים בליסטיים שפגעו בעיר מארב, במקביל לפעילות צבאית נרחבת באזור.",
+    "axis": "מארב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T23:53:11+00:00",
+    "last_update_at": "2026-12-14T03:08:53+00:00",
+    "what_is_not_verified": "המספר המדויק של הטילים (ארבעה או שישה לפי דיווחים שונים) ומידת הפגיעה בנפש",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157694",
+      "published_at": "2026-12-14T03:08:53+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-houthi-ballistic-missiles-target-yemens-marib-city",
+      "published_at": "2026-12-13T23:53:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מארב, תימן",
+      "lat": 15.4579,
+      "lon": 45.323
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12141102-04",
+    "title": "הסלמת הלחימה והפגזות בעיר תעז",
+    "summary": "הפגזות וירי צלפים מצד החות'ים פגעו בשכונות מגורים ובבית החולים אל-ת'וורה בעיר תעז, גרמו למות שני ילדים ולפציעת אזרחים נוספים, לצד החמרת המצור על העיר.",
+    "axis": "תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-13T17:30:13+00:00",
+    "last_update_at": "2026-12-13T23:09:52+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק לבית החולים וטענות בדבר שימוש צבאי בבתי ספר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-say-houthis-attacked-taiz-hospital",
+      "published_at": "2026-12-13T23:09:52+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157692",
+      "published_at": "2026-12-13T21:59:22+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-children-killed-17-civilians-injured-houthi-attacks-taiz-says-yemen",
+      "published_at": "2026-12-13T18:27:36+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-yemeni-government-blame-each-other-taiz-seige",
+      "published_at": "2026-12-13T18:17:44+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157679",
+      "published_at": "2026-12-13T17:30:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12141102-05",
+    "title": "מבצע צבאי נרחב ותקיפות אוויריות נגד עמדות החות'ים",
+    "summary": "כוחות ממשלת תימן והקואליציה בהובלת סעודיה פתחו במבצע צבאי מרוכז שכלל עשרות תקיפות אוויריות, שיגורי כטב\"מים וירי ארטילרי, וטענו לפגיעה במאות פעילי חות'י והשמדת עמדות וכלי רכב.",
+    "axis": "תעז וצנעא",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-13T18:11:26+00:00",
+    "last_update_at": "2026-12-13T20:57:25+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק בקרב החות'ים וכמות התקיפות בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-133-air-attacks-yemen",
+      "published_at": "2026-12-13T20:57:25+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-government-forces-say-over-270-houthis-neutralised-major",
+      "published_at": "2026-12-13T20:17:18+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157685",
+      "published_at": "2026-12-13T18:31:30+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-target-yemens-houthis-taiz",
+      "published_at": "2026-12-13T18:11:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     },
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12141102-06",
+    "title": "ביטול נסיעת יורש העצר הסעודי בשל איום מתקפות החות'ים",
+    "summary": "יורש העצר הסעודי ביטל את הגעתו למפגש מנהיגי המדינות בארצות הברית על רקע מתקפות תכופות של תנועת החות'ים נגד יעדים בסעודיה.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T22:13:21+00:00",
+    "last_update_at": "2026-12-13T22:13:21+00:00",
+    "what_is_not_verified": "האם היו שיקולים מדיניים נוספים לביטול הנסיעה מעבר לאיום הביטחוני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/world-leaders-arrive-trump-hosted-g20",
+      "published_at": "2026-12-13T22:13:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הטילים המדויק שפגע בעיר מארב (ארבעה לפי מקור אחד, שישה לפי מקור אחר)",
+   "מספר הנפגעים והאבדות המדויק בקרב פעילי החות'ים במבצע פג'ר אל-ימן",
+   "הטענה לשימוש בחימוש בריטי ספציפי בתקיפה על מרכז המעצר בצעדה",
+   "טענות הדדיות לגבי האחריות לחסימת סיוע הומניטרי ופגיעה באזרחים בעיר תעז"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3212,
+    "unit": "ILS",
+    "change_pct": 1.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "תנועת החות'ים",
+    "declared": [
+     "הפעלת לחץ צבאי על סעודיה והכנעת כוחות הממשלה בערים המרכזיות כגון תעז ומארב",
+     "תגובה על תקיפות הקואליציה האוויריות בצנעא ובמחוזות השונים"
+    ],
+    "inferred": [
+     "ערעור הביטחון הפנימי והתוכניות הכלכליות-תרבותיות של סעודיה",
+     "הרחבת השליטה הטריטוריאלית והגברת כושר המיקוח האזורי"
+    ],
+    "forecast": [
+     "המשך שיגור טילים וכטב\"מים לעבר יעדים אסטרטגיים בעומק סעודיה",
+     "החרפת הלחץ הצבאי והמצור על מוקדי שליטה של הממשלה בתימן"
+    ]
+   },
+   {
+    "actor": "סעודיה והקואליציה",
+    "declared": [
+     "פגיעה ביכולות הצבאיות של החות'ים והגנה על מרכזי האוכלוסייה בסעודיה",
+     "תמיכה בכוחות הממשלה המוכרת בתימן להשבת השליטה"
+    ],
+    "inferred": [
+     "הרתעת החות'ים מהמשך הפגזת ערי סעודיה ופגיעה בפרויקטים לאומיים",
+     "הצרת צעדיה של איראן וגרורותיה בחצי האי ערב"
+    ],
+    "forecast": [
+     "המשך מבצעים אוויריים אינטנסיביים ופגיעה במפקדות ומאגרי נשק חות'יים",
+     "הידוק שיתוף הפעולה המודיעיני וההגנתי עם בעלות ברית אזוריות ובינלאומיות"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן וכוחותיה",
+    "declared": [
+     "שבירת המצור על תעז והגנה על התושבים מפני ירי ארטילרי וצלפים",
+     "השמדת יכולות הלחימה של החות'ים באמצעות מבצע פג'ר אל-ימן"
+    ],
+    "inferred": [
+     "בלימת התקדמות החות'ים לעבר מוקדי נפט ומרכזים עירוניים חיוניים",
+     "גיוס תמיכה בינלאומית באמצעות חשיפת פגיעות במתקנים רפואיים"
+    ],
+    "forecast": [
+     "המשך קרבות קרקעיים ממושכים בצירי תעז ומארב ללא הכרעה מהירה",
+     "הישענות גוברת על חיפוי אווירי וסיוע סעודי בלחימה השוטפת"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+    "accessed_at": "2026-12-14T11:02:15+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-strikes-target-yemens-houthis-taiz",
+    "accessed_at": "2026-12-14T11:02:15+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/world-leaders-arrive-trump-hosted-g20",
+    "accessed_at": "2026-12-14T11:02:15+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157685",
+    "accessed_at": "2026-12-14T11:02:15+00:00"
+   }
+  ]
+ }
+}

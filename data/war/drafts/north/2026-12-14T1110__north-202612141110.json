@@ -1,0 +1,525 @@
+{
+ "status": "draft",
+ "received_sha256_12": "28bbc793d020",
+ "preview": {
+  "events": 11,
+  "levels": {
+   "initial": 7,
+   "shared_root": 4
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-14T11:10:16+00:00",
+  "window": {
+   "from": "2026-12-13T11:10:16+00:00",
+   "to": "2026-12-14T11:10:16+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612141110"
+  },
+  "summary": "בגזרה הלבנונית נרשמת פעילות אש ישראלית בדרום המדינה לצד מתיחות פוליטית ופנימית עזה בביירות הכוללת חסימות כבישים ומחאות של תומכי חזבאללה נגד צעדי הממשלה. בגזרה הסורית מתקיימות פשיטות ומעצרים של כוחות הביטחון הישראליים למניעת הברחות אמל\"ח ולסיכול איומים, לצד פעילות ביטחונית מקומית נגד תאי דאעש. במקביל ניכרת דינמיקה בינלאומית סביב סיום מנדט יוניפי\"ל ושיחות על אפיקי נורמליזציה עתידיים.",
+  "fronts": [
+   {
+    "name": "דרום לבנון",
+    "status": "חילופי אש ותקיפות ארטילריות ורחפנים ישראליים סמוך לקו הגבול"
+   },
+   {
+    "name": "ביירות והזירה הפנים-לבנונית",
+    "status": "משבר פוליטי, מחאות רחוב וחסימות צירים מצד חזבאללה נגד מוסדות השלטון והבנק המרכזי"
+   },
+   {
+    "name": "דרום סוריה וקו החיץ",
+    "status": "פשיטות ישראליות חוצות-גבול למעצר חשודים בטרור והברחות נשק"
+   },
+   {
+    "name": "צפון סוריה (חלב)",
+    "status": "עימותים וסיכולים של כוחות הביטחון המקומיים מול חוליות דאעש"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12141110-01",
+    "title": "ירי ארטילרי ואש מקלעים ישראלית בדרום לבנון ותנועת כלי רכב",
+    "summary": "הפגזות ארטילריות ואש מקלעים פגעו בפאתי מיפדון, ואדי אל-חוג'יר, ואדי זבקין, פאתי ברעשית והעיירה אל-חיאם. בנוסף דווח על תנועת כלי רכב לפנות בוקר ליד ברעשית.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T10:58:54+00:00",
+    "last_update_at": "2026-12-14T10:58:54+00:00",
+    "what_is_not_verified": "היקף הנפגעים או הנזקים אינו מפורט בדיווח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/162682/",
+      "published_at": "2026-12-14T10:58:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מיפדון, לבנון",
+      "lat": 33.3451,
+      "lon": 35.4741
+     },
+     {
+      "name": "ברעשית, לבנון",
+      "lat": 33.1785,
+      "lon": 35.4372
+     },
+     {
+      "name": "אל-חיאם, לבנון",
+      "lat": 33.3272,
+      "lon": 35.609
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12141110-02",
+    "title": "חסימות כבישים ומחאות תומכי חזבאללה בביירות על רקע פרשת נשק",
+    "summary": "מפגינים תומכי חזבאללה חסמו צירים מרכזיים ליד הבנק המרכזי ומשרד הפנים בביירות, ושיבשו את הכניסה לאתר הפסולת המרכזי, במחאה על העברת תיק הברחות וחומרי נפץ למועצה המשפטית.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T03:10:00+00:00",
+    "last_update_at": "2026-12-14T10:07:14+00:00",
+    "what_is_not_verified": "לא אומת היקף השיבושים המדויק בכלל רחבי העיר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-beirut-roads-as-protests-on-arms-case-enter-14th-day/4158166",
+      "published_at": "2026-12-14T10:07:14+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/162627/",
+      "published_at": "2026-12-14T09:28:30+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135243",
+      "published_at": "2026-12-14T09:02:20+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-rallies-expand",
+      "published_at": "2026-12-14T07:46:28+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/972429/hezbollah-supporters-block-roads-in-beirut-over-referral-of-dahr-al-ba/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972429",
+      "published_at": "2026-12-14T03:10:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12141110-03",
+    "title": "הנחיית ראש ממשלת לבנון לכוחות הביטחון לפתוח צירים חסומים",
+    "summary": "ראש הממשלה נואף סלאם הורה לזרועות הביטחון לפעול לפתיחת כבישים חסומים, בפרט הדרכים המובילות לנמל התעופה הבינלאומי, תוך שמירה על הסדר הציבורי ומניעת חסימות נוספות.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T08:03:33+00:00",
+    "last_update_at": "2026-12-14T08:03:33+00:00",
+    "what_is_not_verified": "מידת יישום ההנחיות בפועל בשטח לא אומתה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/972464/lebanons-pm-orders-security-forces-to-reopen-roads-prevent-further-blo/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972464",
+      "published_at": "2026-12-14T08:03:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12141110-04",
+    "title": "זימון עשרות בכירים לחקירה בפרשת הפיצוץ בנמל ביירות",
+    "summary": "השופט טארק ביטאר הוציא צווי זימון ל-30 אישים, בהם ראש הממשלה לשעבר חסן דיאב ושרים לשעבר, כדי להודיעם על הצעדים המשפטיים נגדם לקראת הגשת כתב אישום.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T06:52:35+00:00",
+    "last_update_at": "2026-12-14T10:16:19+00:00",
+    "what_is_not_verified": "במקור אחד נכתב 30 מוזמנים ובמקור אחר 27 מוזמנים; הפער לא יושב.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_afp",
+      "url": "https://www.newarab.com/news/lebanon-judge-summons-30-over-beirut-port-blast-including-ex-pm",
+      "published_at": "2026-12-14T10:16:19+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_afp",
+      "url": "https://www.lbcgroup.tv/news/lebanon-news/972452/judge-tarek-bitar-schedules-hearings-for-27-individuals-in-beirut-port/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972452",
+      "published_at": "2026-12-14T06:52:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12141110-05",
+    "title": "הצעת החלטה באו\"ם לסיום משימת יוניפי\"ל בדרום לבנון",
+    "summary": "טיוטת החלטה של מועצת הביטחון קובעת כי כוח יוניפי\"ל יסיים את משימתו בסוף דצמבר ויתחיל בהליך פירוק, תוך היתר זמני להמשך מעקב אחר הפרות הפסקת אש וסיוע הנדסי.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T09:18:41+00:00",
+    "last_update_at": "2026-12-14T09:18:41+00:00",
+    "what_is_not_verified": "נוסח ההחלטה הסופי טרם אושר רשמית בהצבעה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/un-proposal-confirms-exit-lebanon-peacekeepers",
+      "published_at": "2026-12-14T09:18:41+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12141110-06",
+    "title": "פשיטה של כוחות ימ\"ם ושב\"כ בסוריה ומעצר חשודים בהברחת אמל\"ח",
+    "summary": "לוחמי ימ\"ם ושירות הביטחון הכללי פשטו על שני יעדים בסוריה ועצרו שני חשודים בהברחת אמצעי לחימה לישראל, במסגרת חקירה משותפת עם משטרת ישראל.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T09:35:17+00:00",
+    "last_update_at": "2026-12-13T19:38:01+00:00",
+    "what_is_not_verified": "המיקומים המדויקים של הפשיטה בסוריה לא פורטו מעבר להגדרה כללית.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135230",
+      "published_at": "2026-12-13T19:38:01+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383965819",
+      "published_at": "2026-12-13T18:04:16+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95339",
+      "published_at": "2026-12-13T09:35:17+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12141110-07",
+    "title": "חשיפת פרשת הברחת אמל\"ח מסוריה על ידי חיילי צה\"ל",
+    "summary": "נחשפה פרשה שבה חיילים בשירות קבע ומילואים חשודים שניצלו פעילות מבצעית בשטח סוריה לרכישת אמצעי לחימה והברחתם לגורמים פליליים בישראל.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T09:27:43+00:00",
+    "last_update_at": "2026-12-13T11:10:16+00:00",
+    "what_is_not_verified": "זהות החשודים ומספרם המדויק אינם מפורטים במלואם.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383965723",
+      "published_at": "2026-12-13T09:27:43+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12141110-08",
+    "title": "פיגוע התאבדות של דאעש בעת פשיטה ביטחונית בחלב",
+    "summary": "איש כוחות הביטחון הסוריים נהרג ואחר נפצע כאשר מחבל של דאעש פוצץ את עצמו במהלך פשיטה על מקום מסתור בשכונת אל-מיסר בחלב. פשיטה נוספת התרחשה בעראדה.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T20:14:33+00:00",
+    "last_update_at": "2026-12-13T20:14:33+00:00",
+    "what_is_not_verified": "לא אומת האם נלכדו חשודים נוספים בפשיטות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/suicide-bomber-kills-security-officer-during-raid-in-aleppo/",
+      "published_at": "2026-12-13T20:14:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חלב, סוריה",
+      "lat": 36.1992,
+      "lon": 37.1637
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12141110-09",
+    "title": "הטלת אמצעי חבלה מרחפן ישראלי בוואדי זבקין",
+    "summary": "רחפן ישראלי הטיל מטעני חבלה באזור ואדי זבקין בנפת צור בדרום לבנון.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T19:05:28+00:00",
+    "last_update_at": "2026-12-13T19:05:28+00:00",
+    "what_is_not_verified": "לא צוין האם נגרמו נפגעים או נזק מוחשי מההטלה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_nna",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-drops-explosive-devices-over-lebanons-tyre-district",
+      "published_at": "2026-12-13T19:05:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צור, לבנון",
+      "lat": 33.2721,
+      "lon": 35.1964
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12141110-10",
+    "title": "ביקור משלחת אישים מהפזורה הלבנונית בישראל",
+    "summary": "חברי משלחת נציגי פזורה לבנונית סיירו בירושלים ונפגשו עם שגריר ארצות הברית בישראל לדיון על אפשרויות נורמליזציה בין המדינות.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T18:09:41+00:00",
+    "last_update_at": "2026-12-13T20:31:14+00:00",
+    "what_is_not_verified": "למשלחת אין מעמד רשמי מטעם ממשלת לבנון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135232",
+      "published_at": "2026-12-13T20:31:14+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/lebanese-diaspora-figures-visit-israel-normalisation-push",
+      "published_at": "2026-12-13T18:09:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ירושלים, ישראל",
+      "lat": 31.7788,
+      "lon": 35.2258
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12141110-11",
+    "title": "מעצר אזרח סורי בפשיטה ישראלית בדרום דרעא",
+    "summary": "כוחות ישראליים עצרו גבר סורי במהלך חדירה קרקעית לדרום מחוז דרעא.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T09:02:27+00:00",
+    "last_update_at": "2026-12-14T09:02:27+00:00",
+    "what_is_not_verified": "שם הכפר וזהות העצור אינם מפורטים במבזק.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-detain-syrian-man-during-incursion-into-southern-daraa/4158040",
+      "published_at": "2026-12-14T09:02:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרעא, סוריה",
+      "lat": 32.6228,
+      "lon": 36.1068
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "סתירה במספר הבכירים שזומנו בפרשת נמל ביירות (27 לעומת 30)",
+   "זהות ששת החמושים שנהרגו באזור ואדי א-רוקאד",
+   "היקף הנזק והנפגעים בתקיפות הארטילריות בדרום לבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3212,
+    "unit": "ILS",
+    "change_pct": 1.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת הברחות אמצעי לחימה משטח סוריה והגנה על גבולות המדינה",
+     "הגעה ליציבות ביטחונית וחיים בשלום עם המדינות השכנות תוך מאבק בחזבאללה ובאיראן"
+    ],
+    "inferred": [
+     "שימור חופש פעולה קרקעי ואווירי בסוריה ובלבנון לסיכול התעצמות אויב",
+     "ניצול מנופי לחץ דיפלומטיים מול ממשלת לבנון לצמצום כוחו של חזבאללה"
+    ],
+    "forecast": [
+     "המשך פשיטות ממוקדות מעבר לגבול סוריה לסיכול הברחות",
+     "שמירה על רמת כוננות ואש מוגבלת בדרום לבנון כדי למנוע התבססות מחודשת"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "התנגדות לניסיונות הממשלה לפגוע במערך הנשק ובקיומה של התנועה",
+     "מניעת כניעה להנחיות ולחסות אמריקאית-ישראלית בלבנון"
+    ],
+    "inferred": [
+     "הפעלת לחץ אזרחי ושיבוש חיי היומיום בביירות לביטול הליכים משפטיים נגד נשקו",
+     "שימור הנרטיב כגורם מגן מפני תקיפות צה\"ל בדרום המדינה"
+    ],
+    "forecast": [
+     "המשך חסימות צירים והפגנות עד למציאת פשרה שלטונית בתיק ההברחות",
+     "הימנעות מעימות צבאי כולל בזמן שהלחץ הפנימי בשיאו"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "שמירה על הסדר הציבורי, פתיחת צירים והגנה על חופש התנועה",
+     "הארכת הסיוע הבינלאומי של יוניפי\"ל בדרום המדינה"
+    ],
+    "inferred": [
+     "ניסיון לחזק את סמכות המדינה ולבלום את עצמאות חזבאללה בנשק",
+     "התמודדות עם קריסה כלכלית תוך הימנעות מהסלמה עדתית אלימה"
+    ],
+    "forecast": [
+     "הפעלת כוחות ביטחון באופן מבוקר למניעת התלקחות רחבה עם מפגיני חזבאללה",
+     "המשך פניות דיפלומטיות להבטחת נוכחות בינלאומית בדרום לבנון"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/162627/",
+    "accessed_at": "2026-12-14T11:10:16+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-rallies-expand",
+    "accessed_at": "2026-12-14T11:10:16+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-detain-syrian-man-during-incursion-into-southern-daraa/4158040",
+    "accessed_at": "2026-12-14T11:10:16+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/suicide-bomber-kills-security-officer-during-raid-in-aleppo/",
+    "accessed_at": "2026-12-14T11:10:16+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/lebanon-news/972452/judge-tarek-bitar-schedules-hearings-for-27-individuals-in-beirut-port/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972452",
+    "accessed_at": "2026-12-14T11:10:16+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-drops-explosive-devices-over-lebanons-tyre-district",
+    "accessed_at": "2026-12-14T11:10:16+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/lebanese-diaspora-figures-visit-israel-normalisation-push",
+    "accessed_at": "2026-12-14T11:10:16+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135232",
+    "accessed_at": "2026-12-14T11:10:16+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95339",
+    "accessed_at": "2026-12-14T11:10:16+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383965723",
+    "accessed_at": "2026-12-14T11:10:16+00:00"
+   }
+  ]
+ }
+}

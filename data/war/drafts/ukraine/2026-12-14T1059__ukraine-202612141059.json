@@ -1,0 +1,552 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ec85cfbc0053",
+ "preview": {
+  "events": 12,
+  "levels": {
+   "initial": 5,
+   "shared_root": 6,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-14T10:59:24+00:00",
+  "window": {
+   "from": "2026-12-13T10:59:24+00:00",
+   "to": "2026-12-14T10:59:24+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612141059"
+  },
+  "summary": "העימות בין צבאות רוסיה ואוקראינה מאופיין בהמשך לחימה אינטנסיבית במספר גזרות ובשימוש נרחב בכלי טיס בלתי מאוישים לשני הצדדים. הכוחות הרוסיים מבצעים תקיפות על יעדי תשתית ותחבורה באזורי העורף האוקראיני ומנסים ללחוץ לעבר זפוריז'יה, בעוד הצבא האוקראיני תוקף מתקני תעשייה ולוגיסטיקה בעומק שטח רוסיה. במקביל נמשך הלחץ המדיני לקראת כינוס ה-G20 על רקע סנקציות חדשות מצד מדינות המערב.",
+  "fronts": [
+   {
+    "name": "חזית זפוריז'יה (גזרת הוליאיפולה)",
+    "status": "ניסיונות התקדמות רוסיים לעבר יישובים סמוכים"
+   },
+   {
+    "name": "חזית חרקוב",
+    "status": "תקיפות והפעלת כטב\"מים נגד יעדים עירוניים"
+   },
+   {
+    "name": "חזית חרסון (נהר הדנייפר)",
+    "status": "פעילות מבצעית מבוססת רחפנים ופעולות חילוץ מעבר לנהר"
+   },
+   {
+    "name": "חזית דונבאס (אזור דוברופוליה)",
+    "status": "קרבות מקומיים וחילופי שליטה ביישובים ובמכרות"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12141059-01",
+    "title": "תקיפת רכבת פרוורית ועסק במחוז דניפרופטרובסק",
+    "summary": "התקפה רוסית פגעה ברכבת נוסעים פרוורית ובעסק באזור דניפרו, וכתוצאה מכך נהרגו שלושה בני אדם ושבעה נפצעו.",
+    "axis": "חזית המרכז והעורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T09:01:00+00:00",
+    "last_update_at": "2026-12-14T09:01:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067627/",
+      "published_at": "2026-12-14T09:01:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דניפרו, אוקראינה",
+      "lat": 51.5567,
+      "lon": 30.6122
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12141059-02",
+    "title": "מתקפת כטב\"מים אוקראינית על טגנרוג ו-וורונז'",
+    "summary": "כלי טיס בלתי מאוישים פגעו במחסנים ובמפעל בטגנרוג שברוסיה וגרמו לשריפות, לצד פגיעה במפעל תעשייתי בוורונז'. נמסר על שלושה פצועים בטגנרוג.",
+    "axis": "העורף הרוסי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T05:16:22+00:00",
+    "last_update_at": "2026-12-14T08:42:31+00:00",
+    "what_is_not_verified": "קיימת סתירה בדיווחים האם היו נפגעים בטגנרוג, כאשר מושל המחוז טען שאין נפגעים ואילו מקור רוסי אחר דיווח על שלושה פצועים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2234459",
+      "published_at": "2026-12-14T08:42:31+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh",
+      "published_at": "2026-12-14T08:15:46+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/large-fire-reported-in-russias-taganrog-amid-ukrainian-drone-attack/",
+      "published_at": "2026-12-14T05:16:22+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טגנרוג, רוסיה",
+      "lat": 47.2155,
+      "lon": 38.9284
+     },
+     {
+      "name": "וורונז', רוסיה",
+      "lat": 51.68,
+      "lon": 39.1837
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12141059-03",
+    "title": "חילוץ צנחן אוקראיני מהשטח הכבוש באמצעות רחפן",
+    "summary": "כוחות חיל הנחתים של אוקראינה חילצו לוחם ותיק שהסתתר באולשקי הכבושה מעבר לנהר הדנייפר אל העיר חרסון באמצעות רחפן ייעודי.",
+    "axis": "חזית חרסון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T08:17:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T08:17:00+00:00",
+    "last_update_at": "2026-12-14T10:25:43+00:00",
+    "what_is_not_verified": "במקור אחד נטען שהסתתר 5 שנים ובאחר 4 שנים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_a9fd3f0c756d2472",
+      "url": "https://www.ynet.co.il/news/article/sjuacxplqg",
+      "published_at": "2026-12-14T10:25:43+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_a9fd3f0c756d2472",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067641/",
+      "published_at": "2026-12-14T08:17:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אולשקי, אוקראינה",
+      "lat": 46.6261,
+      "lon": 32.722
+     },
+     {
+      "name": "חרסון, אוקראינה",
+      "lat": 46.6401,
+      "lon": 32.6144
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12141059-04",
+    "title": "ניסיונות התקדמות רוסיים לעבר זפוריז'יה",
+    "summary": "כוחות הצבא הרוסי מנסים להתקדם לעבר העיר זפוריז'יה דרך היישובים ורחניה טרסה, הירקה ווזדוויז'יבקה בגזרת הוליאיפולה.",
+    "axis": "חזית זפוריז'יה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T10:41:00+00:00",
+    "last_update_at": "2026-12-14T10:41:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4195004-russian-forces-keep-trying-to-advance-toward-zaporizhzhia-via-three-settlements-military.html",
+      "published_at": "2026-12-14T10:41:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הוליאיפולה, אוקראינה",
+      "lat": 47.6655,
+      "lon": 36.2657
+     },
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12141059-05",
+    "title": "חילופי שטחים וקרבות באזור דוברופוליה ומירנה",
+    "summary": "כוחות אוקראינה השתלטו מחדש על דוברופוליה ונכנסו למכרה סמוך תחת מתקפות רחפנים רוסיים, בעוד כוחות רוסיים כבשו את הכפר מירנה והתקדמו לעבר חוליבה.",
+    "axis": "חזית דונבאס",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T02:20:49+00:00",
+    "last_update_at": "2026-12-14T02:20:49+00:00",
+    "what_is_not_verified": "דיווח מערוץ טלגרם ללא אימות מגורם רשמי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50459",
+      "published_at": "2026-12-14T02:20:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מירנה, אוקראינה",
+      "lat": 47.4242,
+      "lon": 37.7344
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12141059-06",
+    "title": "תקיפות והפעלת כטב\"מים אופטיים בחרקוב",
+    "summary": "כוחות רוסיים תקפו את חרקוב ויישובים סמוכים ופצעו שני בני אדם, לצד שימוש בכטב\"מים המונחים באמצעות סיב אופטי ברחובות העיר.",
+    "axis": "חזית חרקוב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T07:00:28+00:00",
+    "last_update_at": "2026-12-14T09:26:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4194932-russian-strikes-injure-two-people-in-kharkiv-region-over-24-hours.html",
+      "published_at": "2026-12-14T09:26:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-killer-drones-now-haunt-the-streets-of-ukraines-second-largest-city/",
+      "published_at": "2026-12-14T07:00:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12141059-07",
+    "title": "פגיעה במשאית לוגיסטיקה רוסית באמצעות רחפן בטווח ממושך",
+    "summary": "רחפן אוקראיני פגע במשאית אספקה של הצבא הרוסי בכביש המוביל לחצי האי קרים באזור מריופול, במרחק של כ-130 ק\"מ מהחזית תוך שימוש בבלון ממסר.",
+    "axis": "העורף הלוגיסטי הרוסי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-13T14:45:20+00:00",
+    "last_update_at": "2026-12-13T15:48:21+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50441",
+      "published_at": "2026-12-13T15:48:21+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135218",
+      "published_at": "2026-12-13T14:45:20+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מריופול, אוקראינה",
+      "lat": 47.0958,
+      "lon": 37.55
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12141059-08",
+    "title": "הכנת חבילת סנקציות של האיחוד האירופי נגד לוחמים רוסים",
+    "summary": "האיחוד האירופי מקדם את חבילת הסנקציות ה-22 שתכלול איסור הנפקת אשרות כניסה לכ-650 אלף לוחמים רוסים שהשתתפו בלחימה באוקראינה.",
+    "axis": "זירה דיפלומטית וסנקציות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T09:22:00+00:00",
+    "last_update_at": "2026-12-14T09:22:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_e9b4d03b5b81e91c",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067653/",
+      "published_at": "2026-12-14T09:22:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12141059-09",
+    "title": "האשמות בריטניה כלפי ה-FSB בסייבר והטלת סנקציות",
+    "summary": "ראש ממשלת בריטניה האשים יחידה בשירות הביטחון הרוסי במתקפת סייבר נגד מגזר האנרגיה הבריטי בקיץ והודיע על הטלת סנקציות.",
+    "axis": "סייבר ועימות בין-לאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T08:42:55+00:00",
+    "last_update_at": "2026-12-14T10:04:21+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_471eb9bac1b465ce",
+      "url": "https://kyivindependent.com/uk-sanctions-russian-fsb-linked-cyber-unit-over-attacks-on-its-energy-sector/",
+      "published_at": "2026-12-14T10:04:21+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_471eb9bac1b465ce",
+      "url": "https://meduza.io/en/news/2026/12/14/british-prime-minister-andy-burnham-accuses-russia-s-fsb-of-launching-first-ever-state-sponsored-cyberattack-on-u-k-energy-infrastructure",
+      "published_at": "2026-12-14T08:42:55+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לונדון, בריטניה",
+      "lat": 51.5074,
+      "lon": -0.1278
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12141059-10",
+    "title": "פניית נפגעות אלימות מינית מאוקראינה לוועדת האו\"ם",
+    "summary": "שתים-עשרה נשים ונערות אוקראיניות שנפגעו מאלימות מינית מצד חיילים רוסים הגישו פנייה לוועדת האו\"ם לביעור אפליה נגד נשים בדרישה להכרה באחריות המדינה הרוסית ובפיצויים.",
+    "axis": "זירה משפטית בין-לאומית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T09:45:00+00:00",
+    "last_update_at": "2026-12-14T09:45:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_law",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067655/",
+      "published_at": "2026-12-14T09:45:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12141059-11",
+    "title": "פרסום רשימת מוסדות פיננסיים רוסיים התומכים במלחמה",
+    "summary": "המודיעין הצבאי והבנק המרכזי של אוקראינה חשפו מידע על 11 בנקים רוסיים המסייעים לעקיפת סנקציות ולמימון התעשייה הצבאית של מוסקבה.",
+    "axis": "כלכלה וסנקציות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T08:15:00+00:00",
+    "last_update_at": "2026-12-14T08:15:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_8746e09c6f7bfcdb",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067642/",
+      "published_at": "2026-12-14T08:15:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12141059-12",
+    "title": "מחלוקת סביב השתתפות רוסיה בוועידת ה-G20 במיאמי",
+    "summary": "הנשיא פוטין צפוי לנאום בווידאו בנושאים כלכליים מבלי לעסוק בלחימה, בעוד מנהיגי בריטניה והאיחוד האירופי מתכוונים לדרוש הפסקת אש ולגנות את הפלישה; זלנסקי לא הוזמן לפסגה.",
+    "axis": "זירה מדינית בין-לאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T00:38:30+00:00",
+    "last_update_at": "2026-12-14T10:54:49+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+      "published_at": "2026-12-14T10:54:49+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "published_at": "2026-12-14T10:51:41+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/trump-expects-respectful-treatment-of-putin-during-g20-call-in/",
+      "published_at": "2026-12-14T09:42:06+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/14/british-pm-burnham-says-he-won-t-leave-the-room-during-putin-s-g20-address-vows-to-call-for-ceasefire-trump-says-he-expects-respectful-treatment-of-the-russian-president",
+      "published_at": "2026-12-14T08:26:19+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/14/ukraine-war-briefing-zelenskyy-warns-g20-leaders-against-welcoming-putin-back-into-the-fold",
+      "published_at": "2026-12-14T00:38:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מיאמי, ארצות הברית",
+      "lat": 25.7742,
+      "lon": -80.1936
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "{'claim': 'משך שהותו של הלוחם האוקראיני באולשקי: האם 4 שנים או 5 שנים'}",
+   "{'claim': 'הימצאות נפגעים בתקיפת הכטב\"מים בטגנרוג, לאור סתירה בין מושל המחוז לגורמים אחרים'}",
+   "{'claim': 'היקף ההתקדמות וכיבוש הכפרים באזור מירנה ודוברופוליה המבוסס על ערוץ טלגרם בודד'}",
+   "{'claim': 'טענות בדבר כוונת סוכן ביון לבצע חיסול בסנקט פטרבורג באמצעות רחפן'}"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.082,
+    "unit": "USD",
+    "change_pct": -0.32,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-11T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגנה על הריבונות והבאת חיילים רוסים לדין בין-לאומי בגין פשעי מלחמה",
+     "הרחבת כושר הייצור העצמי של מערכות בלתי מאוישות ללמעלה מ-10 מיליון יחידות בשנה",
+     "מניעת שילוב מחודש של רוסיה בפורומים בין-לאומיים ללא הפסקת הלחימה"
+    ],
+    "inferred": [
+     "פגיעה ברציפות הלוגיסטית הרוסית בעורף כדי לשבש את קווי האספקה לחזית",
+     "שימור זרימת התמיכה הכספית והמדינית מאירופה"
+    ],
+    "forecast": [
+     "המשך הגברת מתקפות עומק אסימטריות באמצעות כטב\"מים על יעדי אנרגיה ותעשייה ברוסיה"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "התמקדות בנושאים כלכליים במסגרת ועידות בין-לאומיות תוך עקיפת הדיון בלחימה באוקראינה"
+    ],
+    "inferred": [
+     "הפעלת לחץ מתמשך על תשתית התחבורה והאנרגיה האוקראינית לקראת החורף",
+     "התקדמות איטית לכיבוש שטחים נוספים במחוזות זפוריז'יה ודונצק",
+     "שימוש בלוחמת סייבר כדי להרתיע בעלות ברית של אוקראינה"
+    ],
+    "forecast": [
+     "המשך ניסיונות הפריצה בגזרת זפוריז'יה לצד תקיפות רציפות נגד תשתיות אוקראיניות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/14/ukraine-war-briefing-zelenskyy-warns-g20-leaders-against-welcoming-putin-back-into-the-fold",
+    "accessed_at": "2026-12-14T10:59:24+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/trump-expects-respectful-treatment-of-putin-during-g20-call-in/",
+    "accessed_at": "2026-12-14T10:59:24+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/14/british-pm-burnham-says-he-won-t-leave-the-room-during-putin-s-g20-address-vows-to-call-for-ceasefire-trump-says-he-expects-respectful-treatment-of-the-russian-president",
+    "accessed_at": "2026-12-14T10:59:24+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067642/",
+    "accessed_at": "2026-12-14T10:59:24+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2234459",
+    "accessed_at": "2026-12-14T10:59:24+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135218",
+    "accessed_at": "2026-12-14T10:59:24+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50441",
+    "accessed_at": "2026-12-14T10:59:24+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4194932-russian-strikes-injure-two-people-in-kharkiv-region-over-24-hours.html",
+    "accessed_at": "2026-12-14T10:59:24+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/sjuacxplqg",
+    "accessed_at": "2026-12-14T10:59:24+00:00"
+   }
+  ]
+ }
+}
