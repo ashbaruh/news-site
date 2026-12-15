@@ -459,89 +459,65 @@ window.DB.war_published = {
   }
  },
  "iran": {
-  "draft": "drafts/iran/2026-12-14T1449__iran-202612141449.json",
+  "draft": "drafts/iran/2026-12-15T0340__iran-202612150340.json",
   "analysis": {
    "contract_version": 1,
    "arena": "iran",
-   "generated_at": "2026-12-14T14:49:18+00:00",
+   "generated_at": "2026-12-15T03:40:25+00:00",
    "window": {
-    "from": "2026-12-13T14:49:18+00:00",
-    "to": "2026-12-14T14:49:18+00:00"
+    "from": "2026-12-14T03:40:25+00:00",
+    "to": "2026-12-15T03:40:25+00:00"
    },
    "model": {
     "name": "gemini-3.8-flash",
-    "run_id": "iran-202612141449"
+    "run_id": "iran-202612150340"
    },
-   "summary": "העימות הצבאי בין איראן לארה\"ב ובעלות בריתה מתרחב וכולל תקיפות הדדיות על בסיסים צבאיים במפרץ ופגיעה במכליות נפט באמצעות מוקשים ימיים במצר הורמוז. טהרן מגבירה את הלחץ הישיר על תשתיות צבאיות אמריקאיות בכווית ומאיימת על בסיסים נוספים, בעוד במערב מוטלות סנקציות וגובר הדיון על המשך המימון והתקיפות הישראליות והאמריקאיות. מדינות המפרץ ניצבות בתווך, סופגות פגיעות ומגנות את הפעולות האיראניות בשטחן תוך ניסיונות למנוע הידרדרות אזורית כוללת.",
+   "summary": "העימות בין איראן לארצות הברית וישראל מתמקד בהסלמה ימית וצבאית ישירה באזור המפרץ הפרסי, הכוללת פגיעות מוקשים במכליות נפט במצר הורמוז ופעולות תגמול באש לעבר בסיסים במדינות המפרץ. טהראן מאיימת לפגוע בכוחות ארצות הברית במטרה לפרוץ את המצור הימי שהוטל עליה, ומתנה את פתיחת נתיבי השיט בהשגת דרישותיה. במקביל, ארצות הברית מבהירה כי תמנע גרעין צבאי מאיראן ומותירה לישראל מרחב פעולה, בשעה שמדינות המפרץ חוששות משיבוש מתמשך של נתיבי הסחר והאנרגיה.",
    "fronts": [
     {
-     "name": "מצר הורמוז והמפרץ הפרסי",
-     "status": "הסלמה מתמשכת הכוללת מיקוש ימי, פגיעה במכליות נפט ותקיפות כטב\"מים וטילים לעבר בסיס חיל אוויר בכווית"
+     "name": "מצר הורמוז והמרחב הימי במפרץ",
+     "status": "מיקוש ימי פעיל, פגיעה במכליות נפט ואיומים איראניים לתקוף ספינות אמריקאיות האוכפות מצור"
     },
     {
-     "name": "הזירה המדינית והצבאית מול ארה\"ב וישראל",
-     "status": "מתיחות גבוהה על רקע כוונות להמשך פעולות התקפיות, דיוני תקציב מלחמה בארה\"ב ואיומים איראניים על בסיסים במזרח התיכון"
+     "name": "בסיסי ארה\"ב במפרץ (כווית)",
+     "status": "מתקפות טילים וכטב\"מים איראניות ממוקדות נגד מתקני צבא וקשר"
     },
     {
-     "name": "הזירה הדיפלומטית והסנקציות הבינלאומיות",
-     "status": "הטלת סנקציות מצד האיחוד האירופי על רקע מתקפות סייבר וצעדי חרם דיפלומטיים איראניים נגד אזרבייג'ן בשל קשריה עם ישראל"
+     "name": "החזית המדינית-גרעינית (ארה\"ב - ישראל - איראן)",
+     "status": "קיפאון במשא ומתן המדיני, הצהרות אמריקאיות למניעת נשק גרעיני ואיומי תגובה הדדיים על יעדים בשטח"
     }
    ],
    "events": [
     {
-     "id": "IRAN-12141449-01",
-     "title": "מתקפת כטב\"מים וטילים של משמרות המהפכה לעבר בסיס חיל האוויר עלי א-סאלם בכווית",
-     "summary": "משמרות המהפכה של איראן שיגרו כטב\"מים וטילים לעבר מרכז שליטה והכוונה אמריקאי בבסיס עלי א-סאלם בכווית בטענה כי שימש לפעילות כטב\"מים ולסיוע בהברחת נפט, ובתגובה לתקיפה אווירית אמריקאית-ישראלית כושלת באי הנגאם. כווית וקטאר גינו בחריפות את הפגיעה והגדירו אותה כהפרת ריבונות והסלמה מסוכנת.",
-     "axis": "איראן - המפרץ וארה\"ב",
+     "id": "IRAN-12150340-01",
+     "title": "מתקפת טילים וכטב\"מים איראנית נגד בסיס אמריקאי בכווית",
+     "summary": "משמרות המהפכה של איראן קיבלו אחריות לתקיפת מרכז התקשורת וההכוונה של צבא ארצות הברית בבסיס עלי א-סאלם, בתגובה לפעילות אווירית וניסיון תקיפה אמריקאי-ישראלי באי הנגאם.",
+     "axis": "איראן - ארה\"ב",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-14T00:00:00+00:00",
+     "occurred_at": "2026-12-14T07:00:21+00:00",
      "is_ongoing": false,
      "first_reported_at": "2026-12-14T07:00:21+00:00",
-     "last_update_at": "2026-12-14T12:17:58+00:00",
-     "what_is_not_verified": "היקף הנזק המדויק למרכז התקשורת בבסיס וטענת משמרות המהפכה על תקיפה מוקדמת באי הנגאם לא אומתו על ידי מקור עצמאי",
+     "last_update_at": "2026-12-14T08:37:51+00:00",
+     "what_is_not_verified": "מידת הנזק בפועל בבסיס עלי א-סאלם ואימות עצם התקיפה האמריקאית-ישראלית הנטענת באי הנגאם אינם מאומתים מעבר להודעת משמרות המהפכה.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "fh_b22f35607cd01164",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-kuwait",
-       "published_at": "2026-12-14T12:17:58+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_b22f35607cd01164",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/kuwait-condemns-iranian-attack-targeting-us-base",
-       "published_at": "2026-12-14T11:23:45+00:00"
-      },
-      {
-       "source_id": "src_aljazeera",
-       "source_root_id": "fh_b22f35607cd01164",
-       "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
-       "published_at": "2026-12-14T10:38:50+00:00"
-      },
-      {
-       "source_id": "src_aljazeera",
-       "source_root_id": "fh_b22f35607cd01164",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
-       "published_at": "2026-12-14T09:06:21+00:00"
-      },
-      {
        "source_id": "src_tg_lelotsenzura",
-       "source_root_id": "fh_b22f35607cd01164",
+       "source_root_id": "or_unknown_origin",
        "url": "https://t.me/lelotsenzura/95344",
        "published_at": "2026-12-14T08:37:51+00:00"
       },
       {
        "source_id": "src_tg_abualiexpress",
-       "source_root_id": "fh_b22f35607cd01164",
+       "source_root_id": "or_unknown_origin",
        "url": "https://t.me/abualiexpress/135235",
        "published_at": "2026-12-14T07:00:21+00:00"
       }
      ],
      "places": [
       {
-       "name": "בסיס חיל האוויר עלי א-סאלם, כווית",
+       "name": "בסיס עלי א-סאלם, כווית",
        "lat": 29.3498,
        "lon": 47.5202
       },
@@ -553,83 +529,177 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "IRAN-12141449-02",
-     "title": "מכליות נפט עלו באש במזרח מצר הורמוז עקב פגיעה במוקשים ימיים",
-     "summary": "חיל הים האיראני דיווח כי ארבע מכליות נפט עלו באש במזרח מצר הורמוז לאחר שפגעו במוקשים ימיים, וציין כי אחת מהן כיבתה מערכות זיהוי. איראן הודיעה כי המצר נותר ממוקש וסגור בפני כלי שיט המפרים את הגבלותיה, בניגוד להודעות פיקוד המרכז האמריקאי.",
-     "axis": "מצר הורמוז",
+     "id": "IRAN-12150340-02",
+     "title": "פגיעת מוקשים ימיים במכליות נפט במצר הורמוז",
+     "summary": "גורמי צבא באיראן הודיעו כי מכליות נפט שחרגו מההנחיות נפגעו ממוקשים ימיים במצר הורמוז ועלו באש, כאשר לפי אחת ההודעות מדובר בחמש עד שמונה מכליות שנפגעו.",
+     "axis": "מצר הורמוז / המפרץ הפרסי",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-13T22:44:42+00:00",
+     "occurred_at": "2026-12-14T00:00:00+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-13T22:44:42+00:00",
-     "last_update_at": "2026-12-14T11:46:32+00:00",
-     "what_is_not_verified": "מספר המכליות שנפגעו בפועל והיקף סגירת המצר בפועל אינם מאומתים באופן עצמאי על רקע טענות סותרות בין ארה\"ב לאיראן",
+     "first_reported_at": "2026-12-14T16:16:26+00:00",
+     "last_update_at": "2026-12-15T00:00:00+00:00",
+     "what_is_not_verified": "המספר המדויק של המכליות שנפגעו וזהותן אינם מאומתים באופן עצמאי.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_almonitor",
-       "source_root_id": "fh_77f674f422f8ed3c",
-       "url": "https://www.al-monitor.com/originals/2026/12/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines",
-       "published_at": "2026-12-14T11:46:32+00:00"
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+       "published_at": "2026-12-15T00:00:00+00:00"
       },
       {
        "source_id": "src_irna",
-       "source_root_id": "fh_77f674f422f8ed3c",
-       "url": "https://en.irna.ir/news/86349646/Another-offending-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
-       "published_at": "2026-12-14T11:38:56+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86349946/Fifth-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
+       "published_at": "2026-12-14T16:48:50+00:00"
       },
       {
-       "source_id": "src_iranintl",
-       "source_root_id": "fh_77f674f422f8ed3c",
-       "url": "https://www.iranintl.com/en/202612135631",
-       "published_at": "2026-12-13T22:44:42+00:00"
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-army-says-tanker-hits-mine-catches-fire-hormuz",
+       "published_at": "2026-12-14T16:16:26+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "IRAN-12141449-03",
-     "title": "האיחוד האירופי הטיל סנקציות על גורמים הקשורים למשמרות המהפכה עקב מתקפת סייבר",
-     "summary": "האיחוד האירופי אישר סנקציות נגד שלושה אזרחים איראנים וישות אחת המקושרים למשמרות המהפכה, בעקבות תקיפת סייבר שפגעה במקררים ומקפיאים מסחריים ברשתות סופרמרקטים בצרפת.",
-     "axis": "איראן - המערב",
-     "claim_type": "incident",
+     "id": "IRAN-12150340-03",
+     "title": "הנחיות ואיומים של בכיר ביטחוני באיראן לשבירת המצור הימי ולתקיפת יעדים",
+     "summary": "מזכיר המועצה העליונה לביטחון לאומי באיראן, מוחסן רזאאי, הודיע כי ניתנה הוראה לתקוף ספינות אמריקאיות אם יתקרבו למרחק מסוים, איים בתקיפת בסיסים שמהם ימריאו מטוסים נגד ארצו והבהיר כי מצר הורמוז יישאר סגור עד להיענות לשבע דרישות של טהראן.",
+     "axis": "איראן - ארה\"ב וישראל",
+     "claim_type": "statement",
      "lifecycle": "active",
      "occurred_at": "2026-12-14T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-14T11:46:32+00:00",
-     "last_update_at": "2026-12-14T11:46:32+00:00",
-     "what_is_not_verified": "מידת מעורבותם הישירה של האישים המותקפים לא אומתה מעבר להודעת האיחוד האירופי",
+     "first_reported_at": "2026-12-14T19:48:54+00:00",
+     "last_update_at": "2026-12-15T00:00:00+00:00",
+     "what_is_not_verified": "פרטי שבע הדרישות שהציבה טהראן והטווח המדויק שנקבע להתקרבות הספינות אינם מפורטים.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+       "published_at": "2026-12-15T00:00:00+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says",
+       "published_at": "2026-12-14T20:46:28+00:00"
+      },
+      {
+       "source_id": "src_israelhayom",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22066296",
+       "published_at": "2026-12-14T20:16:41+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-not-optimistic-regarding-us-negotiations",
+       "published_at": "2026-12-14T19:48:54+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12150340-04",
+     "title": "הצהרות נשיא ארה\"ב בנושא הגרעין האיראני והחופש המבצעי של ישראל",
+     "summary": "נשיא ארה\"ב דונלד טראמפ הצהיר בפסגת מנהיגים כי לעולם לא יאפשר לאיראן להשיג נשק גרעיני, הביע שאיפה לסיים את המלחמה, וציין כי ההחלטה לגבי חידוש התקיפות הישראליות באיראן נתונה בידי הנהגת ישראל.",
+     "axis": "ארה\"ב - איראן - ישראל",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-14T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-14T06:41:20+00:00",
+     "last_update_at": "2026-12-14T23:22:24+00:00",
+     "what_is_not_verified": "לא מאומת האם ישנו תיאום מבצעי ישיר ומיידי לתקיפות נוספות.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_iranintl",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.iranintl.com/en/202612147071",
+       "published_at": "2026-12-14T23:22:24+00:00"
+      },
+      {
+       "source_id": "src_ynet",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ynet.co.il/news/article/byw2zoalme",
+       "published_at": "2026-12-14T19:43:38+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-iran-cannot-have-nuclear-weapon",
+       "published_at": "2026-12-14T16:46:58+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/135233",
+       "published_at": "2026-12-14T06:41:20+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "פלורידה, ארצות הברית",
+       "lat": 18.3756,
+       "lon": -66.5602
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12150340-05",
+     "title": "קריאת סעודיה להשבת חופש השיט במצר הורמוז",
+     "summary": "יורש העצר הסעודי דרש להחזיר את תנועת כלי השיט במצר הורמוז לשגרה שקדמה למלחמה והדגיש את חשיבות אבטחת נתיבי השיט הבינלאומיים לכלכלה העולמית.",
+     "axis": "מדינות המפרץ - איראן",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-14T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-14T17:12:35+00:00",
+     "last_update_at": "2026-12-14T19:24:55+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack",
-       "published_at": "2026-12-14T11:46:32+00:00"
+       "url": "https://www.al-monitor.com/originals/2026/12/saudi-crown-prince-urges-g20-secure-key-shipping-lanes-houthi-threats-mount",
+       "published_at": "2026-12-14T19:24:55+00:00"
+      },
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50470",
+       "published_at": "2026-12-14T18:32:33+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-crown-prince-urges-freedom-navigation-g20",
+       "published_at": "2026-12-14T17:12:35+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "IRAN-12141449-04",
-     "title": "איראן אסרה על כניסת אזרחים מאזרבייג'ן בשל קשרים ושיתוף פעולה עם ישראל",
-     "summary": "משרד החוץ בטהראן הודיע על איסור כניסה למדינה של שורת אזרחים מאזרבייג'ן, בהם חברי פרלמנט ונציגי תקשורת, בטענה של שיתוף פעולה עם ישראל ופעילות עוינת נגד איראן.",
+     "id": "IRAN-12150340-06",
+     "title": "הגבלות כניסה של איראן על אזרחים מאזרבייג'ן בטענת שיתוף פעולה עם ישראל",
+     "summary": "משרד החוץ בטהראן אסר על כניסתם של נציגי תקשורת, עובדי ציבור ומחוקקים מאזרבייג'ן בשל טענות למעורבות בפעילות עוינת ובשיתוף פעולה עם ישראל.",
      "axis": "איראן - ישראל",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-14T00:00:00+00:00",
      "is_ongoing": false,
      "first_reported_at": "2026-12-14T04:17:36+00:00",
-     "last_update_at": "2026-12-14T09:08:37+00:00",
-     "what_is_not_verified": "שמות האזרחים והמספר המדויק של הנכללים ברשימה האיראנית לא פורסמו",
+     "last_update_at": "2026-12-14T04:17:36+00:00",
+     "what_is_not_verified": "שמות האזרחים שנכללו ברשימה ומספרם המדויק אינם ידועים.",
      "is_new_in_window": true,
      "reports": [
-      {
-       "source_id": "src_ynet",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ynet.co.il/news/article/s1yqnmtxxe",
-       "published_at": "2026-12-14T09:08:37+00:00"
-      },
       {
        "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
@@ -638,106 +708,14 @@ window.DB.war_published = {
       }
      ],
      "places": []
-    },
-    {
-     "id": "IRAN-12141449-05",
-     "title": "איומים איראניים בתגובה על שימוש אמריקאי בבסיס חיל האוויר בירדן",
-     "summary": "כלי תקשורת המזוהים עם משמרות המהפכה פרסמו אזהרה מפני פגיעה בריבונות האווירית האיראנית, על רקע יירוט כטב\"ם אמריקאי מדגם אם-קיו 9 מדרום לבושהר, שהמריא לפי הדיווח מבסיס חיל האוויר מוופק א-סלטי בירדן, והדגישו את זכותה של איראן להגיב.",
-     "axis": "איראן - ארה\"ב",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-13T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-13T15:49:14+00:00",
-     "last_update_at": "2026-12-13T15:49:14+00:00",
-     "what_is_not_verified": "טענת הפלת הכטב\"ם ומסלול הטיסה מבסיס ירדני לא אומתו על ידי גורמי צבא אמריקאיים או ירדניים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135219",
-       "published_at": "2026-12-13T15:49:14+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "בסיס חיל האוויר מוופק א-סלטי, ירדן",
-       "lat": 31.8205,
-       "lon": 36.7794
-      },
-      {
-       "name": "בושהר, איראן",
-       "lat": 28.9311,
-       "lon": 50.8458
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12141449-06",
-     "title": "הנשיא טראמפ איים להטיל וטו על חוק תקציב ההגנה אם יגביל את המלחמה באיראן",
-     "summary": "דונלד טראמפ הודיע כי ישקול להטיל וטו על חוק תקציב ההגנה בהיקף של יותר מטריליון דולר אם יכלול הגבלות על השימוש בכספים לניהול המלחמה מול איראן. במקביל התייחס טראמפ לחופש הפעולה של ישראל בחידוש התקיפות ולפגישה מתוכננת עם ראש הממשלה הנכנס גדי איזנקוט.",
-     "axis": "ארה\"ב - ישראל - איראן",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-13T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-13T21:07:59+00:00",
-     "last_update_at": "2026-12-14T06:41:20+00:00",
-     "what_is_not_verified": "מועד הפגישה הסופי וההחלטות המבצעיות שיתקבלו אינם מאומתים מעבר להצהרות ראשוניות",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135233",
-       "published_at": "2026-12-14T06:41:20+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-iran",
-       "published_at": "2026-12-14T02:46:29+00:00"
-      },
-      {
-       "source_id": "src_iranintl",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612136149",
-       "published_at": "2026-12-13T23:42:56+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-eisenkot-meet-us-next-week",
-       "published_at": "2026-12-13T22:00:22+00:00"
-      },
-      {
-       "source_id": "src_france24",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
-       "published_at": "2026-12-13T21:07:59+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דוראל, פלורידה, ארה\"ב",
-       "lat": 25.8195,
-       "lon": -80.3553
-      },
-      {
-       "name": "מאר-א-לאגו, פלורידה, ארה\"ב",
-       "lat": 26.677,
-       "lon": -80.0379
-      }
-     ]
     }
    ],
    "not_verified": [
-    "טענת משמרות המהפכה על תקיפה אווירית אמריקאית-ישראלית באי הנגאם",
-    "טענת חיל הים האיראני בדבר השמדת או פגיעה בארבע מכליות נפט באמצעות מוקשים במצר הורמוז",
-    "היקף הנזק הממשי במרכז התקשורת בבסיס עלי א-סאלם בכווית",
-    "טענת איראן בדבר הפלת כטב\"ם אמריקאי מדגם אם-קיו 9 שהמריא מירדן מדרום לבושהר",
-    "טענת בן גביר על ניסיונות איראניים ספציפיים לפגוע בישראל בימים האחרונים"
+    "מספרן המדויק וזהותן של מכליות הנפט שנפגעו ממוקשים במצר הורמוז",
+    "היקף הנזק בבסיס עלי א-סאלם בכווית בעקבות מתקפת הטילים והכטב\"מים של משמרות המהפכה",
+    "טענת משמרות המהפכה בדבר מתקפה אמריקאית-ישראלית מקדימה באי הנגאם",
+    "פרטי שבע הדרישות שהציבה טהראן כתנאי לפתיחת מצר הורמוז לתנועה",
+    "שמות ומספר האזרחים מאזרבייג'ן שהוכנסו לרשימת איסור הכניסה לאיראן"
    ],
    "map": {
     "confidence": "medium",
@@ -748,146 +726,146 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.3212,
+     "value": 3.3221,
      "unit": "ILS",
-     "change_pct": 1.17,
+     "change_pct": 0.03,
      "source_id": "src_ecb",
-     "as_of": "2026-12-11T15:00:00+00:00"
+     "as_of": "2026-12-14T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
      "actor": "איראן",
      "declared": [
-      "הגנה עצמית לגיטימית ותגובה מידתית על תוקפנות אווירית ועל הפרת המרחב האווירי",
-      "אכיפת הגבלות שיט וסגירת מצר הורמוז לכלי שיט מפרים",
-      "הבטחת ביטחון המפרץ הפרסי באמצעות שיתוף פעולה אזורי בלבד וללא התערבות זרה"
+      "שבירת המצור הימי והסנקציות שהטילה ארצות הברית",
+      "מניעת תנועה חופשית במצר הורמוז עד לקבלת שבע הדרישות של טהראן",
+      "תקיפת כל נקודת מוצא ובסיס צבאי שישמשו לפעולות נגד שטחה"
      ],
      "inferred": [
-      "שיבוש פעילות כוחות ארה\"ב במפרץ ופגיעה ביכולות איסוף המודיעין והכוונת הכטב\"מים מבסיסים במדינות שכנות",
-      "הפעלת לחץ כלכלי עולמי באמצעות פגיעה בנתיבי הובלת הנפט כדי להרתיע מתקיפות בשטחה"
+      "הפעלת לחץ כלכלי עולמי דרך חסימת נתיבי הנפט כדי להביא להסרת הסנקציות",
+      "הרתעת מדינות המפרץ ממתן סיוע מבצעי לכוחות ארה\"ב וישראל"
      ],
      "forecast": [
-      "המשך שימוש במוקשים ימיים ובמתקפות כטב\"מים ממוקדות נגד יעדים צבאיים אמריקאיים במפרץ במקרה של תקיפות נוספות"
+      "המשך פגיעה מבוקרת בכלי שיט ובמתקנים צבאיים במפרץ במטרה לכפות משא ומתן בתנאיה"
      ]
     },
     {
-     "actor": "ארה\"ב",
+     "actor": "ארצות הברית",
      "declared": [
-      "המשך מימון וניהול פעולות המלחמה נגד איראן ללא הגבלות חקיקה",
-      "קידום נורמליזציה אזורית והסכמי אברהם תוך פתרון הסוגיה האיראנית"
+      "שלילת השגת נשק גרעיני בידי איראן באופן מוחלט",
+      "אכיפת מצור ימי וסנקציות על תעבורה",
+      "שאיפה להביא לסיום העימות"
      ],
      "inferred": [
-      "שימור חופש השיט במצר הורמוז ואי הכרה בהגבלות השיט האיראניות",
-      "תיאום מהלכים צבאיים ומדיניים מול ההנהגה החדשה בישראל להמשך הלחץ על טהראן"
+      "שחיקת הכלכלה האיראנית לכדי כניעה או קבלת הסכם מקיף חדש",
+      "הרחבת בריתות אזוריות ושילוב מדינות המפרץ במסגרת הסכמי נורמליזציה"
      ],
      "forecast": [
-      "חיזוק ההגנה על בסיסים אמריקאיים באזור ובאירופה והמשך פעילות אווירית במפרץ חרף איומי התגובה"
+      "שמירה על נוכחות צבאית והמשך אכיפת המצור הימי תוך ניסיון להימנע מגלישה למלחמה כוללת"
      ]
     },
     {
-     "actor": "מדינות המפרץ (כווית וקטאר)",
+     "actor": "ישראל",
      "declared": [
-      "שמירה על ריבונות המדינות ושלמות שטחן מפני תוקפנות איראנית",
-      "העדפת פתרונות דיפלומטיים והידברות כדי למנוע הידרדרות והסלמה אזורית"
+      "המשך היערכות ודיונים בקבינט לטיפול באיום האיראני ובזירות הסמוכות"
      ],
      "inferred": [
-      "מניעת הפיכת שטחן לזירת עימות ישירה בין וושינגטון לטהראן תוך הגנה על מתקנים משותפים",
-      "דרישה לערבויות ביטחון להגנה מפני חדירות כטב\"מים וטילים"
+      "שימור חופש הפעולה הצבאי לתקיפת תשתיות ומתקנים באיראן בגיבוי אמריקאי",
+      "קידום הידוק הקשרים הביטחוניים והמדיניים עם מדינות המפרץ על בסיס האיום המשותף"
      ],
      "forecast": [
-      "המשך פעילות דיפלומטית לבלימת פגיעה בנתיבי הנפט ובבסיסים מקומיים לצד גינויים פומביים של פעולות איראן"
+      "המשך פעילות סיכול ממוקדת ושקילת תקיפות נוספות במידה שיוחרפו האיומים מצד טהראן"
      ]
     }
    ],
    "sources_cited": [
     {
      "source_id": "src_aljazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
-     "accessed_at": "2026-12-14T14:49:18+00:00"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+     "accessed_at": "2026-12-15T03:40:25+00:00"
     },
     {
      "source_id": "src_almonitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-iran",
-     "accessed_at": "2026-12-14T14:49:18+00:00"
-    },
-    {
-     "source_id": "src_france24",
-     "url": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
-     "accessed_at": "2026-12-14T14:49:18+00:00"
+     "url": "https://www.al-monitor.com/originals/2026/12/saudi-crown-prince-urges-g20-secure-key-shipping-lanes-houthi-threats-mount",
+     "accessed_at": "2026-12-15T03:40:25+00:00"
     },
     {
      "source_id": "src_iranintl",
-     "url": "https://www.iranintl.com/en/202612136149",
-     "accessed_at": "2026-12-14T14:49:18+00:00"
+     "url": "https://www.iranintl.com/en/202612147071",
+     "accessed_at": "2026-12-15T03:40:25+00:00"
     },
     {
      "source_id": "src_irna",
-     "url": "https://en.irna.ir/news/86349646/Another-offending-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
-     "accessed_at": "2026-12-14T14:49:18+00:00"
+     "url": "https://en.irna.ir/news/86349946/Fifth-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
+     "accessed_at": "2026-12-15T03:40:25+00:00"
+    },
+    {
+     "source_id": "src_israelhayom",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22066296",
+     "accessed_at": "2026-12-15T03:40:25+00:00"
     },
     {
      "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-eisenkot-meet-us-next-week",
-     "accessed_at": "2026-12-14T14:49:18+00:00"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-crown-prince-urges-freedom-navigation-g20",
+     "accessed_at": "2026-12-15T03:40:25+00:00"
     },
     {
      "source_id": "src_tg_abualiexpress",
      "url": "https://t.me/abualiexpress/135233",
-     "accessed_at": "2026-12-14T14:49:18+00:00"
+     "accessed_at": "2026-12-15T03:40:25+00:00"
     },
     {
      "source_id": "src_tg_carmel",
      "url": "https://t.me/alexmehacarmel/50460",
-     "accessed_at": "2026-12-14T14:49:18+00:00"
+     "accessed_at": "2026-12-15T03:40:25+00:00"
     },
     {
      "source_id": "src_tg_lelotsenzura",
      "url": "https://t.me/lelotsenzura/95344",
-     "accessed_at": "2026-12-14T14:49:18+00:00"
+     "accessed_at": "2026-12-15T03:40:25+00:00"
     },
     {
      "source_id": "src_ynet",
-     "url": "https://www.ynet.co.il/news/article/s1yqnmtxxe",
-     "accessed_at": "2026-12-14T14:49:18+00:00"
+     "url": "https://www.ynet.co.il/news/article/byw2zoalme",
+     "accessed_at": "2026-12-15T03:40:25+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-14T00:40:24+00:00",
+  "previous_generated_at": "2026-12-14T14:49:18+00:00",
   "changes": {
-   "IRAN-12141449-01": {
-    "kind": "new"
-   },
-   "IRAN-12141449-02": {
-    "kind": "down",
-    "from": "verified",
-    "to": "shared_root",
-    "prev": "טענות סותרות על פגיעת מוקשים ימיים במכליות נפט במצר הורמוז",
-    "score": 1.0
-   },
-   "IRAN-12141449-03": {
-    "kind": "new"
-   },
-   "IRAN-12141449-04": {
-    "kind": "same",
-    "from": "initial",
-    "to": "shared_root",
-    "prev": "סנקציות איראניות על אזרחי אזרבייג'ן עקב טענות לשיתוף פעולה עם ישראל",
-    "score": 0.65
-   },
-   "IRAN-12141449-05": {
-    "kind": "same",
-    "from": "initial",
-    "to": "initial",
-    "prev": "איום איראני בתגובה על טיסות כטב\"מים אמריקאיים מבסיס בירדן",
-    "score": 1.0
-   },
-   "IRAN-12141449-06": {
+   "IRAN-12150340-01": {
     "kind": "same",
     "from": "shared_root",
     "to": "shared_root",
-    "prev": "פגישה מתוכננת בין נשיא ארה\"ב טראמפ לראש ממשלת ישראל איזנקוט",
+    "prev": "מתקפת כטב\"מים וטילים של משמרות המהפכה לעבר בסיס חיל האוויר עלי א-סאלם בכווית",
+    "score": 1.0
+   },
+   "IRAN-12150340-02": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "מכליות נפט עלו באש במזרח מצר הורמוז עקב פגיעה במוקשים ימיים",
+    "score": 0.65
+   },
+   "IRAN-12150340-03": {
+    "kind": "new"
+   },
+   "IRAN-12150340-04": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "הנשיא טראמפ איים להטיל וטו על חוק תקציב ההגנה אם יגביל את המלחמה באיראן",
+    "score": 1.0
+   },
+   "IRAN-12150340-05": {
+    "kind": "new"
+   },
+   "IRAN-12150340-06": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "initial",
+    "prev": "איראן אסרה על כניסת אזרחים מאזרבייג'ן בשל קשרים ושיתוף פעולה עם ישראל",
     "score": 1.0
    }
   }
