@@ -1,83 +1,107 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-14T18:00:00+02:00",
- "generated_at": "2026-12-14T15:40:18+00:00",
+ "slot": "2026-12-15T04:00:00+02:00",
+ "generated_at": "2026-12-15T01:40:18+00:00",
  "model": "gemini-3.8-flash",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12141540-01",
-     "title": "איראן טוענת כי מכליות נפגעו ממוקשים במצר הורמוז",
-     "summary": "חיל הים האיראני טען כי מכליות נפט עלו באש במזרח מצר הורמוז עקב פגיעה במוקשים ימיים, בעוד שפיקוד מרכז של צבא ארצות הברית הכחיש פגיעה כלשהי בכלי שיט.",
+     "id": "IRAN-12150140-01",
+     "title": "איראן טוענת כי מכליות נפגעו ממוקשים ימיים בהורמוז",
+     "summary": "הכוחות המזוינים של איראן טענו כי שמונה מכליות נפגעו ממוקשים ימיים במצר הורמוז במהלך היממה האחרונה, לצד איומים לפגוע בכל אתר שישמש לתקיפות אמריקניות.",
      "axis": "iran",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-14T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-14T11:46:32+00:00",
-     "last_update_at": "2026-12-14T13:58:59+00:00",
-     "what_is_not_verified": "הטענה האיראנית על פגיעה במכליות לא אומתה והוכחשה על ידי צבא ארצות הברית.",
+     "occurred_at": "2026-12-15T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-15T00:00:00+00:00",
+     "last_update_at": "2026-12-15T00:00:00+00:00",
+     "what_is_not_verified": "הפגיעה בפועל בשמונה מכליות לא אומתה על ידי מקור עצמאי",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_almonitor",
+       "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/oil-rebounds-four-month-low-amid-hormuz-kuwait-attacks",
-       "published_at": "2026-12-14T13:58:59+00:00"
-      },
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines",
-       "published_at": "2026-12-14T11:46:32+00:00"
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+       "published_at": "2026-12-15T00:00:00+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
+      }
+     ]
     },
     {
-     "id": "IRAN-12141540-02",
-     "title": "קטאר גינתה מתקפות איראניות על כווית",
-     "summary": "משרד החוץ של קטאר פרסם הודעת גינוי רשמית על תקיפות איראניות נגד כווית, ובהן תקיפת כטב\"ם, בטענה שמדובר בהפרת ריבונות המאיימת על יציבות האזור.",
+     "id": "IRAN-12150140-02",
+     "title": "בכיר איראני מאיים לפגוע בספינות אמריקניות",
+     "summary": "מזכיר המועצה העליונה לביטחון לאומי של איראן הצהיר כי ניתנו פקודות לתקוף ספינות אמריקניות כדי לשבור את המצור הימי אם יתקרבו למרחק מסוים.",
      "axis": "iran",
      "claim_type": "statement",
      "lifecycle": "active",
      "occurred_at": "2026-12-14T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-14T12:17:58+00:00",
-     "last_update_at": "2026-12-14T12:17:58+00:00",
-     "what_is_not_verified": "פרטי הפגיעה והנזק מתקיפת הכטב\"ם בכווית לא פורטו.",
+     "first_reported_at": "2026-12-14T19:48:54+00:00",
+     "last_update_at": "2026-12-14T23:22:24+00:00",
+     "what_is_not_verified": "קיומן של פקודות תקיפה בפועל אינו מאומת מעבר להצהרת הבכיר",
      "is_new_in_window": true,
      "reports": [
       {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says",
+       "published_at": "2026-12-14T20:46:28+00:00"
+      },
+      {
+       "source_id": "src_iranintl",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.iranintl.com/en/202612147071",
+       "published_at": "2026-12-14T23:22:24+00:00"
+      },
+      {
        "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-kuwait",
-       "published_at": "2026-12-14T12:17:58+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-not-optimistic-regarding-us-negotiations",
+       "published_at": "2026-12-14T19:48:54+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
+      }
+     ]
     },
     {
-     "id": "IRAN-12141540-03",
-     "title": "האיחוד האירופי הטיל סנקציות על גורמים איראניים בשל מתקפת סייבר",
-     "summary": "האיחוד האירופי אישר הטלת עיצומים על שלושה אזרחים איראנים הקשורים למשמרות המהפכה ועל ישות נוספת, בעקבות מתקפת סייבר שפגעה ברשתות קירור של מרכולים בצרפת.",
+     "id": "IRAN-12150140-03",
+     "title": "שיחת טלפון מדינית בין בכיר הוותיקן לנשיא איראן",
+     "summary": "מזכיר המדינה של הוותיקן שוחח טלפונית עם נשיא איראן והדגיש בפניו כי רק דיאלוג ומשא ומתן יובילו לשלום בר קיימא.",
      "axis": "iran",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-14T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-14T11:46:32+00:00",
-     "last_update_at": "2026-12-14T11:46:32+00:00",
-     "what_is_not_verified": "מידת המעורבות הישירה של משמרות המהפכה מעבר להאשמות האירופיות והצרפתיות.",
+     "first_reported_at": "2026-12-14T18:51:12+00:00",
+     "last_update_at": "2026-12-14T19:46:31+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack",
-       "published_at": "2026-12-14T11:46:32+00:00"
+       "url": "https://www.al-monitor.com/originals/2026/12/top-vatican-cardinal-holds-call-iranian-president-urges-dialogue-peace",
+       "published_at": "2026-12-14T19:46:31+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/vatican-senior-official-holds-cordial-conversation-iranian-president",
+       "published_at": "2026-12-14T18:51:12+00:00"
       }
      ],
      "places": []
@@ -87,212 +111,248 @@ window.DB.war_brief = {
   "north": {
    "events": [
     {
-     "id": "NORTH-12141540-01",
-     "title": "פעילי חזבאללה חסמו את הכניסה לבנק המרכזי וצירים בביירות",
-     "summary": "תומכי חזבאללה חסמו צירים מרכזיים ואת הגישה לבנק המרכזי של לבנון בביירות, על רקע החרפת המחאות נגד הממשלה שנמשכות זה שבועיים.",
+     "id": "NORTH-12150140-01",
+     "title": "תקיפת צה\"ל נגד אתרי אמצעי לחימה של חיזבאללה בבקעא",
+     "summary": "חיל האוויר הישראלי תקף אתרים תת-קרקעיים לאחסון וייצור אמצעי לחימה של חיזבאללה באזור שמסטאר שבבקעת הלבנון.",
      "axis": "north",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-14T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-14T09:02:20+00:00",
-     "last_update_at": "2026-12-14T13:56:38+00:00",
-     "what_is_not_verified": "היקף התרחבות המחאה וההשפעה הכוללת על פינוי הפסולת ופעילות הבנקים.",
+     "occurred_at": "2026-12-14T21:32:51+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-14T21:32:51+00:00",
+     "last_update_at": "2026-12-15T00:29:16+00:00",
+     "what_is_not_verified": "היקף הנפגעים והנזק המדויק אינו ידוע",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_tg_idf",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135243",
-       "published_at": "2026-12-14T09:02:20+00:00"
+       "url": "https://t.me/idf_telegram/25839",
+       "published_at": "2026-12-14T21:32:51+00:00"
       },
       {
-       "source_id": "src_aljazeera",
+       "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
-       "published_at": "2026-12-14T13:56:38+00:00"
+       "url": "https://t.me/abualiexpress/135290",
+       "published_at": "2026-12-14T21:36:25+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/israeli-military-says-struck-hezbollah-site-eastern-lebanon",
+       "published_at": "2026-12-15T00:29:16+00:00"
       },
       {
        "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-threatens-expand-anti-government-protests",
-       "published_at": "2026-12-14T12:42:39+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-lebanons-bekaa-first-time-september",
+       "published_at": "2026-12-14T22:34:48+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "NORTH-12150140-02",
+     "title": "הסכם למכירת מטוסי קרב מסוג אף-35 לטורקיה",
+     "summary": "נשיא ארצות הברית דונלד טראמפ הודיע כי הושג הסכם למכירת מטוסי חמקן מדגם אף-35 לטורקיה בעקבות הסדרת סוגיית מערכות ההגנה הרוסיות שברשותה.",
+     "axis": "north",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-14T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-14T20:54:26+00:00",
+     "last_update_at": "2026-12-14T21:46:29+00:00",
+     "what_is_not_verified": "פרטי המימוש של ההסכם וההיפטרות ממערכות ההגנה בפועל אינם מפורטים במלואם",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/trump-says-turkey-made-deal-get-rid-russian-s-400s",
+       "published_at": "2026-12-14T21:46:29+00:00"
+      },
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50475",
+       "published_at": "2026-12-14T21:25:35+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/135287",
+       "published_at": "2026-12-14T20:54:26+00:00"
       }
      ],
      "places": [
       {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
+       "name": "דוראל, ארצות הברית",
+       "lat": 25.8195,
+       "lon": -80.3553
       }
      ]
     },
     {
-     "id": "NORTH-12141540-02",
-     "title": "דיווחים על תקיפות חיל האוויר וירי ארטילרי בדרום לבנון",
-     "summary": "כלי תקשורת בלבנון דיווחו על ירי ארטילרי של צה\"ל לעבר רכס עלי א-טאהר ועל גיחות תקיפה של מטוסי קרב באזור ואדי זבקין.",
+     "id": "NORTH-12150140-03",
+     "title": "סוריה לכדה בכיר בארגון המדינה האסלאמית",
+     "summary": "כוחות הביטחון של סוריה עצרו במחוז א-רקה פעיל בכיר שהיה מקורב למנהיג העבר של ארגון המדינה האסלאמית.",
      "axis": "north",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-14T00:00:00+00:00",
+     "occurred_at": "2026-12-14T21:36:36+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-14T15:12:01+00:00",
-     "last_update_at": "2026-12-14T15:12:01+00:00",
-     "what_is_not_verified": "היקף הנזק והנפגעים בתקיפות, ואימות רשמי של יעדי התקיפה מצה\"ל.",
+     "first_reported_at": "2026-12-14T21:36:36+00:00",
+     "last_update_at": "2026-12-14T23:00:02+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135266",
-       "published_at": "2026-12-14T15:12:01+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12141540-03",
-     "title": "דיווח על כניסת כוחות צה\"ל לכפר בדרום-מערב סוריה",
-     "summary": "לפי דיווחים בתקשורת הסורית, כוח צבאי ישראלי שכלל למעלה מ-15 כלי רכב נכנס לכפר במחוז קוניטרה וביצע חיפושים בבתים.",
-     "axis": "north",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-14T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-14T14:40:05+00:00",
-     "last_update_at": "2026-12-14T14:40:05+00:00",
-     "what_is_not_verified": "לא נמסרה תגובה ישראלית רשמית ולא אומתו ממצאי החיפושים או מעצרים.",
-     "is_new_in_window": true,
-     "reports": [
+       "url": "https://www.newarab.com/news/syria-says-captured-leader-close-former-jihadist-chief-baghdadi",
+       "published_at": "2026-12-14T21:36:36+00:00"
+      },
       {
        "source_id": "src_anadolu",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-raid-village-search-homes-in-southwestern-syria/4158513",
-       "published_at": "2026-12-14T14:40:05+00:00"
+       "url": "https://www.aa.com.tr/en/middle-east/us-congratulates-syria-on-capture-of-senior-isis-operative/4159203",
+       "published_at": "2026-12-14T23:00:02+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "א-רקה, סוריה",
+       "lat": 35.9497,
+       "lon": 39.0089
+      }
+     ]
     }
    ]
   },
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12141540-01",
-     "title": "רוסיה הודיעה על הפסקות אש זמניות לרגל חגי דצמבר וינואר",
-     "summary": "משרד ההגנה הרוסי הודיע כי בהוראת ולדימיר פוטין תוחל הפסקת אש לאורך קו המגע באוקראינה במועדי חג המולד הקתולי והאורתודוקסי ובראש השנה האזרחית.",
+     "id": "UKRAINE-12150140-01",
+     "title": "מעצר חייל אוקראיני בחשד לריגול עבור רוסיה",
+     "summary": "שירות הביטחון של אוקראינה עצר באזור קייב איש צבא החשוד בהכוונת תקיפות רוסיות לעבר עמדות של חטיבת מערכות בלתי מאוישות.",
+     "axis": "ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-14T23:33:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-14T23:33:00+00:00",
+     "last_update_at": "2026-12-14T23:33:00+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-crime/4194999-ssu-uncovers-russian-mole-afu-who-helped-target-drone-operators.html",
+       "published_at": "2026-12-14T23:33:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קייב, אוקראינה",
+       "lat": 50.45,
+       "lon": 30.5241
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12150140-02",
+     "title": "ביקורת על התנהלות נשיא רוסיה בשיחת הוועידה של ה-G20",
+     "summary": "קנצלר גרמניה מתח ביקורת על נשיא רוסיה וטען כי הוא מושך זמן ומחפש תירוצים להמשך המלחמה לאחר שהתנתק משיחת הווידאו של הפסגה מיד בתום נאומו.",
      "axis": "ukraine",
      "claim_type": "statement",
      "lifecycle": "active",
      "occurred_at": "2026-12-14T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-14T13:51:22+00:00",
-     "last_update_at": "2026-12-14T14:43:07+00:00",
-     "what_is_not_verified": "האם הצד האוקראיני קיבל את ההודעה או ינצור את האש במועדים אלה.",
+     "first_reported_at": "2026-12-14T19:51:47+00:00",
+     "last_update_at": "2026-12-14T23:38:13+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50463",
-       "published_at": "2026-12-14T13:51:22+00:00"
+       "url": "https://t.me/alexmehacarmel/50472",
+       "published_at": "2026-12-14T19:51:47+00:00"
       },
       {
-       "source_id": "src_tass",
+       "source_id": "src_meduza",
        "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/defense/2234743",
-       "published_at": "2026-12-14T14:43:07+00:00"
-      },
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4195117-russia-announces-plan-to-halt-fire-over-both-christmas-holidays-and-new-year.html",
-       "published_at": "2026-12-14T14:43:00+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12141540-02",
-     "title": "זלנסקי התלונן על עיכובים באספקת טילי יירוט אמריקאיים",
-     "summary": "נשיא אוקראינה הצהיר כי חלים עיכובים באספקת מיירטים למערכות נסאמס מארצות הברית עד לחודש ינואר, בטענה רשמית לתקלות תוכנה.",
-     "axis": "ukraine",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-14T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-14T15:28:02+00:00",
-     "last_update_at": "2026-12-14T15:28:02+00:00",
-     "what_is_not_verified": "הסיבות המדויקות מאחורי העיכוב האמריקאי מעבר לדברי הנשיא האוקראיני.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/ukraine-faces-delays-in-us-deliveries-of-nasams-not-just-patriot-interceptors-zelensky-says/",
-       "published_at": "2026-12-14T15:28:02+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12141540-03",
-     "title": "מנהיגי האיחוד האירופי יקיימו פסגה מיוחדת שמוקדשת לאוקראינה",
-     "summary": "מנהיגי מדינות האיחוד האירופי צפויים להתכנס בבריסל לפגישה מיוחדת בת מספר שעות שבה יעמוד המצב באוקראינה כנושא בלעדי.",
-     "axis": "ukraine",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-14T14:58:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-14T14:58:00+00:00",
-     "last_update_at": "2026-12-14T14:58:00+00:00",
-     "what_is_not_verified": "ההחלטות המעשיות שיתקבלו באותה פסגה.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067712/",
-       "published_at": "2026-12-14T14:58:00+00:00"
+       "url": "https://meduza.io/en/news/2026/12/15/he-doesn-t-listen-he-talks-german-chancellor-friedrich-merz-says-russian-president-vladimir-putin-logged-off-right-after-addressing-the-g20-by-video",
+       "published_at": "2026-12-14T23:38:13+00:00"
       }
      ],
      "places": [
       {
-       "name": "בריסל, בלגיה",
-       "lat": 50.8467,
-       "lon": 4.3525
+       "name": "מיאמי, ארצות הברית",
+       "lat": 25.7742,
+       "lon": -80.1936
       }
      ]
+    },
+    {
+     "id": "UKRAINE-12150140-03",
+     "title": "רוסיה מקדמת מגבלות על תעבורת אינטרנט זרה",
+     "summary": "הרשויות ברוסיה מקדמות תוכנית להגביל את נפח הגלישה מול אתרים מחוץ למדינה למכסה של חמישים גיגה-בייט בחודש ולחייב בתשלום על כל חריגה.",
+     "axis": "ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-14T20:24:38+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-14T20:24:38+00:00",
+     "last_update_at": "2026-12-14T20:24:38+00:00",
+     "what_is_not_verified": "מועד יישום התוכנית בפועל והאישור הסופי שלה אינם מפורטים",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50473",
+       "published_at": "2026-12-14T20:24:38+00:00"
+      }
+     ],
+     "places": []
     }
    ]
   },
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12141540-01",
-     "title": "הקואליציה בהובלת סעודיה טוענת שסיכלה מתקפת כטב\"ם בריאד",
-     "summary": "פיצוץ ועשן נצפו בבירת סעודיה סמוך למגדל אל-פייסליה, כאשר הקואליציה הסעודית הודיעה כי יירטה מתקפת כטב\"ם של החות'ים לעבר מטרה אזרחית.",
+     "id": "YEMEN-12150140-01",
+     "title": "יירוט טיל בליסטי ששוגר לעבר ריאד",
+     "summary": "הקואליציה הודיעה על יירוט והשמדה של טיל בליסטי ששיגרו החות'ים לעבר העיר ריאד.",
      "axis": "yemen",
-     "claim_type": "statement",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-14T00:00:00+00:00",
+     "occurred_at": "2026-12-14T18:16:23+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-14T15:03:21+00:00",
-     "last_update_at": "2026-12-14T15:21:36+00:00",
-     "what_is_not_verified": "לא אומת מה גרם לפיצוץ הישיר שנשמע והאם נגרם נזק ממשי למבנים סביב המגדל.",
+     "first_reported_at": "2026-12-14T18:16:23+00:00",
+     "last_update_at": "2026-12-15T00:56:13+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
+       "source_id": "src_saba_aden",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-thwarted-houthi-attempt-hit-civilian-object",
-       "published_at": "2026-12-14T15:21:36+00:00"
+       "url": "https://www.sabanew.net/viewstory/157742",
+       "published_at": "2026-12-15T00:39:31+00:00"
       },
       {
-       "source_id": "src_mee",
+       "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/smoke-rises-near-riyadh-tower-after-blast-heard-afp-correspondent",
-       "published_at": "2026-12-14T15:03:21+00:00"
+       "url": "https://t.me/alexmehacarmel/50478",
+       "published_at": "2026-12-15T00:56:13+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/houthis-target-riyadh-landmark-issue-warnings-jeddah-port",
+       "published_at": "2026-12-14T18:16:23+00:00"
       }
      ],
      "places": [
@@ -304,66 +364,66 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "YEMEN-12141540-02",
-     "title": "החות'ים טוענים כי תקיפה סעודית על בית חולים גרמה להרוגים",
-     "summary": "משרד הבריאות המנוהל בידי החות'ים טען כי הפצצה אווירית של סעודיה פגעה בבית חולים במחוז חודיידה והביאה למותם של שבעה בני אדם ולפציעת תשעה נוספים.",
+     "id": "YEMEN-12150140-02",
+     "title": "דיווח על תקיפה של הקואליציה במתקן כליאה בסעדה",
+     "summary": "ערוצי תקשורת המזוהים עם החות'ים טענו כי עשרות בני אדם נהרגו בתקיפה של הקואליציה בהובלת סעודיה שפגעה במתקן כליאה במחוז סעדה.",
      "axis": "yemen",
-     "claim_type": "statement",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-14T00:00:00+00:00",
+     "occurred_at": "2026-12-15T00:33:48+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-14T13:46:32+00:00",
-     "last_update_at": "2026-12-14T13:46:32+00:00",
-     "what_is_not_verified": "הדיווח לא אומת באופן עצמאי ולא התקבלה תגובה מצד הרשויות בסעודיה.",
+     "first_reported_at": "2026-12-15T00:33:48+00:00",
+     "last_update_at": "2026-12-15T00:33:48+00:00",
+     "what_is_not_verified": "מספר ההרוגים ופרטי התקיפה מבוססים על טענת החות'ים ואינם מאומתים באופן עצמאי",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_almonitor",
+       "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strike-hodeidah-hospital-kills-seven-people",
-       "published_at": "2026-12-14T13:46:32+00:00"
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+       "published_at": "2026-12-15T00:33:48+00:00"
       }
      ],
      "places": [
       {
-       "name": "חודיידה, תימן",
-       "lat": 14.7979,
-       "lon": 42.9545
+       "name": "סעדה, תימן",
+       "lat": 16.9409,
+       "lon": 43.763
       }
      ]
     },
     {
-     "id": "YEMEN-12141540-03",
-     "title": "פגיעה בבית חולים ונפגעים אזרחיים בהפגזות במחוז תעז",
-     "summary": "גורמים מקומיים בתימן דיווחו על פגיעה במרכז לקטועי איברים בבית חולים בתעז ועל מותן של שתי נשים ופציעת אזרחים נוספים בעקבות הפגזות המיוחסות לחות'ים.",
+     "id": "YEMEN-12150140-03",
+     "title": "סיכול ניסיון תקיפה באמצעות כטב\"ם בריאד",
+     "summary": "הקואליציה הודיעה כי סיכלה ניסיון תקיפה באמצעות כטב\"ם חות'י שכיוון לעבר מטרה אזרחית בריאד.",
      "axis": "yemen",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-14T00:00:00+00:00",
+     "occurred_at": "2026-12-14T16:33:45+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-14T11:48:32+00:00",
-     "last_update_at": "2026-12-14T14:15:48+00:00",
-     "what_is_not_verified": "היקף הנפגעים המלא והאחריות הישירה של המיליציה לא אומתו באופן בלתי תלוי.",
+     "first_reported_at": "2026-12-14T16:33:45+00:00",
+     "last_update_at": "2026-12-14T18:16:23+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_saba_aden",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/157721",
-       "published_at": "2026-12-14T14:15:48+00:00"
+       "url": "https://www.sabanew.net/viewstory/157729",
+       "published_at": "2026-12-14T16:33:45+00:00"
       },
       {
-       "source_id": "src_aljazeera",
+       "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-       "published_at": "2026-12-14T11:48:32+00:00"
+       "url": "https://www.newarab.com/news/houthis-target-riyadh-landmark-issue-warnings-jeddah-port",
+       "published_at": "2026-12-14T18:16:23+00:00"
       }
      ],
      "places": [
       {
-       "name": "תעז, תימן",
-       "lat": 13.5752,
-       "lon": 44.0215
+       "name": "ריאד, סעודיה",
+       "lat": 24.6389,
+       "lon": 46.716
       }
      ]
     }
