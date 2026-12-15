@@ -37,6 +37,10 @@
 ],
 "abyan governorate, yemen": null,
 "abyan, yemen": null,
+"accra, ghana": [
+5.5571,
+-0.2012
+],
 "aden airport, yemen": [
 12.8295,
 45.0316
@@ -505,6 +509,10 @@
 43.4565
 ],
 "bab el-mandeb, yemen": null,
+"babolsar, iran": [
+36.7009,
+52.6481
+],
 "baghdad, iraq": [
 33.3062,
 44.3872
@@ -1305,6 +1313,10 @@
 "gomel region, belarus": [
 52.4029,
 30.9648
+],
+"gomel, belarus": [
+52.4239,
+31.0132
 ],
 "gorgan, iran": [
 36.8377,
@@ -3265,6 +3277,10 @@
 "shomera, israel": [
 33.0818,
 35.2842
+],
+"shoukine, lebanon": [
+33.353,
+35.4622
 ],
 "sidon, lebanon": [
 33.5642,
