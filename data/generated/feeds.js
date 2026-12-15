@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-15T11:32:33+00:00",
-  "fetched_at": "2026-12-15T11:32:33+00:00"
+  "checked_at": "2026-12-15T12:17:16+00:00",
+  "fetched_at": "2026-12-15T12:17:16+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T11:32:41+00:00",
-  "fetched_at": "2026-12-15T11:32:41+00:00"
+  "checked_at": "2026-12-15T12:17:29+00:00",
+  "fetched_at": "2026-12-15T12:17:29+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T11:32:41+00:00",
-  "fetched_at": "2026-12-15T11:32:41+00:00"
+  "checked_at": "2026-12-15T12:17:29+00:00",
+  "fetched_at": "2026-12-15T12:17:29+00:00"
  },
- "generated_at": "2026-12-15T11:32:41+00:00",
+ "generated_at": "2026-12-15T12:17:29+00:00",
  "globes": {
   "data": {
    "top": [
@@ -99,12 +99,17 @@ window.DB.generated = {
    ],
    "market": [
     {
+     "title": "ירידות שערים באירופה; החוזים העתידיים על וול סטריט ירוקים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567474",
+     "date": "2026-12-15T11:50:00+00:00"
+    },
+    {
      "title": "תל אביב מוחקת את רוב העליות; מדד הבנייה מזנק, מניות הבנקים והביטוח יורדות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567434",
      "date": "2026-12-15T11:22:00+00:00"
     },
     {
-     "title": "לראשונה אחרי עשור: רה\"מ איזנקוט הוזמן להשתתף בפורום הכלכלי העולמי בדבאוס",
+     "title": "לראשונה אחרי עשור: רה\"מ איזנקוט הוזמן להשתתף בפורום הכלכלי העולמי בדאבוס",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567520",
      "date": "2026-12-15T11:07:00+00:00"
     },
@@ -117,11 +122,6 @@ window.DB.generated = {
      "title": "הרצוג התראיין ל־BBC. עכשיו הרשת נדרשת לספק הסברים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567509",
      "date": "2026-12-15T10:23:00+00:00"
-    },
-    {
-     "title": "ירידות שערים באירופה; החוזים העתידיים על וול סטריט ירוקים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567474",
-     "date": "2026-12-15T10:19:00+00:00"
     },
     {
      "title": "גלובס חשף שמס הרכישה עשוי לרדת, ומניות חברות הבנייה כבר מזנקות",
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T11:32:34+00:00",
-  "fetched_at": "2026-12-15T11:32:34+00:00"
+  "checked_at": "2026-12-15T12:17:18+00:00",
+  "fetched_at": "2026-12-15T12:17:18+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T11:32:35+00:00",
-  "fetched_at": "2026-12-15T11:32:35+00:00"
+  "checked_at": "2026-12-15T12:17:19+00:00",
+  "fetched_at": "2026-12-15T12:17:19+00:00"
  },
  "tv": {
   "data": [
@@ -2683,8 +2683,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T11:32:36+00:00",
-  "fetched_at": "2026-12-15T11:32:36+00:00"
+  "checked_at": "2026-12-15T12:17:20+00:00",
+  "fetched_at": "2026-12-15T12:17:20+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2835,8 +2835,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T11:32:36+00:00",
-  "fetched_at": "2026-12-15T11:32:36+00:00"
+  "checked_at": "2026-12-15T12:17:20+00:00",
+  "fetched_at": "2026-12-15T12:17:20+00:00"
  },
  "ai": {
   "data": {
@@ -2881,7 +2881,7 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 640,
+     "likes": 641,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2902,7 +2902,7 @@ window.DB.generated = {
      "title": "ACE Music V1 Flash",
      "desc_en": "Full songs from a description and lyrics, streamed live",
      "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
-     "likes": 60,
+     "likes": 61,
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
@@ -2913,18 +2913,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU"
     },
     {
-     "title": "Wan2.2 14B Fast",
-     "desc_en": "generate a video from an image with a text prompt",
-     "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 3998,
-     "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
-    },
-    {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
      "likes": 479,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
+    },
+    {
+     "title": "Wan2.2 14B Fast",
+     "desc_en": "generate a video from an image with a text prompt",
+     "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
+     "likes": 3998,
+     "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
      "title": "Полное руководство по обучению MoE (RU)",
@@ -2936,8 +2936,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T11:32:41+00:00",
-  "fetched_at": "2026-12-15T11:32:41+00:00"
+  "checked_at": "2026-12-15T12:17:28+00:00",
+  "fetched_at": "2026-12-15T12:17:28+00:00"
  },
  "abroad": {
   "data": {
@@ -3278,8 +3278,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-15T11:32:38+00:00",
-  "fetched_at": "2026-12-15T11:32:38+00:00"
+  "checked_at": "2026-12-15T12:17:24+00:00",
+  "fetched_at": "2026-12-15T12:17:24+00:00"
  },
  "idf": {
   "data": [
@@ -3311,7 +3311,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-15T11:32:39+00:00",
+  "checked_at": "2026-12-15T12:17:24+00:00",
   "fetched_at": "2026-12-15T11:17:34+00:00"
  },
  "feed_health": {
@@ -3319,44 +3319,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-15T11:22:00+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "newest": "2026-12-15T12:09:00+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-15T11:22:00+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "newest": "2026-12-15T11:50:00+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-15T11:07:00+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "newest": "2026-12-15T11:50:00+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-15T10:52:00+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-15T11:34:00+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-15T11:24:00+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "newest": "2026-12-15T13:09:00+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-15T11:22:00+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "newest": "2026-12-15T12:09:00+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3368,41 +3368,41 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-11T14:59:34+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-15T09:36:17+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "newest": "2026-12-15T12:00:12+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-14T21:02:41+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-15T10:00:00+00:00",
-    "seen_at": "2026-12-15T11:32:41+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-13T12:27:00+00:00",
-    "seen_at": "2026-12-15T11:17:42+00:00",
+    "seen_at": "2026-12-15T12:17:29+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-15T11:32:41+00:00"
+  "checked_at": "2026-12-15T12:17:29+00:00"
  },
  "health_news": {
   "data": [
@@ -3557,9 +3557,8 @@ window.DB.generated = {
     "date": "2026-11-26T08:58:48+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-15T11:32:39+00:00",
-  "fetched_at": "2026-12-15T11:17:34+00:00"
+  "ok": true,
+  "checked_at": "2026-12-15T12:17:25+00:00",
+  "fetched_at": "2026-12-15T12:17:25+00:00"
  }
 };
