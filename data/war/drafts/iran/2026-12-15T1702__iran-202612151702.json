@@ -1,0 +1,374 @@
+{
+ "status": "draft",
+ "received_sha256_12": "db5297a14db9",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 3,
+   "assessment": 1,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-15T17:02:20+00:00",
+  "window": {
+   "from": "2026-12-14T17:02:20+00:00",
+   "to": "2026-12-15T17:02:20+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612151702"
+  },
+  "summary": "העימות בין איראן לקואליציה בהובלת ארה\"ב וישראל מתמקד בנתיבי השיט במפרץ ובמצר הורמוז, שם מתבצעות תקיפות מוקשים ופגיעות במכליות נפט וגז במקביל למצור ימי אמריקאי. במישור המדיני-צבאי מתקיימת היערכות לפגישה בין נשיא ארה\"ב לראש ממשלת ישראל לתיאום קווים אדומים בנושא הגרעין האיראני, בעוד טהראן מגיבה באיומי תקיפה ודוחה כל מתווה כניעה. בזירות המשנה במפרץ ובעיראק גובר הלחץ האזורי לצמצום הפגיעה בסחר העולמי ולריסון המיליציות הפרו-איראניות.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז ומפרץ עומאן",
+    "status": "לחימה פעילה ופגיעה במכליות נפט וגז באמצעות מיקוש ותקיפות ישירות תחת מצור ימי"
+   },
+   {
+    "name": "איראן מול ארה\"ב וישראל",
+    "status": "הסלמה רטורית, חילופי איומים ישירים ותיאום ישראלי-אמריקאי בנוגע למניעת גרעין"
+   },
+   {
+    "name": "תשתיות האנרגיה במפרץ הפרסי",
+    "status": "נזקים כבדים למתקנים בקטר ודרישה סעודית להשבת חופש השיט"
+   },
+   {
+    "name": "עיראק ושלוחות איראן",
+    "status": "מתיחות פנימית סביב אולטימטום ממשלתי לנסיגת מיליציה חמושה הפועלת בחסות איראן"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12151702-01",
+    "title": "פגיעה במכליות נפט ממזרח למצר הורמוז",
+    "summary": "משמרות המהפכה הודיעו כי שני כלי שיט נפגעו מפיצוצי מוקשים ימיים ועלו באש באזור שמצפון לח'סב וממזרח למצר הורמוז, תוך הדגשה כי ביטחון השיט אינו מובטח.",
+    "axis": "מצר הורמוז והמפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T10:46:56+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T10:46:56+00:00",
+    "last_update_at": "2026-12-15T14:18:44+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת למכליות וזהותן המלאה אינן מפורטות במקור.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_a69625e36e8c98b3",
+      "url": "https://en.irna.ir/news/86350651/Mine-blasts-set-two-violating-tankers-ablaze-in-north-of-Khasab",
+      "published_at": "2026-12-15T10:46:56+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_a69625e36e8c98b3",
+      "url": "https://www.ynet.co.il/news/article/hjt11tagxl",
+      "published_at": "2026-12-15T14:18:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ח'סב, עומאן",
+      "lat": 26.1841,
+      "lon": 56.247
+     },
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12151702-02",
+    "title": "איומים איראניים לתקיפת כוחות מצור אמריקאיים ולפגיעה בישראל",
+    "summary": "בכיר הביטחון האיראני מוחסן רזאאי איים להפיל את ממשלת ישראל אם תתקוף באיראן, והודיע על פקודות לתקוף ספינות כדי לפרוץ את המצור הימי האמריקאי.",
+    "axis": "איראן - ארה\"ב וישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T23:22:24+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T23:22:24+00:00",
+    "last_update_at": "2026-12-15T11:12:01+00:00",
+    "what_is_not_verified": "היקף הפעולות שבוצעו בפועל לשבירת המצור אינו מפורט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135310",
+      "published_at": "2026-12-15T11:12:01+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612147071",
+      "published_at": "2026-12-14T23:22:24+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12151702-03",
+    "title": "הצהרות נשיא ארה\"ב על המדיניות מול איראן והתיאום עם ישראל",
+    "summary": "נשיא ארצות הברית דונלד טראמפ הודיע כי ידון בסוגיית איראן בפגישה קרובה עם ראש ממשלת ישראל גדי איזנקוט, והצהיר כי איזנקוט לא יאפשר לאיראן להשיג נשק גרעיני.",
+    "axis": "ארה\"ב - ישראל - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T15:43:26+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T15:43:26+00:00",
+    "last_update_at": "2026-12-15T16:30:18+00:00",
+    "what_is_not_verified": "פרטי השיחות וההסכמות המדויקות טרם התבררו היות שהפגישה טרם התקיימה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat",
+      "published_at": "2026-12-15T16:30:18+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/rkbcta0eme",
+      "published_at": "2026-12-15T15:47:25+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135321",
+      "published_at": "2026-12-15T15:43:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מאר-א-לאגו, ארה\"ב",
+      "lat": 26.677,
+      "lon": -80.0379
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12151702-04",
+    "title": "הערכת משך התיקון במתקני הגז של קטר לאחר פגיעה",
+    "summary": "הערכות מצביעות על כך שתיקון שתי יחידות ייצור גז טבעי שנפגעו מתקיפות איראניות בראס לאפאן יימשך שלוש שנים.",
+    "axis": "המפרץ והאנרגיה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T08:33:26+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T08:33:26+00:00",
+    "last_update_at": "2026-12-15T08:33:26+00:00",
+    "what_is_not_verified": "רמת הפגיעה המדויקת ואימות ההערכה על ידי גורמים רשמיים בקטר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135300",
+      "published_at": "2026-12-15T08:33:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ראס לאפאן, קטר",
+      "lat": 25.8977,
+      "lon": 51.5332
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12151702-05",
+    "title": "דרישה סעודית להחזרת תנועת השיט הסדירה במצר הורמוז",
+    "summary": "יורש העצר הסעודי מוחמד בן סלמאן דרש בפסגת ה-G20 להשיב את תנועת כלי השיט במצר הורמוז למצב ששרר לפני סוף פברואר ולהגן על נתיבי האנרגיה.",
+    "axis": "מצר הורמוז והמפרץ",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T18:32:33+00:00",
+    "last_update_at": "2026-12-14T18:32:33+00:00",
+    "what_is_not_verified": "תגובת איראן לדרישה הסעודית הישירה לא פורטה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50470",
+      "published_at": "2026-12-14T18:32:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12151702-06",
+    "title": "הצבת אולטימטום לעזיבת המיליציה כתאאב חזבאללה מעיראק",
+    "summary": "ראש ממשלת עיראק הציב מועד אחרון למיליציה הנתמכת בידי איראן לסגת ממעוזה בעיירה ג'ורף א-סח'ר מדרום לבגדאד.",
+    "axis": "שלוחות איראן בעיראק",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T03:00:59+00:00",
+    "last_update_at": "2026-12-15T03:00:59+00:00",
+    "what_is_not_verified": "האם המיליציה החלה בנסיגה בפועל בעקבות האולטימטום.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612155729",
+      "published_at": "2026-12-15T03:00:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'ורף א-סח'ר, עיראק",
+      "lat": 32.8682,
+      "lon": 44.2159
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12151702-07",
+    "title": "האשמת ארה\"ב בחסימת סיוע הומניטרי ותרופות",
+    "summary": "סגן שר החוץ של איראן טען כי הצהרות ארה\"ב בדבר משלוחי תרופות הן שקריות, וכי הסנקציות האמריקאיות אינן מכבדות את הפטורים עבור ציוד רפואי ומזון.",
+    "axis": "איראן - ארה\"ב (סנקציות)",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T14:22:49+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T14:22:49+00:00",
+    "last_update_at": "2026-12-15T14:22:49+00:00",
+    "what_is_not_verified": "נתונים אובייקטיביים לגבי זרימת התרופות והסחורות בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_8afb4b6ac172d43e",
+      "url": "https://en.irna.ir/news/86350936/US-claim-of-sending-medicine-to-Iran-a-sheer-lie-Deputy-FM",
+      "published_at": "2026-12-15T14:22:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת איראן בדבר שיבוש חלקים משמעותיים מהיכולת המבצעית של אויביה",
+   "ההערכה כי תיקון מתקני הגז בראס לאפאן בקטר ייקח שלוש שנים בדיוק",
+   "הדיווח לפיו ראש ממשלת עיראק יפעל צבאית נגד כתאאב חזבאללה אם לא תיסוג",
+   "אמיתות הטענות האיראניות בדבר מניעה מוחלטת של תרופות וסיוע הומניטרי עקב הסנקציות"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3565,
+    "unit": "ILS",
+    "change_pct": 1.04,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-15T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "שבירת המצור הימי האמריקאי ופגיעה בכוחות האוכפים אותו",
+     "מניעת השגת יעדי האויב וסירוב מוחלט לכניעה לוושינגטון",
+     "כינון מנגנון ביטחון אזורי במפרץ הפרסי ללא התערבות כוחות זרים"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי עולמי באמצעות שיבוש תנועת האנרגיה במצר הורמוז",
+     "הרתעת ישראל מתקיפה ישירה באמצעות איומים על יציבות הממשל בירושלים"
+    ],
+    "forecast": [
+     "המשך פעולות חבלה ומיקוש נגד מכליות העוברות במצר הורמוז",
+     "החרפת העימות הימי הישיר מול כוחות הצי האמריקאי במפרץ"
+    ]
+   },
+   {
+    "actor": "ארה\"ב",
+    "declared": [
+     "מניעת השגת נשק גרעיני בידי איראן",
+     "סיום העימות הצבאי בעדיפות עליונה לצד הגנה על הפעולות הצבאיות שננקטו",
+     "המשך אכיפת המצור הימי ומתן ערבויות ביטחון לשיט האזרחי"
+    ],
+    "inferred": [
+     "תיאום מהלכים צבאיים ומדיניים מול ראש ממשלת ישראל החדש לשמירת קו תקיף",
+     "הצרת צעדיה של איראן באמצעות שילוב של סנקציות כלכליות ונוכחות ימית לוחצת"
+    ],
+    "forecast": [
+     "הגברת האבטחה והליווי הצבאי למכליות נפט וגז באזור מצר הורמוז",
+     "המשך המגעים עם ישראל לקביעת קווים אדומים לפעולה מול מתקני הגרעין"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת הגעה של איראן ליכולת נשק גרעיני"
+    ],
+    "inferred": [
+     "הגדרת קווים אדומים משותפים עם ממשל טראמפ לפעולה נגד טהראן",
+     "צמצום יעדי המלחמה מול איראן תוך שמירה על עקרון הפגיעה בגרעין"
+    ],
+    "forecast": [
+     "תיאום תקיפות אפשריות או מענה צבאי משותף עם צבא ארה\"ב במקרה של חציית קווים אדומים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat",
+    "accessed_at": "2026-12-15T17:02:20+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612155729",
+    "accessed_at": "2026-12-15T17:02:20+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86350936/US-claim-of-sending-medicine-to-Iran-a-sheer-lie-Deputy-FM",
+    "accessed_at": "2026-12-15T17:02:20+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135300",
+    "accessed_at": "2026-12-15T17:02:20+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50470",
+    "accessed_at": "2026-12-15T17:02:20+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/rkbcta0eme",
+    "accessed_at": "2026-12-15T17:02:20+00:00"
+   }
+  ]
+ }
+}

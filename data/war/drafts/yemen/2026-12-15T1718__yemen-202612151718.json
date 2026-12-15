@@ -1,0 +1,330 @@
+{
+ "status": "draft",
+ "received_sha256_12": "e7a8d366b8f9",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "initial": 1,
+   "shared_root": 3,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-15T17:18:01+00:00",
+  "window": {
+   "from": "2026-12-14T17:18:01+00:00",
+   "to": "2026-12-15T17:18:01+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612151718"
+  },
+  "summary": "העימות בתימן וסביבתה מחריף עם תקיפות הדדיות בין החות'ים לבין סעודיה וכוחות הממשלה התימנית. החות'ים מגבירים את שיגורי הכטב\"מים והטילים לעבר ערי סעודיה ומטרות ממשל בעדן, לצד איומים ישירים על נמלים ונתיבי שיט. במקביל נמשכים קרבות קרקעיים ופגיעות באזרחים במחוז תעז, בעוד הקואליציה וצבא תימן פועלים להדוף את ההתקפות.",
+  "fronts": [
+   {
+    "name": "חזית תימן-סעודיה",
+    "status": "הסלמה בשיגור כטב\"מים וטילים לעבר ריאד ואיומים על נמלים בתגובה לתקיפות בסעודיה ובתימן"
+   },
+   {
+    "name": "חזית פנים תימן (תעז ועדן)",
+    "status": "לחימה עזה בתעז עם נפגעים אזרחיים ותקיפות חוזרות של כטב\"מים חות'יים נגד מטרות שלטוניות בעדן"
+   },
+   {
+    "name": "חזית המרחב הימי (הים האדום ומצר באב אל-מנדב)",
+    "status": "מתיחות מתמשכת הכוללת פשיטה ועלייה על ספינת צובר אזרחית מול חופי תימן"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12151718-01",
+    "title": "עליה בלתי מורשית של חמושים על ספינת צובר מול חופי תימן",
+    "summary": "ארבעה אנשים לא מורשים עלו על ספינת צובר מול חופי תימן, וצוות כלי השיט נאלץ להסתגר בחדר המוגן של הספינה.",
+    "axis": "הים האדום ומפרץ עדן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T15:59:54+00:00",
+    "last_update_at": "2026-12-15T15:59:54+00:00",
+    "what_is_not_verified": "זהות העולים על כלי השיט, שם הספינה ושיוכה המדיני אינם מצוינים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_gcaptain",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel/",
+      "published_at": "2026-12-15T15:59:54+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12151718-02",
+    "title": "יירוט כטב\"מים וטילים ששוגרו על ידי החות'ים לעבר סעודיה ואיומים על נמל ג'דה",
+    "summary": "הקואליציה בהובלת סעודיה יירטה לפחות שישה כטב\"מים ששוגרו על ידי החות'ים לעבר אזור ריאד והאזור המערבי, וכן יורט טיל מעל ריאד; החות'ים פרסמו אזהרת פינוי לנמל ג'דה בטענה שהוא מטרה לגיטימית לאחר תקיפת נמל ראס עיסא.",
+    "axis": "תימן מול סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T18:16:23+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T18:16:23+00:00",
+    "last_update_at": "2026-12-15T15:13:54+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק, מידת הפגיעה של טילים נוספים לפי טענות ערוצים ברשתות, וזהות כלל המטרות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-coalition-intercepts-houthi-drones-tankers-hit-hormuz",
+      "published_at": "2026-12-15T15:13:54+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-forces-intercept-six-drones-fired-houthis",
+      "published_at": "2026-12-15T11:16:37+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-us-tensions-simmer-qatari-tanker-hit-hormuz",
+      "published_at": "2026-12-15T07:37:39+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50478",
+      "published_at": "2026-12-15T00:56:13+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-arabia-expected-host-g20-summit-2030-sources-say",
+      "published_at": "2026-12-15T00:00:17+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-target-riyadh-landmark-issue-warnings-jeddah-port",
+      "published_at": "2026-12-14T18:16:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     },
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12151718-03",
+    "title": "תקיפת כטב\"ם חות'י נגד בסיס משמר החופים בעדן",
+    "summary": "החות'ים תקפו באמצעות כטב\"ם נפץ בסיס של משמר החופים במחוז א-תוואחי בעדן, מושב הממשלה הזמני; התקיפה לא גרמה לנפגעים, ימים לאחר תקיפה קודמת במקום שבה נהרגו ארבעה בני אדם.",
+    "axis": "פנים תימן - עדן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T13:23:32+00:00",
+    "last_update_at": "2026-12-15T15:13:54+00:00",
+    "what_is_not_verified": "מידת הנזק החומרי שנגרם לבסיס משמר החופים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-coalition-intercepts-houthi-drones-tankers-hit-hormuz",
+      "published_at": "2026-12-15T15:13:54+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-target-aden-coastguard-police-source",
+      "published_at": "2026-12-15T13:23:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עדן, תימן",
+      "lat": 12.7896,
+      "lon": 45.0285
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12151718-04",
+    "title": "הסלמה בלחימה ונפגעים אזרחיים מתקיפות במחוז תעז",
+    "summary": "קרבות עזים מתנהלים במספר חזיתות במחוז תעז לצד תקיפות אוויריות נגד ריכוזי כוחות חות'יים; במקביל נפגעו שישה ילדים מפיצוץ כטב\"ם בעיר תעז, שישה אזרחים בני משפחה אחת נפצעו מירי רקטי באזור הכפרי, והועלתה האשמה בפגיעה בבית חולים.",
+    "axis": "פנים תימן - תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T18:16:23+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T18:16:23+00:00",
+    "last_update_at": "2026-12-15T15:46:34+00:00",
+    "what_is_not_verified": "הטענה בדבר פגיעה מכוונת בבית חולים אינה מאומתת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157786",
+      "published_at": "2026-12-15T15:46:34+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157777",
+      "published_at": "2026-12-15T13:58:44+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-us-tensions-simmer-qatari-tanker-hit-hormuz",
+      "published_at": "2026-12-15T07:37:39+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-target-riyadh-landmark-issue-warnings-jeddah-port",
+      "published_at": "2026-12-14T18:16:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12151718-05",
+    "title": "דיווח צבא תימן על מאות מבצעים וסיכול מאות פעילים חות'ים",
+    "summary": "הכוחות המזוינים של ממשלת תימן דיווחו על ביצוע 695 פעולות נגד המיליציה החות'ית ונטרול 313 ממפקדיה ומפעיליה.",
+    "axis": "פנים תימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T16:58:51+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T16:58:51+00:00",
+    "last_update_at": "2026-12-15T16:58:51+00:00",
+    "what_is_not_verified": "הנתונים המדויקים על היקף הנפגעים והמבצעים נמסרו על ידי צד אחד בלבד ללא אימות עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_48804e33b5439439",
+      "url": "https://www.sabanew.net/viewstory/157793",
+      "published_at": "2026-12-15T16:58:51+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת גורמים בתעז בדבר פגיעת החות'ים בבית חולים",
+   "טענות ברשתות החברתיות על פגיעות ישירות של טילים בליסטיים בריאד",
+   "נתוני הנפגעים והמבצעים שפרסם צבא תימן על 313 פעילים חות'ים שנוטרלו",
+   "זהות ארבעת העולים הבלתי מורשים על ספינת הצובר מול חופי תימן"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3565,
+    "unit": "ILS",
+    "change_pct": 1.04,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-15T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "תנועת החות'ים (אנצאר אללה)",
+    "declared": [
+     "הגדרת נמל ג'דה כמטרה לגיטימית בתגובה לתקיפה הסעודית בנמל ראס עיסא"
+    ],
+    "inferred": [
+     "הפעלת לחץ ישיר על סעודיה דרך פגיעה בעורף ובנכסי אנרגיה ותחבורה כדי לאלץ אותה לעצור תקיפות בתימן",
+     "ערעור המשילות של ממשלת תימן במושבה הזמני בעדן ושיבוש מאמציה הצבאיים בתעז"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור כטב\"מים וטילים לעומק סעודיה לצד פעולות הטרדה נגד כלי שיט במרחב הימי הסמוך"
+    ]
+   },
+   {
+    "actor": "סעודיה והקואליציה בהובלתה",
+    "declared": [
+     "הגנה על שטח הממלכה ויירוט איומי כטב\"מים וטילים בליסטיים",
+     "שמירה על חופש השיט ונתיבי האנרגיה במצרי הורמוז ובאב אל-מנדב"
+    ],
+    "inferred": [
+     "מניעת פגיעה ביציבות הכלכלית ובתוכניות הפיתוח הלאומיות נוכח האיומים החות'יים",
+     "המשך תקיפות ממוקדות נגד נמלים ותשתיות צבאיות חות'יות בתימן להפחתת יכולות השיגור"
+    ],
+    "forecast": [
+     "הגברת פעילות ההגנה האווירית סביב מטרות אסטרטגיות בממלכה והמשך תקיפות אוויריות מנע בתימן"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן וכוחותיה המזוינים",
+    "declared": [
+     "ביצוע מבצעים צבאיים רחבי היקף לנטרול פעילי ומפקדי המיליציה החות'ית"
+    ],
+    "inferred": [
+     "בלימת ההתקדמות החות'ית במחוז תעז והגנה על מוסדות השלטון ומתקני הביטחון בעדן"
+    ],
+    "forecast": [
+     "המשך חילופי אש מקומיים בתעז וניסיונות לתגבר את האבטחה סביב מתקני משמר החופים והנמלים בדרום"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_gcaptain",
+    "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel/",
+    "accessed_at": "2026-12-15T17:18:01+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-target-aden-coastguard-police-source",
+    "accessed_at": "2026-12-15T17:18:01+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/houthis-target-riyadh-landmark-issue-warnings-jeddah-port",
+    "accessed_at": "2026-12-15T17:18:01+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157793",
+    "accessed_at": "2026-12-15T17:18:01+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50478",
+    "accessed_at": "2026-12-15T17:18:01+00:00"
+   }
+  ]
+ }
+}

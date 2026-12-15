@@ -1,0 +1,471 @@
+{
+ "status": "draft",
+ "received_sha256_12": "e6947e30e949",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 4,
+   "initial": 4
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-15T17:11:53+00:00",
+  "window": {
+   "from": "2026-12-14T17:11:53+00:00",
+   "to": "2026-12-15T17:11:53+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612151711"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה נמשכת לאורך חזיתות מזרח המדינה ודרומה, כאשר מתקפות אוויריות ופגיעות כטב\"מים פוגעות במרכזים עירוניים בזפוריז'יה ובחרקוב במקביל לבלימת מתקפות קרקעיות ממוכנות ליד צ'אסיב יאר. לצד פעולות הקרב, הצדדים הוציאו לפועל עסקת חילופי שבויים רחבת היקף של מאות לוחמים בתיווך בינלאומי. ברמה המדינית, מנהיגי אירופה וקייב דוחים את דרישות מוסקבה להתניית משא ומתן ומביעים התנגדות לעמדותיו של נשיא רוסיה.",
+  "fronts": [
+   {
+    "name": "גזרת דונצק (צ'אסיב יאר)",
+    "status": "מתקפה ממוכנת של הצבא הרוסי נבלמה על ידי כוחות אוקראיניים תוך השמדת רק\"ם"
+   },
+   {
+    "name": "גזרת זפוריז'יה",
+    "status": "תקיפות רוסיות על מתחמים אזרחיים ופינוי חובה באחד-עשר יישובים סמוכים לחזית"
+   },
+   {
+    "name": "גזרת חרקוב",
+    "status": "תקיפות באמצעות כלי טיס בלתי מאוישים על מטרות עירוניות"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12151711-01",
+    "title": "ביצוע השלב הראשון של עסקת חילופי שבויים רחבה בין רוסיה לאוקראינה",
+    "summary": "רוסיה ואוקראינה השלימו את השלב הראשון של עסקת שבויים נרחבת, שבמסגרתו הוחלפו כ-500 חיילים מכל צד דרך מעבר גבול בבלארוס, כאשר הצדדים נערכים לשלב המשך.",
+    "axis": "דיפלומטיה ושבויים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T11:27:21+00:00",
+    "last_update_at": "2026-12-15T17:00:08+00:00",
+    "what_is_not_verified": "המספר הכולל המדויק של המיועדים לשחרור (חלק מהדיווחים נוקבים ב-500, אחרים ב-501 או ב-1,702 מכל צד).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2235581",
+      "published_at": "2026-12-15T17:00:08+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/h1g211a0exg",
+      "published_at": "2026-12-15T16:48:14+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/15/russia-and-ukraine-each-free-500-pows-in-first-stage-of-what-could-become-war-s-largest-prisoner-swap",
+      "published_at": "2026-12-15T16:36:09+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4195563-ukraine-brings-home-500-more-defenders-in-first-stage-of-major-prisoner-exchange.html",
+      "published_at": "2026-12-15T16:20:00+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2235541",
+      "published_at": "2026-12-15T15:55:01+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T15:28:02+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2235515",
+      "published_at": "2026-12-15T15:21:51+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067887/",
+      "published_at": "2026-12-15T15:00:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50486",
+      "published_at": "2026-12-15T14:17:42+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50481",
+      "published_at": "2026-12-15T11:27:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הומל, בלארוס",
+      "lat": 52.4239,
+      "lon": 31.0132
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12151711-02",
+    "title": "תקיפה רוסית על מבנים ומבנה מגורים בזפוריז'יה",
+    "summary": "תקיפות שיוחסו לכוחות הרוסיים פגעו במבנים באזור מרכז זפוריז'יה, ובכלל זה בבניין מגורים רב-קומות, וגרמו להרס, לפציעת שמונה אנשים ולמותו של אדם אחד.",
+    "axis": "זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T15:38:00+00:00",
+    "last_update_at": "2026-12-15T17:00:00+00:00",
+    "what_is_not_verified": "זהות החימוש המדויק ששימש לפגיעה במבנים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4195573-russian-strike-damages-23-buildings-in-central-zaporizhzhia.html",
+      "published_at": "2026-12-15T17:00:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4195544-russian-strike-on-zaporizhzhia-apartment-block-kills-one-and-injures-eight.html",
+      "published_at": "2026-12-15T15:38:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12151711-03",
+    "title": "תקיפת כטב\"ם רוסי בחרקוב",
+    "summary": "פגיעת כטב\"ם במחוז קייבסקי בעיר חרקוב הביאה לפציעתם של שני אזרחים, ביניהם ילד.",
+    "axis": "חרקוב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T16:39:00+00:00",
+    "last_update_at": "2026-12-15T16:39:00+00:00",
+    "what_is_not_verified": "פרטי הפציעות המלאים שסווגו כראשוניים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4195566-russian-forces-strike-kharkiv-with-drone-injuring-two.html",
+      "published_at": "2026-12-15T16:39:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12151711-04",
+    "title": "הדיפת מתקפה ממוכנת רוסית ליד צ'אסיב יאר",
+    "summary": "חטיבה ממוכנת של צבא אוקראינה דיווחה כי בלמה ניסיון פריצה ממוכן רוסי ליד צ'אסיב יאר במחוז דונצק, והשמידה שלושה כלי רכב משוריינים וטנק שנפגע.",
+    "axis": "דונצק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T14:30:00+00:00",
+    "last_update_at": "2026-12-15T14:30:00+00:00",
+    "what_is_not_verified": "היקף הנפגעים בקרב החיילים הרוסים באירוע זה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_24_11",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067881/",
+      "published_at": "2026-12-15T14:30:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צ'אסיב יאר, אוקראינה",
+      "lat": 48.5874,
+      "lon": 37.8373
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12151711-05",
+    "title": "הוראת פינוי חובה באחד-עשר יישובים במחוז זפוריז'יה",
+    "summary": "הרשויות באוקראינה הכריזו על צו פינוי חובה לתושבים באחד-עשר יישובים סמוכים לקו החזית במחוז זפוריז'יה.",
+    "axis": "זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T16:08:16+00:00",
+    "last_update_at": "2026-12-15T16:08:16+00:00",
+    "what_is_not_verified": "שמות כל היישובים המפונים ומספר התושבים הנותרים בהם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-orders-mandatory-evacuation-of-11-settlements-in-zaporizhzhia-oblast/",
+      "published_at": "2026-12-15T16:08:16+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז זפוריז'יה, אוקראינה",
+      "lat": 46.4609,
+      "lon": 34.8643
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12151711-06",
+    "title": "התעמתות מנהיגי המערב מול נשיא רוסיה בפסגת ה-G20",
+    "summary": "במהלך פסגת ה-G20 במיאמי, נשיא רוסיה דחה את הטענה לפלישה והציב תנאים לסיום הלחימה ובהם אישור לגיטימיות שלטונית בקייב; מנהיגים אירופיים ושר החוץ האוקראיני גינו את דבריו בחריפות.",
+    "axis": "דיפלומטיה בין-לאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T19:51:47+00:00",
+    "last_update_at": "2026-12-15T17:09:19+00:00",
+    "what_is_not_verified": "האם פוטין שמע בפועל את נאומי המנהיגים לאחר שסיים את נאומו בשיחת הווידאו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+      "published_at": "2026-12-15T17:09:19+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067883/",
+      "published_at": "2026-12-15T14:50:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine",
+      "published_at": "2026-12-15T14:38:45+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/15/putin-tells-g20-leaders-russia-didn-t-invade-ukraine-then-disconnects-as-european-leaders-take-aim-at-him-kremlin-insists-he-kept-listening",
+      "published_at": "2026-12-15T12:19:44+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50472",
+      "published_at": "2026-12-14T19:51:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מיאמי, ארצות הברית",
+      "lat": 25.7742,
+      "lon": -80.1936
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12151711-07",
+    "title": "מחלוקת פוליטית בבריטניה סביב הגדרת יעדי העימות מול רוסיה",
+    "summary": "ראש ממשלת בריטניה עמד בפני ביקורת מבית, בין היתר מצד בוריס ג'ונסון, לאחר שטען כי לונדון אינה חותרת לתבוסה אסטרטגית של רוסיה, בעוד הצבא הבריטי הדגיש כי מטרתו למנוע ניצחון רוסי.",
+    "axis": "מדיניות המערב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T08:47:04+00:00",
+    "last_update_at": "2026-12-15T17:00:53+00:00",
+    "what_is_not_verified": "האם התרחש שינוי מדיניות מעשי כלשהו בפעילות הבריטית מעבר להצהרות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T17:00:53+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2235517",
+      "published_at": "2026-12-15T15:23:15+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+      "published_at": "2026-12-15T14:31:26+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/15/former-uk-prime-minister-boris-johnson-criticizes-prime-minister-andy-burnham-for-saying-britain-isn-t-seeking-russia-s-strategic-defeat",
+      "published_at": "2026-12-15T08:47:04+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לונדון, בריטניה",
+      "lat": 51.5074,
+      "lon": -0.1278
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12151711-08",
+    "title": "אישור רוסי להפסקות אש סביב חגי דצמבר וינואר",
+    "summary": "רוסיה הודיעה על כוונתה לקיים הפוגות אש בלחימה באוקראינה סביב חג המולד והשנה החדשה, המסתכמות בשישה ימים.",
+    "axis": "מהלכי לחימה והפוגות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T16:23:19+00:00",
+    "last_update_at": "2026-12-14T17:11:53+00:00",
+    "what_is_not_verified": "האם הפסקת האש תיושם הלכה למעשה בשטח על ידי שני הצדדים.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T16:23:19+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספרם הכולל והמדויק של השבויים שיוחלפו בכל שלבי העסקה",
+   "מידת ההקשבה של ולדימיר פוטין לנאומי מנהיגי המערב ב-G20 לאחר סיום דבריו",
+   "רשימת אחד-עשר היישובים המדויקת לפינוי חובה במחוז זפוריז'יה",
+   "קיומה ופרטיה של קבוצה חשאית בהובלת בריטניה לתיאום סיוע צבאי"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0733,
+    "unit": "USD",
+    "change_pct": -0.2,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-15T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "הגנה על זכות ההגדרה העצמית של תושבים ולא פלישה צבאית",
+     "דרישה מאוקראינה לאשרר את הלגיטימיות השלטונית והחוקתית שלה כתנאי להסכם שלום",
+     "השבת אנשי צבא רוסים משבי אוקראינה"
+    ],
+    "inferred": [
+     "משיכת זמן בזירה הדיפלומטית לשם שיפור עמדות בשטח",
+     "בחינת עמידות ברית נאט\"ו וערעור התמיכה המערבית באוקראינה באמצעים היברידיים"
+    ],
+    "forecast": [
+     "המשך לחץ צבאי במוקדי החזית בדונצק ובזפוריז'יה תוך ניצול הכרזות על הפוגות קצרות לחגים"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "שחרור כלל אנשי הצבא האוקראינים המוחזקים בשבי הרוסי",
+     "דחיית דרישות מוסקבה והגדרתן כמניפולציה של הנהגה תוקפנית",
+     "התקדמות ברפורמות הנדרשות לצורך קבלה לאיחוד האירופי"
+    ],
+    "inferred": [
+     "שמירה על קווי ההגנה הקרקעיים במזרח ומניעת הבקעה של כוחות ממוכנים",
+     "הגברת הלחץ הבינלאומי להמשך אספקת חימוש ותמיכה צבאית ישירה"
+    ],
+    "forecast": [
+     "השלמת פעימות חילופי השבויים הנוספות בימים הקרובים לצד פינוי אזרחים מאזורי סיכון מוגברים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-15T17:11:53+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+    "accessed_at": "2026-12-15T17:11:53+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/ukraine-orders-mandatory-evacuation-of-11-settlements-in-zaporizhzhia-oblast/",
+    "accessed_at": "2026-12-15T17:11:53+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/15/former-uk-prime-minister-boris-johnson-criticizes-prime-minister-andy-burnham-for-saying-britain-isn-t-seeking-russia-s-strategic-defeat",
+    "accessed_at": "2026-12-15T17:11:53+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067883/",
+    "accessed_at": "2026-12-15T17:11:53+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2235517",
+    "accessed_at": "2026-12-15T17:11:53+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50472",
+    "accessed_at": "2026-12-15T17:11:53+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4195566-russian-forces-strike-kharkiv-with-drone-injuring-two.html",
+    "accessed_at": "2026-12-15T17:11:53+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/h1g211a0exg",
+    "accessed_at": "2026-12-15T17:11:53+00:00"
+   }
+  ]
+ }
+}

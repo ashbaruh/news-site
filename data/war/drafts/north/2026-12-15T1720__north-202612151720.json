@@ -1,0 +1,469 @@
+{
+ "status": "draft",
+ "received_sha256_12": "692d3d86ca01",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "verified": 1,
+   "initial": 2,
+   "shared_root": 4
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-15T17:20:05+00:00",
+  "window": {
+   "from": "2026-12-14T17:20:05+00:00",
+   "to": "2026-12-15T17:20:05+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612151720"
+  },
+  "summary": "הגזרה מתאפיינת בעימות מתמשך בין ישראל לחיזבאללה לצד חיכוך פנימי מחריף בלבנון בין ממשלת סלאם לארגון סביב סוגיית פירוק הנשק והמשפט בגין הברחת חומרי הנפץ. צהל פועל צבאית בבקעת הלבנון ובדרום המדינה לסיכול התעצמות חיזבאללה, בעוד המערכת הפוליטית והביטחונית בלבנון מתמודדת עם הפגנות המוניות ושינויים צפויים במנדט כוחות האום. במקביל נרשמת היערכות ישראלית רחבה להגנה ולתמרון, וארצות הברית מקדמת עסקת מטוסי קרב מול טורקיה במקביל ליוזמות לייצוב המשטר והתשתיות בסוריה.",
+  "fronts": [
+   {
+    "name": "דרום לבנון והבקאע מול ישראל",
+    "status": "חילופי אש ותקיפות ממוקדות של צהל נגד יעדי חיזבאללה, לצד היערכות צבאית קרקעית"
+   },
+   {
+    "name": "ביירות והזירה הפנים לבנונית",
+    "status": "משבר פוליטי חריף, מחאות רחוב של חיזבאללה וחסימת מוסדות שלטון על רקע דרישות לפירוק מנשק"
+   },
+   {
+    "name": "צפון ומזרח סוריה",
+    "status": "שילוב מוסדות אזרחיים ובתי כלא מול הכוחות הדמוקרטיים, לצד שיקום תשתיות תקשורת"
+   },
+   {
+    "name": "ציר ארצות הברית - טורקיה",
+    "status": "התקרבות ביטחונית וקידום עסקאות מטוסי קרב נוכח ויתור על מערכות נשק רוסיות"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12151720-01",
+    "title": "תקיפת צהל נגד מתקני אמצעי לחימה של חיזבאללה בבקעת הלבנון",
+    "summary": "חיל האוויר הישראלי תקף אתרים תת קרקעיים ששימשו לאחסון וייצור אמצעי לחימה של חיזבאללה באזור הבקאע, סמוך לשמסטאר, כדי לסכל את שיקום יכולותיו.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T20:51:42+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T20:51:42+00:00",
+    "last_update_at": "2026-12-15T15:40:54+00:00",
+    "what_is_not_verified": "היקף הנזק והנפגעים המדויק באתרים אינם מאומתים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25839",
+      "published_at": "2026-12-14T21:32:51+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/163352/",
+      "published_at": "2026-12-15T15:40:54+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95349",
+      "published_at": "2026-12-14T20:51:42+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12151720-02",
+    "title": "התרסקות כטבם ישראלי ותקיפות אוויריות בדרום לבנון",
+    "summary": "כלי טיס בלתי מאויש של צהל נפל ללא פיצוץ על בית בשוקין, ובמקביל מטוסי קרב תקפו פעמיים בעיירה כפר תבנית.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T14:49:43+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T14:49:43+00:00",
+    "last_update_at": "2026-12-15T14:49:43+00:00",
+    "what_is_not_verified": "סיבת נפילת הכטבם אינה מצוינת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-drone-crashes-into-house-in-southern-lebanon-as-airstrikes-hit-nearby-town/4160041",
+      "published_at": "2026-12-15T14:49:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "שוקין, לבנון",
+      "lat": 33.353,
+      "lon": 35.4622
+     },
+     {
+      "name": "כפר תבנית, לבנון",
+      "lat": 33.3519,
+      "lon": 35.5186
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12151720-03",
+    "title": "הפגנות וחסימות צירים של תומכי חיזבאללה בביירות בעקבות פרשת חומרי הנפץ",
+    "summary": "פעילי חיזבאללה קיימו הפגנות מול היכל הצדק, חסמו את הכניסה לבנק המרכזי וצירים ראשיים במחאה על העברת תיק תפיסת חומרי הנפץ בדהר אל בידר למועצה המשפטית.",
+    "axis": "לבנון - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T11:54:28+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T11:54:28+00:00",
+    "last_update_at": "2026-12-15T16:54:01+00:00",
+    "what_is_not_verified": "מספר הנפגעים הכולל בעימותים בין מפגינים לחיילים אינו נקוב",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/opinion/how-lebanon-can-confront-hezbollah-without-breaking-state",
+      "published_at": "2026-12-15T16:54:01+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/163382/",
+      "published_at": "2026-12-15T16:04:45+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse?traffic_source=rss",
+      "published_at": "2026-12-15T13:56:43+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135311",
+      "published_at": "2026-12-15T11:54:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "דהר אל בידר, לבנון",
+      "lat": 33.8103,
+      "lon": 35.7619
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12151720-04",
+    "title": "הצהרת נשיא ארצות הברית על אספקת מטוסי קרב לטורקיה",
+    "summary": "הנשיא דונלד טראמפ הודיע בפסגת ה ג 20 לנשיא טורקיה ארדואן כי מדינתו זכאית לקבל במהירות מטוסי קרב מתקדמים מארצות הברית לאחר פתרון סוגיית ההגנה האווירית.",
+    "axis": "ארצות הברית - טורקיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T12:49:01+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T12:49:01+00:00",
+    "last_update_at": "2026-12-15T15:47:25+00:00",
+    "what_is_not_verified": "לוח הזמנים המדויק למסירת המטוסים אינו נקוב בפירוט",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/rkbcta0eme",
+      "published_at": "2026-12-15T15:47:25+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-says-turkey-qualifies-f-35-jets-after-s-400-pledge",
+      "published_at": "2026-12-15T15:46:27+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21991098",
+      "published_at": "2026-12-15T15:41:30+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/world-news/972731/trump-says-turkey-will-receive-f-35-warplanes-quickly/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972731",
+      "published_at": "2026-12-15T12:49:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוראל, פלורידה, ארצות הברית",
+      "lat": 25.8195,
+      "lon": -80.3553
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12151720-05",
+    "title": "הענקת רישיון אינטרנט לווייני בסוריה לחברת ספייס אקס",
+    "summary": "הרשות להסדרת התקשורת בסוריה העניקה רישיון רשמי לחברת ספייס אקס להפעלת שירותי אינטרנט לווייני סטארלינק ברחבי המדינה לשיקום התשתיות.",
+    "axis": "סוריה - פנים ובינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T10:10:56+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T10:10:56+00:00",
+    "last_update_at": "2026-12-15T15:57:43+00:00",
+    "what_is_not_verified": "מועד התחלת אספקת השירות בפועל לאזרחים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-grants-spacex-license-to-provide-starlink-satellite-internet/4160196",
+      "published_at": "2026-12-15T15:57:43+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/syria-clears-starlink-nationwide-service-spacex-expands-mideast",
+      "published_at": "2026-12-15T15:35:34+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50484",
+      "published_at": "2026-12-15T12:32:23+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/middleeastnews/972703/syria-grants-musks-spacex-licence-to-provide-starlink-internet-service/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972703",
+      "published_at": "2026-12-15T10:10:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12151720-06",
+    "title": "מעצר חוליית פעילי דאעש בלבנון",
+    "summary": "כוחות הביטחון בלבנון עצרו שמונה חשודים בהשתייכות לארגון דאעש שתכננו לבצע פיגועים במדינה ומימנו רכישת נשק באמצעות פריצות לבתים.",
+    "axis": "לבנון - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T10:49:27+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T10:49:27+00:00",
+    "last_update_at": "2026-12-15T14:36:39+00:00",
+    "what_is_not_verified": "זהות העצורים המדויקת ומיקום מעצרם המפורט בלבנון",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/lebanon-arrests-8-suspected-isis-members-over-planned-attacks-what-know",
+      "published_at": "2026-12-15T14:36:39+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/world/lebanon-arrests-8-suspects-linked-to-isis/4159716",
+      "published_at": "2026-12-15T10:49:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12151720-07",
+    "title": "שחרור אסירים מבית הסוהר המרכזי בחסכה בסוריה",
+    "summary": "הרשויות בסוריה שחררו ארבעים עצורים מבית הסוהר המרכזי בעיר אל חסכה לאחר בחינה משפטית של תיקיהם בעקבות הסכם העברת בתי הכלא מאחריות הכוחות הסוריים הדמוקרטיים.",
+    "axis": "סוריה - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T16:24:09+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T16:24:09+00:00",
+    "last_update_at": "2026-12-15T16:24:09+00:00",
+    "what_is_not_verified": "זהותם של יתר העצורים שתיקיהם נבדקים טרם הוכרעה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/40-detainees-released-from-al-hasakah-central-prison/",
+      "published_at": "2026-12-15T16:24:09+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות על כוונת ממשל ארצות הברית לחייב את צבא לבנון בתיאום צבאי ישיר עם ישראל ביוזמת הריבונות",
+   "טענת חיזבאללה כי כל חומרי הנפץ שנתפסו בדהר אל בידר יועדו אך ורק ללחימה בישראל ולא להתנקשויות פנים לבנוניות",
+   "דיווחים על פריסת מפקדים או כוחות צבא סוריים בסעודיה או בתימן"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3565,
+    "unit": "ILS",
+    "change_pct": 1.04,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-15T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת שיקום יכולות הייצור והאחסון של אמצעי לחימה אסטרטגיים בידי חיזבאללה",
+     "הגנה על יישובי הצפון ומניעת חדירות או מתקפות פתע בגבול"
+    ],
+    "inferred": [
+     "שימור חופש הפעולה המבצעי בלבנון לקראת עזיבת כוחות יוניפיל",
+     "בלימת התעצמות אזורית של שחקנים מתחרים תוך שמירה על עליונות צבאית איכותית"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות בבקעת הלבנון ובדרום לבנון נגד ניסיונות התחמשות",
+     "הגברת החיכוך הצבאי באם חיזבאללה ינסה להגיב על פעולות צהל בעומק לבנון"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "המשך המאבק נגד הנוכחות הישראלית והתקיפות בלבנון",
+     "דחיית החלטת ממשלת לבנון להעביר את פרשת חומרי הנפץ למועצה המשפטית והתנגדות לפגיעה בנשק הארגון"
+    ],
+    "inferred": [
+     "הפעלת לחץ רחוב והשבתת מוסדות כדי לערער את סמכות ממשלת לבנון",
+     "שיקום מערכי ההתחמשות והייצור התת קרקעיים שנפגעו בעימותים"
+    ],
+    "forecast": [
+     "החרפת מחאות הרחוב והמשך שיתוק מרכזי שלטון בביירות",
+     "שימור רטוריקה תקיפה נגד ישראל תוך ניסיון להימנע מגלישה למלחמה כוללת"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "יישום הסכם טאיף כולל ריכוז הנשק בידי המדינה והחלת הריבונות בכל שטחיה",
+     "מניעת עימות אלים בין כוחות הביטחון למפגינים והגנה על אזרחים"
+    ],
+    "inferred": [
+     "החלשת האחיזה הצבאית והפוליטית העצמאית של חיזבאללה באמצעות הליכים משפטיים ובינלאומיים",
+     "השגת סיוע בין לאומי לשיקום הדרום ותשתיות המדינה"
+    ],
+    "forecast": [
+     "המשך מאבק סמכויות והליכים משפטיים מול חיזבאללה תוך סיכון ליציבות הפנימית",
+     "תמרון דיפלומטי זהיר סביב עתיד כוחות האום וסוגיית הגבולות"
+    ]
+   },
+   {
+    "actor": "טורקיה",
+    "declared": [
+     "הצטיידות במטוסי קרב מתקדמים מארצות הברית והשתתפות בנתיבי סחר ותחבורה אזוריים"
+    ],
+    "inferred": [
+     "חיזוק מעמדה כמעצמה צבאית ואזורית במזרח התיכון תוך הידוק שיתוף הפעולה עם וושינגטון",
+     "הרחבת ההשפעה המדינית והכלכלית במרחב הסורי והאזורי"
+    ],
+    "forecast": [
+     "השלמת הליכי קבלת מטוסי הקרב מארצות הברית לאחר יישור קו בנושאי ההגנה האווירית",
+     "העמקת המעורבות הדיפלומטית בסוריה ובמערכת האזורית"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse?traffic_source=rss",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/163382/",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/lebanon-arrests-8-suspected-isis-members-over-planned-attacks-what-know",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/world/lebanon-arrests-8-suspects-linked-to-isis/4159716",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/40-detainees-released-from-al-hasakah-central-prison/",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21991098",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/middleeastnews/972703/syria-grants-musks-spacex-licence-to-provide-starlink-internet-service/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972703",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/opinion/how-lebanon-can-confront-hezbollah-without-breaking-state",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135311",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50484",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25839",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95349",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/rkbcta0eme",
+    "accessed_at": "2026-12-15T17:20:05+00:00"
+   }
+  ]
+ }
+}
