@@ -1,0 +1,423 @@
+{
+ "status": "draft",
+ "received_sha256_12": "c17043037b91",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "initial": 3,
+   "shared_root": 4,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-15T00:41:43+00:00",
+  "window": {
+   "from": "2026-12-14T00:41:43+00:00",
+   "to": "2026-12-15T00:41:43+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612150041"
+  },
+  "summary": "הלחימה בין החות'ים לבין הקואליציה בהובלת סעודיה וממשלת תימן מתעצמת, תוך חילופי מהלומות חוצי-גבולות שכוללים שיגורי טילים בליסטיים וכטב\"מים אל עבר ריאד ואיומים על נמל ג'דה. במקביל, הקרבות הקרקעיים והתקיפות האוויריות בתוך תימן ממוקדים סביב מחוז והעיר תעז וכן בצפון המדינה. מנהיגות סעודיה נמנעה מהשתתפות פיזית בפסגה בין-לאומית כדי להתמקד בניהול המערכה, וקוראת במקביל להגנה רב-לאומית על נתיבי הסחר הימיים.",
+  "fronts": [
+   {
+    "name": "חזית הגבול והעורף הסעודי",
+    "status": "הסלמה מתמשכת עם שיגורי טילים וכטב\"מים לעבר ריאד ואזהרות מפני תקיפת נמלים"
+   },
+   {
+    "name": "חזית תעז",
+    "status": "קרבות קרקעיים אינטנסיביים, מצור והפצצות אוויריות והפגזות ארטילריות"
+   },
+   {
+    "name": "הזירה הימית (באב אל-מנדב)",
+    "status": "איומים ביטחוניים מוגברים וקריאות להבטחת חופש השיט"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12150041-01",
+    "title": "סיכול ויירוט טיל בליסטי שנורה לעבר ריאד",
+    "summary": "הקואליציה הודיעה על יירוט והשמדת טיל בליסטי ששיגרו החות'ים לעבר העיר ריאד.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T00:39:31+00:00",
+    "last_update_at": "2026-12-15T00:39:31+00:00",
+    "what_is_not_verified": "פרטי היירוט המדויקים ומיקום הנפילה אינם מפורטים מעבר להודעת הקואליציה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157742",
+      "published_at": "2026-12-15T00:39:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12150041-02",
+    "title": "יירוט כלי טיס בלתי מאויש ששוגר לעבר אתר אזרחי בריאד",
+    "summary": "הקואליציה סיכלה מתקפת כטב\"ם חות'י שכוונה נגד אתר אזרחי בריאד. במקביל נשמע פיצוץ ונראה עשן באזור מגדל אל-פייסליה.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T06:10:48+00:00",
+    "last_update_at": "2026-12-14T18:16:23+00:00",
+    "what_is_not_verified": "סיבת העשן ליד מגדל אל-פייסליה וזהות האתר האזרחי המדויק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_0956171f2216c610",
+      "url": "https://www.newarab.com/news/houthis-target-riyadh-landmark-issue-warnings-jeddah-port",
+      "published_at": "2026-12-14T18:16:23+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_0956171f2216c610",
+      "url": "https://www.sabanew.net/viewstory/157729",
+      "published_at": "2026-12-14T16:33:45+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_0956171f2216c610",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-thwarted-houthi-attempt-hit-civilian-object",
+      "published_at": "2026-12-14T15:21:36+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_0956171f2216c610",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/smoke-rises-near-riyadh-tower-after-blast-heard-afp-correspondent",
+      "published_at": "2026-12-14T15:03:21+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_0956171f2216c610",
+      "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+      "published_at": "2026-12-14T06:10:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12150041-03",
+    "title": "אזהרת החות'ים לפינוי נמל ג'דה בתגובה לתקיפה בראס עיסא",
+    "summary": "החות'ים פרסמו אזהרת פינוי לנמל ג'דה בסעודיה והגדירו אותו כמטרה לגיטימית בעקבות תקיפת נמל ראס עיסא בתימן על ידי סעודיה.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T18:16:23+00:00",
+    "last_update_at": "2026-12-14T18:16:23+00:00",
+    "what_is_not_verified": "האם בוצעו תקיפות בפועל בנמל ג'דה בעקבות האזהרה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-target-riyadh-landmark-issue-warnings-jeddah-port",
+      "published_at": "2026-12-14T18:16:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     },
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12150041-04",
+    "title": "קרבות ותקיפות אוויריות מוגברות במחוז תעז",
+    "summary": "קרבות עזים מתנהלים בין כוחות הממשלה הנתמכים על ידי סעודיה לבין החות'ים באזור תעז, לצד תקיפות אוויריות של הקואליציה ממערב וממזרח לעיר.",
+    "axis": "פנים-תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T07:25:26+00:00",
+    "last_update_at": "2026-12-14T20:17:31+00:00",
+    "what_is_not_verified": "היקף הנפגעים המדויק בכל הצדדים בעיר תעז",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
+      "published_at": "2026-12-14T20:17:31+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-target-riyadh-landmark-issue-warnings-jeddah-port",
+      "published_at": "2026-12-14T18:16:23+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-backed-yemeni-government-says-it-struck-houthi-positions-west-taiz",
+      "published_at": "2026-12-14T15:54:57+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/after-iran-hits-kuwait-trump-warns-will-finish-war",
+      "published_at": "2026-12-14T07:25:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12150041-05",
+    "title": "הפגזת החות'ים בתעז שגרמה למותן של נשים ופציעת אזרחים",
+    "summary": "שתי נשים נהרגו וחמישה אזרחים ובהם ילדים נפצעו בעקבות הפגזה של החות'ים בעיר תעז.",
+    "axis": "פנים-תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T14:15:48+00:00",
+    "last_update_at": "2026-12-14T14:15:48+00:00",
+    "what_is_not_verified": "אין אימות בלתי תלוי להודעת סוכנות הידיעות בתימן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157721",
+      "published_at": "2026-12-14T14:15:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12150041-06",
+    "title": "מבצעים צבאיים נגד החות'ים ופגיעה בפעילים",
+    "summary": "הצבא התימני ביצע מעל אלף פעולות נגד יעדי חות'ים ונטרל מאות פעילים ומפקדים של הארגון.",
+    "axis": "פנים-תימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T16:13:52+00:00",
+    "last_update_at": "2026-12-14T16:13:52+00:00",
+    "what_is_not_verified": "מספרי הנפגעים וההיקף מבוססים על הודעת צבא תימן בלבד ללא אימות חיצוני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157728",
+      "published_at": "2026-12-14T16:13:52+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12150041-07",
+    "title": "דיווחים על שימוש בחימוש בריטי בתקיפת מתקן כליאה בצעדה",
+    "summary": "ממצאים מזירת תקיפה אווירית של הקואליציה בראשות סעודיה על מתקן מעצר בצעדה מצביעים על שימוש אפשרי במערכת הנחיה בריטית מסוג פייבוויי 4, באירוע שבו נהרגו עשרות אנשים.",
+    "axis": "פנים-תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T05:00:25+00:00",
+    "last_update_at": "2026-12-15T00:33:48+00:00",
+    "what_is_not_verified": "אימות עצמאי מלא של זהות החימוש והאחריות המשפטית של יצרנית הנשק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+      "published_at": "2026-12-15T00:33:48+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/uk-made-munition-apparently-used-saudi-airstrike-killed-57-yemen",
+      "published_at": "2026-12-14T14:43:43+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+      "published_at": "2026-12-14T05:00:25+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צעדה, תימן",
+      "lat": 16.9409,
+      "lon": 43.763
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12150041-08",
+    "title": "קריאת יורש העצר הסעודי להגנה על נתיבי השיט במצר באב אל-מנדב",
+    "summary": "בנאומו בפסגת מנהיגי הכלכלות קרא מוחמד בן סלמאן לקהילה הבינלאומית להבטיח את חופש השיט ואבטחת המעברים הימיים, בייחוד מצר באב אל-מנדב ומצר הורמוז, לנוכח איומי החות'ים.",
+    "axis": "הים האדום ומצרי באב אל-מנדב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T17:12:35+00:00",
+    "last_update_at": "2026-12-14T19:24:55+00:00",
+    "what_is_not_verified": "מהות הצעדים המבצעיים שיינקטו בפועל על ידי המדינות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/saudi-crown-prince-urges-g20-secure-key-shipping-lanes-houthi-threats-mount",
+      "published_at": "2026-12-14T19:24:55+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50470",
+      "published_at": "2026-12-14T18:32:33+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-crown-prince-urges-freedom-navigation-g20",
+      "published_at": "2026-12-14T17:12:35+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "היקף הנפגעים המדויק בתקיפת מתקן המעצר בצעדה וטענות החות'ים לגבי הרוגים מקרב מועמדים לעסקת חילופי שבויים",
+   "היעד המדויק וסיבת הפיצוץ והעשן שנצפו בסמוך למגדל אל-פייסליה בריאד",
+   "נתוני צבא תימן בדבר חיסול 263 פעילים ומפקדים של החות'ים"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3221,
+    "unit": "ILS",
+    "change_pct": 0.03,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-14T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "פגיעה בנמלים ומתקנים בסעודיה בתגובה לתקיפות של הקואליציה בנמלי תימן כמו ראס עיסא"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי וביטחוני על מנהיגות סעודיה כדי להרתיע מתקיפות אוויריות ולשבש את השגרה בעורף הסעודי"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור של טילים וכלי טיס בלתי מאוישים לעבר יעדים עירוניים ותשתיות בסעודיה"
+    ]
+   },
+   {
+    "actor": "סעודיה והקואליציה",
+    "declared": [
+     "הגנה על ביטחון הממלכה, סיכול איומים אוויריים והבטחת חופש השיט במצרי באב אל-מנדב"
+    ],
+    "inferred": [
+     "בלימת התעצמות החות'ים תוך ניסיון לרתום את הקהילה הבינלאומית וארצות הברית לאבטחת המרחב הימי והיבblock היכולות החות'יות"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות בתימן לצד מאמצים דיפלומטיים להרחבת המעורבות הבינלאומית במיצרי השיט"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+    "accessed_at": "2026-12-15T00:41:43+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/saudi-crown-prince-urges-g20-secure-key-shipping-lanes-houthi-threats-mount",
+    "accessed_at": "2026-12-15T00:41:43+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+    "accessed_at": "2026-12-15T00:41:43+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+    "accessed_at": "2026-12-15T00:41:43+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-crown-prince-urges-freedom-navigation-g20",
+    "accessed_at": "2026-12-15T00:41:43+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/after-iran-hits-kuwait-trump-warns-will-finish-war",
+    "accessed_at": "2026-12-15T00:41:43+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157728",
+    "accessed_at": "2026-12-15T00:41:43+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50470",
+    "accessed_at": "2026-12-15T00:41:43+00:00"
+   }
+  ]
+ }
+}

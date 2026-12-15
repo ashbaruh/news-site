@@ -1,0 +1,510 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ac70655dd504",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 2,
+   "initial": 7
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-15T00:40:35+00:00",
+  "window": {
+   "from": "2026-12-14T00:40:35+00:00",
+   "to": "2026-12-15T00:40:35+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612150040"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה מלווה במאמצים דיפלומטיים סביב פסגת ה-G20 במיאמי, שבה נרשם עימות בין מנהיגי המערב לנשיא רוסיה שהציב תנאים חדשים להסדר שלום. במקביל הוכרז על מתווה הפסקות אש זמניות לתקופת החגים, בעוד בשטח ובמרחב הקיברנטי נמשכות פעולות איבה, מעצרי ריגול ומתקפות סייבר הדדיות. בזירה המדינית נמשכת מתיחות רבה סביב שאלת הלגיטימיות של ההנהגה בקייב והמשך הסיוע האירופי.",
+  "fronts": [
+   {
+    "name": "החזית הדיפלומטית בפסגת ה-G20",
+    "status": "חילוקי דעות עמוקים בין מנהיגי המערב לנשיא רוסיה סביב המלחמה ותנאי המשא ומתן"
+   },
+   {
+    "name": "גזרת זפוריז'יה",
+    "status": "חיכוך מבצעי וקרב גרסאות תעמולתי סביב שליטה ונוכחות במבואות העיר"
+   },
+   {
+    "name": "זירת הסייבר והלוחמה האלקטרונית",
+    "status": "מתקפות סייבר אוטומטיות מבוססות בינה מלאכותית נגד גופים אוקראיניים"
+   },
+   {
+    "name": "קו המגע הכללי",
+    "status": "היערכות להפסקות אש זמניות לרגל חגי דצמבר וינואר לצד איומי תגובה על הפרות"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12150040-01",
+    "title": "פסגת מנהיגי ה-G20 במיאמי: דיונים ועימות מול פוטין",
+    "summary": "פסגת מנהיגי ה-G20 נפתחה במיאמי תחת אירוח נשיא ארצות הברית דונלד טראמפ. נשיא רוסיה ולדימיר פוטין נאם באמצעות שיחת וידאו, הכחיש כי מדובר בפלישה, תקף את הסנקציות והציב תנאים חדשים להסכם שלום לרבות אישור הלגיטימיות של בית המשפט החוקתי באוקראינה ועריכת משאל עם. מנהיגי גרמניה, בריטניה ואיטליה גינו את התנהלותו וקראו לו לסיים את המלחמה.",
+    "axis": "דיפלומטי ובינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T09:15:49+00:00",
+    "last_update_at": "2026-12-15T00:37:54+00:00",
+    "what_is_not_verified": "היקף ההסכמות האמיתי בין הצדדים וההשלכות של ההצהרות על המשא ומתן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "published_at": "2026-12-15T00:37:54+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/15/he-doesn-t-listen-he-talks-german-chancellor-friedrich-merz-says-russian-president-vladimir-putin-logged-off-right-after-addressing-the-g20-by-video",
+      "published_at": "2026-12-14T23:38:13+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/g20-summit-exposes-divisions-among-world-leaders-on-everything-from-russias-war-to-global-economy/",
+      "published_at": "2026-12-14T23:27:21+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2235037",
+      "published_at": "2026-12-14T22:40:01+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4195232-leaders-of-eu-italy-canada-urge-putin-to-end-war-against-ukraine-at-g20-summit.html",
+      "published_at": "2026-12-14T21:38:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4195226-zelensky-thanks-leaders-who-stood-up-to-putin-and-backed-ukraine-at-g20-summit.html",
+      "published_at": "2026-12-14T21:15:00+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2235025",
+      "published_at": "2026-12-14T21:02:01+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067762/",
+      "published_at": "2026-12-14T19:52:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50472",
+      "published_at": "2026-12-14T19:51:47+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/article/22066070",
+      "published_at": "2026-12-14T19:47:36+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/byw2zoalme",
+      "published_at": "2026-12-14T19:43:38+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine",
+      "published_at": "2026-12-14T19:39:20+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067753/",
+      "published_at": "2026-12-14T18:50:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine",
+      "published_at": "2026-12-14T18:23:45+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067750/",
+      "published_at": "2026-12-14T18:23:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/",
+      "published_at": "2026-12-14T17:50:34+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T09:15:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מיאמי, ארצות הברית",
+      "lat": 25.7742,
+      "lon": -80.1936
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12150040-02",
+    "title": "הכרזה על הפסקות אש זמניות לתקופת החגים",
+    "summary": "נשיא ארצות הברית דונלד טראמפ ומשרד ההגנה הרוסי הודיעו על הפסקות אש זמניות לרגל חג המולד הקתולי, ראש השנה האזרחית וחג המולד האורתודוקסי. לפי ההודעה הרוסית, הלחימה והתקיפות יופסקו לאורך קו המגע בשלושה סבבים נפרדים בדצמבר ובינואר.",
+    "axis": "משא ומתן והפסקות אש",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T13:51:22+00:00",
+    "last_update_at": "2026-12-14T22:40:01+00:00",
+    "what_is_not_verified": "האם אוקראינה אישרה באופן רשמי ומחייב את הפסקת האש וכיצד תיאכף בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2235037",
+      "published_at": "2026-12-14T22:40:01+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067762/",
+      "published_at": "2026-12-14T19:52:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+      "published_at": "2026-12-14T18:54:11+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067753/",
+      "published_at": "2026-12-14T18:50:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067750/",
+      "published_at": "2026-12-14T18:23:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067741/",
+      "published_at": "2026-12-14T17:47:00+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-14T16:23:19+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50463",
+      "published_at": "2026-12-14T13:51:22+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12150040-03",
+    "title": "מעצר חייל אוקראיני בחשד לריגול לטובת רוסיה במחוז קייב",
+    "summary": "שירות הביטחון האוקראיני עצר חייל בחשד שהעביר מידע וסייע לכוון פגיעות רוסיות נגד מיקומי יחידת מערכות כלי טיס בלתי מאוישים של צבא אוקראינה.",
+    "axis": "פנים וביטחון באוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T23:33:00+00:00",
+    "last_update_at": "2026-12-14T23:33:00+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת שנגרמה כתוצאה מפעילות החייל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_ssu",
+      "url": "https://www.ukrinform.net/rubric-crime/4194999-ssu-uncovers-russian-mole-afu-who-helped-target-drone-operators.html",
+      "published_at": "2026-12-14T23:33:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12150040-04",
+    "title": "מתקפת סייבר מבוססת בינה מלאכותית נגד גופי תקשורת ויעדים באוקראינה",
+    "summary": "בדיקה טכנולוגית העלתה כי האקרים השתמשו במודלי בינה מלאכותית מסחריים כדי לבצע מתקפות סייבר אוטומטיות נגד כלי התקשורת קייב אינדיפנדנט ולפחות 117 גופים נוספים תוך עקיפת מנגנוני הגנה.",
+    "axis": "סייבר וטכנולוגיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T20:47:30+00:00",
+    "last_update_at": "2026-12-14T20:47:30+00:00",
+    "what_is_not_verified": "זהות המפעילים הישירים של המתקפה והשיוך הרשמי המלא שלהם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_qurium",
+      "url": "https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/",
+      "published_at": "2026-12-14T20:47:30+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12150040-05",
+    "title": "שביית חיילים רוסים סמוך לזפוריז'יה והזמת תעמולה",
+    "summary": "המודיעין הצבאי של אוקראינה פרסם תיעוד שבו נראים ארבעה חיילים רוסים שנשבו על ידי יחידת מבצעים מיוחדים במרחק כשלושים קילומטרים מהעיר זפוריז'יה, כמענה לטענות רוסיות קודמות על נוכחות כוחותיהם בשלט הכניסה לעיר.",
+    "axis": "חזית הדרום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T19:18:00+00:00",
+    "last_update_at": "2026-12-14T19:18:00+00:00",
+    "what_is_not_verified": "הנסיבות המלאות של השבייה והתנאים שבהם צולם הסרטון",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_diu",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067759/",
+      "published_at": "2026-12-14T19:18:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12150040-06",
+    "title": "דחיית הצעת חוק בפרלמנט הרוסי לאיסור תיעוד פגיעות כטב\"מים",
+    "summary": "מועצת הדומה ברוסיה דחתה את הדיון בהצעת חוק שנועדה להטיל עונשי מאסר של עד חמש שנים וקנסות כספיים על מי שיפיץ תיעוד של תוצאות פגיעות תקיפות כטב\"מים אוקראיניות.",
+    "axis": "פנים וחקיקה ברוסיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T19:47:43+00:00",
+    "last_update_at": "2026-12-14T19:47:43+00:00",
+    "what_is_not_verified": "משך הדחייה והאם החוק יועלה מחדש להצבעה בעתיד הקרוב",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/14/days-after-putin-balked-at-jailing-people-for-posting-footage-of-ukrainian-drone-strikes-russian-lawmakers-reportedly-put-off-a-bill-that-would-do-just-that-with-prison-terms-of-up-to-five-years",
+      "published_at": "2026-12-14T19:47:43+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12150040-07",
+    "title": "תוכנית להגבלת תעבורת אינטרנט זר ברוסיה",
+    "summary": "הרשויות ברוסיה מקדמות יוזמה להטלת מכסה חודשית של חמישים גיגה-בייט לשימוש סלולרי באתרים מחוץ למדינה, כאשר מעבר למכסה יחויב בתשלום נוסף, לצד שקילת צעדים להגבלת קיבולת ערוצי התקשורת הבינלאומיים.",
+    "axis": "פנים וצנזורה ברוסיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T20:24:38+00:00",
+    "last_update_at": "2026-12-14T20:24:38+00:00",
+    "what_is_not_verified": "מועד אישור ההצעה ומתי תיכנס לתוקף בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50473",
+      "published_at": "2026-12-14T20:24:38+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12150040-08",
+    "title": "מינוי מפקד חדש למערך הטילים והארטילריה של זרוע היבשה באוקראינה",
+    "summary": "באוקראינה מונה מפקד חדש לכוחות הטילים והארטילריה של כוחות היבשה, קצין שפיקד בעבר על חטיבת ארטילריה נפרדת.",
+    "axis": "פיקוד צבאי באוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T17:24:54+00:00",
+    "last_update_at": "2026-12-14T17:24:54+00:00",
+    "what_is_not_verified": "מניעי השינוי הפיקודי והשפעתו על המערך המבצעי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-appoints-new-commander-of-ground-forces-missile-troops-and-artillery-media-reports/",
+      "published_at": "2026-12-14T17:24:54+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12150040-09",
+    "title": "דיונים בין אוקראינה לישראל בנושא החזרת ילדים",
+    "summary": "שגריר אוקראינה בישראל ונשיא מדינת ישראל דנו באפשרות להצטרפות ישראל ליוזמה שמטרתה השבת ילדים אוקראינים שגורשו או הועברו לרוסיה.",
+    "axis": "דיפלומטי ובינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T00:27:00+00:00",
+    "last_update_at": "2026-12-15T00:27:00+00:00",
+    "what_is_not_verified": "האם ישראל תצטרף רשמית ליוזמה ומה יהיה היקף מעורבותה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4195016-israel-may-join-bring-kids-back-ua-initiative-ukrainian-embassy.html",
+      "published_at": "2026-12-15T00:27:00+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מידת המחויבות וההסכמה המעשית של שני הצדדים ליישום מלא של הפסקת האש בחגים",
+   "טענות רוסיה בנוגע לפגיעה בעיתונאים על ידי כוחות אוקראיניים",
+   "טענות פוטין באשר לאיבוד הלגיטימיות של המוסדות המשפטיים והשלטוניים באוקראינה",
+   "אמיתות תצלומי התעמולה הרוסיים בדבר הגעה לשלט הכניסה של זפוריז'יה",
+   "הנתונים שהציג קנצלר גרמניה בדבר 700 אלף נפגעים לצבא רוסיה והיעדר הישגים טריטוריאליים"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0754,
+    "unit": "USD",
+    "change_pct": -0.61,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-14T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "דרישה לאישור הלגיטימיות של בית המשפט החוקתי וההנהגה בקייב כתנאי לשיחות",
+     "הפסקת הסנקציות הכלכליות שהוטלו על ידי מדינות המערב",
+     "קיום משאל עם באוקראינה לצורך הגעה להסכם שלום"
+    ],
+    "inferred": [
+     "משיכת זמן ודחיית תהליכי משא ומתן ממשיים",
+     "העמקת השליטה והצנזורה במידע ובתעבורת האינטרנט הפנימית"
+    ],
+    "forecast": [
+     "המשך שימוש בהפסקות אש נקודתיות לצרכים טקטיים ותקשורתיים תוך הצבת תנאים נוקשים לכל הסדר קבוע"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "השגת שלום צודק וסיום המלחמה ללא כניעה לדרישות הרוסיות",
+     "השבת ילדים שהועברו וגורשו לשטחי רוסיה",
+     "חיזוק התמיכה הבינלאומית והגברת הלחץ המדיני והסנקציות על מוסקבה"
+    ],
+    "inferred": [
+     "שמירה על הלגיטימיות השלטונית והתנגדות לניסיונות רוסיה לפגוע בה",
+     "הגנה על תשתיות מפתח ומערכי כטב\"מים מפני ריגול ומתקפות סייבר"
+    ],
+    "forecast": [
+     "המשך מאמץ בלימה בחזיתות השונות לצד ניסיונות לגייס ערבויות ביטחוניות נוספות ממדינות אירופה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-15T00:40:35+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine",
+    "accessed_at": "2026-12-15T00:40:35+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/article/22066070",
+    "accessed_at": "2026-12-15T00:40:35+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/ukraine-appoints-new-commander-of-ground-forces-missile-troops-and-artillery-media-reports/",
+    "accessed_at": "2026-12-15T00:40:35+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/14/days-after-putin-balked-at-jailing-people-for-posting-footage-of-ukrainian-drone-strikes-russian-lawmakers-reportedly-put-off-a-bill-that-would-do-just-that-with-prison-terms-of-up-to-five-years",
+    "accessed_at": "2026-12-15T00:40:35+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067759/",
+    "accessed_at": "2026-12-15T00:40:35+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2235037",
+    "accessed_at": "2026-12-15T00:40:35+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50473",
+    "accessed_at": "2026-12-15T00:40:35+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4195016-israel-may-join-bring-kids-back-ua-initiative-ukrainian-embassy.html",
+    "accessed_at": "2026-12-15T00:40:35+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/byw2zoalme",
+    "accessed_at": "2026-12-15T00:40:35+00:00"
+   }
+  ]
+ }
+}

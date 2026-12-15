@@ -1,0 +1,479 @@
+{
+ "status": "draft",
+ "received_sha256_12": "29a85e97519d",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "verified": 1,
+   "shared_root": 3,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-15T00:43:01+00:00",
+  "window": {
+   "from": "2026-12-14T00:43:01+00:00",
+   "to": "2026-12-15T00:43:01+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612150043"
+  },
+  "summary": "בגזרה הצפונית חלה עליית מדרגה צבאית בעקבות תקיפת צה\"ל נגד תשתיות תת-קרקעיות של חיזבאללה בבקעת הלבנון, הראשונה בחסות הממשלה החדשה בישראל. בתוך לבנון מחריף העימות הפנימי בין מוסדות השלטון המנסים להגביל את נשק חיזבאללה לבין תומכי הארגון החוסמים מוקדי שלטון ותחבורה. במקביל, בסוריה פועל השלטון לביסוס ריבונותו באמצעות מעצר בכירי דאעש והסדרת מעמד הכורדים, תוך בחינת חידוש שיחות ביטחון עקיפות מול ישראל בתיווך אמריקאי.",
+  "fronts": [
+   {
+    "name": "ישראל - חיזבאללה / לבנון",
+    "status": "מתיחות גבוהה עקב חידוש תקיפות ישראליות בעומק הבקאע למניעת שיקום מערכי האמל\"ח"
+   },
+   {
+    "name": "לבנון - פנים",
+    "status": "משבר שלטוני והפגנות מחאה של חיזבאללה ושותפיו סביב סוגיית פירוק הנשק והברחות"
+   },
+   {
+    "name": "ישראל - סוריה",
+    "status": "היתכנות למגעים ביטחוניים בחסות אמריקאית על בסיס הסכמי העבר"
+   },
+   {
+    "name": "סוריה - פנים / טרור",
+    "status": "פעילות ביטחונית נגד תאי דאעש וצעדים שלטוניים לרישום אזרחי של האוכלוסייה הכורדית"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12150043-01",
+    "title": "תקיפות אוויריות ישראליות נגד יעדי חיזבאללה בבקעת הלבנון",
+    "summary": "מטוסי קרב תקפו אתרים תת-קרקעיים ששימשו לאחסון אמצעי לחימה ובעבר לייצור טילים במרחב הבקאע. בצה\"ל מסרו כי הפעולה בוצעה לאחר שזוהתה פעילות חמושים וכי התקבלו דיווחים מתושבים מקומיים, בעוד כלי תקשורת ציינו כי זו תקיפה ראשונה שאושרה על ידי הממשלה החדשה בישראל.",
+    "axis": "ישראל - לבנון / חיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T20:51:42+00:00",
+    "last_update_at": "2026-12-14T23:09:17+00:00",
+    "what_is_not_verified": "היקף הנזק והנפגעים בתקיפות באזור הבקאע אינם ידועים בוודאות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25839",
+      "published_at": "2026-12-14T21:32:51+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/bkvaxyalme",
+      "published_at": "2026-12-14T23:09:17+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-lebanons-bekaa-first-time-september",
+      "published_at": "2026-12-14T22:34:48+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/defense/article/22066626",
+      "published_at": "2026-12-14T21:47:36+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135290",
+      "published_at": "2026-12-14T21:36:25+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1398767",
+      "published_at": "2026-12-14T21:34:32+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1398760",
+      "published_at": "2026-12-14T21:15:10+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50474",
+      "published_at": "2026-12-14T21:10:03+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95349",
+      "published_at": "2026-12-14T20:51:42+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12150043-02",
+    "title": "הפגנות וחסימות צירים בביירות במחאה על צעדי הממשלה נגד חיזבאללה",
+    "summary": "תומכי חיזבאללה והמפלגה הסורית הסוציאלית-לאומית חסמו כבישים מרכזיים בביירות וסביב הבנק המרכזי ומשרד הפנים, בדרישה לעצור מהלכים ממשלתיים הנוגעים לחקירת הברחות אמצעי לחימה ולפירוק הארגון מנשקו.",
+    "axis": "לבנון - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T12:56:13+00:00",
+    "last_update_at": "2026-12-14T19:26:28+00:00",
+    "what_is_not_verified": "מידת הפגיעה הכלכלית בפועל בפעילות מוסדות הפיננסים בלבנון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/162982/",
+      "published_at": "2026-12-14T19:26:28+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/hezbollah-protesters-block-roads-near-lebanons-central-bank",
+      "published_at": "2026-12-14T17:14:10+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/972489/from-roadblocks-to-state-institutions-hezbollah-expands-protest-campai/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972489",
+      "published_at": "2026-12-14T15:15:00+00:00"
+     },
+     {
+      "source_id": "src_alma",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://israel-alma.org/from-fighting-against-israel-to-protests-against-the-lebanese-government-the-syrian-social-nationalist-party-mobilizes-alongside-hezbollah/",
+      "published_at": "2026-12-14T12:56:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12150043-03",
+    "title": "מעצר בכיר בארגון המדינה האסלאמית בסוריה",
+    "summary": "כוחות הביטחון בסוריה לכדו במחוז א-רקה את סלימאן אל-עקאל, פעיל בכיר שהיה מקורב למנהיג הארגון לשעבר אבו בכר אל-בגדאדי והיה מעורב בפעולות הברחה של הנהגת הארגון ובמעשי טרור נוספים.",
+    "axis": "סוריה - פנים / לחימה בטרור",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-14T21:36:36+00:00",
+    "last_update_at": "2026-12-14T23:00:02+00:00",
+    "what_is_not_verified": "פרטי המבצע המלאים ומיקום מעצרו המדויק בעת הפשיטה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syria-says-captured-leader-close-former-jihadist-chief-baghdadi",
+      "published_at": "2026-12-14T21:36:36+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/us-congratulates-syria-on-capture-of-senior-isis-operative/4159203",
+      "published_at": "2026-12-14T23:00:02+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "א-רקה, סוריה",
+      "lat": 35.9497,
+      "lon": 39.0089
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12150043-04",
+    "title": "יוזמה אמריקאית לבחינת חידוש שיחות ביטחון בין ישראל לסוריה",
+    "summary": "השליח האמריקאי בארק הצביע על הזדמנות לחידוש המגעים הביטחוניים בין ירושלים לדמשק, כאשר ההנהגה בסוריה מדגישה כי כל סיכום יחייב הבטחת ריבונות ושמירה על הסכם הפרדת הכוחות משנת 1974.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T20:51:35+00:00",
+    "last_update_at": "2026-12-14T20:51:35+00:00",
+    "what_is_not_verified": "קיומן של שיחות ישירות בפועל בין המדינות או לוחות זמנים להתנעתן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/americas/us-envoy-barrack-sees-opportunity-to-revive-syria-israel-security-talks/4159067",
+      "published_at": "2026-12-14T20:51:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12150043-05",
+    "title": "התקדמות משפטית בחקירת פיצוץ נמל ביירות",
+    "summary": "השופט החוקר טארק ביטאר חידש את ההליכים וזימן עשרות אישים, כולל פוליטיקאים וקציני ביטחון בכירים בעבר, לקראת גיבוש כתב אישום בנוגע לאסון בנמל.",
+    "axis": "לבנון - פנים / משפט",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T14:55:00+00:00",
+    "last_update_at": "2026-12-14T21:30:34+00:00",
+    "what_is_not_verified": "המועד הסופי לפרסום כתב האישום והיענות הבכירים לצווי הזימון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
+      "published_at": "2026-12-14T21:30:34+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
+      "published_at": "2026-12-14T20:46:57+00:00"
+     },
+     {
+      "source_id": "src_lbci",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/972517/six-years-after-beirut-port-blast-judicial-investigator-takes-new-step/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972517",
+      "published_at": "2026-12-14T14:55:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12150043-06",
+    "title": "הצעת החלטה צרפתית לשינוי מנדט כוח יוניפי\"ל",
+    "summary": "צרפת הפיצה טיוטת החלטה במועצת הביטחון של האו\"ם שתאפשר לכוח הבינלאומי להמשיך בפעילויות מצומצמות כגון פינוי מוקשים במהלך תקופת נסיגתו מדרום לבנון, לאחר התאמות עקב הסתייגות ארצות הברית.",
+    "axis": "ישראל - לבנון / מועצת הביטחון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-11T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T17:34:15+00:00",
+    "last_update_at": "2026-12-14T17:34:15+00:00",
+    "what_is_not_verified": "הנוסח הסופי שיאושר בהצבעה במועצת הביטחון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/france-seeks-un-vote-week-reduced-lebanon-peacekeeper-role",
+      "published_at": "2026-12-14T17:34:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום לבנון, לבנון",
+      "lat": 33.2481,
+      "lon": 35.5119
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12150043-07",
+    "title": "השלמת שלב שני בהענקת אזרחות סורית לתושבים כורדים",
+    "summary": "משרד הפנים בסוריה הודיע על סיום שלב אימות הפרטים והראיונות עבור אלפי פונים כורדים, כחלק מיישום צו נשיאותי שמטרתו להסדיר את מעמדם ולבטל אפליה רבת שנים.",
+    "axis": "סוריה - פנים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-14T18:53:07+00:00",
+    "last_update_at": "2026-12-14T18:53:07+00:00",
+    "what_is_not_verified": "מספרם הסופי של מקבלי האזרחות בתום השלב הבא בבדיקות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_6bd456e241a116ae",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-completes-second-phase-of-citizenship-process-for-kurds/",
+      "published_at": "2026-12-14T18:53:07+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים והיקף הנזק הממשי שנגרם בתקיפות חיל האוויר בבקעת הלבנון",
+   "האם מתקיימים מגעים רשמיים בפועל בין נציגי ישראל לסוריה",
+   "עומק הפגיעה הכלכלית ביציבות הלירה הלבנונית בעקבות חסימת סניפי הבנק המרכזי",
+   "זהות כלל האישים שייחקרו בצווי הזימון בפרשת פיצוץ נמל ביירות"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3221,
+    "unit": "ILS",
+    "change_pct": 0.03,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-14T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "סיכול ניסיונות השיקום וההתעצמות הצבאית של חיזבאללה",
+     "מניעת איומים על אזרחי המדינה וכוחותיה תוך מחויבות להסכמים"
+    ],
+    "inferred": [
+     "הפגנת נחישות מבצעית של הממשלה החדשה לפעול בעומק לבנון",
+     "שימור חופש הפעולה הצבאי וקטיעת צירי הברחות אמל\"ח"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות בלבנון על כל זיהוי של פעילות צבאית באתרי חיזבאללה"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "התנגדות לצעדי הממשלה הלבנונית נגד נשק הארגון ודחיית ההגדרות של הברחת אמל\"ח",
+     "המשך ההתנגדות לנוכחות הישראלית"
+    ],
+    "inferred": [
+     "הפעלת לחץ אזרחי ופוליטי למניעת שלילת הלגיטימציה של נשק הארגון",
+     "שיקום מערכי ייצור הטילים וההתבססות התת-קרקעית"
+    ],
+    "forecast": [
+     "החרפת צעדי המחאה והחסימות בלבנון אם ימשכו ההליכים המשפטיים נגד הארגון"
+    ]
+   },
+   {
+    "actor": "ממשלת סוריה",
+    "declared": [
+     "שמירה על הריבונות הלאומית וכיבוד הסכם הפרדת הכוחות מ-1974",
+     "חיסול תשתיות טרור של דאעש והענקת זכויות אזרחיות לאוכלוסייה הכורדית"
+    ],
+    "inferred": [
+     "חתירה להכרה בינלאומית ולחיזוק התיאום מול ארצות הברית",
+     "חיזוק המשילות המרכזית על פני כלל מחוזות המדינה"
+    ],
+    "forecast": [
+     "המשך בדיקת התנאים לחידוש ערוצי שיח ביטחוניים מול ישראל"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "ריכוז כלל ההחלטות הצבאיות והביטחוניות בידי מוסדות המדינה הבלעדיים",
+     "מיצוי חקירות הברחת הנשק ופיצוץ נמל ביירות בבתי המשפט"
+    ],
+    "inferred": [
+     "עמידה בלחץ בינלאומי לפירוק מליציות תמורת סיוע כלכלי ומדיני",
+     "מניעת הידרדרות לעימות פנים-לבנוני אלים"
+    ],
+    "forecast": [
+     "קושי מתמשך באכיפת ההחלטות לפירוק נשק מול התנגדות רחוב עזה של חיזבאללה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/from-fighting-against-israel-to-protests-against-the-lebanese-government-the-syrian-social-nationalist-party-mobilizes-alongside-hezbollah/",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/162982/",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/americas/us-envoy-barrack-sees-opportunity-to-revive-syria-israel-security-talks/4159067",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/syria-completes-second-phase-of-citizenship-process-for-kurds/",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/defense/article/22066626",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_lbci",
+    "url": "https://www.lbcgroup.tv/news/news-bulletin-reports/972517/six-years-after-beirut-port-blast-judicial-investigator-takes-new-step/en?src=rss&utm_campaign=rss&utm_source=Rss-articles&utm_term=Rss&utm_medium=Rss-972517",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1398760",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-lebanons-bekaa-first-time-september",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/france-seeks-un-vote-week-reduced-lebanon-peacekeeper-role",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135290",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50474",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25839",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95349",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/bkvaxyalme",
+    "accessed_at": "2026-12-15T00:43:01+00:00"
+   }
+  ]
+ }
+}
