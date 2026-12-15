@@ -4,13 +4,13 @@ window.DB.generated = {
  "boi": {
   "data": {
    "rate": 3.25,
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-15T03:17:26+00:00",
-  "fetched_at": "2026-12-15T03:17:26+00:00"
+  "checked_at": "2026-12-15T04:17:26+00:00",
+  "fetched_at": "2026-12-15T04:17:26+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T03:17:34+00:00",
-  "fetched_at": "2026-12-15T03:17:34+00:00"
+  "checked_at": "2026-12-15T04:17:36+00:00",
+  "fetched_at": "2026-12-15T04:17:36+00:00"
  },
  "av_en": {
   "data": [
@@ -79,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T03:17:34+00:00",
-  "fetched_at": "2026-12-15T03:17:34+00:00"
+  "checked_at": "2026-12-15T04:17:51+00:00",
+  "fetched_at": "2026-12-15T04:17:51+00:00"
  },
- "generated_at": "2026-12-15T03:17:34+00:00",
+ "generated_at": "2026-12-15T04:17:51+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "הצוואה של וורן באפט נחשפה: כמה תקבל אשתו ומה השאיר לעובדי ברקשייר?",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567477",
-     "date": "2026-12-14T19:40:00+00:00"
+     "title": "פוליסה ב־85% הנחה: הבליץ של הסוכנים רגע לפני שהחגיגה בביטוחי חיים נגמרת",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567408",
+     "date": "2026-12-15T03:58:00+00:00"
     },
     {
      "title": "איזנקוט התחייב: \"בתוך שנה וחצי - חמאס יפורק או יושמד\"",
@@ -98,6 +98,21 @@ window.DB.generated = {
     }
    ],
    "market": [
+    {
+     "title": "מנהל ההשקעות שמעריך: זו נקודה טובה להיכנס לשוק - אבל עם כוכבית",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567448",
+     "date": "2026-12-15T04:02:00+00:00"
+    },
+    {
+     "title": "מבסטה בשוק מחנה יהודה לרשת בשווי מעל מיליארד שקל: מי הם האחים ספיר",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567438",
+     "date": "2026-12-15T04:00:00+00:00"
+    },
+    {
+     "title": "פוליסה ב־85% הנחה: הבליץ של הסוכנים רגע לפני שהחגיגה בביטוחי חיים נגמרת",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567408",
+     "date": "2026-12-15T03:58:00+00:00"
+    },
     {
      "title": "אחרי פתיחה ירוקה: וול סטריט ננעלה בירידות חדות וחזרה לתיקון",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567281",
@@ -149,11 +164,6 @@ window.DB.generated = {
      "date": "2026-12-14T14:57:00+00:00"
     },
     {
-     "title": "הדוח שחושף: לקרפור יש גירעון של מעל מיליארד שקל בהון החוזר",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567372",
-     "date": "2026-12-14T13:45:00+00:00"
-    },
-    {
      "title": "11 הרוגים, יותר מ־1,700 פצועים: האסון בסרביה והקשר הישראלי",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567235",
      "date": "2026-12-14T12:59:00+00:00"
@@ -182,11 +192,6 @@ window.DB.generated = {
      "title": "המניה זינקה ב-1,000%: הראל משקיעה כמעט 400 מיליון שקל באל על",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567326",
      "date": "2026-12-14T08:58:00+00:00"
-    },
-    {
-     "title": "אזהרה: הופצה הודעת טקסט המתחזה לגלובס ומזמינה ל\"קבוצת מניות\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567203",
-     "date": "2026-12-14T08:08:00+00:00"
     },
     {
      "title": "אלביט זכתה בחוזה של כ-500 מיליון דולר ממשרד הביטחון הישראלי",
@@ -221,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T03:17:27+00:00",
-  "fetched_at": "2026-12-15T03:17:27+00:00"
+  "checked_at": "2026-12-15T04:17:28+00:00",
+  "fetched_at": "2026-12-15T04:17:28+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T03:17:28+00:00",
-  "fetched_at": "2026-12-15T03:17:28+00:00"
+  "checked_at": "2026-12-15T04:17:28+00:00",
+  "fetched_at": "2026-12-15T04:17:28+00:00"
  },
  "tv": {
   "data": [
@@ -2621,10 +2626,9 @@ window.DB.generated = {
     "title": "אתלטיק בילבאו - בטיס"
    }
   ],
-  "ok": false,
-  "error": "HTTP Error 403: Forbidden",
-  "checked_at": "2026-12-15T03:17:28+00:00",
-  "fetched_at": "2026-12-15T02:17:18+00:00"
+  "ok": true,
+  "checked_at": "2026-12-15T04:17:30+00:00",
+  "fetched_at": "2026-12-15T04:17:30+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2775,8 +2779,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T03:17:28+00:00",
-  "fetched_at": "2026-12-15T03:17:28+00:00"
+  "checked_at": "2026-12-15T04:17:30+00:00",
+  "fetched_at": "2026-12-15T04:17:30+00:00"
  },
  "ai": {
   "data": {
@@ -2808,7 +2812,7 @@ window.DB.generated = {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 154,
+     "likes": 157,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
@@ -2843,7 +2847,7 @@ window.DB.generated = {
      "title": "ACE Music V1 Flash",
      "desc_en": "Full songs from a description and lyrics, streamed live",
      "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
-     "likes": 50,
+     "likes": 51,
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
@@ -2870,8 +2874,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T03:17:32+00:00",
-  "fetched_at": "2026-12-15T03:17:32+00:00"
+  "checked_at": "2026-12-15T04:17:35+00:00",
+  "fetched_at": "2026-12-15T04:17:35+00:00"
  },
  "abroad": {
   "data": {
@@ -3212,8 +3216,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-15T03:17:31+00:00",
-  "fetched_at": "2026-12-15T03:17:31+00:00"
+  "checked_at": "2026-12-15T04:17:33+00:00",
+  "fetched_at": "2026-12-15T04:17:33+00:00"
  },
  "idf": {
   "data": [
@@ -3245,7 +3249,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-15T03:17:31+00:00",
+  "checked_at": "2026-12-15T04:17:33+00:00",
   "fetched_at": "2026-12-15T02:17:21+00:00"
  },
  "feed_health": {
@@ -3253,44 +3257,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-14T21:00:00+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "newest": "2026-12-15T04:07:00+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-14T21:00:00+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "newest": "2026-12-15T04:02:00+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-14T21:00:00+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-14T17:53:00+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-14T22:56:00+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-14T23:26:00+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2026-12-14T22:25:00+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3302,13 +3306,13 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-11T14:59:34+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3320,23 +3324,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-14T21:02:41+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-14T19:04:45+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-13T12:27:00+00:00",
-    "seen_at": "2026-12-15T03:17:34+00:00",
+    "seen_at": "2026-12-15T04:17:51+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-15T03:17:34+00:00"
+  "checked_at": "2026-12-15T04:17:51+00:00"
  },
  "health_news": {
   "data": [
@@ -3492,7 +3496,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T03:17:31+00:00",
-  "fetched_at": "2026-12-15T03:17:31+00:00"
+  "checked_at": "2026-12-15T04:17:34+00:00",
+  "fetched_at": "2026-12-15T04:17:34+00:00"
  }
 };
