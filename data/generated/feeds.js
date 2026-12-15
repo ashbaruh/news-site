@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-15T14:17:30+00:00",
-  "fetched_at": "2026-12-15T14:17:30+00:00"
+  "checked_at": "2026-12-15T15:17:15+00:00",
+  "fetched_at": "2026-12-15T15:17:15+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,18 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T14:17:41+00:00",
-  "fetched_at": "2026-12-15T14:17:41+00:00"
+  "checked_at": "2026-12-15T15:17:29+00:00",
+  "fetched_at": "2026-12-15T15:17:29+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Shopping for a frequent flyer or long commuter? These five-star earbuds are our top pick for noise cancelling",
+    "title_he": "קניות נוסע מתמיד או נוסע ארוך? אוזניות חמישה כוכבים אלו הן הבחירה המובילה שלנו לביטול רעשים",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/headphones/wireless-earbuds/bose-qc-ultra-2nd-gen-deal-december-2026",
+    "date": "2026-12-15T14:53:45+00:00"
+   },
    {
     "title_en": "Tempting: 5 of our favourite high-end hi-fi products of 2026",
     "title_he": "מפתה: 5 ממוצרי האודיו היי-פיי היוקרתיים האהובים עלינו לשנת 2026",
@@ -69,20 +76,13 @@ window.DB.generated = {
     "translated_by": "google",
     "link": "https://www.whathifi.com/tv-home-cinema/sound-advice-live-q-and-a-this-friday-get-your-hi-fi-av-and-tv-questions-in-for-our-experts-now",
     "date": "2026-12-14T19:04:45+00:00"
-   },
-   {
-    "title_en": "Campfire Audio launches two new IEMs with characteristically bold designs, and a portable DAC with better sound customisation",
-    "title_he": "Campfire Audio משיקה שני IEMs חדשים עם עיצובים נועזים אופייניים, ו-DAC נייד עם התאמה אישית טובה יותר של סאונד",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/headphones/wired-earbuds/campfire-audio-launches-two-new-iems-with-characteristically-bold-designs-and-a-portable-dac-with-better-sound-customisation",
-    "date": "2026-12-14T16:28:14+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T14:17:41+00:00",
-  "fetched_at": "2026-12-15T14:17:41+00:00"
+  "checked_at": "2026-12-15T15:17:30+00:00",
+  "fetched_at": "2026-12-15T15:17:30+00:00"
  },
- "generated_at": "2026-12-15T14:17:41+00:00",
+ "generated_at": "2026-12-15T15:17:30+00:00",
  "globes": {
   "data": {
    "top": [
@@ -98,6 +98,11 @@ window.DB.generated = {
     }
    ],
    "market": [
+    {
+     "title": "אורקל עקפה את התחזיות. אבל ממה המשקיעים מודאגים?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567507",
+     "date": "2026-12-15T14:35:00+00:00"
+    },
     {
      "title": "הנושא החם הראשון של ועדת הכספים החדשה: הנפקת תע\"א",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567537",
@@ -147,11 +152,6 @@ window.DB.generated = {
      "title": "הרצוג התראיין ל־BBC. עכשיו הרשת נדרשת לספק הסברים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567509",
      "date": "2026-12-15T10:23:00+00:00"
-    },
-    {
-     "title": "אורקל עקפה את התחזיות. אבל ממה המשקיעים מודאגים?",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567507",
-     "date": "2026-12-15T09:27:00+00:00"
     },
     {
      "title": "מנהל ההשקעות שמזהיר מהאפיק שימחק לכם את התשואה בתיק",
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T14:17:32+00:00",
-  "fetched_at": "2026-12-15T14:17:32+00:00"
+  "checked_at": "2026-12-15T15:17:17+00:00",
+  "fetched_at": "2026-12-15T15:17:17+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T14:17:32+00:00",
-  "fetched_at": "2026-12-15T14:17:32+00:00"
+  "checked_at": "2026-12-15T15:17:18+00:00",
+  "fetched_at": "2026-12-15T15:17:18+00:00"
  },
  "tv": {
   "data": [
@@ -2683,8 +2683,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T14:17:33+00:00",
-  "fetched_at": "2026-12-15T14:17:33+00:00"
+  "checked_at": "2026-12-15T15:17:20+00:00",
+  "fetched_at": "2026-12-15T15:17:20+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2835,8 +2835,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T14:17:33+00:00",
-  "fetched_at": "2026-12-15T14:17:33+00:00"
+  "checked_at": "2026-12-15T15:17:20+00:00",
+  "fetched_at": "2026-12-15T15:17:20+00:00"
  },
  "ai": {
   "data": {
@@ -2850,15 +2850,15 @@ window.DB.generated = {
     },
     {
      "source": "Google",
-     "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-     "date": "2026-12-15T14:00:00+00:00",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+     "date": "2026-12-15T15:00:00+00:00",
      "launch": false,
-     "title_en": "3 things we learned from 60 million AI interactions",
-     "title_he": "3 דברים שלמדנו מ-60 מיליון אינטראקציות בינה מלאכותית",
+     "title_en": "How scientists really use AI, according to new data",
+     "title_he": "כיצד מדענים באמת משתמשים בבינה מלאכותית, על פי נתונים חדשים",
      "translated_by": "google"
     }
    ],
-   "candidates": 10,
+   "candidates": 12,
    "failed_sources": [
     "Anthropic"
    ],
@@ -2867,7 +2867,7 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 825,
+     "likes": 826,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2930,18 +2930,27 @@ window.DB.generated = {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 479,
+     "likes": 481,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T14:17:40+00:00",
-  "fetched_at": "2026-12-15T14:17:40+00:00"
+  "checked_at": "2026-12-15T15:17:29+00:00",
+  "fetched_at": "2026-12-15T15:17:29+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "\"זה סולומון שהחתמנו\": השיחות עם פארקר והמפנה",
+     "link": "https://www.one.co.il/Article/541796.html?ref=rss",
+     "date": "2026-12-15T14:24:00+00:00",
+     "source": "ONE",
+     "players": [
+      "מנור סולומון"
+     ]
+    },
     {
      "title": "\"הרגע הגדול של אוריין גורן נמצא ממש מעבר לפינה\"",
      "link": "https://sports.walla.co.il/item/3879581",
@@ -3063,15 +3072,6 @@ window.DB.generated = {
      "title": "דני אבדיה שוב הצטיין, פורטלנד בעטה בדלי ורשמה הפסד שלישי ברציפות",
      "link": "https://sports.walla.co.il/item/3879302",
      "date": "2026-12-13T06:26:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דני אבדיה"
-     ]
-    },
-    {
-     "title": "ענק: דני אבדיה נבחר לחמישיית הטורניר בגביע ה-NBA",
-     "link": "https://sports.walla.co.il/item/3879288",
-     "date": "2026-12-12T21:48:00+00:00",
      "source": "וואלה",
      "players": [
       "דני אבדיה"
@@ -3278,8 +3278,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-15T14:17:36+00:00",
-  "fetched_at": "2026-12-15T14:17:36+00:00"
+  "checked_at": "2026-12-15T15:17:24+00:00",
+  "fetched_at": "2026-12-15T15:17:24+00:00"
  },
  "idf": {
   "data": [
@@ -3311,7 +3311,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-15T14:17:36+00:00",
+  "checked_at": "2026-12-15T15:17:24+00:00",
   "fetched_at": "2026-12-15T13:17:28+00:00"
  },
  "feed_health": {
@@ -3319,44 +3319,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-15T14:11:00+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "newest": "2026-12-15T15:06:00+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-15T14:01:00+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-15T12:07:00+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "newest": "2026-12-15T14:35:00+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-15T10:52:00+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-15T13:42:00+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-15T14:30:00+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "newest": "2026-12-15T15:59:00+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2026-12-15T21:59:00+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3368,44 +3368,54 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-11T14:59:34+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
-    "newest": "2026-12-15T14:00:00+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "newest": "2026-12-15T15:00:00+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-15T13:50:11+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "newest": "2026-12-15T14:50:49+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-15T12:38:42+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-15T10:00:00+00:00",
-    "seen_at": "2026-12-15T14:17:41+00:00",
+    "newest": "2026-12-15T14:53:45+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-13T12:27:00+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "newest": "2026-12-15T13:40:13+00:00",
+    "seen_at": "2026-12-15T15:17:30+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-15T14:17:41+00:00"
+  "checked_at": "2026-12-15T15:17:30+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "שומעים אבל לא מבינים? כך מכשירי שמיעה יכולים לעזור בארוחת שישי",
+    "link": "https://www.walla.co.il/healthy/health-news/383965772",
+    "date": "2026-12-15T13:40:13+00:00"
+   },
+   {
+    "title": "לירית בלבן: למה הרופאים לוקחים פחות ברצינות שיעול של אישה?",
+    "link": "https://www.walla.co.il/healthy/health-news/383966128",
+    "date": "2026-12-15T12:44:23+00:00"
+   },
    {
     "title": "השנה אני באמת מתחיל: למה כל כך קשה לנו לעמוד בהחלטות לשנה החדשה?",
     "link": "https://www.walla.co.il/healthy/health-news/3879367",
@@ -3545,21 +3555,10 @@ window.DB.generated = {
     "title": "משרד הבריאות במכתב הערכה ליוסי אמבולנס על פעילותה ב\"עם כלביא\"",
     "link": "https://www.walla.co.il/healthy/health-news/383963248",
     "date": "2026-11-26T10:38:03+00:00"
-   },
-   {
-    "title": "עשיתם סקר גנטי לפני הריון? עכשיו מתברר שהיו הרבה פספוסים",
-    "link": "https://www.walla.co.il/healthy/health-news/383963231",
-    "date": "2026-11-26T09:30:03+00:00"
-   },
-   {
-    "title": "מעבר למדף: החידושים שישפיעו על שגרת הבריאות שלנו",
-    "link": "https://www.walla.co.il/healthy/health-news/383963099",
-    "date": "2026-11-26T08:58:48+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-15T14:17:36+00:00",
-  "fetched_at": "2026-12-15T12:17:25+00:00"
+  "ok": true,
+  "checked_at": "2026-12-15T15:17:24+00:00",
+  "fetched_at": "2026-12-15T15:17:24+00:00"
  }
 };
