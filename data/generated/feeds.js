@@ -9,11 +9,18 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-15T12:17:16+00:00",
-  "fetched_at": "2026-12-15T12:17:16+00:00"
+  "checked_at": "2026-12-15T13:17:23+00:00",
+  "fetched_at": "2026-12-15T13:17:23+00:00"
  },
  "animals": {
   "data": [
+   {
+    "title_en": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
+    "title_he": "אמא דינגו מסננת את הנהג כדי לעזור להציל את הגור שלה, שנקבר בחיים",
+    "translated_by": "google",
+    "link": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
+    "date": "2026-12-15T12:38:42+00:00"
+   },
    {
     "title_en": "Squirrel’s Sneak Attack on an Owl Wins 2026 Comedy Wildlife Photo Awards (LOOK)",
     "title_he": "ההתקפה החמקמקת של סנאית על ינשוף זוכה בפרס תחרות צילומי חיות הבר המצחיקים לשנת 2026 (ראו תמונה)",
@@ -34,18 +41,11 @@ window.DB.generated = {
     "translated_by": "google",
     "link": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
     "date": "2026-12-11T16:30:49+00:00"
-   },
-   {
-    "title_en": "Rangers Rescue Elephant Calf from Elephant Calf-Sized Crevice, Reuniting it with Mom",
-    "title_he": "הפקחים הצילו גור פיל מסדק בגודל של גור פיל, ואיחדו אותו עם אמא שלו",
-    "translated_by": "mymemory",
-    "link": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
-    "date": "2026-12-10T20:30:15+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T12:17:29+00:00",
-  "fetched_at": "2026-12-15T12:17:29+00:00"
+  "checked_at": "2026-12-15T13:17:30+00:00",
+  "fetched_at": "2026-12-15T13:17:30+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T12:17:29+00:00",
-  "fetched_at": "2026-12-15T12:17:29+00:00"
+  "checked_at": "2026-12-15T13:17:31+00:00",
+  "fetched_at": "2026-12-15T13:17:31+00:00"
  },
- "generated_at": "2026-12-15T12:17:29+00:00",
+ "generated_at": "2026-12-15T13:17:31+00:00",
  "globes": {
   "data": {
    "top": [
@@ -94,19 +94,24 @@ window.DB.generated = {
     {
      "title": "מהחיסולים ועד הכסף הקטארי: נחשפו הקלטות של ראש השב\"כ לשעבר רונן בר",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567485",
-     "date": "2026-12-15T09:43:00+00:00"
+     "date": "2026-12-15T12:56:00+00:00"
     }
    ],
    "market": [
     {
+     "title": "ערב הסעודית מוזילה את מחיר הנפט ומנסה לבלום את האמריקאים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567399",
+     "date": "2026-12-15T12:07:00+00:00"
+    },
+    {
+     "title": "תל אביב עוברת לאדום; מדד הבנייה קופץ, מניות הבנקים והביטוח נופלות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567434",
+     "date": "2026-12-15T12:01:00+00:00"
+    },
+    {
      "title": "ירידות שערים באירופה; החוזים העתידיים על וול סטריט ירוקים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567474",
      "date": "2026-12-15T11:50:00+00:00"
-    },
-    {
-     "title": "תל אביב מוחקת את רוב העליות; מדד הבנייה מזנק, מניות הבנקים והביטוח יורדות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567434",
-     "date": "2026-12-15T11:22:00+00:00"
     },
     {
      "title": "לראשונה אחרי עשור: רה\"מ איזנקוט הוזמן להשתתף בפורום הכלכלי העולמי בדאבוס",
@@ -209,11 +214,6 @@ window.DB.generated = {
      "date": "2026-12-14T14:57:00+00:00"
     },
     {
-     "title": "הממשלה החדשה תאשר? הוגש מתווה חדש לרכישת צים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567345",
-     "date": "2026-12-14T12:28:00+00:00"
-    },
-    {
      "title": "אחרי שנים של מתיחות: השכנה שמאותתת על התקרבות לישראל",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567343",
      "date": "2026-12-14T12:23:00+00:00"
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T12:17:18+00:00",
-  "fetched_at": "2026-12-15T12:17:18+00:00"
+  "checked_at": "2026-12-15T13:17:24+00:00",
+  "fetched_at": "2026-12-15T13:17:24+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T12:17:19+00:00",
-  "fetched_at": "2026-12-15T12:17:19+00:00"
+  "checked_at": "2026-12-15T13:17:25+00:00",
+  "fetched_at": "2026-12-15T13:17:25+00:00"
  },
  "tv": {
   "data": [
@@ -2683,8 +2683,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-15T12:17:20+00:00",
-  "fetched_at": "2026-12-15T12:17:20+00:00"
+  "checked_at": "2026-12-15T13:17:25+00:00",
+  "fetched_at": "2026-12-15T13:17:25+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2835,8 +2835,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T12:17:20+00:00",
-  "fetched_at": "2026-12-15T12:17:20+00:00"
+  "checked_at": "2026-12-15T13:17:25+00:00",
+  "fetched_at": "2026-12-15T13:17:25+00:00"
  },
  "ai": {
   "data": {
@@ -2871,11 +2871,11 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
-     "title": "Cohere Transcribe 2.0",
-     "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
-     "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 163,
-     "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
+     "title": "Ideogram 4.6",
+     "desc_en": "Ideogram 4.6 text-to-image and iterative editing",
+     "desc_he": "Ideogram 4.6 טקסט לתמונה ועריכה איטרטיבית",
+     "likes": 81,
+     "link": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6"
     },
     {
      "title": "MiniMax-H3-Image",
@@ -2885,11 +2885,11 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
-     "title": "Ideogram 4.6",
-     "desc_en": "Ideogram 4.6 text-to-image and iterative editing",
-     "desc_he": "Ideogram 4.6 טקסט לתמונה ועריכה איטרטיבית",
-     "likes": 79,
-     "link": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6"
+     "title": "Cohere Transcribe 2.0",
+     "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
+     "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
+     "likes": 164,
+     "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "title": "Kandinsky ImageSR 2.0",
@@ -2927,17 +2927,17 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
-     "title": "Полное руководство по обучению MoE (RU)",
-     "desc_en": "Русский перевод руководства HF по обучению MoE-моделей",
-     "desc_he": "תרגום רוסי של מדריך HF להדרכת מודלים של MoE",
-     "likes": 109,
-     "link": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru"
+     "title": "Earshot",
+     "desc_en": "Speech to text on your device, on its GPU",
+     "desc_he": "דיבור לטקסט במכשיר שלך, ב-GPU שלו",
+     "likes": 77,
+     "link": "https://huggingface.co/spaces/rjwittams/earshot"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-15T12:17:28+00:00",
-  "fetched_at": "2026-12-15T12:17:28+00:00"
+  "checked_at": "2026-12-15T13:17:30+00:00",
+  "fetched_at": "2026-12-15T13:17:30+00:00"
  },
  "abroad": {
   "data": {
@@ -3278,11 +3278,16 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-15T12:17:24+00:00",
-  "fetched_at": "2026-12-15T12:17:24+00:00"
+  "checked_at": "2026-12-15T13:17:28+00:00",
+  "fetched_at": "2026-12-15T13:17:28+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "הביקור הראשון של ליברמן כשר ביטחון: נפגש עם לוחמי חטיבת החשמונאים",
+    "link": "https://www.walla.co.il/news/military/383966124",
+    "date": "2026-12-15T11:46:44+00:00"
+   },
    {
     "title": "הרמטכ\"ל לפורום הפיקוד הבכיר: \"אנחנו לא מעורבים במשחק הפוליטי\"",
     "link": "https://www.walla.co.il/news/military/383966005",
@@ -3302,97 +3307,91 @@ window.DB.generated = {
     "title": "39 שנים להקמת חמאס: בצה\"ל נערכים לאפשרות של פיגועים",
     "link": "https://www.walla.co.il/news/military/383965830",
     "date": "2026-12-14T06:03:25+00:00"
-   },
-   {
-    "title": "המהפכה הלבנה בצה\"ל: כך יוצאי חיל הים כובשים את צמרת המטכ\"ל",
-    "link": "https://www.walla.co.il/news/military/383965855",
-    "date": "2026-12-14T03:49:37+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-15T12:17:24+00:00",
-  "fetched_at": "2026-12-15T11:17:34+00:00"
+  "ok": true,
+  "checked_at": "2026-12-15T13:17:28+00:00",
+  "fetched_at": "2026-12-15T13:17:28+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-15T12:09:00+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "newest": "2026-12-15T12:56:00+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-15T11:50:00+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "newest": "2026-12-15T12:01:00+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-15T11:50:00+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "newest": "2026-12-15T12:07:00+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-15T10:52:00+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-15T11:34:00+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "newest": "2026-12-15T13:42:00+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-15T13:09:00+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-15T12:09:00+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "newest": "2026-12-15T21:59:00+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-15T10:57:35+00:00",
-    "seen_at": "2026-12-15T11:17:42+00:00",
+    "newest": "2026-12-15T11:57:42+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-11T14:59:34+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-10T17:00:00+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-15T12:00:12+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
-    "newest": "2026-12-14T21:02:41+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "newest": "2026-12-15T12:38:42+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-15T10:00:00+00:00",
-    "seen_at": "2026-12-15T12:17:29+00:00",
+    "seen_at": "2026-12-15T13:17:31+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3402,7 +3401,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-15T12:17:29+00:00"
+  "checked_at": "2026-12-15T13:17:31+00:00"
  },
  "health_news": {
   "data": [
@@ -3557,8 +3556,9 @@ window.DB.generated = {
     "date": "2026-11-26T08:58:48+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-15T12:17:25+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-15T13:17:28+00:00",
   "fetched_at": "2026-12-15T12:17:25+00:00"
  }
 };
