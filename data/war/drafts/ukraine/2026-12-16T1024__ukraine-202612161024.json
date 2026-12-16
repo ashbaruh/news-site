@@ -1,0 +1,544 @@
+{
+ "status": "draft",
+ "received_sha256_12": "54b1f1f53ddd",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "shared_root": 4,
+   "initial": 5,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-16T10:24:15+00:00",
+  "window": {
+   "from": "2026-12-15T10:24:15+00:00",
+   "to": "2026-12-16T10:24:15+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612161024"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה נמשכת לאורך החזיתות בחרקוב ובזפוריז'יה, לצד חילופי מהלומות טילים עמוקות בעורף הרוסי והאוקראיני. במקביל להסלמה הצבאית, הצדדים מקיימים עסקת חילופי שבויים רחבת היקף בבלארוס בתיווך אמריקני. בזירה המדינית נרשמת מתיחות גוברת סביב היתכנות המשא ומתן להפסקת אש ולגיטימיות ההנהגות בעקבות פסגת ה-G20.",
+  "fronts": [
+   {
+    "name": "חזית חרקוב",
+    "status": "תקיפות טילים רוסיות על העיר ודיווחים על פגיעה באמל\"ח ורכבים קרביים סמוך לעיר."
+   },
+   {
+    "name": "חזית זפוריז'יה",
+    "status": "הפגזות ופצצות גולשות רוסיות, לצד פקודות פינוי חובה של יישובים סמוכים לקו המגע."
+   },
+   {
+    "name": "עורף רוסיה",
+    "status": "פגיעות טילים אוקראיניות במתקנים תעשייתיים בעומק המדינה, כולל במחוז פרם."
+   },
+   {
+    "name": "עורף אוקראינה",
+    "status": "אירועי פיצוץ חבלניים בערי עורף דוגמת אודסה ותקיפות ממושכות על תשתיות ואזרחים."
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12161024-01",
+    "title": "עסקת חילופי שבויים נרחבת בין רוסיה לאוקראינה בבלארוס",
+    "summary": "הוצאה לפועל של עסקת שחרור שבויי מלחמה בין הצדדים בתיווך אמריקני דרך בלארוס, שכוללת אלפי שבויים ומספר שלבים.",
+    "axis": "דיפלומטיה ושבויים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T11:27:21+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T11:27:21+00:00",
+    "last_update_at": "2026-12-16T10:14:40+00:00",
+    "what_is_not_verified": "המספר הכולל המדויק של המוחלפים שנוי במחלוקת קלה בין הדיווחים (3,404 או 3,408).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "published_at": "2026-12-16T10:14:40+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22077572",
+      "published_at": "2026-12-16T10:08:38+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/pressreview/2235939",
+      "published_at": "2026-12-16T10:00:01+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2236049",
+      "published_at": "2026-12-16T09:49:36+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2236041",
+      "published_at": "2026-12-16T09:47:08+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8067998/",
+      "published_at": "2026-12-16T09:16:00+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T21:32:38+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-15T17:42:03+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50486",
+      "published_at": "2026-12-15T14:17:42+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50481",
+      "published_at": "2026-12-15T11:27:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הומל, בלארוס",
+      "lat": 52.4239,
+      "lon": 31.0132
+     },
+     {
+      "name": "נובה הוטה, בלארוס",
+      "lat": 53.6867,
+      "lon": 25.573
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12161024-02",
+    "title": "פגיעת טיל אוקראיני במפעל בעיר פרם ברוסיה",
+    "summary": "טיל ששוגר על ידי כוחות אוקראינה פגע במבנה של מתקן תעשייתי בפרם וגרם לפציעת חמישה עובדים.",
+    "axis": "עורף רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T02:16:06+00:00",
+    "last_update_at": "2026-12-16T08:57:17+00:00",
+    "what_is_not_verified": "האם היעד המדויק שנפגע היה מפעל אבק שריפה כפי שטענו ערוצי טלגרם ופרויקטי ניטור.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/16/ukrainian-missile-strike-hits-russia-s-perm-injuring-five",
+      "published_at": "2026-12-16T08:57:17+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/",
+      "published_at": "2026-12-16T03:59:42+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50501",
+      "published_at": "2026-12-16T02:16:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פרם, רוסיה",
+      "lat": 58.0109,
+      "lon": 56.2319
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12161024-03",
+    "title": "תקיפות טילים רוסיות על חרקוב",
+    "summary": "כוחות צבא רוסיה ביצעו תקיפות טילים על מחוז קייבסקי בעיר חרקוב, שהביאו להרוג אחד ושמונה פצועים.",
+    "axis": "חזית חרקוב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T09:37:00+00:00",
+    "last_update_at": "2026-12-16T09:37:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4195789-russian-missile-strikes-on-kharkiv-kill-one-injure-eight.html",
+      "published_at": "2026-12-16T09:37:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12161024-04",
+    "title": "טענת צבא רוסיה להשמדת משאית כטב\"מים ורכבים משוריינים ליד חרקוב",
+    "summary": "גורם ביטחוני רוסי טען כי כוחות רוסיים השמידו משאית אוקראינית שהובילה רחפנים ושני רכבי קרב משוריינים מסוג קוזאק.",
+    "axis": "חזית חרקוב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T10:10:03+00:00",
+    "last_update_at": "2026-12-16T10:10:03+00:00",
+    "what_is_not_verified": "הטענה נשענת על מקור ביטחוני רוסי ללא אימות עצמאי או תיעוד מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2236069",
+      "published_at": "2026-12-16T10:10:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12161024-05",
+    "title": "פינוי חובה בעיירה קומישוואחה במחוז זפוריז'יה",
+    "summary": "רשויות מקומיות הודיעו על פינוי חובה של תושבים בעיירה קומישוואחה הסמוכה לקו החזית בשל לחימה פעילה.",
+    "axis": "חזית הדרום (זפוריז'יה)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T23:07:36+00:00",
+    "last_update_at": "2026-12-15T23:07:36+00:00",
+    "what_is_not_verified": "סתירה בין הודעת המנהל המקומי של קומישוואחה לבין המנהל המחוזי שלא ציין את העיירה מפורשות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/16/ukraine-orders-a-mandatory-evacuation-of-komyshuvakha-a-town-in-the-zaporizhzhia-region-where-a-russian-airstrike-killed-more-than-70-people-in-november",
+      "published_at": "2026-12-15T23:07:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קומישוואחה, אוקראינה",
+      "lat": 48.6403,
+      "lon": 37.4558
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12161024-06",
+    "title": "פיצוץ מכונית בעיר אודסה",
+    "summary": "נהג רכב נפצע כתוצאה מפיצוץ במכונית מסוג ב.מ.וו ברחוב ליוסטדורפסקה במחוז קייבסקי שבאודסה.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T08:50:00+00:00",
+    "last_update_at": "2026-12-16T08:50:00+00:00",
+    "what_is_not_verified": "נסיבות הפיצוץ והגורם העומד מאחוריו נתונים בחקירה משטרתית ולא אומתו סופית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_ca8752fa5ccd7ed2",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8067995/",
+      "published_at": "2026-12-16T08:50:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אודסה, אוקראינה",
+      "lat": 46.4843,
+      "lon": 30.7323
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12161024-07",
+    "title": "הצהרת זלנסקי על נכונות לפרישה בתמורה לסיום המלחמה",
+    "summary": "נשיא אוקראינה הצהיר בריאיון כי הוא מוכן להתפטר מתפקידו ולא להתמודד שוב אם הדבר יביא לסיום המלחמה ולקבלת ערבויות ביטחון.",
+    "axis": "מדיני ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T00:45:11+00:00",
+    "last_update_at": "2026-12-16T10:08:38+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22077572",
+      "published_at": "2026-12-16T10:08:38+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/16/if-the-price-is-me-i-m-ready-yesterday-zelensky-says-he-s-ready-to-resign-if-putin-ends-the-war",
+      "published_at": "2026-12-16T08:27:51+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict",
+      "published_at": "2026-12-16T00:45:11+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12161024-08",
+    "title": "חשיפת רשת רוסית לגיוס זרים ללחימה באמצעות בינה מלאכותית",
+    "summary": "חברות טכנולוגיה מערביות חשפו כי חברת מחשוב ממוסקבה השתמשה בכלי בינה מלאכותית מערביים כדי לגייס אזרחים זרים לצבא רוסיה.",
+    "axis": "גיוס וכוח אדם",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T02:34:56+00:00",
+    "last_update_at": "2026-12-16T09:47:21+00:00",
+    "what_is_not_verified": "הנתונים על מספר הנענים והמגויסים בפועל מבוססים על הערכות החברות החוקרות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/16/a-russian-it-firm-used-chatgpt-and-claude-to-recruit-foreigners-for-the-war-in-ukraine-it-barely-recruited-anyone-and-ended-up-getting-scammed-itself",
+      "published_at": "2026-12-16T09:47:21+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/",
+      "published_at": "2026-12-16T02:34:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12161024-09",
+    "title": "הצטרפות בלגיה לקואליציה האירופית נגד טילים בליסטיים",
+    "summary": "בלגיה השתתפה לראשונה במפגש הקואליציה האירופית להגנה מפני טילים בליסטיים שנערך בפריז למען אוקראינה.",
+    "axis": "סיוע צבאי וקואליציות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T08:00:00+00:00",
+    "last_update_at": "2026-12-16T08:00:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4195747-belgium-joins-antiballistic-coalition-for-ukraine.html",
+      "published_at": "2026-12-16T08:00:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פריז, צרפת",
+      "lat": 48.8535,
+      "lon": 2.3484
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12161024-10",
+    "title": "השמטת המלחמה באוקראינה מהצהרת הסיכום של פסגת ה-G20",
+    "summary": "מנהיגי פסגת ה-G20 במיאמי אימצו הצהרת סיכום שלא כללה כל אזכור למלחמה בין רוסיה לאוקראינה, חרף דיונים נרחבים בנושא במהלך הפסגה.",
+    "axis": "זירה בין-לאומית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T08:47:00+00:00",
+    "last_update_at": "2026-12-16T09:02:45+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/16/g20-summit-s-final-declaration-omits-any-mention-of-russia-s-war-against-ukraine",
+      "published_at": "2026-12-16T09:02:45+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8067994/",
+      "published_at": "2026-12-16T08:47:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מיאמי, ארצות הברית",
+      "lat": 25.7742,
+      "lon": -80.1936
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת רוסיה על השמדת משאית רחפנים ושני משורייני קוזאק במחוז חרקוב.",
+   "הדיווחים הלא רשמיים כי היעד שהותקף בפרם הוא מפעל לייצור אבק שריפה.",
+   "הנתון המדויק לגבי סך השבויים המשתחררים בעסקה (3,404 לעומת 3,408).",
+   "ההיקף המדויק של יישובי הפינוי בזפוריז'יה והכללת קומישוואחה בהנחיות הרשמיות של המחוז.",
+   "נסיבות פיצוץ הרכב הממולכד באודסה והקשר הישיר שלו לפעילות חבלה רוסית.",
+   "נתוני המטה הכללי של צבא אוקראינה על אבדות הכוחות הרוסיים."
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0733,
+    "unit": "USD",
+    "change_pct": -0.2,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-15T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "השבת כל השבויים והילדים המוחזקים בידי רוסיה לשטח המדינה.",
+     "השגת הסדר שיכלול ערבויות ביטחון מוצקות עבור המדינה."
+    ],
+    "inferred": [
+     "הפעלת לחץ צבאי על מתקנים תעשייתיים בתוך רוסיה לשיבוש מאמץ המלחמה.",
+     "שימור התמיכה והקואליציות הביטחוניות האירופיות להגנה אווירית."
+    ],
+    "forecast": [
+     "המשך דרישה לערבויות בינלאומיות מחייבות לפני כל ויתור על תפקידים שלטוניים.",
+     "החרפת התקיפות הממוקדות על תשתיות צבאיות רוסיות בעומק העורף."
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "דרישה לכינון שלטון לגיטימי באוקראינה באמצעות בחירות כתנאי להסכם שלום.",
+     "המשך הפעולות הצבאיות עד למימוש היעדים המבצעיים."
+    ],
+    "inferred": [
+     "ערעור מעמדו הבינלאומי והפנימי של נשיא אוקראינה כדי לפגוע בלגיטימיות שלטונו.",
+     "המשך שחיקת מערכי ההגנה האוקראיניים והרחבת השליטה בשטחים בחזיתות השונות."
+    ],
+    "forecast": [
+     "המשך העלאת תנאים מוקדמים פוליטיים במטרה לעכב משא ומתן מהותי.",
+     "המשך הפעלת לחץ באמצעות תקיפות ארוכות טווח נגד ערי אוקראינה."
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "דחיפה לקידום עסקת שלום מיידית בין רוסיה לאוקראינה.",
+     "תביעה מקייב לקיים בחירות לנשיאות על אף מצב המלחמה."
+    ],
+    "inferred": [
+     "הפעלת לחץ מדיני ופומבי על ההנהגה האוקראינית להתגמש לקראת שיחות.",
+     "הצגת תיווך הומניטרי מוצלח בעסקאות שבויים כמנוף למשא ומתן רחב יותר."
+    ],
+    "forecast": [
+     "המשך הגברת הלחץ הדיפלומטי על קייב לבצע צעדים פוליטיים פנימיים.",
+     "ניסיונות חוזרים לייצר הפסקות אש קצרות מועד כבסיס להסדר כולל."
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-16T10:24:15+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict",
+    "accessed_at": "2026-12-16T10:24:15+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22077572",
+    "accessed_at": "2026-12-16T10:24:15+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/",
+    "accessed_at": "2026-12-16T10:24:15+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/16/g20-summit-s-final-declaration-omits-any-mention-of-russia-s-war-against-ukraine",
+    "accessed_at": "2026-12-16T10:24:15+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8067994/",
+    "accessed_at": "2026-12-16T10:24:15+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2236069",
+    "accessed_at": "2026-12-16T10:24:15+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50501",
+    "accessed_at": "2026-12-16T10:24:15+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4195747-belgium-joins-antiballistic-coalition-for-ukraine.html",
+    "accessed_at": "2026-12-16T10:24:15+00:00"
+   }
+  ]
+ }
+}

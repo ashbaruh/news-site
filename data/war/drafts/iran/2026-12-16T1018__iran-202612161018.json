@@ -1,0 +1,415 @@
+{
+ "status": "draft",
+ "received_sha256_12": "6b44ed1b496a",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 6,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-16T10:18:07+00:00",
+  "window": {
+   "from": "2026-12-15T10:18:07+00:00",
+   "to": "2026-12-16T10:18:07+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612161018"
+  },
+  "summary": "העימות בין איראן לבין ארה\"ב וישראל מתמקד בלחץ כלכלי, מצור ימי ואיומים על תשתיות הגרעין. במצר הורמוז ובמפרץ הפרסי מתרחשות תקריות ימיות הכוללות תפיסת כלי שיט אוטונומיים אמריקאיים ופגיעות מוקשים, במקביל לאיומי תקיפה הדדיים בין טראמפ וההנהגה האיראנית. במקביל, בעיראק פועל הממשל לפירוק מיליציות המזוהות עם טהראן, בעוד ישראל ושותפותיה מעלות את רמת המוכנות הצבאית.",
+  "fronts": [
+   {
+    "name": "זירת המפרץ הפרסי ומצר הורמוז",
+    "status": "חיכוך ימי ישיר הכולל תפיסת כלים בלתי מאוישים, איומים לפריצת מצור ופגיעות מוקשים"
+   },
+   {
+    "name": "זירת הגרעין והעימות הצבאי הישיר",
+    "status": "איומי תקיפה מפורשים מצד ארה\"ב וישראל נגד אתרי גרעין, והעלאת כוננות ישראלית"
+   },
+   {
+    "name": "הזירה המדינית-כלכלית",
+    "status": "החרפת העיצומים האמריקאיים על נפט וטיסות, מול ניסיונות עקיפה איראניים"
+   },
+   {
+    "name": "זירת השלוחות בעיראק ובלבנון",
+    "status": "לחץ פנימי לפירוק כוחות פרו-איראניים בעיראק וקריאות להגבלת חיזבאללה בלבנון"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12161018-01",
+    "title": "תפיסת כלי שיט בלתי מאויש אמריקאי במצר הורמוז בידי משמרות המהפכה",
+    "summary": "חיל הים של משמרות המהפכה הודיע כי תפס כלי שיט אוטונומי בלתי מאויש שלישי של ארה\"ב מדגם קורסייר במצר הורמוז, והחרים את גופו, המכ\"ם והמצלמות שלו.",
+    "axis": "המפרץ הפרסי ומצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T17:34:01+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T17:34:01+00:00",
+    "last_update_at": "2026-12-16T08:01:37+00:00",
+    "what_is_not_verified": "אין אישור עצמאי או תגובה אמריקאית לתפיסת כלי השיט ולמספרי האבדות הנטענים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86351371/IRGC-Navy-says-it-seized-third-US-unmanned-surface-vessel-in",
+      "published_at": "2026-12-16T08:01:37+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-captures-third-us-unmanned-vessel-strait-hormuz-irgc-says",
+      "published_at": "2026-12-15T18:36:06+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135326",
+      "published_at": "2026-12-15T17:34:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12161018-02",
+    "title": "פגיעת מוקש ימי במכלית נפט במזרח מצר הורמוז",
+    "summary": "חיל הים האיראני דיווח כי מכלית נפט שחדרה לאזור מוגבל ממזרח למצר הורמוז חרף התראות מוקדמות נפגעה ממוקש ימי ועלתה באש.",
+    "axis": "המפרץ הפרסי ומצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T08:37:35+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T08:37:35+00:00",
+    "last_update_at": "2026-12-16T08:37:35+00:00",
+    "what_is_not_verified": "זהות המכלית ומצבה הנוכחי אינם מפורטים ולא אומתו ממקור חיצוני.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86351533/Tanker-catches-fire-after-striking-sea-mine-near-Strait-of-Hormuz",
+      "published_at": "2026-12-16T08:37:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12161018-03",
+    "title": "היערכות והצהרות איראניות לשבירת המצור הימי האמריקאי",
+    "summary": "בכירים ביטחוניים באיראן הצהירו כי התוכניות לפריצת המצור הימי האמריקאי מוכנות ונמצאות בביצוע, כולל מתן הוראות לצבא לפגוע בכלי שיט אמריקאיים בטווח מסוים.",
+    "axis": "המפרץ הפרסי ומצר הורמוז",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T11:12:01+00:00",
+    "last_update_at": "2026-12-16T09:38:28+00:00",
+    "what_is_not_verified": "היקף הפעולות המעשיות של שבירת המצור והאם ייושמו תקיפות בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86351625/Blockade-breaking-plans-ready-to-be-implemented-when-due-Iran-s",
+      "published_at": "2026-12-16T09:38:28+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says",
+      "published_at": "2026-12-15T20:12:37+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135310",
+      "published_at": "2026-12-15T11:12:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12161018-04",
+    "title": "איומי טראמפ בתקיפת אתר הר המכוש באיראן",
+    "summary": "נשיא ארה\"ב דונלד טראמפ הצהיר כי וושינגטון תתקוף את אתר הגרעין התת-קרקעי הר המכוש אם איראן תפעל בו, והדגיש כי לעולם לא יאפשר לה להשיג נשק גרעיני.",
+    "axis": "ארה\"ב-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T00:00:53+00:00",
+    "last_update_at": "2026-12-16T06:18:00+00:00",
+    "what_is_not_verified": "מצב הפעילות הנוכחי באתר הר המכוש והיקף ההרס הנטען במתקני הגרעין האחרים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_g20",
+      "url": "https://t.me/abualiexpress/135338",
+      "published_at": "2026-12-16T06:18:00+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_g20",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22075564",
+      "published_at": "2026-12-16T00:00:53+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12161018-05",
+    "title": "הוראת ממשלת עיראק לפרק שלוש חטיבות של גדודי חיזבאללה",
+    "summary": "ראש ממשלת עיראק הורה על פירוק שלוש חטיבות ומפקדת מבצעים של ארגון גדודי חיזבאללה הנתמך בידי איראן ועל העברת אמצעי הלחימה שלהן למדינה.",
+    "axis": "הזירה העיראקית ושלוחות איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T19:46:41+00:00",
+    "last_update_at": "2026-12-16T00:21:46+00:00",
+    "what_is_not_verified": "האם הנשק והמתקנים הועברו בפועל לרשויות המדינה בעיראק.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612169992",
+      "published_at": "2026-12-16T00:21:46+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50497",
+      "published_at": "2026-12-15T20:55:54+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraq-pm-escalates-crackdown-powerful-iran-backed-militia",
+      "published_at": "2026-12-15T19:46:41+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12161018-06",
+    "title": "פניית איראן לארגון הימאות הבינלאומי נגד כוחות ארה\"ב",
+    "summary": "איראן הודיעה כי תגיש תלונה לארגון הימאות הבינלאומי בגין שימוש לרעה של כוחות צבא ארה\"ב בערוץ רדיו ימי לשעת חירום במפרץ הפרסי.",
+    "axis": "המפרץ הפרסי ומצר הורמוז",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T09:19:07+00:00",
+    "last_update_at": "2026-12-16T09:19:07+00:00",
+    "what_is_not_verified": "מועד הגשת הפנייה הרשמית ותגובת ארגון הימאות הבינלאומי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86351587/Iran-to-take-US-misuse-of-maritime-emergency-channel-to-IMO",
+      "published_at": "2026-12-16T09:19:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "המפרץ הפרסי",
+      "lat": 36.3237,
+      "lon": 50.012
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12161018-07",
+    "title": "האשמות איראניות על פגיעת הסנקציות האמריקאיות באספקת תרופות",
+    "summary": "סגן שר החוץ של איראן האשים את ארה\"ב בהטלת עיצומים על טיסות הנושאות תרופות ומזון, וכינה צעדים אלה פשעי מלחמה.",
+    "axis": "ארה\"ב-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T20:16:52+00:00",
+    "last_update_at": "2026-12-16T10:03:18+00:00",
+    "what_is_not_verified": "היקף החסימה בפועל של משלוחי תרופות ומזון לנמלי התעופה באיראן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86351663/Iran-Sanctioning-flights-carrying-medicine-constitutes-war-crime",
+      "published_at": "2026-12-16T10:03:18+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-sanctions-blocking-food-and-medicine",
+      "published_at": "2026-12-15T20:16:52+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12161018-08",
+    "title": "מגעים ותיאום ביטחוני בין ישראל לארה\"ב בנושא האיום האיראני",
+    "summary": "שר הביטחון הישראלי שוחח עם השליח האמריקאי המיוחד סטיב ויטקוף על האיום האיראני, במקביל לדיווח על העלאת רמת המוכנות של פיקוד העורף בישראל לקראת אפשרות של תקיפה.",
+    "axis": "ישראל-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T17:24:23+00:00",
+    "last_update_at": "2026-12-16T08:52:18+00:00",
+    "what_is_not_verified": "ההחלטה הסופית לגבי תקיפה צבאית ישראלית או מועדה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "fh_dd3b82b84d1bee29",
+      "url": "https://www.maariv.co.il/breaking-news/article-1399249",
+      "published_at": "2026-12-16T08:52:18+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_dd3b82b84d1bee29",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-new-defence-minister-us-envoy-discuss-iranian-threat",
+      "published_at": "2026-12-15T17:24:23+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מידת הנזק המדויקת למתקני הגרעין האיראניים עד כה",
+   "הטענה בדבר תפיסת כלי שיט אמריקאי שלישי ומספר האבדות האמריקאיות",
+   "היקף הפגיעה של תקיפות ישראליות במשק הגז והאנרגיה באיראן",
+   "הערכות נשיא לבנון בדבר מצבו המפורק של חיזבאללה וניהולו הישיר בידי משמרות המהפכה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3565,
+    "unit": "ILS",
+    "change_pct": 1.04,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-15T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "שבירת המצור הימי האמריקאי על נמלי המדינה לפי לוח זמנים מוגדר",
+     "המשך יצוא הנפט והרחבת קשרי הסחר החלופיים חרף העיצומים",
+     "הגנה על חופש השיט ומניעת שימוש צבאי אמריקאי בערוצי חירום ימיים"
+    ],
+    "inferred": [
+     "הרתעת ארה\"ב וישראל מתקיפת אתר הר המכוש באמצעות הסלמה ימית",
+     "שמירה על השפעת השלוחות האזוריות תוך צמצום מעורבות ישירה בלבנון ובעיראק"
+    ],
+    "forecast": [
+     "המשך הטרדות ימיות ויירוט כלים אמריקאיים במפרץ הפרסי תוך הימנעות ממלחמה כוללת",
+     "הגברת המאמצים הדיפלומטיים והכלכליים מול מדינות אפריקה ורוסיה לעקיפת המצור"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "מניעה מוחלטת של השגת נשק גרעיני בידי איראן",
+     "תקיפת האתר התת-קרקעי בהר המכוש במקרה של חידוש הפעילות בו",
+     "ניתוק מקורות ההכנסה של איראן באמצעות אכיפת מצור ימי ועיצומים בינלאומיים"
+    ],
+    "inferred": [
+     "בידוד כלכלי ומדיני מלא של איראן במטרה לכפות עליה ויתורים אסטרטגיים",
+     "החלשת רשת המיליציות הפרו-איראניות במזרח התיכון באמצעות בני ברית אזוריים"
+    ],
+    "forecast": [
+     "המשך שימוש בכלים בלתי מאוישים לאיסוף מודיעין במפרץ הפרסי",
+     "הידוק שיתוף הפעולה המבצעי והמודיעיני עם ישראל וסעודיה כנגד טהראן"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת נשק גרעיני מאיראן כפי שהצהירו הדרגים המדיניים והביטחוניים",
+     "המשך תיאום אסטרטגי וביטחוני הדוק עם הממשל האמריקאי"
+    ],
+    "inferred": [
+     "היערכות עורפית ומבצעית לאפשרות של עימות צבאי ישיר ותקיפת מתקנים באיראן",
+     "פגיעה בתשתיות אסטרטגיות איראניות להעמקת הלחץ הכלכלי על המשטר"
+    ],
+    "forecast": [
+     "שמירה על כוננות גבוהה בפיקוד העורף לקראת פעולה אפשרית",
+     "קידום פגישות תיאום מדיניות-ביטחוניות בוושינגטון לגיבוש מענה לאיום האיראני"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/iraq-pm-escalates-crackdown-powerful-iran-backed-militia",
+    "accessed_at": "2026-12-16T10:18:07+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612169992",
+    "accessed_at": "2026-12-16T10:18:07+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86351663/Iran-Sanctioning-flights-carrying-medicine-constitutes-war-crime",
+    "accessed_at": "2026-12-16T10:18:07+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22075564",
+    "accessed_at": "2026-12-16T10:18:07+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1399249",
+    "accessed_at": "2026-12-16T10:18:07+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israels-new-defence-minister-us-envoy-discuss-iranian-threat",
+    "accessed_at": "2026-12-16T10:18:07+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135338",
+    "accessed_at": "2026-12-16T10:18:07+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50497",
+    "accessed_at": "2026-12-16T10:18:07+00:00"
+   }
+  ]
+ }
+}

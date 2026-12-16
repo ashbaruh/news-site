@@ -1,0 +1,472 @@
+{
+ "status": "draft",
+ "received_sha256_12": "b78422254b85",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "verified": 2,
+   "shared_root": 3,
+   "initial": 2,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-16T10:42:36+00:00",
+  "window": {
+   "from": "2026-12-15T10:42:36+00:00",
+   "to": "2026-12-16T10:42:36+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612161042"
+  },
+  "summary": "בגזרה הצפונית מתחדדת המתיחות הפנימית בלבנון סביב ניסיונות הממשלה לפרק את חזבאללה מנשקו, לצד פעילות מבצעית והפגזות צה\"ל בדרום המדינה. במקביל, הממשל החדש בסוריה ממשיך לבסס לגיטימציה וקשרים עם מדינות ערב וחברות מערביות, תוך הידוק שיתוף הפעולה הצבאי עם ערב הסעודית. בזירה האזורית מסתמן חיכוך גובר בין ישראל לטורקיה על רקע תוכניות ארצות הברית לאספקת מטוסי קרב מתקדמים לאנקרה.",
+  "fronts": [
+   {
+    "name": "דרום לבנון וגבול הצפון",
+    "status": "חיכוך מבצעי מתמשך הכולל הריסות וירי צה\"ל לצד אירועי זיהוי שגוי"
+   },
+   {
+    "name": "לבנון - הזירה הפנימית",
+    "status": "הסלמה פוליטית ואלימות רחוב בביירות סביב דרישת הממשלה לפרק את חזבאללה מנשקו"
+   },
+   {
+    "name": "סוריה - שיקום ודיפלומטיה",
+    "status": "התייצבות שלטונית, חידוש קשרים דיפלומטיים והסכמי ביטחון ותשתיות"
+   },
+   {
+    "name": "ציר ישראל - טורקיה",
+    "status": "מתיחות צפויה סביב עסקאות נשק אמריקאיות ואיזון העוצמה הצבאית"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12161042-01",
+    "title": "פעילות מבצעית וירי כוחות צה\"ל בדרום לבנון",
+    "summary": "כוחות צה\"ל ביצעו עבודות הריסה, פיצוץ חומרי נפץ סמוך לבית ספר בעיירה אל-חיאם, ירי ארטילרי ונק\"ל בדרום לבנון, ובמקביל שוגר מיירט לעבר כלי רכב צבאי של צה\"ל עקב זיהוי שגוי.",
+    "axis": "גבול ישראל-לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T22:24:30+00:00",
+    "last_update_at": "2026-12-16T10:15:37+00:00",
+    "what_is_not_verified": "היקף הנזק והנפגעים כתוצאה מהפיצוצים וההפגזות בדרום לבנון",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-carry-out-demolition-shelling-gunfire-in-southern-lebanon/4161094",
+      "published_at": "2026-12-16T10:15:37+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/trump-threatens-hit-irans-pickaxe-qatar-increases-diplomacy",
+      "published_at": "2026-12-16T07:33:00+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25843",
+      "published_at": "2026-12-15T22:24:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל-חיאם, לבנון",
+      "lat": 33.3272,
+      "lon": 35.609
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12161042-02",
+    "title": "הפגנות ועימותים אלימים בביירות על רקע ניסיונות פירוק חזבאללה מנשקו",
+    "summary": "עימותים פרצו בבירת לבנון בין כוחות הביטחון למפגינים תומכי חזבאללה, על רקע הצהרות הממשלה על כוונה לפרק את הארגון מנשקו ומחאות של סקטור החינוך להגנה על ההתנגדות.",
+    "axis": "לבנון - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T16:54:01+00:00",
+    "last_update_at": "2026-12-16T10:10:03+00:00",
+    "what_is_not_verified": "דיווחים על קבלת תשלום כספי יומי על ידי מפגינים תמורת השתתפות במהומות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/163672/",
+      "published_at": "2026-12-16T10:10:03+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T06:13:18+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T06:09:13+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50495",
+      "published_at": "2026-12-15T18:58:51+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/opinion/how-lebanon-can-confront-hezbollah-without-breaking-state",
+      "published_at": "2026-12-15T16:54:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12161042-03",
+    "title": "העברת חקירת משאית חומרי הנפץ למועצת השיפוט העליונה בלבנון",
+    "summary": "ממשלת לבנון העבירה את הטיפול בפרשת תפיסת משאית חומרי הנפץ בדהר אל-בידר למועצת השיפוט העליונה, כאשר לפי פרסומים החקירה עשויה להגיע עד למזכ\"ל חזבאללה.",
+    "axis": "לבנון - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T16:54:01+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T16:54:01+00:00",
+    "last_update_at": "2026-12-16T08:39:23+00:00",
+    "what_is_not_verified": "הכוונה הרשמית לזמן ולחקור ישירות את נעים קאסם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135347",
+      "published_at": "2026-12-16T08:39:23+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/opinion/how-lebanon-can-confront-hezbollah-without-breaking-state",
+      "published_at": "2026-12-15T16:54:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דהר אל-בידר, לבנון",
+      "lat": 33.8103,
+      "lon": 35.7619
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12161042-04",
+    "title": "עימות דיפלומטי חריף בין איראן לארצות הברית על המצב בלבנון",
+    "summary": "שר החוץ של איראן גינה בחריפות את שגריר ארצות הברית בביירות בעקבות אמירותיו נגד חזבאללה ובסיס תמיכתו, והאשים את וושינגטון באיומים ובהתערבות בוטה בענייניה הפנימיים של לבנון.",
+    "axis": "ציר ארה\"ב - איראן בלבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T21:13:32+00:00",
+    "last_update_at": "2026-12-16T10:20:04+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_14911056945e9db6",
+      "url": "https://english.almanar.com.lb/article/163682/",
+      "published_at": "2026-12-16T10:20:04+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_364545e4660fe2c1",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-us-envoy-meddling-lebanons-affairs",
+      "published_at": "2026-12-15T21:13:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12161042-05",
+    "title": "סוריה וערב הסעודית יקיימו קורסי אימון צבאי משותפים",
+    "summary": "סוריה וערב הסעודית מתכננות להשיק בקרוב אימונים צבאיים משותפים בתחומי המאבק בטרור והגנת הגבולות, במסגרת הסכם שיתוף פעולה צבאי שנחתם ביניהן.",
+    "axis": "סוריה - מדינות ערב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T10:27:35+00:00",
+    "last_update_at": "2026-12-16T10:27:35+00:00",
+    "what_is_not_verified": "התאריכים והמיקומים המדויקים שבהם ייערכו האימונים המשותפים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-saudi-arabia-to-launch-joint-military-training-courses-soon-/4161113",
+      "published_at": "2026-12-16T10:27:35+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12161042-06",
+    "title": "סוריה העניקה רישיון רשמי להפעלת שירותי אינטרנט לווייני של סטארלינק",
+    "summary": "משרד התקשורת ורשות הסדרת התקשורת בסוריה חתמו על רישיון לחברת ספייס אקס להפעלת שירותי סטארלינק ברחבי המדינה כדי לשקם את תשתיות התקשורת.",
+    "axis": "סוריה - פנים ושיקום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T12:32:23+00:00",
+    "last_update_at": "2026-12-16T00:52:02+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_7d1635b8521c7d9a",
+      "url": "https://www.newarab.com/news/syria-authorises-spacex-provide-starlink-internet-services",
+      "published_at": "2026-12-16T00:52:02+00:00"
+     },
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_7d1635b8521c7d9a",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-licenses-spacex-to-provide-starlink-internet-services/",
+      "published_at": "2026-12-15T20:15:40+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_7d1635b8521c7d9a",
+      "url": "https://t.me/alexmehacarmel/50484",
+      "published_at": "2026-12-15T12:32:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12161042-07",
+    "title": "מרוקו חידשה את הייצוג הדיפלומטי בסוריה ברמת שגריר",
+    "summary": "מלך מרוקו מינה שגריר חדש לדמשק, ובכך סיים תקופה של כארבע-עשרה שנים ללא שגריר מרוקאי בסוריה.",
+    "axis": "סוריה - מדינות ערב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-14T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T21:16:53+00:00",
+    "last_update_at": "2026-12-15T21:16:53+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_map",
+      "url": "https://english.enabbaladi.net/archives/2026/12/morocco-appoints-first-ambassador-to-syria-since-2012/",
+      "published_at": "2026-12-15T21:16:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12161042-08",
+    "title": "התרעות לחיכוך ביחסי ישראל וטורקיה ברקע עסקאות נשק אמריקאיות",
+    "summary": "גורם במשרד ההגנה האמריקאי העריך כי צפויה מתיחות משמעותית בין ישראל לטורקיה, כאשר בישראל נערכים לניסיונות בלימת אספקת מטוסי חמקן אמריקאיים לטורקיה.",
+    "axis": "ישראל - טורקיה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T23:19:09+00:00",
+    "last_update_at": "2026-12-16T10:02:55+00:00",
+    "what_is_not_verified": "מועד ומהות הצעדים המעשיים שבהם יתבטא המשבר בין המדינות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1399281",
+      "published_at": "2026-12-16T10:02:55+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/s1zaw11yzxl",
+      "published_at": "2026-12-15T23:19:09+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "ציטוטים משיחה סגורה שיוחסו לנשיא לבנון ג'וזף עאון לפיהם חזבאללה מפורק וקריסתו קרובה",
+   "דיווחים על כוונה רשמית של מועצת השיפוט הלבנונית לחקור את מזכ\"ל חזבאללה נעים קאסם",
+   "הטענה לפיה מפגינים שנעצרו במהומות בביירות קיבלו שכר יומי מחזבאללה",
+   "אופי ומועד הדרמה הצפויה בין ישראל לטורקיה כפי שטען יועץ במשרד ההגנה האמריקאי"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3565,
+    "unit": "ILS",
+    "change_pct": 1.04,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-15T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "פירוק חזבאללה מנשקו",
+     "העברת חקירות ביטחוניות חמורות להכרעת מועצת השיפוט העליונה",
+     "ביסוס ריבונות בלעדית של מוסדות המדינה על החזקת כלי נשק"
+    ],
+    "inferred": [
+     "ניצול מצוקתו של חזבאללה כדי לצמצם את אחיזתו הצבאית והפוליטית במדינה",
+     "מניעת היגררות המדינה למלחמה אזורית נוספת"
+    ],
+    "forecast": [
+     "המשך מאמצי אכיפה וחיכוך פוליטי חריף מול חזבאללה תוך זהירות מגלישה למלחמת אזרחים"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "שמירה על קיום ההתנגדות וכלי נשקה נגד כוחות צה\"ל",
+     "דחיית הלחצים והאיומים מצד ארצות הברית וממשלת לבנון"
+    ],
+    "inferred": [
+     "הפעלת כוח הרחוב ומחאות עממיות כדי להרתיע את הממשלה מנקיטת צעדים משפטיים וצבאיים נגדו",
+     "שימור רשת ההשפעה והשליטה המוניציפלית בקרב האוכלוסייה השיעית"
+    ],
+    "forecast": [
+     "המשך גיוס תומכים להפגנות בביירות והתנגדות לכל ניסיון לחקור את בכיריו"
+    ]
+   },
+   {
+    "actor": "הממשל בסוריה",
+    "declared": [
+     "שיקום תשתיות המדינה וחיבור אזורים מרוחקים לרשת האינטרנט",
+     "הידוק שיתוף הפעולה הצבאי עם מדינות ערב במאבק בטרור ובהגנת גבולות"
+    ],
+    "inferred": [
+     "השגת לגיטימציה אזורית ובינלאומית מחודשת לאחר חילופי השלטון",
+     "משיכת השקעות וטכנולוגיות מערביות לשיקום הכלכלה"
+    ],
+    "forecast": [
+     "המשך חידוש היחסים הדיפלומטיים עם מדינות נוספות וכניסת חברות זרות למשק הסורי"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "שמירה על חופש פעולה מבצעי והגנה על הגבול הצפוני",
+     "שימור היתרון הצבאי האיכותי באזור"
+    ],
+    "inferred": [
+     "מניעת התבססות מחדש של תשתיות חזבאללה סמוך לגבול בדרום לבנון",
+     "בלימה דיפלומטית של אספקת מטוסי חמקן מתקדמים לטורקיה דרך הממשל והקונגרס בארצות הברית"
+    ],
+    "forecast": [
+     "המשך אכיפה מבצעית נוקשה בדרום לבנון ופעילות מדינית מוגברת בוושינגטון סביב החימוש הטורקי"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/163682/",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/syria-saudi-arabia-to-launch-joint-military-training-courses-soon-/4161113",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/morocco-appoints-first-ambassador-to-syria-since-2012/",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1399281",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-us-envoy-meddling-lebanons-affairs",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syria-authorises-spacex-provide-starlink-internet-services",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135347",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50484",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25843",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/s1zaw11yzxl",
+    "accessed_at": "2026-12-16T10:42:36+00:00"
+   }
+  ]
+ }
+}

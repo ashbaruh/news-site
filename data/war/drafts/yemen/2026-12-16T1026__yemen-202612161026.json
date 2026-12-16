@@ -1,0 +1,359 @@
+{
+ "status": "draft",
+ "received_sha256_12": "c3ea605f50b9",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "verified": 2,
+   "shared_root": 3,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-16T10:26:05+00:00",
+  "window": {
+   "from": "2026-12-15T10:26:05+00:00",
+   "to": "2026-12-16T10:26:05+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612161026"
+  },
+  "summary": "הלחימה בזירת תימן והחות'ים מתאפיינת בהסלמה משמעותית המשלבת תקיפות אוויריות וימיות הדדיות בין החות'ים לבין סעודיה והקואליציה המקורבת לממשלת תימן. במקביל לתקיפות רקטיות וכטב\"מים לעבר שטחי סעודיה ולחימה פנימית סביב הערים תאיז ועדן, נרשמות תקריות אבטחה ימיות באזור מצר באב אל-מנדב ובחופי תימן.",
+  "fronts": [
+   {
+    "name": "חזית סעודיה-החות'ים",
+    "status": "פעילה עם שיגורי טילים וכטב\"מים לעבר סעודיה ותקיפות נגד בתימן"
+   },
+   {
+    "name": "הזירה הפנימית בתימן",
+    "status": "לחימה ומצור סביב תאיז, ועימותים סביב עדן ונמל מוחא"
+   },
+   {
+    "name": "מרחב הים האדום ובאב אל-מנדב",
+    "status": "תקריות ימיות וסיכונים לנתיבי סחר"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12161026-01",
+    "title": "יירוט טילים וכטב\"מים בסעודיה",
+    "summary": "הקואליציה בהובלת סעודיה דיווחה על יירוט טיל שייט וטיל בליסטי וכן כטב\"מים שכוון לעבר אזור הבירה ריאד.",
+    "axis": "סעודיה מול החות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T23:10:46+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T23:10:46+00:00",
+    "last_update_at": "2026-12-16T09:31:48+00:00",
+    "what_is_not_verified": "האם כל אמצעי הלחימה יורטו בהצלחה ללא נזק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_c468d64ddcd204bb",
+      "url": "https://www.newarab.com/news/saudi-arabia-intercepts-cruise-missile-launched-houthis",
+      "published_at": "2026-12-16T09:31:48+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_ba8bd743757c7cc8",
+      "url": "https://www.sabanew.net/viewstory/157821",
+      "published_at": "2026-12-16T07:33:53+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_c468d64ddcd204bb",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
+      "published_at": "2026-12-15T23:10:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12161026-02",
+    "title": "הצהרת החות'ים על תקיפות בסעודיה",
+    "summary": "החות'ים הוציאו הצהרה על ביצוע שפע פעולות צבאיות לעבר מטרות שונות בסעודיה בהן מתקני אנרגיה, נמלים ואזורים צבאיים.",
+    "axis": "סעודיה מול החות'ים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T15:13:54+00:00",
+    "last_update_at": "2026-12-15T23:10:46+00:00",
+    "what_is_not_verified": "נכונות הטענות על פגיעה במטרות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
+      "published_at": "2026-12-15T23:10:46+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
+      "published_at": "2026-12-15T17:46:11+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
+      "published_at": "2026-12-15T15:13:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     },
+     {
+      "name": "ג'ובייל, סעודיה",
+      "lat": 27.0007,
+      "lon": 49.6532
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12161026-03",
+    "title": "תקיפות סעודיות בתימן",
+    "summary": "כוחות הקואליציה תקפו מטרות בתימן, בין היתר מוקדים בעיר מוחא ובסעדה, וגרמו לנפגעים בנפש.",
+    "axis": "סעודיה מול החות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T15:13:54+00:00",
+    "last_update_at": "2026-12-15T23:10:46+00:00",
+    "what_is_not_verified": "זהות הנפגעים המדויקת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
+      "published_at": "2026-12-15T23:10:46+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
+      "published_at": "2026-12-15T15:13:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוחא, תימן",
+      "lat": 13.3179,
+      "lon": 43.2501
+     },
+     {
+      "name": "סעדה, תימן",
+      "lat": 16.9409,
+      "lon": 43.763
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12161026-04",
+    "title": "השתלטות בלתי חוקית על כלי שיט מול חופי תימן",
+    "summary": "סוכנות סחר ימי דיווחה על עלייה של אנשים בלתי מורשים על גבי אוניית צובר מדרום לנישתוט בתימן, כאשר הצוות נעל במצודה והשתלט מחדש על האונייה.",
+    "axis": "הים האדום ומצר באב אל-מנדב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T15:59:54+00:00",
+    "last_update_at": "2026-12-15T22:56:28+00:00",
+    "what_is_not_verified": "זהותם המדויקת של הפולשים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_c165fd6f59d48173",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-illegal-boarding-vessel-gulf-aden",
+      "published_at": "2026-12-15T22:56:28+00:00"
+     },
+     {
+      "source_id": "src_gcaptain",
+      "source_root_id": "fh_01de26632c3f2a4e",
+      "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel/",
+      "published_at": "2026-12-15T15:59:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נישתוט, תימן",
+      "lat": 15.8233,
+      "lon": 52.186
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12161026-05",
+    "title": "החמרת המצור והלחימה בעיר תאיז",
+    "summary": "לחימה עזה והחמרה במצור שהטילו החות'ים על העיר תאיז בתימן, המובילה לסגירת בתי ספר ופגיעה באזרחים.",
+    "axis": "הלחימה בתימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-15T15:46:34+00:00",
+    "last_update_at": "2026-12-16T07:33:00+00:00",
+    "what_is_not_verified": "היקף הנזקים המדויק במוסדות החינוך",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_bc089c7aacac0f19",
+      "url": "https://www.newarab.com/news/trump-threatens-hit-irans-pickaxe-qatar-increases-diplomacy",
+      "published_at": "2026-12-16T07:33:00+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_bc089c7aacac0f19",
+      "url": "https://www.al-monitor.com/originals/2026/12/besieged-yemeni-city-dental-student-fills-shuttered-schools",
+      "published_at": "2026-12-15T17:46:29+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_bc089c7aacac0f19",
+      "url": "https://www.sabanew.net/viewstory/157786",
+      "published_at": "2026-12-15T15:46:34+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תאיז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12161026-06",
+    "title": "תקיפת בסיס משמר החופים בעדן",
+    "summary": "כוחות החות'ים תקפו בסיס משמר חופים בעדן באמצעות כלי טיס.",
+    "axis": "הלחימה בתימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T15:13:54+00:00",
+    "last_update_at": "2026-12-15T15:13:54+00:00",
+    "what_is_not_verified": "היקף הנזק המלא בבסיס",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
+      "published_at": "2026-12-15T15:13:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עדן, תימן",
+      "lat": 12.7896,
+      "lon": 45.0285
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "ההצלחה המלאה של יירוטי כלל הטילים והכטב\"מים בשמי סעודיה",
+   "היקף הנפגעים והנזקים המדויק בכל אתר שהותקף על ידי שני הצדדים",
+   "הזהות המדויקת של הגורמים שהשתלטו על האונייה מול חופי נישתוט"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3565,
+    "unit": "ILS",
+    "change_pct": 1.04,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-15T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "פגיעה בתשתיות אסטרטגיות, כלכליות וצבאיות בסעודיה"
+    ],
+    "inferred": [
+     "הרחבת חזית העימות מול ברית סעודיה במקביל לאירועים אזוריים רחבים",
+     "הפעלת לחץ צבאי וימי באזור הים האדום ובאב אל-מנדב"
+    ],
+    "forecast": [
+     "המשך שיגורים לעבר יעדים בסעודיה",
+     "הגברת פעילות ימית מאיימת בנתיבי השיט"
+    ]
+   },
+   {
+    "actor": "סעודיה והקואליציה",
+    "declared": [
+     "יירוט והגנה על המרחב האווירי והתשתיות של המדינה",
+     "תמיכה בממשלת תימן המוכרת בינלאומית"
+    ],
+    "inferred": [
+     "בלימת התקדמות החות'ים באזורים אסטרטגיים לחופי הים האדום ובאב אל-מנדב",
+     "תגובה צבאית ישירה נגד מטרות חות'יות בתימן"
+    ],
+    "forecast": [
+     "המשך תקיפות אוויריות נגד מעוזי החות'ים בתימן",
+     "שמירה על כוננות עליונה להגנה על מתקני אנרגיה ואוכלוסייה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/besieged-yemeni-city-dental-student-fills-shuttered-schools",
+    "accessed_at": "2026-12-16T10:26:05+00:00"
+   },
+   {
+    "source_id": "src_gcaptain",
+    "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel/",
+    "accessed_at": "2026-12-16T10:26:05+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-illegal-boarding-vessel-gulf-aden",
+    "accessed_at": "2026-12-16T10:26:05+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
+    "accessed_at": "2026-12-16T10:26:05+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157786",
+    "accessed_at": "2026-12-16T10:26:05+00:00"
+   }
+  ]
+ }
+}
