@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-16T14:17:27+00:00",
-  "fetched_at": "2026-12-16T14:17:27+00:00"
+  "checked_at": "2026-12-16T15:17:21+00:00",
+  "fetched_at": "2026-12-16T15:17:21+00:00"
  },
  "animals": {
   "data": [
@@ -42,11 +42,18 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T14:17:35+00:00",
-  "fetched_at": "2026-12-16T14:17:35+00:00"
+  "checked_at": "2026-12-16T15:17:31+00:00",
+  "fetched_at": "2026-12-16T15:17:31+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Samsung's AI Sports Mode now works with more than just football – but there's a catch",
+    "title_he": null,
+    "translated_by": null,
+    "link": "https://www.whathifi.com/tv-home-cinema/televisions/samsungs-ai-sports-mode-now-works-with-more-than-just-football-but-theres-a-catch",
+    "date": "2026-12-16T14:58:45+00:00"
+   },
    {
     "title_en": "Know someone with wired headphones on their Christmas list? Our audio experts recommend this stellar Award-winning pair",
     "title_he": "מכירים מישהו עם אוזניות חוטיות ברשימת חג המולד שלהם? מומחי האודיו שלנו ממליצים על הזוג עטור הפרסים המדהים הזה",
@@ -67,20 +74,13 @@
     "translated_by": "google",
     "link": "https://www.whathifi.com/hi-fi/think-youre-an-audio-buff-put-your-knowledge-to-the-test-with-our-christmas-hi-fi-crossword",
     "date": "2026-12-16T10:15:41+00:00"
-   },
-   {
-    "title_en": "How to watch Golf Channel Games 2026: live stream online from anywhere",
-    "title_he": "כיצד לצפות במשחקי ערוץ גולף 2026: סטרימינג בשידור חי באינטרנט מכל מקום",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/streaming-entertainment/how-to-watch/golf-channel-games-2026",
-    "date": "2026-12-16T09:00:00+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T14:17:35+00:00",
-  "fetched_at": "2026-12-16T14:17:35+00:00"
+  "checked_at": "2026-12-16T15:17:32+00:00",
+  "fetched_at": "2026-12-16T15:17:32+00:00"
  },
- "generated_at": "2026-12-16T14:17:35+00:00",
+ "generated_at": "2026-12-16T15:17:32+00:00",
  "globes": {
   "data": {
    "top": [
@@ -90,26 +90,26 @@
      "date": "2026-12-16T14:06:00+00:00"
     },
     {
-     "title": "טראמפ מאיים על איראן: \"אם נצטרך לתקוף, אתקוף את הר המכוש\"",
+     "title": "2 אנשי או\"ם נהרגו מירי בשוגג של פגז צה\"ל בסוריה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567687",
-     "date": "2026-12-16T06:11:00+00:00"
+     "date": "2026-12-16T14:48:00+00:00"
     }
    ],
    "market": [
     {
-     "title": "החוזים על הנאסד\"ק מזנקים; מניית אבן קיסר צוללת ביותר מ-30% במסחר המוקדם",
+     "title": "פתיחה מעורבת בוול סטריט; מניית אבן קיסר צוללת ביותר מ-50%",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567670",
-     "date": "2026-12-16T14:00:00+00:00"
-    },
-    {
-     "title": "לקראת השנה החדשה, מנהלי השקעות טוענים: \"המחירים נוחים, ת\"א תבלוט\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567640",
-     "date": "2026-12-16T13:20:00+00:00"
+     "date": "2026-12-16T14:35:00+00:00"
     },
     {
      "title": "ת\"א 35 מתחזק בהובלת מניות השבבים, הירידות בנדל\"ן ובנפט וגז מעמיקות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567620",
-     "date": "2026-12-16T13:18:00+00:00"
+     "date": "2026-12-16T14:25:00+00:00"
+    },
+    {
+     "title": "כך נערכים בבתי ההשקעות בישראל להמשך הטלטלות בשוק",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567640",
+     "date": "2026-12-16T13:20:00+00:00"
     },
     {
      "title": "משנה למנכ\"ל בנק ירושלים: \"המתנה הכי גדולה של השוק החוץ-בנקאי היא בנק ישראל\"",
@@ -224,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T14:17:28+00:00",
-  "fetched_at": "2026-12-16T14:17:28+00:00"
+  "checked_at": "2026-12-16T15:17:23+00:00",
+  "fetched_at": "2026-12-16T15:17:23+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T14:17:29+00:00",
-  "fetched_at": "2026-12-16T14:17:29+00:00"
+  "checked_at": "2026-12-16T15:17:24+00:00",
+  "fetched_at": "2026-12-16T15:17:24+00:00"
  },
  "tv": {
   "data": [
@@ -2765,8 +2765,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T14:17:29+00:00",
-  "fetched_at": "2026-12-16T14:17:29+00:00"
+  "checked_at": "2026-12-16T15:17:25+00:00",
+  "fetched_at": "2026-12-16T15:17:25+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2933,19 +2933,12 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T14:17:29+00:00",
-  "fetched_at": "2026-12-16T14:17:29+00:00"
+  "checked_at": "2026-12-16T15:17:25+00:00",
+  "fetched_at": "2026-12-16T15:17:25+00:00"
  },
  "ai": {
   "data": {
    "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/irregular-founder-ceo-dan-lahav-interview/",
-     "date": "2026-12-15T16:47:07+00:00",
-     "launch": false,
-     "title": "\"אנחנו מוודאים שסוכני AI לא קושרים קשר נגדנו\": מנכ\"ל Irregular בריאיון אחרי הגיוס הענק"
-    },
     {
      "source": "OpenAI",
      "link": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -2954,26 +2947,36 @@
      "title_en": "Dynamic Weird Machine Programming",
      "title_he": "תכנות דינמי של מכונה מוזרה",
      "translated_by": "google"
+    },
+    {
+     "source": "Google",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+     "date": "2026-12-15T18:00:00+00:00",
+     "launch": false,
+     "title_en": "A more helpful creative agent in Google Flow",
+     "title_he": "סוכן יצירתי מועיל יותר ב-Google Flow",
+     "translated_by": "mymemory"
     }
    ],
-   "candidates": 13,
+   "candidates": 7,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind"
+    "Google DeepMind",
+    "גיקטיים"
    ],
    "tools": [
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 847,
+     "likes": 851,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "Ideogram 4.6",
      "desc_en": "Ideogram 4.6 text-to-image and iterative editing",
      "desc_he": "Ideogram 4.6 טקסט לתמונה ועריכה איטרטיבית",
-     "likes": 96,
+     "likes": 97,
      "link": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6"
     },
     {
@@ -2987,7 +2990,7 @@
      "title": "ACE Music V1 Flash",
      "desc_en": "Full songs from a description and lyrics, streamed live",
      "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
-     "likes": 69,
+     "likes": 70,
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
@@ -3035,8 +3038,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T14:17:34+00:00",
-  "fetched_at": "2026-12-16T14:17:34+00:00"
+  "checked_at": "2026-12-16T15:17:31+00:00",
+  "fetched_at": "2026-12-16T15:17:31+00:00"
  },
  "abroad": {
   "data": {
@@ -3377,8 +3380,8 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-16T14:17:32+00:00",
-  "fetched_at": "2026-12-16T14:17:32+00:00"
+  "checked_at": "2026-12-16T15:17:30+00:00",
+  "fetched_at": "2026-12-16T15:17:30+00:00"
  },
  "idf": {
   "data": [
@@ -3410,7 +3413,7 @@
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-16T14:17:32+00:00",
+  "checked_at": "2026-12-16T15:17:30+00:00",
   "fetched_at": "2026-12-16T11:17:28+00:00"
  },
  "feed_health": {
@@ -3418,44 +3421,44 @@
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-16T14:06:00+00:00",
-    "seen_at": "2026-12-16T14:17:35+00:00",
+    "newest": "2026-12-16T14:52:00+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-16T14:00:00+00:00",
-    "seen_at": "2026-12-16T14:17:35+00:00",
+    "newest": "2026-12-16T14:35:00+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-16T14:00:00+00:00",
-    "seen_at": "2026-12-16T14:17:35+00:00",
+    "newest": "2026-12-16T14:35:00+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-16T09:28:00+00:00",
-    "seen_at": "2026-12-16T14:17:35+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-16T14:26:00+00:00",
-    "seen_at": "2026-12-16T14:17:35+00:00",
+    "newest": "2026-12-16T16:02:00+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-16T14:50:00+00:00",
-    "seen_at": "2026-12-16T14:17:35+00:00",
+    "newest": "2026-12-16T15:31:00+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-16T14:00:00+00:00",
-    "seen_at": "2026-12-16T14:17:35+00:00",
+    "newest": "2026-12-16T14:41:00+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3473,7 +3476,7 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-15T18:00:00+00:00",
-    "seen_at": "2026-12-16T14:17:35+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3485,23 +3488,23 @@
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-15T12:38:42+00:00",
-    "seen_at": "2026-12-16T14:17:35+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-16T13:09:33+00:00",
-    "seen_at": "2026-12-16T14:17:35+00:00",
+    "newest": "2026-12-16T14:58:45+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-16T13:00:41+00:00",
-    "seen_at": "2026-12-16T13:17:42+00:00",
+    "seen_at": "2026-12-16T15:17:32+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-16T14:17:35+00:00"
+  "checked_at": "2026-12-16T15:17:32+00:00"
  },
  "health_news": {
   "data": [
@@ -3656,9 +3659,8 @@
     "date": "2026-11-27T12:11:41+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-16T14:17:32+00:00",
-  "fetched_at": "2026-12-16T13:17:40+00:00"
+  "ok": true,
+  "checked_at": "2026-12-16T15:17:30+00:00",
+  "fetched_at": "2026-12-16T15:17:30+00:00"
  }
 }
