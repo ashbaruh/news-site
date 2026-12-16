@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-16T05:15:18+00:00",
-  "fetched_at": "2026-12-16T05:15:18+00:00"
+  "checked_at": "2026-12-16T05:17:15+00:00",
+  "fetched_at": "2026-12-16T05:17:15+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T05:15:27+00:00",
-  "fetched_at": "2026-12-16T05:15:27+00:00"
+  "checked_at": "2026-12-16T05:17:26+00:00",
+  "fetched_at": "2026-12-16T05:17:26+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T05:15:27+00:00",
-  "fetched_at": "2026-12-16T05:15:27+00:00"
+  "checked_at": "2026-12-16T05:17:27+00:00",
+  "fetched_at": "2026-12-16T05:17:27+00:00"
  },
- "generated_at": "2026-12-16T05:15:27+00:00",
+ "generated_at": "2026-12-16T05:17:27+00:00",
  "globes": {
   "data": {
    "top": [
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T05:15:19+00:00",
-  "fetched_at": "2026-12-16T05:15:19+00:00"
+  "checked_at": "2026-12-16T05:17:16+00:00",
+  "fetched_at": "2026-12-16T05:17:16+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T05:15:20+00:00",
-  "fetched_at": "2026-12-16T05:15:20+00:00"
+  "checked_at": "2026-12-16T05:17:17+00:00",
+  "fetched_at": "2026-12-16T05:17:17+00:00"
  },
  "tv": {
   "data": [
@@ -2725,8 +2725,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T05:15:21+00:00",
-  "fetched_at": "2026-12-16T05:15:21+00:00"
+  "checked_at": "2026-12-16T05:17:18+00:00",
+  "fetched_at": "2026-12-16T05:17:18+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2886,19 +2886,12 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T05:15:21+00:00",
-  "fetched_at": "2026-12-16T05:15:21+00:00"
+  "checked_at": "2026-12-16T05:17:18+00:00",
+  "fetched_at": "2026-12-16T05:17:18+00:00"
  },
  "ai": {
   "data": {
    "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/irregular-founder-ceo-dan-lahav-interview/",
-     "date": "2026-12-15T16:47:07+00:00",
-     "launch": false,
-     "title": "\"אנחנו מוודאים שסוכני AI לא קושרים קשר נגדנו\": מנכ\"ל Irregular בריאיון אחרי הגיוס הענק"
-    },
     {
      "source": "OpenAI",
      "link": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -2907,12 +2900,22 @@ window.DB.generated = {
      "title_en": "Dynamic Weird Machine Programming",
      "title_he": "תכנות דינמי של מכונה מוזרה",
      "translated_by": "google"
+    },
+    {
+     "source": "Google",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+     "date": "2026-12-15T18:00:00+00:00",
+     "launch": false,
+     "title_en": "A more helpful creative agent in Google Flow",
+     "title_he": "סוכן יצירתי מועיל יותר ב-Google Flow",
+     "translated_by": "mymemory"
     }
    ],
-   "candidates": 15,
+   "candidates": 7,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind"
+    "Google DeepMind",
+    "גיקטיים"
    ],
    "tools": [
     {
@@ -2988,8 +2991,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T05:15:25+00:00",
-  "fetched_at": "2026-12-16T05:15:25+00:00"
+  "checked_at": "2026-12-16T05:17:26+00:00",
+  "fetched_at": "2026-12-16T05:17:26+00:00"
  },
  "abroad": {
   "data": {
@@ -3330,8 +3333,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-16T05:15:23+00:00",
-  "fetched_at": "2026-12-16T05:15:23+00:00"
+  "checked_at": "2026-12-16T05:17:22+00:00",
+  "fetched_at": "2026-12-16T05:17:22+00:00"
  },
  "idf": {
   "data": [
@@ -3361,10 +3364,9 @@ window.DB.generated = {
     "date": "2026-12-14T08:04:43+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-16T05:15:23+00:00",
-  "fetched_at": "2026-12-16T03:17:22+00:00"
+  "ok": true,
+  "checked_at": "2026-12-16T05:17:23+00:00",
+  "fetched_at": "2026-12-16T05:17:23+00:00"
  },
  "feed_health": {
   "ok": true,
@@ -3372,49 +3374,49 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-16T05:12:00+00:00",
-    "seen_at": "2026-12-16T05:15:27+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-16T04:24:00+00:00",
-    "seen_at": "2026-12-16T05:15:27+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-16T04:59:00+00:00",
-    "seen_at": "2026-12-16T05:15:27+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-15T10:52:00+00:00",
-    "seen_at": "2026-12-16T05:15:27+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-16T05:58:00+00:00",
-    "seen_at": "2026-12-16T05:15:27+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-15T20:16:00+00:00",
-    "seen_at": "2026-12-16T05:15:27+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-16T04:57:00+00:00",
-    "seen_at": "2026-12-16T05:15:27+00:00",
+    "newest": "2026-12-16T05:14:00+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-15T21:24:23+00:00",
-    "seen_at": "2026-12-16T03:17:26+00:00",
+    "newest": "2026-12-16T03:56:04+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3426,7 +3428,7 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-15T18:00:00+00:00",
-    "seen_at": "2026-12-16T05:15:27+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3438,23 +3440,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-15T12:38:42+00:00",
-    "seen_at": "2026-12-16T05:15:27+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-15T16:27:48+00:00",
-    "seen_at": "2026-12-16T05:15:27+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-15T13:40:13+00:00",
-    "seen_at": "2026-12-16T04:17:39+00:00",
+    "seen_at": "2026-12-16T05:17:27+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-16T05:15:27+00:00"
+  "checked_at": "2026-12-16T05:17:27+00:00"
  },
  "health_news": {
   "data": [
@@ -3609,9 +3611,8 @@ window.DB.generated = {
     "date": "2026-11-26T10:38:03+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-16T05:15:23+00:00",
-  "fetched_at": "2026-12-16T04:17:35+00:00"
+  "ok": true,
+  "checked_at": "2026-12-16T05:17:23+00:00",
+  "fetched_at": "2026-12-16T05:17:23+00:00"
  }
 };
