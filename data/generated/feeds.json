@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-16T17:17:20+00:00",
-  "fetched_at": "2026-12-16T17:17:20+00:00"
+  "checked_at": "2026-12-16T18:17:28+00:00",
+  "fetched_at": "2026-12-16T18:17:28+00:00"
  },
  "animals": {
   "data": [
@@ -42,11 +42,18 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T17:17:29+00:00",
-  "fetched_at": "2026-12-16T17:17:29+00:00"
+  "checked_at": "2026-12-16T18:17:40+00:00",
+  "fetched_at": "2026-12-16T18:17:40+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "How to watch Australia vs New Zealand 2nd Test: live stream cricket for free from anywhere",
+    "title_he": "איך לצפות באוסטרליה נגד ניו זילנד במשחק הטסט השני: שידור חי של קריקט בחינם מכל מקום",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/streaming-entertainment/how-to-watch/australia-vs-new-zealand-2nd-test-cricket-free",
+    "date": "2026-12-16T17:30:00+00:00"
+   },
    {
     "title_en": "15 awesome audio and hi-fi gifts for the music fan in your life, handpicked by our experts",
     "title_he": "15 מתנות אודיו ו-Hi-Fi מדהימות לחובבי המוזיקה בחייכם, שנבחרו בקפידה על ידי המומחים שלנו",
@@ -67,20 +74,13 @@
     "translated_by": "google",
     "link": "https://www.whathifi.com/tv-home-cinema/televisions/samsungs-ai-sports-mode-now-works-with-more-than-just-football-but-theres-a-catch",
     "date": "2026-12-16T14:58:45+00:00"
-   },
-   {
-    "title_en": "Know someone with wired headphones on their Christmas list? Our audio experts recommend this stellar Award-winning pair",
-    "title_he": "מכירים מישהו עם אוזניות חוטיות ברשימת חג המולד שלהם? מומחי האודיו שלנו ממליצים על הזוג עטור הפרסים המדהים הזה",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/headphones/wired-headphones/austrian-audio-hix15-deal-december-2026",
-    "date": "2026-12-16T13:09:33+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T17:17:31+00:00",
-  "fetched_at": "2026-12-16T17:17:31+00:00"
+  "checked_at": "2026-12-16T18:17:41+00:00",
+  "fetched_at": "2026-12-16T18:17:41+00:00"
  },
- "generated_at": "2026-12-16T17:17:31+00:00",
+ "generated_at": "2026-12-16T18:17:41+00:00",
  "globes": {
   "data": {
    "top": [
@@ -90,9 +90,9 @@
      "date": "2026-12-16T15:24:00+00:00"
     },
     {
-     "title": "3 חיילי זרים מהגדוד הנפאלי נהרגו מפגיעת פגז צה\"ל במתקן או\"ם בסוריה",
+     "title": "4 חיילים זרים מהגדוד הנפאלי נהרגו מפגיעת פגז צה\"ל במתקן או\"ם בסוריה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567687",
-     "date": "2026-12-16T16:09:00+00:00"
+     "date": "2026-12-16T17:22:00+00:00"
     }
    ],
    "market": [
@@ -224,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T17:17:21+00:00",
-  "fetched_at": "2026-12-16T17:17:21+00:00"
+  "checked_at": "2026-12-16T18:17:29+00:00",
+  "fetched_at": "2026-12-16T18:17:29+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T17:17:22+00:00",
-  "fetched_at": "2026-12-16T17:17:22+00:00"
+  "checked_at": "2026-12-16T18:17:30+00:00",
+  "fetched_at": "2026-12-16T18:17:30+00:00"
  },
  "tv": {
   "data": [
@@ -2737,6 +2737,13 @@
    },
    {
     "date": "2026-12-21",
+    "time": "20:30",
+    "channel": "ספורט 5",
+    "sport": "כדורגל",
+    "title": "מכבי חיפה - מכבי תל אביב"
+   },
+   {
+    "date": "2026-12-21",
     "time": "20:45",
     "channel": "ספורט 2",
     "sport": "כדורגל",
@@ -2793,8 +2800,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T17:17:23+00:00",
-  "fetched_at": "2026-12-16T17:17:23+00:00"
+  "checked_at": "2026-12-16T18:17:31+00:00",
+  "fetched_at": "2026-12-16T18:17:31+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2961,8 +2968,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T17:17:23+00:00",
-  "fetched_at": "2026-12-16T17:17:23+00:00"
+  "checked_at": "2026-12-16T18:17:31+00:00",
+  "fetched_at": "2026-12-16T18:17:31+00:00"
  },
  "ai": {
   "data": {
@@ -2994,7 +3001,7 @@
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 851,
+     "likes": 855,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -3063,12 +3070,39 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T17:17:29+00:00",
-  "fetched_at": "2026-12-16T17:17:29+00:00"
+  "checked_at": "2026-12-16T18:17:39+00:00",
+  "fetched_at": "2026-12-16T18:17:39+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "\"ההתאמה המושלמת\": אוסקר גלוך בדרך לפרמיירליג?",
+     "link": "https://sports.walla.co.il/item/3879732",
+     "date": "2026-12-16T19:13:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "אוסקר גלוך"
+     ]
+    },
+    {
+     "title": "התאריך כבר סומן: אוריין גורן בדרך לחוזה חדש בברצלונה",
+     "link": "https://sports.walla.co.il/item/3879731",
+     "date": "2026-12-16T19:02:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "אוריין גורן"
+     ]
+    },
+    {
+     "title": "הצעד של ברצלונה בדרך להארכת חוזהו של גורן",
+     "link": "https://www.one.co.il/Article/541921.html?ref=rss",
+     "date": "2026-12-16T17:55:00+00:00",
+     "source": "ONE",
+     "players": [
+      "אוריין גורן"
+     ]
+    },
     {
      "title": "הבכורה של אוריין גורן סידרה לפליק שיא חדש בברצלונה",
      "link": "https://sports.walla.co.il/item/3879707",
@@ -3172,33 +3206,6 @@
      "title": "\"אוריין גורן? אנחנו לא מבינים איזה אוצר יש לנו!\"",
      "link": "https://sports.walla.co.il/item/3879658",
      "date": "2026-12-16T07:41:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוריין גורן"
-     ]
-    },
-    {
-     "title": "\"תכשיט, פנינה, יהלום\". בברצלונה מתמוגגים מאוריין גורן",
-     "link": "https://sports.walla.co.il/item/3879654",
-     "date": "2026-12-16T07:08:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוריין גורן"
-     ]
-    },
-    {
-     "title": "לא רק על הדשא: גורן הפתיע גם מול המיקרופון",
-     "link": "https://www.one.co.il/Article/541850.html?ref=rss",
-     "date": "2026-12-16T06:27:00+00:00",
-     "source": "ONE",
-     "players": [
-      "אוריין גורן"
-     ]
-    },
-    {
-     "title": "אוריין גורן אחרי הבכורה: \"מדהים שמשווים אותי לשמות הגדולים האלה\"",
-     "link": "https://sports.walla.co.il/item/3879646",
-     "date": "2026-12-16T05:58:00+00:00",
      "source": "וואלה",
      "players": [
       "אוריין גורן"
@@ -3405,8 +3412,8 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-16T17:17:25+00:00",
-  "fetched_at": "2026-12-16T17:17:25+00:00"
+  "checked_at": "2026-12-16T18:17:35+00:00",
+  "fetched_at": "2026-12-16T18:17:35+00:00"
  },
  "idf": {
   "data": [
@@ -3436,8 +3443,9 @@
     "date": "2026-12-15T11:46:44+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-16T17:17:25+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-16T18:17:35+00:00",
   "fetched_at": "2026-12-16T17:17:25+00:00"
  },
  "feed_health": {
@@ -3445,44 +3453,44 @@
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-16T17:08:00+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "newest": "2026-12-16T17:45:00+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-16T17:08:00+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-16T17:08:00+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-16T09:28:00+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-16T17:49:00+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "newest": "2026-12-16T19:13:00+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-16T18:00:00+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-16T17:12:00+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "newest": "2026-12-16T18:03:00+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3500,35 +3508,35 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-16T16:00:00+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-16T13:44:17+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-15T12:38:42+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-16T17:06:49+00:00",
-    "seen_at": "2026-12-16T17:17:31+00:00",
+    "newest": "2026-12-16T17:30:00+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-16T13:00:41+00:00",
-    "seen_at": "2026-12-16T16:17:36+00:00",
+    "seen_at": "2026-12-16T18:17:41+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-16T17:17:31+00:00"
+  "checked_at": "2026-12-16T18:17:41+00:00"
  },
  "health_news": {
   "data": [
@@ -3683,9 +3691,8 @@
     "date": "2026-11-27T12:11:41+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-16T17:17:25+00:00",
-  "fetched_at": "2026-12-16T16:17:32+00:00"
+  "ok": true,
+  "checked_at": "2026-12-16T18:17:35+00:00",
+  "fetched_at": "2026-12-16T18:17:35+00:00"
  }
 }
