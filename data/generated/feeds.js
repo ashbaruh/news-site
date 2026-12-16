@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-16T06:17:20+00:00",
-  "fetched_at": "2026-12-16T06:17:20+00:00"
+  "checked_at": "2026-12-16T07:17:32+00:00",
+  "fetched_at": "2026-12-16T07:17:32+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T06:17:29+00:00",
-  "fetched_at": "2026-12-16T06:17:29+00:00"
+  "checked_at": "2026-12-16T07:17:42+00:00",
+  "fetched_at": "2026-12-16T07:17:42+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T06:17:30+00:00",
-  "fetched_at": "2026-12-16T06:17:30+00:00"
+  "checked_at": "2026-12-16T07:17:42+00:00",
+  "fetched_at": "2026-12-16T07:17:42+00:00"
  },
- "generated_at": "2026-12-16T06:17:30+00:00",
+ "generated_at": "2026-12-16T07:17:42+00:00",
  "globes": {
   "data": {
    "top": [
@@ -99,12 +99,17 @@ window.DB.generated = {
    ],
    "market": [
     {
+     "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567620",
+     "date": "2026-12-16T06:15:00+00:00"
+    },
+    {
      "title": "דיווח: מנכ\"ל אנבידיה חשף קשרים אינטימיים נוספים עם נשים שאינן אמריקאיות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567688",
      "date": "2026-12-16T04:59:00+00:00"
     },
     {
-     "title": "אסיה מתאוששת והחוזים בוול סטריט עולים, גולדמן זאקס מעלה את הסיכוי למיתון",
+     "title": "אסיה מתאוששת, והחוזים בוול סטריט עולים; גולדמן זאקס מעלה את הסיכוי למיתון",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567670",
      "date": "2026-12-16T04:50:00+00:00"
     },
@@ -164,11 +169,6 @@ window.DB.generated = {
      "date": "2026-12-15T16:55:00+00:00"
     },
     {
-     "title": "אל על מבקשת לעדכן את \"מניית הזהב\" כדי להגדיל את החזקות הגופים המוסדיים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567638",
-     "date": "2026-12-15T16:31:00+00:00"
-    },
-    {
      "title": "האינפלציה בהתאם לצפי - קצב שנתי של 1.4%; מחירי הדירות חזרו לעלות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567535",
      "date": "2026-12-15T16:30:00+00:00"
@@ -204,11 +204,6 @@ window.DB.generated = {
      "date": "2026-12-15T14:35:00+00:00"
     },
     {
-     "title": "הנושא החם הראשון של ועדת הכספים החדשה: הנפקת תע\"א",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567537",
-     "date": "2026-12-15T14:01:00+00:00"
-    },
-    {
      "title": "הקשר לקטאר והחשש של עובדי צים: המנכ\"ל הגרמני עונה לטענות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567529",
      "date": "2026-12-15T14:00:00+00:00"
@@ -222,12 +217,17 @@ window.DB.generated = {
      "title": "לראשונה אחרי עשור: רה\"מ איזנקוט הוזמן להשתתף בפורום הכלכלי העולמי בדאבוס",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567520",
      "date": "2026-12-15T11:07:00+00:00"
+    },
+    {
+     "title": "הרצוג התראיין ל־BBC. עכשיו הרשת נדרשת לספק הסברים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567509",
+     "date": "2026-12-15T10:23:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T06:17:21+00:00",
-  "fetched_at": "2026-12-16T06:17:21+00:00"
+  "checked_at": "2026-12-16T07:17:33+00:00",
+  "fetched_at": "2026-12-16T07:17:33+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T06:17:21+00:00",
-  "fetched_at": "2026-12-16T06:17:21+00:00"
+  "checked_at": "2026-12-16T07:17:34+00:00",
+  "fetched_at": "2026-12-16T07:17:34+00:00"
  },
  "tv": {
   "data": [
@@ -2103,16 +2103,16 @@ window.DB.generated = {
    {
     "date": "2026-12-18",
     "time": "02:00",
-    "channel": "ספורט 5",
+    "channel": "5 סטארס",
     "sport": "כדורסל",
-    "title": "פילדלפיה 76 - דאלאס מאבריקס"
+    "title": "אינדיאנה פייסרס - פורטלנד טריילבלייזרס"
    },
    {
     "date": "2026-12-18",
     "time": "02:00",
-    "channel": "5 סטארס",
+    "channel": "ספורט 5",
     "sport": "כדורסל",
-    "title": "אינדיאנה פייסרס - פורטלנד טריילבלייזרס"
+    "title": "פילדלפיה 76 - דאלאס מאבריקס"
    },
    {
     "date": "2026-12-18",
@@ -2145,7 +2145,7 @@ window.DB.generated = {
    {
     "date": "2026-12-18",
     "time": "15:00",
-    "channel": "ספורט 5+",
+    "channel": "ספורט 5 מקס",
     "sport": "כדורגל",
     "title": "הפועל ראשון לציון - מכבי קריית גת"
    },
@@ -2341,6 +2341,13 @@ window.DB.generated = {
    {
     "date": "2026-12-19",
     "time": "16:00",
+    "channel": "ONE2",
+    "sport": "כדורגל",
+    "title": "ססואולו - פארמה"
+   },
+   {
+    "date": "2026-12-19",
+    "time": "16:00",
     "channel": "ספורט 5+",
     "sport": "כדורגל",
     "title": "בנבנטו - פיזה"
@@ -2351,6 +2358,27 @@ window.DB.generated = {
     "channel": "ספורט 3",
     "sport": "כדורגל",
     "title": "באייר לברקוזן - איינטרכט פרנקפורט"
+   },
+   {
+    "date": "2026-12-19",
+    "time": "16:40",
+    "channel": "ספורט 5",
+    "sport": "כדורגל",
+    "title": "הפועל באר שבע - הפועל חיפה"
+   },
+   {
+    "date": "2026-12-19",
+    "time": "16:45",
+    "channel": "ספורט 5",
+    "sport": "כדורגל",
+    "title": "הפועל ניר רמת השרון - מכבי תל אביב"
+   },
+   {
+    "date": "2026-12-19",
+    "time": "16:50",
+    "channel": "ספורט 5",
+    "sport": "כדורגל",
+    "title": "מכבי חיפה - מכבי נתניה"
    },
    {
     "date": "2026-12-19",
@@ -2414,6 +2442,13 @@ window.DB.generated = {
     "channel": "ספורט 4",
     "sport": "כדורגל",
     "title": "מילאן - קומו"
+   },
+   {
+    "date": "2026-12-19",
+    "time": "19:00",
+    "channel": "ONE2",
+    "sport": "כדורגל",
+    "title": "אנורתוסיס פמגוסטה - אפולון לימסול"
    },
    {
     "date": "2026-12-19",
@@ -2498,6 +2533,13 @@ window.DB.generated = {
     "channel": "ספורט 3",
     "sport": "כדורגל",
     "title": "בוכום - מגדבורג"
+   },
+   {
+    "date": "2026-12-19",
+    "time": "21:45",
+    "channel": "ONE2",
+    "sport": "כדורגל",
+    "title": "רומא - יובנטוס"
    },
    {
     "date": "2026-12-19",
@@ -2725,8 +2767,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T06:17:22+00:00",
-  "fetched_at": "2026-12-16T06:17:22+00:00"
+  "checked_at": "2026-12-16T07:17:36+00:00",
+  "fetched_at": "2026-12-16T07:17:36+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2767,6 +2809,15 @@ window.DB.generated = {
     },
     {
      "date": "2026-12-19",
+     "time": "16:50",
+     "home": "מכבי חיפה",
+     "away": "מכבי נתניה",
+     "channels": [
+      "ספורט 5"
+     ]
+    },
+    {
+     "date": "2026-12-19",
      "time": "18:00",
      "home": "מכבי פ\"ת",
      "away": "בני סכנין",
@@ -2781,15 +2832,6 @@ window.DB.generated = {
      "away": "עירוני ק\"ש",
      "channels": [
       "ספורט 5+ לייב"
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "19:30",
-     "home": "מכבי נתניה",
-     "away": "בית\"ר ירושלים",
-     "channels": [
-      "ספורט 2"
      ]
     },
     {
@@ -2882,36 +2924,47 @@ window.DB.generated = {
      "channel": "ספורט 5+",
      "israeli_team": "הפועל ת\"א",
      "title": "הפועל תל אביב - מכבי חולון"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "16:45",
+     "channel": "ספורט 5",
+     "israeli_team": "מכבי ת\"א",
+     "title": "הפועל ניר רמת השרון - מכבי תל אביב"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T06:17:22+00:00",
-  "fetched_at": "2026-12-16T06:17:22+00:00"
+  "checked_at": "2026-12-16T07:17:36+00:00",
+  "fetched_at": "2026-12-16T07:17:36+00:00"
  },
  "ai": {
   "data": {
    "news": [
     {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/irregular-founder-ceo-dan-lahav-interview/",
-     "date": "2026-12-15T16:47:07+00:00",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/dynamic-weird-machine-programming",
+     "date": "2026-12-15T18:00:00+00:00",
      "launch": false,
-     "title": "\"אנחנו מוודאים שסוכני AI לא קושרים קשר נגדנו\": מנכ\"ל Irregular בריאיון אחרי הגיוס הענק"
+     "title_en": "Dynamic Weird Machine Programming",
+     "title_he": "תכנות דינמי של מכונה מוזרה",
+     "translated_by": "google"
     },
     {
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-     "date": "2026-12-15T18:01:30+00:00",
+     "source": "Google",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+     "date": "2026-12-15T18:00:00+00:00",
      "launch": false,
-     "title_en": "Lyria 4: Evolving music generation into co-production",
-     "title_he": "Lyria 4: פיתוח יצירת מוזיקה להפקה משותפת",
-     "translated_by": "google"
+     "title_en": "A more helpful creative agent in Google Flow",
+     "title_he": "סוכן יצירתי מועיל יותר ב-Google Flow",
+     "translated_by": "mymemory"
     }
    ],
-   "candidates": 17,
+   "candidates": 7,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind",
+    "גיקטיים"
    ],
    "tools": [
     {
@@ -2925,14 +2978,14 @@ window.DB.generated = {
      "title": "Ideogram 4.6",
      "desc_en": "Ideogram 4.6 text-to-image and iterative editing",
      "desc_he": "Ideogram 4.6 טקסט לתמונה ועריכה איטרטיבית",
-     "likes": 90,
+     "likes": 91,
      "link": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 650,
+     "likes": 652,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2943,18 +2996,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
+     "title": "Cohere Transcribe 2.0",
+     "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
+     "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
+     "likes": 172,
+     "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
+    },
+    {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
      "likes": 463,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
-    },
-    {
-     "title": "Cohere Transcribe 2.0",
-     "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
-     "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 170,
-     "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "title": "pi-H3",
@@ -2978,26 +3031,53 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU"
     },
     {
-     "title": "H3EROS",
-     "desc_en": "Video generation with a synchronized soundtrack",
-     "desc_he": "יצירת סרטון עם פסקול מסונכרן",
-     "likes": 162,
-     "link": "https://huggingface.co/spaces/Daankular/H3EROS"
+     "title": "Grog3D",
+     "desc_en": "Complete 3D scenes from one or a few unposed images",
+     "desc_he": "השלם סצינות תלת-ממדיות מתוך תמונה אחת או כמה לא מפוזרות",
+     "likes": 40,
+     "link": "https://huggingface.co/spaces/facebook/grog3d"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T06:17:29+00:00",
-  "fetched_at": "2026-12-16T06:17:29+00:00"
+  "checked_at": "2026-12-16T07:17:41+00:00",
+  "fetched_at": "2026-12-16T07:17:41+00:00"
  },
  "abroad": {
   "data": {
    "items": [
     {
+     "title": "25 נקודות לאבדיה בהפסד של פורטלנד, קטטה בין יוקיץ' למוראנט",
+     "link": "https://sports.walla.co.il/item/3879660",
+     "date": "2026-12-16T07:55:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
+    {
+     "title": "\"אוריין גורן? אנחנו לא מבינים איזה אוצר יש לנו!\"",
+     "link": "https://sports.walla.co.il/item/3879658",
+     "date": "2026-12-16T07:41:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "אוריין גורן"
+     ]
+    },
+    {
      "title": "\"תכשיט, פנינה, יהלום\". בברצלונה מתמוגגים מאוריין גורן",
      "link": "https://sports.walla.co.il/item/3879654",
      "date": "2026-12-16T07:08:00+00:00",
      "source": "וואלה",
+     "players": [
+      "אוריין גורן"
+     ]
+    },
+    {
+     "title": "לא רק על הדשא: גורן הפתיע גם מול המיקרופון",
+     "link": "https://www.one.co.il/Article/541850.html?ref=rss",
+     "date": "2026-12-16T06:27:00+00:00",
+     "source": "ONE",
      "players": [
       "אוריין גורן"
      ]
@@ -3009,6 +3089,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "אוריין גורן"
+     ]
+    },
+    {
+     "title": "25 נקודות לאבדיה, פורטלנד נכנעה 120:111 לדנבר",
+     "link": "https://www.one.co.il/Article/541806.html?ref=rss",
+     "date": "2026-12-16T04:00:00+00:00",
+     "source": "ONE",
+     "players": [
+      "דני אבדיה"
      ]
     },
     {
@@ -3090,42 +3179,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "ליאל עבדה"
-     ]
-    },
-    {
-     "title": "\"זה סולומון שהחתמנו\": השיחות עם פארקר והמפנה",
-     "link": "https://www.one.co.il/Article/541796.html?ref=rss",
-     "date": "2026-12-15T14:24:00+00:00",
-     "source": "ONE",
-     "players": [
-      "מנור סולומון"
-     ]
-    },
-    {
-     "title": "\"הרגע הגדול של אוריין גורן נמצא ממש מעבר לפינה\"",
-     "link": "https://sports.walla.co.il/item/3879581",
-     "date": "2026-12-15T11:04:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוריין גורן"
-     ]
-    },
-    {
-     "title": "דני אבדיה בדרך להופעה שנייה: ההצבעה לאולסטאר 2027 נפתחת",
-     "link": "https://sports.walla.co.il/item/3879578",
-     "date": "2026-12-15T10:52:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דני אבדיה"
-     ]
-    },
-    {
-     "title": "\"יותר מדי דני אבדיה, מעט מדי הגנה\", ג'ה מוראנט שוב הסתבך",
-     "link": "https://sports.walla.co.il/item/3879511",
-     "date": "2026-12-15T05:53:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דני אבדיה"
      ]
     }
    ],
@@ -3329,8 +3382,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-16T06:17:25+00:00",
-  "fetched_at": "2026-12-16T06:17:25+00:00"
+  "checked_at": "2026-12-16T07:17:39+00:00",
+  "fetched_at": "2026-12-16T07:17:39+00:00"
  },
  "idf": {
   "data": [
@@ -3360,8 +3413,9 @@ window.DB.generated = {
     "date": "2026-12-14T08:04:43+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-16T06:17:26+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-16T07:17:39+00:00",
   "fetched_at": "2026-12-16T06:17:26+00:00"
  },
  "feed_health": {
@@ -3369,44 +3423,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-16T06:11:00+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "newest": "2026-12-16T06:15:00+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-16T04:24:00+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "newest": "2026-12-16T06:15:00+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-16T04:59:00+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
-    "newest": "2026-12-15T10:52:00+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "newest": "2026-12-16T07:55:00+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-16T07:08:00+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "newest": "2026-12-16T07:41:00+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-15T20:16:00+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-16T05:16:00+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "newest": "2026-12-16T06:48:00+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3424,7 +3478,7 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-15T18:00:00+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3436,23 +3490,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-15T12:38:42+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-15T16:27:48+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-15T13:40:13+00:00",
-    "seen_at": "2026-12-16T06:17:30+00:00",
+    "seen_at": "2026-12-16T07:17:42+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-16T06:17:30+00:00"
+  "checked_at": "2026-12-16T07:17:42+00:00"
  },
  "health_news": {
   "data": [
@@ -3608,7 +3662,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T06:17:26+00:00",
-  "fetched_at": "2026-12-16T06:17:26+00:00"
+  "checked_at": "2026-12-16T07:17:39+00:00",
+  "fetched_at": "2026-12-16T07:17:39+00:00"
  }
 };
