@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-16T20:17:13+00:00",
-  "fetched_at": "2026-12-16T20:17:13+00:00"
+  "checked_at": "2026-12-16T21:17:17+00:00",
+  "fetched_at": "2026-12-16T21:17:17+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T20:17:24+00:00",
-  "fetched_at": "2026-12-16T20:17:24+00:00"
+  "checked_at": "2026-12-16T21:17:27+00:00",
+  "fetched_at": "2026-12-16T21:17:27+00:00"
  },
  "av_en": {
   "data": [
@@ -79,22 +79,22 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T20:17:25+00:00",
-  "fetched_at": "2026-12-16T20:17:25+00:00"
+  "checked_at": "2026-12-16T21:17:27+00:00",
+  "fetched_at": "2026-12-16T21:17:27+00:00"
  },
- "generated_at": "2026-12-16T20:17:25+00:00",
+ "generated_at": "2026-12-16T21:17:27+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "מה עושה הטלטלה באבן קיסר לאחזקות של הקיבוצניקים משדות ים?",
+     "title": "קיבוץ שדות ים הרוויח מיליארד שקל על אבן קיסר. ואז הגיעה הטלטלה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567834",
      "date": "2026-12-16T19:00:00+00:00"
     },
     {
      "title": "4 חיילים זרים מהגדוד הנפאלי נהרגו מפגיעת פגז צה\"ל במתקן או\"ם בסוריה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567687",
-     "date": "2026-12-16T19:41:00+00:00"
+     "date": "2026-12-16T20:46:00+00:00"
     }
    ],
    "market": [
@@ -104,7 +104,7 @@ window.DB.generated = {
      "date": "2026-12-16T19:02:00+00:00"
     },
     {
-     "title": "מה עושה הטלטלה באבן קיסר לאחזקות של הקיבוצניקים משדות ים?",
+     "title": "קיבוץ שדות ים הרוויח מיליארד שקל על אבן קיסר. ואז הגיעה הטלטלה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567834",
      "date": "2026-12-16T19:00:00+00:00"
     },
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T20:17:15+00:00",
-  "fetched_at": "2026-12-16T20:17:15+00:00"
+  "checked_at": "2026-12-16T21:17:18+00:00",
+  "fetched_at": "2026-12-16T21:17:18+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T20:17:15+00:00",
-  "fetched_at": "2026-12-16T20:17:15+00:00"
+  "checked_at": "2026-12-16T21:17:19+00:00",
+  "fetched_at": "2026-12-16T21:17:19+00:00"
  },
  "tv": {
   "data": [
@@ -2103,16 +2103,16 @@ window.DB.generated = {
    {
     "date": "2026-12-18",
     "time": "02:00",
-    "channel": "5 סטארס",
+    "channel": "ספורט 5",
     "sport": "כדורסל",
-    "title": "אינדיאנה פייסרס - פורטלנד טריילבלייזרס"
+    "title": "פילדלפיה 76 - דאלאס מאבריקס"
    },
    {
     "date": "2026-12-18",
     "time": "02:00",
-    "channel": "ספורט 5",
+    "channel": "5 סטארס",
     "sport": "כדורסל",
-    "title": "פילדלפיה 76 - דאלאס מאבריקס"
+    "title": "אינדיאנה פייסרס - פורטלנד טריילבלייזרס"
    },
    {
     "date": "2026-12-18",
@@ -2670,6 +2670,13 @@ window.DB.generated = {
    {
     "date": "2026-12-20",
     "time": "18:30",
+    "channel": "ספורט 5",
+    "sport": "כדורסל",
+    "title": "הפועל העמק - מכבי תל אביב"
+   },
+   {
+    "date": "2026-12-20",
+    "time": "18:30",
     "channel": "ספורט 1",
     "sport": "כדורגל",
     "title": "ארסנל - מנצ'סטר יונייטד"
@@ -2708,6 +2715,13 @@ window.DB.generated = {
     "channel": "ספורט 2",
     "sport": "כדורגל",
     "title": "הפועל באר שבע - הפועל רמת גן"
+   },
+   {
+    "date": "2026-12-20",
+    "time": "20:55",
+    "channel": "ספורט 5",
+    "sport": "כדורסל",
+    "title": "הפועל ירושלים - מכבי רמת גן"
    },
    {
     "date": "2026-12-20",
@@ -2802,8 +2816,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T20:17:16+00:00",
-  "fetched_at": "2026-12-16T20:17:16+00:00"
+  "checked_at": "2026-12-16T21:17:20+00:00",
+  "fetched_at": "2026-12-16T21:17:20+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2970,8 +2984,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T20:17:16+00:00",
-  "fetched_at": "2026-12-16T20:17:16+00:00"
+  "checked_at": "2026-12-16T21:17:20+00:00",
+  "fetched_at": "2026-12-16T21:17:20+00:00"
  },
  "ai": {
   "data": {
@@ -3023,21 +3037,21 @@ window.DB.generated = {
      "title": "ACE Music V1 Flash",
      "desc_en": "Full songs from a description and lyrics, streamed live",
      "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
-     "likes": 72,
+     "likes": 73,
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
      "title": "Wan2.2 14B Cum explosion lora",
      "desc_en": "generate a video from an image with a text prompt with text",
      "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
-     "likes": 71,
+     "likes": 72,
      "link": "https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle"
     },
     {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 517,
+     "likes": 520,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -3071,8 +3085,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T20:17:23+00:00",
-  "fetched_at": "2026-12-16T20:17:23+00:00"
+  "checked_at": "2026-12-16T21:17:26+00:00",
+  "fetched_at": "2026-12-16T21:17:26+00:00"
  },
  "abroad": {
   "data": {
@@ -3413,8 +3427,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-16T20:17:19+00:00",
-  "fetched_at": "2026-12-16T20:17:19+00:00"
+  "checked_at": "2026-12-16T21:17:23+00:00",
+  "fetched_at": "2026-12-16T21:17:23+00:00"
  },
  "idf": {
   "data": [
@@ -3446,7 +3460,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-16T20:17:19+00:00",
+  "checked_at": "2026-12-16T21:17:23+00:00",
   "fetched_at": "2026-12-16T17:17:25+00:00"
  },
  "feed_health": {
@@ -3454,44 +3468,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-16T19:41:00+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "newest": "2026-12-16T21:07:00+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-16T19:02:00+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-16T19:02:00+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-16T09:28:00+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-16T20:34:00+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "newest": "2026-12-16T21:39:00+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-16T20:53:00+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-16T19:55:00+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "newest": "2026-12-16T21:10:00+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3503,31 +3517,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-16T20:03:38+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-16T16:00:00+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-16T13:44:17+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-15T12:38:42+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-16T20:00:00+00:00",
-    "seen_at": "2026-12-16T20:17:25+00:00",
+    "seen_at": "2026-12-16T21:17:27+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3537,7 +3551,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-16T20:17:25+00:00"
+  "checked_at": "2026-12-16T21:17:27+00:00"
  },
  "health_news": {
   "data": [
@@ -3694,7 +3708,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-16T20:17:19+00:00",
+  "checked_at": "2026-12-16T21:17:23+00:00",
   "fetched_at": "2026-12-16T19:17:47+00:00"
  }
 };
