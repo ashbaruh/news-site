@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-16T12:17:23+00:00",
-  "fetched_at": "2026-12-16T12:17:23+00:00"
+  "checked_at": "2026-12-16T13:17:31+00:00",
+  "fetched_at": "2026-12-16T13:17:31+00:00"
  },
  "animals": {
   "data": [
@@ -42,11 +42,18 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T12:17:31+00:00",
-  "fetched_at": "2026-12-16T12:17:31+00:00"
+  "checked_at": "2026-12-16T13:17:42+00:00",
+  "fetched_at": "2026-12-16T13:17:42+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Know someone with wired headphones on their Christmas list? Our audio experts recommend this stellar Award-winning pair",
+    "title_he": "מכירים מישהו עם אוזניות חוטיות ברשימת חג המולד שלהם? מומחי האודיו שלנו ממליצים על הזוג עטור הפרסים המדהים הזה",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/headphones/wired-headphones/austrian-audio-hix15-deal-december-2026",
+    "date": "2026-12-16T13:09:33+00:00"
+   },
    {
     "title_en": "LG's huge new RGB Mini LED TV promises \"richer, purer and more precisely controlled colours\" – backed-up by world-first certification",
     "title_he": "טלוויזיית ה-RGB Mini LED הענקית החדשה של LG מבטיחה \"צבעים עשירים יותר, טהורים יותר ונשלטים בצורה מדויקת יותר\" - מגובה בהסמכה ראשונה בעולם",
@@ -67,27 +74,20 @@
     "translated_by": "google",
     "link": "https://www.whathifi.com/streaming-entertainment/how-to-watch/golf-channel-games-2026",
     "date": "2026-12-16T09:00:00+00:00"
-   },
-   {
-    "title_en": "Takumi TT Level 2.1 DC / Aka MC",
-    "title_he": "Takumi TT רמה 2.1 DC / Aka MC",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/hi-fi/turntables/takumi-tt-level-2-1-dc-aka-mc",
-    "date": "2026-12-15T16:27:48+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T12:17:32+00:00",
-  "fetched_at": "2026-12-16T12:17:32+00:00"
+  "checked_at": "2026-12-16T13:17:42+00:00",
+  "fetched_at": "2026-12-16T13:17:42+00:00"
  },
- "generated_at": "2026-12-16T12:17:32+00:00",
+ "generated_at": "2026-12-16T13:17:42+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "גייסה 2 מיליארד בתוך חצי שנה: סייארה מזנקת לשווי של 20 מיליארד דולר",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567736",
-     "date": "2026-12-16T11:38:00+00:00"
+     "title": "הבעלים החדש של ארקיע בראיון ראשון: \"אין סיבה שלא נתחרה באל על\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567742",
+     "date": "2026-12-16T12:18:00+00:00"
     },
     {
      "title": "טראמפ מאיים על איראן: \"אם נצטרך לתקוף, אתקוף את הר המכוש\"",
@@ -97,12 +97,27 @@
    ],
    "market": [
     {
+     "title": "מגמה שלילית באירופה, והחוזים בוול סטריט עולים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567670",
+     "date": "2026-12-16T12:22:00+00:00"
+    },
+    {
+     "title": "סקר חדש מגלה: כמה באמת יודעים איפה נמצאת קרן ההשתלמות שלהם?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567738",
+     "date": "2026-12-16T12:20:00+00:00"
+    },
+    {
+     "title": "הבעלים החדש של ארקיע בראיון ראשון: \"אין סיבה שלא נתחרה באל על\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567742",
+     "date": "2026-12-16T12:18:00+00:00"
+    },
+    {
      "title": "אחרי שההנפקה נבלמה: אלקטרה צריכה במגעים למכירת קרפור לפי שווי של 700 מיליון שקל",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567744",
      "date": "2026-12-16T12:08:00+00:00"
     },
     {
-     "title": "מסחר תנודתי בתל אביב; מניית אל על מזנקת, מניות השבבים ממשיכות לטפס",
+     "title": "מסחר תנודתי בתל אביב; אלקטרה צריכה קופצת, מנייית נובה עולה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567620",
      "date": "2026-12-16T11:51:00+00:00"
     },
@@ -125,11 +140,6 @@
      "title": "\"אל תשקיעו לפי סרטון שראיתם בטיקטוק\": העצות של המשקיעים לדור הצעיר",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567710",
      "date": "2026-12-16T10:54:00+00:00"
-    },
-    {
-     "title": "מגמה שלילית באירופה, והחוזים בוול סטריט עולים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567670",
-     "date": "2026-12-16T10:41:00+00:00"
     },
     {
      "title": "אילן סיגל, מנכ\"ל פלאפון ו-yes: \"תשתיות הסלולר יובילו את כלכלת ישראל בעידן ה-AI",
@@ -182,11 +192,6 @@
      "date": "2026-12-16T03:56:00+00:00"
     },
     {
-     "title": "זהירות: חוב עצום נסחר בבורסה בתשואה דו־ספרתית",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567636",
-     "date": "2026-12-16T03:48:00+00:00"
-    },
-    {
      "title": "וול סטריט ננעלה בירידות; אנתרופיק בשיא, אנבידיה בשפל חדש",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567474",
      "date": "2026-12-15T21:00:00+00:00"
@@ -215,17 +220,12 @@
      "title": "ההמלצה לאשתו והעיתונאית שמועמדת לניהול העיזבון: כך תחולק ירושת באפט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567609",
      "date": "2026-12-15T15:21:00+00:00"
-    },
-    {
-     "title": "האיחוד האירופי מאותת על שינוי ביחסים עם ישראל: האם יוסר האיום על ההייטק המקומי?",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567545",
-     "date": "2026-12-15T14:52:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T12:17:24+00:00",
-  "fetched_at": "2026-12-16T12:17:24+00:00"
+  "checked_at": "2026-12-16T13:17:33+00:00",
+  "fetched_at": "2026-12-16T13:17:33+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T12:17:25+00:00",
-  "fetched_at": "2026-12-16T12:17:25+00:00"
+  "checked_at": "2026-12-16T13:17:33+00:00",
+  "fetched_at": "2026-12-16T13:17:33+00:00"
  },
  "tv": {
   "data": [
@@ -2765,8 +2765,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T12:17:25+00:00",
-  "fetched_at": "2026-12-16T12:17:25+00:00"
+  "checked_at": "2026-12-16T13:17:35+00:00",
+  "fetched_at": "2026-12-16T13:17:35+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2933,8 +2933,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T12:17:25+00:00",
-  "fetched_at": "2026-12-16T12:17:25+00:00"
+  "checked_at": "2026-12-16T13:17:35+00:00",
+  "fetched_at": "2026-12-16T13:17:35+00:00"
  },
  "ai": {
   "data": {
@@ -2969,21 +2969,21 @@
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 842,
+     "likes": 845,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "Ideogram 4.6",
      "desc_en": "Ideogram 4.6 text-to-image and iterative editing",
      "desc_he": "Ideogram 4.6 טקסט לתמונה ועריכה איטרטיבית",
-     "likes": 94,
+     "likes": 95,
      "link": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 654,
+     "likes": 657,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2997,7 +2997,7 @@
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 512,
+     "likes": 511,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -3038,12 +3038,21 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-16T12:17:31+00:00",
-  "fetched_at": "2026-12-16T12:17:31+00:00"
+  "checked_at": "2026-12-16T13:17:40+00:00",
+  "fetched_at": "2026-12-16T13:17:40+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "הבכורה של אוריין גורן סידרה לפליק שיא חדש בברצלונה",
+     "link": "https://sports.walla.co.il/item/3879707",
+     "date": "2026-12-16T13:41:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "אוריין גורן"
+     ]
+    },
     {
      "title": "המטרה המרכזית של בני סכנין: מעוניינת בקייס גאנם",
      "link": "https://sports.walla.co.il/item/3879696",
@@ -3093,15 +3102,6 @@
      "title": "נמני חוזה: כך גורן יקבל עוד הזדמנויות בברצלונה",
      "link": "https://www.one.co.il/Article/541869.html?ref=rss",
      "date": "2026-12-16T11:17:00+00:00",
-     "source": "ONE",
-     "players": [
-      "אוריין גורן"
-     ]
-    },
-    {
-     "title": "הבכורה של גורן ועתידו של אצילי: כעת בערוץ ONE",
-     "link": "https://www.one.co.il/Article/541884.html?ref=rss",
-     "date": "2026-12-16T11:00:00+00:00",
      "source": "ONE",
      "players": [
       "אוריין גורן"
@@ -3380,8 +3380,8 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-16T12:17:29+00:00",
-  "fetched_at": "2026-12-16T12:17:29+00:00"
+  "checked_at": "2026-12-16T13:17:39+00:00",
+  "fetched_at": "2026-12-16T13:17:39+00:00"
  },
  "idf": {
   "data": [
@@ -3413,7 +3413,7 @@
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-16T12:17:29+00:00",
+  "checked_at": "2026-12-16T13:17:39+00:00",
   "fetched_at": "2026-12-16T11:17:28+00:00"
  },
  "feed_health": {
@@ -3421,44 +3421,44 @@
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-16T12:08:00+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "newest": "2026-12-16T13:01:00+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-16T12:08:00+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "newest": "2026-12-16T12:22:00+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-16T11:01:00+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-16T09:28:00+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-16T13:14:00+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "newest": "2026-12-16T14:10:00+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-16T12:25:00+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "newest": "2026-12-16T12:34:00+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-16T12:06:00+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "newest": "2026-12-16T12:53:00+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3476,7 +3476,7 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-15T18:00:00+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3488,26 +3488,31 @@
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-15T12:38:42+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-16T11:31:50+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "newest": "2026-12-16T13:09:33+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-15T13:40:13+00:00",
-    "seen_at": "2026-12-16T12:17:32+00:00",
+    "newest": "2026-12-16T13:00:41+00:00",
+    "seen_at": "2026-12-16T13:17:42+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-16T12:17:32+00:00"
+  "checked_at": "2026-12-16T13:17:42+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "ה-FDA אישר בדיקה שחוזה יותר מ-50 סוגי סרטן. כמה היא עולה בארץ?",
+    "link": "https://www.walla.co.il/healthy/health-news/383966317",
+    "date": "2026-12-16T13:00:41+00:00"
+   },
    {
     "title": "שומעים אבל לא מבינים? כך מכשירי שמיעה יכולים לעזור בארוחת שישי",
     "link": "https://www.walla.co.il/healthy/health-news/383965772",
@@ -3652,15 +3657,10 @@
     "title": "מקרה כלבת נוסף בצפון: המקרה השלישי מאז מות הצעירה",
     "link": "https://www.walla.co.il/news/health-news/383963406",
     "date": "2026-11-27T12:11:41+00:00"
-   },
-   {
-    "title": "משרד הבריאות במכתב הערכה ליוסי אמבולנס על פעילותה ב\"עם כלביא\"",
-    "link": "https://www.walla.co.il/healthy/health-news/383963248",
-    "date": "2026-11-26T10:38:03+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-16T12:17:30+00:00",
-  "fetched_at": "2026-12-16T12:17:30+00:00"
+  "checked_at": "2026-12-16T13:17:40+00:00",
+  "fetched_at": "2026-12-16T13:17:40+00:00"
  }
 }
