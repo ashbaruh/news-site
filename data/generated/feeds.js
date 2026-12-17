@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-17T22:17:15+00:00",
-  "fetched_at": "2026-12-17T22:17:15+00:00"
+  "checked_at": "2026-12-17T23:17:19+00:00",
+  "fetched_at": "2026-12-17T23:17:19+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,18 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T22:17:23+00:00",
-  "fetched_at": "2026-12-17T22:17:23+00:00"
+  "checked_at": "2026-12-17T23:17:27+00:00",
+  "fetched_at": "2026-12-17T23:17:27+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "The GeForce Now cloud gaming service is getting an HDR upgrade – and it's not Dolby Vision",
+    "title_he": "שירות המשחקים בענן GeForce Now מקבל שדרוג HDR - וזה לא Dolby Vision",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/tv-home-cinema/televisions/hdr10-comes-to-geforce-now-gaming-service-in-a-blow-to-dolby-vision",
+    "date": "2026-12-17T23:00:00+00:00"
+   },
    {
     "title_en": "Arcam A50 Signature",
     "title_he": "חתימת Arcam A50",
@@ -69,20 +76,13 @@ window.DB.generated = {
     "translated_by": "google",
     "link": "https://www.whathifi.com/tv-home-cinema/televisions/lg-and-samsung-deny-gaming-tv-tests-following-report-read-their-statements-in-full",
     "date": "2026-12-17T11:53:54+00:00"
-   },
-   {
-    "title_en": "Samsung S99H vs LG G6: which flagship OLED TV should you buy?",
-    "title_he": "Samsung S99H לעומת LG G6: איזו טלוויזיית OLED דגל כדאי לקנות?",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-s99h-vs-lg-g6-which-flagship-oled-tv-should-you-buy",
-    "date": "2026-12-17T11:44:11+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T22:17:23+00:00",
-  "fetched_at": "2026-12-17T22:17:23+00:00"
+  "checked_at": "2026-12-17T23:17:28+00:00",
+  "fetched_at": "2026-12-17T23:17:28+00:00"
  },
- "generated_at": "2026-12-17T22:17:23+00:00",
+ "generated_at": "2026-12-17T23:17:28+00:00",
  "globes": {
   "data": {
    "top": [
@@ -206,8 +206,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T22:17:16+00:00",
-  "fetched_at": "2026-12-17T22:17:16+00:00"
+  "checked_at": "2026-12-17T23:17:20+00:00",
+  "fetched_at": "2026-12-17T23:17:20+00:00"
  },
  "ifa": {
   "data": [
@@ -1851,8 +1851,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T22:17:17+00:00",
-  "fetched_at": "2026-12-17T22:17:17+00:00"
+  "checked_at": "2026-12-17T23:17:21+00:00",
+  "fetched_at": "2026-12-17T23:17:21+00:00"
  },
  "tv": {
   "data": [
@@ -2579,8 +2579,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T22:17:18+00:00",
-  "fetched_at": "2026-12-17T22:17:18+00:00"
+  "checked_at": "2026-12-17T23:17:22+00:00",
+  "fetched_at": "2026-12-17T23:17:22+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2733,8 +2733,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T22:17:18+00:00",
-  "fetched_at": "2026-12-17T22:17:18+00:00"
+  "checked_at": "2026-12-17T23:17:22+00:00",
+  "fetched_at": "2026-12-17T23:17:22+00:00"
  },
  "ai": {
   "data": {
@@ -2765,7 +2765,7 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 888,
+     "likes": 889,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2779,7 +2779,7 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 675,
+     "likes": 676,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2800,7 +2800,7 @@ window.DB.generated = {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 184,
+     "likes": 185,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
@@ -2814,7 +2814,7 @@ window.DB.generated = {
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 4030,
+     "likes": 4031,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
@@ -2834,8 +2834,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T22:17:22+00:00",
-  "fetched_at": "2026-12-17T22:17:22+00:00"
+  "checked_at": "2026-12-17T23:17:27+00:00",
+  "fetched_at": "2026-12-17T23:17:27+00:00"
  },
  "abroad": {
   "data": {
@@ -3177,8 +3177,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-17T22:17:20+00:00",
-  "fetched_at": "2026-12-17T22:17:20+00:00"
+  "checked_at": "2026-12-17T23:17:24+00:00",
+  "fetched_at": "2026-12-17T23:17:24+00:00"
  },
  "idf": {
   "data": [
@@ -3210,7 +3210,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-17T22:17:20+00:00",
+  "checked_at": "2026-12-17T23:17:24+00:00",
   "fetched_at": "2026-12-17T21:17:44+00:00"
  },
  "feed_health": {
@@ -3219,43 +3219,43 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-17T21:21:00+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-17T21:00:00+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-17T21:57:00+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-17T06:09:00+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-17T22:55:00+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-17T19:53:00+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-17T22:06:00+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "newest": "2026-12-17T22:51:00+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3267,31 +3267,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-16T20:03:38+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-17T17:00:00+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-17T16:49:09+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-17T14:00:31+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-17T14:38:29+00:00",
-    "seen_at": "2026-12-17T22:17:23+00:00",
+    "newest": "2026-12-17T23:00:00+00:00",
+    "seen_at": "2026-12-17T23:17:28+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3301,7 +3301,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-17T22:17:23+00:00"
+  "checked_at": "2026-12-17T23:17:28+00:00"
  },
  "health_news": {
   "data": [
@@ -3458,7 +3458,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-17T22:17:20+00:00",
+  "checked_at": "2026-12-17T23:17:24+00:00",
   "fetched_at": "2026-12-17T20:17:39+00:00"
  }
 };
