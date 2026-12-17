@@ -1,0 +1,436 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ee773d204235",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "verified": 1,
+   "shared_root": 2,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-17T00:51:39+00:00",
+  "window": {
+   "from": "2026-12-16T00:51:39+00:00",
+   "to": "2026-12-17T00:51:39+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612170051"
+  },
+  "summary": "בגזרה הצפונית נרשמת מתיחות גבוהה מול סוריה עקב פגיעת פגז תותחנים ישראלי בעמדת משקיפי האו\"ם ברמת הגולן והחרמון, שגרמה להרג חיילים וללחץ דיפלומטי על ישראל. במקביל, בלבנון מתמודד חזבאללה עם יוזמות מדיניות לחירוק אחיזתו ועם לחץ ממשלתי לפירוק נשקו, ומגיב בגיוס תומכים למחאות ובהתנגדות לכל כוח בינלאומי חדש. בדרום לבנון צה\"ל ממשיך להפגין נוכחות באמצעות ירי והפעלת כטב\"מים באזור החיץ.",
+  "fronts": [
+   {
+    "name": "דרום סוריה ורמת הגולן",
+    "status": "מתיחות צבאית ומדינית חריפה בעקבות פגיעת צה\"ל בכוח אונדו\"ף"
+   },
+   {
+    "name": "דרום לבנון",
+    "status": "המשך ירי ארטילרי, טיסות כטב\"מים וחיכוך סביב אזור החיץ"
+   },
+   {
+    "name": "פנים לבנון (ביירות)",
+    "status": "אי-שקט פוליטי ומחאות רחוב על רקע יוזמות לפירוק חזבאללה מנשקו"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12170051-01",
+    "title": "ירי ארטילרי של צה\"ל פגע בעמדת כוח האו\"ם בדרום סוריה",
+    "summary": "פגז ארטילרי שנורה על ידי סוללת מילואים של חטיבה 810 של צה\"ל סטה ממסלולו ופגע בעמדת כוח האו\"ם (אונדו\"ף) באזור החרמון ורמת הגולן בדרום סוריה, וכתוצאה מכך נהרגו חיילים נפאליים ונפצעו נוספים.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T14:42:42+00:00",
+    "last_update_at": "2026-12-17T00:24:27+00:00",
+    "what_is_not_verified": "המספר המדויק של הנפגעים (חלק מהדיווחים מונים 2 או 3 הרוגים, בעוד אחרים מציינים 4 הרוגים ומספרי פצועים שנעים בין 6 ל-12), וכן האם הכשל היה טכני בלבד או טעות אנוש בזיהוי וטיווח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+      "published_at": "2026-12-17T00:24:27+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+      "published_at": "2026-12-17T00:21:08+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/r1mz700g11me",
+      "published_at": "2026-12-16T22:13:23+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T20:46:34+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "published_at": "2026-12-16T20:19:39+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-dead-israeli-strike-un-facility-syria",
+      "published_at": "2026-12-16T19:01:25+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/israeli-strike-kills-least-four-nepalese-peacekeepers-un-facility-syria",
+      "published_at": "2026-12-16T18:46:32+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-seeks-revive-syria-israel-talks-after-change-israeli-government",
+      "published_at": "2026-12-16T18:46:32+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/defense/article/22083191",
+      "published_at": "2026-12-16T18:12:13+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135385",
+      "published_at": "2026-12-16T18:11:20+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25849",
+      "published_at": "2026-12-16T18:07:29+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/163902/",
+      "published_at": "2026-12-16T18:03:50+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/rylwnhebqe",
+      "published_at": "2026-12-16T17:21:40+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/163857/",
+      "published_at": "2026-12-16T16:31:29+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+      "published_at": "2026-12-16T16:24:39+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25847",
+      "published_at": "2026-12-16T14:51:34+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383966350",
+      "published_at": "2026-12-16T14:42:42+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "החרמון, סוריה",
+      "lat": 33.4169,
+      "lon": 35.8564
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12170051-02",
+    "title": "גינויים בינלאומיים של סוריה, טורקיה ונפאל נגד ישראל",
+    "summary": "סוריה, טורקיה ומשרד החוץ של נפאל גינו בחריפות את הפגיעה בעמדת אונדו\"ף ודרשו את נסיגת צה\"ל מהשטח הסורי ושמירה על החוק הבינלאומי.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T16:31:29+00:00",
+    "last_update_at": "2026-12-16T21:58:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/turkiye/turkiye-condemns-israeli-attack-on-un-observer-force-in-southern-syria/4162046",
+      "published_at": "2026-12-16T21:58:00+00:00"
+     },
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israels-unlawful-attack-on-un-post-in-syria",
+      "published_at": "2026-12-16T21:29:00+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/world/turkiye-condemns-israeli-attack-on-un-peacekeepers-in-southern-syria/4162014",
+      "published_at": "2026-12-16T20:50:38+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/nepals-foreign-minister-speaks-syrian-israeli-officials-after-un-attack",
+      "published_at": "2026-12-16T18:18:09+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/163857/",
+      "published_at": "2026-12-16T16:31:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     },
+     {
+      "name": "אנקרה, טורקיה",
+      "lat": 39.9208,
+      "lon": 32.854
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12170051-03",
+    "title": "התנגדות חזבאללה ליוזמת הריבונות בלבנון ומחאות בביירות",
+    "summary": "ארגון חזבאללה פרסם הודעה הדוחה יוזמה בינלאומית בהובלה אמריקנית בלבנון וטען כי כוח שייפרס בניגוד להחלטה 1701 ייחשב כוח כיבוש, במקביל למחאות והתנגשויות ברחובות ביירות.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T06:13:18+00:00",
+    "last_update_at": "2026-12-16T16:44:17+00:00",
+    "what_is_not_verified": "מידת התיאום המבצעי המדויק בין מארגני המחאות להנהגת חזבאללה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/163872/",
+      "published_at": "2026-12-16T16:44:17+00:00"
+     },
+     {
+      "source_id": "src_alma",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://israel-alma.org/the-protests-in-lebanon-as-a-smokescreen-for-hezbollahs-military-rebuilding-and-force-buildup-efforts/",
+      "published_at": "2026-12-16T11:51:12+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T06:13:18+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12170051-04",
+    "title": "פעילות צבאית של צה\"ל בדרום לבנון ופגיעה בחקלאות המקומית",
+    "summary": "תושבים בדרום לבנון מדווחים על הפגזות יומיות ופעילות כלי טיס בלתי מאוישים באזור החיץ, הפוגעות ביכולת המסיק ובחיי התושבים בכפרים.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T18:32:34+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T18:32:34+00:00",
+    "last_update_at": "2026-12-16T18:32:34+00:00",
+    "what_is_not_verified": "היקף ההרס המדויק של מבנים ושטחים בכפרי הדרום הנטענים על ידי גורמים מקומיים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_the_new_arab",
+      "url": "https://www.newarab.com/features/how-israeli-attacks-are-contaminating-lebanons-farmland",
+      "published_at": "2026-12-16T18:32:34+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספר ההרוגים והפצועים הסופי בקרב חיילי כוח אונדו\"ף (דיווחים שנעים בין 2 ל-4 הרוגים)",
+   "הסיבה המדויקת לסטיית הפגז בצה\"ל: האם מדובר בכשל טכני בהכנת הפגז או בטעות אנוש בכיוון",
+   "טענות על שיעור ההרס המדויק בכפרים בדרום לבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3787,
+    "unit": "ILS",
+    "change_pct": 0.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-16T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "ביצוע פעילות מבצעית שגרתית לשיבוש והפגנת נוכחות בגבול הסורי",
+     "תחקור מעמיק של התקרית בסוריה באמצעות ועדת חקירה צבאית"
+    ],
+    "inferred": [
+     "מניעת הגבלת חופש הפעולה הצבאי בגבול סוריה בעקבות לחץ מדיני",
+     "שימור אזורי חיץ ביטחוניים מול סוריה ולבנון"
+    ],
+    "forecast": [
+     "ישראל תיאלץ להגביר את הפיקוח על נהלי הירי ולתאם עמדות עם גורמים בינלאומיים למניעת לחץ לנסיגה"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "דחיית כל יוזמה בינלאומית המטילה חסות אמריקנית או חורגת מהחלטה 1701",
+     "הגדרת כל כוח צבאי שייפרס מחוץ להסכמים ככוח כיבוש"
+    ],
+    "inferred": [
+     "ניצול המשבר הפוליטי והמחאות הפנימיות לשיקום היכולות הצבאיות ומניעת פירוקו מנשק",
+     "שימור השפעתו האזרחית והמוניציפלית בלבנון"
+    ],
+    "forecast": [
+     "המשך הפעלת לחץ אזרחי ופוליטי למניעת יישום החלטות נגדו"
+    ]
+   },
+   {
+    "actor": "סוריה",
+    "declared": [
+     "דרישה לנסיגת כוחות צה\"ל מהשטחים שאליהם נכנסו",
+     "חזרה מלאה להסכם הפרדת הכוחות משנת 1974 והגנה על כוחות האו\"ם"
+    ],
+    "inferred": [
+     "רתימת התקרית הבינלאומית להפעלת לחץ דיפלומטי על ישראל באו\"ם ובקרב המעצמות"
+    ],
+    "forecast": [
+     "סוריה תמשיך לפעול בערוצים הדיפלומטיים מול מועצת הביטחון ומדינות האו\"ם"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/the-protests-in-lebanon-as-a-smokescreen-for-hezbollahs-military-rebuilding-and-force-buildup-efforts/",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/163872/",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/us-seeks-revive-syria-israel-talks-after-change-israeli-government",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/world/turkiye-condemns-israeli-attack-on-un-peacekeepers-in-southern-syria/4162014",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israels-unlawful-attack-on-un-post-in-syria",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/defense/article/22083191",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/nepals-foreign-minister-speaks-syrian-israeli-officials-after-un-attack",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/features/how-israeli-attacks-are-contaminating-lebanons-farmland",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135385",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25847",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383966350",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/rylwnhebqe",
+    "accessed_at": "2026-12-17T00:51:39+00:00"
+   }
+  ]
+ }
+}

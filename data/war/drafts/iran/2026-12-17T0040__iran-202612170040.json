@@ -1,0 +1,461 @@
+{
+ "status": "draft",
+ "received_sha256_12": "2aa1b8106b86",
+ "preview": {
+  "events": 12,
+  "levels": {
+   "shared_root": 3,
+   "initial": 8,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-17T00:40:45+00:00",
+  "window": {
+   "from": "2026-12-16T00:40:45+00:00",
+   "to": "2026-12-17T00:40:45+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612170040"
+  },
+  "summary": "המערכה בין ארצות הברית ואיראן מתאפיינת בלחץ כלכלי וצבאי גובר, הכולל סגר ימי והפצצות אמריקאיות שהובילו לפגיעה קשה בייצוא הנפט האיראני ולמצוקת אנרגיה חריפה בתוך איראן. במקביל, טהראן ושלוחותיה מגיבות בפגיעה בתשתיות נפט וחשמל במדינות המפרץ, בתקיפות כלי טיס בלתי מאוישים בנתיבי השיט, ובמתקפות סייבר נגד ישראל. בזירה המדינית נמשכת מתיחות סביב שאלת חידוש המשא ומתן, לצד מאמצים של ממשלת עיראק לרסן מיליציות המזוהות עם איראן בשטחה.",
+  "fronts": [
+   {
+    "name": "המפרץ הפרסי ומצר הורמוז",
+    "status": "סגר ימי אמריקאי פעיל, תקיפת מכליות נפט בבצרה ובנתיבי שיט, והפסקת ייצוא נפט ימי מאיראן"
+   },
+   {
+    "name": "חצי האי ערב ותימן",
+    "status": "שיגורי תקיפה של החות'ים לעבר תשתיות אנרגיה בסעודיה ואיומים מוגברים על נכסים אמריקאיים"
+   },
+   {
+    "name": "הזירה העיראקית",
+    "status": "מאמצי שלטון מקומיים לפירוק יחידות המיליציה הפרו-איראנית גדודי חזבאללה לצד חתימת הסכמי אנרגיה עם חברות אמריקאיות"
+   },
+   {
+    "name": "החזית הישראלית-איראנית",
+    "status": "לוחמת סייבר ממוקדת בתעשיות ביטחוניות לצד המשך מימון איראני לארגון חמאס"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12170040-01",
+    "title": "תקיפת החות'ים על תחנת כוח בסעודיה",
+    "summary": "החות'ים שיגרו תקיפה נגד תחנת כוח בדרום סעודיה, אשר הובילה להפסקת חשמל מוגבלת ללא נפגעים שדווחו.",
+    "axis": "איראן/שלוחות - המפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T22:48:06+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T22:48:06+00:00",
+    "last_update_at": "2026-12-17T00:00:00+00:00",
+    "what_is_not_verified": "אין אימות עצמאי לגבי סוג החימוש שפגע בתחנה והיקף הנזק המדויק.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+      "published_at": "2026-12-17T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-embassy-riyadh-urges-heightened-vigilance-americans-middle-east",
+      "published_at": "2026-12-16T22:48:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'וואן, סעודיה",
+      "lat": 26.7105,
+      "lon": 49.9629
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12170040-02",
+    "title": "התרעת ביטחון אמריקאית על תקיפות איראן ושלוחותיה במפרץ",
+    "summary": "שגרירות ארצות הברית בריאד קראה לאזרחיה להגביר ערנות בעקבות איומים מצד החות'ים ותקיפות איראניות נגד נכסים אמריקאיים בבחריין ובכווית.",
+    "axis": "איראן - ארה\"ב/המפרץ",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T22:48:06+00:00",
+    "last_update_at": "2026-12-16T22:48:06+00:00",
+    "what_is_not_verified": "פרטי הנכסים שנפגעו בבחריין ובכווית ומועדי הפגיעה לא פורטו מעבר להצהרה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_64c5b01b5dbd07bd",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-embassy-riyadh-urges-heightened-vigilance-americans-middle-east",
+      "published_at": "2026-12-16T22:48:06+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12170040-03",
+    "title": "שר האוצר של ארצות הברית הכריז על אפס יבוא נפט סיני מאיראן עקב הסגר הימי",
+    "summary": "שר האוצר האמריקאי הצהיר כי סין הפסיקה לרכוש נפט מאיראן בעקבות מבצע ההפצצות והסגר הימי של ארצות הברית על נמלי איראן.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T21:33:50+00:00",
+    "last_update_at": "2026-12-16T21:33:50+00:00",
+    "what_is_not_verified": "היקף הייצוא והנתונים המדויקים של היבוא הסיני לא אומתו באופן בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/china-not-buying-oil-iran-us-treasury-secretary-says",
+      "published_at": "2026-12-16T21:33:50+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12170040-04",
+    "title": "איראן האשימה חמש מדינות ערביות בסיוע לתקיפות אמריקאיות נגדה",
+    "summary": "דובר משרד החוץ האיראני טען כי מדינות באזור השתתפו בתוקפנות נגדה ואיים כי המעשה לא ייסלח וייגרור אחריות משפטית וכלכלית.",
+    "axis": "איראן - המפרץ",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T20:54:24+00:00",
+    "last_update_at": "2026-12-16T20:54:24+00:00",
+    "what_is_not_verified": "טענת איראן על הודאות מפורשות של ארצות הברית לגבי השתתפות המדינות הללו אינה מאומתת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-gulf-countries-aiding-war",
+      "published_at": "2026-12-16T20:54:24+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12170040-05",
+    "title": "איראן הכריזה על הפסקות חשמל יומיות עקב המלחמה והסגר הימי",
+    "summary": "משרד האנרגיה בטהראן הודיע על הפסקות חשמל יזומות של שעתיים ביום לבתים ומעבר ללימודים מקוונים בעקבות משבר אנרגיה שהוחרף בשל המלחמה.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T01:58:37+00:00",
+    "last_update_at": "2026-12-16T20:22:20+00:00",
+    "what_is_not_verified": "מידת ההשפעה של תקיפות צבאיות מול קשיים פנימיים בתשתיות הגז של איראן אינה חד-משמעית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_df212a175ad98c21",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-announces-winter-power-cuts-address-energy-crisis",
+      "published_at": "2026-12-16T20:22:20+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "fh_df212a175ad98c21",
+      "url": "https://www.iranintl.com/en/202612158682",
+      "published_at": "2026-12-16T01:58:37+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12170040-06",
+    "title": "קנדה מקשרת אירועי ירי נגד הקונסוליה האמריקאית לאיראן",
+    "summary": "ראש שירות הביטחון הקנדי ציין כי אירועי ירי לעבר מוסדות יהודיים וקונסוליית ארצות הברית בטורונטו נושאים מאפיינים של דפוסי פעולה איראניים.",
+    "axis": "איראן - ארה\"ב/מערב",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T19:46:36+00:00",
+    "last_update_at": "2026-12-16T19:46:36+00:00",
+    "what_is_not_verified": "שירות הביטחון הקנדי סירב לספק ראיות או פרטים נוספים אודות הקשר האיראני.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/canadas-spy-agency-says-shooting-us-consulate-toronto-bears-hallmarks-iran",
+      "published_at": "2026-12-16T19:46:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טורונטו, קנדה",
+      "lat": 43.6535,
+      "lon": -79.3839
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12170040-07",
+    "title": "בכיר חמאס הצהיר על המשך קבלת מימון מאיראן",
+    "summary": "באסם נעים מסר כי ארגון חמאס ממשיך לקבל מימון כספי מטהראן ופועל להידוק הקשרים האסטרטגיים עימה.",
+    "axis": "איראן - ישראל/שלוחות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T19:07:03+00:00",
+    "last_update_at": "2026-12-16T19:07:03+00:00",
+    "what_is_not_verified": "סכומי המימון ודרכי העברת הכספים מאיראן לחמאס לא פורטו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22083189",
+      "published_at": "2026-12-16T19:07:03+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12170040-08",
+    "title": "פגיעה במכלית נפט וטביעתה באזור מצר הורמוז ומפרץ עדן",
+    "summary": "ארגון הסחר הימי הבריטי דיווח על מספר הרוגים לאחר שטיל או קליע לא מזוהה פגע במכלית נפט במרחק של שלושים ושלושה מיל ימי מחופי ג'יבוטי וגרם לטביעתה.",
+    "axis": "איראן - המפרץ/נתיבי שיט",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T18:52:25+00:00",
+    "last_update_at": "2026-12-16T18:52:25+00:00",
+    "what_is_not_verified": "זהות הגורם ששיגר את החימוש והסתירה בדיווח בין אזור ג'יבוטי לבין מצר הורמוז אינן מאומתות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_7f2384ec08befadd",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/multiple-deaths-after-tanker-attacked-djibouti-coast-ukmto",
+      "published_at": "2026-12-16T18:52:25+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12170040-09",
+    "title": "הוראה לפירוק שלוש חטיבות של גדודי חזבאללה בעיראק",
+    "summary": "ראש ממשלת עיראק הורה על פירוק שלוש חטיבות של המיליציה הנתמכת בידי איראן ושילוב פעיליהן בתוך יחידות אחרות של כוחות הגיוס העממי.",
+    "axis": "איראן/שלוחות - המפרץ/עיראק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T00:21:46+00:00",
+    "last_update_at": "2026-12-16T15:08:38+00:00",
+    "what_is_not_verified": "מידת הציות של פעילי המיליציה להנחיית הפירוק ומסירת הציוד טרם התבררה.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_fdd",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.fdd.org/analysis/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia/",
+      "published_at": "2026-12-16T15:08:38+00:00"
+     },
+     {
+      "source_id": "src_lwj",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
+      "published_at": "2026-12-16T15:05:53+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612169992",
+      "published_at": "2026-12-16T00:21:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'ורף א-סח'ר, עיראק",
+      "lat": 32.8682,
+      "lon": 44.2159
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12170040-10",
+    "title": "מתקפת סייבר איראנית על חברה ביטחונית בישראל",
+    "summary": "קבוצת האקרים איראנית תקפה חברה ישראלית המקושרת לתעשייה הביטחונית, מחקה מידע והציגה התרעות כוזבות על גבי המחשבים.",
+    "axis": "איראן - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T14:49:36+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T14:49:36+00:00",
+    "last_update_at": "2026-12-16T14:49:36+00:00",
+    "what_is_not_verified": "שם החברה המותקפת והיקף הנזק הממשי לתשתיותיה אינם מאומתים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/local/article/22081001",
+      "published_at": "2026-12-16T14:49:36+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12170040-11",
+    "title": "תקיפת כטב\"מים על שתי מכליות נפט בנמל בצרה",
+    "summary": "כלי תקשורת עיראקיים דיווחו כי שתי מכליות נפט הותקפו באמצעות כלי טיס בלתי מאוישים בנמל בצרה סמוך לגבול עם כווית.",
+    "axis": "איראן/שלוחות - נתיבי שיט",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T13:18:17+00:00",
+    "last_update_at": "2026-12-16T13:18:17+00:00",
+    "what_is_not_verified": "הזהות המדויקת של הגורם ששיגר את הכטב\"מים לא פורסמה רשמית מעבר להערכות ייחוס.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135366",
+      "published_at": "2026-12-16T13:18:17+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12170040-12",
+    "title": "הצהרת טראמפ בנוגע לאיראן והאיום בסיכול תוכנית הגרעין",
+    "summary": "נשיא ארצות הברית טראמפ הצהיר כי לאיראן לעולם לא יהיה נשק גרעיני, תיאר את מצבה הכלכלי כקשה במיוחד ואיים בתקיפה צבאית נגד מתקן גרעיני תת-קרקעי במידת הצורך.",
+    "axis": "איראן - ארה\"ב/גרעין",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T06:18:00+00:00",
+    "last_update_at": "2026-12-16T06:18:00+00:00",
+    "what_is_not_verified": "האפשרות המבצעית לתקוף את האתר המבוצר אינה ניתנת לאימות מתוך הטקסט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_g20",
+      "url": "https://t.me/abualiexpress/135338",
+      "published_at": "2026-12-16T06:18:00+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת איראן כי חמש מדינות ערביות הודו 14 פעמים בהשתתפות בתקיפות אמריקאיות נגדה",
+   "טענת שר האוצר של ארה\"ב לפיה סין הפחיתה את רכישות הנפט מאיראן לאפס מוחלט",
+   "זהות המשגרים והחימוש המדויק שפגע במכלית הנפט שנטרפה לחופי ג'יבוטי",
+   "מעורבות ישירה של איראן באירועי ירי לעבר מוסדות יהודיים והקונסוליה האמריקאית בקנדה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3787,
+    "unit": "ILS",
+    "change_pct": 0.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-16T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "מניעת נשק גרעיני מאיראן לצמיתות",
+     "הפעלת סגר ימי והפצצות צבאיות כדי לעצור את ייצוא הנפט של איראן"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי מקסימלי כדי לכפות על ההנהגה האיראנית ויתורים מדיניים",
+     "הרחקת מדינות האזור ומיליציות עיראקיות מהשפעת טהראן באמצעות בריתות והסכמי השקעה"
+    ],
+    "forecast": [
+     "המשך פעילות האכיפה הימית והרחבת הסנקציות על סחר הנפט האיראני",
+     "החרפת האיומים בפעולה צבאית קינטית מול מוקדי הגרעין אם ייכשלו המגעים הדיפלומטיים"
+    ]
+   },
+   {
+    "actor": "איראן",
+    "declared": [
+     "העלאת מחיר המלחמה עבור היריבים כדי להרתיע מתקיפות נוספות",
+     "ניהול משא ומתן עם ארצות הברית רק מתוך עמדת כבוד ועוצמה ללא כניעה לתכתיבים"
+    ],
+    "inferred": [
+     "יצירת מנופי לחץ דרך שיבוש חופש השיט ואספקת הנפט במפרץ ובמצרי האזור",
+     "שימור רשת השלוחות האזוריות והזרמת כספים אליהן למרות המצוקה הכלכלית הפנימית"
+    ],
+    "forecast": [
+     "החרפת הפעולות הא-סימטריות ומתקפות הסייבר נגד יעדים אמריקאיים וישראליים",
+     "החרפת העימותים הפנימיים בטהראן בין גורמים מתונים הדורשים פשרה לבין קווי הסלמה צבאיים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+    "accessed_at": "2026-12-17T00:40:45+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/canadas-spy-agency-says-shooting-us-consulate-toronto-bears-hallmarks-iran",
+    "accessed_at": "2026-12-17T00:40:45+00:00"
+   },
+   {
+    "source_id": "src_fdd",
+    "url": "https://www.fdd.org/analysis/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia/",
+    "accessed_at": "2026-12-17T00:40:45+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612169992",
+    "accessed_at": "2026-12-17T00:40:45+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/local/article/22081001",
+    "accessed_at": "2026-12-17T00:40:45+00:00"
+   },
+   {
+    "source_id": "src_lwj",
+    "url": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
+    "accessed_at": "2026-12-17T00:40:45+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/multiple-deaths-after-tanker-attacked-djibouti-coast-ukmto",
+    "accessed_at": "2026-12-17T00:40:45+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135338",
+    "accessed_at": "2026-12-17T00:40:45+00:00"
+   }
+  ]
+ }
+}

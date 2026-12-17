@@ -1,0 +1,347 @@
+{
+ "status": "draft",
+ "received_sha256_12": "db3c87aab212",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 2,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-17T00:47:51+00:00",
+  "window": {
+   "from": "2026-12-16T00:47:51+00:00",
+   "to": "2026-12-17T00:47:51+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612170047"
+  },
+  "summary": "הלחימה בין החות'ים לבין סעודיה וכוחות הממשלה התימנית התעצמה במספר חזיתות, תוך קריסת הפסקת האש משנת 2022. החות'ים משגרים טילים וכלי טיס לעבר מתקני אנרגיה, ערים ומטרות צבאיות בסעודיה, ומקיימים מצור ולחימה עצימה סביב תעז ומאריב. מנגד, כוחות הממשלה והקואליציה בראשות סעודיה מגיבים בתקיפות אוויריות והפגזות בשטח תימן ומיירטים איומים בשמי הממלכה.",
+  "fronts": [
+   {
+    "name": "גבול תימן-סעודיה (חבל ג'אזאן)",
+    "status": "פעיל; ירי קליעים ושיגורים לעבר מחנות ותשתיות אנרגיה, ויירוטים סעודיים"
+   },
+   {
+    "name": "עומק סעודיה (ריאד, ג'דה, ג'ובייל)",
+    "status": "פעיל; שיגור טילי שיוט וטילים בליסטיים לעבר יעדים אזרחיים, כלכליים וממשלתיים"
+   },
+   {
+    "name": "מחוז תעז",
+    "status": "פעיל ועצים; מצור מתמשך של החות'ים, הפגזות הדדיות ותקיפות אוויריות"
+   },
+   {
+    "name": "חוף הים האדום ומצר באב אל-מנדב",
+    "status": "מתוח ובהסלמה בעקבות התקדמות חות'ית ותקיפות סביב ערי חוף כמו מוח'א"
+   },
+   {
+    "name": "חזית דרום מאריב",
+    "status": "עימותים פעילים; ירי ארטילרי וטילי של כוחות הממשלה נגד לוחמים חות'ים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12170047-01",
+    "title": "פגיעת קליע של החות'ים בתחנת כוח בג'אזאן בסעודיה",
+    "summary": "החות'ים שיגרו קליע שפגע בתחנת כוח באזור ג'אזאן בדרום סעודיה, וגרם להפסקת חשמל מוגבלת ללא נפגעים. הקואליציה בראשות סעודיה הודיעה כי תגיב על הפגיעה.",
+    "axis": "תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T19:38:31+00:00",
+    "last_update_at": "2026-12-17T00:00:00+00:00",
+    "what_is_not_verified": "אין אימות עצמאי מעבר להודעת דובר הקואליציה הסעודית והרשויות המקומיות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_48e1eeb1d656b5ca",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+      "published_at": "2026-12-17T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_48e1eeb1d656b5ca",
+      "url": "https://www.sabanew.net/viewstory/157868",
+      "published_at": "2026-12-16T22:57:09+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_48e1eeb1d656b5ca",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-embassy-riyadh-urges-heightened-vigilance-americans-middle-east",
+      "published_at": "2026-12-16T22:48:06+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_48e1eeb1d656b5ca",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-strike-jazan-power-plant-saudi-led-coalition-says",
+      "published_at": "2026-12-16T20:03:19+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_48e1eeb1d656b5ca",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-issues-lifts-alert-province-bordering-yemen",
+      "published_at": "2026-12-16T19:38:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'אזאן, סעודיה",
+      "lat": 16.8947,
+      "lon": 42.558
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12170047-02",
+    "title": "יירוט טיל שיוט חות'י לעבר אזור ריאד",
+    "summary": "ההגנה האווירית של סעודיה יירטה טיל שיוט ששוגר על ידי החות'ים לעבר אזור הבירה ריאד.",
+    "axis": "תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T09:31:48+00:00",
+    "last_update_at": "2026-12-16T09:31:48+00:00",
+    "what_is_not_verified": "היקף הנזק או המיקום המדויק של הנפילה אינם מאומתים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-arabia-intercepts-cruise-missile-launched-houthis",
+      "published_at": "2026-12-16T09:31:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12170047-03",
+    "title": "טענת החות'ים לביצוע שש פעולות צבאיות מקיפות בסעודיה",
+    "summary": "דובר הזרוע הצבאית של החות'ים הודיע על ביצוע שש תקיפות רחבות היקף בסעודיה, בהן מטרות בריאד, נמל ג'דה, מתקן פטרוכימי בג'ובייל ומחנה צבאי בג'אזאן.",
+    "axis": "תימן-סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T23:10:46+00:00",
+    "last_update_at": "2026-12-16T00:47:51+00:00",
+    "what_is_not_verified": "מידת הפגיעה הממשית במטרות המוצהרות והנפגעים הנטענים במחנה בג'אזאן אינם מאומתים באופן בלתי תלוי.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
+      "published_at": "2026-12-15T23:10:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     },
+     {
+      "name": "ג'ובייל, סעודיה",
+      "lat": 27.0007,
+      "lon": 49.6532
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12170047-04",
+    "title": "הפגזות ותקיפות במחוז תעז ועימותים בין כוחות הממשלה לחות'ים",
+    "summary": "תקיפות ארטילריות ואוויריות התרחשו במחוז תעז; פגזים של החות'ים גרמו לנפגעים בקרב אזרחים בנפת סבר אל-מוואדם, וכוחות הממשלה תקפו עמדות חות'יות מהאוויר ובירי רקטי וארטילרי בתעז ובמאריב.",
+    "axis": "פנים-תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T07:33:00+00:00",
+    "last_update_at": "2026-12-16T23:37:20+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק וזהות האחראים לתקיפת תחנת הדלק במחוז מווזע אינם מאומתים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/mawza-district-gas-station-targeted-taiz",
+      "published_at": "2026-12-16T23:37:20+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-person-killed-houthi-shelling-taiz-80-percent-suffer-food-insecurity",
+      "published_at": "2026-12-16T22:11:24+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-saudi-backed-government-forces-strike-taiz",
+      "published_at": "2026-12-16T20:56:39+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/tankers-attacked-gulf-israeli-forces-kill-un-staff-syria",
+      "published_at": "2026-12-16T07:33:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     },
+     {
+      "name": "מאריב, תימן",
+      "lat": 15.4579,
+      "lon": 45.323
+     },
+     {
+      "name": "מווזע, תימן",
+      "lat": 13.2683,
+      "lon": 43.6145
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12170047-05",
+    "title": "תקיפות אוויריות סעודיות במוח'א ובסעדה",
+    "summary": "כלי תקשורת חות'יים דיווחו על הרוגים ופצועים בתקיפות של הקואליציה בראשות סעודיה נגד מרכז רפואי בעיר הנמל מוח'א ונגד תחנת דלק בסעדה.",
+    "axis": "פנים-תימן / תימן-סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-15T23:10:46+00:00",
+    "last_update_at": "2026-12-16T00:47:51+00:00",
+    "what_is_not_verified": "מספרי הנפגעים ומהות היעדים שנפגעו נשענים על הודעות גורמי בריאות ותקשורת חות'יים בלבד.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
+      "published_at": "2026-12-15T23:10:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוח'א, תימן",
+      "lat": 13.3179,
+      "lon": 43.2501
+     },
+     {
+      "name": "סעדה, תימן",
+      "lat": 16.9409,
+      "lon": 43.763
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות החות'ים לגרימת נפגעים רבים במחנה צבאי באזור ג'אזאן.",
+   "הדיווחים של כלי התקשורת החות'יים על פגיעה מכוונת במרכז רפואי במוח'א ובנפגעים שם.",
+   "מספר ההרוגים והפצועים בתקיפה המדווחת על תחנת הדלק בסעדה.",
+   "ההיקף המדויק של 672 פעולות הסיכול ונטרול 254 מפקדים שיוחסו לכוחות המזוינים התימניים."
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3787,
+    "unit": "ILS",
+    "change_pct": 0.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-16T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "ביצוע מבצעים צבאיים נרחבים נגד מטרות, מתקנים ומחנות בסעודיה."
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי וצבאי על סעודיה באמצעות פגיעה בתשתיות חשמל ונפט.",
+     "חיזוק השליטה הצבאית בתימן והרחבת האחיזה לעבר נתיבי שיט במצר באב אל-מנדב."
+    ],
+    "forecast": [
+     "המשך ירי טילים וכטב\"מים לעבר יעדי תשתית בסעודיה והחרפת המצור על תעז."
+    ]
+   },
+   {
+    "actor": "סעודיה והקואליציה",
+    "declared": [
+     "תגובה נחרצת לתקיפות שיטתיות של החות'ים על אזרחים ומטרות אזרחיות.",
+     "הגנה על שטח הממלכה ויירוט האיומים האוויריים."
+    ],
+    "inferred": [
+     "מניעת שיבוש משק האנרגיה והתעופה האזרחית בשטח סעודיה.",
+     "בלימת ההתקדמות של החות'ים לעבר מצר באב אל-מנדב וסיוע לכוחות ממשלת תימן."
+    ],
+    "forecast": [
+     "המשך תקיפות אוויריות ממוקדות בתימן לצד תגבור מערכי היירוט וההגנה האזרחית."
+    ]
+   },
+   {
+    "actor": "ממשלת תימן",
+    "declared": [
+     "דרישה לגיבוש אסטרטגיה בינלאומית מקיפה ותיאום מאמצים מול איומי החות'ים."
+    ],
+    "inferred": [
+     "הסרת המצור החות'י מעל תעז ושימור השליטה במוקדים אסטרטגיים במאריב ובחוף."
+    ],
+    "forecast": [
+     "המשך קרבות קרקעיים וירי ארטילרי לאורך קווי העימות בתעז ובמאריב."
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+    "accessed_at": "2026-12-17T00:47:51+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-saudi-backed-government-forces-strike-taiz",
+    "accessed_at": "2026-12-17T00:47:51+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
+    "accessed_at": "2026-12-17T00:47:51+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157868",
+    "accessed_at": "2026-12-17T00:47:51+00:00"
+   }
+  ]
+ }
+}

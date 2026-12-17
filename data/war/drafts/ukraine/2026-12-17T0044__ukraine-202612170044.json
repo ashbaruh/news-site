@@ -1,0 +1,435 @@
+{
+ "status": "draft",
+ "received_sha256_12": "be98165d8289",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 5,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-17T00:44:09+00:00",
+  "window": {
+   "from": "2026-12-16T00:44:09+00:00",
+   "to": "2026-12-17T00:44:09+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612170044"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה נמשכת לאורך חזית דונבאס וכוללת תקיפות אוויריות והפגזות הדדיות בעומק השטח ובאזורי העורף. לצד הקרבות נרשמה עסקת חילופי שבויים רחבת היקף בגבול בלארוס, שהתקיימה במקביל למגעים עם שליחים אמריקאים. במקביל מתנהל עימות דיפלומטי חריף סביב התנאים למשא ומתן להפסקת אש, כאשר אירופה פועלת להמשך הסנקציות והמימון בעוד בוושינגטון מופעל לחץ פוליטי על קייב.",
+  "fronts": [
+   {
+    "name": "חזית דונבאס (דונייצק וסביבתה)",
+    "status": "חילופי אש מתמשכים, הפגזות ודיווחים על היערכות לפעולות נגד"
+   },
+   {
+    "name": "העורף וערי העימות (סומי, זפוריז'יה, קרופיבניצקי)",
+    "status": "מתקפות כטב\"מים וטילים הגורמות לפגיעות בנפש ובתשתיות אזרחיות"
+   },
+   {
+    "name": "המרחב האווירי של רומניה",
+    "status": "יירוט עצמים אוויריים חשודים שחדרו מגבול הלחימה"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12170044-01",
+    "title": "עסקת חילופי שבויי מלחמה רחבת היקף בין רוסיה לאוקראינה בגבול בלארוס",
+    "summary": "התקיימה עסקת חילופי שבויים בה הוחלפו מעל 2,000 שבויים סמוך למעבר הגבול נובה הוטה בבלארוס, בנוכחות שליחים אמריקאים. בין המשוחררים לוחמים ששבו לאוקראינה לאחר תקופות שבי ממושכות.",
+    "axis": "דיפלומטיה ושבויים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T12:16:00+00:00",
+    "last_update_at": "2026-12-17T00:33:00+00:00",
+    "what_is_not_verified": "המספר הכולל המדויק של המשוחררים בכל צד ותנאי ההסכם המלאים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_fd9409337065d05d",
+      "url": "https://www.ukrinform.net/rubric-society/4195857-zhytomyr-region-resident-denys-pylypenko-returns-home-after-more-than-four-years-in-captivity.html",
+      "published_at": "2026-12-17T00:33:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_fd9409337065d05d",
+      "url": "https://www.ukrinform.net/rubric-ato/4195800-soldier-from-chernivtsi-region-reported-missing-in-action-in-2024-returns-home.html",
+      "published_at": "2026-12-16T23:27:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_fd9409337065d05d",
+      "url": "https://kyivindependent.com/they-treat-us-like-dogs-ukrainian-pows-recount-russian-captivity-after-historic-prisoner-exchange/",
+      "published_at": "2026-12-16T22:53:09+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_fd9409337065d05d",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-16T14:22:58+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_fd9409337065d05d",
+      "url": "https://t.me/alexmehacarmel/50504",
+      "published_at": "2026-12-16T12:16:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נובה הוטה, בלארוס",
+      "lat": 53.6867,
+      "lon": 25.573
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12170044-02",
+    "title": "פגיעות ותקיפות כטב\"מים וטילים במחוזות סומי, קירובוהראד וזפוריז'יה",
+    "summary": "מתקפות רוסיות הובילו להרוגים ופצועים: משפחה בת שלוש נפשות נהרגה בקרופיבניצקי, נערה מתה מפצעיה בסומי, ופצועים נוספים נלכדו בהריסות בזפוריז'יה. נציג אוקראינה באו\"ם טען כי שברי טיל שנמצאו בסומי הכילו אורניום.",
+    "axis": "העורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T18:30:00+00:00",
+    "last_update_at": "2026-12-16T21:58:00+00:00",
+    "what_is_not_verified": "הטענה בדבר הימצאות אורניום בשברי הטיל בסומי לא אומתה באופן בלתי תלוי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4196102-russian-attack-on-two-zaporizhzhia-districts-injures-two-woman-trapped-under-rubble.html",
+      "published_at": "2026-12-16T21:58:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8068096/",
+      "published_at": "2026-12-16T18:53:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50513",
+      "published_at": "2026-12-16T18:42:19+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8068097/",
+      "published_at": "2026-12-16T18:30:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קרופיבניצקי, אוקראינה",
+      "lat": 48.5106,
+      "lon": 32.2656
+     },
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12170044-03",
+    "title": "דיווח על הרוגים בהפגזות אוקראיניות בדונייצק והיערכות למתקפת נגד",
+    "summary": "סוכנות הידיעות הרוסית דיווחה על 16 אירועי הפגזה של כוחות אוקראיניים שגרמו לשישה הרוגים ולשישה פצועים. במקביל נמסר על היערכות אוקראינית לפעולת נגד באזור קונסטנטינובקה.",
+    "axis": "חזית דונבאס",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T21:13:23+00:00",
+    "last_update_at": "2026-12-16T21:35:44+00:00",
+    "what_is_not_verified": "היקף הנפגעים וההכנות האוקראיניות למתקפת נגד מבוססים על דיווחי צד בלבד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/emergencies/2236543",
+      "published_at": "2026-12-16T21:35:44+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50515",
+      "published_at": "2026-12-16T21:13:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דונייצק, אוקראינה",
+      "lat": 48.0159,
+      "lon": 37.8013
+     },
+     {
+      "name": "קונסטנטינובקה, אוקראינה",
+      "lat": 48.5349,
+      "lon": 37.6924
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12170044-04",
+    "title": "דחיית סיוע כספי של האיחוד האירופי וקידום חבילת סנקציות חדשה נגד רוסיה",
+    "summary": "נשיא המועצה האירופית הצהיר כי אישור תוכנית המימון הנוספת לקייב נדחה לחודש ינואר, בעוד חבילת הסנקציות ה-22 של האיחוד נגד רוסיה צפויה להתקבל עד סוף השנה הנוכחית.",
+    "axis": "סנקציות וסיוע בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T18:26:00+00:00",
+    "last_update_at": "2026-12-17T00:12:14+00:00",
+    "what_is_not_verified": "פרטי חבילת הסנקציות המדויקים ותנאי ההלוואה הסופיים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2236561",
+      "published_at": "2026-12-17T00:12:14+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8068091/",
+      "published_at": "2026-12-16T18:26:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסל, בלגיה",
+      "lat": 50.8467,
+      "lon": 4.3525
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12170044-05",
+    "title": "חילוקי דעות דיפלומטיים סביב תנאי המשא ומתן לסיום המלחמה",
+    "summary": "נשיא ארצות הברית טראמפ טען כי פוטין מעוניין בהסכם בעוד זלנסקי פחות מוכן לכך, אמירה שגררה גינויים והסתייגויות מצד מנהיגי צרפת, איטליה, לטביה והולנד. זלנסקי הביע נכונות לפגישה בצרפת או בשיחת וידאו, בעוד בקרמלין הציעו מפגש במוסקבה.",
+    "axis": "משא ומתן ומגעים דיפלומטיים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T15:43:40+00:00",
+    "last_update_at": "2026-12-17T00:22:17+00:00",
+    "what_is_not_verified": "האם מתקיימים מגעים ישירים מעבר לחילופי ההצהרות הפומביות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2236563",
+      "published_at": "2026-12-17T00:22:17+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2236559",
+      "published_at": "2026-12-16T23:51:50+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4196101-zelensky-names-france-as-possible-venue-for-meeting-with-putin.html",
+      "published_at": "2026-12-16T21:32:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace",
+      "published_at": "2026-12-16T20:20:55+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8068101/",
+      "published_at": "2026-12-16T19:12:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50511",
+      "published_at": "2026-12-16T16:43:50+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "published_at": "2026-12-16T15:43:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12170044-06",
+    "title": "אזהרה רוסית לגרמניה מפני אספקת טילי שיוט מסוג טאורוס",
+    "summary": "שגריר רוסיה בגרמניה הזהיר כי אספקת טילי טאורוס לאוקראינה תהווה מעורבות ישירה של גרמניה בעימות ותחצה קו אדום מבחינת מוסקבה, שכן שימוש בהם דורש תמיכה של מומחים גרמנים.",
+    "axis": "סיוע צבאי וקווים אדומים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T23:30:14+00:00",
+    "last_update_at": "2026-12-16T23:30:14+00:00",
+    "what_is_not_verified": "האם התקבלה החלטה רשמית בגרמניה להעביר את הטילים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2236557",
+      "published_at": "2026-12-16T23:30:14+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12170044-07",
+    "title": "יירוט עצם אווירי בלתי מזוהה במרחב האווירי של רומניה",
+    "summary": "מטוס קרב רומני הפיל מטרה שחדרה למרחב האווירי של המדינה לאחר שהוזנקו מספר מטוסי קרב. בבדיקה ראשונית העריכו הטייסים כי מדובר בעצמים הדומים לבלוני מזג אוויר.",
+    "axis": "זליגת המלחמה למדינות שכנות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T15:43:40+00:00",
+    "last_update_at": "2026-12-16T15:43:40+00:00",
+    "what_is_not_verified": "זהות המפעיל של העצמים ומטרתם המדויקת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "published_at": "2026-12-16T15:43:40+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "הטענה של נציג אוקראינה באו\"ם בדבר רכיבי אורניום בשברי טיל רוסי בסומי",
+   "דיווח על הכנות ממשיות של צבא אוקראינה למתקפת נגד בקונסטנטינובקה",
+   "הערכת בלומברג לפיה פוטין דחה את יעד כיבוש כל דונבאס לאמצע שנת 2027",
+   "טענות הצבא הרוסי על היקף השטחים שנכבשו מתחילת השנה (מעל 8,100 קמ\"ר)"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0704,
+    "unit": "USD",
+    "change_pct": -0.27,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-16T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "הגדרת אספקת טילי טאורוס כקו אדום ומעורבות גרמנית ישירה במלחמה",
+     "קריאה להנהגה האוקראינית להגיע לשיחות ישירות במוסקבה"
+    ],
+    "inferred": [
+     "מיצוי המאמץ הצבאי להשלמת ההשתלטות על מחוזות דונבאס לפני פנייה למו\"מ מהותי",
+     "ניסיון להעמיק את הקרע בין ארצות הברית לבין אוקראינה ובעלות בריתה באירופה"
+    ],
+    "forecast": [
+     "המשך לחץ התקפי לאורך קווי המגע בדונבאס תוך שמירה על עמימות לגבי תנאי סיום המלחמה"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "מוכנות למפגש פסגה משולש בכל מדינה ניטרלית למעט רוסיה ובלארוס",
+     "שחרור כלל שבויי המלחמה והגנה על האוכלוסייה האזרחית מפני תקיפות"
+    ],
+    "inferred": [
+     "בלימת הלחץ האמריקאי לוויתורים טריטוריאליים באמצעות הידוק הקשרים עם בירות אירופה",
+     "הבטחת מקורות מימון ואספקת אמל\"ח ארוכת טווח כדי לייצב את הכלכלה וקווי ההגנה"
+    ],
+    "forecast": [
+     "המשך התעקשות על נוכחות אירופית בכל מתווה מדיני והתנגדות להסכמים ללא ערבויות ביטחוניות"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "שאיפה לפתרון שבו שני הצדדים מרוויחים יותר ממה שהם מוותרים",
+     "קריאה להאצת צעדים להסכם מדיני ולהפסקת הלחימה"
+    ],
+    "inferred": [
+     "הפעלת מנופי לחץ ישירים על הנהגת אוקראינה להתגמשות טריטוריאלית ופוליטית",
+     "צמצום ההתחייבויות הצבאיות והכספיות של וושינגטון תוך גלגול הנטל לאירופה"
+    ],
+    "forecast": [
+     "המשך יוזמות תיווך מהירות לצד חיכוך גובר עם בעלות הברית במערב אירופה סביב תנאי ההסדר"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-17T00:44:09+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+    "accessed_at": "2026-12-17T00:44:09+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/they-treat-us-like-dogs-ukrainian-pows-recount-russian-captivity-after-historic-prisoner-exchange/",
+    "accessed_at": "2026-12-17T00:44:09+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace",
+    "accessed_at": "2026-12-17T00:44:09+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8068101/",
+    "accessed_at": "2026-12-17T00:44:09+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2236557",
+    "accessed_at": "2026-12-17T00:44:09+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50511",
+    "accessed_at": "2026-12-17T00:44:09+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4196101-zelensky-names-france-as-possible-venue-for-meeting-with-putin.html",
+    "accessed_at": "2026-12-17T00:44:09+00:00"
+   }
+  ]
+ }
+}

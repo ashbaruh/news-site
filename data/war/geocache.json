@@ -1102,6 +1102,7 @@
 45.2217,
 39.2277
 ],
+"djibouti coast": null,
 "dnipro, ukraine": [
 51.5567,
 30.6122
@@ -1642,6 +1643,10 @@
 "jask, iran": [
 25.6436,
 57.7746
+],
+"jawan, saudi arabia": [
+26.7105,
+49.9629
 ],
 "jazan port, saudi arabia": [
 16.8907,
@@ -2365,6 +2370,10 @@
 35.0646,
 36.3408
 ],
+"mawza, yemen": [
+13.2683,
+43.6145
+],
 "mayfadoun, lebanon": [
 33.3451,
 35.4741
@@ -2528,6 +2537,7 @@
 47.4242,
 37.7344
 ],
+"nabaa al-fawwar, syria": null,
 "nabatieh al-fawqa, lebanon": [
 33.3619,
 35.4987
@@ -3972,6 +3982,7 @@
 49.9026,
 24.0179
 ],
+"zebqin, lebanon": null,
 "zhovti vody, ukraine": [
 48.3465,
 33.5028
