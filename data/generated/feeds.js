@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-17T12:17:14+00:00",
-  "fetched_at": "2026-12-17T12:17:14+00:00"
+  "checked_at": "2026-12-17T13:17:22+00:00",
+  "fetched_at": "2026-12-17T13:17:22+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,18 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T12:17:26+00:00",
-  "fetched_at": "2026-12-17T12:17:26+00:00"
+  "checked_at": "2026-12-17T13:17:34+00:00",
+  "fetched_at": "2026-12-17T13:17:34+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Arcam A50 Signature",
+    "title_he": null,
+    "translated_by": null,
+    "link": "https://www.whathifi.com/hi-fi/stereo-amplifiers/arcam-a50-signature",
+    "date": "2026-12-17T13:05:49+00:00"
+   },
    {
     "title_en": "Blu-ray boxsets, special edition vinyl bundles and more: the best physical format Christmas gifts for the superfan in your life",
     "title_he": "ערכות Blu-ray, חבילות ויניל במהדורה מיוחדת ועוד: המתנות הטובות ביותר לחג המולד בפורמט הפיזי לאוהד העל בחייך",
@@ -69,27 +76,20 @@ window.DB.generated = {
     "translated_by": "google",
     "link": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-s99h-vs-lg-g6-which-flagship-oled-tv-should-you-buy",
     "date": "2026-12-17T11:44:11+00:00"
-   },
-   {
-    "title_en": "I listened to every major live release from 2026: here are the 5 best-sounding concert recordings of the year",
-    "title_he": "הקשבתי לכל מהדורה חיה גדולה משנת 2026: להלן 5 הקלטות הקונצרטים שנשמעו הכי טוב של השנה",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/streaming-entertainment/music-streaming/i-listened-to-every-major-live-release-from-2026-here-are-the-5-best-sounding-concert-recordings-of-the-year",
-    "date": "2026-12-17T11:35:34+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T12:17:29+00:00",
-  "fetched_at": "2026-12-17T12:17:29+00:00"
+  "checked_at": "2026-12-17T13:17:35+00:00",
+  "fetched_at": "2026-12-17T13:17:35+00:00"
  },
- "generated_at": "2026-12-17T12:17:29+00:00",
+ "generated_at": "2026-12-17T13:17:35+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "הסימביוזה בין צה\"ל למשרד הביטחון נשברה, והמרוץ להעברת חוק הגיוס מתחיל",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567891",
-     "date": "2026-12-17T10:18:00+00:00"
+     "title": "החוזים על הנאסד\"ק מזנקים בקרוב ל-2%, אנבידיה ומיקרון קופצות במסחר המוקדם",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567848",
+     "date": "2026-12-17T12:06:00+00:00"
     },
     {
      "title": "מנוף הלחץ המרכזי נשחק: איראן מרחיבה את התקיפות במפרץ, וגובר החשש מהסלמה נוספת במלחמה",
@@ -99,14 +99,19 @@ window.DB.generated = {
    ],
    "market": [
     {
+     "title": "מגמה מעורבת בתל אביב; מניות השבבים מזנקות, מדד הביטוח יורד",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567820",
+     "date": "2026-12-17T12:26:00+00:00"
+    },
+    {
+     "title": "איי.סי.אל תמכור אשלג לסין במחיר משופר - אך תיקח את סיכוני ההובלה בים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567926",
+     "date": "2026-12-17T12:25:00+00:00"
+    },
+    {
      "title": "החוזים על הנאסד\"ק מזנקים בקרוב ל-2%, אנבידיה ומיקרון קופצות במסחר המוקדם",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567848",
      "date": "2026-12-17T12:06:00+00:00"
-    },
-    {
-     "title": "עליות בתל אביב בהובלת מניות הטכנולוגיה; אנלייט מזנקת",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567820",
-     "date": "2026-12-17T11:31:00+00:00"
     },
     {
      "title": "אירופה משנה את הטון כלפי ישראל, ולא רק בגלל חילופי הממשלה",
@@ -184,11 +189,6 @@ window.DB.generated = {
      "date": "2026-12-16T17:08:00+00:00"
     },
     {
-     "title": "הנשק החדש של גוגל במלחמת ה־AI: המיילים והמסמכים של מיליארדי משתמשים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567838",
-     "date": "2026-12-16T16:08:00+00:00"
-    },
-    {
      "title": "נעילה מעורבת בתל אביב: מניות השבבים טיפסו, מדד הבנייה איבד כמעט 2%",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567620",
      "date": "2026-12-16T15:30:00+00:00"
@@ -206,8 +206,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T12:17:16+00:00",
-  "fetched_at": "2026-12-17T12:17:16+00:00"
+  "checked_at": "2026-12-17T13:17:23+00:00",
+  "fetched_at": "2026-12-17T13:17:23+00:00"
  },
  "ifa": {
   "data": [
@@ -1851,8 +1851,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T12:17:17+00:00",
-  "fetched_at": "2026-12-17T12:17:17+00:00"
+  "checked_at": "2026-12-17T13:17:24+00:00",
+  "fetched_at": "2026-12-17T13:17:24+00:00"
  },
  "tv": {
   "data": [
@@ -2691,8 +2691,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T12:17:18+00:00",
-  "fetched_at": "2026-12-17T12:17:18+00:00"
+  "checked_at": "2026-12-17T13:17:25+00:00",
+  "fetched_at": "2026-12-17T13:17:25+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2859,8 +2859,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T12:17:18+00:00",
-  "fetched_at": "2026-12-17T12:17:18+00:00"
+  "checked_at": "2026-12-17T13:17:25+00:00",
+  "fetched_at": "2026-12-17T13:17:25+00:00"
  },
  "ai": {
   "data": {
@@ -2873,18 +2873,19 @@ window.DB.generated = {
      "title": "זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא"
     },
     {
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-     "date": "2026-12-16T20:03:38+00:00",
+     "source": "Google",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "date": "2026-12-16T16:00:00+00:00",
      "launch": false,
-     "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-     "title_he": "דוחף את גבול השיחות הטבעיות עם Gemini Live 1 ו-Gemini Live Duplex 1",
+     "title_en": "Advancing frontier cyber defense with Gemini Titanium",
+     "title_he": "קידום הגנת סייבר בחזית עם Gemini Titanium",
      "translated_by": "google"
     }
    ],
-   "candidates": 17,
+   "candidates": 13,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
@@ -2905,14 +2906,14 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 668,
+     "likes": 670,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "Wan2.2 14B Cum explosion lora",
      "desc_en": "generate a video from an image with a text prompt with text",
      "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
-     "likes": 84,
+     "likes": 85,
      "link": "https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle"
     },
     {
@@ -2960,12 +2961,21 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T12:17:25+00:00",
-  "fetched_at": "2026-12-17T12:17:25+00:00"
+  "checked_at": "2026-12-17T13:17:32+00:00",
+  "fetched_at": "2026-12-17T13:17:32+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "לאציו רוצה להמשיך בדהירה, גאנדלמן ייעדר מול אינטר",
+     "link": "https://sports.walla.co.il/item/3879830",
+     "date": "2026-12-17T14:07:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "עומרי גאנדלמן"
+     ]
+    },
     {
      "title": "\"ענאן חלאילי מתחיל להראות למה קריסטל פאלאס החתימה אותו\"",
      "link": "https://sports.walla.co.il/item/3879822",
@@ -2982,6 +2992,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "אוריין גורן"
+     ]
+    },
+    {
+     "title": "הפועל ת\"א תערוך טקס הוקרה לביברס נאתכו בשבת",
+     "link": "https://www.one.co.il/Article/541993.html?ref=rss",
+     "date": "2026-12-17T12:33:00+00:00",
+     "source": "ONE",
+     "players": [
+      "ביברס נאתכו"
      ]
     },
     {
@@ -3039,15 +3058,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "באנגליה החמיאו לחלאילי: \"מגיע לו קצת קרדיט\"",
-     "link": "https://www.one.co.il/Article/541938.html?ref=rss",
-     "date": "2026-12-17T05:35:00+00:00",
-     "source": "ONE",
-     "players": [
-      "ענאן חלאילי"
-     ]
-    },
-    {
      "title": "וולף קלע 10, שארפ 7. ברוקלין וסקרמנטו הפסידו",
      "link": "https://www.one.co.il/Article/541936.html?ref=rss",
      "date": "2026-12-17T04:44:00+00:00",
@@ -3061,15 +3071,6 @@ window.DB.generated = {
      "link": "https://sports.walla.co.il/item/3879751",
      "date": "2026-12-16T22:52:00+00:00",
      "source": "וואלה",
-     "players": [
-      "ענאן חלאילי"
-     ]
-    },
-    {
-     "title": "חלאילי ופאלאס בחצי הגמר אחרי 0:1 על סנדרלנד",
-     "link": "https://www.one.co.il/Article/541852.html?ref=rss",
-     "date": "2026-12-16T19:30:00+00:00",
-     "source": "ONE",
      "players": [
       "ענאן חלאילי"
      ]
@@ -3093,12 +3094,12 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "הצעד של ברצלונה בדרך להארכת חוזהו של גורן",
-     "link": "https://www.one.co.il/Article/541921.html?ref=rss",
-     "date": "2026-12-16T17:55:00+00:00",
-     "source": "ONE",
+     "title": "המטרה המרכזית של בני סכנין: מעוניינת בקייס גאנם",
+     "link": "https://sports.walla.co.il/item/3879696",
+     "date": "2026-12-16T12:25:00+00:00",
+     "source": "וואלה",
      "players": [
-      "אוריין גורן"
+      "קייס גאנם"
      ]
     }
    ],
@@ -3302,8 +3303,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-17T12:17:22+00:00",
-  "fetched_at": "2026-12-17T12:17:22+00:00"
+  "checked_at": "2026-12-17T13:17:28+00:00",
+  "fetched_at": "2026-12-17T13:17:28+00:00"
  },
  "idf": {
   "data": [
@@ -3333,60 +3334,59 @@ window.DB.generated = {
     "date": "2026-12-16T14:42:42+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-17T12:17:22+00:00",
-  "fetched_at": "2026-12-17T11:17:24+00:00"
+  "ok": true,
+  "checked_at": "2026-12-17T13:17:29+00:00",
+  "fetched_at": "2026-12-17T13:17:29+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-17T12:06:00+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "newest": "2026-12-17T12:42:00+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-17T12:06:00+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "newest": "2026-12-17T12:26:00+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-17T12:06:00+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "newest": "2026-12-17T12:25:00+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-17T06:09:00+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-17T13:04:00+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "newest": "2026-12-17T14:07:00+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-17T12:28:00+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "newest": "2026-12-17T14:00:00+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-17T12:00:00+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "newest": "2026-12-17T13:00:00+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-17T07:00:57+00:00",
-    "seen_at": "2026-12-17T11:17:29+00:00",
+    "newest": "2026-12-17T12:40:56+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3398,38 +3398,43 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-16T16:00:00+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-17T12:12:51+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-15T12:38:42+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-17T12:03:45+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "newest": "2026-12-17T13:05:49+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-17T11:32:18+00:00",
-    "seen_at": "2026-12-17T12:17:29+00:00",
+    "newest": "2026-12-17T12:31:46+00:00",
+    "seen_at": "2026-12-17T13:17:35+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-17T12:17:29+00:00"
+  "checked_at": "2026-12-17T13:17:35+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "משרד הבריאות מזהיר: שמן מכונות אותר במשקה המדמה טרופית ענבים",
+    "link": "https://www.walla.co.il/healthy/health-news/383966512",
+    "date": "2026-12-17T12:31:46+00:00"
+   },
    {
     "title": "מה קרה כשנתנו זריקות הרזיה לאנשים שמכורים לאלכוהול וסיגריות?",
     "link": "https://www.walla.co.il/healthy/health-news/383966497",
@@ -3574,15 +3579,10 @@ window.DB.generated = {
     "title": "בני האדם יכולים לחיות עד גיל 1,400 - אבל יש תנאי אחד",
     "link": "https://www.walla.co.il/healthy/health-news/383963384",
     "date": "2026-11-29T04:00:00+00:00"
-   },
-   {
-    "title": "מבדיקה מוקדמת לטיפול מותאם: הגישה של מדיקה רפאל לסרטן הערמונית",
-    "link": "https://www.walla.co.il/healthy/health-news/383963015",
-    "date": "2026-11-27T13:59:14+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T12:17:22+00:00",
-  "fetched_at": "2026-12-17T12:17:22+00:00"
+  "checked_at": "2026-12-17T13:17:29+00:00",
+  "fetched_at": "2026-12-17T13:17:29+00:00"
  }
 };
