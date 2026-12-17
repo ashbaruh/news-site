@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-17T17:17:24+00:00",
-  "fetched_at": "2026-12-17T17:17:24+00:00"
+  "checked_at": "2026-12-17T18:17:31+00:00",
+  "fetched_at": "2026-12-17T18:17:31+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T17:17:37+00:00",
-  "fetched_at": "2026-12-17T17:17:37+00:00"
+  "checked_at": "2026-12-17T18:17:41+00:00",
+  "fetched_at": "2026-12-17T18:17:41+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T17:17:37+00:00",
-  "fetched_at": "2026-12-17T17:17:37+00:00"
+  "checked_at": "2026-12-17T18:17:41+00:00",
+  "fetched_at": "2026-12-17T18:17:41+00:00"
  },
- "generated_at": "2026-12-17T17:17:37+00:00",
+ "generated_at": "2026-12-17T18:17:41+00:00",
  "globes": {
   "data": {
    "top": [
@@ -92,16 +92,21 @@ window.DB.generated = {
      "date": "2026-12-17T16:40:00+00:00"
     },
     {
-     "title": "חמש שנים של הכנות: נחשפה התוכנית של חמאס למתקפה ביו\"ש",
+     "title": "ליברמן מעלה הילוך: המהלכים נגד הטרור היהודי ביו\"ש",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567850",
      "date": "2026-12-17T16:32:00+00:00"
     }
    ],
    "market": [
     {
-     "title": "עליות חדות בוול סטריט; אנבידיה ואינטל מזנקות",
+     "title": "\"ונדליזם חוקתי\": ראש ממשלת בריטניה מתכנן לבטל את בית הלורדים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568090",
+     "date": "2026-12-17T18:10:00+00:00"
+    },
+    {
+     "title": "העליות בוול סטריט מתגברות; אנבידיה ואינטל מזנקות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567848",
-     "date": "2026-12-17T16:42:00+00:00"
+     "date": "2026-12-17T17:13:00+00:00"
     },
     {
      "title": "\"אין קטאר ואין בטיח\": לאחר שהגיש הצעה חדשה לרכישת צים, ישי דוידי עולה להתקפה",
@@ -189,11 +194,6 @@ window.DB.generated = {
      "date": "2026-12-17T05:28:00+00:00"
     },
     {
-     "title": "איך מביאים מצביעים לקלפי עם 30% אינפלציה? הטריק החדש־ישן של ארדואן",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567784",
-     "date": "2026-12-17T03:50:00+00:00"
-    },
-    {
      "title": "לידיעת החוסכים: כך תתעדכן התקרה בפנסיה ובגמל להשקעה ב-2027",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567830",
      "date": "2026-12-17T03:49:00+00:00"
@@ -206,8 +206,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T17:17:29+00:00",
-  "fetched_at": "2026-12-17T17:17:29+00:00"
+  "checked_at": "2026-12-17T18:17:33+00:00",
+  "fetched_at": "2026-12-17T18:17:33+00:00"
  },
  "ifa": {
   "data": [
@@ -1851,8 +1851,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T17:17:30+00:00",
-  "fetched_at": "2026-12-17T17:17:30+00:00"
+  "checked_at": "2026-12-17T18:17:33+00:00",
+  "fetched_at": "2026-12-17T18:17:33+00:00"
  },
  "tv": {
   "data": [
@@ -2691,8 +2691,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T17:17:31+00:00",
-  "fetched_at": "2026-12-17T17:17:31+00:00"
+  "checked_at": "2026-12-17T18:17:34+00:00",
+  "fetched_at": "2026-12-17T18:17:34+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2859,8 +2859,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T17:17:31+00:00",
-  "fetched_at": "2026-12-17T17:17:31+00:00"
+  "checked_at": "2026-12-17T18:17:34+00:00",
+  "fetched_at": "2026-12-17T18:17:34+00:00"
  },
  "ai": {
   "data": {
@@ -2868,34 +2868,31 @@ window.DB.generated = {
     {
      "source": "Google",
      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-     "date": "2026-12-16T17:00:00+00:00",
+     "date": "2026-12-17T17:00:00+00:00",
      "launch": true,
      "title_en": "Introducing EmbeddingGemma for Biomedicine",
      "title_he": "היכרות עם EmbeddingGemma לביורפואה",
      "translated_by": "google"
     },
     {
-     "source": "OpenAI",
-     "link": "https://openai.com/index/dynamic-weird-machine-programming",
-     "date": "2026-12-15T18:00:00+00:00",
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/muse-meta-ai-agent-is-now-available-in-israel/",
+     "date": "2026-12-17T06:02:21+00:00",
      "launch": false,
-     "title_en": "Dynamic Weird Machine Programming",
-     "title_he": "תכנות דינמי של מכונה מוזרה",
-     "translated_by": "google"
+     "title": "זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא"
     }
    ],
-   "candidates": 10,
+   "candidates": 15,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind",
-    "גיקטיים"
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 880,
+     "likes": 881,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2913,18 +2910,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
-     "title": "Wan2.2 14B Cum explosion lora",
-     "desc_en": "generate a video from an image with a text prompt with text",
-     "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
-     "likes": 88,
-     "link": "https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle"
-    },
-    {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
      "likes": 542,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
+    },
+    {
+     "title": "Wan2.2 14B Cum explosion lora",
+     "desc_en": "generate a video from an image with a text prompt with text",
+     "desc_he": "ליצור סרטון מתמונה עם הנחיית טקסט עם טקסט",
+     "likes": 88,
+     "link": "https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle"
     },
     {
      "title": "Ideogram 4.6",
@@ -2937,7 +2934,7 @@ window.DB.generated = {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 181,
+     "likes": 183,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
@@ -2951,25 +2948,34 @@ window.DB.generated = {
      "title": "MiniMax H3 Ref2VA Studio Unrestricted",
      "desc_en": "MiniMax H3 video with image references and audio",
      "desc_he": "וידאו MiniMax H3 עם הפניות לתמונות ואודיו",
-     "likes": 149,
+     "likes": 150,
      "link": "https://huggingface.co/spaces/cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA"
     },
     {
      "title": "Grog3D",
      "desc_en": "Complete 3D scenes from one or a few unposed images",
      "desc_he": "השלם סצינות תלת-ממדיות מתוך תמונה אחת או כמה לא מפוזרות",
-     "likes": 48,
+     "likes": 49,
      "link": "https://huggingface.co/spaces/facebook/grog3d"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T17:17:35+00:00",
-  "fetched_at": "2026-12-17T17:17:35+00:00"
+  "checked_at": "2026-12-17T18:17:40+00:00",
+  "fetched_at": "2026-12-17T18:17:40+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "\"אני שם את הפוליטיקה בצד\": סולומון זוכה לאמון מחודש",
+     "link": "https://sports.walla.co.il/item/3879864",
+     "date": "2026-12-17T18:29:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "מנור סולומון"
+     ]
+    },
     {
      "title": "בהולנד מתלהבים: המספרים שממחישים את השדרוג של גלוך",
      "link": "https://sports.walla.co.il/item/3879855",
@@ -3085,15 +3091,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דני אבדיה"
-     ]
-    },
-    {
-     "title": "וולף קלע 10, שארפ 7. ברוקלין וסקרמנטו הפסידו",
-     "link": "https://www.one.co.il/Article/541936.html?ref=rss",
-     "date": "2026-12-17T04:44:00+00:00",
-     "source": "ONE",
-     "players": [
-      "דני וולף"
      ]
     },
     {
@@ -3306,8 +3303,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-17T17:17:33+00:00",
-  "fetched_at": "2026-12-17T17:17:33+00:00"
+  "checked_at": "2026-12-17T18:17:37+00:00",
+  "fetched_at": "2026-12-17T18:17:37+00:00"
  },
  "idf": {
   "data": [
@@ -3339,7 +3336,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-17T17:17:33+00:00",
+  "checked_at": "2026-12-17T18:17:37+00:00",
   "fetched_at": "2026-12-17T16:57:36+00:00"
  },
  "feed_health": {
@@ -3347,44 +3344,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-17T17:13:00+00:00",
-    "seen_at": "2026-12-17T17:17:37+00:00",
+    "newest": "2026-12-17T18:10:00+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-17T16:42:00+00:00",
-    "seen_at": "2026-12-17T17:17:37+00:00",
+    "newest": "2026-12-17T17:13:00+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-17T16:42:00+00:00",
-    "seen_at": "2026-12-17T17:17:37+00:00",
+    "newest": "2026-12-17T18:10:00+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-17T06:09:00+00:00",
-    "seen_at": "2026-12-17T17:17:37+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-17T17:36:00+00:00",
-    "seen_at": "2026-12-17T17:17:37+00:00",
+    "newest": "2026-12-17T18:29:00+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-17T18:04:00+00:00",
-    "seen_at": "2026-12-17T17:17:37+00:00",
+    "newest": "2026-12-17T18:33:00+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-17T17:01:00+00:00",
-    "seen_at": "2026-12-17T17:17:37+00:00",
+    "newest": "2026-12-17T18:00:00+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3402,25 +3399,25 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-17T17:00:00+00:00",
-    "seen_at": "2026-12-17T17:17:37+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-17T16:49:09+00:00",
-    "seen_at": "2026-12-17T16:57:39+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-17T14:00:31+00:00",
-    "seen_at": "2026-12-17T17:17:37+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-17T14:38:29+00:00",
-    "seen_at": "2026-12-17T17:17:37+00:00",
+    "seen_at": "2026-12-17T18:17:41+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3430,7 +3427,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-17T17:17:37+00:00"
+  "checked_at": "2026-12-17T18:17:41+00:00"
  },
  "health_news": {
   "data": [
@@ -3587,7 +3584,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-17T17:17:34+00:00",
+  "checked_at": "2026-12-17T18:17:37+00:00",
   "fetched_at": "2026-12-17T16:17:51+00:00"
  }
 };
