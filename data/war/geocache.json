@@ -1344,6 +1344,7 @@
 12.6147,
 47.5063
 ],
+"gulf of aden, djibouti": null,
 "gulf of aden, yemen": null,
 "gulf of finland": [
 59.8737,
@@ -1898,6 +1899,10 @@
 25.3492,
 56.3478
 ],
+"khortytsia, ukraine": [
+47.8442,
+35.0148
+],
 "khotilovo airfield, russia": null,
 "khrustalnyi, ukraine": [
 48.1351,
@@ -2445,6 +2450,10 @@
 "metn, lebanon": [
 33.9097,
 35.7168
+],
+"metula, israel": [
+33.28,
+35.5779
 ],
 "metz, france": [
 49.1197,
@@ -3597,6 +3606,10 @@
 "terbol, lebanon": [
 33.8131,
 35.9903
+],
+"tersianka, ukraine": [
+48.085,
+35.5891
 ],
 "the hague, netherlands": [
 52.08,

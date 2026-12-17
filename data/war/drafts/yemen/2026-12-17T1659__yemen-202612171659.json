@@ -1,0 +1,291 @@
+{
+ "status": "draft",
+ "received_sha256_12": "3d54c75f4836",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 1,
+   "initial": 3,
+   "assessment": 1,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-17T16:59:12+00:00",
+  "window": {
+   "from": "2026-12-16T16:59:12+00:00",
+   "to": "2026-12-17T16:59:12+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612171659"
+  },
+  "summary": "העימות בתימן ובנתיבי השיט הסמוכים מסלים עם חזרת הפגיעות בכלי שיט במפרץ עדן ובקרבת מצר באב אל-מנדב, לצד הטבעת מכלית בעלת זיקה סעודית. במקביל, נמשכים חילופי מהלומות בין סעודיה וכוחות הקואליציה לבין החות'ים, ומתהדק המצור סביב העיר תעז שיוצר משבר הומניטרי חמור. בזירה המדינית-ביטחונית מדווח על מגעים עקיפים וניסיונות של שחקנים זרים להבטיח שיט חופשי דרך העברת אספקה צבאית.",
+  "fronts": [
+   {
+    "name": "נתיבי השיט בים האדום ובמפרץ עדן",
+    "status": "הסלמה בעקבות פגיעה והטבעת מכלית נפט וחשד לחידוש מתקפות ימיות"
+   },
+   {
+    "name": "גבול תימן-סעודיה",
+    "status": "חילופי אש ושיגורי כטב\"מים שיורטו על ידי הקואליציה"
+   },
+   {
+    "name": "מרחב העיר תעז",
+    "status": "קרבות פעילים ומצור מתמשך המאיים באסון הומניטרי"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12171659-01",
+    "title": "פגיעה והטבעת מכלית נפט בעלת קשר סעודי במפרץ עדן מול ג'יבוטי",
+    "summary": "מכלית הנפט לילאק, המקושרת לסעודיה ונושאת דגל דומיניקה, נפגעה מקליע בלתי מזוהה וטבעה במימי מפרץ עדן בסמוך למצר באב אל-מנדב. תשעה-עשר אנשי צוות חולצו ובין ארבעה לשבעה מוגדרים כנעדרים.",
+    "axis": "הים האדום ומצר באב אל-מנדב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T07:38:07+00:00",
+    "last_update_at": "2026-12-17T16:26:54+00:00",
+    "what_is_not_verified": "זהות הגורם שירה את הקליע טרם אומתה רשמית; קיימת אי-התאמה במספר הנעדרים המדויק (בין ארבעה לשבעה).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/ryu9puzwml",
+      "published_at": "2026-12-17T16:26:54+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-linked-oil-tanker-sank-near-bab-al-mandeb-7-missing",
+      "published_at": "2026-12-17T09:00:21+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/oil-prices-go-attacks-tankers-hormuz-grow",
+      "published_at": "2026-12-17T07:38:07+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12171659-02",
+    "title": "חילופי מהלומות וקרבות קרקעיים סביב העיר תעז והגבול הסעודי",
+    "summary": "נרשמו חילופי מהלומות חוצי גבול בין סעודיה לחות'ים, לצד מיקוד הלחימה והחרפת המצור סביב העיר תעז בדרום תימן.",
+    "axis": "הלחימה בתימן ותקיפות מול סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T07:38:07+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T07:38:07+00:00",
+    "last_update_at": "2026-12-17T07:38:07+00:00",
+    "what_is_not_verified": "היקף הנפגעים והשליטה המדויקת בשטח בעימותים סביב תעז.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/oil-prices-go-attacks-tankers-hormuz-grow",
+      "published_at": "2026-12-17T07:38:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12171659-03",
+    "title": "אזהרת האו\"ם מפני קטסטרופה הומניטרית בעיר תעז",
+    "summary": "נציב זכויות האדם של האו\"ם התריע כי מיליון אזרחים לכודים באזור קרב תחת מצור בעיר תעז, והזהיר מפני קריסה הומניטרית מתקרבת.",
+    "axis": "הלחימה בתימן ותקיפות מול סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T12:00:00+00:00",
+    "last_update_at": "2026-12-17T12:00:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_un_news",
+      "source_root_id": "fh_7da1fe5bf35ae565",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+      "published_at": "2026-12-17T12:00:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12171659-04",
+    "title": "הסכם למעבר בטוח של ספינות סיניות תמורת רכיבי נשק לחות'ים",
+    "summary": "על פי גורמי ביטחון מערביים, סין הסכימה לאפשר זרימת רכיבי אמל\"ח לחות'ים בתמורה להבטחת מעבר בטוח של מכליות נפט בים האדום.",
+    "axis": "הים האדום ומצר באב אל-מנדב",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T13:41:15+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T13:41:15+00:00",
+    "last_update_at": "2026-12-17T13:41:15+00:00",
+    "what_is_not_verified": "ההסכם הנטען לא אושרר על ידי גורמים רשמיים בסין או אצל החות'ים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_gcaptain",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/",
+      "published_at": "2026-12-17T13:41:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הים האדום, תימן",
+      "lat": 12.783,
+      "lon": 45.0315
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12171659-05",
+    "title": "מבצע שחר תימן נגד יעדים חות'יים",
+    "summary": "הצבא דיווח על ביצוע מאות פעולות תקיפה ופגיעה במאות פעילים ומפקדים של החות'ים במסגרת מבצע צבאי.",
+    "axis": "הלחימה בתימן ותקיפות מול סעודיה",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T15:40:13+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T15:40:13+00:00",
+    "last_update_at": "2026-12-17T15:40:13+00:00",
+    "what_is_not_verified": "נתוני הפגיעות וההרוגים שפורסמו לא אומתו באופן בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_6142e7c8597da7ea",
+      "url": "https://www.sabanew.net/viewstory/157914",
+      "published_at": "2026-12-17T15:40:13+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12171659-06",
+    "title": "יירוט כלי טיס בלתי מאוישים ששוגרו על ידי החות'ים",
+    "summary": "כוחות הקואליציה יירטו והשמידו שני כלי טיס בלתי מאוישים ששיגרו החות'ים.",
+    "axis": "הלחימה בתימן ותקיפות מול סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T16:53:14+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T16:53:14+00:00",
+    "last_update_at": "2026-12-17T16:53:14+00:00",
+    "what_is_not_verified": "מיקום היירוט ויעד התקיפה המקורי אינם מפורטים בטקסט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_2192af22129b3f8a",
+      "url": "https://www.sabanew.net/viewstory/157920",
+      "published_at": "2026-12-17T16:53:14+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "אחריות ישירה וחד-משמעית של החות'ים לירי שגרם לטביעת המכלית לילאק",
+   "מספר הנעדרים המדויק מטביעת המכלית (דיווחים שנעים בין 4 ל-7)",
+   "אמיתות קיומו של הסכם עסקת נשק בין סין לחות'ים תמורת מעבר בטוח",
+   "היקף האבדות המדויק של החות'ים במבצע שחר תימן"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3641,
+    "unit": "ILS",
+    "change_pct": -0.43,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-17T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "התנועה החות'ית",
+    "declared": [
+     "הפעלת איומים צבאיים נגד ספנות המקושרת לסעודיה במרחב הים האדום"
+    ],
+    "inferred": [
+     "שיבוש נתיבי השיט כדי לאותת על יכולת היזק אזורית וחיזוק הלחץ על יריביהם",
+     "רכישת אמצעי לחימה וחלקי נשק מתקדמים ממקורות זרים",
+     "הידוק השליטה והמצור על מרכזים אסטרטגיים דוגמת העיר תעז"
+    ],
+    "forecast": [
+     "המשך ניסיונות לפגוע בכלי שיט המזוהים עם סעודיה או בעלות בריתה באזור מצר באב אל-מנדב",
+     "החרפת העימותים הקרקעיים במחוזות הפנימיים בתימן"
+    ]
+   },
+   {
+    "actor": "הקואליציה והממשלה בתימן",
+    "declared": [
+     "הגנה מפני כטב\"מים ופגיעה ביכולות החות'ים במסגרת מבצע שחר תימן"
+    ],
+    "inferred": [
+     "בלימת התפשטות ההשפעה החות'ית באזורי מפתח ושבירת המצור על תעז",
+     "הגנה על מרחב הגבול הסעודי ועל נתיבי האנרגיה הימיים"
+    ],
+    "forecast": [
+     "המשך פעולות סיכול אוויריות ויירוט כלי טיס משטחי תימן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_gcaptain",
+    "url": "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/",
+    "accessed_at": "2026-12-17T16:59:12+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/oil-prices-go-attacks-tankers-hormuz-grow",
+    "accessed_at": "2026-12-17T16:59:12+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157920",
+    "accessed_at": "2026-12-17T16:59:12+00:00"
+   },
+   {
+    "source_id": "src_un_news",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+    "accessed_at": "2026-12-17T16:59:12+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/ryu9puzwml",
+    "accessed_at": "2026-12-17T16:59:12+00:00"
+   }
+  ]
+ }
+}

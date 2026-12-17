@@ -1,0 +1,477 @@
+{
+ "status": "draft",
+ "received_sha256_12": "54879164c7a3",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "verified": 3,
+   "shared_root": 3,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-17T17:01:08+00:00",
+  "window": {
+   "from": "2026-12-16T17:01:08+00:00",
+   "to": "2026-12-17T17:01:08+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612171701"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת במתיחות צבאית ופוליטית חריפה מול סוריה ולבנון. בגבול סוריה נרשמה תקרית חמורה של פגיעת פגז צה\"ל במוצב אונדו\"ף שגרמה למותם של ארבעה פקחים נפאלים, גררה גינויים בינלאומיים והובילה לעצירת ירי ארטילרי בפיקוד הצפון. בתוך לבנון מחריף העימות הפנימי בין ממשלת לבנון לחזבאללה סביב החזקת הנשק ומעצר פעילים, במקביל לפעילות צבאית והנדסית של צה\"ל לאורך הגבול ובתוך שטח דרום לבנון.",
+  "fronts": [
+   {
+    "name": "דרום סוריה ורמת הגולן",
+    "status": "מתיחות גבוהה בעקבות הרג פקחי או\"ם מירי שגוי של צה\"ל ועצירת הארטילריה בגזרה"
+   },
+   {
+    "name": "דרום לבנון וגבול ישראל-לבנון",
+    "status": "פעילות צבאית והנדסית ישראלית מתמשכת, כולל תרגילים בשטח לבנון והטיית מקורות מים"
+   },
+   {
+    "name": "פנים לבנון (ביירות והבקאע)",
+    "status": "הסלמת מחאות ולחץ פוליטי של חזבאללה נגד הממשלה והצבא המקומי"
+   },
+   {
+    "name": "הזירה הפוליטית בדמשק",
+    "status": "התייצבות שלטונית תחת אחמד א-שראע לצד מאמצי לגיטימציה דיפלומטית מול אירופה"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12171701-01",
+    "title": "פגיעת פגז ארטילריה של צה\"ל במוצב או\"ם בדרום סוריה ומותם של ארבעה פקחים",
+    "summary": "סוללת תותחנים במילואים מחטיבה שמונה מאות ועשר ירתה פגז שסטה ממטרתו ופגע במתקן כוח האו\"ם במרחב החיץ בדרום סוריה, וכתוצאה מכך נהרגו ארבעה חיילים נפאלים ונפצעו נוספים. בעקבות האירוע הרמטכ\"ל מינה ועדת חקירה ומפקד פיקוד הצפון הורה על עצירת ירי תותחים ומרגמות בגזרה.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T18:07:29+00:00",
+    "last_update_at": "2026-12-17T16:35:17+00:00",
+    "what_is_not_verified": "נסיבות הסטייה המדויקות של הפגז נתונות בחקירה וטרם פורסמו במלואן, וכן טענת שר החוץ הסורי כי ישראל מנעה הגשת טיפול לפצועים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://www.newarab.com/news/syria-says-israel-threatens-regional-stability-after-un-attacks",
+      "published_at": "2026-12-17T16:35:17+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://www.al-monitor.com/originals/2026/12/un-chief-strongly-condemns-killing-peacekeepers-syria",
+      "published_at": "2026-12-17T16:30:23+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://www.aa.com.tr/en/world/un-security-council-extends-undof-mandate-for-6-months-after-peacekeepers-killed-in-golan/4162981",
+      "published_at": "2026-12-17T15:42:35+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-alongside-75-countries-extends-condolences-over-killing-of-un-peacekeepers-by-israeli-fire/4162948",
+      "published_at": "2026-12-17T15:07:42+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://english.almanar.com.lb/article/164117/",
+      "published_at": "2026-12-17T14:04:52+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://www.ynet.co.il/news/article/rjxxtewz7x",
+      "published_at": "2026-12-17T10:54:59+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://www.walla.co.il/news/military/383966434",
+      "published_at": "2026-12-17T07:00:57+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T04:43:02+00:00"
+     },
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israels-unlawful-attack-on-un-post-in-syria",
+      "published_at": "2026-12-16T21:29:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "published_at": "2026-12-16T20:19:39+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://t.me/abualiexpress/135385",
+      "published_at": "2026-12-16T18:11:20+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "fh_b3f82d9acdbe70e3",
+      "url": "https://t.me/idf_telegram/25849",
+      "published_at": "2026-12-16T18:07:29+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12171701-02",
+    "title": "הארכת מנדט כוח האו\"ם אונדו\"ף בגולן בשישה חודשים",
+    "summary": "מועצת הביטחון של האו\"ם הצביעה בעד הארכת מנדט כוח אלמראקבים הפועל באזור החיץ בין ישראל לסוריה בשישה חודשים נוספים.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T15:42:35+00:00",
+    "last_update_at": "2026-12-17T16:30:23+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/un-chief-strongly-condemns-killing-peacekeepers-syria",
+      "published_at": "2026-12-17T16:30:23+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/world/un-security-council-extends-undof-mandate-for-6-months-after-peacekeepers-killed-in-golan/4162981",
+      "published_at": "2026-12-17T15:42:35+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12171701-03",
+    "title": "הטיית מי נחל עיון מדרום לבנון לשטח ישראל",
+    "summary": "צה\"ל ביצע עבודות הנדסיות ופתח תעלת מים בסמוך למטולה שהובילה כמויות מים מדרום לבנון לתוך שמורת נחל עיון בישראל, לאחר שסוללת עפר שהוקמה בקיץ חסמה את הזרימה הטבעית.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-13T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T16:12:23+00:00",
+    "last_update_at": "2026-12-17T16:12:23+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israeli-army-diverts-water-southern-lebanon-israel",
+      "published_at": "2026-12-17T16:12:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מטולה, ישראל",
+      "lat": 33.28,
+      "lon": 35.5779
+     },
+     {
+      "name": "מרג' עיון, לבנון",
+      "lat": 33.3593,
+      "lon": 35.5902
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12171701-04",
+    "title": "תרגיל אוגדתי של צה\"ל בתוך שטח דרום לבנון",
+    "summary": "צה\"ל קיים תרגיל אוגדתי ראשון מסוגו בתוך שטח לבנון שכלל הפעלה של מערכת תל חי ושימוש ברחפנים מדמים.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T12:29:37+00:00",
+    "last_update_at": "2026-12-17T12:29:37+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25853",
+      "published_at": "2026-12-17T12:29:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום לבנון, לבנון",
+      "lat": 33.2481,
+      "lon": 35.5119
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12171701-05",
+    "title": "הגשת כתבי אישום בישראל על רשת הברחת אמצעי לחימה וסמים מסוריה",
+    "summary": "הוגשו ארבעה כתבי אישום נגד שמונה תושבים מצפון ישראל בגין רכישה והברחה של אמצעי לחימה, תחמושת וסמים משטח סוריה תמורת מאות אלפי שקלים.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T12:24:06+00:00",
+    "last_update_at": "2026-12-17T12:24:06+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/crime/article/22087856",
+      "published_at": "2026-12-17T12:24:06+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12171701-06",
+    "title": "הסלמת מחאות חזבאללה וקריאה לעצרת המונים בביירות",
+    "summary": "סיעת הנאמנות להתנגדות וחזבאללה קראו להשתתפות רחבה בהפגנה מרכזית בכיכר ריאד א-סולח בביירות ביום ראשון שבה צפוי לנאום נעים קאסם, על רקע מעצר פעילי הארגון עקב פרשת משאית חומרי הנפץ בדהר אל-בידר וחסימת אתר הפסולת של הבירה בידי אנשי הארגון.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T08:08:54+00:00",
+    "last_update_at": "2026-12-17T16:57:05+00:00",
+    "what_is_not_verified": "דיווחים אמריקאיים המצוטטים במחקר על כוונה לפעולה גדולה או איומים על אנשי צבא",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_8f233a5d3e4e551f",
+      "url": "https://english.almanar.com.lb/article/164137/",
+      "published_at": "2026-12-17T16:57:05+00:00"
+     },
+     {
+      "source_id": "src_alma",
+      "source_root_id": "fh_8f233a5d3e4e551f",
+      "url": "https://israel-alma.org/iraq-and-lebanon-confront-the-militias-and-hezbollah-genuine-disarmament-or-merely-crisis-management/",
+      "published_at": "2026-12-17T11:56:04+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_8f233a5d3e4e551f",
+      "url": "https://english.almanar.com.lb/article/164062/",
+      "published_at": "2026-12-17T11:10:18+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_8f233a5d3e4e551f",
+      "url": "https://t.me/abualiexpress/135411",
+      "published_at": "2026-12-17T08:15:01+00:00"
+     },
+     {
+      "source_id": "src_alma",
+      "source_root_id": "fh_8f233a5d3e4e551f",
+      "url": "https://israel-alma.org/between-political-pressure-and-armed-confrontation-hezbollahs-strategy-in-lebanons-internal-crisis-and-the-potential-escalation-ladder/",
+      "published_at": "2026-12-17T08:08:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     },
+     {
+      "name": "דהר אל-בידר, לבנון",
+      "lat": 33.8103,
+      "lon": 35.7619
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12171701-07",
+    "title": "ביקור שרי החוץ והפנים של אוסטריה בדמשק וחתימת הסכם תעופה",
+    "summary": "נשיא סוריה אחמד א-שראע קיים פגישה בדמשק עם שרי החוץ והפנים של אוסטריה, ונחתם הסכם תעופה בין המדינות לחידוש טיסות ישירות בין דמשק לווינה.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T15:55:07+00:00",
+    "last_update_at": "2026-12-17T16:35:17+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syrian-president-receives-austrian-foreign-interior-ministers-in-damascus/4162995",
+      "published_at": "2026-12-17T15:55:07+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syria-says-israel-threatens-regional-stability-after-un-attacks",
+      "published_at": "2026-12-17T16:35:17+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת שר החוץ הסורי כי ישראל מנעה הגשת טיפול רפואי לפצועי כוח האו\"ם",
+   "דיווחים על התרעות מודיעיניות אמריקאיות לפיהן חזבאללה מתכנן מבצע גדול בימים הקרובים",
+   "טענות על איומים ישירים מצד חזבאללה על אנשי צבא לבנון ובני משפחותיהם"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3641,
+    "unit": "ILS",
+    "change_pct": -0.43,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-17T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "תחקור מעמיק של התקרית שבה נהרגו פקחי האו\"ם והפקת לקחים מבצעיים",
+     "שיקום מעמדה הבינלאומי של ישראל תחת ראש הממשלה גדי איזנקוט"
+    ],
+    "inferred": [
+     "שימור חופש הפעולה הצבאי והשליטה ההנדסית בקו המגע בגבול לבנון וסוריה",
+     "מניעת התבססות איומים וסיכול הברחות אמצעי לחימה דרך הגבול הסורי"
+    ],
+    "forecast": [
+     "המשך הגבלות זמניות על ירי ארטילרי באזור החיץ בסוריה עד לסיום ועדת החקירה",
+     "שימור נוכחות צבאית ופעילות אימונים בשטח דרום לבנון"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "המשך דבקות באופציית ההתנגדות ודחיית כל כוח זר מחוץ להחלטה 1701",
+     "הפלת החלטת הממשלה הלבנונית ממרץ 2026 המפלילה את פעילות ההתנגדות ושחרור העצורים"
+    ],
+    "inferred": [
+     "הפעלת לחץ אזרחי ורחוב בביירות ללא גלישה למלחמת אזרחים כוללת מול צבא לבנון",
+     "מניעת פירוק התשתיות הצבאיות והנשק שברשות הארגון"
+    ],
+    "forecast": [
+     "המשך הפגנות המונים וחסימות צירים בלבנון תוך הימנעות מעימות יזום רחב היקף עם צה\"ל"
+    ]
+   },
+   {
+    "actor": "הממשל הסורי (משטר אחמד א-שראע)",
+    "declared": [
+     "גינוי התקיפות הישראליות בדרום המדינה כפגיעה בריבונות וביציבות האזורית",
+     "תמיכה מלאה בכוח אונדו\"ף ויישום הסכם הפרדת הכוחות משנת 1974"
+    ],
+    "inferred": [
+     "חיזוק המשילות המרכזית ואינטגרציה של כוחות מורדים לשעבר תחת השלטון בדמשק",
+     "שבירת הבידוד המדיני וגיוס תמיכה והסכמים ממדינות אירופיות"
+    ],
+    "forecast": [
+     "המשך מינוף תקרית האו\"ם בזירה הדיפלומטית נגד נוכחות ישראל בדרום סוריה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/between-political-pressure-and-armed-confrontation-hezbollahs-strategy-in-lebanons-internal-crisis-and-the-potential-escalation-ladder/",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/164062/",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-chief-strongly-condemns-killing-peacekeepers-syria",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/syrian-president-receives-austrian-foreign-interior-ministers-in-damascus/4162995",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israels-unlawful-attack-on-un-post-in-syria",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/crime/article/22087856",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syria-says-israel-threatens-regional-stability-after-un-attacks",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135411",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25853",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383966434",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/rjxxtewz7x",
+    "accessed_at": "2026-12-17T17:01:08+00:00"
+   }
+  ]
+ }
+}

@@ -1,0 +1,464 @@
+{
+ "status": "draft",
+ "received_sha256_12": "aa1b3bbfd35c",
+ "preview": {
+  "events": 11,
+  "levels": {
+   "initial": 5,
+   "shared_root": 4,
+   "assessment": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-17T16:56:11+00:00",
+  "window": {
+   "from": "2026-12-16T16:56:11+00:00",
+   "to": "2026-12-17T16:56:11+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612171656"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה נמשכת במקביל לחילופי מהלומות בעורף, כאשר כוחות אוקראינה תוקפים מטרות תעשייתיות בעומק רוסיה ורוסיה פוגעת במתקני אנרגיה ואתרים אזרחיים. במקביל למאמצים טקטיים בחזיתות השונות והכחשות של הישגים קרקעיים, התבצעה עסקת חילופי שבויים רחבת היקף בתיווך אמריקאי בגבול בלארוס. במקביל, המערב והאיחוד האירופי מגבירים את הסיוע הכלכלי והסנקציות הדיפלומטיות, בעוד במוסקבה בוחנים את תגובת דעת הקהל להחרפת הרטוריקה הצבאית.",
+  "fronts": [
+   {
+    "name": "חזית הוליאיפולה",
+    "status": "חילוקי גרסאות לגבי שליטה בשטח; אוקראינה הציגה נוכחות בטרסיאנקה והזמה טענות רוסיות לכיבוש הכפר."
+   },
+   {
+    "name": "חזית חרקוב",
+    "status": "רוסיה מדווחת על הדיפת מתקפות נגד ופגיעה ביחידות אוקראיניות, לצד תקיפת מתקני הפקת גז באזור."
+   },
+   {
+    "name": "גזרת הגבול במחוז סומי",
+    "status": "פעילות ביטחונית של כוחות רוסיים להרחבת אזור החיץ לצד דיווחים אוקראיניים על פגיעת טילים."
+   },
+   {
+    "name": "העורף והתשתיות הרוסיות",
+    "status": "תקיפות כטב\"מים וטילים אוקראיניות נגד מתקני ייצור צבאיים ומטרות עירוניות בריאזאן ובמחוז לנינגרד."
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12171656-01",
+    "title": "עסקת חילופי שבויים גדולה בגבול בלארוס בנוכחות שליחים אמריקאים",
+    "summary": "רוסיה ואוקראינה ביצעו חילופי שבויים שבהם שוחררו 502 שבויים מכל צד בעיירה נובאיה גוטה, כחלק מעסקה תלת-שלבית רחבה יותר, בנוכחות השליחים האמריקאים ויטקוף וקושנר.",
+    "axis": "משא ומתן ושבויים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T00:33:57+00:00",
+    "last_update_at": "2026-12-17T00:33:57+00:00",
+    "what_is_not_verified": "לא מאומת האם כל 3,400 השבויים המתוכננים אכן ישוחררו עד סוף החודש.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/17/ukraine-war-briefing-us-envoys-witkoff-and-kushner-travel-to-belarus-to-witness-prisoner-exchange",
+      "published_at": "2026-12-17T00:33:57+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12171656-02",
+    "title": "פגיעה רוסית במוזיאון ימי בזפוריז'יה והשמדת ספינות מלחמה עתיקות",
+    "summary": "מתקפת כטב\"מים רוסית פגעה במוזיאון הימי צ'איקה באי חורטיצה והובילה להשמדת שלוש ספינות מלחמה ייחודיות מן המאה ה-18 שנמשו בעבר מנהר הדנייפרו.",
+    "axis": "תקיפות בעורף",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-12T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T07:00:07+00:00",
+    "last_update_at": "2026-12-17T16:37:18+00:00",
+    "what_is_not_verified": "לא מאומת היקף הנזק המדויק ליתר המוצגים במוזיאון מעבר לשלוש הספינות שנשרפו לחלוטין.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/17/a-russian-strike-on-a-museum-in-ukraine-destroyed-three-unique-18th-century-warships-among-the-country-s-most-valuable-historical-artifacts",
+      "published_at": "2026-12-17T16:37:18+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+      "published_at": "2026-12-17T07:00:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     },
+     {
+      "name": "חורטיצה, אוקראינה",
+      "lat": 47.8442,
+      "lon": 35.0148
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12171656-03",
+    "title": "השבתת מפעל מורוזוב ברוסיה בעקבות פגיעה אוקראינית",
+    "summary": "לפי המטה הכללי של צבא אוקראינה, מפעל מורוזוב במחוז לנינגרד ברוסיה השבית לחלוטין את פעילותו לארבעה חודשים עקב תקיפה אוקראינית, מה שפוגע בייצור טילי איסקנדר ויארס.",
+    "axis": "תקיפות בעומק רוסיה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T15:41:00+00:00",
+    "last_update_at": "2026-12-17T15:59:00+00:00",
+    "what_is_not_verified": "מידת הנזק הממשית והיקף הפגיעה בייצור הטילים נסמכים על טענת הצבא האוקראיני בלבד ללא אישור רוסי רשמי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4196419-russian-plant-producing-warheads-for-iskander-missiles-completely-halts-operations-general-staff.html",
+      "published_at": "2026-12-17T15:59:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068235/",
+      "published_at": "2026-12-17T15:41:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12171656-04",
+    "title": "השעיית פעילות במתקן הפקת גז במחוז חרקוב בעקבות תקיפה רוסית",
+    "summary": "חברת נפטוגז הודיעה על השעיית הפעילות במתקן להפקת גז במחוז חרקוב לאחר תקיפה רוסית שגרמה לשרפה שכוחות החירום פעלו לכבותה.",
+    "axis": "פגיעה בתשתיות אנרגיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T14:54:56+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T14:54:56+00:00",
+    "last_update_at": "2026-12-17T14:54:56+00:00",
+    "what_is_not_verified": "לא פורסם המיקום המדויק של המתקן במחוז חרקוב ומהו היקף הנזק הכלכלי לתפוקה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-strike-forces-naftogaz-to-suspend-operations-at-gas-production-facility-in-kharkiv-oblast/",
+      "published_at": "2026-12-17T14:54:56+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12171656-05",
+    "title": "הפרכת טענת כיבוש הכפר טרסיאנקה בחזית הוליאיפולה",
+    "summary": "מפקדי כוחות מוטסים אוקראינים ביקרו בכפר טרסיאנקה והציגו בו דגל אוקראינה, במטרה להזים את טענת ראש המטה הכללי הרוסי כי המקום נכבש בידי כוחותיו.",
+    "axis": "חזית הוליאיפולה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T14:07:00+00:00",
+    "last_update_at": "2026-12-17T14:07:00+00:00",
+    "what_is_not_verified": "לא נמסר תיארוך מדויק של מועד הטענה הרוסית המקורית על הכיבוש.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068215/",
+      "published_at": "2026-12-17T14:07:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טרסיאנקה, אוקראינה",
+      "lat": 48.085,
+      "lon": 35.5891
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12171656-06",
+    "title": "סקר בקרב אזרחי רוסיה בנוגע לשימוש בנשק גרעיני",
+    "summary": "סוכנות הסקרים הממלכתית ברוסיה החלה לכלול שאלות על לגיטימיות השימוש בנשק גרעיני באוקראינה, במטרה לסייע לקרמלין לעצב את מסריו לציבור.",
+    "axis": "מדיניות וגרעין",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T15:35:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T15:35:00+00:00",
+    "last_update_at": "2026-12-17T15:57:00+00:00",
+    "what_is_not_verified": "תוצאות הסקר לא פורסמו באופן רשמי, ודובר הקרמלין הכחיש ידיעה על הנושא.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068228/",
+      "published_at": "2026-12-17T15:57:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4196414-kremlin-orders-poll-on-russians-attitudes-toward-use-of-nuclear-weapons-in-ukraine-bloomberg.html",
+      "published_at": "2026-12-17T15:35:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12171656-07",
+    "title": "העברת סיוע כספי ואישור חבילת סנקציות חדשה מצד האיחוד האירופי",
+    "summary": "האיחוד האירופי העביר לאוקראינה 3 מיליארד אירו לרכש אמצעי לחימה, ואישר רשמית את חבילת הסנקציות ה-22 נגד רוסיה הכוללת מגבלות על 115 גופים ואישים ואיסור השתתפות ספורטאים.",
+    "axis": "סיוע בינלאומי וסנקציות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T14:54:44+00:00",
+    "last_update_at": "2026-12-17T16:32:28+00:00",
+    "what_is_not_verified": "רשימת כל 115 הישויות והאישים שנוספו לסנקציות לא פורטה במלואה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2237311",
+      "published_at": "2026-12-17T16:32:28+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "published_at": "2026-12-17T14:54:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסל, בלגיה",
+      "lat": 50.8467,
+      "lon": 4.3525
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12171656-08",
+    "title": "הארכת הסכם תובלת המשאות היבשתית בין אוקראינה לאיחוד האירופי",
+    "summary": "אוקראינה והאיחוד האירופי חתמו בבריסל על הארכת הסכם תובלת המשאות בכבישים בשנתיים נוספות, עד מרץ 2029, על רקע השיבושים והחסימות בים השחור.",
+    "axis": "כלכלה ותחבורה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T15:01:00+00:00",
+    "last_update_at": "2026-12-17T16:02:16+00:00",
+    "what_is_not_verified": "היקף ההשפעה המדויק על עמידת הכלכלה האוקראינית לאורך זמן אינו מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-eu-trucking-agreement-renewed-for-two-years-as-black-sea-remains-blocked/",
+      "published_at": "2026-12-17T16:02:16+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-economy/4196391-ukraine-eu-extend-road-transport-agreement-until-march-2029.html",
+      "published_at": "2026-12-17T15:01:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסל, בלגיה",
+      "lat": 50.8467,
+      "lon": 4.3525
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12171656-09",
+    "title": "אסטוניה אסרה על אזרחי רוסיה ובלארוס לרכוש נדל\"ן",
+    "summary": "ממשלת אסטוניה אישרה צווים האוסרים על אזרחי רוסיה ובלארוס ללא מעמד תושבות קבע לרכוש מקרקעין במדינה, במטרה לסכל פעולות ריגול וחבלה.",
+    "axis": "סנקציות וביטחון אזורי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T15:22:00+00:00",
+    "last_update_at": "2026-12-17T16:43:42+00:00",
+    "what_is_not_verified": "אין אימות לגבי מספר העסקאות שסוכלו בפועל בעקבות המהלך.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/estonia-restricts-property-purchases-by-russians-belarusians-to-counter-hybrid-operations/",
+      "published_at": "2026-12-17T16:43:42+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068229/",
+      "published_at": "2026-12-17T15:22:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12171656-10",
+    "title": "התקפה אוקראינית בעיר ריאזאן ברוסיה",
+    "summary": "דווח על מתקפה אוקראינית שבוצעה נגד מטרות בעיר ריאזאן שבשטח רוסיה.",
+    "axis": "תקיפות בעומק רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T04:01:49+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T04:01:49+00:00",
+    "last_update_at": "2026-12-17T04:01:49+00:00",
+    "what_is_not_verified": "מהות היעדים שהותקפו, סוג אמצעי הלחימה והיקף הנזק או הנפגעים אינם מפורטים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50519",
+      "published_at": "2026-12-17T04:01:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאזאן, רוסיה",
+      "lat": 54.6296,
+      "lon": 39.7425
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12171656-11",
+    "title": "דיווח אוקראיני על שרידי טיל שהכילו חומרים גרעיניים במחוז סומי",
+    "summary": "נציג אוקראינה באו\"ם מסר כי בשברי טיל רוסי שנמצאו במחוז סומי זוהו שרידים של אורניום-238 ואורניום-235.",
+    "axis": "תקיפות בעורף",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T18:42:19+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-16T18:42:19+00:00",
+    "last_update_at": "2026-12-16T18:42:19+00:00",
+    "what_is_not_verified": "אין אימות עצמאי או בדיקה בינלאומית המאשרת נוכחות חומרים גרעיניים בנפל הטיל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50513",
+      "published_at": "2026-12-16T18:42:19+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת רוסיה על כיבוש הכפר טרסיאנקה בחזית הוליאיפולה.",
+   "הטענה האוקראינית כי השבתת מפעל מורוזוב תמנע ייצור של 250 טילי איסקנדר וכלל טילי יארס.",
+   "דיווח נציג אוקראינה באו\"ם על הימצאות אורניום בנפל הטיל במחוז סומי.",
+   "טענת משרד ההגנה הרוסי בדבר השמדת יחידת שקוואל האוקראינית באזור חרקוב.",
+   "הטענה הרוסית על 31 תקיפות אוקראיניות סביב תחנת הכוח הגרעינית בזפוריז'יה ואנרגודר בחודש החולף.",
+   "הדיווחים על הכנות אוקראיניות למתקפת נגד בקונסטנטינובקה.",
+   "החששות האירופיים בדבר כוונה רוסית לתקוף מדינת נאט\"ו בתוך שבועות ספורים."
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0711,
+    "unit": "USD",
+    "change_pct": 0.07,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-17T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "שחרור כל השבויים המוחזקים בידי רוסיה.",
+     "חיזוק ההגנה האווירית והרחבת התרומות לתוכנית החימוש PURL.",
+     "המשך פתיחת פרקי המשא ומתן להצטרפות לאיחוד האירופי."
+    ],
+    "inferred": [
+     "פגיעה בשרשרת הייצור של הטילים הבליסטיים ברוסיה כדי לצמצם תקיפות עתידיות על ערים.",
+     "הבטחת נתיבי מסחר יבשתיים אל מול המצור והמגבלות על נמלי הים השחור."
+    ],
+    "forecast": [
+     "אוקראינה תמשיך להסתמך על תובלה יבשתית לאירופה ולהעמיק את תקיפות העומק נגד תעשיית הביטחון הרוסית."
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "הפסקת אש בחגי השנה החדשה בים השחור רק בתנאי שאוקראינה תימנע לחלוטין מתקיפות.",
+     "הרחבת אזור הביטחון לאורך הגבול במחוזות חרקוב וסומי."
+    ],
+    "inferred": [
+     "הרתעת מדינות המערב מהרחבת הסיוע הצבאי באמצעות איומים גרעיניים ורטוריקה תקיפה.",
+     "הסבת תשתיות ושיקום קווי ייצור צבאיים שהושבתו כתוצאה מתקיפות אוקראיניות."
+    ],
+    "forecast": [
+     "רוסיה תמשיך לתקוף תשתיות אנרגיה אוקראיניות כדי להפעיל לחץ כלכלי ואזרחי לקראת עונת החורף."
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+    "accessed_at": "2026-12-17T16:56:11+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/estonia-restricts-property-purchases-by-russians-belarusians-to-counter-hybrid-operations/",
+    "accessed_at": "2026-12-17T16:56:11+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/feature/2026/12/17/a-russian-strike-on-a-museum-in-ukraine-destroyed-three-unique-18th-century-warships-among-the-country-s-most-valuable-historical-artifacts",
+    "accessed_at": "2026-12-17T16:56:11+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068229/",
+    "accessed_at": "2026-12-17T16:56:11+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2237311",
+    "accessed_at": "2026-12-17T16:56:11+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50513",
+    "accessed_at": "2026-12-17T16:56:11+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-economy/4196391-ukraine-eu-extend-road-transport-agreement-until-march-2029.html",
+    "accessed_at": "2026-12-17T16:56:11+00:00"
+   }
+  ]
+ }
+}

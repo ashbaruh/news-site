@@ -1,0 +1,443 @@
+{
+ "status": "draft",
+ "received_sha256_12": "1eccb8561c75",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 4,
+   "verified": 2,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-17T16:53:51+00:00",
+  "window": {
+   "from": "2026-12-16T16:53:51+00:00",
+   "to": "2026-12-17T16:53:51+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612171653"
+  },
+  "summary": "העימות הצבאי בין איראן לבין ארצות הברית וישראל מסלים בזירה הימית, וכולל תקיפה נרחבת של מכליות נפט במפרץ ובמצרי הורמוז לצד פגיעה בכטב\"ם ביון אמריקני. במקביל, ארצות הברית מקיימת מצור ומגבירה את הלחץ הכלכלי על טהראן, בעוד איראן מאיימת להרחיב את תגובותיה הצבאיות אל מעבר לגבולות האזור. במקביל, ממשלת עיראק פועלת לפרק יחידות חמושות של המיליציה הפרו-איראנית גדודי חזבאללה כדי להגביל את השפעתן.",
+  "fronts": [
+   {
+    "name": "המפרץ הפרסי ומצר הורמוז",
+    "status": "הסלמה חריפה הכוללת פגיעה בספינות מסחר, פיצוצי מוקשים והפלת כטב\"ם ביון"
+   },
+   {
+    "name": "מפרץ עדן",
+    "status": "חידוש פעילות תקיפה ימית נגד ספינות המיוחסת לחות'ים"
+   },
+   {
+    "name": "עיראק",
+    "status": "פעילות כטב\"מים איראניים בדרום המדינה לצד ניסיונות ממשלתיים לפרק את מיליציית גדודי חזבאללה"
+   },
+   {
+    "name": "הזירה הכלכלית-אנרגטית",
+    "status": "מצור אמריקני על יצוא נפט, משבר אנרגיה ואינפלציה חריגה באיראן, לצד עקיפת סנקציות באמצעות זהב"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12171653-01",
+    "title": "פגיעה בשמונה מכליות נפט במזרח התיכון",
+    "summary": "איראן תקפה לפחות שמונה מכליות נפט במהלך יממה אחת במפרץ ומחוצה לו, במסגרת שיא תקיפות יומי מאז תחילת הלחימה מול ארצות הברית וישראל.",
+    "axis": "איראן - ארצות הברית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T04:15:06+00:00",
+    "last_update_at": "2026-12-17T16:26:54+00:00",
+    "what_is_not_verified": "זהות כלל כלי השיט שנפגעו והיקף הנזקים המדויק בכל מכלית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/ryu9puzwml",
+      "published_at": "2026-12-17T16:26:54+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say",
+      "published_at": "2026-12-17T15:46:30+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612174575",
+      "published_at": "2026-12-17T04:15:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בצרה, עיראק",
+      "lat": 30.4952,
+      "lon": 47.8091
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12171653-02",
+    "title": "פיצוץ ועלייה באש של מכליות נפט ממזרח למצר הורמוז",
+    "summary": "שתי מכליות נפט עלו באש ונפגעו ממוקשים ימיים ממזרח למצר הורמוז בעת שביצעו העברת נפט בין ספינות בנתיב לא מורשה.",
+    "axis": "איראן - ארצות הברית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T10:17:40+00:00",
+    "last_update_at": "2026-12-17T13:09:32+00:00",
+    "what_is_not_verified": "האם המכליות הותקפו במוקשים או התפוצצו עצמאית, ומידת המעורבות של מטוסי קרב אמריקניים שלטענת איראן סיפקו חיפוי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_645385c81472156a",
+      "url": "https://en.irna.ir/news/86352688/Two-tankers-explode-in-Strait-of-Hormuz-during-ship-to-ship-transfer",
+      "published_at": "2026-12-17T13:09:32+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_645385c81472156a",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-hit-mines-near-strait-hormuz-iran-says",
+      "published_at": "2026-12-17T10:47:38+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_3baf13bbcb8d1cda",
+      "url": "https://en.irna.ir/news/86352563/Tanker-catches-fire-after-hitting-naval-mine-east-of-Strait-of",
+      "published_at": "2026-12-17T10:17:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12171653-03",
+    "title": "הפלת כלי טיס בלתי מאויש אמריקני מדגם אם קיו אם 170",
+    "summary": "מערכות לוחמה אלקטרונית של מערך ההגנה האווירית של צבא איראן יירטו והפילו כטב\"ם סיור אמריקני מדגם אם קיו אם 170 מעל מימי המפרץ.",
+    "axis": "איראן - ארצות הברית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T12:02:00+00:00",
+    "last_update_at": "2026-12-17T13:53:59+00:00",
+    "what_is_not_verified": "אישור אמריקני להפלת כלי הטיס וגורל שברי הכטב\"ם במים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_18bf779a751ba536",
+      "url": "https://en.irna.ir/news/86352691/Iran-s-Army-shoots-down-enemy-s-MQM-170-drone",
+      "published_at": "2026-12-17T13:53:59+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_18bf779a751ba536",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-downed-us-spy-drone-strait-hormuz",
+      "published_at": "2026-12-17T12:02:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "האי קชม, איראן",
+      "lat": 26.7687,
+      "lon": 55.8477
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12171653-04",
+    "title": "חשיפת כטב\"ם תקיפה מבוסס בינה מלאכותית ואיום בתגובה מחוץ לאזור",
+    "summary": "איראן הציגה גרסה של כטב\"ם התקיפה אראש 2 המצוידת בבינה מלאכותית, ודובר הצבא איים בתגובה מכרעת מעבר לגבולות המזרח התיכון אם תותקף שוב.",
+    "axis": "איראן - ארצות הברית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T12:26:35+00:00",
+    "last_update_at": "2026-12-17T15:42:58+00:00",
+    "what_is_not_verified": "היכולת המבצעית הממשית של מערכת הבינה המלאכותית בכטב\"ם החדש",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_e78fac98d9363b89",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-retaliation-could-extend-beyond-middle-east-it-unveils-ai",
+      "published_at": "2026-12-17T15:42:58+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_e78fac98d9363b89",
+      "url": "https://en.irna.ir/news/86352655/Iran-s-Army-increasingly-ready-for-war-beyond-region-Spokesperson",
+      "published_at": "2026-12-17T12:26:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12171653-05",
+    "title": "הטבעת מכלית במפרץ עדן וחשד לפעילות חות'ית",
+    "summary": "מכלית נפט טובעה במפרץ עדן מול חופי ג'יבוטי ושבעה בני אדם הוגדרו נעדרים, בחשד לחידוש מתקפות ימיות של החות'ים.",
+    "axis": "שלוחות איראן - ארצות הברית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T16:26:54+00:00",
+    "last_update_at": "2026-12-17T16:26:54+00:00",
+    "what_is_not_verified": "אחריות רשמית של החות'ים לשיגור וגורל שבעת הנעדרים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/ryu9puzwml",
+      "published_at": "2026-12-17T16:26:54+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12171653-06",
+    "title": "הוראה על פירוק שלוש חטיבות של גדודי חזבאללה בעיראק",
+    "summary": "ראש ממשלת עיראק הורה לפרק שלוש חטיבות של המיליציה הפרו-איראנית גדודי חזבאללה ולשלב את אנשיהן ביחידות אחרות תחת פיקוח המדינה.",
+    "axis": "שלוחות איראן - עיראק",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-16T15:05:53+00:00",
+    "last_update_at": "2026-12-16T16:53:51+00:00",
+    "what_is_not_verified": "מידת ההיענות בפועל של לוחמי המיליציה למסירת הנשק והמפקדות",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_fdd",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.fdd.org/analysis/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia/",
+      "published_at": "2026-12-16T15:08:38+00:00"
+     },
+     {
+      "source_id": "src_lwj",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
+      "published_at": "2026-12-16T15:05:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'ורף א-סח'ר, עיראק",
+      "lat": 32.8682,
+      "lon": 44.2159
+     },
+     {
+      "name": "בגדאד, עיראק",
+      "lat": 33.3062,
+      "lon": 44.3872
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12171653-07",
+    "title": "ייבוא עשרות טונות זהב לאיראן לעקיפת הסנקציות",
+    "summary": "איראן ייבאה כ-65 טונות זהב בשווי של מעל 5.8 מיליארד דולר בניסיון להתמודד עם הסנקציות הכלכליות שהטילה עליה ארצות הברית.",
+    "axis": "איראן - ארצות הברית",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T11:15:45+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T11:15:45+00:00",
+    "last_update_at": "2026-12-17T11:15:45+00:00",
+    "what_is_not_verified": "מדינות המקור המדויקות שמהן הועבר הזהב לאיראן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612170713",
+      "published_at": "2026-12-17T11:15:45+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12171653-08",
+    "title": "האשמת ארצות הברית בלוחמה פסיכולוגית בערוצי חירום ימיים",
+    "summary": "איראן גינתה את כוחות צבא ארצות הברית על שימוש לרעה בערוץ הקשר הימי למצבי חירום לצורך הפעלת לחץ פסיכולוגי על צוותי ספינות איראניות.",
+    "axis": "איראן - ארצות הברית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T14:23:34+00:00",
+    "last_update_at": "2026-12-17T14:23:34+00:00",
+    "what_is_not_verified": "תגובת צבא ארצות הברית וארגון הימאות הבינלאומי להאשמה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_28add33c86def419",
+      "url": "https://en.irna.ir/news/86352743/Iran-slams-US-abuse-of-maritime-emergency-channel-IMO-s-silence",
+      "published_at": "2026-12-17T14:23:34+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12171653-09",
+    "title": "אישור חמאס על המשך קבלת מימון מאיראן",
+    "summary": "בכיר חמאס באסם נעים אישר בריאיון כי הארגון ממשיך לקבל תמיכה כספית ישירה מאיראן.",
+    "axis": "שלוחות איראן - ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T06:29:01+00:00",
+    "last_update_at": "2026-12-17T06:29:01+00:00",
+    "what_is_not_verified": "היקף הסכומים המועברים וצירי העברת הכספים בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135401",
+      "published_at": "2026-12-17T06:29:01+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת איראן בדבר מעורבות מטוסי קרב אמריקניים באבטחת המכליות שהתפוצצו במצר הורמוז",
+   "שיוך הטבעת המכלית במפרץ עדן לתנועה החות'ית באופן ודאי",
+   "הערכות ארצות הברית בנוגע לקריסה כלכלית מוחלטת באיראן ושיעור אינפלציה מדויק של מאה אחוז",
+   "טענות על הצלחת מערכות לוחמה אלקטרונית איראניות ביירוט מלא של כטב\"ם הביון האמריקני"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3641,
+    "unit": "ILS",
+    "change_pct": -0.43,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-17T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "להגיב באופן תקיף וחסר פשרות על כל פגיעה בריבונותה ובשלמותה הטריטוריאלית",
+     "להרחיב את טווח הפעולה הצבאית אל מעבר לגבולות המזרח התיכון אם יותקפו שוב",
+     "לסכל את המצור הימי והכלכלי האמריקני על ידי פעולות מנע ופגיעה בסחר הנפט"
+    ],
+    "inferred": [
+     "לשבש את תנועת הנפט העולמית כדי לייצר מנוף לחץ בינלאומי ואינפלציוני על מדינות המערב",
+     "להבטיח צירי מימון והישרדות כלכלית חלופיים באמצעות רכש זהב והעברות נפט לא מתועדות"
+    ],
+    "forecast": [
+     "המשך פגיעה ממוקדת במכליות נפט במפרץ להעלאת מחירי האנרגיה העולמיים",
+     "שימוש מוגבר בכטב\"מים בעלי טווח ארוך בניסיון להרתיע את כוחות ארצות הברית וישראל"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "הטלת מצור נפט הדוק על איראן לצורך הפעלת לחץ כלכלי מרבי להשגת הסכם לסיום העימות",
+     "שימור שיתוף הפעולה הביטחוני והאינטרסים המשותפים עם ישראל"
+    ],
+    "inferred": [
+     "הבאת המשטר בטהראן לסף שבירה כלכלית שתאלץ אותו לקבל את תנאי המשא ומתן",
+     "בלימת הברחות הנפט האיראניות וסגירת נתיבי עקיפת הסנקציות הבינלאומיות"
+    ],
+    "forecast": [
+     "הידוק פעילות הסיור והאכיפה הימית של הצי האמריקני במפרץ ובמצרי הורמוז",
+     "החרפת הלחץ הדיפלומטי לקידום הסכמי נורמליזציה במזרח התיכון כמענה לציר האיראני"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "תיאום מדיני וביטחוני רצוף עם הממשל האמריקני בסוגיית העימות עם איראן",
+     "שיקום מוכנות הצבא והיערכות להתלקחות מחודשת בעימות הישיר מול טהראן"
+    ],
+    "inferred": [
+     "שימור הלחץ הצבאי האמריקני על טהראן כדי למנוע את שיקום מערכיה הצבאיים",
+     "פגיעה בציר התמיכה הכספית והחימוש שמעבירה איראן לשלוחותיה באזור"
+    ],
+    "forecast": [
+     "המשך שילוב פעולות מנע ומודיעין מול התבססות שלוחות איראן באזור",
+     "העמקת התיאום האסטרטגי במפגשי הנהגה לקראת אפשרות של התרחבות העימות הכולל"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say",
+    "accessed_at": "2026-12-17T16:53:51+00:00"
+   },
+   {
+    "source_id": "src_fdd",
+    "url": "https://www.fdd.org/analysis/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia/",
+    "accessed_at": "2026-12-17T16:53:51+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612170713",
+    "accessed_at": "2026-12-17T16:53:51+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86352743/Iran-slams-US-abuse-of-maritime-emergency-channel-IMO-s-silence",
+    "accessed_at": "2026-12-17T16:53:51+00:00"
+   },
+   {
+    "source_id": "src_lwj",
+    "url": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
+    "accessed_at": "2026-12-17T16:53:51+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-retaliation-could-extend-beyond-middle-east-it-unveils-ai",
+    "accessed_at": "2026-12-17T16:53:51+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135401",
+    "accessed_at": "2026-12-17T16:53:51+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/ryu9puzwml",
+    "accessed_at": "2026-12-17T16:53:51+00:00"
+   }
+  ]
+ }
+}
