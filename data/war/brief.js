@@ -1,77 +1,100 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-17T12:00:00+02:00",
- "generated_at": "2026-12-17T09:40:17+00:00",
+ "slot": "2026-12-17T18:00:00+02:00",
+ "generated_at": "2026-12-17T15:40:14+00:00",
  "model": "gemini-3.8-flash",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12170940-01",
-     "title": "הודעת משמרות המהפכה על פיצוץ מכליות נפט במצר הורמוז",
-     "summary": "זרוע הים של משמרות המהפכה הודיעה על פיצוץ של ארבע מכליות נפט ממזרח וממערב למצר הורמוז והכרזה על עידן חדש בפיקוח הימי.",
-     "axis": "מצר הורמוז",
-     "claim_type": "statement",
+     "id": "IRAN-12171540-01",
+     "title": "הפלת כטב\"ם אמריקאי מדגם MQM-170 באזור מצר הורמוז",
+     "summary": "הצבא האיראני טוען כי הפיל כלי טיס בלתי מאויש אמריקאי מדגם MQM-170 מדרום לאי קשם באמצעות מערכות לוחמה אלקטרונית.",
+     "axis": "iran",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T06:34:38+00:00",
+     "occurred_at": "2026-12-17T12:02:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-17T06:34:38+00:00",
-     "last_update_at": "2026-12-17T06:34:38+00:00",
-     "what_is_not_verified": "לא אומת אם המכליות אכן נפגעו והתפוצצו בפועל מעבר להודעת משמרות המהפכה",
+     "first_reported_at": "2026-12-17T12:02:00+00:00",
+     "last_update_at": "2026-12-17T13:53:59+00:00",
+     "what_is_not_verified": "אין אימות עצמאי או אישור מצד ארצות הברית להפלת כלי הטיס.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_irna",
        "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86352288/IRGC-Navy-Four-oil-tankers-explode-east-and-west-of-Strait-of",
-       "published_at": "2026-12-17T06:34:38+00:00"
+       "url": "https://en.irna.ir/news/86352691/Iran-s-Army-shoots-down-enemy-s-MQM-170-drone",
+       "published_at": "2026-12-17T13:53:59+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-downed-us-spy-drone-strait-hormuz",
+       "published_at": "2026-12-17T12:02:00+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "האי קשם, איראן",
+       "lat": 26.7687,
+       "lon": 55.8477
+      },
+      {
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
+      }
+     ]
     },
     {
-     "id": "IRAN-12170940-02",
-     "title": "דחיית חוק תקציב הביטחון בבית הנבחרים האמריקאי",
-     "summary": "בית הנבחרים בארצות הברית דחה בפעם השלישית הצעת חוק לתקציב ביטחון על רקע מחלוקת הנוגעת למימון מלחמה מול איראן.",
-     "axis": "ארצות הברית - איראן",
+     "id": "IRAN-12171540-02",
+     "title": "משמרות המהפכה מדווחים על פיצוץ שתי מכליות נפט במצר הורמוז",
+     "summary": "זרוע הים של משמרות המהפכה הודיעה כי שתי מכליות נפט התפוצצו ממזרח למצר הורמוז בעת ביצוע העברת נפט מספינה לספינה.",
+     "axis": "iran",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T08:28:33+00:00",
+     "occurred_at": "2026-12-17T13:09:32+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-17T08:28:33+00:00",
-     "last_update_at": "2026-12-17T08:28:33+00:00",
-     "what_is_not_verified": "פרטי המחלוקת המדויקים וההשלכות על החקיקה",
+     "first_reported_at": "2026-12-17T13:09:32+00:00",
+     "last_update_at": "2026-12-17T13:09:32+00:00",
+     "what_is_not_verified": "אין אימות בלתי תלוי לפרטי הפיצוץ ולזהות המכליות המעורבות.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
+       "source_id": "src_irna",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
-       "published_at": "2026-12-17T08:28:33+00:00"
+       "url": "https://en.irna.ir/news/86352688/Two-tankers-explode-in-Strait-of-Hormuz-during-ship-to-ship-transfer",
+       "published_at": "2026-12-17T13:09:32+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "מצר הורמוז",
+       "lat": 26.4494,
+       "lon": 56.2028
+      }
+     ]
     },
     {
-     "id": "IRAN-12170940-03",
-     "title": "הצהרת בכיר חמאס על המשך קבלת כספים מאיראן",
-     "summary": "הבכיר באסם נעים אמר בריאיון כי תנועתו ממשיכה לקבל סיוע כספי מאיראן ותשתתף בכל בחירות עתידיות.",
-     "axis": "חמאס - איראן",
-     "claim_type": "statement",
+     "id": "IRAN-12171540-03",
+     "title": "העלאת ריבית באירופה בעקבות השפעות המלחמה",
+     "summary": "הבנק המרכזי האירופי העלה את שיעור הריבית על הפיקדונות ברבע אחוז לנוכח עליית מחירי האנרגיה והאינפלציה הנובעות מהמלחמה מול איראן.",
+     "axis": "iran",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T06:29:01+00:00",
+     "occurred_at": "2026-12-17T15:10:48+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-17T06:29:01+00:00",
-     "last_update_at": "2026-12-17T06:29:01+00:00",
-     "what_is_not_verified": "היקף הסיוע והעברתו בפועל",
+     "first_reported_at": "2026-12-17T15:10:48+00:00",
+     "last_update_at": "2026-12-17T15:10:48+00:00",
+     "what_is_not_verified": "ההשפעה המדויקת של המלחמה מול גורמים כלכליים אחרים אינה מאומתת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135401",
-       "published_at": "2026-12-17T06:29:01+00:00"
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/european-central-bank-raises-interest-rates-israeli-us-war-iran-fuels",
+       "published_at": "2026-12-17T15:10:48+00:00"
       }
      ],
      "places": []
@@ -81,238 +104,238 @@ window.DB.war_brief = {
   "north": {
    "events": [
     {
-     "id": "NORTH-12170940-01",
-     "title": "דרישת נפאל לחקירת ירי ישראלי שפגע באנשי או\"ם בדרום סוריה",
-     "summary": "נפאל פנתה לאו\"ם ולישראל בדרישה לחקור פגיעת פגז ישראלי בעמדת יונידילוף בדרום סוריה, שגרמה למותם של ארבעה משקיפים נפאליים ולפציעת אחרים.",
-     "axis": "סוריה - ישראל",
+     "id": "NORTH-12171540-01",
+     "title": "צה\"ל ביצע תרגיל אוגדתי ראשון בתוך שטח לבנון",
+     "summary": "צה\"ל ערך תרגיל אוגדתי ראשון מסוגו בשטח לבנון שכלל שימוש במערכת תל חי וברחפנים מדמים.",
+     "axis": "north",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-16T00:00:00+00:00",
+     "occurred_at": "2026-12-17T12:29:37+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-17T04:43:02+00:00",
-     "last_update_at": "2026-12-17T09:33:53+00:00",
-     "what_is_not_verified": "נסיבות הירי המדויקות מעבר לטענת צה\"ל שמדובר בפגיעה בשוגג",
+     "first_reported_at": "2026-12-17T12:29:37+00:00",
+     "last_update_at": "2026-12-17T12:29:37+00:00",
+     "what_is_not_verified": "פרטי המיקום המדויק והיקף הכוחות שהשתתפו בתרגיל אינם מפורטים במלואם.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "or_middle_east_eye",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/nepal-demands-investigation-after-israeli-attack-kills-four-un",
-       "published_at": "2026-12-17T09:33:53+00:00"
-      },
-      {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_middle_east_eye",
-       "url": "https://www.aa.com.tr/en/europe/11-peacekeepers-receiving-treatment-after-israeli-fire-kills-4-in-syria-undof/4162226",
-       "published_at": "2026-12-17T07:32:36+00:00"
-      },
-      {
-       "source_id": "src_bbc",
-       "source_root_id": "or_middle_east_eye",
-       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-17T04:43:02+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12170940-02",
-     "title": "כיתור בסיס גדודי חזבאללה בעיראק בידי הצבא המקומי",
-     "summary": "כוחות מצבא עיראק הציבו כתר סביב העיירה ג'ורף א-סח'ר לקראת פקיעת אולטימטום שדרש מהמיליציה לסגת ולמסור את אמצעי הלחימה שברשותה.",
-     "axis": "עיראק - מיליציות",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-17T08:14:23+00:00",
-     "last_update_at": "2026-12-17T08:14:23+00:00",
-     "what_is_not_verified": "תגובת המיליציה והאם יתפתח עימות צבאי",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_the_new_arab",
-       "url": "https://www.newarab.com/news/iraqi-forces-encircle-kataib-hezbollah-base-deadline-nears",
-       "published_at": "2026-12-17T08:14:23+00:00"
+       "source_id": "src_tg_idf",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/idf_telegram/25853",
+       "published_at": "2026-12-17T12:29:37+00:00"
       }
      ],
      "places": [
       {
-       "name": "ג'ורף א-סח'ר",
-       "lat": 32.8733,
-       "lon": 44.2191
+       "name": "דרום לבנון, לבנון",
+       "lat": 33.2481,
+       "lon": 35.5119
       }
      ]
+    },
+    {
+     "id": "NORTH-12171540-02",
+     "title": "נפגעים בקרב כוחות האו\"ם בדרום סוריה בעקבות ירי ישראלי",
+     "summary": "סוריה ויושב ראש הפרלמנט הלבנוני גינו פגיעה בעמדת משקיפי האו\"ם בדרום סוריה שהביאה להרוגים ופצועים בקרב החיילים הנפאלים.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-17T14:04:52+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-17T14:04:52+00:00",
+     "last_update_at": "2026-12-17T15:07:42+00:00",
+     "what_is_not_verified": "אין תגובה ישראלית רשמית המאשרת או מפרטת את נסיבות הירי לעבר כוחות האו\"ם.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_anadolu",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aa.com.tr/en/middle-east/syria-alongside-75-countries-extends-condolences-over-killing-of-un-peacekeepers-by-israeli-fire/4162948",
+       "published_at": "2026-12-17T15:07:42+00:00"
+      },
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://english.almanar.com.lb/article/164117/",
+       "published_at": "2026-12-17T14:04:52+00:00"
+      }
+     ],
+     "places": []
     }
    ]
   },
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12170940-01",
-     "title": "מתקפת כטב\"מים אוקראינית על אזור ריאזאן ברוסיה",
-     "summary": "פגיעות כלי טיס בלתי מאוישים גרמו לדליקה באתר תעשייתי ולנזק למספר דירות בבניין מגורים בעיר ריאזאן, לצד פציעת חמישה בני אדם.",
-     "axis": "תקיפות בעומק רוסיה",
+     "id": "UKRAINE-12171540-01",
+     "title": "השבתת מתקן הפקת גז במחוז חרקוב בעקבות תקיפה רוסית",
+     "summary": "חברת נפטוגז השעתה את הפעילות במתקן להפקת גז במחוז חרקוב לאחר שתקיפה רוסית גרמה לשרפה שנמשכה לאורך הלילה.",
+     "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
+     "occurred_at": "2026-12-17T14:54:56+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-17T08:37:29+00:00",
-     "last_update_at": "2026-12-17T08:37:29+00:00",
-     "what_is_not_verified": "סוג המפעל התעשייתי שנפגע והיקף הנזק הכולל",
+     "first_reported_at": "2026-12-17T14:54:56+00:00",
+     "last_update_at": "2026-12-17T14:54:56+00:00",
+     "what_is_not_verified": "היקף הנזק התפעולי הכולל והמועד המדויק לחידוש הפעילות אינם מפורטים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_meduza",
+       "source_id": "src_kyivind",
        "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/17/russia-reports-more-than-400-ukrainian-drones-overnight-in-the-ryazan-region-several-apartments-were-damaged",
-       "published_at": "2026-12-17T08:37:29+00:00"
+       "url": "https://kyivindependent.com/russian-strike-forces-naftogaz-to-suspend-operations-at-gas-production-facility-in-kharkiv-oblast/",
+       "published_at": "2026-12-17T14:54:56+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "ריאזאן",
-       "lat": 54.6296,
-       "lon": 39.7425
-      }
-     ]
+     "places": []
     },
     {
-     "id": "UKRAINE-12170940-02",
-     "title": "הסרת התנגדות הונגריה וסלובקיה לפתיחת שיחות ההצטרפות של אוקראינה לאיחוד האירופי",
-     "summary": "מנהיגי האיחוד האירופי סיכמו בפסגה בבריסל על פתיחת אשכולות המשא ומתן הנותרים עם אוקראינה לאחר שהוסרו ההסתייגויות של בודפשט וברטיסלבה.",
-     "axis": "משא ומתן דיפלומטי",
+     "id": "UKRAINE-12171540-02",
+     "title": "הטלת פצצה אווירית רוסית על מוסד חינוכי בסלוביאנסק",
+     "summary": "כוחות צבא רוסיה השליכו פצצה אווירית מדגם FAB-250 על מוסד לימודי במרכז העיר סלוביאנסק שבמחוז דונצק.",
+     "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T08:27:11+00:00",
+     "occurred_at": "2026-12-17T14:50:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-17T08:27:11+00:00",
-     "last_update_at": "2026-12-17T08:27:11+00:00",
-     "what_is_not_verified": "לוחות הזמנים להשלמת סבבי הדיונים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/17/hungary-and-slovakia-drop-objections-to-ukraine-s-eu-accession-talks",
-       "published_at": "2026-12-17T08:27:11+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "בריסל",
-       "lat": 50.8467,
-       "lon": 4.3525
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12170940-03",
-     "title": "מסירת רשימת אזרחים עצורים מאוקראינה לצד הרוסי",
-     "summary": "נציב זכויות האדם האוקראיני הודיע על העברת רשימה הכוללת אלפיים אזרחים שנעצרו לטענתו שלא כחוק לידי רוסיה לשם בדיקה מיידית.",
-     "axis": "שבויים ועצורים",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-17T09:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-17T09:00:00+00:00",
-     "last_update_at": "2026-12-17T09:00:00+00:00",
-     "what_is_not_verified": "הסכמת הצד הרוסי לבדוק את הרשימה או לפעול לפיה",
+     "first_reported_at": "2026-12-17T14:50:00+00:00",
+     "last_update_at": "2026-12-17T14:50:00+00:00",
+     "what_is_not_verified": "לא פורט בטקסט מידע לגבי מספר הנפגעים באירוע זה.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_ukrinform",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-society/4196193-ukraine-hands-russia-list-of-2000-illegally-detained-civilians-for-verification-lubinets.html",
-       "published_at": "2026-12-17T09:00:00+00:00"
+       "url": "https://www.ukrinform.net/rubric-ato/4196389-russian-forces-drop-fab250-aerial-bomb-on-school-in-sloviansk.html",
+       "published_at": "2026-12-17T14:50:00+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "סלוביאנסק, אוקראינה",
+       "lat": 48.8523,
+       "lon": 37.6058
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12171540-03",
+     "title": "האיחוד האירופי אישר רשמית את חבילת הסנקציות ה-22 נגד רוסיה",
+     "summary": "האיחוד האירופי עיגן חבילת סנקציות חדשה הכוללת מגבלות על השתתפות ספורטאים רוסים באירועים בשטחו וסנקציות על 115 ישויות ואישים נוספים.",
+     "axis": "ukraine",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-17T14:54:44+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-17T14:54:44+00:00",
+     "last_update_at": "2026-12-17T14:54:44+00:00",
+     "what_is_not_verified": "רשימת הישויות והאישים המלאה לא פורטה בטקסט.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+       "published_at": "2026-12-17T14:54:44+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "בריסל, בלגיה",
+       "lat": 50.8467,
+       "lon": 4.3525
+      }
+     ]
     }
    ]
   },
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12170940-01",
-     "title": "טביעת מכלית נפט סמוך לבאב אל-מנדב לאחר תקיפה",
-     "summary": "מכלית נפט הקשורה לסעודיה טבעה במפרץ עדן מול חופי ג'יבוטי לאחר שנפגעה, 19 אנשי צוות חולצו ושבעה הוגדרו נעדרים.",
-     "axis": "הזירה הימית בים האדום ובמפרץ עדן",
+     "id": "YEMEN-12171540-01",
+     "title": "עימותים בתעז ויירוט טילים מעל שטח ערב הסעודית",
+     "summary": "כוחות ממשלת תימן התעמתו עם החות'ים באזור העיר תעז, ובמקביל יורטו טילים מעל שמי ערב הסעודית.",
+     "axis": "yemen",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T07:38:07+00:00",
+     "occurred_at": "2026-12-17T10:20:38+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-17T07:38:07+00:00",
-     "last_update_at": "2026-12-17T09:00:21+00:00",
-     "what_is_not_verified": "זהות הגורם ששיגר את החימוש הפוגע",
+     "first_reported_at": "2026-12-17T10:20:38+00:00",
+     "last_update_at": "2026-12-17T10:20:38+00:00",
+     "what_is_not_verified": "אין פירוט על מספר הנפגעים המדויק או הגורם שביצע את היירוטים בסעודיה.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_newarab",
-       "source_root_id": "or_the_new_arab",
-       "url": "https://www.newarab.com/news/saudi-linked-oil-tanker-sank-near-bab-al-mandeb-7-missing",
-       "published_at": "2026-12-17T09:00:21+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_the_new_arab",
-       "url": "https://www.newarab.com/news/oil-prices-go-attacks-tankers-hormuz-grow",
-       "published_at": "2026-12-17T07:38:07+00:00"
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+       "published_at": "2026-12-17T10:20:38+00:00"
       }
      ],
      "places": [
       {
-       "name": "מצר באב אל-מנדב",
-       "lat": 12.5744,
-       "lon": 43.3128
+       "name": "תעז, תימן",
+       "lat": 13.5752,
+       "lon": 44.0215
       }
      ]
     },
     {
-     "id": "YEMEN-12170940-02",
-     "title": "יירוט שני טילים בליסטיים ששוגרו לעבר מזרח סעודיה",
-     "summary": "כוחות הקואליציה הודיעו על יירוט והשמדה של שני טילים בליסטיים ששיגרו החות'ים לעבר מזרח סעודיה.",
-     "axis": "שיגורים לעבר סעודיה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-17T04:56:59+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-17T04:56:59+00:00",
-     "last_update_at": "2026-12-17T04:56:59+00:00",
-     "what_is_not_verified": "היעד המדויק של הטילים והאם נגרם נזק משברי יירוט",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/157871",
-       "published_at": "2026-12-17T04:56:59+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "YEMEN-12170940-03",
-     "title": "אזהרת ממשלת החות'ים לסעודיה בעקבות תקיפה באל-דאלע",
-     "summary": "דובר הממשלה בצנעא גינה תקיפה סעודית שפגעה באזרחים במחוז אל-דאלע ואיים כי סעודיה תשלם מחיר כבד על פעולותיה.",
-     "axis": "העימות בין החות'ים לסעודיה",
+     "id": "YEMEN-12171540-02",
+     "title": "אזהרת האו\"ם מפני אסון הומניטרי בעיר תעז",
+     "summary": "נציב זכויות האדם של האו\"ם התריע כי כמיליון אזרחים לכודים באזור קרבות בתעז ועומדים בפני קריסה הומניטרית תחת המצור.",
+     "axis": "yemen",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T06:24:35+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-17T06:24:35+00:00",
-     "last_update_at": "2026-12-17T06:24:35+00:00",
-     "what_is_not_verified": "מספר הנפגעים המדויק ופרטי התקיפה הנטענת",
+     "occurred_at": "2026-12-17T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-17T12:00:00+00:00",
+     "last_update_at": "2026-12-17T12:00:00+00:00",
+     "what_is_not_verified": "המצב המדויק בשטח של חלוקת הסיוע לא אומת על ידי גורמים עצמאיים נוספים בטקסט.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_saba_aden",
+       "source_id": "src_un_news",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/157887",
-       "published_at": "2026-12-17T06:24:35+00:00"
+       "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+       "published_at": "2026-12-17T12:00:00+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "תעז, תימן",
+       "lat": 13.5752,
+       "lon": 44.0215
+      }
+     ]
+    },
+    {
+     "id": "YEMEN-12171540-03",
+     "title": "דיווח על עסקת מעבר בטוח בין סין לחות'ים בתמורה לרכיבי נשק",
+     "summary": "גורמי ביטחון מערביים טוענים כי סין הסכימה להזרים רכיבי נשק לחות'ים בתמורה למעבר בטוח של מכליות נפט בים האדום.",
+     "axis": "yemen",
+     "claim_type": "assessment",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-17T13:41:15+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-17T13:41:15+00:00",
+     "last_update_at": "2026-12-17T13:41:15+00:00",
+     "what_is_not_verified": "הטענה מבוססת על גורמי ביטחון מערביים ללא אישור רשמי מסין או מהחות'ים.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_gcaptain",
+       "source_root_id": "or_gcaptain",
+       "url": "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/",
+       "published_at": "2026-12-17T13:41:15+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "הים האדום",
+       "lat": 20.2966,
+       "lon": 38.5343
+      }
+     ]
     }
    ]
   }
