@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-17T14:17:27+00:00",
-  "fetched_at": "2026-12-17T14:17:27+00:00"
+  "checked_at": "2026-12-17T15:17:12+00:00",
+  "fetched_at": "2026-12-17T15:17:12+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T14:17:38+00:00",
-  "fetched_at": "2026-12-17T14:17:38+00:00"
+  "checked_at": "2026-12-17T15:17:25+00:00",
+  "fetched_at": "2026-12-17T15:17:25+00:00"
  },
  "av_en": {
   "data": [
@@ -79,22 +79,22 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T14:17:39+00:00",
-  "fetched_at": "2026-12-17T14:17:39+00:00"
+  "checked_at": "2026-12-17T15:17:26+00:00",
+  "fetched_at": "2026-12-17T15:17:26+00:00"
  },
- "generated_at": "2026-12-17T14:17:39+00:00",
+ "generated_at": "2026-12-17T15:17:26+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "החוזים על הנאסד\"ק מזנקים בקרוב ל-2%, אנבידיה קופצת במסחר המוקדם",
+     "title": "וול סטריט נפתחת בעליות חדות; אנבידיה מזנקת בכ-9%",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567848",
-     "date": "2026-12-17T14:15:00+00:00"
+     "date": "2026-12-17T14:57:00+00:00"
     },
     {
      "title": "מאות שוטרים מעזה יחלו בהכשרה במצרים כבר בחודש הבא",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567850",
-     "date": "2026-12-17T14:09:00+00:00"
+     "date": "2026-12-17T15:05:00+00:00"
     }
    ],
    "market": [
@@ -199,15 +199,15 @@ window.DB.generated = {
      "date": "2026-12-16T17:08:00+00:00"
     },
     {
-     "title": "נעילה מעורבת בתל אביב: מניות השבבים טיפסו, מדד הבנייה איבד כמעט 2%",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567620",
-     "date": "2026-12-16T15:30:00+00:00"
+     "title": "הדולר מזנק לשיא של 15 חודשים מול השקל. אלו הסיבות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567703",
+     "date": "2026-12-16T08:31:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T14:17:28+00:00",
-  "fetched_at": "2026-12-17T14:17:28+00:00"
+  "checked_at": "2026-12-17T15:17:14+00:00",
+  "fetched_at": "2026-12-17T15:17:14+00:00"
  },
  "ifa": {
   "data": [
@@ -1851,8 +1851,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T14:17:29+00:00",
-  "fetched_at": "2026-12-17T14:17:29+00:00"
+  "checked_at": "2026-12-17T15:17:14+00:00",
+  "fetched_at": "2026-12-17T15:17:14+00:00"
  },
  "tv": {
   "data": [
@@ -2691,8 +2691,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-17T14:17:29+00:00",
-  "fetched_at": "2026-12-17T14:17:29+00:00"
+  "checked_at": "2026-12-17T15:17:15+00:00",
+  "fetched_at": "2026-12-17T15:17:15+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2859,8 +2859,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T14:17:29+00:00",
-  "fetched_at": "2026-12-17T14:17:29+00:00"
+  "checked_at": "2026-12-17T15:17:15+00:00",
+  "fetched_at": "2026-12-17T15:17:15+00:00"
  },
  "ai": {
   "data": {
@@ -2873,16 +2873,16 @@ window.DB.generated = {
      "title": "זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא"
     },
     {
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-     "date": "2026-12-16T20:03:38+00:00",
+     "source": "Google",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+     "date": "2026-12-17T14:00:00+00:00",
      "launch": false,
-     "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-     "title_he": "דוחף את גבול השיחות הטבעיות עם Gemini Live 1 ו-Gemini Live Duplex 1",
+     "title_en": "What artists taught us about creative tools in 2026",
+     "title_he": "מה לימדו אותנו אמנים על כלים יצירתיים בשנת 2026",
      "translated_by": "google"
     }
    ],
-   "candidates": 17,
+   "candidates": 18,
    "failed_sources": [
     "Anthropic"
    ],
@@ -2898,14 +2898,14 @@ window.DB.generated = {
      "title": "ACE Music V1 Flash",
      "desc_en": "Full songs from a description and lyrics, streamed live",
      "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
-     "likes": 85,
+     "likes": 88,
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 671,
+     "likes": 673,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2919,7 +2919,7 @@ window.DB.generated = {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 538,
+     "likes": 540,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -2933,14 +2933,14 @@ window.DB.generated = {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 182,
+     "likes": 181,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "title": "Kandinsky ImageSR 2.0",
      "desc_en": "One-step image enhancement and super-resolution",
      "desc_he": "שיפור תמונה בשלב אחד ורזולוציית על",
-     "likes": 472,
+     "likes": 473,
      "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
@@ -2951,17 +2951,17 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA"
     },
     {
-     "title": "Grog3D",
-     "desc_en": "Complete 3D scenes from one or a few unposed images",
-     "desc_he": "השלם סצינות תלת-ממדיות מתוך תמונה אחת או כמה לא מפוזרות",
-     "likes": 47,
-     "link": "https://huggingface.co/spaces/facebook/grog3d"
+     "title": "Omni Video Factory",
+     "desc_en": "text to video, image to video, video extend",
+     "desc_he": "טקסט לווידאו, תמונה לווידאו, הרחבת וידאו",
+     "likes": 1792,
+     "link": "https://huggingface.co/spaces/FrameAI4687/Omni-Video-Factory"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-17T14:17:35+00:00",
-  "fetched_at": "2026-12-17T14:17:35+00:00"
+  "checked_at": "2026-12-17T15:17:25+00:00",
+  "fetched_at": "2026-12-17T15:17:25+00:00"
  },
  "abroad": {
   "data": {
@@ -3009,15 +3009,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "מנור סולומון"
-     ]
-    },
-    {
-     "title": "פלאג על דני וולף: יש לו עוד הרבה מאוד מה להציע",
-     "link": "https://www.one.co.il/Article/541957.html?ref=rss",
-     "date": "2026-12-17T07:49:00+00:00",
-     "source": "ONE",
-     "players": [
-      "דני וולף"
      ]
     },
     {
@@ -3099,6 +3090,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "קייס גאנם"
+     ]
+    },
+    {
+     "title": "אבדיה שוב נבחר למצטיין, המאמן במתקפה נדירה על חבריו",
+     "link": "https://sports.walla.co.il/item/3879672",
+     "date": "2026-12-16T09:28:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3302,8 +3302,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-17T14:17:32+00:00",
-  "fetched_at": "2026-12-17T14:17:32+00:00"
+  "checked_at": "2026-12-17T15:17:18+00:00",
+  "fetched_at": "2026-12-17T15:17:18+00:00"
  },
  "idf": {
   "data": [
@@ -3333,103 +3333,107 @@ window.DB.generated = {
     "date": "2026-12-16T14:42:42+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-17T14:17:32+00:00",
-  "fetched_at": "2026-12-17T13:17:29+00:00"
+  "ok": true,
+  "checked_at": "2026-12-17T15:17:19+00:00",
+  "fetched_at": "2026-12-17T15:17:19+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-17T14:15:00+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "newest": "2026-12-17T15:08:00+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-17T14:15:00+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-17T14:15:00+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-17T06:09:00+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-17T14:07:00+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "newest": "2026-12-17T15:21:00+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-17T14:39:00+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "newest": "2026-12-17T15:34:00+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-17T14:12:00+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "newest": "2026-12-17T15:01:00+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-17T12:40:56+00:00",
-    "seen_at": "2026-12-17T13:17:35+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-16T20:03:38+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
-    "newest": "2026-12-16T16:00:00+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "newest": "2026-12-17T14:00:00+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-17T14:05:16+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "newest": "2026-12-17T15:05:33+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-17T14:00:31+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-17T13:05:49+00:00",
-    "seen_at": "2026-12-17T14:17:39+00:00",
+    "newest": "2026-12-17T14:38:29+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-17T12:31:46+00:00",
-    "seen_at": "2026-12-17T13:17:35+00:00",
+    "newest": "2026-12-17T13:31:02+00:00",
+    "seen_at": "2026-12-17T15:17:26+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-17T14:17:39+00:00"
+  "checked_at": "2026-12-17T15:17:26+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "הצלחה בניסוי לחיסון אישי לסרטן : מה זה אומר לגבי החולים?",
+    "link": "https://www.walla.co.il/healthy/health-news/383966525",
+    "date": "2026-12-17T13:31:02+00:00"
+   },
    {
     "title": "משרד הבריאות מזהיר: שמן מכונות אותר במשקה המדמה טרופית ענבים",
     "link": "https://www.walla.co.il/healthy/health-news/383966512",
@@ -3574,16 +3578,10 @@ window.DB.generated = {
     "title": "כדור ההרזיה היומי ב-50% הנחה: הקופה הראשונה שתציע למבוטחיה",
     "link": "https://www.walla.co.il/healthy/health-news/383963546",
     "date": "2026-11-29T08:02:01+00:00"
-   },
-   {
-    "title": "בני האדם יכולים לחיות עד גיל 1,400 - אבל יש תנאי אחד",
-    "link": "https://www.walla.co.il/healthy/health-news/383963384",
-    "date": "2026-11-29T04:00:00+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-17T14:17:32+00:00",
-  "fetched_at": "2026-12-17T13:17:29+00:00"
+  "ok": true,
+  "checked_at": "2026-12-17T15:17:20+00:00",
+  "fetched_at": "2026-12-17T15:17:20+00:00"
  }
 };
