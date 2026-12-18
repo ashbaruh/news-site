@@ -1,37 +1,31 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-18T04:00:00+02:00",
- "generated_at": "2026-12-18T01:40:32+00:00",
+ "slot": "2026-12-18T12:00:00+02:00",
+ "generated_at": "2026-12-18T09:40:28+00:00",
  "model": "gemini-3.8-flash",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12180140-01",
-     "title": "איראן תקפה מספר שיא של מכליות נפט במפרץ ובמצר הורמוז",
-     "summary": "לפחות שמונה מכליות נפט הותקפו ביממה אחת במרחב הימי של המפרץ.",
-     "axis": "iran",
+     "id": "IRAN-12180940-01",
+     "title": "ארבע מכליות נפט עלו באש במצר הורמוז",
+     "summary": "חיל הים של משמרות המהפכה טוען כי ארבע מכליות נפט שהפרו תקנות ימיות עלו באש לאחר שפגעו במוקשים ימיים במצר הורמוז.",
+     "axis": "iran_us",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-17T19:44:09+00:00",
-     "last_update_at": "2026-12-18T00:00:00+00:00",
-     "what_is_not_verified": "הפרטים המדויקים על כל כלי שיט שנפגע וזהות התוקפים בכל אירוע אינם מאומתים במלואם",
+     "occurred_at": "2026-12-18T05:59:53+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-18T05:59:53+00:00",
+     "last_update_at": "2026-12-18T05:59:53+00:00",
+     "what_is_not_verified": "אין אימות עצמאי לדיווח האיראני על פגיעת המוקשים והשריפות במכליות.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
+       "source_id": "src_irna",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-       "published_at": "2026-12-18T00:00:00+00:00"
-      },
-      {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-       "published_at": "2026-12-17T19:44:09+00:00"
+       "url": "https://en.irna.ir/news/86352964/Four-violating-tankers-catch-fire-in-Strait-of-Hormuz-in-one",
+       "published_at": "2026-12-18T05:59:53+00:00"
       }
      ],
      "places": [
@@ -43,248 +37,252 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "IRAN-12180140-02",
-     "title": "שר החוץ הבריטי ייפגש בברלין לדיונים על המשבר עם איראן",
-     "summary": "אד מיליבנד ייסע לברלין לשיחות עם עמיתים אירופים ומזרח-תיכוניים למציאת פתרון דיפלומטי למשבר ולהשבת חופש השיט במצר הורמוז.",
-     "axis": "iran",
-     "claim_type": "statement",
+     "id": "IRAN-12180940-02",
+     "title": "צבא עיראק השתלט על בסיס מיליציות פרו-איראניות",
+     "summary": "כוחות הביטחון של עיראק נכנסו לבסיס ג'ורף א-סחר מדרום לבגדד בעקבות נסיגת החמושים הנאמנים לטהראן ואיתרו אמצעי לחימה רבים.",
+     "axis": "iran_proxies",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-18T00:00:00+00:00",
+     "occurred_at": "2026-12-18T09:05:19+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-18T00:46:27+00:00",
-     "last_update_at": "2026-12-18T00:46:27+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-18T09:05:19+00:00",
+     "last_update_at": "2026-12-18T09:05:19+00:00",
+     "what_is_not_verified": "היקף אמצעי הלחימה והרקע המדויק לנסיגה לא אומתו באופן בלתי תלוי.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_almonitor",
+       "source_id": "src_israelhayom",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/britains-miliband-visit-berlin-iran-talks",
-       "published_at": "2026-12-18T00:46:27+00:00"
+       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22093401",
+       "published_at": "2026-12-18T09:05:19+00:00"
       }
      ],
      "places": [
       {
-       "name": "ברלין, גרמניה",
-       "lat": 52.5174,
-       "lon": 13.3951
+       "name": "ג'ורף א-סחר, עיראק",
+       "lat": 32.8682,
+       "lon": 44.2159
       }
      ]
     },
     {
-     "id": "IRAN-12180140-03",
-     "title": "מאסר בבריטניה לשני איראנים שהורשעו בריגול אחר עיתונאים",
-     "summary": "בית משפט בבריטניה גזר עונשי מאסר של תשע וארבע שנים על שני גברים שריגלו עבור משמרות המהפכה אחרי עיתונאי ערוץ איראן אינטרנשיונל.",
-     "axis": "iran",
+     "id": "IRAN-12180940-03",
+     "title": "הארכת פריסת נושאת המטוסים האמריקנית האוכפת מצור על איראן",
+     "summary": "נמסר כי פריסתה של נושאת המטוסים האמריקנית ג'ורג' ה.וו. בוש הוארכה בפעם השלישית במסגרת אכיפת המצור הימי.",
+     "axis": "iran_us",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-18T01:34:24+00:00",
-     "last_update_at": "2026-12-18T01:34:24+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "occurred_at": "2026-12-18T06:17:13+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-18T06:17:13+00:00",
+     "last_update_at": "2026-12-18T06:17:13+00:00",
+     "what_is_not_verified": "ההודעה מדווחת בעיתונות ללא ציטוט ישיר של הודעה רשמית של צבא ארצות הברית.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_guardian",
+       "source_id": "src_israelhayom",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
-       "published_at": "2026-12-18T01:34:24+00:00"
+       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22092949",
+       "published_at": "2026-12-18T06:17:13+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "לונדון, בריטניה",
-       "lat": 51.5074,
-       "lon": -0.1278
-      }
-     ]
+     "places": []
     }
    ]
   },
   "north": {
    "events": [
     {
-     "id": "NORTH-12180140-01",
-     "title": "מועצת הביטחון של האו\"ם צפויה להצביע על הצעת נסיגה מדורגת של יוניפי\"ל",
-     "summary": "הצעה צרפתית שתעלה להצבעה במועצת הביטחון קוראת לצמצום מדורג של כוחות יוניפי\"ל בלבנון לצד המשך פעילותם בתקופת המעבר.",
-     "axis": "north",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-17T23:07:05+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-17T23:07:05+00:00",
-     "last_update_at": "2026-12-17T23:07:05+00:00",
-     "what_is_not_verified": "תוצאות ההצבעה ועמדת כלל החברות במועצה טרם פורסמו",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says",
-       "published_at": "2026-12-17T23:07:05+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12180140-02",
-     "title": "האו\"ם גינה את הריגת ארבעת שומרי השלום בסוריה ופתח בחקירה",
-     "summary": "מזכ\"ל האו\"ם גינה בחריפות פגיעה שיוחסה לישראל שבה נהרגו ארבעה פקחים נפאלים, ומועצת הביטחון האריכה את מנדט הכוח בשישה חודשים.",
-     "axis": "north",
+     "id": "NORTH-12180940-01",
+     "title": "תקיפות חיל האוויר בדרום לבנון",
+     "summary": "צה\"ל ביצע סדרת תקיפות מהאוויר במספר מוקדים בדרום לבנון, בהם עיתא אל-ג'בל, אזור הבופור, אל-ח'יאם ונבטיה אל-פוקא.",
+     "axis": "israel_lebanon",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
+     "occurred_at": "2026-12-18T07:01:16+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-17T18:13:26+00:00",
-     "last_update_at": "2026-12-17T20:39:15+00:00",
-     "what_is_not_verified": "ממצאי התחקיר הישראלי של התקרית טרם הועברו במלואם",
+     "first_reported_at": "2026-12-18T07:01:16+00:00",
+     "last_update_at": "2026-12-18T07:30:01+00:00",
+     "what_is_not_verified": "צה\"ל לא פרסם הודעה רשמית בטקסט המאמתת את מיקומי התקיפה והיקפן.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
-       "source_root_id": "fh_f636930633f26d25",
-       "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-       "published_at": "2026-12-17T20:39:15+00:00"
-      },
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_f636930633f26d25",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-strongly-condemns-killing-peacekeepers-syria",
-       "published_at": "2026-12-17T19:31:17+00:00"
-      },
-      {
-       "source_id": "src_anadolu",
-       "source_root_id": "fh_f636930633f26d25",
-       "url": "https://www.aa.com.tr/en/middle-east/un-opens-investigation-into-israeli-attack-that-killed-4-peacekeepers-in-syria/4163126",
-       "published_at": "2026-12-17T18:13:26+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12180140-03",
-     "title": "חזבאללה קרא להפגנת המונים בביירות ביום ראשון",
-     "summary": "ארגון חזבאללה הכריז על עצרת מרכזית בכיכר ריאד א-סולח שבבירת לבנון שבה צפוי לנאום מזכ\"ל הארגון נעים קאסם.",
-     "axis": "north",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-17T18:31:28+00:00",
-     "last_update_at": "2026-12-17T18:33:18+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "fh_fd62dc7483f8c227",
-       "url": "https://english.almanar.com.lb/article/164202/",
-       "published_at": "2026-12-17T18:33:18+00:00"
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "fh_959c67d00dd1d531",
+       "url": "https://t.me/abualiexpress/135444",
+       "published_at": "2026-12-18T07:30:01+00:00"
       },
       {
        "source_id": "src_almanar",
-       "source_root_id": "fh_0925660a67de4dac",
-       "url": "https://english.almanar.com.lb/article/164192/",
-       "published_at": "2026-12-17T18:31:28+00:00"
+       "source_root_id": "fh_959c67d00dd1d531",
+       "url": "https://english.almanar.com.lb/article/164277/",
+       "published_at": "2026-12-18T07:01:16+00:00"
       }
      ],
      "places": [
       {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
+       "name": "עיתא אל-ג'בל, לבנון",
+       "lat": 33.1745,
+       "lon": 35.4094
+      },
+      {
+       "name": "אל-ח'יאם, לבנון",
+       "lat": 33.3272,
+       "lon": 35.609
+      },
+      {
+       "name": "נבטיה אל-פוקא, לבנון",
+       "lat": 33.3619,
+       "lon": 35.4987
       }
      ]
+    },
+    {
+     "id": "NORTH-12180940-02",
+     "title": "שר החוץ של נפאל צפוי לבקר בסוריה ובישראל בעקבות הרג פקחים",
+     "summary": "נפאל הודיעה כי שר החוץ שלה יגיע לשיחות בסוריה ובישראל לאחר שארבעה פקחי או\"ם נפאליים נהרגו מירי ארטילרי ישראלי בדרום סוריה.",
+     "axis": "israel_syria",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-18T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-18T06:46:30+00:00",
+     "last_update_at": "2026-12-18T06:46:30+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/nepal-minister-visit-syria-israel-amid-protests-over-peacekeeper-deaths",
+       "published_at": "2026-12-18T06:46:30+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "NORTH-12180940-03",
+     "title": "הצבעה במועצת הביטחון על צמצום כוח יוניפי\"ל בלבנון",
+     "summary": "מועצת הביטחון של האו\"ם נערכת להצבעה על החלטה שתאפשר לכוח יוניפי\"ל לבצע משימות סיוע וליווי במהלך שלבי סיום מנדט פעילותו בגבול.",
+     "axis": "israel_lebanon",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-18T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-18T08:51:26+00:00",
+     "last_update_at": "2026-12-18T08:51:26+00:00",
+     "what_is_not_verified": "תוצאות ההצבעה טרם פורסמו בטקסט.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_the_new_arab",
+       "url": "https://www.newarab.com/news/un-vote-drawdown-peacekeeping-force-lebanon",
+       "published_at": "2026-12-18T08:51:26+00:00"
+      }
+     ],
+     "places": []
     }
    ]
   },
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12180140-01",
-     "title": "אוקראינה תקפה מפעל לייצור דלק רקטי במחוז פרם שבהרי אוראל",
-     "summary": "שבעה טילי שיוט פגעו במפעל אבק שרפה בעומק רוסיה במרחק של יותר מאלפיים קילומטרים, וגרמו לשריפה, להרוג אחד ולשבעה פצועים.",
-     "axis": "ukraine",
+     "id": "UKRAINE-12180940-01",
+     "title": "תקיפה אוקראינית והשבתת תנועת הרכבות בגשר קרים",
+     "summary": "גורמים רשמיים שהוצבו בידי מוסקבה מסרו כי תקיפת כטב\"מים אוקראינית פגעה בגשר קרים והביאה להשבתת תנועת הרכבות עליו.",
+     "axis": "russia_ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-16T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-17T19:26:34+00:00",
-     "last_update_at": "2026-12-17T19:26:34+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "occurred_at": "2026-12-18T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-18T08:09:48+00:00",
+     "last_update_at": "2026-12-18T09:30:56+00:00",
+     "what_is_not_verified": "מידת הנזק המדויקת שנגרמה לגשר אינה ברורה.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135442",
-       "published_at": "2026-12-17T19:26:34+00:00"
+       "source_id": "src_bbc",
+       "source_root_id": "or_bbc",
+       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-18T09:30:56+00:00"
+      },
+      {
+       "source_id": "src_tass",
+       "source_root_id": "or_bbc",
+       "url": "https://tass.com/emergencies/2237581",
+       "published_at": "2026-12-18T09:30:11+00:00"
+      },
+      {
+       "source_id": "src_meduza",
+       "source_root_id": "or_bbc",
+       "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended",
+       "published_at": "2026-12-18T08:09:48+00:00"
       }
      ],
      "places": [
       {
-       "name": "פרם, רוסיה",
-       "lat": 58.0109,
-       "lon": 56.2319
+       "name": "גשר קרים, קרים",
+       "lat": 45.2786,
+       "lon": 36.5393
       }
      ]
     },
     {
-     "id": "UKRAINE-12180140-02",
-     "title": "זלנסקי שוחח עם ראש ממשלת ישראל גדי איזנקוט",
-     "summary": "נשיא אוקראינה שוחח עם ראש הממשלה הישראלי החדש, הביע הערכה לדבריו על אומץ העם האוקראיני והזמין אותו לבקר בארצו.",
-     "axis": "ukraine",
-     "claim_type": "statement",
+     "id": "UKRAINE-12180940-02",
+     "title": "הרוגים בתקיפה על מיניבוס נוסעים בלוהנסק",
+     "summary": "בכיר במשרד החוץ הרוסי מסר כי שלושה בני אדם נהרגו כתוצאה מתקיפה אוקראינית שפגעה ברכב נוסעים במרכז העיר לוהנסק.",
+     "axis": "russia_ukraine",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
+     "occurred_at": "2026-12-18T09:07:28+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-17T18:33:22+00:00",
-     "last_update_at": "2026-12-17T19:10:18+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-18T09:07:28+00:00",
+     "last_update_at": "2026-12-18T09:07:28+00:00",
+     "what_is_not_verified": "אין אישור עצמאי למספר הנפגעים או לנסיבות האירוע.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_tass",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135441",
-       "published_at": "2026-12-17T19:10:18+00:00"
-      },
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50533",
-       "published_at": "2026-12-17T18:33:22+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12180140-03",
-     "title": "הקרמלין הציב תנאי להחלת הפסקת האש בים השחור",
-     "summary": "דובר הנשיאות הרוסית דמיטרי פסקוב הודיע כי הפסקת האש שסוכמה לא תחול במרחב הים השחור אלא אם ייפסקו לחלוטין התקיפות נגד כלי שיט רוסיים.",
-     "axis": "ukraine",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-17T17:10:22+00:00",
-     "last_update_at": "2026-12-17T17:10:22+00:00",
-     "what_is_not_verified": "הסכמת הצדדים האחרים להחרגה זו אינה מאומתת",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50530",
-       "published_at": "2026-12-17T17:10:22+00:00"
+       "url": "https://tass.com/emergencies/2237555",
+       "published_at": "2026-12-18T09:07:28+00:00"
       }
      ],
      "places": [
       {
-       "name": "הים השחור",
-       "lat": 43.8728,
-       "lon": 33.9938
+       "name": "לוהנסק, אוקראינה",
+       "lat": 48.5717,
+       "lon": 39.2973
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12180940-03",
+     "title": "הרוג ופצועים בתקיפות רוסיות במחוז חרקוב",
+     "summary": "הרשויות באוקראינה דיווחו כי אדם אחד נהרג ושניים נוספים נפצעו בהפצצות רוסיות שפגעו בעיר חרקוב וביישובים סמוכים במהלך היממה האחרונה.",
+     "axis": "russia_ukraine",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-18T08:25:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-18T08:25:00+00:00",
+     "last_update_at": "2026-12-18T08:25:00+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_ukrinform",
+       "url": "https://www.ukrinform.net/rubric-ato/4196599-one-killed-two-injured-in-russian-attacks-on-kharkiv-region-over-past-day.html",
+       "published_at": "2026-12-18T08:25:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "חרקוב, אוקראינה",
+       "lat": 49.9923,
+       "lon": 36.231
       }
      ]
     }
@@ -293,88 +291,24 @@ window.DB.war_brief = {
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12180140-01",
-     "title": "כוחות ממשלת תימן תקפו עמדות חות'יות במערב תעז",
-     "summary": "מטוסי קרב של צבא ממשלת תימן הפציצו יעדים של החות'ים באזורי סילת אל-קסארה וגבעת אל-מידאן ממערב לעיר תעז.",
-     "axis": "yemen",
+     "id": "YEMEN-12180940-01",
+     "title": "המשך קרבות עזים במחוז תעז",
+     "summary": "דיווח על עימותים צבאיים נרחבים הנמשכים בין כוחות ממשלת תימן לבין החות'ים באזור הדרום-מזרחי של מחוז תעז.",
+     "axis": "yemen_internal",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-17T23:19:30+00:00",
-     "last_update_at": "2026-12-17T23:19:30+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-attack-houthis-west-taiz",
-       "published_at": "2026-12-17T23:19:30+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "תעז, תימן",
-       "lat": 13.5752,
-       "lon": 44.0215
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12180140-02",
-     "title": "הקואליציה בהובלת סעודיה יירטה שני כטב\"מים חות'יים ששוגרו לעבר ריאד",
-     "summary": "כוחות הקואליציה יירטו והשמידו שני כלי טיס בלתי מאוישים ששיגרו החות'ים לעבר אזור הבירה הסעודית.",
-     "axis": "yemen",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-17T16:53:14+00:00",
-     "last_update_at": "2026-12-17T17:10:27+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-two-houthi-drones-targeting-0",
-       "published_at": "2026-12-17T17:10:27+00:00"
-      },
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/157920",
-       "published_at": "2026-12-17T16:53:14+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ריאד, סעודיה",
-       "lat": 24.6389,
-       "lon": 46.716
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12180140-03",
-     "title": "נציב זכויות האדם של האו\"ם התריע מאסון הומניטרי בתעז הנצורה",
-     "summary": "באו\"ם הזהירו מפני החרפה קריטית במצב האזרחים בעיר תעז, בעקבות המצור והחסימה של נתיבי האספקה בידי החות'ים מאז אוקטובר.",
-     "axis": "yemen",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-17T00:00:00+00:00",
+     "occurred_at": "2026-12-18T07:32:10+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-17T18:57:51+00:00",
-     "last_update_at": "2026-12-17T18:57:51+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-18T07:32:10+00:00",
+     "last_update_at": "2026-12-18T07:32:10+00:00",
+     "what_is_not_verified": "פרטי הנפגעים, שליטה בקרקע ותמונת המצב המדויקת אינם מפורטים ומאומתים.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/un-rights-chief-warns-humanitarian-catastrophe-taiz",
-       "published_at": "2026-12-17T18:57:51+00:00"
+       "source_root_id": "or_the_new_arab",
+       "url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz",
+       "published_at": "2026-12-18T07:32:10+00:00"
       }
      ],
      "places": [
