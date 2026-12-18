@@ -1,0 +1,347 @@
+{
+ "status": "draft",
+ "received_sha256_12": "cbda5a10dd5e",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "verified": 1,
+   "initial": 4,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-18T06:02:09+00:00",
+  "window": {
+   "from": "2026-12-17T06:02:09+00:00",
+   "to": "2026-12-18T06:02:09+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612180602"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת במתיחות סביב תקרית ירי בשוגג של צה\"ל בדרום שבה נפגעו אנשי או\"ם נפאלים, שהובילה להשעיית הירי הארטילרי הישראלי ולגינויים בינלאומיים. במקביל, לבנון חווה לחץ פנימי ומשבר מתמשך סביב פעילות חזבאללה, חסימת אתרי אשפה, והתמודדות המדינה עם נוכחות הארגון מול דרישות בינלאומיות וממשלתיות.",
+  "fronts": [
+   {
+    "name": "החזית הסורית",
+    "status": "פעיל במתח בעקבות פגיעה בכוח האו\"ם והשעיית הירי של צה\"ל"
+   },
+   {
+    "name": "החזית הלבנונית",
+    "status": "מתיחות פוליטית וציבורית, הפגנות חזבאללה ומשבר פסולת בביירות"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12180602-01",
+    "title": "פגיעה קטלנית בכוח האו\"ם בסוריה",
+    "summary": "פגז ארטילריה ששוגר על ידי כוח צה\"ל בדרום סוריה סטה ממסלולו ופגע במוצב של כוח האו\"ם, מה שהביא למותם של ארבעה חיילים נפאלים ולפציעתם של אחרים.",
+    "axis": "הגזרה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T04:43:02+00:00",
+    "last_update_at": "2026-12-17T19:49:17+00:00",
+    "what_is_not_verified": "האם טעות האנוש נבעה אך ורק מכמות חומר נפץ הודף שאינה תואמת",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_226ce6519b0b7e70",
+      "url": "https://www.ynet.co.il/news/article/s10u721111qe",
+      "published_at": "2026-12-17T19:49:17+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_226ce6519b0b7e70",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-strongly-condemns-killing-peacekeepers-syria",
+      "published_at": "2026-12-17T19:31:17+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "fh_226ce6519b0b7e70",
+      "url": "https://www.walla.co.il/news/military/383966569",
+      "published_at": "2026-12-17T17:17:11+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_226ce6519b0b7e70",
+      "url": "https://www.newarab.com/news/syria-says-israel-threatens-regional-stability-after-un-attacks",
+      "published_at": "2026-12-17T16:35:17+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_226ce6519b0b7e70",
+      "url": "https://www.al-monitor.com/originals/2026/12/un-chief-strongly-condemns-killing-peacekeepers-syria",
+      "published_at": "2026-12-17T16:30:23+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "fh_2436b6124ec87b7f",
+      "url": "https://www.walla.co.il/news/military/383966434",
+      "published_at": "2026-12-17T07:00:57+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_226ce6519b0b7e70",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T04:43:02+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום סוריה",
+      "lat": 35.9664,
+      "lon": 40.8012
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12180602-02",
+    "title": "השעיית ירי ארטילרי ומרגמות בפיקוד הצפון",
+    "summary": "מפקד פיקוד הצפון הורה לעצור את כל ירי הפגזים והמרגמות עד להשלמת תחקיר האירוע שבו נהרגו אנשי האו\"ם.",
+    "axis": "הגזרה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T07:00:57+00:00",
+    "last_update_at": "2026-12-17T07:00:57+00:00",
+    "what_is_not_verified": "מתי יחודש הירי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "fh_2436b6124ec87b7f",
+      "url": "https://www.walla.co.il/news/military/383966434",
+      "published_at": "2026-12-17T07:00:57+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12180602-03",
+    "title": "ניסוי מערכת הנעה רקטית בישראל",
+    "summary": "בוצע ניסוי שיגור של מערכת הנעה רקטית מבסיס במרכז הארץ, אשר יצר שובל נראה בשמי ישראל, לבנון וקפריסין.",
+    "axis": "הגזרה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T04:43:34+00:00",
+    "last_update_at": "2026-12-18T04:43:34+00:00",
+    "what_is_not_verified": "הפרטים המלאים על יכולות המערכת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_4ccb5cd1259416f9",
+      "url": "https://www.ynet.co.il/news/article/ryr500nfwql",
+      "published_at": "2026-12-18T04:43:34+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12180602-04",
+    "title": "הנחת אבן פינה לבא\"ח 7 ברמת הגולן",
+    "summary": "הונחה אבן הפינה להקמת בסיס אימונים חטיבתי חדש של חיל השריון במחנה קצביה שברמת הגולן.",
+    "axis": "הגזרה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T04:05:26+00:00",
+    "last_update_at": "2026-12-17T06:02:09+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "fh_939e7ffafe6fe5ee",
+      "url": "https://www.walla.co.il/news/military/383966387",
+      "published_at": "2026-12-17T04:05:26+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12180602-05",
+    "title": "מחאות חזבאללה ומשבר אשפה בביירות",
+    "summary": "פעילי חזבאללה חסמו את אתר השלכת הפסולת של ביירות, מה שהוביל להיערמות אשפה ברחובות העיר לצד פעילות מחאה פוליטית של הארגון נגד החלטות הממשלה.",
+    "axis": "הגזרה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T08:08:54+00:00",
+    "last_update_at": "2026-12-17T18:42:10+00:00",
+    "what_is_not_verified": "האם תתקיים פעולה צבאית נרחבת יותר מטעם חזבאללה בימים הקרובים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/164212/",
+      "published_at": "2026-12-17T18:42:10+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135411",
+      "published_at": "2026-12-17T08:15:01+00:00"
+     },
+     {
+      "source_id": "src_alma",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://israel-alma.org/between-political-pressure-and-armed-confrontation-hezbollahs-strategy-in-lebanons-internal-crisis-and-the-potential-escalation-ladder/",
+      "published_at": "2026-12-17T08:08:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12180602-06",
+    "title": "הריסת בית ספר ציבורי בדרום לבנון",
+    "summary": "דווח על ידי שר החינוך הלבנוני כי ישראל הרסה בית ספר ציבורי בדרום לבנון.",
+    "axis": "הגזרה הצפונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T17:07:24+00:00",
+    "last_update_at": "2026-12-17T17:07:24+00:00",
+    "what_is_not_verified": "הנסיבות המדויקות של ההריסה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/-israel-demolishes-public-school-in-southern-lebanon/4163070",
+      "published_at": "2026-12-17T17:07:24+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום לבנון",
+      "lat": 33.2481,
+      "lon": 35.5119
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "ההערכות המודיעיניות על הכנת חזבאללה לפעולה גדולה בימים הקרובים",
+   "היקף הנזק המדויק מפיצוץ הפגז במוצב האו\"ם בסוריה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3641,
+    "unit": "ILS",
+    "change_pct": -0.43,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-17T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "תחקור אירוע פגיעת הפגז באנשי האו\"ם בסוריה",
+     "עצירת ירי ארטילרי ומרגמות עד לסיום התחקיר"
+    ],
+    "inferred": [
+     "שמירת יכולת ההרתעה בגבול הצפון",
+     "מניעת הסלמה רחבה בעקבות תקריות מבצעיות בשוגג"
+    ],
+    "forecast": [
+     "הפקת לקחים מבצעיים בעקבות תחקיר פגיעת האו\"ם",
+     "המשך היערכות הגנתית והתקפית בגולן ובגבול לבנון"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "התנגדות להחלטות הממשלה נגד ההתנגדות והמאבק בפירוק נשק",
+     "קיום עצרת מרכזית בביירות נגד מה שמוגדר כחסות זרה"
+    ],
+    "inferred": [
+     "הפעלת לחץ פוליטי ואזרחי למניעת צעדים ריכוזיים של ממשלת לבנון",
+     "שימור תשתיות הארגון והשפעותיו הפוליטיות והצבאיות במדינה"
+    ],
+    "forecast": [
+     "המשך הפגנות ומחאות רחוב בביירות ודרום לבנון",
+     "החרפת העימות הפוליטי מול המוסדות הממשלתיים בלבנון"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/between-political-pressure-and-armed-confrontation-hezbollahs-strategy-in-lebanons-internal-crisis-and-the-potential-escalation-ladder/",
+    "accessed_at": "2026-12-18T06:02:09+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/164212/",
+    "accessed_at": "2026-12-18T06:02:09+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/un-chief-strongly-condemns-killing-peacekeepers-syria",
+    "accessed_at": "2026-12-18T06:02:09+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/-israel-demolishes-public-school-in-southern-lebanon/4163070",
+    "accessed_at": "2026-12-18T06:02:09+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-18T06:02:09+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-strongly-condemns-killing-peacekeepers-syria",
+    "accessed_at": "2026-12-18T06:02:09+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syria-says-israel-threatens-regional-stability-after-un-attacks",
+    "accessed_at": "2026-12-18T06:02:09+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135411",
+    "accessed_at": "2026-12-18T06:02:09+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383966387",
+    "accessed_at": "2026-12-18T06:02:09+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/ryr500nfwql",
+    "accessed_at": "2026-12-18T06:02:09+00:00"
+   }
+  ]
+ }
+}

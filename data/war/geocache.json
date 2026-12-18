@@ -681,6 +681,10 @@
 ],
 "bekaa valley, lebanon": null,
 "bekaa, lebanon": null,
+"belarus-ukraine border": [
+51.5082,
+23.6178
+],
 "belgorod oblast, russia": null,
 "belgorod region, russia": [
 50.5966,
@@ -819,6 +823,10 @@
 "bucha, ukraine": [
 50.5503,
 30.2107
+],
+"bucharest, romania": [
+44.4361,
+26.1027
 ],
 "budapest, hungary": [
 47.4979,
@@ -1785,6 +1793,7 @@
 47.8756,
 37.3456
 ],
+"katzbia camp, golan heights": null,
 "kerch strait, crimea": [
 45.281,
 36.5492

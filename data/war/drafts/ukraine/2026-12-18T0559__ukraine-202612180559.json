@@ -1,0 +1,479 @@
+{
+ "status": "draft",
+ "received_sha256_12": "c541419bd2c1",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "shared_root": 3,
+   "initial": 7
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-18T05:59:59+00:00",
+  "window": {
+   "from": "2026-12-17T05:59:59+00:00",
+   "to": "2026-12-18T05:59:59+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612180559"
+  },
+  "summary": "העימות הצבאי בין אוקראינה לרוסיה ממשיך להתרחב באמצעות מהלומות עומק הדדיות, הכוללות תקיפות אוקראיניות נרחבות נגד תשתיות קריטיות ומפעלי חימוש בקרים ובעומק רוסיה לצד מתקפות כטב\"מים רוסיות בערים אוקראיניות. בחזית היבשתית נמשכים מאמצי בלימה וטיהור במחוז דונצק, במקביל למאמצים דיפלומטיים נקודתיים כדוגמת עסקת חילופי שבויים רחבת היקף. במקביל, הזירה הבינלאומית מלווה בהחרפת הסנקציות האירופיות ובחשיפת פעולות חבלה ומודיעין רוסיות ברחבי מדינות היבשת.",
+  "fronts": [
+   {
+    "name": "חזית חצי האי קרים ומצר קרץ'",
+    "status": "מתקפות אוקראיניות משולבות באמצעות טילים וכטב\"מים לעבר גשר קרים ושיבוש תנועת הרכבות"
+   },
+   {
+    "name": "חזית מחוז דונצק (ציר דוברופיליה)",
+    "status": "פעולות טיהור של הצבא האוקראיני נגד כוחות רוסיים שהסתננו לעיר, לצד לחץ רוסי מדרום"
+   },
+   {
+    "name": "חזית העורף האוקראיני (דניפרו וזפוריז'יה)",
+    "status": "תקיפות כטב\"מים רוסיים ופגיעות באזרחים, אנשי חילוץ ומבנים אזרחיים"
+   },
+   {
+    "name": "עורף התעשייה הצבאית ברוסיה",
+    "status": "פגיעות אוקראיניות באמצעות טילי שיוט במפעלים אסטרטגיים לייצור דלק רקטי ותשתיות נפט"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12180559-01",
+    "title": "מתקפת כטב\"מים וטילים לעבר גשר קרים וחצי האי קרים",
+    "summary": "כטב\"מים וטילים תקפו בחצי האי קרים ובאזור מצר קרץ', כאשר היעד המדווח היה גשר קרים. דווח על פגיעות בקשת גשר הרכבת ללא קריסתו, ותנועת הרכבות בין קרץ' לטמאן הושעתה זמנית.",
+    "axis": "חצי האי קרים / גשר קרים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T02:01:12+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T02:01:12+00:00",
+    "last_update_at": "2026-12-18T05:39:00+00:00",
+    "what_is_not_verified": "היקף הפגיעות המדויק בגשר קרים, סוגי הטילים ששוגרו בפועל, ואין אישור רשמי כולל לאירוע.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4196547-explosions-reported-in-crimea-as-missiles-and-drones-again-target-kerch-bridge.html",
+      "published_at": "2026-12-18T05:39:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068297/",
+      "published_at": "2026-12-18T05:32:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068294/",
+      "published_at": "2026-12-18T03:41:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50546",
+      "published_at": "2026-12-18T02:25:58+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+      "published_at": "2026-12-18T02:01:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קרץ', קרים",
+      "lat": 45.3563,
+      "lon": 36.4671
+     },
+     {
+      "name": "טמאן, רוסיה",
+      "lat": 45.2159,
+      "lon": 36.7191
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12180559-02",
+    "title": "עסקת חילופי שבויים בהיקף של כ-3,400 בני אדם בגבול בלארוס-אוקראינה",
+    "summary": "השליחים סטיב ויטקוף וג'ארד קושנר פיקחו על חילופי שבויים בתיווך אמריקאי של כ-3,400 שבויים אוקראינים ורוסים בגבול בלארוס-אוקראינה.",
+    "axis": "דיפלומטיה / שבויים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T05:00:03+00:00",
+    "last_update_at": "2026-12-18T05:00:03+00:00",
+    "what_is_not_verified": "פירוט מדויק של יחסי הכוחות או השיוך של כל אחד מהשבויים המוחלפים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+      "published_at": "2026-12-18T05:00:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "גבול בלארוס-אוקראינה",
+      "lat": 51.5082,
+      "lon": 23.6178
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12180559-03",
+    "title": "חשיפת איש צבא החשוד בריגול לטובת רוסיה במחוז חרקוב",
+    "summary": "שירות הביטחון של אוקראינה חשף חייל במחוז חרקוב החשוד בהעברת מידע על יחידות צבאיות לידי שירותי המודיעין הרוסיים והכוונת אש לעבר כוחותיו.",
+    "axis": "מחוז חרקוב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T02:25:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T02:25:00+00:00",
+    "last_update_at": "2026-12-18T02:25:00+00:00",
+    "what_is_not_verified": "זהות החשוד וההיקף המלא של הנזק שנגרם מפעולותיו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_sbu",
+      "url": "https://www.ukrinform.net/rubric-ato/4196341-serviceman-detained-in-kharkiv-region-on-suspicion-of-directing-fire-at-his-units-positions.html",
+      "published_at": "2026-12-18T02:25:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12180559-04",
+    "title": "תקיפה אוקראינית בליפצק שברוסיה",
+    "summary": "דווח על מתקפה אוקראינית שכוונה לעבר העיר ליפצק בשטח הפדרציה הרוסית.",
+    "axis": "עורף רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T20:40:43+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T20:40:43+00:00",
+    "last_update_at": "2026-12-17T20:40:43+00:00",
+    "what_is_not_verified": "אמצעי הלחימה ששימשו לתקיפה, המטרות המדויקות בליפצק ונזקים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50537",
+      "published_at": "2026-12-17T20:40:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ליפצק, רוסיה",
+      "lat": 52.6051,
+      "lon": 39.5964
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12180559-05",
+    "title": "טיהור כוחות רוסיים שהסתננו לעיר דוברופיליה",
+    "summary": "מפקד רגימנט התקיפה 425 האוקראיני דיווח כי כוחותיו טיהרו כ-50 עד 70 חיילים רוסים שהסתננו בקבוצות קטנות לעיר דוברופיליה במחוז דונצק במשך למעלה מחודשיים.",
+    "axis": "חזית דונצק / דוברופיליה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T20:32:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T20:32:00+00:00",
+    "last_update_at": "2026-12-17T20:32:00+00:00",
+    "what_is_not_verified": "המספר המדויק של החיילים הרוסים שנכנסו לעיר ומספר האבדות בלחימה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_179f7de74a934248",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068284/",
+      "published_at": "2026-12-17T20:32:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוברופיליה, מחוז דונצק, אוקראינה",
+      "lat": 48.4683,
+      "lon": 37.0903
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12180559-06",
+    "title": "פגיעת כטב\"מים רוסיים בעיר דניפרו ופציעת אזרחים",
+    "summary": "מתקפת כטב\"מים רוסית בדניפרו הביאה לפציעת לפחות שלושה בני אדם, גרימת שריפה בחניון כלי רכב ופגיעה במבנה כנסייה ובמבני משרדים.",
+    "axis": "עורף אוקראינה / מחוז דניפרופטרובסק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T20:16:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T20:16:00+00:00",
+    "last_update_at": "2026-12-17T20:16:00+00:00",
+    "what_is_not_verified": "מצב הפצועים המלא וסוגי החימוש המדויקים ששימשו לתקיפה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068280/",
+      "published_at": "2026-12-17T20:16:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דניפרו, אוקראינה",
+      "lat": 51.5567,
+      "lon": 30.6122
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12180559-07",
+    "title": "תקיפה אוקראינית ארוכת-טווח במפעל אבק שריפה בפרם",
+    "summary": "שבעה טילי שיוט מדגם פלמינגו שוגרו על ידי אוקראינה למרחק של 2,185 ק\"מ ופגעו במפעל אבק שריפה בפרם המייצר דלק רקטי מוצק, אדם אחד נהרג ושבעה נפצעו.",
+    "axis": "עורף רוסיה / הרי אוראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T19:26:34+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T19:26:34+00:00",
+    "last_update_at": "2026-12-17T19:26:34+00:00",
+    "what_is_not_verified": "אישור בלתי תלוי של מרחק הטיסה שנטען על ידי היצרנית והיקף הנזק התעשייתי המלא.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135442",
+      "published_at": "2026-12-17T19:26:34+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פרם, רוסיה",
+      "lat": 58.0109,
+      "lon": 56.2319
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12180559-08",
+    "title": "אישור חבילת הסנקציות ה-22 של האיחוד האירופי נגד רוסיה",
+    "summary": "האיחוד האירופי אישר את חבילת הסנקציות ה-22, הכוללת שלילת אשרות תייר ממשתתפי הפלישה, סנקציות על בנקים נוספים, צעדים נגד צי הצללים והגבלות על ספורטאים.",
+    "axis": "סנקציות בינלאומיות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T14:54:44+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T14:54:44+00:00",
+    "last_update_at": "2026-12-17T19:06:38+00:00",
+    "what_is_not_verified": "מועד כניסתן המלא לתוקף של כלל ההגבלות על המוסדות הפיננסיים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/17/russians-who-took-part-in-the-invasion-of-ukraine-can-no-longer-get-eu-tourist-visas-under-the-bloc-s-new-sanctions-package",
+      "published_at": "2026-12-17T19:06:38+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "published_at": "2026-12-17T14:54:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסל, בלגיה",
+      "lat": 50.8467,
+      "lon": 4.3525
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12180559-09",
+    "title": "שיחה ראשונה בין נשיא אוקראינה לראש ממשלת ישראל",
+    "summary": "נשיא אוקראינה ולודימיר זלנסקי קיים שיחה ראשונה עם ראש ממשלת ישראל גדי איזנקוט, דן עמו בשיתוף פעולה ביטחוני והזמין אותו לביקור רשמי באוקראינה.",
+    "axis": "דיפלומטיה בינלאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T18:33:22+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T18:33:22+00:00",
+    "last_update_at": "2026-12-17T19:24:00+00:00",
+    "what_is_not_verified": "מועד הביקור המתוכנן ותוכן ההסכמות הביטחוניות הספציפיות אם סוכמו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22091802",
+      "published_at": "2026-12-17T19:24:00+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135441",
+      "published_at": "2026-12-17T19:10:18+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50533",
+      "published_at": "2026-12-17T18:33:22+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12180559-10",
+    "title": "חשיפת ניסיונות ריגול וחבלה רוסיים ברומניה",
+    "summary": "משרד ההגנה של רומניה דיווח על חשיפת ניסיונות חבלה ואיסוף מידע מונחים מרוסיה נגד בסיס חיל האוויר מיכאיל קוגלניצ'אנו ומתקני אנרגיה ותעשייה ביטחונית.",
+    "axis": "חבלה וריגול באירופה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T19:27:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T19:27:00+00:00",
+    "last_update_at": "2026-12-17T19:27:00+00:00",
+    "what_is_not_verified": "זהות המפעילים הישירים ברוסיה ומספר המעורבים שנעצרו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068276/",
+      "published_at": "2026-12-17T19:27:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בוקרשט, רומניה",
+      "lat": 44.4361,
+      "lon": 26.1027
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת יצרנית הטילים האוקראינית על טווח שיא של 2,185 ק\"מ של טילי פלמינגו",
+   "מידת הנזק הממשית שנגרמה לקשת גשר קרים בתקיפה הלילית",
+   "מספר האבדות והנפגעים המלא בהסתננות הרוסית לעיר דוברופיליה",
+   "הטענה לפיה הפיצוץ במפעל בסרביה קשור למשלוח חומרי נפץ המיועדים לאוקראינה"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0711,
+    "unit": "USD",
+    "change_pct": 0.07,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-17T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "שלילת דחיית המשא ומתן המדיני לאביב ודרישה לדה-הסלמה אמיתית מצד רוסיה",
+     "הרחבת שיתוף הפעולה הביטחוני עם מדינות שונות ופיתוח מערכי ההגנה העצמאיים"
+    ],
+    "inferred": [
+     "פגיעה שיטתית בקווי האספקה הלוגיסטיים של הצבא הרוסי בקרים ושיבוש גשר קרים",
+     "פגיעה ביכולת ייצור החימוש הרוסית בעומק המדינה באמצעות נשק ארוך-טווח"
+    ],
+    "forecast": [
+     "המשך מיקוד התקיפות בגשר קרים עד להשבתתו המוחלטת",
+     "הגברת הלחץ הבינלאומי להעמקת הסנקציות והרחבת הסיוע הצבאי האירופי"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "המשך הלחימה והכחשת הגדרת הפעולות כפלישה בשיח מול מנהיגים בינלאומיים",
+     "הצגת הממשל באוקראינה כקיצוני והפצת חומרים בנושא לציבור הבינלאומי"
+    ],
+    "inferred": [
+     "התשה מתמשכת של העורף האוקראיני ותשתיותיו באמצעות מתקפות כטב\"מים",
+     "הפעלת רשתות חבלה ואיסוף מידע במדינות אירופה לשיבוש שרשראות אספקה ביטחוניות"
+    ],
+    "forecast": [
+     "המשך הגדלת תקציבי הביטחון ורכש הצבא חרף שחיקה כלכלית פנימית",
+     "החרפת פעולות הריגול והשיבוש במדינות הגובלות באזור העימות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+    "accessed_at": "2026-12-18T05:59:59+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22091802",
+    "accessed_at": "2026-12-18T05:59:59+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+    "accessed_at": "2026-12-18T05:59:59+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/17/russians-who-took-part-in-the-invasion-of-ukraine-can-no-longer-get-eu-tourist-visas-under-the-bloc-s-new-sanctions-package",
+    "accessed_at": "2026-12-18T05:59:59+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068276/",
+    "accessed_at": "2026-12-18T05:59:59+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135441",
+    "accessed_at": "2026-12-18T05:59:59+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50533",
+    "accessed_at": "2026-12-18T05:59:59+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4196341-serviceman-detained-in-kharkiv-region-on-suspicion-of-directing-fire-at-his-units-positions.html",
+    "accessed_at": "2026-12-18T05:59:59+00:00"
+   }
+  ]
+ }
+}

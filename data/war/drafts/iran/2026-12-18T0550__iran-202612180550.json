@@ -1,0 +1,453 @@
+{
+ "status": "draft",
+ "received_sha256_12": "876002d29353",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "shared_root": 4,
+   "initial": 5,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-18T05:50:30+00:00",
+  "window": {
+   "from": "2026-12-17T05:50:30+00:00",
+   "to": "2026-12-18T05:50:30+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "iran-202612180550"
+  },
+  "summary": "העימות הצבאי בין איראן לבין ארצות הברית וישראל מתמקד במערכה ימית נרחבת ובמצור כלכלי וחנק אנרגטי על טהראן. חילופי מהלומות כבדים נרשמים במצר הורמוז עם פגיעה במכליות נפט, הטמנת מוקשים ויירוט כלי טיס, בעוד ישראל וארצות הברית מהדקות את התיאום הביטחוני לקראת השלבים הבאים. במקביל, המאמצים הדיפלומטיים לפתרון הסכסוך תקועים, ואיראן מאיימת להרחיב את טווח פעולות התגמול שלה אל מחוץ לאזור.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ",
+    "status": "הסלמה חריפה הכוללת פגיעה יומיומית במכליות, מיקוש נתיבי שיט ויירוט כלי טיס"
+   },
+   {
+    "name": "זירת הפנים באיראן",
+    "status": "שחיקה כלכלית, נזק כבד למתקני ביטחון ומשבר אנרגיה חריף בעקבות המצור והתקיפות"
+   },
+   {
+    "name": "הציר המדיני ארה\"ב-ישראל",
+    "status": "היערכות לפסגה משותפת לתיאום המשך הלחימה והסדרי הרכש מול איראן"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12180550-01",
+    "title": "פגיעות במכליות נפט במצר הורמוז",
+    "summary": "לפחות שמונה מכליות נפט נפגעו בתוך יממה במסגרת תקיפות במהלך העימות הימי, בין היתר מפיצוצים בעת העברת נפט וממוקש ימי ממזרח למצר הורמוז.",
+    "axis": "איראן - ארה\"ב וישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T10:17:40+00:00",
+    "last_update_at": "2026-12-18T00:00:00+00:00",
+    "what_is_not_verified": "היקף הפגיעות המדויק ומספר כלי השיט הכולל שנפגעו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "published_at": "2026-12-18T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say",
+      "published_at": "2026-12-17T15:46:30+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86352688/Two-tankers-explode-in-Strait-of-Hormuz-during-ship-to-ship-transfer",
+      "published_at": "2026-12-17T13:09:32+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86352563/Tanker-catches-fire-after-hitting-naval-mine-east-of-Strait-of",
+      "published_at": "2026-12-17T10:17:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12180550-02",
+    "title": "הנחת מוקשים ימיים במצר הורמוז בידי משמרות המהפכה",
+    "summary": "משמרות המהפכה ממקמים מוקשים ימיים בנתיבי השיט במצר הורמוז.",
+    "axis": "איראן - ארה\"ב וישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T21:15:03+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T21:15:03+00:00",
+    "last_update_at": "2026-12-17T21:15:03+00:00",
+    "what_is_not_verified": "היקף פריסת המוקשים ואימות עצמאי של הפעילות בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50540",
+      "published_at": "2026-12-17T21:15:03+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12180550-03",
+    "title": "הפלת כלי טיס בלתי מאויש אמריקני מדגם MQM-170",
+    "summary": "מערך ההגנה האווירית של צבא איראן הפיל כלי טיס מאויש מרחוק של ארצות הברית דרומית לאי קשם באמצעות לוחמה אלקטרונית.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T13:53:59+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T13:53:59+00:00",
+    "last_update_at": "2026-12-17T13:53:59+00:00",
+    "what_is_not_verified": "אישור אמריקני רשמי על אובדן כלי הטיס",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86352691/Iran-s-Army-shoots-down-enemy-s-MQM-170-drone",
+      "published_at": "2026-12-17T13:53:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "האי קשם, איראן",
+      "lat": 26.7687,
+      "lon": 55.8477
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12180550-04",
+    "title": "חשיפת נשק בלתי מאויש ואיומים בהרחבת העימות מצד איראן",
+    "summary": "איראן הציגה גרסה בעלת בינה מלאכותית של כלי הטיס התוקף אראש-2 והזהירה כי תגובתה הצבאית עלולה לפעול מעבר לגבולות המזרח התיכון.",
+    "axis": "איראן - ארה\"ב וישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T12:26:35+00:00",
+    "last_update_at": "2026-12-17T15:42:58+00:00",
+    "what_is_not_verified": "רמת הפיתוח המבצעי של מערכת הבינה המלאכותית בכלי הטיס",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-retaliation-could-extend-beyond-middle-east-it-unveils-ai",
+      "published_at": "2026-12-17T15:42:58+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86352655/Iran-s-Army-increasingly-ready-for-war-beyond-region-Spokesperson",
+      "published_at": "2026-12-17T12:26:35+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12180550-05",
+    "title": "הצהרת שר החוץ האיראני על היעדר משא ומתן רציני עם ארה\"ב",
+    "summary": "שר החוץ של איראן מסר כי הוחלפו מסרים מול וושינגטון אך אין מגעים רציניים, ואיים בהקשחת תנאי טהראן אם יימשך המצור הימי האמריקני.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T20:46:18+00:00",
+    "last_update_at": "2026-12-17T20:46:30+00:00",
+    "what_is_not_verified": "תוכן המסרים שהוחלפו בין הצדדים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-serious-negotiation-process-us-underway",
+      "published_at": "2026-12-17T20:46:30+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-there-no-serious-negotiation-process-us-underway",
+      "published_at": "2026-12-17T20:46:18+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12180550-06",
+    "title": "יוזמה דיפלומטית בריטית להרגעת הלחימה הימית במצר הורמוז",
+    "summary": "שר החוץ של בריטניה יוצא לשיחות בברלין מול גורמים מאירופה ומהמזרח התיכון במטרה לפעול לסיום העימות ולהשבת חופש השיט במצר הורמוז.",
+    "axis": "איראן - מדינות המערב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T00:46:27+00:00",
+    "last_update_at": "2026-12-18T00:46:27+00:00",
+    "what_is_not_verified": "עמדות הצדדים הנוספים בשיחות וסיכויי הצלחת היוזמה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/britains-miliband-visit-berlin-iran-talks",
+      "published_at": "2026-12-18T00:46:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ברלין, גרמניה",
+      "lat": 52.5174,
+      "lon": 13.3951
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12180550-07",
+    "title": "נזק כבד למתקני ביטחון ושלטון בטהראן בעקבות תקיפות",
+    "summary": "ניתוח תצלומי לוויין מצביע על הרס של למעלה מארבעים אחוזים משטחם הבנוי של עשרים וארבעה אתרי ביטחון וצבא בטהראן עקב תקיפות אמריקניות וישראליות.",
+    "axis": "איראן - ארה\"ב וישראל",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T19:59:14+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-17T19:59:14+00:00",
+    "last_update_at": "2026-12-17T19:59:14+00:00",
+    "what_is_not_verified": "תאריכי התקיפות המדויקים שגרמו לכל פגיעה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "fh_3c3035a1744ef565",
+      "url": "https://exclusive.iranintl.com/iran-repression-sites-satellite-images-en",
+      "published_at": "2026-12-17T19:59:14+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12180550-08",
+    "title": "היערכות לפגישת ראש ממשלת ישראל עם נשיא ארצות הברית",
+    "summary": "ראש ממשלת ישראל גדי איזנקוט צפוי להמריא לוושינגטון לפגישה עם דונלד טראמפ לדיון בסוגיות ביטחוניות, ובמרכזן האיום מצד איראן ותיאום צבאי.",
+    "axis": "ישראל - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T20:40:40+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T20:40:40+00:00",
+    "last_update_at": "2026-12-18T04:00:00+00:00",
+    "what_is_not_verified": "ההחלטות שיתקבלו בפגישה ועתיד עסקאות הרכש הביטחוני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383966568",
+      "published_at": "2026-12-18T04:00:00+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/88n39f01g",
+      "published_at": "2026-12-17T22:00:00+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22092157",
+      "published_at": "2026-12-17T20:40:40+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12180550-09",
+    "title": "אישור חמאס בדבר המשך קבלת סיוע כספי מאיראן",
+    "summary": "בכיר חמאס באסם נעים הצהיר כי הארגון מוסיף לקבל מימון כספי שוטף מאיראן.",
+    "axis": "איראן - ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T06:29:01+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T06:29:01+00:00",
+    "last_update_at": "2026-12-17T06:29:01+00:00",
+    "what_is_not_verified": "היקף הכספים המועברים וצירי ההעברה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135401",
+      "published_at": "2026-12-17T06:29:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12180550-10",
+    "title": "מצוקת אנרגיה והשבתת מוסדות אקדמיים באיראן",
+    "summary": "ממשלת איראן הורתה על העברת הלימודים בכלל האוניברסיטאות למתכונת מקוונת עקב מחסור חמור במקורות אנרגיה.",
+    "axis": "איראן - ארה\"ב וישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-17T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-17T17:21:43+00:00",
+    "last_update_at": "2026-12-17T17:21:43+00:00",
+    "what_is_not_verified": "משך הזמן שבו תימשך ההשבתה של הפעילות הפיזית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-moves-all-university-classes-online-amid-energy-shortages",
+      "published_at": "2026-12-17T17:21:43+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת צבא איראן בנוגע להפלת כלי טיס בלתי מאויש אמריקני מדגם MQM-170",
+   "הדיווח הבלתי רשמי על הטמנת מוקשים פעילה במצר הורמוז בידי משמרות המהפכה",
+   "היקף הנזק והזהות המדויקת של שמונה מכליות הנפט שנפגעו",
+   "פרטי וסכומי הסיוע הכספי השוטף שמעבירה איראן לחמאס"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3641,
+    "unit": "ILS",
+    "change_pct": -0.43,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-17T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "הצבת תנאים שבלעדיהם לא ייכון פתרון לסיום המלחמה מול ארצות הברית",
+     "תגובה נחרצת והרחבת טווח הפעולה הצבאית אל מעבר לגבולות המזרח התיכון אם יימשכו התקיפות",
+     "שימור הזכות המלאה להגן על הריבונות והשלמות הטריטוריאלית"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי עולמי באמצעות שיבוש תנועת הנפט במצר הורמוז כדי לאלץ את ארצות הברית להסיר את המצור הימי",
+     "המשך מימון ושימור שלוחות אזוריות כדי להעסיק את ישראל במספר חזיתות במקביל"
+    ],
+    "forecast": [
+     "המשך תקיפת כלי שיט מסחריים והנחת מוקשים ימיים ככל שיגבר הלחץ הכלכלי על המדינה",
+     "החרפת האיומים הצבאיים מחוץ לזירה האזורית והאצת השימוש במערכות בלתי מאוישות מתקדמות"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "המשך שותפות ביטחונית הדוקה עם ישראל וקידום אינטרסים משותפים"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי מקסימלי באמצעות מצור ימי וסנקציות כדי לכפות על טהראן הסכם לסיום המלחמה",
+     "פגיעה ממוקדת במנגנוני הביטחון והתעשייה הצבאית של המשטר האיראני כדי לפגוע ביכולותיו"
+    ],
+    "forecast": [
+     "המשך אכיפת המצור הימי בנתיבי הנפט תוך תגבור נוכחות כוחות באזור המפרץ",
+     "הידוק שיתוף הפעולה הצבאי והמבצעי עם ישראל בפגישות הדרג המדיני הקרובות"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "התמקדות באיום המרכזי הנשקף מצד איראן במקביל לזירות האחרות"
+    ],
+    "inferred": [
+     "רתימת הממשל האמריקני להמשך הפעילות ההתקפית מול איראן והסרת איומים בגבולות",
+     "קידום עסקאות רכש וסיוע ביטחוני חיוני להמשך ניהול המערכה הצבאית"
+    ],
+    "forecast": [
+     "תיאום מהלכים התקפיים משותפים מול המפקדה המרכזית של צבא ארצות הברית לקראת השלב הבא של המלחמה",
+     "המשך פגיעה בצירי האספקה והמימון שמזרימה איראן לארגוני החסות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+    "accessed_at": "2026-12-18T05:50:30+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/britains-miliband-visit-berlin-iran-talks",
+    "accessed_at": "2026-12-18T05:50:30+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://exclusive.iranintl.com/iran-repression-sites-satellite-images-en",
+    "accessed_at": "2026-12-18T05:50:30+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86352655/Iran-s-Army-increasingly-ready-for-war-beyond-region-Spokesperson",
+    "accessed_at": "2026-12-18T05:50:30+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22092157",
+    "accessed_at": "2026-12-18T05:50:30+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-moves-all-university-classes-online-amid-energy-shortages",
+    "accessed_at": "2026-12-18T05:50:30+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135401",
+    "accessed_at": "2026-12-18T05:50:30+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50540",
+    "accessed_at": "2026-12-18T05:50:30+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383966568",
+    "accessed_at": "2026-12-18T05:50:30+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/88n39f01g",
+    "accessed_at": "2026-12-18T05:50:30+00:00"
+   }
+  ]
+ }
+}
