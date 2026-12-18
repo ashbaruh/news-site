@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-18T13:17:22+00:00",
-  "fetched_at": "2026-12-18T13:17:22+00:00"
+  "checked_at": "2026-12-18T13:25:17+00:00",
+  "fetched_at": "2026-12-18T13:25:17+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-18T13:17:30+00:00",
-  "fetched_at": "2026-12-18T13:17:30+00:00"
+  "checked_at": "2026-12-18T13:25:24+00:00",
+  "fetched_at": "2026-12-18T13:25:24+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-18T13:17:31+00:00",
-  "fetched_at": "2026-12-18T13:17:31+00:00"
+  "checked_at": "2026-12-18T13:25:25+00:00",
+  "fetched_at": "2026-12-18T13:25:25+00:00"
  },
- "generated_at": "2026-12-18T13:17:31+00:00",
+ "generated_at": "2026-12-18T13:25:25+00:00",
  "globes": {
   "data": {
    "top": [
@@ -211,8 +211,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-18T13:17:23+00:00",
-  "fetched_at": "2026-12-18T13:17:23+00:00"
+  "checked_at": "2026-12-18T13:25:18+00:00",
+  "fetched_at": "2026-12-18T13:25:18+00:00"
  },
  "ifa": {
   "data": [
@@ -1856,8 +1856,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-18T13:17:24+00:00",
-  "fetched_at": "2026-12-18T13:17:24+00:00"
+  "checked_at": "2026-12-18T13:25:19+00:00",
+  "fetched_at": "2026-12-18T13:25:19+00:00"
  },
  "tv": {
   "data": [
@@ -2584,8 +2584,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-18T13:17:24+00:00",
-  "fetched_at": "2026-12-18T13:17:24+00:00"
+  "checked_at": "2026-12-18T13:25:19+00:00",
+  "fetched_at": "2026-12-18T13:25:19+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2738,8 +2738,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-18T13:17:24+00:00",
-  "fetched_at": "2026-12-18T13:17:24+00:00"
+  "checked_at": "2026-12-18T13:25:19+00:00",
+  "fetched_at": "2026-12-18T13:25:19+00:00"
  },
  "ai": {
   "data": {
@@ -2792,7 +2792,7 @@ window.DB.generated = {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 554,
+     "likes": 555,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -2840,8 +2840,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-18T13:17:29+00:00",
-  "fetched_at": "2026-12-18T13:17:29+00:00"
+  "checked_at": "2026-12-18T13:25:24+00:00",
+  "fetched_at": "2026-12-18T13:25:24+00:00"
  },
  "abroad": {
   "data": {
@@ -3183,8 +3183,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-18T13:17:27+00:00",
-  "fetched_at": "2026-12-18T13:17:27+00:00"
+  "checked_at": "2026-12-18T13:25:21+00:00",
+  "fetched_at": "2026-12-18T13:25:21+00:00"
  },
  "idf": {
   "data": [
@@ -3216,7 +3216,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-18T13:17:27+00:00",
+  "checked_at": "2026-12-18T13:25:21+00:00",
   "fetched_at": "2026-12-18T10:17:26+00:00"
  },
  "feed_health": {
@@ -3225,37 +3225,37 @@ window.DB.generated = {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-18T13:07:00+00:00",
-    "seen_at": "2026-12-18T13:17:31+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-18T12:10:00+00:00",
-    "seen_at": "2026-12-18T13:17:31+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-18T12:10:00+00:00",
-    "seen_at": "2026-12-18T13:17:31+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-18T08:00:00+00:00",
-    "seen_at": "2026-12-18T13:17:31+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-18T13:44:00+00:00",
-    "seen_at": "2026-12-18T13:17:31+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-18T13:27:00+00:00",
-    "seen_at": "2026-12-18T13:17:31+00:00",
+    "newest": "2026-12-18T14:23:00+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
@@ -3279,38 +3279,43 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-17T17:00:00+00:00",
-    "seen_at": "2026-12-18T13:17:31+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-18T10:27:42+00:00",
-    "seen_at": "2026-12-18T13:17:31+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-17T14:00:31+00:00",
-    "seen_at": "2026-12-18T13:17:31+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-18T13:13:07+00:00",
-    "seen_at": "2026-12-18T13:17:31+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-17T13:31:02+00:00",
-    "seen_at": "2026-12-18T12:17:42+00:00",
+    "newest": "2026-12-18T12:34:52+00:00",
+    "seen_at": "2026-12-18T13:25:25+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-18T13:17:31+00:00"
+  "checked_at": "2026-12-18T13:25:25+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "\"צעקו לי 'ברה ברה', פחדתי לקבל כדור בראש\": הרופא שהותקף בשל היותו ערבי",
+    "link": "https://www.walla.co.il/healthy/health-news/383966643",
+    "date": "2026-12-18T12:34:52+00:00"
+   },
    {
     "title": "הצלחה בניסוי לחיסון אישי לסרטן : מה זה אומר לגבי החולים?",
     "link": "https://www.walla.co.il/healthy/health-news/383966525",
@@ -3455,16 +3460,10 @@ window.DB.generated = {
     "title": "\"שלושה מקרים במשמרת\": החדר שמקבל נפגעים של פגיעה מינית",
     "link": "https://www.walla.co.il/healthy/health-news/383963457",
     "date": "2026-11-29T11:07:10+00:00"
-   },
-   {
-    "title": "כדור ההרזיה היומי ב-50% הנחה: הקופה הראשונה שתציע למבוטחיה",
-    "link": "https://www.walla.co.il/healthy/health-news/383963546",
-    "date": "2026-11-29T08:02:01+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-18T13:17:27+00:00",
-  "fetched_at": "2026-12-18T12:17:38+00:00"
+  "ok": true,
+  "checked_at": "2026-12-18T13:25:22+00:00",
+  "fetched_at": "2026-12-18T13:25:22+00:00"
  }
 };
