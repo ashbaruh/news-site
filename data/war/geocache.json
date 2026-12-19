@@ -189,6 +189,7 @@
 "al-damashqiya, lebanon": null,
 "al-dhabab, yemen": null,
 "al-dhale, yemen": null,
+"al-dimashqiya, lebanon": null,
 "al-eis, syria": null,
 "al-fityan, syria": null,
 "al-hamidiyah, syria": [
@@ -226,6 +227,10 @@
 35.6054
 ],
 "al-madariba, yemen": null,
+"al-madaya, jazan, saudi arabia": [
+16.7701,
+42.7311
+],
 "al-mansouri, lebanon": [
 33.1737,
 35.2111
@@ -771,6 +776,10 @@
 "black sea, bulgaria": [
 42.7088,
 27.7186
+],
+"black sea, romania": [
+45.6801,
+25.5868
 ],
 "black sea, ukraine": [
 44.6122,
@@ -1735,6 +1744,10 @@
 50.6041
 ],
 "jurf al sakhar, iraq": [
+32.8682,
+44.2159
+],
+"jurf al-nasr, iraq": [
 32.8682,
 44.2159
 ],
