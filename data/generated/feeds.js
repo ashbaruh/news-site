@@ -10,7 +10,7 @@ window.DB.generated = {
   },
   "ok": false,
   "error": "HTTP Error 404: Not Found",
-  "checked_at": "2026-12-19T08:17:44+00:00",
+  "checked_at": "2026-12-19T09:17:35+00:00",
   "fetched_at": "2026-12-19T05:17:26+00:00"
  },
  "animals": {
@@ -45,15 +45,15 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T08:17:53+00:00",
-  "fetched_at": "2026-12-19T08:17:53+00:00"
+  "checked_at": "2026-12-19T09:17:46+00:00",
+  "fetched_at": "2026-12-19T09:17:46+00:00"
  },
  "av_en": {
   "data": [
    {
     "title_en": "Our experts pick their top TV shows and films for home cinema testing",
-    "title_he": null,
-    "translated_by": null,
+    "title_he": "המומחים שלנו בוחרים את סדרות הטלוויזיה והסרטים המובילים שלהם לבדיקות קולנוע ביתי",
+    "translated_by": "mymemory",
     "link": "https://www.whathifi.com/streaming-entertainment/our-experts-pick-their-top-tv-shows-and-films-for-home-cinema-testing",
     "date": "2026-12-19T08:00:00+00:00"
    },
@@ -80,17 +80,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T08:17:55+00:00",
-  "fetched_at": "2026-12-19T08:17:55+00:00"
+  "checked_at": "2026-12-19T09:17:49+00:00",
+  "fetched_at": "2026-12-19T09:17:49+00:00"
  },
- "generated_at": "2026-12-19T08:17:55+00:00",
+ "generated_at": "2026-12-19T09:17:49+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "אל תדברו, אל תאכלו יחד: ההנחיה החדשה של קים ג'ונג און",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567920",
-     "date": "2026-12-19T06:00:00+00:00"
+     "title": "המנכ\"ל שחולם על הנפקה ואיבד הכל בשותפות על מסעדה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567664",
+     "date": "2026-12-19T08:30:00+00:00"
     },
     {
      "title": "התרעה חריגה ביו\"ש: צה\"ל הודיע שרמת הכוננות הועלתה",
@@ -212,8 +212,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-19T08:17:45+00:00",
-  "fetched_at": "2026-12-19T08:17:45+00:00"
+  "checked_at": "2026-12-19T09:17:36+00:00",
+  "fetched_at": "2026-12-19T09:17:36+00:00"
  },
  "ifa": {
   "data": [
@@ -1857,8 +1857,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T08:17:46+00:00",
-  "fetched_at": "2026-12-19T08:17:46+00:00"
+  "checked_at": "2026-12-19T09:17:37+00:00",
+  "fetched_at": "2026-12-19T09:17:37+00:00"
  },
  "tv": {
   "data": [
@@ -2718,8 +2718,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T08:17:47+00:00",
-  "fetched_at": "2026-12-19T08:17:47+00:00"
+  "checked_at": "2026-12-19T09:17:38+00:00",
+  "fetched_at": "2026-12-19T09:17:38+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2832,8 +2832,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-19T08:17:47+00:00",
-  "fetched_at": "2026-12-19T08:17:47+00:00"
+  "checked_at": "2026-12-19T09:17:38+00:00",
+  "fetched_at": "2026-12-19T09:17:38+00:00"
  },
  "ai": {
   "data": {
@@ -2848,27 +2848,23 @@ window.DB.generated = {
      "translated_by": "google"
     },
     {
-     "source": "OpenAI",
-     "link": "https://openai.com/index/human-oversight-of-ai-research",
-     "date": "2026-12-18T11:30:00+00:00",
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/openai-chatgpt-skydive-windows-free-plus-users/",
+     "date": "2026-12-19T09:07:28+00:00",
      "launch": false,
-     "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-     "title_he": "להישאר בעניינים: מדידת פיקוח אנושי על מחקר AI בתיווך סוכן",
-     "translated_by": "google"
+     "title": "זה היה מהיר: OpenAI משיקה את Skydive גם ל-Windows"
     }
    ],
-   "candidates": 7,
+   "candidates": 13,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind",
-    "גיקטיים"
+    "Anthropic"
    ],
    "tools": [
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 919,
+     "likes": 921,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2889,14 +2885,14 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 692,
+     "likes": 693,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "Ideogram 4.6",
      "desc_en": "Ideogram 4.6 text-to-image and iterative editing",
      "desc_he": "Ideogram 4.6 טקסט לתמונה ועריכה איטרטיבית",
-     "likes": 109,
+     "likes": 112,
      "link": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6"
     },
     {
@@ -2937,12 +2933,30 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-19T08:17:52+00:00",
-  "fetched_at": "2026-12-19T08:17:52+00:00"
+  "checked_at": "2026-12-19T09:17:45+00:00",
+  "fetched_at": "2026-12-19T09:17:45+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "ריאל מדריד רוצה להישאר במירוץ, רוי רביבו להימלט מהקו האדום",
+     "link": "https://sports.walla.co.il/item/3879983",
+     "date": "2026-12-19T09:32:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "רועי רביבו"
+     ]
+    },
+    {
+     "title": "הגיע עם שבעה דפים: המתקפה של מאמנו של חלאילי",
+     "link": "https://www.one.co.il/Article/542159.html?ref=rss",
+     "date": "2026-12-19T08:44:00+00:00",
+     "source": "ONE",
+     "players": [
+      "ענאן חלאילי"
+     ]
+    },
     {
      "title": "\"דני אבדיה מהשחקנים הטובים בעולם, אי אפשר להתווכח על זה\"",
      "link": "https://sports.walla.co.il/item/3879970",
@@ -3055,24 +3069,6 @@ window.DB.generated = {
      "title": "\"התגובות נגד גורן? טפשות וחוסר עקביות של השמאל הקטלאני\"",
      "link": "https://sports.walla.co.il/item/3879905",
      "date": "2026-12-18T09:10:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוריין גורן"
-     ]
-    },
-    {
-     "title": "אבדיה התרגל \"לספק מספרי אולסטאר\", העבר של מוראנט שוב צף",
-     "link": "https://sports.walla.co.il/item/3879899",
-     "date": "2026-12-18T08:00:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דני אבדיה"
-     ]
-    },
-    {
-     "title": "ברצלונה בעקבות ניצחון 12 ברציפות, גורן ירשום בכורה בליגה?",
-     "link": "https://sports.walla.co.il/item/3879841",
-     "date": "2026-12-18T07:15:00+00:00",
      "source": "וואלה",
      "players": [
       "אוריין גורן"
@@ -3279,8 +3275,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-19T08:17:50+00:00",
-  "fetched_at": "2026-12-19T08:17:50+00:00"
+  "checked_at": "2026-12-19T09:17:42+00:00",
+  "fetched_at": "2026-12-19T09:17:42+00:00"
  },
  "idf": {
   "data": [
@@ -3312,7 +3308,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-19T08:17:50+00:00",
+  "checked_at": "2026-12-19T09:17:42+00:00",
   "fetched_at": "2026-12-19T04:17:41+00:00"
  },
  "feed_health": {
@@ -3320,44 +3316,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-19T08:14:00+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "newest": "2026-12-19T09:00:00+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-18T21:07:00+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-19T06:09:00+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-19T08:08:00+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-19T07:47:00+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "newest": "2026-12-19T09:32:00+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-19T09:10:00+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "newest": "2026-12-19T09:57:00+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-19T07:53:00+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "newest": "2026-12-19T08:44:00+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3369,41 +3365,41 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-16T20:03:38+00:00",
-    "seen_at": "2026-12-19T07:17:42+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-18T16:00:00+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-18T15:37:11+00:00",
-    "seen_at": "2026-12-19T07:17:42+00:00",
+    "newest": "2026-12-19T09:07:28+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-19T08:00:00+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-18T12:34:52+00:00",
-    "seen_at": "2026-12-19T08:17:55+00:00",
+    "seen_at": "2026-12-19T09:17:49+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-19T08:17:55+00:00"
+  "checked_at": "2026-12-19T09:17:49+00:00"
  },
  "health_news": {
   "data": [
@@ -3559,7 +3555,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T08:17:51+00:00",
-  "fetched_at": "2026-12-19T08:17:51+00:00"
+  "checked_at": "2026-12-19T09:17:42+00:00",
+  "fetched_at": "2026-12-19T09:17:42+00:00"
  }
 };
