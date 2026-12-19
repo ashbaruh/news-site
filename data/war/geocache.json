@@ -134,6 +134,10 @@
 26.304,
 50.196
 ],
+"al madaya, saudi arabia": [
+16.7701,
+42.7311
+],
 "al mukalla, yemen": [
 14.5425,
 49.1231
@@ -154,6 +158,10 @@
 "al-alam camp, shabwah, yemen": null,
 "al-aqrood, yemen": null,
 "al-arida border crossing, syria": null,
+"al-asbah, syria": [
+32.9795,
+35.8844
+],
 "al-bab, syria": [
 36.3711,
 37.5144
@@ -181,6 +189,7 @@
 "al-dhabab, yemen": null,
 "al-dhale, yemen": null,
 "al-eis, syria": null,
+"al-fityan, syria": null,
 "al-hamidiyah, syria": [
 35.6562,
 36.3884
@@ -1562,6 +1571,10 @@
 44.8459,
 38.5608
 ],
+"ilsky, russia": [
+44.8459,
+38.5608
+],
 "imam khomeini international airport, iran": [
 35.4165,
 51.1448
@@ -1618,6 +1631,10 @@
 "izium, ukraine": [
 49.1913,
 37.2784
+],
+"izmail, ukraine": [
+45.3495,
+28.8383
 ],
 "jabal al-arab, as-suwayda, syria": null,
 "jabal bazel, yemen": null,
@@ -2902,6 +2919,10 @@
 65.0768
 ],
 "prosyanaya, ukraine": null,
+"prylisne, ukraine": [
+48.8318,
+37.2903
+],
 "pryluky, ukraine": [
 50.5951,
 32.3867
@@ -3481,6 +3502,10 @@
 45.4426
 ],
 "sulina canal, romania": null,
+"sulina, romania": [
+45.1558,
+29.655
+],
 "sumy oblast, ukraine": null,
 "sumy region, ukraine": [
 50.7371,

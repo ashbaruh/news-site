@@ -1,0 +1,364 @@
+{
+ "status": "draft",
+ "received_sha256_12": "1010591d7357",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "initial": 3,
+   "shared_root": 3,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-19T00:40:44+00:00",
+  "window": {
+   "from": "2026-12-18T00:40:44+00:00",
+   "to": "2026-12-19T00:40:44+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612190040"
+  },
+  "summary": "העימות הצבאי והכלכלי בין ארצות הברית וישראל לבין איראן נמשך בעוצמה גבוהה, כאשר כוחות הצי האמריקני מקיימים מצור ימי ממושך על הנמלים האיראניים. במקביל, טהראן מפעילה לחץ נגדי באמצעות שיגור טילי חוף-ים ואיומים ממוקדים על תנועת השיט במצרי הורמוז, בעוד שלוחותיה בעיראק ניצבות תחת לחץ פנימי להתפרק מנשקן. ישראל וארה\"ב מהדקות את התיאום המדיני והביטחוני לבלימת פרויקט הגרעין, לצד הפעלת לחץ סנקציות כלכליות נרחב על תעשיית הנפט האיראנית.",
+  "fronts": [
+   {
+    "name": "המצור הימי והמערכה במפרץ הפרסי ומצרי הורמוז",
+    "status": "הסלמה ימית הכוללת שיגור עשרות טילי חוף-ים איראניים ואכיפת מצור ממושך בידי הצי האמריקני"
+   },
+   {
+    "name": "הזירה הפוליטית-צבאית בעיראק",
+    "status": "עימות פנימי על פירוק מוקדי הכוח והחימוש של המיליציות הפרו-איראניות במרחב ג'ורף א-סחר"
+   },
+   {
+    "name": "החזית הכלכלית והדיפלומטית נגד תוכנית הגרעין",
+    "status": "הטלת סנקציות אמריקניות חדשות לצד מאמצים ישראליים לרתום שותפות בינלאומיות לבלימת ההתגרענות"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12190040-01",
+    "title": "דונלד טראמפ קורא לקונגרס לאשר את תקציב ההגנה לסיום המערכה מול איראן",
+    "summary": "נשיא ארצות הברית דונלד טראמפ הצהיר כי הוא זקוק לאישור חוק ההגנה בקונגרס כדי לסיים את הפעולה הצבאית מול איראן, תוך שיבוח המצור הימי האמריקני על הנמלים האיראניים.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:16:55+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T00:16:55+00:00",
+    "last_update_at": "2026-12-19T00:16:55+00:00",
+    "what_is_not_verified": "הטענה בדבר קריסת הצבא והכלכלה האיראנית כפי שטען טראמפ אינה מאומתת עצמאית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/need-congress-pass-defence-bill-finish-job-iran-trump-says",
+      "published_at": "2026-12-19T00:16:55+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12190040-02",
+    "title": "איראן מאשימה את ארה\"ב בחימוש מתנגדי משטר ותפיסת כלי נשק",
+    "summary": "איראן דיווחה כי ארצות הברית ממשיכה לחמש גורמי אופוזיציה במדינה, וטענה כי החרימה קרוב ל-500 כלי נשק שהוברחו לאורך החודש האחרון.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T00:00:00+00:00",
+    "last_update_at": "2026-12-19T00:00:00+00:00",
+    "what_is_not_verified": "אין אימות עצמאי לטענה על תפיסת 500 כלי נשק מוברחים או למעורבות ישירה של ארה\"ב בחימושם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "published_at": "2026-12-19T00:00:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12190040-03",
+    "title": "הטלת סנקציות אמריקניות חדשות על סחר בנפט ובפטרוכימיה מאיראן",
+    "summary": "מחלקת המדינה של ארצות הברית הודיעה על הטלת עיצומים על רשת של חברות ספנות, עמילי מכס ויחידים מהודו, פקיסטן וטורקיה בגין מעורבות בהפצת נפט ותוצרים פטרוכימיים איראניים.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T18:36:59+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T18:36:59+00:00",
+    "last_update_at": "2026-12-18T18:36:59+00:00",
+    "what_is_not_verified": "אין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_04e0025e240e08a2",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-issues-new-iran-related-sanctions-targeting-petroleum-and",
+      "published_at": "2026-12-18T18:36:59+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12190040-04",
+    "title": "שיגור טילי חוף-ים ואיומים של משמרות המהפכה במצרי הורמוז",
+    "summary": "משמרות המהפכה של איראן שיגרו 25 טילי חוף-ים בפרק זמן קצר והזהירו מפני תקיפה מדויקת של מכליות המבצעות העברות נפט בים במטרה לשבש את חופש השיט במצר.",
+    "axis": "מצרי הורמוז והמפרץ הפרסי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T11:54:54+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T11:54:54+00:00",
+    "last_update_at": "2026-12-18T12:33:18+00:00",
+    "what_is_not_verified": "מידת הדיוק והיקף הנזק הממשי של השיגורים הימיים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_c0cf462da84f5f8d",
+      "url": "https://en.irna.ir/news/86353333/IRGC-Navy-vows-firmer-action-against-unauthorized-ship-to-ship",
+      "published_at": "2026-12-18T12:33:18+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_c0cf462da84f5f8d",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22094161",
+      "published_at": "2026-12-18T11:54:54+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12190040-05",
+    "title": "מתיחות סביב פירוק מוקדי מיליציית גדודי חזבאללה בעיראק",
+    "summary": "ראש ממשלת עיראק ביקר בג'ורף א-סחר והורה למיליציות הפרו-איראניות להתפרק מנשקן, בעוד מפקד המיליציה מצהיר על המשך ההגנה על איראן וסירוב להיכנע.",
+    "axis": "עיראק והמיליציות הפרו-איראניות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T09:05:19+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T09:05:19+00:00",
+    "last_update_at": "2026-12-18T23:43:29+00:00",
+    "what_is_not_verified": "מידת הנסיגה המלאה בפועל והיקף השליטה המחודשת של כוחות הממשל בג'ורף א-סחר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612188187",
+      "published_at": "2026-12-18T23:43:29+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135479",
+      "published_at": "2026-12-18T16:43:10+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraq-militia-rejects-weapons-confiscations-defying-prime-minister",
+      "published_at": "2026-12-18T11:46:30+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22093401",
+      "published_at": "2026-12-18T09:05:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'ורף א-סחר, עיראק",
+      "lat": 32.8682,
+      "lon": 44.2159
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12190040-06",
+    "title": "הארכת הצבת נושאת המטוסים האמריקנית לאכיפת המצור הימי על איראן",
+    "summary": "ארצות הברית האריכה בפעם השלישית ברציפות את משימת נושאת המטוסים ג'ורג' ה' וו' בוש, שפועלת באזור לצורך הטלת מצור ימי על נמלי איראן.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T06:17:13+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T06:17:13+00:00",
+    "last_update_at": "2026-12-18T06:17:13+00:00",
+    "what_is_not_verified": "אין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22092949",
+      "published_at": "2026-12-18T06:17:13+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12190040-07",
+    "title": "הצהרות ראש ממשלת ישראל בנושא בלימת תוכנית הגרעין האיראנית",
+    "summary": "ראש ממשלת ישראל גדי איזנקוט שוחח עם מקבילו ההודי והדגיש כי מניעת נשק גרעיני מאיראן עומדת בראש סדר העדיפויות של ישראל, לקראת פגישות מתואמות בארה\"ב.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T10:43:53+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T10:43:53+00:00",
+    "last_update_at": "2026-12-18T18:00:08+00:00",
+    "what_is_not_verified": "פרטי המבצע להוצאת אורניום שבוטל אינם מפורטים מעבר לכותרת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_16f9e08bd489cab8",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-says-india-remain-top-priority-israel",
+      "published_at": "2026-12-18T18:00:08+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "fh_16f9e08bd489cab8",
+      "url": "https://www.maariv.co.il/breaking-news/article-1400104",
+      "published_at": "2026-12-18T17:46:59+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_16f9e08bd489cab8",
+      "url": "https://www.ynet.co.il/news/article/hjbe6igwxg",
+      "published_at": "2026-12-18T16:12:09+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_16f9e08bd489cab8",
+      "url": "https://www.al-monitor.com/originals/2026/12/ahead-trump-meeting-eisenkot-seeks-closer-us-coordination-iran-lebanon",
+      "published_at": "2026-12-18T10:43:53+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת איראן בדבר תפיסת 500 כלי נשק מוברחים שסופקו ישירות בידי ארה\"ב למתנגדי משטר",
+   "טענות הנשיא טראמפ שלפיהן לאיראן אין כיום צבא, נפט או כסף כלל",
+   "היקף הפירוק והנסיגה המעשיים של כוחות גדודי חזבאללה ממעוזם בג'ורף א-סחר",
+   "פרטי ומהות המבצע המדווח להוצאת אורניום שבוטל ברגע האחרון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "להשלים את המערכה הצבאית נגד איראן באמצעות אישור חוק ההגנה בקונגרס",
+     "לשלול מטהראן הכנסות כספיות באמצעות עיצומים ממוקדים על סחר בפטרוכימיה ונפט",
+     "להבטיח מצור ימי יעיל ורציף על הנמלים האיראניים"
+    ],
+    "inferred": [
+     "הפלת היכולות הצבאיות והכלכליות של המשטר האיראני עד לקריסתו ללא כניסה לעימות קרקעי נרחב"
+    ],
+    "forecast": [
+     "הממשל ימשיך להיאבק מול הקונגרס על הגדלת תקציבי הביטחון לאור הימשכות פריסת נושאות המטוסים"
+    ]
+   },
+   {
+    "actor": "איראן",
+    "declared": [
+     "הפסקת התוקפנות הצבאית האמריקנית והכרת וושינגטון בתבוסתה",
+     "פגיעה ממוקדת בספינות המבצעות העברות נפט לא מורשות במצרי הורמוז",
+     "העמדה לדין של גורמים אמריקניים על פשעי מלחמה"
+    ],
+    "inferred": [
+     "שימוש באיום על נתיבי הסחר הימיים במפרץ הפרסי כמנוף לחץ לעצירת המצור הכלכלי על המדינה"
+    ],
+    "forecast": [
+     "משמרות המהפכה ימשיכו בתקיפות ושיבוש תנועת המכליות במצרי הורמוז אם המצור הימי האמריקני יימשך"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הצבת מניעת התגרענותה של איראן בראש סדר העדיפויות הביטחוני והמדיני",
+     "הידוק שיתוף הפעולה האסטרטגי והביטחוני מול הממשל האמריקני והודו"
+    ],
+    "inferred": [
+     "הבטחת אספקת נשק אמריקנית רציפה ותיאום מבצעי לתקיפה עתידית של אתרי גרעין"
+    ],
+    "forecast": [
+     "הדרג המדיני יפעל לתיאום קווים אדומים צבאיים מול טראמפ בפגישתם הקרובה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+    "accessed_at": "2026-12-19T00:40:44+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/ahead-trump-meeting-eisenkot-seeks-closer-us-coordination-iran-lebanon",
+    "accessed_at": "2026-12-19T00:40:44+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612188187",
+    "accessed_at": "2026-12-19T00:40:44+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86353333/IRGC-Navy-vows-firmer-action-against-unauthorized-ship-to-ship",
+    "accessed_at": "2026-12-19T00:40:44+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22092949",
+    "accessed_at": "2026-12-19T00:40:44+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1400104",
+    "accessed_at": "2026-12-19T00:40:44+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-says-india-remain-top-priority-israel",
+    "accessed_at": "2026-12-19T00:40:44+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135479",
+    "accessed_at": "2026-12-19T00:40:44+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/hjbe6igwxg",
+    "accessed_at": "2026-12-19T00:40:44+00:00"
+   }
+  ]
+ }
+}

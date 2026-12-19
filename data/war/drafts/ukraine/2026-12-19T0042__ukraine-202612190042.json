@@ -1,0 +1,452 @@
+{
+ "status": "draft",
+ "received_sha256_12": "be2316e3ef9e",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 5,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-19T00:42:00+00:00",
+  "window": {
+   "from": "2026-12-18T00:42:00+00:00",
+   "to": "2026-12-19T00:42:00+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612190042"
+  },
+  "summary": "העימות בין אוקראינה לרוסיה מאופיין בהמשך קרבות עזים בחזית המזרחית ובתקיפות הדדיות על נתיבי תחבורה ותשתיות אסטרטגיות, לרבות פגיעה בספינות סוחר בים השחור ותקיפת גשר קרץ'. במקביל לפעילות הצבאית, חלה הסלמה במערכה הכלכלית-משטרית באמצעות סנקציות חדשות של האיחוד האירופי, לצד מתיחויות בצמרת ההנהגה האוקראינית בעקבות דיווחים על התפטרות השגריר ולרי זלוז'ני.",
+  "fronts": [
+   {
+    "name": "חזית דונצק (דוברופיליה וקראמטורסק)",
+    "status": "קרבות בלימה והתקפות נגד אוקראיניות אל מול הפצצות כבדות מן האוויר של כוחות רוסיה"
+   },
+   {
+    "name": "זירת הים השחור וחופי רומניה",
+    "status": "פגיעות כטב\"מים בכלי שיט אזרחיים ומסחריים המובילים תבואה לעבר נמלי אוקראינה"
+   },
+   {
+    "name": "חזית חצי האי קרים (גשר קרץ')",
+    "status": "ניסיונות שיבוש קווי אספקה רוסיים באמצעות מתקפות כטב\"מים על תשתית הרכבת"
+   },
+   {
+    "name": "עורף אוקראינה (דניפרו, ויניצה)",
+    "status": "מתקפות טילים, כטב\"מים והפצצות הפוגעות במבנים אזרחיים ובתשתיות חשמל"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12190042-01",
+    "title": "תקיפת כטב\"מים על ספינות בים השחור סמוך לחופי רומניה",
+    "summary": "מכלית בשם Oris Sofi הנושאת דגל פנמה הותקפה, ככל הנראה באמצעות כטב\"ם, במימיה הטריטוריאליים של רומניה מדרום לתעלת סולינה בעת שהייתה בדרכה לנמל איזמאיל. 13 אנשי צוות חולצו ורב החובל הטורקי נעדר. כמו כן נמסר על תקיפת 3 ספינות באזור.",
+    "axis": "הים השחור",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T18:52:00+00:00",
+    "last_update_at": "2026-12-19T00:18:07+00:00",
+    "what_is_not_verified": "גורם השיגור המדויק ומצב רב החובל הנעדר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
+      "published_at": "2026-12-19T00:18:07+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50562",
+      "published_at": "2026-12-18T20:03:12+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068438/",
+      "published_at": "2026-12-18T18:52:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סולינה, רומניה",
+      "lat": 45.1558,
+      "lon": 29.655
+     },
+     {
+      "name": "איזמאיל, אוקראינה",
+      "lat": 45.3495,
+      "lon": 28.8383
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12190042-02",
+    "title": "תקיפה אוקראינית על גשר הרכבת בקרץ' המחבר את קרים לרוסיה",
+    "summary": "כטב\"מים אוקראיניים תקפו את גשר הרכבת במיצר קרץ'. תנועת הרכבות הופסקה זמנית וחודשה לאחר מספר שעות; לפי הדיווחים הנזק לגשר אינו חמור.",
+    "axis": "קרים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T13:22:23+00:00",
+    "last_update_at": "2026-12-18T21:45:15+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק לגשר וסוג האמצעים שבהם נעשה שימוש",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T21:45:15+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "published_at": "2026-12-18T13:22:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קרץ', קרים",
+      "lat": 45.3563,
+      "lon": 36.4671
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12190042-03",
+    "title": "התקיפה האוקראינית על בית הזיקוק אילסקי בדרום רוסיה",
+    "summary": "ערוצי ניטור דיווחו כי כוחות אוקראיניים תקפו את בית הזיקוק לנפט אילסקי בדרום רוסיה.",
+    "axis": "עומק רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T21:05:14+00:00",
+    "last_update_at": "2026-12-18T21:05:14+00:00",
+    "what_is_not_verified": "היקף הנזק בבית הזיקוק ואישור רשמי של הפגיעה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/",
+      "published_at": "2026-12-18T21:05:14+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אילסקי, רוסיה",
+      "lat": 44.8459,
+      "lon": 38.5608
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12190042-04",
+    "title": "פגיעות והפצצות רוסיות במחוז דניפרופטרובסק ובמחוז דונצק",
+    "summary": "שני אזרחים נפצעו ופגיעה נגרמה למכללה לאמנות בעיר דניפרו. בנוסף, פצצות מסוג FAB-250 הוטלו על הכפר פריליסנה שבמחוז דונצק, שם נהרגה אישה וארבעה נפצעו.",
+    "axis": "מזרח אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T18:16:00+00:00",
+    "last_update_at": "2026-12-18T19:39:00+00:00",
+    "what_is_not_verified": "ההשלכות המלאות של ההרס בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068447/",
+      "published_at": "2026-12-18T19:39:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068431/",
+      "published_at": "2026-12-18T18:16:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דניפרו, אוקראינה",
+      "lat": 51.5567,
+      "lon": 30.6122
+     },
+     {
+      "name": "פריליסנה, אוקראינה",
+      "lat": 48.8318,
+      "lon": 37.2903
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12190042-05",
+    "title": "שחרור דוברופיליה מידי כוחות רוסיים",
+    "summary": "הצבא האוקראיני דיווח כי טיהר את היישוב דוברופיליה מכוחות רוסיים למרות נחיתות מספרית של ארבעה לאחד.",
+    "axis": "חזית דונצק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T18:48:24+00:00",
+    "last_update_at": "2026-12-18T18:48:24+00:00",
+    "what_is_not_verified": "המצב הטקטי המדויק באזור דוברופיליה מפי צדדים בלתי תלויים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-dobropillia-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukraine-says/",
+      "published_at": "2026-12-18T18:48:24+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוברופיליה, אוקראינה",
+      "lat": 48.4683,
+      "lon": 37.0903
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12190042-06",
+    "title": "דיווחים סותרים סביב התפטרות ולרי זלוז'ני מתפקיד השגריר בבריטניה",
+    "summary": "דווח כי ולרי זלוז'ני הגיש מכתב התפטרות מתפקידו כשגריר אוקראינה בבריטניה, דבר שאושר על ידי יועצת התקשורת שלו, בעוד לשכת הנשיא ומשרד החוץ באוקראינה מסרו כי טרם התקבל מכתב רשמי.",
+    "axis": "הזירה הפוליטית-דיפלומטית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T17:52:27+00:00",
+    "last_update_at": "2026-12-18T23:05:01+00:00",
+    "what_is_not_verified": "האם מכתב ההתפטרות נמסר והתקבל רשמית אצל הנשיא זלנסקי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2238199",
+      "published_at": "2026-12-18T23:05:01+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2238195",
+      "published_at": "2026-12-18T22:31:00+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22095203",
+      "published_at": "2026-12-18T20:44:33+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4196873-presidents-office-denies-zaluzhnyi-has-submitted-resignation-as-ukraines-ambassador-to-uk.html",
+      "published_at": "2026-12-18T20:18:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/",
+      "published_at": "2026-12-18T18:07:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50559",
+      "published_at": "2026-12-18T17:56:21+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/18/valerii-zaluzhnyi-ukraine-s-former-commander-in-chief-tenders-his-resignation-as-ukraine-s-ambassador-to-britain-according-to-ukrainska-pravda",
+      "published_at": "2026-12-18T17:52:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לונדון, בריטניה",
+      "lat": 51.5074,
+      "lon": -0.1278
+     },
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12190042-07",
+    "title": "האיחוד האירופי הטיל הגבלות יצוא על גליצרין לרוסיה והחמיר הנחיות ויזה",
+    "summary": "האיחוד האירופי אסר יצוא גליצרין לרוסיה עקב שימושו כמרכיב בחומרי נפץ, ובנוסף קבעה הנציבות האירופית חובת הצהרה לאזרחי רוסיה המבקשים אשרות שנגן כי לא נטלו חלק בלחימה באוקראינה במסגרת חבילת הסנקציות ה-22.",
+    "axis": "סנקציות וכלכלה בינלאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T19:53:13+00:00",
+    "last_update_at": "2026-12-18T19:56:34+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/eu-bans-exports-to-russia-of-key-explosives-component-after-kyiv-independent-investigation/",
+      "published_at": "2026-12-18T19:56:34+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/18/european-commission-requires-russians-applying-for-schengen-visas-to-certify-they-haven-t-taken-part-in-russia-s-war-against-ukraine",
+      "published_at": "2026-12-18T19:53:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסל, בלגיה",
+      "lat": 50.8467,
+      "lon": 4.3525
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12190042-08",
+    "title": "עסקת חילופי שבויים גדולה בתיווך ארצות הברית בגבול בלארוס-אוקראינה",
+    "summary": "שליחים מארצות הברית פיקחו על חילופי כ-3,400 שבויים אוקראינים ורוסים בגבול בלארוס-אוקראינה.",
+    "axis": "משא ומתן וסוגיית השבויים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T05:00:03+00:00",
+    "last_update_at": "2026-12-18T05:00:03+00:00",
+    "what_is_not_verified": "הרכב השבויים המדויק מכל צד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+      "published_at": "2026-12-18T05:00:03+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת גראסימוב בדבר היערכות נאט\"ו לפריסת 300,000 עד 800,000 חיילים בגבול רוסיה ותוכניות למצור על קלינינגרד",
+   "דיווחים על שימוש אוקראיני במערכת לוויינית ישראלית HiSKY במהלך התקיפה בגשר קרים",
+   "קבלת מכתב ההתפטרות הרשמי של ולרי זלוז'ני על ידי נשיא אוקראינה וולודימיר זלנסקי",
+   "ההיקף המדויק של הנזק שנגרם לבית הזיקוק לנפט אילסקי בדרום רוסיה"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0704,
+    "unit": "USD",
+    "change_pct": -0.07,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "טיהור שטחים כבושים ופגיעה בריכוזי כוחות רוסיים ושדות תעופה צבאיים",
+     "רכש צי ימי ייעודי להבטחת ייצוא התבואה במרחב הים השחור"
+    ],
+    "inferred": [
+     "שיבוש צירי אספקה לוגיסטיים קריטיים של צבא רוסיה בקרים ובדרום",
+     "גיוס דעת הקהל הבינלאומית ולחץ להמשך סיוע מערבי למרות מתיחות מול הממשל בארה\"ב"
+    ],
+    "forecast": [
+     "המשך מיקוד בתקיפת מתקני אנרגיה ותשתיות קשר עמוק בתוך שטח רוסיה ובחצי האי קרים"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "הגדלת סדר הכוחות של הצבא והוכחת עליונות מערכות הנשק הרוסיות על פני המערביות",
+     "התרעה מפני תוכניות נאט\"ו להנחתת תבוסה אסטרטגית על רוסיה והגנה על מובלעת קלינינגרד"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי ולוגיסטי על אוקראינה דרך שיבוש חופש השיט והובלת הדגנים בים השחור",
+     "המשך שחיקת מערך האנרגיה והתשתיות האזרחיות של אוקראינה כדי לערער את העורף"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות בים השחור נגד ספינות סוחר והגברת הפצצות אוויריות במזרח אוקראינה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-19T00:42:00+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+    "accessed_at": "2026-12-19T00:42:00+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22095203",
+    "accessed_at": "2026-12-19T00:42:00+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/eu-bans-exports-to-russia-of-key-explosives-component-after-kyiv-independent-investigation/",
+    "accessed_at": "2026-12-19T00:42:00+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/18/european-commission-requires-russians-applying-for-schengen-visas-to-certify-they-haven-t-taken-part-in-russia-s-war-against-ukraine",
+    "accessed_at": "2026-12-19T00:42:00+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068431/",
+    "accessed_at": "2026-12-19T00:42:00+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2238195",
+    "accessed_at": "2026-12-19T00:42:00+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50559",
+    "accessed_at": "2026-12-19T00:42:00+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4196873-presidents-office-denies-zaluzhnyi-has-submitted-resignation-as-ukraines-ambassador-to-uk.html",
+    "accessed_at": "2026-12-19T00:42:00+00:00"
+   }
+  ]
+ }
+}

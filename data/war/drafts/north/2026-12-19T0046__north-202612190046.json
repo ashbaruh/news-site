@@ -1,0 +1,451 @@
+{
+ "status": "draft",
+ "received_sha256_12": "8d756f79a945",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 4,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-19T00:46:11+00:00",
+  "window": {
+   "from": "2026-12-18T00:46:11+00:00",
+   "to": "2026-12-19T00:46:11+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612190046"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת בשינוי משמעותי במערך הבינלאומי בדרום לבנון בעקבות החלטת מועצת הביטחון של האו\"ם על סיום מנדט יוניפי\"ל והסגת כוחותיו בהדרגה עד סוף 2027, מהלך שנתקל בגינוי חריף מצד חזבאללה לצד מתיחות פנימית גוברת מול הממשלה בביירות. בחזית הסורית מפעיל צה\"ל מגבלות תנועה וחקלאות באזור קוניטרה, בעוד שהצבא הורה על השעיית ירי ארטילרי שאינו מיועד למטרות מאומתות בעקבות פגיעה קטלנית בעמדת אונדו\"ף בחרמון. במקביל, טורקיה בוחנת שינוי מדיניות מהותי כלפי מעמד הפליטים הסורים שבשטחה על רקע המצב השלטוני החדש בסוריה.",
+  "fronts": [
+   {
+    "name": "דרום לבנון",
+    "status": "אישור החלטת או\"ם על נסיגה הדרגתית של יוניפי\"ל עד סוף 2027, לצד המשך נוכחות ישראלית בחלק מהאזורים וסירוב חזבאללה להתפרק מנשקו"
+   },
+   {
+    "name": "פנים לבנון (ביירות)",
+    "status": "מחאות, חסימות כבישים וירי זיקוקים של תומכי חזבאללה נגד ממשלת לבנון בעקבות טיפול בפרשת מטעני חבלה"
+   },
+   {
+    "name": "דרום סוריה (קוניטרה והחרמון)",
+    "status": "הגבלות צבאיות ישראליות על כניסת חקלאים סורים, לצד עצירת ירי ארטילרי לא מאומת לאחר הריגת ארבעה פקחי אונדו\"ף"
+   },
+   {
+    "name": "טורקיה-סוריה",
+    "status": "בחינה טורקית של ביטול מעמד הגנה זמנית לכ-2.2 מיליון סורים והסדרתם תחת משטר אשרות"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12190046-01",
+    "title": "מועצת הביטחון של האו\"ם אישרה מתווה לנסיגת יוניפי\"ל מלבנון",
+    "summary": "מועצת הביטחון קיבלה החלטה פשרה שהציעה צרפת (החלטה 2844) ברוב של 13 קולות והימנעות של רוסיה וסין, הקובעת כי המנדט של כוח יוניפי\"ל יסתיים ב-31 בדצמבר 2026 ותתבצע נסיגה הדרגתית שתושלם עד סוף 2027.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T17:36:22+00:00",
+    "last_update_at": "2026-12-18T21:34:12+00:00",
+    "what_is_not_verified": "הסמכויות המדויקות שייוותרו בידי הכוח במהלך תקופת הנסיגה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+      "published_at": "2026-12-18T21:34:12+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/lebanon-peacekeepers-continue-missions-during-2027-drawdown",
+      "published_at": "2026-12-18T21:27:18+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council",
+      "published_at": "2026-12-18T20:30:19+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-18T19:57:35+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135493",
+      "published_at": "2026-12-18T19:54:59+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50561",
+      "published_at": "2026-12-18T19:21:09+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon",
+      "published_at": "2026-12-18T18:46:30+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hksdblqzqg",
+      "published_at": "2026-12-18T18:01:51+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/unsc-approves-frances-resolution-gradual-unifil-withdrawal-lebanon-what-know",
+      "published_at": "2026-12-18T17:49:00+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095075",
+      "published_at": "2026-12-18T17:44:39+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/world/un-security-council-adopts-resolution-on-gradual-unifil-withdrawal-from-lebanon/4164140",
+      "published_at": "2026-12-18T17:36:22+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12190046-02",
+    "title": "חזבאללה גינה את החלטת האו\"ם על יוניפי\"ל וטען שהיא מתעלמת מנוכחות צה\"ל",
+    "summary": "ארגון חזבאללה מתח ביקורת חריפה על החלטת מועצת הביטחון להוצאת יוניפי\"ל, הגדיר אותה תפנית מסוכנת וטען שהיא מתעלמת מהמשך השליטה הישראלית באזורים בדרום לבנון.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T18:59:31+00:00",
+    "last_update_at": "2026-12-18T21:27:18+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/lebanon-peacekeepers-continue-missions-during-2027-drawdown",
+      "published_at": "2026-12-18T21:27:18+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50561",
+      "published_at": "2026-12-18T19:21:09+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-ignores-israeli-occupation-south-lebanon",
+      "published_at": "2026-12-18T18:59:31+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12190046-03",
+    "title": "מחאות וחסימות כבישים על ידי תומכי חזבאללה בביירות",
+    "summary": "תומכי חזבאללה חסמו שני צירים מרכזיים בביירות ונכנסו ליומם ה-18 של הפגנות נגד החלטת הממשלה להעביר את תיק חומרי הנפץ בדהר אל-בידר למועצה השיפוטית, כאשר נרשם גם ירי זיקוקים לעבר מטה הממשלה.",
+    "axis": "לבנון פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T13:42:17+00:00",
+    "last_update_at": "2026-12-18T19:47:12+00:00",
+    "what_is_not_verified": "מידת המעורבות הישירה של הנהגת חזבאללה בירי הזיקוקים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135492",
+      "published_at": "2026-12-18T19:47:12+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-2-major-roads-in-lebanese-capital-beirut/4164155",
+      "published_at": "2026-12-18T17:55:09+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135490",
+      "published_at": "2026-12-18T17:02:05+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22094570",
+      "published_at": "2026-12-18T13:42:17+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12190046-04",
+    "title": "הגבלת ירי ארטילרי של צה\"ל בעקבות פגיעה בכוח אונדו\"ף בסוריה",
+    "summary": "הרמטכ\"ל אייל זמיר הורה על עצירת ירי ארטילרי ומרגמות שאינו מיועד למטרות אויב מאומתות בכלל הגזרות, בעקבות תקרית בחרמון הסורי שבה נהרגו ארבעה חיילי שמירת שלום נפאלים של אונדו\"ף מפגז שסטה מיעדו.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T14:19:41+00:00",
+    "last_update_at": "2026-12-18T19:07:31+00:00",
+    "what_is_not_verified": "ממצאי התחקיר הסופיים בצה\"ל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/no-difference-gadi-eisenkot-coming-us-prepare-diplomatic-sleight-hand",
+      "published_at": "2026-12-18T19:07:31+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/syzdv0z11xe",
+      "published_at": "2026-12-18T16:16:12+00:00"
+     },
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/israel-restricts-artillery-fire-after-deadly-un-strike-in-syria/",
+      "published_at": "2026-12-18T15:22:57+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383966651",
+      "published_at": "2026-12-18T14:19:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "החרמון הסורי, סוריה",
+      "lat": 33.4169,
+      "lon": 35.8564
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12190046-05",
+    "title": "חיילי צה\"ל מנעו מחקלאים סורים לעבד אדמות בקוניטרה",
+    "summary": "כוחות צה\"ל מנעו מתושבים ומחקלאים בכפרים באזור הכפרי של קוניטרה בדרום-מערב סוריה לגשת לאדמותיהם ולחרוש אותן סמוך לגדר ההפרדה, תוך שימוש בירי אזהרה כדי להרחיקם.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T21:46:56+00:00",
+    "last_update_at": "2026-12-18T21:46:56+00:00",
+    "what_is_not_verified": "היקף הנזק והאבדות בעונות החקלאיות הקודמות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_1bfe345ba54bb817",
+      "url": "https://english.enabbaladi.net/archives/2026/12/israeli-forces-block-quneitra-farmers-from-their-land/",
+      "published_at": "2026-12-18T21:46:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל-אסבחה, סוריה",
+      "lat": 32.9795,
+      "lon": 35.8844
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12190046-06",
+    "title": "טורקיה בוחנת ביטול מעמד ההגנה הזמנית לפליטים סורים",
+    "summary": "שר הפנים הטורקי מוסטפא צ'יפצ'י הודיע כי אנקרה שוקלת לבטל את מעמד ההגנה הזמנית למיליוני סורים בשטחה ולעבור למערכת אשרות רגילה, לאור הערכת המצב מחדש לאחר נפילת המשטר הסורי.",
+    "axis": "טורקיה-סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T16:25:35+00:00",
+    "last_update_at": "2026-12-18T16:25:35+00:00",
+    "what_is_not_verified": "מועד יישום השינוי ומעמדם המדויק של העובדים הזרים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/turkey-considers-ending-temporary-protection-for-syrians/",
+      "published_at": "2026-12-18T16:25:35+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות חזבאללה לפיהן כוחות זרים עתידיים ללא מנדט או\"ם ייחשבו ככוחות כיבוש",
+   "טענות החקלאים בקוניטרה בדבר היקף הירי הישיר לעבר רכוש ובעלי חיים בשנה החולפת",
+   "ממצאי החקירה הסופיים של צה\"ל לגבי הסיבה המדויקת לסטיית הפגז בחרמון הסורי"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "התנגדות עקרונית לכל פריסת כוח זר בדרום לבנון ללא מנדט או\"ם והסכמה לאומית, והגדרתו ככוח כיבוש",
+     "דרישה לנסיגה מלאה של כוחות צה\"ל מכל השטחים המוחזקים בדרום לבנון",
+     "מחאה גלויה נגד ממשלת לבנון בעניין העברת תיק חומרי הנפץ למועצה השיפוטית"
+    ],
+    "inferred": [
+     "שמירה על מאגר הנשק והמעמד הצבאי חרף לחצים בינלאומיים ופנימיים להתפרק מנשק",
+     "ערעור הלגיטימציה של ממשלת לבנון וסיכול ניסיונות להגביל את חופש הפעולה שלו"
+    ],
+    "forecast": [
+     "החרפת העימותים הפוליטיים וההפגנות מול מוסדות המדינה בביירות",
+     "המשך התנגדות אקטיבית וחיכוך מול כל כוח בינלאומי או אירופי שייפרס לאימון כוחות לבנוניים"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "בירור וקבלת החלטת האו\"ם על מנת למנוע ואקום ביטחוני בדרום המדינה עם עזיבת יוניפי\"ל",
+     "דרישה להפסקת התקיפות הישראליות ונסיגת כוחות צה\"ל משטחי לבנון"
+    ],
+    "inferred": [
+     "ניסיון להרחיב את הריבונות והאכיפה המשפטית מול חזבאללה בסיוע כוחות צבא ומשלחות אימון אירופיות"
+    ],
+    "forecast": [
+     "התמודדות עם חוסר יציבות אזרחית וביטחונית מצד תומכי חזבאללה לקראת תום מנדט כוחות האו\"ם"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הגבלת ירי ארטילרי ומרגמות בגזרות הצפון רק למטרות אויב מאומתות לצורכי תחקור תקרית אונדו\"ף",
+     "מניעת התקרבות חשודים לגדר ההפרדה בגבול סוריה לצורך הגנה והפגנת נוכחות"
+    ],
+    "inferred": [
+     "שימור רצועת חיץ ואחיזה בשטחים שולטים בדרום לבנון ובדרום-מערב סוריה למניעת התבססות מחדש של גורמים עוינים",
+     "מזעור תקריות בינלאומיות וחיכוך דיפלומטי מול כוחות האו\"ם ומדינות האזור"
+    ],
+    "forecast": [
+     "המשך פעילות אכיפה קפדנית לאורך הגבול בסוריה לצד זהירות מוגברת בשימוש בארטילריה"
+    ]
+   },
+   {
+    "actor": "טורקיה",
+    "declared": [
+     "בחינת סיום מעמד ההגנה הזמנית לסורים ומעבר למערכת אשרות רגילה כדי לנהל כוח אדם וצרכי תעשייה",
+     "התאמת מדיניות ההגירה בעקבות נפילת המשטר הסורי"
+    ],
+    "inferred": [
+     "עידוד חזרת פליטים לסוריה לצד שמירה על פועלים חיוניים לתעשייה המקומית בטורקיה"
+    ],
+    "forecast": [
+     "צמצום הדרגתי נוסף במספר האזרחים הסורים בעלי מעמד פליט בטורקיה והחמרת הפיקוח על מעברי הגבול"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/unsc-approves-frances-resolution-gradual-unifil-withdrawal-lebanon-what-know",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-2-major-roads-in-lebanese-capital-beirut/4164155",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/turkey-considers-ending-temporary-protection-for-syrians/",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22094570",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/no-difference-gadi-eisenkot-coming-us-prepare-diplomatic-sleight-hand",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/lebanon-peacekeepers-continue-missions-during-2027-drawdown",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135490",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50561",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383966651",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/syzdv0z11xe",
+    "accessed_at": "2026-12-19T00:46:11+00:00"
+   }
+  ]
+ }
+}
