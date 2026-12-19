@@ -4,14 +4,13 @@ window.DB.generated = {
  "boi": {
   "data": {
    "rate": 3.25,
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-19",
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
-  "ok": false,
-  "error": "HTTP Error 404: Not Found",
-  "checked_at": "2026-12-19T16:17:21+00:00",
-  "fetched_at": "2026-12-19T05:17:26+00:00"
+  "ok": true,
+  "checked_at": "2026-12-19T17:17:28+00:00",
+  "fetched_at": "2026-12-19T17:17:28+00:00"
  },
  "animals": {
   "data": [
@@ -45,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T16:17:33+00:00",
-  "fetched_at": "2026-12-19T16:17:33+00:00"
+  "checked_at": "2026-12-19T17:17:35+00:00",
+  "fetched_at": "2026-12-19T17:17:35+00:00"
  },
  "av_en": {
   "data": [
@@ -80,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T16:17:35+00:00",
-  "fetched_at": "2026-12-19T16:17:35+00:00"
+  "checked_at": "2026-12-19T17:17:36+00:00",
+  "fetched_at": "2026-12-19T17:17:36+00:00"
  },
- "generated_at": "2026-12-19T16:17:35+00:00",
+ "generated_at": "2026-12-19T17:17:36+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "הנתון המדאיג שלא ראו בשווקים מאז מלחמת העולם השנייה – ועוד 4 כתבות על המצב בשווקים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567928",
-     "date": "2026-12-19T13:52:00+00:00"
+     "title": "החוקרת שמזהירה: \"ישראל עלולה להפוך לאסם הדאטה סנטרים של העולם\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567668",
+     "date": "2026-12-19T17:00:00+00:00"
     },
     {
      "title": "מבחן הכוח של חיזבאללה: ההיערכות בלב ביירות - והנאום שעשוי לסמן את השלב הבא בעימות",
@@ -217,8 +216,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-19T16:17:22+00:00",
-  "fetched_at": "2026-12-19T16:17:22+00:00"
+  "checked_at": "2026-12-19T17:17:29+00:00",
+  "fetched_at": "2026-12-19T17:17:29+00:00"
  },
  "ifa": {
   "data": [
@@ -1862,8 +1861,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T16:17:23+00:00",
-  "fetched_at": "2026-12-19T16:17:23+00:00"
+  "checked_at": "2026-12-19T17:17:29+00:00",
+  "fetched_at": "2026-12-19T17:17:29+00:00"
  },
  "tv": {
   "data": [
@@ -2723,8 +2722,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T16:17:25+00:00",
-  "fetched_at": "2026-12-19T16:17:25+00:00"
+  "checked_at": "2026-12-19T17:17:30+00:00",
+  "fetched_at": "2026-12-19T17:17:30+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2846,8 +2845,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-19T16:17:25+00:00",
-  "fetched_at": "2026-12-19T16:17:25+00:00"
+  "checked_at": "2026-12-19T17:17:30+00:00",
+  "fetched_at": "2026-12-19T17:17:30+00:00"
  },
  "ai": {
   "data": {
@@ -2878,7 +2877,7 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 929,
+     "likes": 918,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2889,17 +2888,10 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
-     "title": "pi-H3",
-     "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
-     "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 569,
-     "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
-    },
-    {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 694,
+     "likes": 683,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2917,18 +2909,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"
     },
     {
-     "title": "Kandinsky ImageSR 2.0",
-     "desc_en": "One-step upscaling with Flash 2B and Original 4B",
-     "desc_he": "העלאה בקנה מידה אחד עם Flash 2B ו-Original 4B",
-     "likes": 478,
-     "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
-    },
-    {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
-     "likes": 185,
+     "likes": 171,
      "link": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
+    },
+    {
+     "title": "Kandinsky ImageSR 2.0",
+     "desc_en": "One-step upscaling with Flash 2B and Original 4B",
+     "desc_he": "העלאה בקנה מידה אחד עם Flash 2B ו-Original 4B",
+     "likes": 461,
+     "link": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     },
     {
      "title": "Grog3D",
@@ -2941,18 +2933,34 @@ window.DB.generated = {
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 4040,
+     "likes": 4031,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
+    },
+    {
+     "title": "Omni Video Factory",
+     "desc_en": "text to video, image to video, video extend",
+     "desc_he": "טקסט לווידאו, תמונה לווידאו, הרחבת וידאו",
+     "likes": 1778,
+     "link": "https://huggingface.co/spaces/FrameAI4687/Omni-Video-Factory"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-19T16:17:33+00:00",
-  "fetched_at": "2026-12-19T16:17:33+00:00"
+  "checked_at": "2026-12-19T17:17:35+00:00",
+  "fetched_at": "2026-12-19T17:17:35+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "צפו: דניאל פרץ שוב הצטיין, סאות'המפטון גברה 2:3 על בלקבורן",
+     "link": "https://sports.walla.co.il/item/3879991",
+     "date": "2026-12-19T17:55:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דניאל פרץ"
+     ]
+    },
     {
      "title": "התשובה שנותנת אופטימיות בנוגע לפציעה של מנור סולומון",
      "link": "https://sports.walla.co.il/item/3880019",
@@ -3077,15 +3085,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דני וולף"
-     ]
-    },
-    {
-     "title": "\"לפנרבחצ'ה אין שחקן כמו סבע\": בטורקיה מתמוגגים",
-     "link": "https://www.one.co.il/Article/542133.html?ref=rss",
-     "date": "2026-12-19T04:05:00+00:00",
-     "source": "ONE",
-     "players": [
-      "דיא סבע"
      ]
     }
    ],
@@ -3289,8 +3288,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-19T16:17:28+00:00",
-  "fetched_at": "2026-12-19T16:17:28+00:00"
+  "checked_at": "2026-12-19T17:17:32+00:00",
+  "fetched_at": "2026-12-19T17:17:32+00:00"
  },
  "idf": {
   "data": [
@@ -3320,8 +3319,9 @@ window.DB.generated = {
     "date": "2026-12-18T04:00:00+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-19T16:17:29+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-19T17:17:32+00:00",
   "fetched_at": "2026-12-19T16:17:29+00:00"
  },
  "feed_health": {
@@ -3329,44 +3329,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-19T15:26:00+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "newest": "2026-12-19T17:00:00+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-19T13:52:00+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-19T14:22:00+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-19T08:08:00+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-19T16:41:00+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "newest": "2026-12-19T17:55:00+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-19T17:11:00+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "newest": "2026-12-19T18:01:00+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-19T16:07:00+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "newest": "2026-12-19T17:15:00+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3378,31 +3378,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-16T20:03:38+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-18T16:00:00+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-19T14:49:49+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "newest": "2026-12-19T16:56:15+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-19T08:00:00+00:00",
-    "seen_at": "2026-12-19T16:17:35+00:00",
+    "seen_at": "2026-12-19T17:17:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3412,7 +3412,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-19T16:17:35+00:00"
+  "checked_at": "2026-12-19T17:17:36+00:00"
  },
  "health_news": {
   "data": [
@@ -3567,8 +3567,9 @@ window.DB.generated = {
     "date": "2026-11-29T11:07:10+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-19T16:17:29+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-19T17:17:33+00:00",
   "fetched_at": "2026-12-19T16:17:29+00:00"
  }
 };
