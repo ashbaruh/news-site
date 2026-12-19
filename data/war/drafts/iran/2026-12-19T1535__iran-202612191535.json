@@ -1,0 +1,392 @@
+{
+ "status": "draft",
+ "received_sha256_12": "4f75114030db",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 4,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-19T15:35:07+00:00",
+  "window": {
+   "from": "2026-12-18T15:35:07+00:00",
+   "to": "2026-12-19T15:35:07+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612191535"
+  },
+  "summary": "העימות הצבאי והכלכלי בין איראן לבין ארצות הברית וישראל מתמקד בשיבוש נתיבי השיט במצר הורמוז ובלחץ אמריקני ישיר על הכלכלה האיראנית באמצעות מצור ימי ותקיפות. בעיראק פועלת הממשלה המקומית בגיבוי אמריקני לפירוק המיליציות הפרו-איראניות מנשקן, בעוד בטהראן מאיימים בתגובה צבאית ומציגים שדרוגי כטב\"מים. בתוך ארצות הברית גובר העימות הפוליטי סביב ניהול המלחמה והמשך אספקת החימוש ההתקפי לישראל לקראת פגישת הנהגת המדינות.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ",
+    "status": "הסלמה ימית, תקיפות מכליות נפט, סגירת נתיבים ומצור ימי אמריקני"
+   },
+   {
+    "name": "הזירה העיראקית",
+    "status": "מאמץ ממשלתי לפירוק מיליציות פרו-איראניות מנשקן תחת התנגדות איראנית"
+   },
+   {
+    "name": "החזית המדינית והצבאית הישראלית-אמריקנית מול איראן",
+    "status": "תיאום יעדי לחימה ואספקת חימוש מול מחלוקת פנימית בוושינגטון"
+   },
+   {
+    "name": "העורף הכלכלי באיראן",
+    "status": "משבר אנרגיה חמור ופגיעה באספקת גז בעקבות המצור והעימות הצבאי"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12191535-01",
+    "title": "פגיעה במכליות נפט ושיבוש תנועת השיט במצר הורמוז",
+    "summary": "מכליות נפט נפגעו מפיצוצים ועלו באש במצר הורמוז, כאשר משמרות המהפכה טוענים לפגיעה ממוקשים ימיים בעוד מומחים ומקורות אחרים מייחסים את הפגיעות לתקיפות טילים וכטב\"מים. במקביל הודיעה איראן על סגירת המצר בשל תנאי מזג אוויר ועל הגברת הפיקוח על העברות נפט בלב ים.",
+    "axis": "מפרץ הורמוז והזירה הימית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T05:00:56+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-19T05:00:56+00:00",
+    "last_update_at": "2026-12-19T14:54:29+00:00",
+    "what_is_not_verified": "האם כלי השיט נפגעו ממוקשים ימיים כפי שטוענת איראן או מטילים וכטב\"מים כפי שטוענים גורמי תעשייה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1400262",
+      "published_at": "2026-12-19T14:54:29+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+      "published_at": "2026-12-19T13:29:43+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/sjgpk3mwqx",
+      "published_at": "2026-12-19T13:18:40+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135510",
+      "published_at": "2026-12-19T11:05:26+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
+      "published_at": "2026-12-19T09:30:23+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-violating-navigation-restrictions-fire-after",
+      "published_at": "2026-12-19T07:44:56+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/number-mines-equals-number-fish-iran-releases-video-hormuz-mines",
+      "published_at": "2026-12-19T05:00:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "האי אום אל-ע'נם, עומאן",
+      "lat": 26.3537,
+      "lon": 56.3513
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12191535-02",
+    "title": "בדיקת הסנאט האמריקני לגבי המלחמה באיראן ואישור עסקת נשק לישראל",
+    "summary": "יו\"ר ועדת החוץ של הסנאט מקדם חקירה לבדיקת הליך הכניסה של ארצות הברית למלחמה באיראן והשפעתה על יוקר המחיה. במקביל, ממשל טראמפ מקדם עסקת נשק גדולה לישראל בשווי שבעה מיליארד דולר חרף התנגדות בסנאט.",
+    "axis": "ארצות הברית - ישראל - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-19T04:04:13+00:00",
+    "last_update_at": "2026-12-19T14:55:02+00:00",
+    "what_is_not_verified": "מועד פתיחת החקירה הרשמית והיקף האישור הסופי של משלוחי הנשק בקונגרס",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22096902",
+      "published_at": "2026-12-19T14:55:02+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/trump-pushes-through-7bn-israel-arms-package-despite-democratic-opposition",
+      "published_at": "2026-12-19T12:24:17+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says",
+      "published_at": "2026-12-19T11:46:27+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senator-condemns-state-departments-disregard-israel-arms-sale",
+      "published_at": "2026-12-19T04:04:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון, ארצות הברית",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12191535-03",
+    "title": "מבצע ממשלת עיראק לפירוק מיליציות פרו-איראניות מנשקן",
+    "summary": "ראש ממשלת עיראק עלי א-זידי ביקר במעוז גדודי חזבאללה בג'ורף א-סח'ר והורה על פירוק שלוש חטיבות של הארגון והחרמת אמצעי לחימה. הנהגת המיליציה מנגד התחייבה להמשיך להגן על טהראן, ואישי דת באיראן תקפו את הלגיטימיות של ראש הממשלה העיראקי בטענה שהוא פועל בלחץ אמריקני.",
+    "axis": "הזירה העיראקית - שלוחות איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T16:43:10+00:00",
+    "last_update_at": "2026-12-19T12:35:33+00:00",
+    "what_is_not_verified": "היקף הנשק שהוחרם בפועל ומידת השליטה הממשלתית המלאה באזור",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+      "published_at": "2026-12-19T12:35:33+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+      "published_at": "2026-12-19T12:10:09+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+      "published_at": "2026-12-19T11:17:13+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612188187",
+      "published_at": "2026-12-18T23:43:29+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135479",
+      "published_at": "2026-12-18T16:43:10+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'ורף א-סח'ר, עיראק",
+      "lat": 32.8682,
+      "lon": 44.2159
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12191535-04",
+    "title": "החרפת המצוקה האנרגטית באיראן בעקבות המצור הימי האמריקני",
+    "summary": "הממשל באיראן הודיע על צמצום שעות העבודה במשרדים ממשלתיים וצפי לסגירת מוסדות חינוך עקב מחסור חמור בגז ודלק. המשבר מוחרף בשל נזקי המלחמה והמצור הימי שמטילה ארצות הברית על המדינה.",
+    "axis": "העימות הכלכלי - איראן וארצות הברית",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-19T04:33:17+00:00",
+    "last_update_at": "2026-12-19T11:33:47+00:00",
+    "what_is_not_verified": "נתוני הפגיעה המדויקים באספקת הגז והיקף ההשבתה של מוסדות החינוך",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612198441",
+      "published_at": "2026-12-19T11:33:47+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612188561",
+      "published_at": "2026-12-19T04:33:17+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12191535-05",
+    "title": "היערכות לפסגת טראמפ ואיזנקוט לתיאום מטרות הלחימה מול איראן",
+    "summary": "ראש ממשלת ישראל גדי איזנקוט צפוי להיוועד עם נשיא ארצות הברית דונלד טראמפ באחוזת מאר-א-לאגו. הפגישה נועדה לבחון תיאום עמדות בנוגע ליעדי המערכה הצבאית נגד איראן לצד קידום נורמליזציה עם סעודיה והסדרה אזורית.",
+    "axis": "הברית הישראלית-אמריקנית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T12:24:17+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T12:24:17+00:00",
+    "last_update_at": "2026-12-19T14:33:15+00:00",
+    "what_is_not_verified": "ההסכמות המעשיות שיושגו בין המנהיגים ומידת נכונות ישראל לצמצם פעולות בזירות מקבילות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22096809",
+      "published_at": "2026-12-19T14:33:15+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/trump-pushes-through-7bn-israel-arms-package-despite-democratic-opposition",
+      "published_at": "2026-12-19T12:24:17+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מאר-א-לאגו, ארצות הברית",
+      "lat": 26.677,
+      "lon": -80.0379
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת איראן כי מכליות הנפט במצר הורמוז נפגעו ממוקשים ולא מירי כטב\"מים וטילים",
+   "טענות רשות השידור האיראנית כי ארצות הברית מחמשת מורדים בתוך שטח איראן",
+   "מספר המוקשים המדויק שהוטמן במצר הורמוז",
+   "נסיבות הפגיעה במטוס הקרב האיראני שהובל באספהאן"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "הגבלת תנועת השיט במצר הורמוז ומניעת מעקפים ימיים",
+     "הרתעת ארצות הברית מפני פעולות תוקפניות חדשות והגנה על שלוחותיה בעיראק",
+     "שדרוג מערכות ההגנה והכטב\"מים ללקחי המלחמה"
+    ],
+    "inferred": [
+     "הפעלת מנוף לחץ אנרגטי על המערב באמצעות שיבוש מכליות כדי להביא להסרת המצור הכלכלי",
+     "שימור מעמדם של הארגונים הנאמנים לה בעיראק כחלק מטבעת ההשפעה האזורית"
+    ],
+    "forecast": [
+     "המשך פגיעה ממוקדת במכליות נפט לצד ניסיונות להציג את התקריות כמפגעי טבע או מוקשים בלתי מזוהים",
+     "החרפת העימות המילולי והמדיני מול ממשלת עיראק אם תימשך החרמת נשק המיליציות"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "השלמת המערכה הצבאית נגד איראן באמצעות אישור תקציבי ביטחון בקונגרס",
+     "שמירה על חופש השיט ואבטחת מעבר מכליות הנפט במפרץ"
+    ],
+    "inferred": [
+     "הידוק המצור הימי והלחץ הכלכלי על טהראן במטרה לערער את היציבות הפנימית",
+     "דחיקת ההשפעה הצבאית האיראנית מעיראק באמצעות תמיכה בצבא ובממשל המקומי"
+    ],
+    "forecast": [
+     "החרפת החקירות בקונגרס בנוגע לחוקיות היציאה למלחמה והשפעותיה הכלכליות",
+     "המשך ליווי וחימוש של כוחות הביטחון הישראליים למרות התנגדות חלק מהמחוקקים"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "המשך פירוק יכולות היריב ותיאום המטרות הצבאיות מול הממשל בוושינגטון"
+    ],
+    "inferred": [
+     "הבטחת אספקת חימוש אמריקני מתקדם לצורך שמירה על עליונות צבאית מול איראן",
+     "חתירה להרחבת הסכמי הנורמליזציה במפרץ בד בבד עם פגיעה במערכי איראן"
+    ],
+    "forecast": [
+     "הידוק שיתוף הפעולה המודיעיני והמבצעי מול צבא ארצות הברית במפרץ ובזירות הסמוכות",
+     "מיקוד התקיפות בתשתיות איראניות אם יחודשו האיומים על נתיבי השיט והעורף"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+    "accessed_at": "2026-12-19T15:35:07+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says",
+    "accessed_at": "2026-12-19T15:35:07+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612188561",
+    "accessed_at": "2026-12-19T15:35:07+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22096809",
+    "accessed_at": "2026-12-19T15:35:07+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1400262",
+    "accessed_at": "2026-12-19T15:35:07+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/news/trump-pushes-through-7bn-israel-arms-package-despite-democratic-opposition",
+    "accessed_at": "2026-12-19T15:35:07+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135479",
+    "accessed_at": "2026-12-19T15:35:07+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/sjgpk3mwqx",
+    "accessed_at": "2026-12-19T15:35:07+00:00"
+   }
+  ]
+ }
+}

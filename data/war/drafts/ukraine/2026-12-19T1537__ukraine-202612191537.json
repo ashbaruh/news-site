@@ -1,0 +1,525 @@
+{
+ "status": "draft",
+ "received_sha256_12": "e64cc4bb8f77",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "shared_root": 7,
+   "initial": 2,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-19T15:37:38+00:00",
+  "window": {
+   "from": "2026-12-18T15:37:38+00:00",
+   "to": "2026-12-19T15:37:38+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612191537"
+  },
+  "summary": "הלחימה בין אוקראינה לרוסיה נמשכת בחילופי מהלומות בעומק השטח, הכוללים תקיפות אוקראיניות על בסיסי כטב\"מים, בתי זיקוק בקרסנודאר וגשר קרים, לצד פגיעות רוסיות בערי אוקראינה ובהן זפוריז'יה, חרקוב וחרסון. במקביל נרשמת הסלמה בזירה הימית בים השחור בעקבות פגיעה בספינות סוחר ליד רומניה, בזמן שברקע מתנהלים מגעים להפסקת אש זמנית לתקופת החגים בתיווך ארצות הברית.",
+  "fronts": [
+   {
+    "name": "חזית הים השחור וחצי האי קרים",
+    "status": "מתיחות גוברת עקב פגיעות בספינות סוחר ליד חופי נאט\"ו ותקיפות אוקראיניות נגד נתיבי תעבורה וגשר קרים"
+   },
+   {
+    "name": "חזית הדרום (זפוריז'יה וחרסון)",
+    "status": "הפגזות והתקפות אוויריות מוגברות של רוסיה על מרכזים עירוניים מול מאמצי בלימה וחיזוק הגנה של אוקראינה"
+   },
+   {
+    "name": "עומק השטח הרוסי (מחוז קרסנודאר)",
+    "status": "פגיעות של אוקראינה במתקני זיקוק נפט ובסיסי שיגור כטב\"מים צבאיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12191537-01",
+    "title": "תקיפת כטב\"מים על שלוש ספינות סוחר בים השחור סמוך לרומניה",
+    "summary": "שלוש ספינות משא הותקפו בים השחור סמוך לסולינה ולמימי רומניה, כאשר נשיא רומניה האשים כטב\"מים רוסיים ששוגרו מחצי האי קרים. באחת המכליות פרצה שריפה ורב החובל הוכרז כנעדר.",
+    "axis": "חזית הים השחור",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T20:03:12+00:00",
+    "last_update_at": "2026-12-19T15:05:05+00:00",
+    "what_is_not_verified": "רוסיה לא אישרה רשמית את ביצוע התקיפה על כלי השיט בים השחור",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T15:05:05+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197069-romanian-president-says-russian-drones-launched-from-crimea-attacked-ships-in-black-sea.html",
+      "published_at": "2026-12-19T14:58:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068519/",
+      "published_at": "2026-12-19T14:31:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50562",
+      "published_at": "2026-12-18T20:03:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סולינה, רומניה",
+      "lat": 45.1558,
+      "lon": 29.655
+     },
+     {
+      "name": "הים השחור",
+      "lat": 43.8728,
+      "lon": 33.9938
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12191537-02",
+    "title": "פגיעת כוחות אוקראינה בבית הזיקוק לנפט אילסקי ברוסיה",
+    "summary": "המטה הכללי של צבא אוקראינה אישר כי כוחותיו תקפו את בית הזיקוק אילסקי במחוז קרסנודאר ברוסיה, המספק דלק לצבא הרוסי, וגרמו לפיצוצים ולשריפות.",
+    "axis": "עומק רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T13:53:00+00:00",
+    "last_update_at": "2026-12-19T14:29:00+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק למתקני הזיקוק ברוסיה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197067-general-staff-confirms-strike-on-ilsk-oil-refinery-in-krasnodar-region.html",
+      "published_at": "2026-12-19T14:29:00+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1400245",
+      "published_at": "2026-12-19T14:21:59+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068516/",
+      "published_at": "2026-12-19T13:53:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אילסקי, מחוז קרסנודאר, רוסיה",
+      "lat": 44.8459,
+      "lon": 38.5608
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12191537-03",
+    "title": "תקיפה אוקראינית על בסיס ומחסן כטב\"מים בפרימורסקו-אחטרסק",
+    "summary": "צבא אוקראינה הודיע על פגיעה בבסיס אחסון ושיגור של כטב\"מים מסוג שאהד בפרימורסקו-אחטרסק שבמחוז קרסנודאר, המשמשים לתקיפת ערים ותשתיות באוקראינה.",
+    "axis": "עומק רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T14:21:00+00:00",
+    "last_update_at": "2026-12-19T14:21:00+00:00",
+    "what_is_not_verified": "היקף הפגיעה במאגרי הכטב\"מים בבסיס",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068518/",
+      "published_at": "2026-12-19T14:21:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פרימורסקו-אחטרסק, מחוז קרסנודאר, רוסיה",
+      "lat": 46.0491,
+      "lon": 38.1712
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12191537-04",
+    "title": "פגיעות רוסיות חוזרות ונשנות בעיר זפוריז'יה וחיזוק מערך ההגנה האווירית",
+    "summary": "תקיפות רוסיות במחוז זפוריז'יה גרמו להרוגים ולפצועים, וכן לפגיעה במבנה כנסייה מעץ באי חורטיצה. במקביל נמסר על תגבור מערך ההגנה האווירית בעיר נוכח ריבוי התקיפות.",
+    "axis": "חזית הדרום (זפוריז'יה)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T12:26:01+00:00",
+    "last_update_at": "2026-12-19T13:25:00+00:00",
+    "what_is_not_verified": "טענות רוסיות על התקדמות כוחות לעבר העיר זפוריז'יה, שהוכחשו על ידי צבא אוקראינה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068513/",
+      "published_at": "2026-12-19T13:25:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197050-russian-attack-on-zaporizhzhia-kills-one-injures-another.html",
+      "published_at": "2026-12-19T12:59:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068508/",
+      "published_at": "2026-12-19T12:28:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/video/2026/dec/19/fire-engulfs-historic-ukraine-church-after-reported-russian-strike-video",
+      "published_at": "2026-12-19T12:26:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     },
+     {
+      "name": "חורטיצה, זפוריז'יה, אוקראינה",
+      "lat": 47.8194,
+      "lon": 35.102
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12191537-05",
+    "title": "הפגזה רוסית על חרסון ופגיעת כטב\"ם בחרקוב",
+    "summary": "אישה נהרגה בהפגזה ארטילרית רוסית ברובע דניפרובסקי בחרסון, וילדה נפצעה מפגיעת כטב\"ם ברובע קייבסקי בעיר חרקוב.",
+    "axis": "חזית המזרח והדרום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T12:15:00+00:00",
+    "last_update_at": "2026-12-19T12:49:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197044-russians-shell-kherson-killing-60yearold-woman.html",
+      "published_at": "2026-12-19T12:49:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197034-russian-drone-attack-on-kharkiv-injures-12yearold-girl.html",
+      "published_at": "2026-12-19T12:15:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרסון, אוקראינה",
+      "lat": 46.6401,
+      "lon": 32.6144
+     },
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12191537-06",
+    "title": "תקיפה אוקראינית על גשר קרים והשבתת תנועת הרכבות",
+    "summary": "משרד התחבורה הרוסי מסר כי תנועת הרכבות בגשר קרים הושעתה זמנית עקב תקיפה אוקראינית. בקרמלין התייחסו לדיווחים על שימוש בטכנולוגיית לוויין ישראלית בתקיפה.",
+    "axis": "חצי האי קרים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T13:47:30+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T13:47:30+00:00",
+    "last_update_at": "2026-12-19T05:13:33+00:00",
+    "what_is_not_verified": "מידת הנזק שנגרם לגשר קרים והשימוש האוקראיני הנטען במערכת תקשורת ישראלית",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T05:13:33+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50551",
+      "published_at": "2026-12-18T13:47:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "גשר קרים, קרים",
+      "lat": 45.2786,
+      "lon": 36.5393
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12191537-07",
+    "title": "דיווח רוסי על יירוט נרחב של כטב\"מים אוקראיניים",
+    "summary": "משרד ההגנה הרוסי טען כי מערכות ההגנה האווירית יירטו 180 כטב\"מים אוקראיניים במהלך הלילה מעל מחוזות שונים, חצי האי קרים ומימי ים אזוב והים השחור.",
+    "axis": "עומק רוסיה והים השחור",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T06:08:42+00:00",
+    "last_update_at": "2026-12-19T06:08:42+00:00",
+    "what_is_not_verified": "מספר הכטב\"מים המדויק שיורט בפועל על ידי רוסיה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2238249",
+      "published_at": "2026-12-19T06:08:42+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קרים",
+      "lat": 45.2835,
+      "lon": 34.2008
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12191537-08",
+    "title": "התפטרות ולרי זלוז'ני מתפקיד שגריר אוקראינה בבריטניה",
+    "summary": "מפקד הצבא האוקראיני לשעבר, ולרי זלוז'ני, הגיש מכתב התפטרות מתפקידו כשגריר בבריטניה, על רקע סקרים פוליטיים המציגים אותו כיריבו המרכזי של הנשיא זלנסקי.",
+    "axis": "הזירה המדינית באוקראינה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T17:52:27+00:00",
+    "last_update_at": "2026-12-19T15:12:04+00:00",
+    "what_is_not_verified": "האם מכתב ההתפטרות הרשמי כבר התקבל ואושר על ידי הנשיא זלנסקי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "published_at": "2026-12-19T15:12:04+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22095203",
+      "published_at": "2026-12-18T20:44:33+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50559",
+      "published_at": "2026-12-18T17:56:21+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/18/valerii-zaluzhnyi-ukraine-s-former-commander-in-chief-tenders-his-resignation-as-ukraine-s-ambassador-to-britain-according-to-ukrainska-pravda",
+      "published_at": "2026-12-18T17:52:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לונדון, בריטניה",
+      "lat": 51.5074,
+      "lon": -0.1278
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12191537-09",
+    "title": "מגעים להפסקת אש זמנית בתקופת החגים",
+    "summary": "הנשיא זלנסקי ציין כי הפסקות אש זמניות בתיווך אמריקאי בחג המולד ובשנה החדשה, שיחולו גם בים השחור, מהוות הזדמנות לרגיעה ממושכת יותר; רוסיה ציינה כי תכבד את הזמנים שנקבעו.",
+    "axis": "משא ומתן והפסקות אש",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T02:06:57+00:00",
+    "last_update_at": "2026-12-19T02:06:57+00:00",
+    "what_is_not_verified": "עמידת הצדדים בפועל בהפסקת האש לאחר תקדימים של הפרות בעבר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+      "published_at": "2026-12-19T02:06:57+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12191537-10",
+    "title": "התחייבות יפנית לסיוע תקציבי לאוקראינה והגבלות ויזה אירופיות על חיילים רוסים",
+    "summary": "יפן התחייבה לסיוע של 3.5 מיליארד דולר לתקציב אוקראינה דרך הבנק העולמי לשנת 2027. במקביל, הנציבות האירופית קבעה דרישות הצהרה חדשות לאזרחים רוסים המבקשים אשרות כניסה כדי למנוע כניסת מי שהשתתפו במלחמה.",
+    "axis": "סיוע צבאי וסנקציות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T19:53:13+00:00",
+    "last_update_at": "2026-12-19T12:33:41+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/",
+      "published_at": "2026-12-19T12:33:41+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/18/european-commission-requires-russians-applying-for-schengen-visas-to-certify-they-haven-t-taken-part-in-russia-s-war-against-ukraine",
+      "published_at": "2026-12-18T19:53:13+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מעורבות רוסיה בתקיפת שלוש ספינות הסוחר בים השחור סמוך לחופי רומניה",
+   "מידת הנזק המדויק שנגרם לגשר קרים והטענה כי אוקראינה נעזרה במערכת לוויינית ישראלית בתקיפה",
+   "טענות הצבא הרוסי בדבר התקדמות או ניסיון הסתערות על העיר זפוריז'יה",
+   "קבלת מכתב ההתפטרות הרשמי של ולרי זלוז'ני על ידי נשיא אוקראינה",
+   "נתוני משרד ההגנה הרוסי לגבי הפלת 180 כטב\"מים אוקראיניים ואבדות של מעל אלף חיילים אוקראינים ביממה"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0704,
+    "unit": "USD",
+    "change_pct": -0.07,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "פגיעה שיטתית בפוטנציאל הכלכלי והצבאי של רוסיה כדי לכפות עליה את סיום התוקפנות מכוח הזכות להגנה עצמית",
+     "הגעה להפסקת אש יציבה וארוכת טווח שתחל בתקופת החגים ותכלול את הים השחור"
+    ],
+    "inferred": [
+     "שיבוש שרשראות האספקה הלוגיסטיות והדלק של הצבא הרוסי בדרום ובחצי האי קרים",
+     "ייצוב העורף וההגנה האווירית בערים המרכזיות לקראת מהלכים דיפלומטיים עתידיים"
+    ],
+    "forecast": [
+     "המשך מיקוד התקיפות במתקני אנרגיה ובסיסי שיגור כטב\"מים ברוסיה במקביל לניסיון לשמר את הפסקת האש בחגים"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "כיבוד הסדרי הפסקת האש הזמנית בחג המולד ובשנה החדשה",
+     "תקיפת מתקני תעבורה ואנרגיה של צבא אוקראינה ומניעת הובלת מטענים צבאיים במסדרון הימי בים השחור"
+    ],
+    "inferred": [
+     "הפעלת לחץ כבד על האוכלוסייה האזרחית ומערכות ההגנה של אוקראינה באמצעות מתקפות כטב\"מים מסיביות",
+     "ערעור חופש השיט אל נמלי אוקראינה והרתעת מדינות תומכות באזור הים השחור"
+    ],
+    "forecast": [
+     "המשך הלחימה בעצימות גבוהה עד למועד כניסת ההפוגה הזמנית, תוך סיכון להפרות הדדיות לאחריה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-19T15:37:38+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+    "accessed_at": "2026-12-19T15:37:38+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22095203",
+    "accessed_at": "2026-12-19T15:37:38+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/",
+    "accessed_at": "2026-12-19T15:37:38+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1400245",
+    "accessed_at": "2026-12-19T15:37:38+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/18/european-commission-requires-russians-applying-for-schengen-visas-to-certify-they-haven-t-taken-part-in-russia-s-war-against-ukraine",
+    "accessed_at": "2026-12-19T15:37:38+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068508/",
+    "accessed_at": "2026-12-19T15:37:38+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/defense/2238249",
+    "accessed_at": "2026-12-19T15:37:38+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50559",
+    "accessed_at": "2026-12-19T15:37:38+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4197034-russian-drone-attack-on-kharkiv-injures-12yearold-girl.html",
+    "accessed_at": "2026-12-19T15:37:38+00:00"
+   }
+  ]
+ }
+}

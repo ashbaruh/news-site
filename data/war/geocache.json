@@ -186,6 +186,7 @@
 12.7906,
 44.8929
 ],
+"al-damashqiya, lebanon": null,
 "al-dhabab, yemen": null,
 "al-dhale, yemen": null,
 "al-eis, syria": null,
@@ -1670,6 +1671,10 @@
 33.4864,
 36.3483
 ],
+"jarmaq, lebanon": [
+33.3831,
+35.5324
+],
 "jask, iran": [
 25.6436,
 57.7746
@@ -1928,6 +1933,10 @@
 "khortytsia, ukraine": [
 47.8442,
 35.0148
+],
+"khortytsia, zaporizhzhia, ukraine": [
+47.8194,
+35.102
 ],
 "khotilovo airfield, russia": null,
 "khrustalnyi, ukraine": [
@@ -2910,6 +2919,10 @@
 46.7355,
 32.2041
 ],
+"primorsko-akhtarsk, krasnodar krai, russia": [
+46.0491,
+38.1712
+],
 "primorsko-akhtarsk, russia": [
 46.0491,
 38.1712
@@ -3745,6 +3758,10 @@
 56.3513
 ],
 "umm al quwain, uae": null,
+"umm al-ghanam island, oman": [
+26.3537,
+56.3513
+],
 "umm al-zaytun, syria": null,
 "united arab emirates": null,
 "united kingdom": null,

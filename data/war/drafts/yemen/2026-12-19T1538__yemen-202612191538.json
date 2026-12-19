@@ -1,0 +1,319 @@
+{
+ "status": "draft",
+ "received_sha256_12": "8ccd7482e26c",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 3,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-19T15:38:54+00:00",
+  "window": {
+   "from": "2026-12-18T15:38:54+00:00",
+   "to": "2026-12-19T15:38:54+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612191538"
+  },
+  "summary": "הלחימה בין החות'ים לבין הקואליציה הסעודית וממשלת תימן מחריפה בעקבות קריסת הפסקת האש שנמשכה ארבע שנים. החות'ים מבצעים מתקפות משולבות של כטב\"מים וטילים לעבר תשתיות אנרגיה וחשמל בסעודיה, במקביל להתקדמות קרקעית ניכרת במחוז תעז לעבר מצר באב אל-מנדב. מנגד, חיל האוויר הסעודי מגיב בתקיפות מטרות בצנעא.",
+  "fronts": [
+   {
+    "name": "חזית תימן - ערב הסעודית",
+    "status": "הסלמה בתקיפות הדדיות בין שיגורי החות'ים לתשתיות בסעודיה לבין תקיפות אוויריות בצנעא"
+   },
+   {
+    "name": "חזית מחוז תעז",
+    "status": "התקדמות קרקעית נרחבת של החות'ים ולחימה פעילה מול כוחות ממשלת תימן"
+   },
+   {
+    "name": "חזית חוף ים סוף ומצר באב אל-מנדב",
+    "status": "התקדמות חות'ית לעבר נתיבי השיט לצד פעילות פיקוח ימי בין-לאומית במפרץ עדן"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12191538-01",
+    "title": "תקיפות אוויריות בצנעא המיוחסות לקואליציה בהובלת סעודיה",
+    "summary": "הותקפו כביש ראשי ותחנת דלק או גז בצפון צנעא, בשכונת ג'דאר. מקורות חות'יים דיווחו על שבעה הרוגים ועשרים פצועים, בעוד דיווחים קודמים ציינו פציעת ילד ושתי נשים.",
+    "axis": "תימן - סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T07:33:38+00:00",
+    "last_update_at": "2026-12-19T15:21:26+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק אינו מאומת בשל סתירה בין הדיווחים הראשוניים למאוחרים, וכן אין אישור רשמי של הקואליציה על פרטי הפגיעה המדויקים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_afp",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-saudi-strikes-kill-seven-sanaa",
+      "published_at": "2026-12-19T15:21:26+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_afp",
+      "url": "https://t.me/alexmehacarmel/50575",
+      "published_at": "2026-12-19T12:20:57+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_afp",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-181",
+      "published_at": "2026-12-19T07:53:41+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_afp",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa",
+      "published_at": "2026-12-19T07:33:38+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12191538-02",
+    "title": "מתקפות טילים וכטב\"מים חות'יים לעבר מתקני אנרגיה בסעודיה",
+    "summary": "החות'ים שיגרו חימושים לעבר מתקני נפט, תחנות כוח ותשתיות גז בריאד, ג'זאן והמחוז המזרחי. בסעודיה אישרו פגיעה בתחנת חלוקת חשמל באל-מדאיא שבמחוז ג'זאן, אשר גרמה לשרפה שנשלטה ולהפסקת חשמל קצרה.",
+    "axis": "תימן - סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T18:54:23+00:00",
+    "last_update_at": "2026-12-19T14:04:52+00:00",
+    "what_is_not_verified": "היקף הפגיעות המלא בריאד ובמחוז המזרחי הנטען על ידי החות'ים לא אושר במלואו על ידי גורמים סעודיים רשמיים, שאישרו רק פגיעה בתחנת חשמל בג'זאן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50577",
+      "published_at": "2026-12-19T14:04:52+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-hit-power-station-saudi-arabia-second-time",
+      "published_at": "2026-12-19T14:03:07+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israeli-gaza-strikes-kill-4-houthis-target-saudi-power-stations",
+      "published_at": "2026-12-19T09:06:18+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa",
+      "published_at": "2026-12-19T07:33:38+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-they-targeted-energy-facilities-across-saudi",
+      "published_at": "2026-12-19T00:04:19+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/157978",
+      "published_at": "2026-12-18T18:54:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'זאן, ערב הסעודית",
+      "lat": 16.8947,
+      "lon": 42.558
+     },
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12191538-03",
+    "title": "התקדמות כוחות החות'ים במחוז תעז ולחימה מול כוחות הממשלה",
+    "summary": "כוחות החות'ים הרחיבו את אחיזתם במחוז תעז והשתלטו על מרבית שטחו, בעוד כוחות ממשלת תימן הנתמכת בידי סעודיה נדחקו לעיר תעז ולרכסי הרים סמוכים. עימותים עזים נמשכים מדרום-מזרח לעיר.",
+    "axis": "פנים-תימן: מחוז תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T17:45:41+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-18T17:45:41+00:00",
+    "last_update_at": "2026-12-19T13:48:15+00:00",
+    "what_is_not_verified": "אחוזי השליטה המדויקים ונתוני השטח בקילומטרים רבועים מבוססים על הערכות בערוצי טלגרם וטרם אומתו ברישום עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135520",
+      "published_at": "2026-12-19T13:48:15+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israeli-gaza-strikes-kill-4-houthis-target-saudi-power-stations",
+      "published_at": "2026-12-19T09:06:18+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/un-backs-unifil-lebanon-withdrawal-iran-steps-tanker-attacks",
+      "published_at": "2026-12-18T17:45:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12191538-04",
+    "title": "פעילות ביקורת ימית של כוח האיחוד האירופי במפרץ עדן",
+    "summary": "כוחות חיל הים של האיחוד האירופי במסגרת מבצע אטאלנטה עלו על המכלית אם-די מירנדה במפרץ עדן כדי לבדוק את דגלה ואימתו כי היא משייטת ללא שיוך לאומי מוכר.",
+    "axis": "מפרץ עדן והים האדום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-16T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-18T17:00:56+00:00",
+    "last_update_at": "2026-12-18T17:00:56+00:00",
+    "what_is_not_verified": "לא צוין הקשר ישיר בין פעולת המכלית לבין פעילות צבאית של החות'ים או גורם אחר מעבר להיעדר דגל רשמי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_gcaptain",
+      "source_root_id": "or_gcaptain",
+      "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/",
+      "published_at": "2026-12-18T17:00:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מפרץ עדן",
+      "lat": 12.6147,
+      "lon": 47.5063
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "נתוני שטח מדויקים לגבי אחוזי השליטה של החות'ים במחוז תעז",
+   "מספר הנפגעים הסופי בתקיפות האוויריות של הקואליציה בצנעא",
+   "הפגיעות הנוספות שנטענו על ידי החות'ים בריאד ובמחוז המזרחי בסעודיה שאינן מתקן החשמל בג'זאן"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים (אנצאר אללה)",
+    "declared": [
+     "פגיעה במתקני אנרגיה, בתי זיקוק ותחנות חשמל בעומק סעודיה",
+     "הרחבת השליטה באזורים אסטרטגיים בתימן"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי וצבאי על סעודיה כדי לבלום את תמיכתה בממשלת תימן",
+     "השלמת ההשתלטות על מחוז תעז כדי לאיים על נתיב השיט בבאב אל-מנדב ולהתקרב לעדן"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור לעבר מתקנים אסטרטגיים בסעודיה וחיכוך מוגבר מול כוחות הממשלה בדרום תעז"
+    ]
+   },
+   {
+    "actor": "ערב הסעודית והקואליציה",
+    "declared": [
+     "הגנה על שטח הממלכה ויירוט איומים אוויריים",
+     "תמיכה בממשלת תימן הלגיטימית"
+    ],
+    "inferred": [
+     "הרתעת החות'ים מהמשך ירי מדויק לתשתיות נפט וחשמל באמצעות תקיפת נכסים בצנעא",
+     "מניעת נפילת מצר באב אל-מנדב ומבואות עדן לידי כוחות החות'ים"
+    ],
+    "forecast": [
+     "הגברת התקיפות האוויריות על מוקדי שיגור ומפקדות בתימן אם יימשך הירי לעבר שטח הממלכה"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן",
+    "declared": [
+     "הסרת המצור של החות'ים מעל העיר תעז",
+     "קריאה להגדרת החות'ים כארגון טרור בזירה הבין-לאומית"
+    ],
+    "inferred": [
+     "בלימת קריסת קווי ההגנה בתעז ומניעת התקדמות החות'ים לעבר מושב הממשלה בעדן"
+    ],
+    "forecast": [
+     "המשך התבצרות במעוזים הנותרים בתעז תוך הישענות על סיוע אווירי של הקואליציה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_gcaptain",
+    "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/",
+    "accessed_at": "2026-12-19T15:38:54+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa",
+    "accessed_at": "2026-12-19T15:38:54+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/un-backs-unifil-lebanon-withdrawal-iran-steps-tanker-attacks",
+    "accessed_at": "2026-12-19T15:38:54+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/157978",
+    "accessed_at": "2026-12-19T15:38:54+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135520",
+    "accessed_at": "2026-12-19T15:38:54+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50577",
+    "accessed_at": "2026-12-19T15:38:54+00:00"
+   }
+  ]
+ }
+}
