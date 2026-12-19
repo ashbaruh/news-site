@@ -8,7 +8,7 @@
   },
   "ok": false,
   "error": "HTTP Error 404: Not Found",
-  "checked_at": "2026-12-19T13:17:27+00:00",
+  "checked_at": "2026-12-19T14:17:28+00:00",
   "fetched_at": "2026-12-19T05:17:26+00:00"
  },
  "animals": {
@@ -43,8 +43,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T13:17:39+00:00",
-  "fetched_at": "2026-12-19T13:17:39+00:00"
+  "checked_at": "2026-12-19T14:17:37+00:00",
+  "fetched_at": "2026-12-19T14:17:37+00:00"
  },
  "av_en": {
   "data": [
@@ -78,17 +78,17 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T13:17:41+00:00",
-  "fetched_at": "2026-12-19T13:17:41+00:00"
+  "checked_at": "2026-12-19T14:17:39+00:00",
+  "fetched_at": "2026-12-19T14:17:39+00:00"
  },
- "generated_at": "2026-12-19T13:17:41+00:00",
+ "generated_at": "2026-12-19T14:17:39+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "\"הייתי אומלל בהייטק\": הישראלי שהפך לבעלים של 261 בתים בארה\"ב",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001566704",
-     "date": "2026-12-19T11:30:00+00:00"
+     "title": "איך הפך השקל לאחד המטבעות שהכי נחלשו – ועוד 4 כתבות על המצב בשווקים",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001567928",
+     "date": "2026-12-19T13:52:00+00:00"
     },
     {
      "title": "ההתרעה החריגה ביו\"ש: אחרי שעות - במערכת הביטחון החליטו לחזור לשגרה בחלק מהיישובים",
@@ -198,11 +198,6 @@
      "date": "2026-12-17T13:31:00+00:00"
     },
     {
-     "title": "האופציות שאיילת שקד עלולה לאבד בדרך לניהול משרד הביטחון",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567885",
-     "date": "2026-12-17T08:51:00+00:00"
-    },
-    {
      "title": "לא רק ביטחון: כך עסקת הענק של אלביט תזניק את המשק הישראלי",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567867",
      "date": "2026-12-17T07:58:00+00:00"
@@ -210,8 +205,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-19T13:17:29+00:00",
-  "fetched_at": "2026-12-19T13:17:29+00:00"
+  "checked_at": "2026-12-19T14:17:30+00:00",
+  "fetched_at": "2026-12-19T14:17:30+00:00"
  },
  "ifa": {
   "data": [
@@ -1855,8 +1850,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T13:17:29+00:00",
-  "fetched_at": "2026-12-19T13:17:29+00:00"
+  "checked_at": "2026-12-19T14:17:30+00:00",
+  "fetched_at": "2026-12-19T14:17:30+00:00"
  },
  "tv": {
   "data": [
@@ -2716,8 +2711,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-19T13:17:31+00:00",
-  "fetched_at": "2026-12-19T13:17:31+00:00"
+  "checked_at": "2026-12-19T14:17:31+00:00",
+  "fetched_at": "2026-12-19T14:17:31+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2830,8 +2825,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-19T13:17:31+00:00",
-  "fetched_at": "2026-12-19T13:17:31+00:00"
+  "checked_at": "2026-12-19T14:17:31+00:00",
+  "fetched_at": "2026-12-19T14:17:31+00:00"
  },
  "ai": {
   "data": {
@@ -2853,31 +2848,30 @@
      "title": "\"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים"
     }
    ],
-   "candidates": 12,
+   "candidates": 14,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind"
+    "Anthropic"
    ],
    "tools": [
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 925,
+     "likes": 927,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "ACE Music V1 Flash",
      "desc_en": "Full songs from a description and lyrics, streamed live",
      "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
-     "likes": 111,
+     "likes": 112,
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 566,
+     "likes": 567,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -2919,7 +2913,7 @@
      "title": "Grog3D",
      "desc_en": "Complete 3D scenes from one or a few unposed images",
      "desc_he": "השלם סצינות תלת-ממדיות מתוך תמונה אחת או כמה לא מפוזרות",
-     "likes": 56,
+     "likes": 57,
      "link": "https://huggingface.co/spaces/facebook/grog3d"
     },
     {
@@ -2932,16 +2926,25 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-19T13:17:38+00:00",
-  "fetched_at": "2026-12-19T13:17:38+00:00"
+  "checked_at": "2026-12-19T14:17:36+00:00",
+  "fetched_at": "2026-12-19T14:17:36+00:00"
  },
  "abroad": {
   "data": {
    "items": [
     {
-     "title": "חי בספורט2: סולומון פתח, ברמינגהאם - ווסטהאם 1:0 (מחצית 1)",
+     "title": "17:00, ספורט2: דניאל פרץ וסאות'המפטון יעצרו את כדור השלג?",
+     "link": "https://sports.walla.co.il/item/3879991",
+     "date": "2026-12-19T14:47:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דניאל פרץ"
+     ]
+    },
+    {
+     "title": "חי בספורט2: סולומון פתח, ברמינגהאם - ווסטהאם 2:0 (מחצית 2)",
      "link": "https://sports.walla.co.il/item/3879988",
-     "date": "2026-12-19T14:07:00+00:00",
+     "date": "2026-12-19T14:35:00+00:00",
      "source": "וואלה",
      "players": [
       "מנור סולומון"
@@ -2963,6 +2966,24 @@
      "source": "וואלה",
      "players": [
       "רמזי ספורי"
+     ]
+    },
+    {
+     "title": "הפועל תל אביב ערכה טקס הוקרה מרגש לנאתכו",
+     "link": "https://www.one.co.il/Article/542165.html?ref=rss",
+     "date": "2026-12-19T13:13:00+00:00",
+     "source": "ONE",
+     "players": [
+      "ביברס נאתכו"
+     ]
+    },
+    {
+     "title": "כבר בדקה ה-40: סולומון נפצע והוחלף אצל ווסטהאם",
+     "link": "https://www.one.co.il/Article/542167.html?ref=rss",
+     "date": "2026-12-19T13:10:00+00:00",
+     "source": "ONE",
+     "players": [
+      "מנור סולומון"
      ]
     },
     {
@@ -3044,33 +3065,6 @@
      "source": "ONE",
      "players": [
       "דני וולף"
-     ]
-    },
-    {
-     "title": "האנטישמיות ברשת והתקרית עם האירים: מנור סולומון מדבר",
-     "link": "https://sports.walla.co.il/item/3879955",
-     "date": "2026-12-18T20:10:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "מנור סולומון"
-     ]
-    },
-    {
-     "title": "סולומון ופרץ מדברים: האנטישמיות והחלום המשותף",
-     "link": "https://www.one.co.il/Article/542122.html?ref=rss",
-     "date": "2026-12-18T19:36:00+00:00",
-     "source": "ONE",
-     "players": [
-      "מנור סולומון"
-     ]
-    },
-    {
-     "title": "צפו: שער מרהיב בכדור חופשי ובישול לדיא סבע, 0:3 לאמדספור",
-     "link": "https://sports.walla.co.il/item/3879949",
-     "date": "2026-12-18T18:11:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דיא סבע"
      ]
     }
    ],
@@ -3274,8 +3268,8 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-19T13:17:34+00:00",
-  "fetched_at": "2026-12-19T13:17:34+00:00"
+  "checked_at": "2026-12-19T14:17:34+00:00",
+  "fetched_at": "2026-12-19T14:17:34+00:00"
  },
  "idf": {
   "data": [
@@ -3305,8 +3299,9 @@
     "date": "2026-12-18T04:00:00+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-19T13:17:34+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-19T14:17:34+00:00",
   "fetched_at": "2026-12-19T13:17:34+00:00"
  },
  "feed_health": {
@@ -3314,44 +3309,44 @@
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-19T12:11:00+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "newest": "2026-12-19T13:52:00+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-18T21:07:00+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "newest": "2026-12-19T06:30:00+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-19T11:15:00+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-19T08:08:00+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-19T14:07:00+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "newest": "2026-12-19T14:47:00+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-19T14:08:00+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "newest": "2026-12-19T15:06:00+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-19T13:00:00+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "newest": "2026-12-19T13:59:00+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3363,31 +3358,31 @@
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-16T20:03:38+00:00",
-    "seen_at": "2026-12-19T12:17:33+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-18T16:00:00+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-19T11:27:28+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-19T08:00:00+00:00",
-    "seen_at": "2026-12-19T13:17:41+00:00",
+    "seen_at": "2026-12-19T14:17:39+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3397,7 +3392,7 @@
     "stuck": false
    }
   },
-  "checked_at": "2026-12-19T13:17:41+00:00"
+  "checked_at": "2026-12-19T14:17:39+00:00"
  },
  "health_news": {
   "data": [
@@ -3552,8 +3547,9 @@
     "date": "2026-11-29T11:07:10+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-19T13:17:35+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-19T14:17:34+00:00",
   "fetched_at": "2026-12-19T13:17:35+00:00"
  }
 }
