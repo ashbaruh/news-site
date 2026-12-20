@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-20T20:17:19+00:00",
-  "fetched_at": "2026-12-20T20:17:19+00:00"
+  "checked_at": "2026-12-20T21:17:35+00:00",
+  "fetched_at": "2026-12-20T21:17:35+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-20T20:17:29+00:00",
-  "fetched_at": "2026-12-20T20:17:29+00:00"
+  "checked_at": "2026-12-20T21:17:47+00:00",
+  "fetched_at": "2026-12-20T21:17:47+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-20T20:17:30+00:00",
-  "fetched_at": "2026-12-20T20:17:30+00:00"
+  "checked_at": "2026-12-20T21:17:49+00:00",
+  "fetched_at": "2026-12-20T21:17:49+00:00"
  },
- "generated_at": "2026-12-20T20:17:30+00:00",
+ "generated_at": "2026-12-20T21:17:49+00:00",
  "globes": {
   "data": {
    "top": [
@@ -94,7 +94,7 @@ window.DB.generated = {
     {
      "title": "\"מומחה בכיר\" בחברה טכנולוגית חוסל בפיצוץ מסתורי בטהרן",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568124",
-     "date": "2026-12-20T18:09:00+00:00"
+     "date": "2026-12-20T20:29:00+00:00"
     }
    ],
    "market": [
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-20T20:17:20+00:00",
-  "fetched_at": "2026-12-20T20:17:20+00:00"
+  "checked_at": "2026-12-20T21:17:37+00:00",
+  "fetched_at": "2026-12-20T21:17:37+00:00"
  },
  "ifa": {
   "data": [
@@ -1164,7 +1164,7 @@ window.DB.generated = {
     "home": "הפועל ב\"ש",
     "away": "הפועל ר\"ג",
     "round": "מחזור 15",
-    "score": "",
+    "score": "1-3",
     "link": "https://www.one.co.il/Soccer/League/1"
    },
    {
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-20T20:17:21+00:00",
-  "fetched_at": "2026-12-20T20:17:21+00:00"
+  "checked_at": "2026-12-20T21:17:37+00:00",
+  "fetched_at": "2026-12-20T21:17:37+00:00"
  },
  "tv": {
   "data": [
@@ -2599,8 +2599,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-20T20:17:22+00:00",
-  "fetched_at": "2026-12-20T20:17:22+00:00"
+  "checked_at": "2026-12-20T21:17:39+00:00",
+  "fetched_at": "2026-12-20T21:17:39+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2712,6 +2712,15 @@ window.DB.generated = {
      "round": "מחזור 15",
      "score": "3-1",
      "link": "https://www.one.co.il/Soccer/League/1"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "20:15",
+     "home": "הפועל ב\"ש",
+     "away": "הפועל ר\"ג",
+     "round": "מחזור 15",
+     "score": "1-3",
+     "link": "https://www.one.co.il/Soccer/League/1"
     }
    ],
    "results_available": true,
@@ -2747,8 +2756,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-20T20:17:22+00:00",
-  "fetched_at": "2026-12-20T20:17:22+00:00"
+  "checked_at": "2026-12-20T21:17:39+00:00",
+  "fetched_at": "2026-12-20T21:17:39+00:00"
  },
  "ai": {
   "data": {
@@ -2779,14 +2788,14 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 941,
+     "likes": 942,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 702,
+     "likes": 704,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2804,18 +2813,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"
     },
     {
-     "title": "Qwen 2511 + Flux.2 Klein",
-     "desc_en": "Edit images with Qwen and enhance with FLUX.2 Klein",
-     "desc_he": "ערוך תמונות עם Qwen והגבר עם FLUX.2 Klein",
-     "likes": 533,
-     "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
-    },
-    {
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
      "likes": 4037,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
+    },
+    {
+     "title": "Qwen 2511 + Flux.2 Klein",
+     "desc_en": "Edit images with Qwen and enhance with FLUX.2 Klein",
+     "desc_he": "ערוך תמונות עם Qwen והגבר עם FLUX.2 Klein",
+     "likes": 533,
+     "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
     },
     {
      "title": "Grog3D",
@@ -2848,8 +2857,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-20T20:17:29+00:00",
-  "fetched_at": "2026-12-20T20:17:29+00:00"
+  "checked_at": "2026-12-20T21:17:46+00:00",
+  "fetched_at": "2026-12-20T21:17:46+00:00"
  },
  "abroad": {
   "data": {
@@ -2963,15 +2972,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "מאמן אייאקס מסביר: כך אני משתמש באוסקר גלוך",
-     "link": "https://www.one.co.il/Article/542291.html?ref=rss",
-     "date": "2026-12-20T14:07:00+00:00",
-     "source": "ONE",
-     "players": [
-      "אוסקר גלוך"
-     ]
-    },
-    {
      "title": "10 דקות לחלאילי, 2:2 דרמטי בין פאלאס לסנדרלנד",
      "link": "https://www.one.co.il/Article/542265.html?ref=rss",
      "date": "2026-12-20T14:00:00+00:00",
@@ -2987,6 +2987,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "אוריין גורן"
+     ]
+    },
+    {
+     "title": "\"דני אבדיה היה בערך הכי גרוע שהוא יכול\" - ואז הגיע השינוי",
+     "link": "https://sports.walla.co.il/item/3880044",
+     "date": "2026-12-20T06:29:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3200,8 +3209,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-20T20:17:25+00:00",
-  "fetched_at": "2026-12-20T20:17:25+00:00"
+  "checked_at": "2026-12-20T21:17:42+00:00",
+  "fetched_at": "2026-12-20T21:17:42+00:00"
  },
  "idf": {
   "data": [
@@ -3232,98 +3241,98 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-20T20:17:25+00:00",
-  "fetched_at": "2026-12-20T20:17:25+00:00"
+  "checked_at": "2026-12-20T21:17:42+00:00",
+  "fetched_at": "2026-12-20T21:17:42+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-20T19:58:00+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "newest": "2026-12-20T20:29:00+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-20T19:00:00+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-20T19:00:00+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-20T06:29:00+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-20T21:05:00+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-20T21:12:00+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "newest": "2026-12-20T21:24:00+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-20T20:00:00+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "newest": "2026-12-20T21:06:00+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-20T20:14:14+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-16T20:03:38+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-18T16:00:00+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-20T16:50:58+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-20T18:30:00+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-20T12:08:45+00:00",
-    "seen_at": "2026-12-20T20:17:30+00:00",
+    "seen_at": "2026-12-20T21:17:49+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-20T20:17:30+00:00"
+  "checked_at": "2026-12-20T21:17:49+00:00"
  },
  "health_news": {
   "data": [
@@ -3479,7 +3488,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-20T20:17:26+00:00",
-  "fetched_at": "2026-12-20T20:17:26+00:00"
+  "checked_at": "2026-12-20T21:17:43+00:00",
+  "fetched_at": "2026-12-20T21:17:43+00:00"
  }
 };
