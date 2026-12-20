@@ -1,0 +1,408 @@
+{
+ "status": "draft",
+ "received_sha256_12": "16abf2b2d2bb",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 4,
+   "initial": 2,
+   "verified": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-20T15:59:03+00:00",
+  "window": {
+   "from": "2026-12-19T15:59:03+00:00",
+   "to": "2026-12-20T15:59:03+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612201559"
+  },
+  "summary": "העימות הצבאי בין החות'ים לקואליציה בהובלת סעודיה ולממשלת תימן מסלים בחילופי מהלומות חוצי-גבולות לאחר קריסת הפסקת האש. החות'ים ביצעו תקיפות כטב\"מים נגד מתקן גז בג'דה ותשתיות אנרגיה נוספות, ושיגרו איומים מפורשים לפגוע בנמלי סעודיה בים האדום. במקביל, הקואליציה פעלה נגד ספינות ומאגרים בנמל ראס עיסא, וצבא תימן מדווח על תקיפות נרחבות ונטרול מאות פעילים בשטח.",
+  "fronts": [
+   {
+    "name": "חזית תימן - ערב הסעודית",
+    "status": "הסלמה בתקיפות כטב\"מים נגד מתקני אנרגיה ואיומים ישירים על נמלים"
+   },
+   {
+    "name": "חזית פנים-תימנית (ממשלת תימן מול החות'ים)",
+    "status": "לחימה עצימה הכוללת מאות תקיפות הדדיות והפרות מתועדות במחוזות שונים"
+   },
+   {
+    "name": "ציר הים האדום ונמל ראס עיסא",
+    "status": "פעילות סיכול ימית של הקואליציה נגד הברחות ומתיחות גוברת סביב הנמלים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12201559-01",
+    "title": "פגיעת כטב\"ם חות'י במתקן גז בעיר ג'דה בסעודיה",
+    "summary": "כטב\"ם ששוגר על ידי החות'ים פגע במתקן של חברת הגז ח'זין בעיר ג'דה שלחוף הים האדום, כך נמסר מטעם הקואליציה בהובלת סעודיה, על רקע החרפת הלחימה בין הצדדים.",
+    "axis": "תימן - ערב הסעודית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T14:04:52+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T14:04:52+00:00",
+    "last_update_at": "2026-12-20T09:24:33+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק למתקן הגז אינו מפורט בדיווחים.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+      "published_at": "2026-12-20T09:24:33+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iranian-specialist-killed-assassination-blast-tehran",
+      "published_at": "2026-12-20T08:39:48+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50577",
+      "published_at": "2026-12-19T14:04:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'דה, ערב הסעודית",
+      "lat": 21.5504,
+      "lon": 39.1742
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12201559-02",
+    "title": "פעולת הקואליציה בנמל ראס עיסא ויירוט כלי שיט",
+    "summary": "הקואליציה בראשות סעודיה תקפה מחסנים המשמשים את החות'ים בנמל ראס עיסא במערב תימן, ופעלה נגד שלוש ספינות החשודות בהברחה שנכנסו למים הטריטוריאליים ללא היתר ותוך עקיפת מנגנון הבדיקה של האו\"ם.",
+    "axis": "הקואליציה בראשות סעודיה - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T17:41:21+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T17:41:21+00:00",
+    "last_update_at": "2026-12-20T02:39:09+00:00",
+    "what_is_not_verified": "פרטי הספינות המעורבות וזהות המפעילים שלהן לא נמסרו על ידי הקואליציה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_gcaptain",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+      "published_at": "2026-12-20T02:39:09+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation",
+      "published_at": "2026-12-19T20:46:36+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa",
+      "published_at": "2026-12-19T17:41:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12201559-03",
+    "title": "איום חות'י לתקוף נמלים סעודיים ודרישה לפינויים",
+    "summary": "החות'ים איימו לפגוע בנמלי הים האדום של ערב הסעודית וקראו לפינוי מידי שלהם, בתגובה לפעולות הקואליציה בנמל ראס עיסא שבשליטתם.",
+    "axis": "תימן - ערב הסעודית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T17:41:21+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-19T17:41:21+00:00",
+    "last_update_at": "2026-12-20T09:24:33+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+      "published_at": "2026-12-20T09:24:33+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
+      "published_at": "2026-12-20T08:02:39+00:00"
+     },
+     {
+      "source_id": "src_gcaptain",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+      "published_at": "2026-12-20T02:39:09+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation",
+      "published_at": "2026-12-19T20:46:36+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa",
+      "published_at": "2026-12-19T17:41:21+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12201559-04",
+    "title": "טענת החות'ים על תקיפה אווירית קטלנית בצנעא",
+    "summary": "משרד הבריאות של החות'ים טען כי כלי טיס של סעודיה תקפו כביש ראשי ותחנת דלק מצפון לצנעא, וגרמו למותם של עשרה בני אדם ולפציעתם של שלושים ושלושה.",
+    "axis": "הקואליציה בראשות סעודיה - תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T17:41:21+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T17:41:21+00:00",
+    "last_update_at": "2026-12-20T08:39:48+00:00",
+    "what_is_not_verified": "הקואליציה בראשות סעודיה לא דיווחה על תקיפות כלשהן בצנעא, ומספר הנפגעים מבוסס רק על הצהרת החות'ים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iranian-specialist-killed-assassination-blast-tehran",
+      "published_at": "2026-12-20T08:39:48+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa",
+      "published_at": "2026-12-19T17:41:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12201559-05",
+    "title": "הצהרת החות'ים על תקיפת תחנות כוח ותשתיות אנרגיה בסעודיה",
+    "summary": "הדובר הצבאי של החות'ים טען כי הארגון פגע בשלוש תחנות כוח באזור ג'אזאן וגרם לנזק ולהפסקת חשמל, לאחר שטען יום קודם לכן לפגיעה בבתי זיקוק ותשתיות בריאד ובג'אזאן.",
+    "axis": "תימן - ערב הסעודית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T17:41:21+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T17:41:21+00:00",
+    "last_update_at": "2026-12-19T17:41:21+00:00",
+    "what_is_not_verified": "אין אימות עצמאי או אישור סעודי לגבי עצם הפגיעה בתחנות הכוח או הפסקת החשמל הנטענת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa",
+      "published_at": "2026-12-19T17:41:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'אזאן, ערב הסעודית",
+      "lat": 16.8947,
+      "lon": 42.558
+     },
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12201559-06",
+    "title": "הודעת צבא תימן על פגיעה במאות יעדים ופעילי חות'ים",
+    "summary": "הכוחות המזוינים של תימן דיווחו על ביצוע 1574 פעולות תקיפה נגד עמדות וריכוזים של המיליציות החות'יות ועל נטרול 298 ממפקדיהן ופעיליהן.",
+    "axis": "מלחמת האזרחים בתימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T14:31:23+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T14:31:23+00:00",
+    "last_update_at": "2026-12-20T14:31:23+00:00",
+    "what_is_not_verified": "הנתונים מבוססים על הודעת צבא תימן בלבד ולא אומתו באופן בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_83b79a30b9fcc785",
+      "url": "https://www.sabanew.net/viewstory/158074",
+      "published_at": "2026-12-20T14:31:23+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12201559-07",
+    "title": "תיעוד הפרות של החות'ים במחוז תעז",
+    "summary": "דוח זכויות אדם תיעד 1093 פשעים והפרות שביצעו החות'ים במחוז תעז בתוך שבוע אחד.",
+    "axis": "מלחמת האזרחים בתימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T12:25:32+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T12:25:32+00:00",
+    "last_update_at": "2026-12-20T12:25:32+00:00",
+    "what_is_not_verified": "פרטי המקרים והמתודולוגיה של הדוח לא פורטו בטקסט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158052",
+      "published_at": "2026-12-20T12:25:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12201559-08",
+    "title": "בחינת נשק מקוצר בייצור מקומי בצפון תימן",
+    "summary": "סרטון שהופץ מציג מבחן השוואתי שנערך בצפון תימן בין רובה סער מקוצר מדגם קרינקוב שלפי הטענה יוצר מקומית, לבין דגם רוסי מקורי, לבדיקת חדירה ואמינות ירי.",
+    "axis": "מלחמת האזרחים בתימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T20:59:53+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T20:59:53+00:00",
+    "last_update_at": "2026-12-19T20:59:53+00:00",
+    "what_is_not_verified": "לא ניתן לאמת האם מכלולי הנשק אכן יוצרו מאפס בתימן או שמדובר בהרכבה ובהסבה של חלפים קיימים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50590",
+      "published_at": "2026-12-19T20:59:53+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת החות'ים בדבר תקיפה אווירית סעודית בצנעא ומספר הנפגעים בה",
+   "טענת החות'ים על פגיעה בתחנות כוח בג'אזאן והפסקת חשמל בעקבותיה",
+   "היקף הנזק המדויק שנגרם לחברת הגז ח'זין בג'דה",
+   "האם רובה הסער המקוצר שנבחן בצפון תימן יוצר כולו בייצור מקומי",
+   "נתוני צבא תימן על מספר התקיפות והפעילים שנוטרלו"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים (אנצאר אללה)",
+    "declared": [
+     "פינוי מידי של כל נמלי הים האדום של ערב הסעודית",
+     "תקיפת מתקני אנרגיה ותחנות כוח בעומק סעודיה בתגובה לפעולותיה בתימן"
+    ],
+    "inferred": [
+     "הרתעת הקואליציה מהמשך פגיעה בנמלים ובאספקה שבשליטתם",
+     "הפגנת יכולת פגיעה מדויקת בתשתיות אסטרטגיות סעודיות"
+    ],
+    "forecast": [
+     "המשך שיגור כטב\"מים וטילים לעבר מתקנים כלכליים ונמלים בסעודיה",
+     "החרפת האיומים והפעולות נגד תנועת כלי שיט בים האדום"
+    ]
+   },
+   {
+    "actor": "הקואליציה בראשות סעודיה וממשלת תימן",
+    "declared": [
+     "סיכול הברחות של משאבים ואמצעי לחימה דרך נמלי תימן ללא היתר",
+     "פגיעה במחסנים וביעדים צבאיים של המיליציות החות'יות"
+    ],
+    "inferred": [
+     "הידוק המצור הימי על הנמלים שבשליטת החות'ים ואכיפת מנגנוני הפיקוח של האו\"ם",
+     "הפחתת הלחץ הצבאי על כוחות הקרקע של ממשלת תימן"
+    ],
+    "forecast": [
+     "המשך יירוט של כלי שיט חשודים במרחב הימי של תימן",
+     "תקיפות אוויריות ממוקדות נגד מוקדי שיגור ומחסנים של החות'ים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+    "accessed_at": "2026-12-20T15:59:03+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation",
+    "accessed_at": "2026-12-20T15:59:03+00:00"
+   },
+   {
+    "source_id": "src_gcaptain",
+    "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+    "accessed_at": "2026-12-20T15:59:03+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
+    "accessed_at": "2026-12-20T15:59:03+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa",
+    "accessed_at": "2026-12-20T15:59:03+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158052",
+    "accessed_at": "2026-12-20T15:59:03+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50590",
+    "accessed_at": "2026-12-20T15:59:03+00:00"
+   }
+  ]
+ }
+}

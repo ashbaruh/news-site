@@ -1,0 +1,496 @@
+{
+ "status": "draft",
+ "received_sha256_12": "d89813b8bce9",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 5,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-20T16:03:34+00:00",
+  "window": {
+   "from": "2026-12-19T16:03:34+00:00",
+   "to": "2026-12-20T16:03:34+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612201603"
+  },
+  "summary": "המשבר הפוליטי והביטחוני בלבנון החריף בעקבות הפגנות המונים שארגן חיזבאללה בביירות נגד החלטות הממשלה לפרקו מנשקו, אירוע שהידרדר לירי קטלני לעבר תומכיו. במקביל נמשכת נוכחות צה\"ל באזור החיץ בדרום לבנון, לצד לחץ צרפתי ובינלאומי לנסיגה ישראלית מלאה. בזירה הסורית מתקיימים מאמצים דיפלומטיים אמריקניים להנעת שיחות ביטחוניות בין ישראל לסוריה, בד בבד עם חזרת נציגויות אירופיות לדמשק.",
+  "fronts": [
+   {
+    "name": "פנים-לבנון (ממשלת לבנון מול חיזבאללה)",
+    "status": "הסלמה פנימית חמורה, עימותים ומחאות רחוב בעקבות ניסיונות הממשלה להגביל את נשק הארגון"
+   },
+   {
+    "name": "דרום לבנון (ישראל מול חיזבאללה)",
+    "status": "נוכחות פעילה של כוחות צה\"ל באזור החיץ לצד פעילות הנדסית וביטחונית בשטח"
+   },
+   {
+    "name": "חזית סוריה וישראל",
+    "status": "מגעים דיפלומטיים עקיפים לגיבוש הסדר ביטחוני על רקע נוכחות כוחות ישראליים באזורי ביטחון"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12201603-01",
+    "title": "הפגנת ענק של חיזבאללה במרכז ביירות נגד ממשלת לבנון",
+    "summary": "רבבות מתומכי חיזבאללה התאספו בכיכר ריאד א-סולח במרכז ביירות למפגן כוח במחאה על צעדי הממשלה להגבלת פעילות הארגון, פירוק נשקו והעברת תיק משלוח חומרי נפץ למועצה המשפטית.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T02:44:53+00:00",
+    "last_update_at": "2026-12-20T15:59:49+00:00",
+    "what_is_not_verified": "מספר המפגינים המדויק אינו מאומת ונע בין רבבות למאות אלפים לפי מקורות שונים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_04f56c6eaa7aa9d8",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T15:59:49+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_04f56c6eaa7aa9d8",
+      "url": "https://english.almanar.com.lb/article/165407/",
+      "published_at": "2026-12-20T14:08:17+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_04f56c6eaa7aa9d8",
+      "url": "https://www.aa.com.tr/en/middle-east/thousands-of-hezbollah-supporters-protest-outside-government-hq-in-beirut-/4165153",
+      "published_at": "2026-12-20T13:02:20+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_04f56c6eaa7aa9d8",
+      "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+      "published_at": "2026-12-20T12:46:30+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_04f56c6eaa7aa9d8",
+      "url": "https://www.ynet.co.il/news/article/s1c7fbr11xe",
+      "published_at": "2026-12-20T11:43:09+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_04f56c6eaa7aa9d8",
+      "url": "https://t.me/abualiexpress/135584",
+      "published_at": "2026-12-20T11:10:46+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_04f56c6eaa7aa9d8",
+      "url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
+      "published_at": "2026-12-20T10:30:22+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_04f56c6eaa7aa9d8",
+      "url": "https://t.me/abualiexpress/135572",
+      "published_at": "2026-12-20T08:21:16+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_04f56c6eaa7aa9d8",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm",
+      "published_at": "2026-12-20T02:44:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12201603-02",
+    "title": "ירי קטלני לעבר תומכי חיזבאללה בתום ההפגנה בביירות",
+    "summary": "אלמונים פתחו באש לעבר מפגינים תומכי חיזבאללה שהתפזרו מהעצרת במרכז הבירה הלבנונית, וכתוצאה מכך נהרגו ונפצעו מספר בני אדם.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T11:43:09+00:00",
+    "last_update_at": "2026-12-20T15:55:31+00:00",
+    "what_is_not_verified": "זהות היורים והמניע טרם אומתו, וכן קיימת סתירה בדיווחים האם נהרג אדם אחד או שניים ומספר הפצועים המדויק.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135599",
+      "published_at": "2026-12-20T15:55:31+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+      "published_at": "2026-12-20T15:37:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50615",
+      "published_at": "2026-12-20T14:49:56+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22104948",
+      "published_at": "2026-12-20T14:35:09+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50611",
+      "published_at": "2026-12-20T14:06:08+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+      "published_at": "2026-12-20T12:46:30+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/s1c7fbr11xe",
+      "published_at": "2026-12-20T11:43:09+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12201603-03",
+    "title": "שיחות שרי החוץ של צרפת וישראל בנושא לבנון וסוריה",
+    "summary": "שר החוץ הצרפתי נפגש בירושלים עם שר החוץ הישראלי וקרא להסגת כוחות צה\"ל מדרום לבנון ומסוריה, בעוד השר הישראלי הדגיש כי כל הסכם בלבנון ייחתם מול הממשלה ולא מול חיזבאללה.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T13:30:07+00:00",
+    "last_update_at": "2026-12-20T15:46:04+00:00",
+    "what_is_not_verified": "האם גובשו הבנות מעשיות כלשהן בין הצדדים מעבר להצהרות בעל פה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/french-fm-urges-israel-withdraw-troops-lebanon",
+      "published_at": "2026-12-20T15:46:04+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/h1erxphbxx",
+      "published_at": "2026-12-20T14:24:49+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22104265",
+      "published_at": "2026-12-20T13:30:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ירושלים, ישראל",
+      "lat": 31.7788,
+      "lon": 35.2258
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12201603-04",
+    "title": "מגעים לחידוש המשא ומתן הביטחוני בין ישראל לסוריה",
+    "summary": "בארצות הברית נערכים לפגישה בין הנשיא טראמפ לראש הממשלה איזנקוט במטרה לבחון חידוש שיחות להסדר ביטחוני בגבול ישראל וסוריה, כאשר גורמים בדמשק מביעים נכונות מותנית בצעדים בשטח.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T04:38:23+00:00",
+    "last_update_at": "2026-12-20T14:43:26+00:00",
+    "what_is_not_verified": "קיומם של מגעים ישירים בין ישראל לסוריה ופרטי המתווה הביטחוני המוצע.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/us-cautiously-optimistic-about-resuming-syria-israel-talks/",
+      "published_at": "2026-12-20T14:43:26+00:00"
+     },
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-israel-negotiations-is-it-time/",
+      "published_at": "2026-12-20T13:59:08+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues",
+      "published_at": "2026-12-20T04:38:23+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12201603-05",
+    "title": "פתיחה מחדש של שגרירות פולין בדמשק ושדרוג יחסים דיפלומטיים",
+    "summary": "פולין וסוריה סיכמו על שדרוג היחסים הדיפלומטיים לדרג שגרירים ופתיחה מחדש של השגרירות הפולנית בדמשק לאחר סגירה שנמשכה ארבע עשרה שנים.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T13:20:36+00:00",
+    "last_update_at": "2026-12-20T14:20:22+00:00",
+    "what_is_not_verified": "מועד השלמת חתימת הסכם ההתאגדות העתידי מול האיחוד האירופי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-and-poland-agree-to-upgrade-diplomatic-representation/",
+      "published_at": "2026-12-20T14:20:22+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/europe/poland-reopens-embassy-in-damascus-after-closure-of-14-years/4165166",
+      "published_at": "2026-12-20T13:20:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12201603-06",
+    "title": "ביקור שר החוץ של נפאל אצל פקחי או\"ם פצועים בסוריה ומחאה בקוניטרה",
+    "summary": "שר החוץ הנפאלי ביקר אנשי כוח שמירת השלום שנפצעו בתקיפה ישראלית בדרום סוריה, בעוד משפחות של עצורים סורים הפגינו מול מפקדת האו\"ם בקוניטרה בדרישה לשחרורם.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T10:42:48+00:00",
+    "last_update_at": "2026-12-20T10:42:48+00:00",
+    "what_is_not_verified": "מספר העצורים הסורים המוחזקים בידי ישראל ונסיבות פציעת הפקחים במדויק.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/asia-pacific/nepalese-foreign-minister-visits-un-peacekeepers-wounded-in-israeli-attack-in-southern-syria/4165062",
+      "published_at": "2026-12-20T10:42:48+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12201603-07",
+    "title": "פעילות צבאית ישראלית ברצועת הביטחון בדרום לבנון",
+    "summary": "חיילים ישראלים ביצעו פיצוץ בכפר בדרום לבנון סמוך לעיירה רמיש, הנמצאת בתוך אזור שליטה וביטחון ישראלי שבו מתקיימת שגרת חיים תחת מצור ובידוד.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T09:00:01+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T09:00:01+00:00",
+    "last_update_at": "2026-12-20T09:00:01+00:00",
+    "what_is_not_verified": "היקף השטח המדויק המוחזק בידי כוחות צה\"ל לאורך הגבול.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_63c576c9cfaaf249",
+      "url": "https://www.theguardian.com/world/2026/dec/20/christmas-israeli-occupied-south-lebanon-rmeish",
+      "published_at": "2026-12-20T09:00:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "רמיש, לבנון",
+      "lat": 33.0778,
+      "lon": 35.3678
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "זהות החמושים שביצעו את הירי לעבר מפגיני חיזבאללה בביירות",
+   "מספר הנפגעים הכולל בתקריות הירי בביירות (בין הרוג אחד לשניים, ומספר הפצועים)",
+   "מספר המשתתפים המדויק בהפגנת חיזבאללה בכיכר ריאד א-סולח",
+   "הפרטים הטכניים והתנאים לחידוש המשא ומתן הביטחוני בין סוריה לישראל",
+   "נסיבות הפגיעה בפקחי כוח שמירת השלום הנפאלים בדרום סוריה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "ביטול החלטות הממשלה והמועצה המשפטית הפוגעות בפעילותו הצבאית",
+     "גירוש שגריר ארצות הברית מלבנון ושמירה על מעמד ההתנגדות"
+    ],
+    "inferred": [
+     "הפעלת לחץ עממי וערעור היציבות הפנימית כדי למנוע את פירוק נשקו",
+     "שימור חופש הפעולה הצבאי והברחות האמל\"ח מול צה\"ל ומול מנגנוני המדינה"
+    ],
+    "forecast": [
+     "המשך חסימות צירים והפגנות בביירות תוך הימנעות מעימות ישיר עם צבא לבנון",
+     "סיכון גובר לחיכוך עדתי אלים במוקדי חיכוך עירוניים עם גורמים סונים"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "ביסוס מונופול המדינה על החזקת נשק",
+     "אכיפת החוק על פעילות צבאית בלתי מורשית והעמדה לדין על הברחות חומרי נפץ"
+    ],
+    "inferred": [
+     "הפגנת ריבונות מול דרישות ארצות הברית והמערב כתנאי לקבלת תמיכה כלכלית ומדינית",
+     "בלימת השפעתו של חיזבאללה על מוסדות השלטון והמשפט"
+    ],
+    "forecast": [
+     "ניסיון להכיל את מחאות הרחוב ללא הידרדרות להתנגשות חמושה כוללת של הצבא מול חיזבאללה"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "היעדר כוונה לספח שטחים בלבנון או בסוריה לצד שמירה על אזורי ביטחון למניעת ואקום",
+     "הגעה להסכמים מול ממשלת לבנון הלגיטימית ולא מול ארגון חיזבאללה"
+    ],
+    "inferred": [
+     "שמירת חופש פעולה התקפי לסיכול התעצמות צבאית של חיזבאללה בבקעת הלבנון ובדרום",
+     "השגת הסדרי ביטחון מחייבים בגבול סוריה בגיבוי אמריקני תוך שימור מרחב החיץ"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות נגד מתקני אמל\"ח ושימור פריסת הכוחות בדרום לבנון ובאזור החיץ בסוריה"
+    ]
+   },
+   {
+    "actor": "סוריה",
+    "declared": [
+     "מוכנות לחידוש המשא ומתן הביטחוני עם ישראל בכפוף לצעדים מוחשיים בשטח",
+     "חידוש הקשרים הדיפלומטיים והכלכליים עם מדינות אירופה לצורך שיקום המדינה"
+    ],
+    "inferred": [
+     "שאיפה להביא לנסיגת כוחות צה\"ל מדרום המדינה באמצעות הסדר בתיווך אמריקני",
+     "השגת לגיטימציה בינלאומית וסיוע כספי לשיקום תשתיות וקליטת פליטים"
+    ],
+    "forecast": [
+     "התקדמות איטית בשיחות הגישוש מול ישראל לקראת מפגש הפסגה בין מנהיגי ארצות הברית וישראל"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/165407/",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/asia-pacific/nepalese-foreign-minister-visits-un-peacekeepers-wounded-in-israeli-attack-in-southern-syria/4165062",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/syria-and-poland-agree-to-upgrade-diplomatic-representation/",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/20/christmas-israeli-occupied-south-lebanon-rmeish",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22104265",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/french-fm-urges-israel-withdraw-troops-lebanon",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135599",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50611",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/h1erxphbxx",
+    "accessed_at": "2026-12-20T16:03:34+00:00"
+   }
+  ]
+ }
+}

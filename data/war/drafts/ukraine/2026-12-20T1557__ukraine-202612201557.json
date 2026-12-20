@@ -1,0 +1,510 @@
+{
+ "status": "draft",
+ "received_sha256_12": "99ed1c71dd39",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 7,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-20T15:57:23+00:00",
+  "window": {
+   "from": "2026-12-19T15:57:23+00:00",
+   "to": "2026-12-20T15:57:23+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612201557"
+  },
+  "summary": "המלחמה בין רוסיה לאוקראינה מתאפיינת בהסלמה הדדית בתקיפות עומק אסטרטגיות, כאשר כוחות אוקראינה פגעו פגיעה משמעותית בגשר קרים ומנגד רוסיה ממשיכה להפציץ תשתיות אנרגיה וריכוזי אוכלוסין בזפוריז'יה ובקייב. במקביל נרשמת התרחבות של החיכוך לזירת הים השחור עם תקיפת ספינות מסחר בסמוך למים הטריטוריאליים של רומניה החברה בנאט\"ו. בזירה המדינית והבינלאומית ניכרות מחלוקות סביב סיוע כלכלי ושיתוף מודיעין, לצד המשך אספקת מערכות הגנה מערביות לקייב.",
+  "fronts": [
+   {
+    "name": "חצי האי קרים ומצר קרץ'",
+    "status": "מתקפה אוקראינית משולבת של כטב\"מים וטילים לעבר גשר קרים שהשביתה את תנועת הרכבות, לצד הפסקות חשמל נרחבות בחצי האי."
+   },
+   {
+    "name": "חזית זפוריז'יה",
+    "status": "הפגזות ותקיפות כטב\"מים רוסיות מסיביות יומיומיות על אזורים אזרחיים ומתקני אנרגיה עם עשרות נפגעים."
+   },
+   {
+    "name": "אגן הים השחור",
+    "status": "פגיעות כטב\"מים בספינות מסחר אזרחיות סמוך לתעלת סולינה ולחופי רומניה, ויירוט כטב\"ם על ידי מטוסי קרב רומניים."
+   },
+   {
+    "name": "חזית דונבאס (לוהנסק וסלוביאנסק)",
+    "status": "תקיפות נגד מתקני חשמל בלוהנסק והתקרבות איטית של כוחות רוסיים לעבר סלוביאנסק במחוז דונצק."
+   },
+   {
+    "name": "העורף באוקראינה (קייב ואודסה)",
+    "status": "יירוטים ונפילות שברי כטב\"מים שגרמו לנפגעים ולנזק למבני ציבור, לצד מתיחות ביטחונית פנימית."
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12201557-01",
+    "title": "מתקפה משולבת של צבא אוקראינה על גשר קרים",
+    "summary": "כוחות הביטחון וההגנה של אוקראינה ביצעו תקיפה נרחבת באמצעות עשרות כטב\"מים וטילי שיוט נגד גשר קרים, אשר פגעה בקשת המסילה והובילה להשבתת תנועת הרכבות.",
+    "axis": "חצי האי קרים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T23:47:52+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T23:47:52+00:00",
+    "last_update_at": "2026-12-20T15:50:30+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת למבנה הגשר והאם מסילת הרכבת הושמדה לחלוטין או שעדיין עומדת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_f002de2f50d1c29f",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T15:50:30+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_f002de2f50d1c29f",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "published_at": "2026-12-20T15:28:15+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_f002de2f50d1c29f",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068610/",
+      "published_at": "2026-12-20T13:21:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_f002de2f50d1c29f",
+      "url": "https://t.me/alexmehacarmel/50603",
+      "published_at": "2026-12-20T10:59:38+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_f002de2f50d1c29f",
+      "url": "https://t.me/alexmehacarmel/50598",
+      "published_at": "2026-12-20T09:11:44+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_f002de2f50d1c29f",
+      "url": "https://t.me/alexmehacarmel/50595",
+      "published_at": "2026-12-20T00:28:27+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_f002de2f50d1c29f",
+      "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
+      "published_at": "2026-12-20T00:14:35+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_f002de2f50d1c29f",
+      "url": "https://t.me/alexmehacarmel/50593",
+      "published_at": "2026-12-19T23:47:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר קרץ', קרים",
+      "lat": 45.281,
+      "lon": 36.5492
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12201557-02",
+    "title": "תקיפות כטב\"מים וטילים רוסיים על זפוריז'יה ופגיעה באזרחים",
+    "summary": "רוסיה ביצעה שורת תקיפות על מחוז זפוריז'יה, אשר פגעו במרכזי קניות, במבני מגורים וברכבים, וגרמו למותם של אזרחים ולעשרות פצועים.",
+    "axis": "חזית זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T01:53:14+00:00",
+    "last_update_at": "2026-12-20T14:28:00+00:00",
+    "what_is_not_verified": "מספר הנפגעים הכולל המדויק, כאשר בדיווחים שונים נמסר על שניים או שלושה הרוגים ועל מספר פצועים שנע בין בודדים לעשרות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_b8c3e2528884ea89",
+      "url": "https://www.ukrinform.net/rubric-ato/4197251-russian-attack-on-zaporizhzhia-kills-two-and-injures-three-damaging-shopping-centres-cars-and-house.html",
+      "published_at": "2026-12-20T14:28:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_b8c3e2528884ea89",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068613/",
+      "published_at": "2026-12-20T13:56:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_b8c3e2528884ea89",
+      "url": "https://www.ukrinform.net/rubric-ato/4197247-death-toll-from-russian-drone-strike-on-zaporizhzhia-rises-to-three.html",
+      "published_at": "2026-12-20T13:33:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_b8c3e2528884ea89",
+      "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/",
+      "published_at": "2026-12-20T10:13:04+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_b8c3e2528884ea89",
+      "url": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/",
+      "published_at": "2026-12-20T01:53:14+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12201557-03",
+    "title": "נפילת שברי כטב\"מים ופגיעה באזרחים בקייב",
+    "summary": "מתקפות רוסיות על הבירה קייב הובילו לנפילת שברי כלי טיס בלתי מאוישים ברובע הולוסייבסקי וברובע פודילסקי, ולפציעתם של שני בני אדם.",
+    "axis": "העורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T14:58:00+00:00",
+    "last_update_at": "2026-12-20T14:58:00+00:00",
+    "what_is_not_verified": "לא נמסרו פרטים לגבי זהות המטרות המדויקות שאליהן כוונו הכטב\"מים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_7792c3644a85d66a",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068623/",
+      "published_at": "2026-12-20T14:58:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12201557-04",
+    "title": "הגעת מערכת הגנה אווירית נוספת מגרמניה לאוקראינה",
+    "summary": "אוקראינה קלטה מערכת הגנה אווירית מתקדמת מסוג איריס-טי שנמסרה במסגרת הסיוע הצבאי מממשלת גרמניה לצורך עיבוי מערך ההגנה.",
+    "axis": "סיוע צבאי בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T14:14:00+00:00",
+    "last_update_at": "2026-12-20T14:58:00+00:00",
+    "what_is_not_verified": "המיקום הספציפי שבו נפרסה המערכת באוקראינה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_f8fc22381e821f2d",
+      "url": "https://www.ukrinform.net/rubric-ato/4197259-zelensky-says-ukraine-has-received-another-irist-system-from-germany.html",
+      "published_at": "2026-12-20T14:58:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_f8fc22381e821f2d",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068615/",
+      "published_at": "2026-12-20T14:14:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12201557-05",
+    "title": "הודעה על חבילת סיוע כספי של האיחוד האירופי לאוקראינה",
+    "summary": "האיחוד האירופי צפוי להעביר לאוקראינה סיוע תקציבי וביטחוני בהיקף של קרוב לעשרה מיליארד אירו למימון תקציב הביטחון.",
+    "axis": "סיוע בינלאומי וכלכלה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T15:09:04+00:00",
+    "last_update_at": "2026-12-20T15:29:00+00:00",
+    "what_is_not_verified": "מועד ההעברה המדויק בפועל של הכספים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_43d8d37dcb1919a1",
+      "url": "https://www.ukrinform.net/rubric-polytics/4197263-zelensky-we-expect-to-receive-nearly-10-billion-in-aid-from-the-european-union.html",
+      "published_at": "2026-12-20T15:29:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_43d8d37dcb1919a1",
+      "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/",
+      "published_at": "2026-12-20T15:09:04+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12201557-06",
+    "title": "תקיפת כלי שיט מסחריים בים השחור סמוך לרומניה",
+    "summary": "נשיא רומניה האשים את רוסיה בתקיפת שלוש ספינות משא מסחריות באמצעות כטב\"מים במימי הים השחור, שתיים מהן בתוך המים הטריטוריאליים של המדינה.",
+    "axis": "זירת הים השחור",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T17:22:40+00:00",
+    "last_update_at": "2026-12-20T05:48:06+00:00",
+    "what_is_not_verified": "גורלו של רב-החובל הנעדר באחת הספינות שנפגעו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383966768",
+      "published_at": "2026-12-20T05:48:06+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "published_at": "2026-12-20T02:20:41+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T17:22:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סולינה, רומניה",
+      "lat": 45.1558,
+      "lon": 29.655
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12201557-07",
+    "title": "תקיפות אוקראיניות על תשתיות אנרגיה במחוז לוהנסק",
+    "summary": "גורמים רשמיים ברפובליקה העממית של לוהנסק דיווחו על פגיעות בתשתיות חשמל שהותירו עשרות אלפי תושבים ללא אספקה, לצד נפגעים בנפש.",
+    "axis": "חזית מזרח אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T11:59:19+00:00",
+    "last_update_at": "2026-12-20T12:13:01+00:00",
+    "what_is_not_verified": "אמינות הדיווח על זהות התוקפים והיקף הנזק הממשי בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_60772516f1293370",
+      "url": "https://tass.com/emergencies/2238483",
+      "published_at": "2026-12-20T12:13:01+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_1f2bb2bf2ec07de7",
+      "url": "https://tass.com/emergencies/2238481",
+      "published_at": "2026-12-20T11:59:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לוהנסק, אוקראינה",
+      "lat": 48.5717,
+      "lon": 39.2973
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12201557-08",
+    "title": "הגשת כתב אישום בגין פיצוץ מכונית תופת שפגע בקצין בכיר בקייב",
+    "summary": "שירות הביטחון של אוקראינה הגיש כתב אישום שלא בפניו נגד אזרח יליד רוסיה שנמלט לבלארוס, בחשד שהניח מטען שהרג מפקד צבאי בכיר ואנשים נוספים.",
+    "axis": "העורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T15:59:59+00:00",
+    "last_update_at": "2026-12-19T18:33:48+00:00",
+    "what_is_not_verified": "זהותו ושמו המלא של החשוד שלא פורסמו בידי הרשויות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_7ddd2c503611f288",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "published_at": "2026-12-19T18:33:48+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_7ddd2c503611f288",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T15:59:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12201557-09",
+    "title": "התפטרות ולרי זלוז'ני מתפקיד שגריר אוקראינה בבריטניה",
+    "summary": "מפקד הצבא האוקראיני לשעבר ולרי זלוז'ני התפטר מתפקידו כשגריר אוקראינה בממלכה המאוחדת, על רקע סקרי דעת קהל שהציגו אותו כיריבו הפוליטי הבולט של זלנסקי.",
+    "axis": "מדיני ופוליטיקה פנימית באוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T15:44:06+00:00",
+    "last_update_at": "2026-12-19T15:57:23+00:00",
+    "what_is_not_verified": "המניעים האישיים הישירים להתפטרות מעבר לדיווח על הסקרים",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "published_at": "2026-12-19T15:44:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לונדון, הממלכה המאוחדת",
+      "lat": 51.5074,
+      "lon": -0.1278
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "הטענה הרוסית לפיה שוגר טיל אס-200 שהוסב לטיל בליסטי לעבר מוסקבה",
+   "טענת הדיפלומט הרוסי מירושניק על תקיפת מעל 130 אמבולנסים בידי אוקראינה ב-2026",
+   "מידת ההרס הסופית של מסילת הרכבת בגשר קרים והאפשרות להמשיך להשתמש בה",
+   "הדיווח לפיו סוכנויות מודיעין באירופה מסתירות תוכניות מבצעיות מארצות הברית מחשש להדלפות",
+   "קיומה ותוקפה של הפסקת אש ממשית שבירך עליה האפיפיור לאו ה-14"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0704,
+    "unit": "USD",
+    "change_pct": -0.07,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "השבתת צירי האספקה הלוגיסטיים של הצבא הרוסי בקרים ופגיעה במערכות ההגנה האווירית שלו",
+     "הבטחת מימון תקציב הביטחון לשנת 2026 באמצעות סיוע האיחוד האירופי וקליטת מערכות הגנה מתקדמות"
+    ],
+    "inferred": [
+     "שיבוש הרציפות המבצעית של רוסיה באמצעות תקיפות עומק אסטרטגיות כדי לפצות על לחץ בחזית הקרקעית",
+     "שמירה על עצמאות תכנונית מול בעלות הברית המערביות לאור תנודות פוליטיות בוושינגטון"
+    ],
+    "forecast": [
+     "המשך מיקוד מאמצי התקיפה בנכסים אסטרטגיים בחצי האי קרים ופגיעה בשרשראות אספקה רוסיות",
+     "הגברת הלחץ על מדינות אירופה להאיץ משלוחי תחמושת והגנה אווירית לפני שינויים במדיניות האמריקאית"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "פגיעה בתשתיות אנרגיה ומטרות צבאיות ברחבי אוקראינה לשם פגיעה ביכולת העמידה שלה",
+     "בלימת מתקפות הטילים והכטב\"מים האוקראיניים על שטח רוסיה והשטחים שבשליטתה"
+    ],
+    "inferred": [
+     "שחיקת כושר השינוע הימי של סחורות בים השחור והרתעת חברות ספנות משימוש בנמלי אוקראינה",
+     "ערעור הנחישות האירופית ותמיכת מדינות המערב בקייב באמצעות יצירת חיכוך בסמוך לגבולות נאט\"ו"
+    ],
+    "forecast": [
+     "החרפת התקיפות על רשת החשמל והאנרגיה האוקראינית במהלך חודשי החורף",
+     "המשך ניסיונות יירוט והגנה מוגברים סביב גשר קרים תוך מענה התקפי לעבר ערי המחוז של אוקראינה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-20T15:57:23+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+    "accessed_at": "2026-12-20T15:57:23+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/",
+    "accessed_at": "2026-12-20T15:57:23+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068615/",
+    "accessed_at": "2026-12-20T15:57:23+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/emergencies/2238481",
+    "accessed_at": "2026-12-20T15:57:23+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50593",
+    "accessed_at": "2026-12-20T15:57:23+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4197263-zelensky-we-expect-to-receive-nearly-10-billion-in-aid-from-the-european-union.html",
+    "accessed_at": "2026-12-20T15:57:23+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383966768",
+    "accessed_at": "2026-12-20T15:57:23+00:00"
+   }
+  ]
+ }
+}
