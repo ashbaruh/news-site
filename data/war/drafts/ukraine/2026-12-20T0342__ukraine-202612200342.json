@@ -1,0 +1,583 @@
+{
+ "status": "draft",
+ "received_sha256_12": "37c9239e3d98",
+ "preview": {
+  "events": 12,
+  "levels": {
+   "shared_root": 4,
+   "verified": 2,
+   "initial": 5,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-20T03:42:20+00:00",
+  "window": {
+   "from": "2026-12-19T03:42:20+00:00",
+   "to": "2026-12-20T03:42:20+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612200342"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה כוללת התנגשויות קרקעיות אינטנסיביות לצד מתקפות אוויריות מוגברות ושימוש נרחב בכטב\"מים וטילים. המערכה גולשת יותר ויותר למרחב הימי בים השחור עם פגיעות בספינות סוחר זרות ויירוטי כטב\"מים ליד שטח נאט\"ו, במקביל למאמץ אוקראיני לפגוע בגשר קרים. בציר המדיני והבין-לאומי מועלות טענות לפעולות חבלה רוסיות במדינות אירופיות וקריאות להרחבת הסנקציות על סחר הנפט הימי של רוסיה.",
+  "fronts": [
+   {
+    "name": "ציר פוקרובסק",
+    "status": "לחימה כבדה וקרבות מגע רציפים"
+   },
+   {
+    "name": "ציר קוסטיאנטיניבקה",
+    "status": "לחימה בעצימות גבוהה עם היתקלויות מרובות"
+   },
+   {
+    "name": "הים השחור ומבואות רומניה",
+    "status": "פגיעות בכלי שיט אזרחיים, חדירת כטב\"מים ויירוטים של מטוסי נאט\"ו"
+   },
+   {
+    "name": "חצי האי קרים וגשר קרים",
+    "status": "מתקפות טילים וכטב\"מים אוקראיניות מול מערכי נ\"מ רוסיים"
+   },
+   {
+    "name": "זפוריז'יה",
+    "status": "תקיפות אוויריות והפצצות רוסיות על מבנים אזרחיים"
+   },
+   {
+    "name": "עורף קריבי ריה ודניפרופטרובסק",
+    "status": "תקיפות ממוקדות באמצעות כטב\"מים סילוניים נגד תשתיות תעשייתיות"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12200342-01",
+    "title": "תקיפות כטב\"מים רוסיים נגד ספינות מסחר ליד סולינה בים השחור",
+    "summary": "רומניה האשימה את רוסיה בפגיעה בשלוש ספינות מסחר בים השחור ליד נמל סולינה. אחת הספינות עלתה באש והקברניט שלה נעדר.",
+    "axis": "הים השחור",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T15:03:00+00:00",
+    "last_update_at": "2026-12-20T02:20:41+00:00",
+    "what_is_not_verified": "רוסיה לא הודתה בביצוע התקיפה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "published_at": "2026-12-20T02:20:41+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197007-sybiha-attacks-on-ships-off-romania-shows-russia-has-no-intention-of-ending-war.html",
+      "published_at": "2026-12-19T23:28:00+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T17:22:40+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+      "published_at": "2026-12-19T17:20:59+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068526/",
+      "published_at": "2026-12-19T15:03:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סולינה, רומניה",
+      "lat": 45.1558,
+      "lon": 29.655
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12200342-02",
+    "title": "יירוט כטב\"ם על ידי מטוסי אף-16 רומניים בשמי הים השחור",
+    "summary": "מטוסי קרב רומניים יירטו כטב\"ם שחדר למרחב האווירי של רומניה מעל הים השחור.",
+    "axis": "הים השחור",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T15:03:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T15:03:00+00:00",
+    "last_update_at": "2026-12-20T02:20:41+00:00",
+    "what_is_not_verified": "זהות המפעיל של הכטב\"ם שיורט לא צוינה מפורשות בדיווח היירוט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_cf6c0f1fba0725e0",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "published_at": "2026-12-20T02:20:41+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_cf6c0f1fba0725e0",
+      "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+      "published_at": "2026-12-19T17:20:59+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_729821cf0d75ea73",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068526/",
+      "published_at": "2026-12-19T15:03:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12200342-03",
+    "title": "תקיפות אוויריות רוסיות על יעדים אזרחיים בזפוריז'יה",
+    "summary": "תקיפות של חיל האוויר הרוסי על מבני מגורים ומבנים בעיר זפוריז'יה גרמו למספר הרוגים ועשרות פצועים במועדים שונים.",
+    "axis": "זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T16:09:00+00:00",
+    "last_update_at": "2026-12-20T02:20:41+00:00",
+    "what_is_not_verified": "סתירה במספרי הנפגעים המדויקים בין הדיווחים השונים (2 או 3 הרוגים, בין 8 ל-20 פצועים).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_105c07e04195be94",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "published_at": "2026-12-20T02:20:41+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_105c07e04195be94",
+      "url": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/",
+      "published_at": "2026-12-20T01:53:14+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_105c07e04195be94",
+      "url": "https://www.ukrinform.net/rubric-ato/4197115-russian-attack-on-zaporizhzhia-kills-one-injures-four.html",
+      "published_at": "2026-12-19T19:15:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_105c07e04195be94",
+      "url": "https://www.ukrinform.net/rubric-ato/4197105-russian-strike-sets-apartment-building-ablaze-in-zaporizhzhia-injuring-three.html",
+      "published_at": "2026-12-19T17:32:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_20b9d5525aa41627",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068530/",
+      "published_at": "2026-12-19T16:09:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12200342-04",
+    "title": "פגיעה באתר דתי היסטורי באי חורטיצה",
+    "summary": "תקיפה רוסית הציתה כנסיית עץ היסטורית באי חורטיצה שבזפוריז'יה, ונמצאו במקום רסיסי כטב\"ם.",
+    "axis": "זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T12:26:01+00:00",
+    "last_update_at": "2026-12-19T12:26:01+00:00",
+    "what_is_not_verified": "אין אימות עצמאי לזיהוי הרסיסים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_2f5162542f4330db",
+      "url": "https://www.theguardian.com/world/video/2026/dec/19/fire-engulfs-historic-ukraine-church-after-reported-russian-strike-video",
+      "published_at": "2026-12-19T12:26:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חורטיצה, זפוריז'יה, אוקראינה",
+      "lat": 47.8194,
+      "lon": 35.102
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12200342-05",
+    "title": "מתקפה אוקראינית באמצעות טילים וכטב\"מים על גשר קרים",
+    "summary": "דווח על תקיפה מסיבית של כוחות אוקראינה נגד גשר קרים באמצעות כטב\"מים וטילים, לצד פעילות מערכות הגנה אווירית רוסיות.",
+    "axis": "קרים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-19T23:47:52+00:00",
+    "last_update_at": "2026-12-20T00:28:27+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק או תוצאות הפגיעות בגשר אינם מאומתים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50595",
+      "published_at": "2026-12-20T00:28:27+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
+      "published_at": "2026-12-20T00:14:35+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50593",
+      "published_at": "2026-12-19T23:47:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "גשר קרים",
+      "lat": 45.2786,
+      "lon": 36.5393
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12200342-06",
+    "title": "טענות רוסיות לפגיעות אוקראיניות במחוז דונייצק ובמחוז בריאנסק",
+    "summary": "כלי תקשורת רוסיים דיווחו על 11 הפגזות אוקראיניות בדונייצק ועל פגיעת כטב\"ם בכפר קיסטר שבמחוז בריאנסק שגרמה למות אדם.",
+    "axis": "דונבאס והגבול הרוסי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T17:56:34+00:00",
+    "last_update_at": "2026-12-19T22:51:01+00:00",
+    "what_is_not_verified": "אין אימות בלתי תלוי לטענות הרוסיות הרשמיות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2238393",
+      "published_at": "2026-12-19T22:51:01+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2238345",
+      "published_at": "2026-12-19T17:56:34+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דונייצק",
+      "lat": 48.0159,
+      "lon": 37.8013
+     },
+     {
+      "name": "קיסטר, בריאנסק, רוסיה",
+      "lat": 52.411,
+      "lon": 33.099
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12200342-07",
+    "title": "תקיפות אוקראיניות על שלוש מטרות תשתית רוסיות בחרסון, דונייצק ורוסטוב",
+    "summary": "המטה הכללי של צבא אוקראינה הודיע על פגיעה ביחידת תיקונים בחרסון, עמדת פיקוד כטב\"מים בדונייצק וריכוז כוחות במחוז רוסטוב שברוסיה.",
+    "axis": "מזרח ודרום אוקראינה / רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T16:38:00+00:00",
+    "last_update_at": "2026-12-19T16:38:00+00:00",
+    "what_is_not_verified": "היקף הנזק והנפגעים הממשיים בצד הרוסי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_4e70671d3fba6210",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068531/",
+      "published_at": "2026-12-19T16:38:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קטריניבקה, דונייצק, אוקראינה",
+      "lat": 47.8749,
+      "lon": 37.3442
+     },
+     {
+      "name": "דונייצק, רוסטוב, רוסיה",
+      "lat": 48.3383,
+      "lon": 39.9509
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12200342-08",
+    "title": "תקיפת כטב\"ם נגד רכב פינוי של ארגון צדקה בדונייצק",
+    "summary": "כוחות רוסיים תקפו באמצעות כטב\"ם רכב של צוות הפינוי מארגון מלאכי הישועה במחוז דונייצק.",
+    "axis": "דונייצק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T17:42:00+00:00",
+    "last_update_at": "2026-12-19T17:42:00+00:00",
+    "what_is_not_verified": "מצב הנפגעים מהתקיפה לא פורט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197106-russian-drone-strikes-angels-of-salvation-evacuation-teams-vehicle-in-donetsk-region.html",
+      "published_at": "2026-12-19T17:42:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12200342-09",
+    "title": "תקיפות כפולות נגד מתקן תעשייתי בקריבי ריה",
+    "summary": "מתקן תעשייתי בקריבי ריה הותקף פעמיים במהלך היום על ידי כוחות רוסיים, בין היתר באמצעות כטב\"ם סילוני.",
+    "axis": "דניפרופטרובסק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T09:21:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T16:53:00+00:00",
+    "last_update_at": "2026-12-19T16:53:00+00:00",
+    "what_is_not_verified": "שם המתקן והיקף הנזק לא פורסמו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_75a7db935956cf7b",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068532/",
+      "published_at": "2026-12-19T16:53:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קריבי ריה, אוקראינה",
+      "lat": 47.9103,
+      "lon": 33.3918
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12200342-10",
+    "title": "הגשת כתב אישום באוקראינה בגין חיסול מפקד צבאי בקייב",
+    "summary": "שירות הביטחון האוקראיני הגיש כתב אישום נגד אדם ממוצא רוסי שנמלט לבלארוס, בחשד שהניח מטען חבלה ברכב בהוראת המודיעין הרוסי.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T15:59:59+00:00",
+    "last_update_at": "2026-12-19T18:33:48+00:00",
+    "what_is_not_verified": "זהות החשוד המדויקת שטרם פורסמה רשמית בשמו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_7ddd2c503611f288",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "published_at": "2026-12-19T18:33:48+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_7ddd2c503611f288",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-19T15:59:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12200342-11",
+    "title": "התפטרות ולרי זלוז'ני מתפקיד שגריר אוקראינה בבריטניה",
+    "summary": "מפקד הצבא לשעבר של אוקראינה, ולרי זלוז'ני, התפטר מתפקידו כשגריר בבריטניה לאחר סקר שהציג אותו כיריב פוליטי מוביל לנשיא.",
+    "axis": "זירה דיפלומטית ופוליטית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T15:44:06+00:00",
+    "last_update_at": "2026-12-19T15:44:06+00:00",
+    "what_is_not_verified": "סיבת ההתפטרות הרשמית מפיו של זלוז'ני עצמו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "published_at": "2026-12-19T15:44:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לונדון, בריטניה",
+      "lat": 51.5074,
+      "lon": -0.1278
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12200342-12",
+    "title": "ייחוס פיצוץ מפעל חומרי הנפץ בסרביה למודיעין הרוסי",
+    "summary": "הערכת קהילת המודיעין של ארה\"ב קובעת כי המודיעין הצבאי הרוסי אחראי לפיצוצים במפעל חומרי הנפץ פרבה איסקרה בסרביה שסיפק נשק בעקיפין לאוקראינה.",
+    "axis": "אירופה ומבצעי חבלה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T17:53:53+00:00",
+    "last_update_at": "2026-12-19T18:21:00+00:00",
+    "what_is_not_verified": "האם ממשלת רוסיה מודה במעורבות או שמא מדובר בהערכה בלבד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068537/",
+      "published_at": "2026-12-19T18:21:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
+      "published_at": "2026-12-19T17:53:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "באריץ', סרביה",
+      "lat": 44.6516,
+      "lon": 20.2584
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים הכולל בתקיפות הרוסיות בזפוריז'יה עקב סתירה בין הדיווחים",
+   "מידת הנזק המדויקת שנגרמה לגשר קרים במתקפה הנוכחית",
+   "האחריות הרוסית הישירה לפיצוץ במפעל חומרי הנפץ בסרביה (הערכת מודיעין ללא נטילת אחריות)",
+   "גורם השריפה שפרצה במתקן התעשייה הביטחונית בצרפת"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0704,
+    "unit": "USD",
+    "change_pct": -0.07,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "דרישה להטלת איסור מוחלט על שירותים ימיים להובלת נפט רוסי",
+     "השבת כ-2,000 אזרחים אוקראינים הכלואים ברוסיה",
+     "הגנה על חופש השיט והצגת התקיפות הימיות של רוסיה כהוכחה לחוסר רצונה בסיום המלחמה"
+    ],
+    "inferred": [
+     "שיבוש קווי האספקה הלוגיסטיים של הצבא הרוסי באמצעות פגיעה בגשר קרים ומתקני פיקוד ותיקונים",
+     "גרירת מעורבות דיפלומטית וביטחונית חזקה יותר של מדינות אירופה ונאט\"ו"
+    ],
+    "forecast": [
+     "המשך שימוש גובר ברחפני FPV וכטב\"מים בעומק השטחים שבשליטה רוסית"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "סיכול כטב\"מים וטילים מעל הים השחור, בלגורוד ובריאנסק",
+     "טענה לפגיעות אוקראיניות בריכוזי אוכלוסייה בדונייצק ובזפורוז'יה"
+    ],
+    "inferred": [
+     "פגיעה במרחב הסחר הימי של אוקראינה בים השחור והרתעת חברות ספנות זרות",
+     "שחיקת תשתיות תעשייתיות ואזרחיות בערי אוקראינה במטרה להפעיל לחץ פסיכולוגי וכלכלי",
+     "ביצוע מבצעי חבלה ושיבוש של שרשראות אספקה ביטחוניות באירופה"
+    ],
+    "forecast": [
+     "המשך הלחץ ההתקפי בחזיתות דונבאס וזפוריז'יה לצד הרחבת השימוש בכטב\"מים מתקדמים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-20T03:42:20+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+    "accessed_at": "2026-12-20T03:42:20+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
+    "accessed_at": "2026-12-20T03:42:20+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068537/",
+    "accessed_at": "2026-12-20T03:42:20+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/defense/2238345",
+    "accessed_at": "2026-12-20T03:42:20+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50593",
+    "accessed_at": "2026-12-20T03:42:20+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4197106-russian-drone-strikes-angels-of-salvation-evacuation-teams-vehicle-in-donetsk-region.html",
+    "accessed_at": "2026-12-20T03:42:20+00:00"
+   }
+  ]
+ }
+}

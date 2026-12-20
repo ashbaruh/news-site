@@ -1,0 +1,510 @@
+{
+ "status": "draft",
+ "received_sha256_12": "1b3f11b74e25",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 5,
+   "verified": 2,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-20T03:46:40+00:00",
+  "window": {
+   "from": "2026-12-19T03:46:40+00:00",
+   "to": "2026-12-20T03:46:40+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612200346"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת בחיכוך צבאי מתמשך בדרום לבנון ובמתיחות מדינית-ביטחונית גוברת בתוך לבנון מול כוונות הממשלה לפרק את חיזבאללה מנשקו. במקביל, בסוריה מתמודד הממשל החדש עם השלכות תקיפות ישראליות באזור החיץ שהביאו להרג אנשי או\"ם, ופועל לשיקום תשתיות אזרחיות לצד התמודדות עם איומי טרור בדרום המדינה. ישראל ממשיכה לשמור על נוכחות ברצועת הביטחון בדרום לבנון ולתקוף יעדים להסרת איומים, חרף ההסכמים והלחץ הבינלאומי.",
+  "fronts": [
+   {
+    "name": "דרום לבנון / גבול ישראל-לבנון",
+    "status": "פעילות צבאית ישראלית ממוקדת הכוללת תקיפות כטב\"מים, מטוסי קרב וארטילריה מול פעילי חיזבאללה בקרבת אזור הביטחון."
+   },
+   {
+    "name": "ביירות / הפוליטיקה הפנימית בלבנון",
+    "status": "הסלמה פוליטית חריפה ומחאות רחוב של תומכי חיזבאללה נגד החלטות ממשלת לבנון לפרוק את הארגון מנשקו."
+   },
+   {
+    "name": "דרום סוריה / אזור החיץ ברמת הגולן",
+    "status": "מתיחות דיפלומטית ובינלאומית בעקבות הרג משקיפי אונדו\"ף מירי צה\"ל ודרישות סוריות-נפאליות לחקירה בלתי תלויה."
+   },
+   {
+    "name": "פנים סוריה / דרום המדינה",
+    "status": "מאמצי שיקום שלטוני ותחבורתי של הממשל החדש בדמשק מול איומי שרידי דאעש ותקיפות תגמול ירדניות."
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12200346-01",
+    "title": "היערכות חיזבאללה לעצרת ומפגן כוח בביירות מול מטה ראש הממשלה",
+    "summary": "תומכי חיזבאללה מתכוננים להפגנה מרכזית בכיכר ריאד א-סולח סמוך למטה ראש הממשלה בביירות, על רקע עימות ממושך עם הממשלה שדורשת לפרק את הארגון מנשקו בעקבות תפיסת חצי טון חומרי נפץ. המזכ\"ל נעים קאסם צפוי לשאת נאום טלוויזיוני בעצרת.",
+    "axis": "לבנון - פנים וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T16:05:28+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-19T16:05:28+00:00",
+    "last_update_at": "2026-12-20T02:44:53+00:00",
+    "what_is_not_verified": "היקף ההשתתפות בפועל בעצרת וההשלכות של ההסלמה עליה מאיים הארגון",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_afp",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm",
+      "published_at": "2026-12-20T02:44:53+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_afp",
+      "url": "https://t.me/abualiexpress/135523",
+      "published_at": "2026-12-19T16:05:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12200346-02",
+    "title": "תקיפה ישראלית והריגת שני אנשי חיזבאללה בדרום לבנון",
+    "summary": "צה\"ל ביצע תקיפה מהאוויר בדרום לבנון שבה נהרגו שני פעילי חיזבאללה שנעו על אופנוע סמוך לרצועת הביטחון במרחב א-דמשקיה. גורמי רפואה ומדיה בלבנון דיווחו על חילוץ שתי גופות כתוצאה מהתקיפה.",
+    "axis": "ישראל - חיזבאללה / לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T12:47:27+00:00",
+    "last_update_at": "2026-12-19T18:22:26+00:00",
+    "what_is_not_verified": "סתירות בדיווחים לגבי כלי הרכב המדויק (אופנוע מול רכב) והמיקום המדויק (א-דמשקיה, אל-ג'רמק או כפר תבנית)",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25861",
+      "published_at": "2026-12-19T12:47:27+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/164942/",
+      "published_at": "2026-12-19T18:22:26+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/164922/",
+      "published_at": "2026-12-19T17:45:48+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israeli-strike-kills-two-southern-lebanon",
+      "published_at": "2026-12-19T15:59:27+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50576",
+      "published_at": "2026-12-19T13:15:04+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/bodies-of-2-people-recovered-after-israeli-strike-in-southern-lebanon/4164618",
+      "published_at": "2026-12-19T13:07:15+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135517",
+      "published_at": "2026-12-19T12:51:08+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל-ג'רמק, לבנון",
+      "lat": 33.3883,
+      "lon": 35.5403
+     },
+     {
+      "name": "כפר תבנית, לבנון",
+      "lat": 33.3519,
+      "lon": 35.5186
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12200346-03",
+    "title": "תקיפות חיל האוויר הישראלי וירי ארטילרי בדרום לבנון",
+    "summary": "מטוסי קרב ישראליים תקפו בעיירות בית יהון ונבטיה אל-פוקא, ובמקביל בוצע ירי ארטילרי לעבר אל-קנטרה ואזור ואדי אל-חוג'יר בדרום לבנון.",
+    "axis": "ישראל - חיזבאללה / לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T12:37:26+00:00",
+    "last_update_at": "2026-12-19T18:22:26+00:00",
+    "what_is_not_verified": "היקף הנזק והנפגעים בתקיפות אלו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/164942/",
+      "published_at": "2026-12-19T18:22:26+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135514",
+      "published_at": "2026-12-19T12:37:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נבטיה אל-פוקא, לבנון",
+      "lat": 33.3619,
+      "lon": 35.4987
+     },
+     {
+      "name": "בית יהון, לבנון",
+      "lat": 33.1582,
+      "lon": 35.4212
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12200346-04",
+    "title": "דרישת סוריה ונפאל לחקירת או\"ם עצמאית של הרג משקיפי אונדו\"ף",
+    "summary": "שרי החוץ של סוריה ונפאל דרשו לפתוח בחקירה עצמאית בהובלת האו\"ם בעקבות ירי ארטילרי ישראלי שהרג ארבעה משקיפי שלום נפאלים ופצע 11 באזור החיץ ברמת הגולן.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T12:21:09+00:00",
+    "last_update_at": "2026-12-20T02:15:07+00:00",
+    "what_is_not_verified": "ממצאי התחקיר הישראלי הפנימי לעומת דרישת האו\"ם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-hails-un-security-council-condemnation-of-israeli-attack-on-peacekeepers/4164880",
+      "published_at": "2026-12-20T02:15:07+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "published_at": "2026-12-20T00:00:26+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syria-nepal-push-ind-un-probe-after-4-peacekeepers-killed",
+      "published_at": "2026-12-19T17:23:23+00:00"
+     },
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-nepal-call-for-probe-into-israeli-attack-on-undof/",
+      "published_at": "2026-12-19T17:19:59+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/syria-nepal-push-independent-un-probe-israeli-fire-killed-four-peacekeepers",
+      "published_at": "2026-12-19T13:46:29+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/top-nepalese-diplomat-demands-full-accountability-for-deaths-of-4-un-peacekeepers-in-syria/4164609",
+      "published_at": "2026-12-19T12:52:05+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/nepals-foreign-minister-calls-full-accountability-peacekeepers-killing",
+      "published_at": "2026-12-19T12:45:06+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/deadly-israeli-attack-on-un-peacekeepers-in-syria-sets-dangerous-precedent-foreign-minister/4164593",
+      "published_at": "2026-12-19T12:21:09+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12200346-05",
+    "title": "תנועת אמל דוחה את החלטת האו\"ם על נסיגת יוניפי\"ל מלבנון",
+    "summary": "תנועת אמל הלבנונית הודיעה על דחיית החלטת מועצת הביטחון של האו\"ם בנוגע למתווה נסיגת כוחות יוניפי\"ל בשנת 2027, בטענה שההחלטה מתעלמת מהמשך הכיבוש הישראלי של שטחים בלבנון ואינה דורשת את נסיגת ישראל.",
+    "axis": "לבנון - פנים ובינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T10:08:12+00:00",
+    "last_update_at": "2026-12-19T12:00:35+00:00",
+    "what_is_not_verified": "האם התנגדות אמל תשפיע באופן מעשי על יישום תוכנית הנסיגה של האו\"ם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/unifil-outlines-tasks-for-2027-withdrawal-from-lebanon/4164583",
+      "published_at": "2026-12-19T12:00:35+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/lebanons-amal-movement-rejects-un-resolution-on-unifil-withdrawal/4164523",
+      "published_at": "2026-12-19T10:08:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12200346-06",
+    "title": "ירדן הודיעה על כוונתה להוציא להורג מחבלים שביצעו פיגוע בכנסייה",
+    "summary": "ירדן מסרה כי תוציא להורג שלושה מורשעים בפיגוע ירי בכנסייה יוונית-אורתודוקסית באוקטובר שבו נרצחו תשעה בני אדם; בעקבות הפיגוע ביצעה ירדן תקיפות נגד יעדי דאעש בדרום סוריה שהובילו לפגיעה באזרחים ולהקמת ועדת ביטחון משותפת בין ירדן לסוריה.",
+    "axis": "סוריה - ירדן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T00:02:47+00:00",
+    "last_update_at": "2026-12-20T00:31:04+00:00",
+    "what_is_not_verified": "המועד המדויק להוצאה להורג וממצאי הוועדה הביטחונית המשותפת של ירדן וסוריה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/jordan-execute-3-men-over-deadly-church-attack-state-media",
+      "published_at": "2026-12-20T00:31:04+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-execute-three-men-sentenced-death-over-church-shooting",
+      "published_at": "2026-12-20T00:02:47+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12200346-07",
+    "title": "הצהרות נשיא סוריה לגבי שיקום כלכלי ומיגור מחנות העקורים",
+    "summary": "נשיא סוריה אחמד א-שראע הצהיר בישיבת ממשלה כי המדינה חייבת למגר את העוני ולפרק את כל מחנות האוהלים במדינה בתוך שנה, במקביל לחזרת כארבעה מיליון פליטים ועקורים מאז נפילת משטר אסד.",
+    "axis": "סוריה - פנים ושיקום",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T14:50:40+00:00",
+    "last_update_at": "2026-12-19T14:50:40+00:00",
+    "what_is_not_verified": "יכולת הממשל הסורי לעמוד ביעד של סגירת כל מחנות האוהלים תוך שנה בהינתן 5.4 מיליון עקורים שנותרו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syrias-sharaa-calls-government-alleviate-poverty",
+      "published_at": "2026-12-19T14:50:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12200346-08",
+    "title": "התרחבות פעילות התעופה האזרחית והשיקום של נמלי תעופה בסוריה",
+    "summary": "רשות התעופה האזרחית בסוריה דיווחה על הפעלת טיסות מתוזמנות ל-32 יעדים בינלאומיים מדמשק, חלב ודיר א-זור, לצד עבודות לשיקום נמלי התעופה בלטקיה ובקמישלי לקראת פתיחתם המחודשת.",
+    "axis": "סוריה - פנים ושיקום",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-19T16:45:10+00:00",
+    "last_update_at": "2026-12-19T16:45:10+00:00",
+    "what_is_not_verified": "המועד המדויק לפתיחת נמל התעופה בלטקיה והיענות חברות זרות לטוס לקמישלי ודיר א-זור",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_9c4fd2414f46e61d",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syrias-airports-serve-32-international-destinations/",
+      "published_at": "2026-12-19T16:45:10+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     },
+     {
+      "name": "קמישלי, סוריה",
+      "lat": 37.0496,
+      "lon": 41.2307
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "סתירה בפרטי כלי הרכב שבו הותקפו אנשי חיזבאללה: אופנוע לפי צה\"ל לעומת רכב לפי סוכנות הידיעות הלבנונית",
+   "סתירה במיקום התקיפה בדרום לבנון: א-דמשקיה, אל-ג'רמק או אזור כפר תבנית",
+   "נסיבות הפגיעה המדויקות של הפגז הישראלי בעמדת משקיפי האו\"ם ברמת הגולן וממצאי התחקירים השונים",
+   "מידת ההתקדמות המעשית של ועדת הביטחון המשותפת בין ירדן לסוריה בנוגע לפגיעה באזרחים בתקיפות נגד דאעש",
+   "ההיתכנות הממשית לחיסול כל מאהלי העקורים בסוריה בתוך תקופה של שנה אחת"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "שימוש באמצעי לחימה ובחומרי נפץ לצורך המשך המאבק נגד צה\"ל המחזיק בשטחים בדרום לבנון",
+     "הפגנת כוח ציבורית והחרפת מחאות הרחוב כנגד ניסיונות ממשלת לבנון לפרק את הארגון מנשקו"
+    ],
+    "inferred": [
+     "שימור כוחו הצבאי והפוליטי בלבנון ומניעת אובדן השפעתו בעקבות השינויים האזוריים",
+     "בלימת יישום ההסכם המחייב את פירוק נשקו באמצעות לחץ ישיר על ממשלת לבנון בביירות"
+    ],
+    "forecast": [
+     "המשך חיכוך מוגבל בדרום לבנון בצד התגברות ההפגנות וחסימות הצירים בביירות עד למציאת פשרה שלטונית"
+    ]
+   },
+   {
+    "actor": "ממשלת ישראל / צה\"ל",
+    "declared": [
+     "פעולה מתמדת להסרת איומים ולמניעת פגיעה באזרחי ישראל ובכוחות צה\"ל, תוך מחויבות להסכם הפסקת האש",
+     "פירוק תשתיות צבאיות של חיזבאללה ברצועת הביטחון בדרום לבנון ודרישה לפירוק נשקו המלא בטרם נסיגה"
+    ],
+    "inferred": [
+     "שמירה על חופש פעולה התקפי כנגד התעצמות או התקרבות של חיזבאללה לגבול",
+     "הפעלת לחץ צבאי וסביבתי מתמשך בדרום לבנון למניעת חזרת פעילי הארגון לקו המגע"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות כנגד חוליות חמושות וסירוב לנסיגה קרקעית מלאה עד שיוכח פירוק מעשי של חיזבאללה"
+    ]
+   },
+   {
+    "actor": "הממשל החדש בסוריה",
+    "declared": [
+     "דרישה לחקירה בינלאומית עצמאית של האו\"ם להעמדת ישראל לדין בגין הרג משקיפי אונדו\"ף",
+     "שיקום כלכלי מהיר, החזרת פליטים, מיגור העוני וסגירת כל מחנות האוהלים במדינה תוך שנה",
+     "הרחבת קווי התעופה האזרחית ושיקום שדות התעופה בלטקיה ובקמישלי"
+    ],
+    "inferred": [
+     "ביסוס לגיטימציה בינלאומית וריבונות על ידי שיתוף פעולה עם מוסדות האו\"ם ומדינות זרות",
+     "מיקוד מאמצים בייצוב שלטוני וכלכלי פנימי ומניעת הידרדרות לעימות צבאי ישיר מול ישראל"
+    ],
+    "forecast": [
+     "התמקדות בזירה הדיפלומטית נגד ישראל לצד מאמצים מוגברים להשגת סיוע בינלאומי לשיקום התשתיות והכלכלה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+    "accessed_at": "2026-12-20T03:46:40+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/164942/",
+    "accessed_at": "2026-12-20T03:46:40+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/syria-nepal-push-independent-un-probe-israeli-fire-killed-four-peacekeepers",
+    "accessed_at": "2026-12-20T03:46:40+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/lebanons-amal-movement-rejects-un-resolution-on-unifil-withdrawal/4164523",
+    "accessed_at": "2026-12-20T03:46:40+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/syrias-airports-serve-32-international-destinations/",
+    "accessed_at": "2026-12-20T03:46:40+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-execute-three-men-sentenced-death-over-church-shooting",
+    "accessed_at": "2026-12-20T03:46:40+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syrias-sharaa-calls-government-alleviate-poverty",
+    "accessed_at": "2026-12-20T03:46:40+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135514",
+    "accessed_at": "2026-12-20T03:46:40+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50576",
+    "accessed_at": "2026-12-20T03:46:40+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25861",
+    "accessed_at": "2026-12-20T03:46:40+00:00"
+   }
+  ]
+ }
+}

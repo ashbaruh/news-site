@@ -1,0 +1,395 @@
+{
+ "status": "draft",
+ "received_sha256_12": "b394f16c0efe",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 3,
+   "initial": 5
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-20T03:40:45+00:00",
+  "window": {
+   "from": "2026-12-19T03:40:45+00:00",
+   "to": "2026-12-20T03:40:45+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612200340"
+  },
+  "summary": "העימות בין איראן לבין ארה\"ב וישראל מתמקד בשיבוש חריף של נתיבי השיט במצר הורמוז לצד לוחמה כלכלית ומצור ימי אמריקאי. טהראן מגיבה בצעדי הרתעה ובפגיעה במכליות נפט כדי ללחוץ על הכלכלה העולמית, בעוד ארה\"ב מחזקת את התמיכה הצבאית בישראל. במקביל, בצדדים השונים נרשמת מחלוקת פוליטית ופנימית סביב ניהול המערכה והמשך הפעלת הכוח.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ",
+    "status": "הסלמה ימית הכוללת פגיעה במכליות נפט, איומים בהגברת הניטור ושיבוש מעבר סחורות"
+   },
+   {
+    "name": "איראן - ארה\"ב",
+    "status": "מצור ימי מתמשך, איומים הדדיים בהסלמה צבאית ומחלוקת פוליטית פנימית בוושינגטון"
+   },
+   {
+    "name": "ישראל - איראן",
+    "status": "עימות בעצימות גבוהה הכולל תקיפות הדדיות בעבר, היערכות מדינית חדשה והצטיידות צבאית"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12200340-01",
+    "title": "פיצוצים ופגיעה בארבע מכליות נפט במצר הורמוז",
+    "summary": "חיל הים של משמרות המהפכה טען כי ארבע מכליות עלו באש עקב פיצוצים בעת העברות נפט, בעוד מומחים וניתוחי תקשורת מייחסים את הפגיעות לתקיפות טילים וכטבמים איראניים ולא למוקשים ימיים כפי שנטען.",
+    "axis": "מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-19T09:30:23+00:00",
+    "last_update_at": "2026-12-20T01:58:04+00:00",
+    "what_is_not_verified": "הסיבה המדויקת לפיצוצים (מוקשים ימיים מול פגיעות טילים או כטבמים) ושמות כלי השיט שנפגעו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_599fc76db5c1f043",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions",
+      "published_at": "2026-12-20T01:58:04+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "fh_599fc76db5c1f043",
+      "url": "https://www.iranintl.com/en/202612197211",
+      "published_at": "2026-12-19T16:54:10+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_599fc76db5c1f043",
+      "url": "https://en.irna.ir/news/86354454/IRGC-says-two-more-violating-vessels-hit-naval-mines-in-Strait",
+      "published_at": "2026-12-19T16:52:34+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_599fc76db5c1f043",
+      "url": "https://t.me/abualiexpress/135510",
+      "published_at": "2026-12-19T11:05:26+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_599fc76db5c1f043",
+      "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
+      "published_at": "2026-12-19T09:30:23+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12200340-02",
+    "title": "משמרות המהפכה הכריזו על החמרת הפיקוח והצעדים נגד מכליות נפט",
+    "summary": "איראן הזהירה כלי שיט שמבצעים העברות נפט מספינה לספינה מפני צעדים תקיפים ומעקב מודיעיני מוגבר תחת שלב חדש של ניטור חכם.",
+    "axis": "מצר הורמוז",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T01:58:04+00:00",
+    "last_update_at": "2026-12-20T01:58:04+00:00",
+    "what_is_not_verified": "אופן הפעלת הפיקוח החכם והיקף האכיפה המעשי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions",
+      "published_at": "2026-12-20T01:58:04+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12200340-03",
+    "title": "אזהרות איראניות לארצות הברית מפני חידוש הלחימה",
+    "summary": "בכירים צבאיים ומדיניים בטהראן הזהירו מפני סכנות מוגברות ומחיר דמים כבד עבור אזרחים אמריקאים אם וושינגטון תחדש את התוקפנות הצבאית.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T12:46:06+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T12:46:06+00:00",
+    "last_update_at": "2026-12-20T00:00:26+00:00",
+    "what_is_not_verified": "לא מאומת האם מדובר בהתרעה קונקרטית או בהצהרות הרתעה שגרתיות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_005080bacc1ebdd7",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "published_at": "2026-12-20T00:00:26+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_005080bacc1ebdd7",
+      "url": "https://en.irna.ir/news/86354257/Iran-s-top-commander-warns-American-public-of-human-cost-of-any",
+      "published_at": "2026-12-19T12:46:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12200340-04",
+    "title": "טענת איראן על תפיסת כלי נשק מוברחים מארצות הברית",
+    "summary": "משרד המודיעין האיראני הודיע על תפיסת קרוב לחמש מאות כלי נשק מוברחים בתוך חודש, תוך האשמת ארצות הברית בחימוש מתנגדי משטר.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T23:44:32+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T23:44:32+00:00",
+    "last_update_at": "2026-12-19T23:44:32+00:00",
+    "what_is_not_verified": "הטענה בדבר מעורבות ישירה של ארצות הברית בהברחת כלי הנשק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "published_at": "2026-12-19T23:44:32+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12200340-05",
+    "title": "קידום עסקת נשק אמריקאית לישראל לקראת פגישת מנהיגים",
+    "summary": "ממשל טראמפ הודיע לקונגרס על קידום עסקת מכירת נשק לישראל בהיקף של שבעה מיליארד דולרים, הכוללת נשק התקפי ומיירטים, לקראת פגישה עם ראש הממשלה הישראלי.",
+    "axis": "ישראל - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T12:24:17+00:00",
+    "last_update_at": "2026-12-19T12:24:17+00:00",
+    "what_is_not_verified": "מועד האספקה המדויק ואישור סופי מול התנגדויות בקונגרס",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/trump-pushes-through-7bn-israel-arms-package-despite-democratic-opposition",
+      "published_at": "2026-12-19T12:24:17+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון, ארצות הברית",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12200340-06",
+    "title": "השפעת המצור הימי האמריקאי והמלחמה על משק האנרגיה באיראן",
+    "summary": "רשויות איראן הודיעו על צמצום שעות העבודה במשרדי הממשלה עקב מחסור חריף באנרגיה והשפעות המצור הימי האמריקאי והמלחמה.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-19T04:33:17+00:00",
+    "last_update_at": "2026-12-19T11:33:47+00:00",
+    "what_is_not_verified": "היקף ההשבתה של בתי ספר ומשרדים בשבועות הקרובים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612198441",
+      "published_at": "2026-12-19T11:33:47+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612188561",
+      "published_at": "2026-12-19T04:33:17+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12200340-07",
+    "title": "הובלת שרידי מטוס קרב איראני שהושמד באספהאן",
+    "summary": "משאית הובילה שרידי מטוס קרב בכביש מהיר באספהאן, אשר ככל הנראה נפגע בתקיפות ישראליות קודמות על בסיס חיל האוויר באזור.",
+    "axis": "ישראל - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-19T04:51:37+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-19T04:51:37+00:00",
+    "last_update_at": "2026-12-19T04:51:37+00:00",
+    "what_is_not_verified": "המועד המדויק והגורם שהוביל להשמדת כלי הטיס (נרשם כמשוער)",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50568",
+      "published_at": "2026-12-19T04:51:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אספהאן, איראן",
+      "lat": 32.6708,
+      "lon": 51.665
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12200340-08",
+    "title": "בדיקת הסנאט האמריקאי לכניסת ארצות הברית למלחמה עם איראן",
+    "summary": "יושב ראש ועדת החוץ הנכנס בסנאט הודיע על כוונה לחקור את האופן שבו הנשיא טראמפ הוביל את ארצות הברית למלחמה מול איראן ואת השפעותיה הכלכליות.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-19T11:46:27+00:00",
+    "last_update_at": "2026-12-19T11:46:27+00:00",
+    "what_is_not_verified": "לוח הזמנים של החקירה ומסקנותיה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says",
+      "published_at": "2026-12-19T11:46:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון, ארצות הברית",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "הטענה האיראנית שספינות במצר הורמוז נפגעו ממוקשים ימיים",
+   "מעורבות ישירה של ארצות הברית בהברחת אמצעי לחימה לתוך איראן",
+   "נסיבות השמדתו המדויקות של מטוס הקרב שנצפה מובל באספהאן"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "החמרת הפיקוח המודיעיני ונקיטת אמצעים תקיפים נגד ספינות המפרות נהלים ימיים במצר הורמוז",
+     "הרתעת ארצות הברית מפני חידוש התוקפנות הצבאית באמצעות אזהרה על אבדות בנפש"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי ואנרגטי על מדינות המערב כדי להביא להסרת המצור הימי והסנקציות",
+     "הפגנת שליטה במצרי הורמוז למרות הלחץ הצבאי והקשיים מבית"
+    ],
+    "forecast": [
+     "המשך פעולות ממוקדות נגד מכליות נפט באזור המפרץ כדי לשבש את ייצוא האנרגיה",
+     "שמירה על רמת מתיחות גבוהה מול כוחות ארה\"ב כדי למנוע תקיפות מחודשות"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "אספקת מעטפת נשק התקפית והגנתית מקיפה לבעלת בריתה ישראל"
+    ],
+    "inferred": [
+     "שחיקת הכלכלה האיראנית באמצעות מצור ימי וסנקציות לצמצום הכנסותיה",
+     "אבטחת חופש השיט הבינלאומי במקביל להכנעת מדיניות השיבוש האיראנית"
+    ],
+    "forecast": [
+     "הגברת הביקורת הפוליטית מבית על ניהול המערכה מול איראן והשפעתה על יוקר המחיה",
+     "הידוק שיתוף הפעולה הביטחוני עם ישראל מול האיומים האיראניים"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "השגת פתרון ארוך טווח לאיום האיראני כפי שמקדם ראש הממשלה הנכנס"
+    ],
+    "inferred": [
+     "הצטיידות מהירה בחימוש התקפי והגנתי מתקדם מול תרחיש של התחדשות הלחימה",
+     "תיאום מהלכים אסטרטגיים עם הממשל האמריקאי לקראת שיחות המנהיגים"
+    ],
+    "forecast": [
+     "המשך היערכות מבצעית לתקיפות נוספות אם יתחדש האיום מצד טהראן",
+     "מאבקים פוליטיים פנימיים לגבי יעדי המלחמה מול איראן (הפלת משטר מול הסדרה)"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+    "accessed_at": "2026-12-20T03:40:45+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says",
+    "accessed_at": "2026-12-20T03:40:45+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612188561",
+    "accessed_at": "2026-12-20T03:40:45+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86354257/Iran-s-top-commander-warns-American-public-of-human-cost-of-any",
+    "accessed_at": "2026-12-20T03:40:45+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/news/trump-pushes-through-7bn-israel-arms-package-despite-democratic-opposition",
+    "accessed_at": "2026-12-20T03:40:45+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135510",
+    "accessed_at": "2026-12-20T03:40:45+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50568",
+    "accessed_at": "2026-12-20T03:40:45+00:00"
+   }
+  ]
+ }
+}

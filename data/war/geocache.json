@@ -627,6 +627,10 @@
 34.2589,
 35.8762
 ],
+"baric, serbia": [
+44.6516,
+20.2584
+],
 "bariqa, syria": [
 33.0348,
 35.8977
@@ -1174,6 +1178,10 @@
 48.0265,
 37.7916
 ],
+"donetsk, rostov, russia": [
+48.3383,
+39.9509
+],
 "donetsk, ukraine": [
 48.0159,
 37.8013
@@ -1349,6 +1357,7 @@
 -2.2458
 ],
 "golan heights": null,
+"golan heights buffer zone, syria": null,
 "golan heights, israel": null,
 "golan heights, syria": null,
 "gomel region, belarus": [
@@ -1443,6 +1452,7 @@
 34.6638,
 37.0159
 ],
+"hamoud, jordan": null,
 "har dov, lebanon": null,
 "haret hreik, lebanon": [
 33.8544,
@@ -1828,6 +1838,10 @@
 33.9877,
 51.4429
 ],
+"katerynivka, donetsk, ukraine": [
+47.8749,
+37.3442
+],
 "katerynivka, ukraine": [
 47.8756,
 37.3456
@@ -1994,6 +2008,10 @@
 "kish island, iran": [
 26.5351,
 53.972
+],
+"kister, bryansk, russia": [
+52.411,
+33.099
 ],
 "kitaf, saada, yemen": [
 17.2379,
