@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-20T09:17:28+00:00",
-  "fetched_at": "2026-12-20T09:17:28+00:00"
+  "checked_at": "2026-12-20T10:17:37+00:00",
+  "fetched_at": "2026-12-20T10:17:37+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-20T09:17:37+00:00",
-  "fetched_at": "2026-12-20T09:17:37+00:00"
+  "checked_at": "2026-12-20T10:17:47+00:00",
+  "fetched_at": "2026-12-20T10:17:47+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-20T09:17:39+00:00",
-  "fetched_at": "2026-12-20T09:17:39+00:00"
+  "checked_at": "2026-12-20T10:17:48+00:00",
+  "fetched_at": "2026-12-20T10:17:48+00:00"
  },
- "generated_at": "2026-12-20T09:17:39+00:00",
+ "generated_at": "2026-12-20T10:17:48+00:00",
  "globes": {
   "data": {
    "top": [
@@ -99,7 +99,12 @@ window.DB.generated = {
    ],
    "market": [
     {
-     "title": "החברה מרחובות שמאבטחת את הבתים של בזוס וצוקרברג",
+     "title": "רדוור בשיא כל הזמנים, וסולאראדג' קפצה בכ־20% למרות הורדת המלצה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568145",
+     "date": "2026-12-20T08:54:00+00:00"
+    },
+    {
+     "title": "החברה הישראלית שמאבטחת את \"בונקר המיליארדרים\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568139",
      "date": "2026-12-20T08:12:00+00:00"
     },
@@ -217,17 +222,12 @@ window.DB.generated = {
      "title": "הבנק המרכזי ביפן העלה את הריבית לרמה הגבוהה מזה שלושה עשורים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001567919",
      "date": "2026-12-18T05:00:00+00:00"
-    },
-    {
-     "title": "הכנסות מיקרון ברבעון זינקו ב-366%, אך התחזית להמשך אכזבה והמניה יורדת",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001567899",
-     "date": "2026-12-17T21:21:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-20T09:17:30+00:00",
-  "fetched_at": "2026-12-20T09:17:30+00:00"
+  "checked_at": "2026-12-20T10:17:39+00:00",
+  "fetched_at": "2026-12-20T10:17:39+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-20T09:17:31+00:00",
-  "fetched_at": "2026-12-20T09:17:31+00:00"
+  "checked_at": "2026-12-20T10:17:40+00:00",
+  "fetched_at": "2026-12-20T10:17:40+00:00"
  },
  "tv": {
   "data": [
@@ -2515,8 +2515,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-20T09:17:31+00:00",
-  "fetched_at": "2026-12-20T09:17:31+00:00"
+  "checked_at": "2026-12-20T10:17:41+00:00",
+  "fetched_at": "2026-12-20T10:17:41+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2663,8 +2663,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-20T09:17:31+00:00",
-  "fetched_at": "2026-12-20T09:17:31+00:00"
+  "checked_at": "2026-12-20T10:17:41+00:00",
+  "fetched_at": "2026-12-20T10:17:41+00:00"
  },
  "ai": {
   "data": {
@@ -2679,37 +2679,41 @@ window.DB.generated = {
      "translated_by": "google"
     },
     {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/enterprise-ai-agents-no-code-use-cases/",
-     "date": "2026-12-20T08:52:47+00:00",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/human-oversight-of-ai-research",
+     "date": "2026-12-18T11:30:00+00:00",
      "launch": false,
-     "title": "מפרומפט לעבודה האמיתית: 3 סוכני AI שאפשר לבנות בלי שורת קוד"
+     "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "title_he": "להישאר בעניינים: מדידת פיקוח אנושי על מחקר AI בתיווך סוכן",
+     "translated_by": "google"
     }
    ],
-   "candidates": 12,
+   "candidates": 6,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind",
+    "גיקטיים"
    ],
    "tools": [
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 928,
+     "likes": 930,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 699,
+     "likes": 700,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "ACE Music V1 Flash",
      "desc_en": "Full songs from a description and lyrics, streamed live",
      "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
-     "likes": 119,
+     "likes": 120,
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
@@ -2727,6 +2731,13 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6"
     },
     {
+     "title": "Wan2.2 14B Fast",
+     "desc_en": "generate a video from an image with a text prompt",
+     "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
+     "likes": 4037,
+     "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
+    },
+    {
      "title": "Cohere Transcribe 2.0",
      "desc_en": "Speech recognition in 14 languages with Transcribe 2.",
      "desc_he": "זיהוי דיבור ב-14 שפות עם Transcribe 2.",
@@ -2741,17 +2752,10 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
     },
     {
-     "title": "Wan2.2 14B Fast",
-     "desc_en": "generate a video from an image with a text prompt",
-     "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 4035,
-     "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
-    },
-    {
      "title": "Grog3D",
      "desc_en": "Complete 3D scenes from one or a few unposed images",
      "desc_he": "השלם סצינות תלת-ממדיות מתוך תמונה אחת או כמה לא מפוזרות",
-     "likes": 59,
+     "likes": 60,
      "link": "https://huggingface.co/spaces/facebook/grog3d"
     },
     {
@@ -2764,8 +2768,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-20T09:17:37+00:00",
-  "fetched_at": "2026-12-20T09:17:37+00:00"
+  "checked_at": "2026-12-20T10:17:47+00:00",
+  "fetched_at": "2026-12-20T10:17:47+00:00"
  },
  "abroad": {
   "data": {
@@ -2780,7 +2784,7 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "\"אני מיי ואני מכורה\": אחותו של רביבו בווידוי",
+     "title": "\"אני מכורה\": אחותו של רוי רביבו בווידוי",
      "link": "https://www.one.co.il/Article/542255.html?ref=rss",
      "date": "2026-12-20T08:44:00+00:00",
      "source": "ONE",
@@ -2820,15 +2824,6 @@ window.DB.generated = {
      "link": "https://sports.walla.co.il/item/3880037",
      "date": "2026-12-19T22:27:00+00:00",
      "source": "וואלה",
-     "players": [
-      "רועי רביבו"
-     ]
-    },
-    {
-     "title": "רשמית: אדוארדו קודט יאמן את רוי רביבו באלצ'ה",
-     "link": "https://www.one.co.il/Article/542200.html?ref=rss",
-     "date": "2026-12-19T22:00:00+00:00",
-     "source": "ONE",
      "players": [
       "רועי רביבו"
      ]
@@ -2903,6 +2898,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דני וולף"
+     ]
+    },
+    {
+     "title": "האנטישמיות ברשת והתקרית עם האירים: מנור סולומון מדבר",
+     "link": "https://sports.walla.co.il/item/3879955",
+     "date": "2026-12-18T20:10:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "מנור סולומון"
      ]
     }
    ],
@@ -3116,8 +3120,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-20T09:17:34+00:00",
-  "fetched_at": "2026-12-20T09:17:34+00:00"
+  "checked_at": "2026-12-20T10:17:45+00:00",
+  "fetched_at": "2026-12-20T10:17:45+00:00"
  },
  "idf": {
   "data": [
@@ -3147,60 +3151,59 @@ window.DB.generated = {
     "date": "2026-12-19T05:11:12+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-20T09:17:34+00:00",
-  "fetched_at": "2026-12-20T08:17:32+00:00"
+  "ok": true,
+  "checked_at": "2026-12-20T10:17:45+00:00",
+  "fetched_at": "2026-12-20T10:17:45+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-20T08:19:00+00:00",
-    "seen_at": "2026-12-20T09:17:39+00:00",
+    "newest": "2026-12-20T09:18:00+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-20T08:00:00+00:00",
-    "seen_at": "2026-12-20T09:17:39+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-20T08:12:00+00:00",
-    "seen_at": "2026-12-20T09:17:39+00:00",
+    "newest": "2026-12-20T08:54:00+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-20T06:29:00+00:00",
-    "seen_at": "2026-12-20T09:17:39+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-20T08:56:00+00:00",
-    "seen_at": "2026-12-20T09:17:39+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-20T09:30:00+00:00",
-    "seen_at": "2026-12-20T09:17:39+00:00",
+    "newest": "2026-12-20T11:00:00+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-20T09:05:00+00:00",
-    "seen_at": "2026-12-20T09:17:39+00:00",
+    "newest": "2026-12-20T10:00:00+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-20T06:17:49+00:00",
-    "seen_at": "2026-12-20T08:17:38+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3212,7 +3215,7 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-18T16:00:00+00:00",
-    "seen_at": "2026-12-20T09:17:39+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3224,26 +3227,31 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-20T09:17:39+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-19T08:00:00+00:00",
-    "seen_at": "2026-12-20T09:17:39+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-20T04:00:00+00:00",
-    "seen_at": "2026-12-20T08:46:07+00:00",
+    "newest": "2026-12-20T09:16:23+00:00",
+    "seen_at": "2026-12-20T10:17:48+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-20T09:17:39+00:00"
+  "checked_at": "2026-12-20T10:17:48+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "מחקר ענק מהרווארד: לא כל מזון אולטרה-מעובד מזיק",
+    "link": "https://www.walla.co.il/healthy/health-news/383966817",
+    "date": "2026-12-20T09:16:23+00:00"
+   },
    {
     "title": "חולים כבר שבועות והבדיקות שפעת או קורונה שליליות - מהו \"הנגיף המסתורי\"?",
     "link": "https://www.walla.co.il/healthy/health-news/383966545",
@@ -3388,16 +3396,10 @@ window.DB.generated = {
     "title": "HIV בישראל: יותר משתמשים ב-PrEP, פחות אבחונים בקרב הומואים",
     "link": "https://www.walla.co.il/healthy/health-news/383963823",
     "date": "2026-11-30T13:32:21+00:00"
-   },
-   {
-    "title": "הפסקת הנשמה באמצעות טיימר: המחלוקת סביב הצעת משרד הבריאות",
-    "link": "https://www.walla.co.il/healthy/health-news/383963604",
-    "date": "2026-11-29T11:37:28+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-20T09:17:34+00:00",
-  "fetched_at": "2026-12-20T08:46:02+00:00"
+  "ok": true,
+  "checked_at": "2026-12-20T10:17:46+00:00",
+  "fetched_at": "2026-12-20T10:17:46+00:00"
  }
 };
