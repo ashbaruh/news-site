@@ -1,0 +1,408 @@
+{
+ "status": "draft",
+ "received_sha256_12": "2c2c3225a084",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 2,
+   "initial": 5
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-21T20:16:41+00:00",
+  "window": {
+   "from": "2026-12-20T20:16:41+00:00",
+   "to": "2026-12-21T20:16:41+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612212016"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת במתיחות פוליטית וביטחונית גוברת סביב הניסיונות לפרק את חזבאללה מנשקו בלבנון וסיום מנדט יוניפיל, לצד התעצמות מחודשת של פעילי הארגון בשטח. במקביל, ישראל מתמודדת עם תקרית ירי קטלנית לעבר כוחות אונדוף בסוריה ודורשת להעתיק את הפיקוח הבינלאומי לגבול סוריה-לבנון כדי למנוע הברחות נשק. בסוריה נמשכים מאמצי השיקום האזרחיים והסדרת המעברים מול לבנון, לצד חיכוכי כוח מקומיים בדרום המדינה.",
+  "fronts": [
+   {
+    "name": "דרום לבנון וגבול ישראל-לבנון",
+    "status": "מתיחות צבאית, היערכות לנסיגת כוחות יוניפיל וקריאות להצבת כוח רב-לאומי חלופי מול נוכחות צהל וניסיונות שיקום של חזבאללה"
+   },
+   {
+    "name": "הזירה הפנים-לבנונית (ביירות)",
+    "status": "הסלמה פוליטית חריפה ומחאות המונים של חזבאללה נגד ניסיונות הממשלה להביא לפירוקו מנשקו"
+   },
+   {
+    "name": "גבול לבנון-סוריה",
+    "status": "פתיחה מחודשת של מעברי גבול לתנועה אזרחית ומסחרית מול חשש ודרישות ישראליות לפיקוח בינלאומי נגד הברחות נשק"
+   },
+   {
+    "name": "דרום סוריה ורמת הגולן",
+    "status": "אי-שקט ביטחוני בעקבות פגיעת צהל באנשי אונדוף וחיכוכים חמושים פנימיים בין פלגים מקומיים בא-סווידא"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12212016-01",
+    "title": "הפגנת ענק של חזבאללה בביירות ועימותים עם כוחות הביטחון",
+    "summary": "מאות אלפי תומכי חזבאללה הפגינו במרכז ביירות נגד דרישת הממשלה לפירוק הארגון מנשקו, בהובלת נאום של נעים קאסם שהצהיר כי למחאה אין גבולות. במהלך האירועים נורה למוות מפגין אחד בעימותים עם כוחות הביטחון.",
+    "axis": "הזירה הפנים-לבנונית (ביירות)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T02:00:16+00:00",
+    "last_update_at": "2026-12-21T15:40:56+00:00",
+    "what_is_not_verified": "מספר המשתתפים המדויק בהפגנה וזהות הגורם שירה למוות במפגין אינם מאומתים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_971c3daa65d24375",
+      "url": "https://english.almanar.com.lb/article/165862/",
+      "published_at": "2026-12-21T15:40:56+00:00"
+     },
+     {
+      "source_id": "src_alma",
+      "source_root_id": "fh_971c3daa65d24375",
+      "url": "https://israel-alma.org/hezbollah-demonstration-in-riad-al-solh-square/",
+      "published_at": "2026-12-21T12:02:30+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_971c3daa65d24375",
+      "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+      "published_at": "2026-12-21T11:59:08+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_971c3daa65d24375",
+      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "published_at": "2026-12-21T02:00:16+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12212016-02",
+    "title": "ביקור נשיא צרפת מקרון בדרום לבנון וקריאה לכוח רב-לאומי",
+    "summary": "נשיא צרפת עמנואל מקרון הגיע לביקור בבסיס יוניפיל בדרום לבנון, הודיע על תחילת נסיגתו ההדרגתית של הכוח בסוף החודש וקרא להצבת כוח רב-לאומי חדש במקביל לנסיגת כוחות צהל מהאזור.",
+    "axis": "דרום לבנון וגבול ישראל-לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T13:03:41+00:00",
+    "last_update_at": "2026-12-21T19:17:36+00:00",
+    "what_is_not_verified": "מבנה הכוח הרב-לאומי המוצע ומסגרת הזמנים המלאה לנסיגה אינם מאומתים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135685",
+      "published_at": "2026-12-21T19:17:36+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/macron-lebanon-celebrate-christmas-french-peacekeepers",
+      "published_at": "2026-12-21T17:30:15+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/macron-lebanon-calls-new-international-force-southern-lebanon",
+      "published_at": "2026-12-21T16:30:22+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135654",
+      "published_at": "2026-12-21T13:03:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דיר כיפא, לבנון",
+      "lat": 33.2533,
+      "lon": 35.4007
+     },
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12212016-03",
+    "title": "דרישת שר הביטחון הישראלי לפריסת כוח בינלאומי בגבול סוריה-לבנון",
+    "summary": "שר הביטחון אביגדור ליברמן הצהיר כי ישראל מתנגדת להצבת כוח בינלאומי חדש בדרום לבנון ומגדירה את יוניפיל כמשתף פעולה עם חזבאללה, ודרש כי כוח כזה יתפרס לאורך גבול סוריה-לבנון כדי לסכל הברחות נשק.",
+    "axis": "גבול לבנון-סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T12:47:52+00:00",
+    "last_update_at": "2026-12-21T12:47:52+00:00",
+    "what_is_not_verified": "קיומה של תוכנית רשמית מוסכמת להצבת כוח בינלאומי לאורך גבול סוריה-לבנון אינו מאומת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135653",
+      "published_at": "2026-12-21T12:47:52+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12212016-04",
+    "title": "פתיחה מחדש של מעבר הגבול אל-ערידה בין סוריה ללבנון",
+    "summary": "מעבר הגבול אל-ערידה חזר לפעילות מלאה לאחר שיקום גשר הגבול והמתקנים שניזוקו משיטפונות, ובכך הושלמה הפעלתם מחדש של כל חמשת מעברי הגבול בין המדינות לטובת תנועת אזרחים ומסחר.",
+    "axis": "גבול לבנון-סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T19:46:34+00:00",
+    "last_update_at": "2026-12-21T19:46:34+00:00",
+    "what_is_not_verified": "היקף תנועת הסחורות המעשית והשפעתה על הברחות לא אומתו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_ee014a7b30faade9",
+      "url": "https://english.enabbaladi.net/archives/2026/12/what-the-reopening-of-the-al-arida-border-crossing-means-for-syria-lebanon-travel-and-trade/",
+      "published_at": "2026-12-21T19:46:34+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל-ערידה, סוריה",
+      "lat": 34.9626,
+      "lon": 37.3551
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12212016-05",
+    "title": "הכרה ישראלית בירי שוגג שהרג ארבעה חיילי אונדוף בסוריה",
+    "summary": "האו\"ם פרסם את שמותיהם של ארבעה חיילים נפאלים מכוח אונדוף שנהרגו מפגז ארטילרי שירה צהל בשוגג לעבר מוצב בסוריה. הנהגת ישראל נפגשה עם שר החוץ של נפאל וקיבלה אחריות רשמית על המקרה.",
+    "axis": "דרום סוריה ורמת הגולן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T17:48:47+00:00",
+    "last_update_at": "2026-12-21T17:48:47+00:00",
+    "what_is_not_verified": "ממצאי תחקיר צהל המלא לגבי נסיבות הירי אינם מפורטים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/rjiha0ubme",
+      "published_at": "2026-12-21T17:48:47+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12212016-06",
+    "title": "עימותים חמושים בין פלגים מקומיים בעיר א-סווידא",
+    "summary": "קרבות ירי פרצו במרכז העיר א-סווידא בין גורמים חמושים המשתייכים למשמר הלאומי לבין מנגנון הביטחון המקומי, שניהם מזוהים עם ההנהגה הדרוזית של השייח חיכמת אל-הגרי, על רקע סכסוך מקומי.",
+    "axis": "דרום סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T15:20:23+00:00",
+    "last_update_at": "2026-12-21T15:20:23+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת והטענות בדבר סחר בשבויים והברחות אינן מאומתות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/suwayda-armed-clashes-between-local-groups-tied-to-al-hijri/",
+      "published_at": "2026-12-21T15:20:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "א-סווידא, סוריה",
+      "lat": 32.7094,
+      "lon": 36.5687
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12212016-07",
+    "title": "הצהרת מזכל חזבאללה על היקף נפגעי הארגון בשנתיים האחרונות",
+    "summary": "מזכל חזבאללה נעים קאסם מסר כי אבדות הארגון בשנתיים האחרונות עומדות על כעשרת אלפים הרוגים ושלושים אלף פצועים, ללא חישוב שבויים.",
+    "axis": "דרום לבנון וגבול ישראל-לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T23:37:50+00:00",
+    "last_update_at": "2026-12-20T23:37:50+00:00",
+    "what_is_not_verified": "אימות עצמאי של מניין הנפגעים וההרוגים שציין קאסם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50623",
+      "published_at": "2026-12-20T23:37:50+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספר המשתתפים המדויק בהפגנת חזבאללה בביירות",
+   "זהות היורים שגרמו למותו של המפגין בביירות",
+   "נתוני הנפגעים של חזבאללה שנמסרו על ידי נעים קאסם",
+   "ההיתכנות המדינית להצבת כוח רב-לאומי בגבול סוריה-לבנון במקום בדרום המדינה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.325,
+    "unit": "ILS",
+    "change_pct": 0.23,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-21T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הכרעה וסגירת חזיתות הלחימה",
+     "דרישה לפריסת כל כוח בינלאומי חדש לאורך גבול סוריה-לבנון למניעת הברחות ולא בדרום לבנון",
+     "נטילת אחריות ותחקור פגיעת השוגג בכוח אונדוף בסוריה"
+    ],
+    "inferred": [
+     "שאיפה לשמר חופש פעולה מבצעי בדרום לבנון ללא מגבלות כוח בינלאומי",
+     "חסימת צירי האספקה של חזבאללה מסוריה"
+    ],
+    "forecast": [
+     "המשך פעולות ממוקדות לסיכול התבססות חזבאללה והתנגדות להסדרי ביטחון בינלאומיים המגבילים את צהל בדרום לבנון"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "שמירה על מאגר הנשק והתנגדות מוחלטת לכל מהלך לפירוק מנשק",
+     "הפלת תוכניות הממשלה הלבנונית הפועלת בחסות אמריקאית",
+     "המשך המחאות ללא גבולות עד שינוי המשוואה הפוליטית"
+    ],
+    "inferred": [
+     "הפגנת עוצמה ברחוב כדי להרתיע את צבא לבנון והממשלה מעימות צבאי ישיר",
+     "שיקום יכולות צבאיות ותשתיות שנפגעו במלחמה"
+    ],
+    "forecast": [
+     "החרפת העימות הפוליטי וההפגנות בביירות למניעת יישום הסכמי פירוק הנשק"
+    ]
+   },
+   {
+    "actor": "צרפת",
+    "declared": [
+     "הצבת כוח רב-לאומי חדש בלבנון לאחר סיום משימת יוניפיל",
+     "דרישה לנסיגת ישראל מדרום לבנון כדי להבטיח ביטחון בר-קיימא",
+     "תמיכה בריבונות לבנון ובעם הלבנוני"
+    ],
+    "inferred": [
+     "שימור מעמדה והשפעתה הדיפלומטית והצבאית בלבנון",
+     "מניעת ואקום ביטחוני עם יציאת כוחות יוניפיל"
+    ],
+    "forecast": [
+     "קידום יוזמה דיפלומטית במועצת הביטחון או במתכונת בינלאומית להקמת כוח משימה מחליף"
+    ]
+   },
+   {
+    "actor": "סוריה",
+    "declared": [
+     "דרישה מישראל לחזור להסכם הפרדת הכוחות מ-1974 ולסגת משטחים שנתפסו",
+     "הסרת שארית הסנקציות של האיחוד האירופי וחידוש יחסים דיפלומטיים",
+     "פתיחת מעברי הגבול עם לבנון להקלת תנועה ומסחר ושיקום תשתיות המדינה"
+    ],
+    "inferred": [
+     "השבת הריבונות והלגיטימציה הבינלאומית באמצעות הידוק קשרים עם אירופה",
+     "ייצוב הכלכלה והשליטה במעברים האסטרטגיים"
+    ],
+    "forecast": [
+     "המשך צעדים הדרגתיים לפתיחת ערוצים דיפלומטיים מול אירופה תוך הימנעות מחיכוך ישיר עם ישראל"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+    "accessed_at": "2026-12-21T20:16:41+00:00"
+   },
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/hezbollah-demonstration-in-riad-al-solh-square/",
+    "accessed_at": "2026-12-21T20:16:41+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/165862/",
+    "accessed_at": "2026-12-21T20:16:41+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/macron-lebanon-calls-new-international-force-southern-lebanon",
+    "accessed_at": "2026-12-21T20:16:41+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/suwayda-armed-clashes-between-local-groups-tied-to-al-hijri/",
+    "accessed_at": "2026-12-21T20:16:41+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+    "accessed_at": "2026-12-21T20:16:41+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/macron-lebanon-celebrate-christmas-french-peacekeepers",
+    "accessed_at": "2026-12-21T20:16:41+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135653",
+    "accessed_at": "2026-12-21T20:16:41+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50623",
+    "accessed_at": "2026-12-21T20:16:41+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/rjiha0ubme",
+    "accessed_at": "2026-12-21T20:16:41+00:00"
+   }
+  ]
+ }
+}

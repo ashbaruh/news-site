@@ -1,0 +1,393 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ab52430341dd",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 4,
+   "assessment": 1,
+   "initial": 2,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-21T20:14:26+00:00",
+  "window": {
+   "from": "2026-12-20T20:14:26+00:00",
+   "to": "2026-12-21T20:14:26+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612212014"
+  },
+  "summary": "הלחימה בין החות'ים לבין סעודיה והממשלה המוכרת בתימן הסלימה בעקבות קריסת הפסקת האש, כאשר נרשמים חילופי מהלומות כבדים. החות'ים משגרים כטב\"מים וטילים לעבר נמלים ומתקני אנרגיה בתוך שטח סעודיה, בעוד הקואליציה והצבא התימני תוקפים יעדים בצנעא, בחופי הים האדום ובחזיתות היבשה. במקביל נחשפו נתיבי אספקה והברחה של רכיבי חבלה לידי החות'ים דרך קרן אפריקה ומצר באב אל-מנדב.",
+  "fronts": [
+   {
+    "name": "חזית תימן - סעודיה",
+    "status": "הסלמה הכוללת פגיעות הדדיות בנמלים, מתקני גז ותשתיות אזרחיות"
+   },
+   {
+    "name": "פנים תימן (תעז, מאריב, צנעא)",
+    "status": "עימותים פעילים, מצור על תעז, תקיפות אוויריות והפלת כטב\"מים"
+   },
+   {
+    "name": "מרחב ים סוף ובאב אל-מנדב",
+    "status": "איומים על נמלים ותנועת הברחות נשק וציוד חבלה ימיות"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12212014-01",
+    "title": "פגיעת קליע עוין בנמל ג'אזאן בסעודיה",
+    "summary": "משרד האנרגיה הסעודי דיווח על פגיעת קליע עוין ברציף בנמל ג'אזאן שהביאה למותו של עובד פיליפיני ולפציעת שניים נוספים, תוך גרימת שריפה שכובתה במהירות.",
+    "axis": "תימן - סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T19:35:46+00:00",
+    "last_update_at": "2026-12-21T11:01:47+00:00",
+    "what_is_not_verified": "סוג החימוש המדויק ומלוא היקף הנזק",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-says-strike-jazan-port-sunday-killed-one-person",
+      "published_at": "2026-12-21T11:01:47+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/despite-harsh-us-sanctions-iran-doubles-down",
+      "published_at": "2026-12-21T07:40:22+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
+      "published_at": "2026-12-20T19:35:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נמל ג'אזאן, סעודיה",
+      "lat": 16.8907,
+      "lon": 42.5374
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12212014-02",
+    "title": "תקיפת כטב\"ם נגד מתקן גז בעיר ג'דה",
+    "summary": "הקואליציה בראשות סעודיה דיווחה כי כטב\"ם ששוגר על ידי המיליציה החות'ית פגע בחברת הגז ח'זין בנמל ג'דה, אירוע שעליו קיבלו החות'ים אחריות.",
+    "axis": "תימן - סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T19:35:46+00:00",
+    "last_update_at": "2026-12-21T11:01:47+00:00",
+    "what_is_not_verified": "היקף הנזק והשרפות באתר המותקף",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-says-strike-jazan-port-sunday-killed-one-person",
+      "published_at": "2026-12-21T11:01:47+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/despite-harsh-us-sanctions-iran-doubles-down",
+      "published_at": "2026-12-21T07:40:22+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
+      "published_at": "2026-12-20T19:35:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12212014-03",
+    "title": "טענת החות'ים לתקיפת צינור הנפט מזרח-מערב בסעודיה",
+    "summary": "החות'ים טענו כי ביצעו תקיפה באזור ריאד נגד תחנת שאיבה של צינור הנפט מזרח-מערב המשמש לעקיפת מצר הורמוז.",
+    "axis": "תימן - סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T19:35:46+00:00",
+    "last_update_at": "2026-12-21T07:40:22+00:00",
+    "what_is_not_verified": "אין אימות עצמאי או אישור סעודי לפגיעה בתחנת השאיבה",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/despite-harsh-us-sanctions-iran-doubles-down",
+      "published_at": "2026-12-21T07:40:22+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
+      "published_at": "2026-12-20T19:35:46+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12212014-04",
+    "title": "תקיפות אוויריות המיוחסות לסעודיה בתימן",
+    "summary": "החות'ים דיווחו על סדרת תקיפות סעודיות שגרמו להרוגים בצנעא, בחודיידה, בראס עיסא, בבית מגורים בא-דאלע ובתחנת כוח בסעדה.",
+    "axis": "תימן פנימי / החות'ים - סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T19:35:46+00:00",
+    "last_update_at": "2026-12-21T11:01:47+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק ופגיעות ישירות בסעדה ובחודיידה לפי סוכנויות הידיעות",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/saudi-says-strike-jazan-port-sunday-killed-one-person",
+      "published_at": "2026-12-21T11:01:47+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
+      "published_at": "2026-12-20T19:35:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     },
+     {
+      "name": "סעדה, תימן",
+      "lat": 16.9409,
+      "lon": 43.763
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12212014-05",
+    "title": "דיווח על רשת הברחת אמצעי לחימה לחות'ים דרך ג'יבוטי",
+    "summary": "חברה בבעלות מקורבת לשלטון בג'יבוטי מעורבת בהעברת לפחות 18 משלוחי נפצים, פתילי השהיה וחומרים לייצור אמצעי לחימה עבור החות'ים בתימן מאז 2024.",
+    "axis": "באב אל-מנדב / נתיבי אספקה ימיים",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T18:59:25+00:00",
+    "last_update_at": "2026-12-21T18:59:25+00:00",
+    "what_is_not_verified": "תגובת שלטונות ג'יבוטי או אימות רשמי של היקף המשלוחים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report",
+      "published_at": "2026-12-21T18:59:25+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נמל ג'יבוטי, ג'יבוטי",
+      "lat": 11.607,
+      "lon": 43.1355
+     },
+     {
+      "name": "באב אל-מנדב, ג'יבוטי",
+      "lat": 12.5744,
+      "lon": 43.3128
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12212014-06",
+    "title": "הפלת כטב\"ם חות'י מעל מחנות עקורים במאריב",
+    "summary": "כוחות צבא תימן הפילו מטוס ללא טייס של המיליציה החות'ית בזמן שטס מעל מחנות עקורים במחוז מאריב.",
+    "axis": "תימן פנימי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T14:02:31+00:00",
+    "last_update_at": "2026-12-21T14:02:31+00:00",
+    "what_is_not_verified": "דגם הכטב\"ם והאם נגרם נזק בשטח המחנה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158140",
+      "published_at": "2026-12-21T14:02:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מאריב, תימן",
+      "lat": 15.4579,
+      "lon": 45.323
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12212014-07",
+    "title": "פציעת אזרחים בהפגזה חות'ית על שכונות מגורים בתעז",
+    "summary": "שבעה אזרחים, ביניהם ילדים, נפצעו כתוצאה מהפגזות של המיליציה החות'ית לעבר אזורי מגורים בעיר תעז.",
+    "axis": "תימן פנימי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T16:01:05+00:00",
+    "last_update_at": "2026-12-21T16:01:05+00:00",
+    "what_is_not_verified": "מידת חומרת הפציעות והשכונות המדויקות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158155",
+      "published_at": "2026-12-21T16:01:05+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12212014-08",
+    "title": "הודעת צבא תימן על פעולות וסיכול פעילי חות'ים",
+    "summary": "הכוחות המזוינים של ממשלת תימן הודיעו על ביצוע 719 פעולות סיכול נגד החות'ים ונטרול 604 פעילים ומפקדי שטח.",
+    "axis": "תימן פנימי",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T14:39:37+00:00",
+    "last_update_at": "2026-12-21T14:39:37+00:00",
+    "what_is_not_verified": "טווח הזמנים של המבצעים ומספרי הנפגעים בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158147",
+      "published_at": "2026-12-21T14:39:37+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת החות'ים בדבר פגיעה ישירה וגרימת נזק בתחנת השאיבה בריאד",
+   "מספר הנפגעים וההרוגים שנטענו על ידי כלי התקשורת של החות'ים בתקיפות בצנעא ובחודיידה",
+   "נתוני צבא תימן על חיסול 604 מפקדים ופעילים חות'ים"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.325,
+    "unit": "ILS",
+    "change_pct": 0.23,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-21T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "תנועת החות'ים (אנצאר אללה)",
+    "declared": [
+     "פגיעה בתשתיות ובנמלים סעודיים כתגובה על תקיפות נמל ראס עיסא וצנעא"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי על סעודיה באמצעות איום על מתקני נפט ותיירות בים האדום",
+     "הרחבת השליטה על קו החוף במערב תימן והידוק המצור על תעז"
+    ],
+    "forecast": [
+     "המשך שיגור כטב\"מים וטילים לעבר ערי חוף ומתקני אנרגיה בסעודיה"
+    ]
+   },
+   {
+    "actor": "סעודיה והקואליציה הערבית",
+    "declared": [
+     "תגובה תקיפה ושיטתית נגד תקיפות החות'ים על אזרחים ומתקנים אזרחיים"
+    ],
+    "inferred": [
+     "הגנה על מיזמי התיירות והכלכלה לאורך ים סוף ושימור רציפות פעילות הנמלים",
+     "פגיעה ביכולות השיגור והשליטה של החות'ים במערב ובצפון תימן"
+    ],
+    "forecast": [
+     "המשך פעולות יירוט ותקיפות אוויריות ממוקדות במוקדי שליטה חות'יים"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן והכוחות המזוינים",
+    "declared": [
+     "ביצוע פעולות סיכול ונטרול מפקדים ופעילים של המיליציות החות'יות"
+    ],
+    "inferred": [
+     "בלימת התקדמות החות'ים במאריב ושבירת המצור סביב תעז"
+    ],
+    "forecast": [
+     "המשך התנגשויות קרקעיות והגנה מוגברת על מחנות עקורים ומרכזי אוכלוסייה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report",
+    "accessed_at": "2026-12-21T20:14:26+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
+    "accessed_at": "2026-12-21T20:14:26+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158147",
+    "accessed_at": "2026-12-21T20:14:26+00:00"
+   }
+  ]
+ }
+}

@@ -1,0 +1,612 @@
+{
+ "status": "draft",
+ "received_sha256_12": "c5adc17ef292",
+ "preview": {
+  "events": 11,
+  "levels": {
+   "shared_root": 6,
+   "initial": 3,
+   "verified": 1,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-21T19:56:05+00:00",
+  "window": {
+   "from": "2026-12-20T19:56:05+00:00",
+   "to": "2026-12-21T19:56:05+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612211956"
+  },
+  "summary": "העימות הצבאי והכלכלי בין ארצות הברית וישראל לבין איראן ושלוחותיה ממשיך להסלים במספר מוקדים במקביל. כוחות אמריקניים פועלים באופן ישיר נגד מטרות איראניות בעיראק ומקיימים מצור ימי לצד תקיפות, בעוד נתיבי השיט במצרי הורמוז סופגים פגיעות נרחבות במכליות נפט. במקביל מתנהלים מגעים ותיאומים צבאיים הדוקים בין ירושלים לוושינגטון על רקע מחלוקות פוליטיות פנימיות בישראל ובארצות הברית על היקף הפעולה העתידית נגד איראן.",
+  "fronts": [
+   {
+    "name": "חזית עיראק והמיליציות",
+    "status": "פעילות סיכול ממוקדת באמצעות תקיפות אוויריות נגד אנשי משמרות המהפכה ומפקדי מיליציות, לצד ניסיונות של השלטון בבגדאד לפרק את גדודי חיזבאללה מנשקם."
+   },
+   {
+    "name": "חזית המפרץ ומצרי הורמוז",
+    "status": "הסלמה ימית חמורה עם שיא שבועי של תקיפות מכליות נפט, ומתיחות דיפלומטית וצבאית גוברת בין איראן לאיחוד האמירויות."
+   },
+   {
+    "name": "חזית איראן הישירה (עורף ואנרגיה)",
+    "status": "משבר כלכלי ואנרגטי חריף באיראן עקב מצור ימי ותקיפות עבר, לצד דיווחים על פיצוצים וסיכולים מסתוריים של גורמי מקצוע בתחום הביטחוני."
+   },
+   {
+    "name": "ציר ישראל - ארה\"ב",
+    "status": "הידוק שיתוף הפעולה הצבאי באמצעות תרגילים משותפים ואספקת חימוש נרחבת, לקראת פגישת מנהיגים לתיאום המשך המערכה וסוגיית הגרעין האיראני."
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12211956-01",
+    "title": "תקיפת כלי רכב בדרום עיראק והריגת אזרחים איראנים ובכירי מיליציות",
+    "summary": "כלי רכב הותקף ופוצץ בכביש המהיר שבין בצרה לבגדאד בדרום עיראק. לפי הדיווחים נהרגו באירוע ארבעה בני אדם, בהם אזרחים ויועצים איראנים ובכירים במיליציות עיראקיות, ונטען כי התקיפה בוצעה על ידי כלי טיס של ארצות הברית.",
+    "axis": "עיראק - ארה\"ב - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T15:53:08+00:00",
+    "last_update_at": "2026-12-21T19:32:03+00:00",
+    "what_is_not_verified": "זהות ההרוגים המדויקת, מספר האיראנים לעומת העיראקים, והאם התקיפה בוצעה בפועל על ידי צבא ארה\"ב (פיקוד המרכז סירב להגיב).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612211687",
+      "published_at": "2026-12-21T19:32:03+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-consul-three-iranians-dead-car-explosion-iraq",
+      "published_at": "2026-12-21T19:30:51+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/ry0urjdbxg",
+      "published_at": "2026-12-21T19:23:57+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50635",
+      "published_at": "2026-12-21T18:49:26+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports",
+      "published_at": "2026-12-21T17:54:47+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-strike-southern-iraq-reportedly-kills-iran-backed-militia-figures",
+      "published_at": "2026-12-21T17:40:42+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135673",
+      "published_at": "2026-12-21T16:45:40+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95431",
+      "published_at": "2026-12-21T16:12:36+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50632",
+      "published_at": "2026-12-21T15:54:16+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50631",
+      "published_at": "2026-12-21T15:53:08+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל-בת'אא, עיראק",
+      "lat": 31.1194,
+      "lon": 45.8757
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12211956-02",
+    "title": "מחלוקת וחילופי האשמות בישראל סביב מתן פקודה לתקיפה באיראן",
+    "summary": "ראש האופוזיציה בנימין נתניהו טען כי הוציא בעבר פקודה כתובה לתקיפה באיראן שבוטלה בכתב על ידי שר הביטחון אביגדור ליברמן לאחר עדכון מהרמטכ\"ל. מנגד, שר הביטחון טען כי נתניהו נתן פקודה בלתי חוקית בעליל בניסיון לסכל הקמת ממשלה.",
+    "axis": "ישראל - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T13:29:17+00:00",
+    "last_update_at": "2026-12-21T19:10:07+00:00",
+    "what_is_not_verified": "אמיתות הטענות על תוכן הפקודה, נסיבות הוצאתה וביטולה הרשמי בכתב.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383967113",
+      "published_at": "2026-12-21T19:10:07+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/bkir8xvbqx",
+      "published_at": "2026-12-21T18:59:47+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95433",
+      "published_at": "2026-12-21T18:14:02+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+      "published_at": "2026-12-21T16:08:03+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135657",
+      "published_at": "2026-12-21T13:29:17+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12211956-03",
+    "title": "הבהרות בנוגע לזהות הרוג בפיצוץ רכב באיראן",
+    "summary": "בעקבות פיצוץ רכב סמוך לטהרן עלו דיווחים סותרים לגבי זהות הנפגעים. מומחה תקשורת ששמו הופץ הבהיר כי הוא חי ואינו קשור לתעשיות הביטחון, ודיווחים אחרים מסרו כי מנכ\"ל חברת תעשיות כימיות נהרג באירוע בספאדשת ולא מהנדס בכיר במיזמי הלוויינים כפי שנטען תחילה.",
+    "axis": "ישראל - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T15:49:28+00:00",
+    "last_update_at": "2026-12-21T19:09:55+00:00",
+    "what_is_not_verified": "הגורם האחראי לפיצוץ כלי הרכב והזהות המאומתת הסופית של כלל הנפגעים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_bd5658c661bd6549",
+      "url": "https://www.ynet.co.il/news/article/s1wa61pbxx",
+      "published_at": "2026-12-21T19:09:55+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "fh_bd5658c661bd6549",
+      "url": "https://t.me/lelotsenzura/95432",
+      "published_at": "2026-12-21T18:09:29+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_bd5658c661bd6549",
+      "url": "https://t.me/abualiexpress/135667",
+      "published_at": "2026-12-21T15:49:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ספאדשת, איראן",
+      "lat": 35.6924,
+      "lon": 50.8483
+     },
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12211956-04",
+    "title": "תרגיל צבאי משותף של כוחות צה\"ל ומארינס מארה\"ב",
+    "summary": "משלחת של כוחות הנחתים האמריקניים הגיעה לישראל ותרגלה לצד יחידת הניוד של זרוע היבשה בצה\"ל, במסגרת הידוק התיאום ושיתוף הפעולה הצבאי בין הצדדים.",
+    "axis": "ישראל - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T18:29:34+00:00",
+    "last_update_at": "2026-12-21T18:29:34+00:00",
+    "what_is_not_verified": "מיקום התרגיל המדויק בארץ ומטרותיו המבצעיות המיידיות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383967029",
+      "published_at": "2026-12-21T18:29:34+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12211956-05",
+    "title": "פניית איראן למועצת הביטחון בעקבות סיוע איחוד האמירויות לתקיפות",
+    "summary": "סגן שר החוץ האיראני הודיע על פנייה רשמית למועצת הביטחון של האו\"ם נגד איחוד האמירויות בגין הצהרה של בכיר אמירתי לשעבר שלפיה מטוסי קרב אמירתיים השתתפו בתקיפות אמריקניות באיראן. דובר משמרות המהפכה איים בתגובה רחבה יותר על פעולות עוינות.",
+    "axis": "המפרץ - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T14:32:00+00:00",
+    "last_update_at": "2026-12-21T18:25:47+00:00",
+    "what_is_not_verified": "היקף ההשתתפות המבצעית של מטוסי איחוד האמירויות בתקיפות ומהימנות התיעוד על הפלת מטוס מיראז'.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war",
+      "published_at": "2026-12-21T18:25:47+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86356348/Iran-to-refer-UAE-to-UN-Security-Council-over-role-in-US-Israeli",
+      "published_at": "2026-12-21T16:30:02+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86356229/IRGC-spokesperson-warns-of-broader-response-to-further-hostile",
+      "published_at": "2026-12-21T14:32:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12211956-06",
+    "title": "מחלוקת פוליטית בארה\"ב על תקציב ההגנה והמלחמה מול איראן",
+    "summary": "נשיא ארצות הברית דונלד טראמפ תקף את חברי המפלגה הדמוקרטית בעקבות בלימת חוק תקציב ההגנה השנתי וטען כי המהלך מעניק תקוות שווא למשטר האיראני המצוי על סף תבוסה, תוך הדגשה כי לא יאפשר לאיראן להשיג נשק גרעיני.",
+    "axis": "ארה\"ב - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T15:20:25+00:00",
+    "last_update_at": "2026-12-21T18:26:21+00:00",
+    "what_is_not_verified": "מידת ההשפעה של בלימת התקציב על מהלכי המלחמה בפועל בשטח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_ba7f7b98729487ce",
+      "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+      "published_at": "2026-12-21T18:26:21+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_ba7f7b98729487ce",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate",
+      "published_at": "2026-12-21T16:53:48+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_ba7f7b98729487ce",
+      "url": "https://t.me/abualiexpress/135663",
+      "published_at": "2026-12-21T15:20:25+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12211956-07",
+    "title": "הכנות לפגישת ראש ממשלת ישראל ונשיא ארצות הברית",
+    "summary": "ראש הממשלה גדי איזנקוט צפוי להיוועד עם נשיא ארצות הברית דונלד טראמפ באחוזתו בפלורידה, כאשר הסוגיה האיראנית ומניעת נשק גרעיני מאיראן ניצבות בראש סדר היום של השיחות.",
+    "axis": "ישראל - ארה\"ב - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T19:35:11+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T19:35:11+00:00",
+    "last_update_at": "2026-12-21T17:30:23+00:00",
+    "what_is_not_verified": "האם ארצות הברית תטיל את האחריות הצבאית הבלעדית לטיפול בגרעין על ישראל.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/new-israeli-pm-seeks-show-trump-hes-right-kind-ally",
+      "published_at": "2026-12-21T17:30:23+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383966765",
+      "published_at": "2026-12-20T19:35:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מאר-א-לאגו, פלורידה, ארצות הברית",
+      "lat": 26.677,
+      "lon": -80.0379
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12211956-08",
+    "title": "שיא בתקיפות כלי שיט במצרי הורמוז ובצפון המפרץ",
+    "summary": "במהלך שבוע אחד הותקפו שלושה עשר כלי שיט, רובם מכליות נפט, באזור מצרי הורמוז וצפון המפרץ.",
+    "axis": "מצרי הורמוז והמפרץ",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T14:02:10+00:00",
+    "last_update_at": "2026-12-21T14:02:10+00:00",
+    "what_is_not_verified": "זהות הגורמים התוקפים את כלי השיט בכל אחת מהתקריות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T14:02:10+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12211956-09",
+    "title": "הנחיית ראש ממשלת עיראק לפירוק חטיבות של גדודי חיזבאללה",
+    "summary": "ראש ממשלת עיראק עלי א-זיידי הורה על פירוק שלוש חטיבות המזוהות עם גדודי חיזבאללה והעברת לוחמיהן למחנות אחרים, בעקבות סירוב המיליציה לפנות שטחים שבשליטתה.",
+    "axis": "עיראק - שלוחות איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-15T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T13:52:32+00:00",
+    "last_update_at": "2026-12-21T13:52:32+00:00",
+    "what_is_not_verified": "היקף ההיענות המלא של הלוחמים להנחיה והיתכנות האכיפה בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_fdd",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.fdd.org/analysis/zaidis-order-for-iran-backed-militia-brigades-to-disband-will-only-be-as-strong-as-its-enforcement/",
+      "published_at": "2026-12-21T13:52:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בגדאד, עיראק",
+      "lat": 33.3062,
+      "lon": 44.3872
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12211956-10",
+    "title": "הגעת משלוחי ענק של חימוש מארצות הברית לנמלי ישראל",
+    "summary": "משרד הביטחון הודיע על פריקת שתי אוניות מטען בנמלי אשדוד וחיפה שהכילו למעלה מ-3,700 טונות של חימושים, ציוד לחימה, רכבים ומסוק צבאי עבור כוחות צה\"ל.",
+    "axis": "ישראל - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T13:02:59+00:00",
+    "last_update_at": "2026-12-21T13:02:59+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "fh_d2685a3108916ca5",
+      "url": "https://www.walla.co.il/news/military/383967046",
+      "published_at": "2026-12-21T13:02:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אשדוד, ישראל",
+      "lat": 31.7977,
+      "lon": 34.653
+     },
+     {
+      "name": "חיפה, ישראל",
+      "lat": 32.8191,
+      "lon": 34.9984
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12211956-11",
+    "title": "השלכות המצור הימי האמריקני על משק האנרגיה באיראן",
+    "summary": "איראן מתמודדת עם מצור ימי אמריקני הפוגע בייצוא הנפט שלה, בעוד הצעות לזיקוק מקומי של נפט נתקלות בקשיים כלכליים לצד משבר אנרגיה חריף, עליות מחירים והפסקות חשמל יומיות במדינה.",
+    "axis": "ארה\"ב - איראן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T03:39:27+00:00",
+    "last_update_at": "2026-12-21T10:32:31+00:00",
+    "what_is_not_verified": "רמת הנזק המדויקת למתקני התשתית באיראן והיכולת הכלכלית להחזיק מעמד במצור.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
+      "published_at": "2026-12-21T10:32:31+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612191780",
+      "published_at": "2026-12-21T03:39:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מעורבותה הישירה והרשמית של ארצות הברית בתקיפת הרכב בדרום עיראק.",
+   "זהותם המדויקת ושיוכם המקצועי של כלל ההרוגים בפיצוצי כלי הרכב בעיראק ובאיראן.",
+   "מידת המעורבות בפועל של מטוסי קרב מאיחוד האמירויות בתקיפות הצבאיות נגד איראן.",
+   "הדיווחים הפוליטיים הפנימיים בישראל על מתן פקודה מבצעית חתומה לתקיפה מיידית באיראן."
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.325,
+    "unit": "ILS",
+    "change_pct": 0.23,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-21T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "מיצוי הדין הבינלאומי נגד איחוד האמירויות ודרישת פיצויים על תוקפנות צבאית.",
+     "תגובה רחבה כנגד כל פעולה עוינת נוספת."
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי עולמי באמצעות פגיעה בנתיבי הנפט במצרי הורמוז כדי להביא להסרת המצור.",
+     "שימור רשת השלוחות השיעיות בעיראק חרף הלחצים הממשלתיים והסיכולים הממוקדים."
+    ],
+    "forecast": [
+     "המשך הגשת תלונות רשמיות במישור המדיני לצד הגברת הפעילות החשאית והטרדת כלי שיט במפרץ."
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "מניעה מוחלטת מאיראן להשיג נשק גרעיני.",
+     "הכרעת המערכה מול איראן והבאתה לכניעה או להסכם חדש."
+    ],
+    "inferred": [
+     "פגיעה ממוקדת בציר הפיקוד והתיאום בין משמרות המהפכה למיליציות בעיראק.",
+     "הגברת הלחץ הכלכלי באמצעות חסימת ייצוא הנפט האיראני."
+    ],
+    "forecast": [
+     "המשך אכיפת המצור הימי ותקיפות ממוקדות בעיראק, לצד חיכוך גובר בין הממשל לקונגרס על תקציבי המלחמה."
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הצבת סוגיית הגרעין האיראני בראש סדר העדיפויות המדיני והביטחוני.",
+     "מניעת הגעה של איראן ליכולת גרעינית."
+    ],
+    "inferred": [
+     "הבטחת גיבוי, תיאום ואספקת חימוש רציפה מצד ארצות הברית לכל תרחיש תקיפה עתידי באיראן.",
+     "היערכות לפעולה צבאית עצמאית באיראן במקרה של נסיגה אמריקנית מהתחייבויותיה."
+    ],
+    "forecast": [
+     "הגברת האימונים המשולבים והתיאום המבצעי מול צבא ארה\"ב במקביל לגיבוש עמדות משותפות במפגשי ההנהגה."
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/new-israeli-pm-seeks-show-trump-hes-right-kind-ally",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_fdd",
+    "url": "https://www.fdd.org/analysis/zaidis-order-for-iran-backed-militia-brigades-to-disband-will-only-be-as-strong-as-its-enforcement/",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612191780",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86356229/IRGC-spokesperson-warns-of-broader-response-to-further-hostile",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135663",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50631",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95432",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383967046",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/s1wa61pbxx",
+    "accessed_at": "2026-12-21T19:56:05+00:00"
+   }
+  ]
+ }
+}

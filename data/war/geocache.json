@@ -158,6 +158,10 @@
 "al-alam camp, shabwah, yemen": null,
 "al-aqrood, yemen": null,
 "al-arida border crossing, syria": null,
+"al-arida, syria": [
+34.9626,
+37.3551
+],
 "al-asbah, syria": [
 32.9795,
 35.8844
@@ -173,6 +177,10 @@
 "al-baghuz, syria": [
 34.4646,
 40.9451
+],
+"al-batha, iraq": [
+31.1194,
+45.8757
 ],
 "al-bayda, yemen": [
 13.9881,
@@ -431,6 +439,10 @@
 32.7094,
 36.5687
 ],
+"ashdod, israel": [
+31.7977,
+34.653
+],
 "asir region, saudi arabia": null,
 "asir, saudi arabia": null,
 "astana, kazakhstan": [
@@ -508,6 +520,10 @@
 ],
 "bab al-mandab strait": null,
 "bab al-mandab strait, yemen": null,
+"bab al-mandab, djibouti": [
+12.5744,
+43.3128
+],
 "bab al-mandab, yemen": [
 12.714,
 43.5008
@@ -1133,6 +1149,7 @@
 44.4001
 ],
 "dhaw bab, yemen": null,
+"dhi qar governorate, iraq": null,
 "dhubab, yemen": [
 13.0597,
 43.5117
@@ -2962,6 +2979,10 @@
 49.5897,
 34.5508
 ],
+"port of djibouti, djibouti": [
+11.607,
+43.1355
+],
 "port sudan, sudan": [
 19.6192,
 37.2117
@@ -3182,6 +3203,7 @@
 50.6196,
 26.2513
 ],
+"riyadh region, saudi arabia": null,
 "riyadh, saudi arabia": [
 24.6389,
 46.716
@@ -3732,6 +3754,10 @@
 "terbol, lebanon": [
 33.8131,
 35.9903
+],
+"ternopil, ukraine": [
+49.5558,
+25.5924
 ],
 "tersianka, ukraine": [
 48.085,
