@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-21T02:17:24+00:00",
-  "fetched_at": "2026-12-21T02:17:24+00:00"
+  "checked_at": "2026-12-21T03:17:25+00:00",
+  "fetched_at": "2026-12-21T03:17:25+00:00"
  },
  "animals": {
   "data": [
@@ -42,8 +42,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-21T02:17:37+00:00",
-  "fetched_at": "2026-12-21T02:17:37+00:00"
+  "checked_at": "2026-12-21T03:17:36+00:00",
+  "fetched_at": "2026-12-21T03:17:36+00:00"
  },
  "av_en": {
   "data": [
@@ -77,10 +77,10 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-21T02:17:39+00:00",
-  "fetched_at": "2026-12-21T02:17:39+00:00"
+  "checked_at": "2026-12-21T03:17:36+00:00",
+  "fetched_at": "2026-12-21T03:17:36+00:00"
  },
- "generated_at": "2026-12-21T02:17:39+00:00",
+ "generated_at": "2026-12-21T03:17:36+00:00",
  "globes": {
   "data": {
    "top": [
@@ -224,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-21T02:17:26+00:00",
-  "fetched_at": "2026-12-21T02:17:26+00:00"
+  "checked_at": "2026-12-21T03:17:26+00:00",
+  "fetched_at": "2026-12-21T03:17:26+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-21T02:17:27+00:00",
-  "fetched_at": "2026-12-21T02:17:27+00:00"
+  "checked_at": "2026-12-21T03:17:27+00:00",
+  "fetched_at": "2026-12-21T03:17:27+00:00"
  },
  "tv": {
   "data": [
@@ -2373,8 +2373,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-21T02:17:28+00:00",
-  "fetched_at": "2026-12-21T02:17:28+00:00"
+  "checked_at": "2026-12-21T03:17:29+00:00",
+  "fetched_at": "2026-12-21T03:17:29+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2521,19 +2521,12 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-21T02:17:28+00:00",
-  "fetched_at": "2026-12-21T02:17:28+00:00"
+  "checked_at": "2026-12-21T03:17:29+00:00",
+  "fetched_at": "2026-12-21T03:17:29+00:00"
  },
  "ai": {
   "data": {
    "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/enterprise-ai-agents-no-code-use-cases/",
-     "date": "2026-12-20T08:52:47+00:00",
-     "launch": false,
-     "title": "מפרומפט לעבודה האמיתית: 3 סוכני AI שאפשר לבנות בלי שורת קוד"
-    },
     {
      "source": "Google",
      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -2542,18 +2535,29 @@
      "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
      "title_he": "שנת 2026 של גוגל בסקירה: פריצות דרך מחקר לתקופה הסוכנת",
      "translated_by": "google"
+    },
+    {
+     "source": "OpenAI",
+     "link": "https://openai.com/index/human-oversight-of-ai-research",
+     "date": "2026-12-18T11:30:00+00:00",
+     "launch": false,
+     "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "title_he": "להישאר בעניינים: מדידת פיקוח אנושי על מחקר AI בתיווך סוכן",
+     "translated_by": "google"
     }
    ],
-   "candidates": 8,
+   "candidates": 2,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind",
+    "גיקטיים"
    ],
    "tools": [
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 949,
+     "likes": 952,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2622,8 +2626,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-21T02:17:36+00:00",
-  "fetched_at": "2026-12-21T02:17:36+00:00"
+  "checked_at": "2026-12-21T03:17:34+00:00",
+  "fetched_at": "2026-12-21T03:17:34+00:00"
  },
  "abroad": {
   "data": {
@@ -2974,8 +2978,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-21T02:17:32+00:00",
-  "fetched_at": "2026-12-21T02:17:32+00:00"
+  "checked_at": "2026-12-21T03:17:32+00:00",
+  "fetched_at": "2026-12-21T03:17:32+00:00"
  },
  "idf": {
   "data": [
@@ -3007,7 +3011,7 @@
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-21T02:17:32+00:00",
+  "checked_at": "2026-12-21T03:17:32+00:00",
   "fetched_at": "2026-12-21T02:12:13+00:00"
  },
  "feed_health": {
@@ -3016,43 +3020,43 @@
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-20T20:29:00+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-20T19:00:00+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-20T19:00:00+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-20T06:29:00+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-20T22:58:00+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-20T21:24:00+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2026-12-20T22:41:00+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3070,7 +3074,7 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-18T16:00:00+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3082,23 +3086,23 @@
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-20T18:30:00+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-20T12:08:45+00:00",
-    "seen_at": "2026-12-21T02:17:39+00:00",
+    "seen_at": "2026-12-21T03:17:36+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-21T02:17:39+00:00"
+  "checked_at": "2026-12-21T03:17:36+00:00"
  },
  "health_news": {
   "data": [
@@ -3254,7 +3258,7 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-21T02:17:33+00:00",
-  "fetched_at": "2026-12-21T02:17:33+00:00"
+  "checked_at": "2026-12-21T03:17:33+00:00",
+  "fetched_at": "2026-12-21T03:17:33+00:00"
  }
 }
