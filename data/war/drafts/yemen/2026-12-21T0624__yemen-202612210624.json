@@ -1,0 +1,326 @@
+{
+ "status": "draft",
+ "received_sha256_12": "48da74bef4d7",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 4,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-21T06:24:04+00:00",
+  "window": {
+   "from": "2026-12-20T06:24:04+00:00",
+   "to": "2026-12-21T06:24:04+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "yemen-202612210624"
+  },
+  "summary": "העימות הצבאי בין תנועת החות'ים לבין הקואליציה בהובלת סעודיה והממשלה המוכרת של תימן מסלים בחילופי מהלומות חוצי גבולות. החות'ים תקפו יעדי אנרגיה ותשתיות בנמלי ג'דה וג'זאן ובאזור ריאד באמצעות כטב\"מים וטילים, בתגובה לתקיפות אוויריות סעודיות בנמל ראס עיסא, בצנעא ובחודיידה. במקביל, נמשכים קרבות פנימיים ופגיעות באזרחים במחוז תעז שבתימן.",
+  "fronts": [
+   {
+    "name": "סעודיה - תימן (החות'ים)",
+    "status": "הסלמה בתקיפות כטב\"מים וטילים של החות'ים לעבר מתקני נפט וגז, לצד תקיפות אוויריות סעודיות בתימן"
+   },
+   {
+    "name": "פנים תימן (מחוז תעז)",
+    "status": "לחימה מקומית, מצור וחילופי אש בין כוחות הממשלה לחות'ים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12210624-01",
+    "title": "תקיפת כטב\"ם חות'י נגד מתקן גז בעיר ג'דה",
+    "summary": "הקואליציה בהובלת סעודיה והחות'ים דיווחו על פגיעת כטב\"ם ששוגר על ידי החות'ים במתקן של חברת הגז ח'זין, חברת בת של גאסקו, בנמל ג'דה, אשר גרמה לנזק ולשריפות.",
+    "axis": "סעודיה-חות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T08:39:48+00:00",
+    "last_update_at": "2026-12-21T06:03:50+00:00",
+    "what_is_not_verified": "היקף הנזק והנפגעים המדויק במתקן הגז בג'דה אינו מאומת על ידי מקור עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1400818",
+      "published_at": "2026-12-21T06:03:50+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
+      "published_at": "2026-12-20T19:35:46+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/two-killed-tehran-blast-one-killed-after-hezbollah-rally",
+      "published_at": "2026-12-20T08:39:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12210624-02",
+    "title": "טענות חות'יות לתקיפת מתקנים נוספים בסעודיה",
+    "summary": "החות'ים טענו כי ביצעו שלוש פעולות נגד מתקנים בסעודיה, כולל תקיפת נמל ג'זאן ותחנת שאיבה של צינור הנפט מזרח-מערב באזור ריאד.",
+    "axis": "סעודיה-חות'ים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T19:35:46+00:00",
+    "last_update_at": "2026-12-20T23:32:32+00:00",
+    "what_is_not_verified": "עצם הפגיעה, תוצאות התקיפה והנזקים בתחנת השאיבה בריאד ובנמל ג'זאן לא אומתו באופן עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158104",
+      "published_at": "2026-12-20T23:32:32+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
+      "published_at": "2026-12-20T19:35:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'זאן, סעודיה",
+      "lat": 16.8947,
+      "lon": 42.558
+     },
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12210624-03",
+    "title": "פרסום תיעוד יירוט טיל וכטב\"ם על ידי הקואליציה",
+    "summary": "הקואליציה בהובלת סעודיה פרסמה סרטון שלטענתה מתעד יירוט של טיל וכלי טיס בלתי מאויש ששוגרו על ידי החות'ים.",
+    "axis": "סעודיה-חות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T02:25:07+00:00",
+    "last_update_at": "2026-12-21T02:25:07+00:00",
+    "what_is_not_verified": "אותנטיות התיעוד ומועד הצילום המדויק אינם מאומתים מעבר להודעת הקואליציה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "published_at": "2026-12-21T02:25:07+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12210624-04",
+    "title": "דיווחים על הרוגים בתקיפות סעודיות בתימן ואיומי תגובה חות'יים",
+    "summary": "החות'ים דיווחו על הרוגים בתקיפות סעודיות בצנעא ובמחוז חודיידה, כולל תקיפת מפעל חמצן ונמל ראס עיסא, ושיגרו איומים לתקוף נמלים סעודיים בים האדום.",
+    "axis": "סעודיה-חות'ים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T08:02:39+00:00",
+    "last_update_at": "2026-12-20T19:35:46+00:00",
+    "what_is_not_verified": "מספר ההרוגים המדויק ופגיעת התקיפות במפעל חמצן בצנעא לפי סוכנות הידיעות הצרפתית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
+      "published_at": "2026-12-20T19:35:46+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/two-killed-tehran-blast-one-killed-after-hezbollah-rally",
+      "published_at": "2026-12-20T08:39:48+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
+      "published_at": "2026-12-20T08:02:39+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     },
+     {
+      "name": "חודיידה, תימן",
+      "lat": 14.7979,
+      "lon": 42.9545
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12210624-05",
+    "title": "דיווחים על פגיעה באזרחים ולחימה במחוז תעז",
+    "summary": "מקורות רשמיים של הממשלה המוכרת בתימן דיווחו על הרוגים ופצועים מירי וצליפה חות'ית באזור תעז, לצד גינוי בינלאומי ומבצעי סיכול של כוחות הצבא.",
+    "axis": "פנים-תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T14:31:23+00:00",
+    "last_update_at": "2026-12-20T21:41:38+00:00",
+    "what_is_not_verified": "פרטי האירועים והמספרים נמסרו רק על ידי גורמי ממשל רשמיים של תימן ללא אימות עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_41b6ed4a353fe0e3",
+      "url": "https://www.sabanew.net/viewstory/158103",
+      "published_at": "2026-12-20T21:41:38+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_d746c1f13544d8a1",
+      "url": "https://www.sabanew.net/viewstory/158102",
+      "published_at": "2026-12-20T21:27:00+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_fc220c87afb3e349",
+      "url": "https://www.sabanew.net/viewstory/158099",
+      "published_at": "2026-12-20T19:21:08+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_5c838e6037625fbd",
+      "url": "https://www.sabanew.net/viewstory/158098",
+      "published_at": "2026-12-20T19:02:28+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_d1bf9f7ef55985da",
+      "url": "https://www.sabanew.net/viewstory/158097",
+      "published_at": "2026-12-20T18:09:59+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_83b79a30b9fcc785",
+      "url": "https://www.sabanew.net/viewstory/158074",
+      "published_at": "2026-12-20T14:31:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת החות'ים בדבר עשרה הרוגים בתקיפות סעודיות בצנעא",
+   "טענת ערוץ אל-מסירה על תקיפת מפעל חמצן בצנעא וארבעה הרוגים בחודיידה (סוכנות הידיעות הצרפתית ציינה שלא אומת)",
+   "מידת הנזק והפגיעה בתחנת השאיבה בריאד ובנמל ג'זאן"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "תקיפת נמלי הים האדום ומתקני אנרגיה בסעודיה כתגובה לתקיפת נמל ראס עיסא"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי וביטחוני על ערב הסעודית במטרה לעצור את פעילותה הצבאית בתימן"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור כטב\"מים וטילים לעבר תשתיות קריטיות בסעודיה"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה והממשלה התימנית",
+    "declared": [
+     "תגובה נחרצת לתקיפות החות'ים נגד אזרחים ותשתיות אזרחיות בסעודיה"
+    ],
+    "inferred": [
+     "פגיעה ביכולות השיגור והשליטה של החות'ים בנמלים ובבירה צנעא והגנה על מתקני האנרגיה הסעודיים"
+    ],
+    "forecast": [
+     "תקיפות אוויריות נוספות של הקואליציה על יעדים צבאיים ותשתיות שבשליטת החות'ים בתימן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+    "accessed_at": "2026-12-21T06:24:04+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1400818",
+    "accessed_at": "2026-12-21T06:24:04+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
+    "accessed_at": "2026-12-21T06:24:04+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/two-killed-tehran-blast-one-killed-after-hezbollah-rally",
+    "accessed_at": "2026-12-21T06:24:04+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158074",
+    "accessed_at": "2026-12-21T06:24:04+00:00"
+   }
+  ]
+ }
+}

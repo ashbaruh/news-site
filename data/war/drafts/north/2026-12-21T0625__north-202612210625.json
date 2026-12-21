@@ -1,0 +1,530 @@
+{
+ "status": "draft",
+ "received_sha256_12": "027820710d57",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 6,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-21T06:25:35+00:00",
+  "window": {
+   "from": "2026-12-20T06:25:35+00:00",
+   "to": "2026-12-21T06:25:35+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "north-202612210625"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת בחיכוך פנימי עמוק בתוך לבנון לצד מתיחות צבאית מול ישראל. חיזבאללה מפעיל לחץ רחוב נרחב נגד ממשלת לבנון בעקבות החלטותיה להגביל את כוחו הצבאי, בעוד צה\"ל ממשיך להחזיק כוחות בדרום לבנון ולפעול לשחיקת יכולותיו של הארגון. במקביל, בסוריה נמשכים צעדי הארגון מחדש של השלטון לאחר נפילת משטר אסד, בעוד תקריות מול כוחות בין-לאומיים באזור החיץ בגולן מייצרות דרישות לבירור ולחקירה.",
+  "fronts": [
+   {
+    "name": "דרום לבנון וגבול ישראל-לבנון",
+    "status": "צה\"ל שוהה ברצועת אבטחה, מבצע פעילות מבצעית ופועל לשחיקת שיקום התשתיות של חיזבאללה"
+   },
+   {
+    "name": "ביירות והזירה הפנים-לבנונית",
+    "status": "הפגנות המוניות של חיזבאללה נגד הממשלה, עימותים עם כוחות הביטחון ואירועי ירי קטלניים"
+   },
+   {
+    "name": "דרום סוריה ורמת הגולן",
+    "status": "נוכחות ישראלית באזור החיץ, מתיחות עקב פגיעה באנשי או\"ם ומגעים דיפלומטיים לחידוש הסדרי ביטחון"
+   },
+   {
+    "name": "הזירה הפנים-סורית",
+    "status": "גיבוש מוסדות הממשל החדש, מינויי תפקידים וביטול חוקים מתקופת המשטר הקודם"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12210625-01",
+    "title": "הפגנת ענק של תומכי חיזבאללה בביירות ואירוע ירי קטלני",
+    "summary": "עשרות עד מאות אלפי תומכי חיזבאללה הפגינו במרכז ביירות נגד ממשלת לבנון והחלטותיה להגביל את פעילות הארגון. במהלך פיזור ההפגנה נפתח ירי באזור צומת קולה שהביא למותו של אדם אחד ולפציעת מספר בני אדם.",
+    "axis": "לבנון - פנים ומול חיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T12:46:30+00:00",
+    "last_update_at": "2026-12-21T03:20:39+00:00",
+    "what_is_not_verified": "מספר המפגינים המדויק נע בין עשרות אלפים למאתיים אלף בדיווחים השונים, וזהות היורה והמניע טרם אומתו באופן חד-משמעי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T03:20:39+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "published_at": "2026-12-21T02:00:16+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/hezbollah-mass-rally-beirut-overshadowed-deadly-shooting",
+      "published_at": "2026-12-20T17:46:40+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135608",
+      "published_at": "2026-12-20T17:13:48+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T16:23:27+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135599",
+      "published_at": "2026-12-20T15:55:31+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+      "published_at": "2026-12-20T15:37:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50615",
+      "published_at": "2026-12-20T14:49:56+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/165407/",
+      "published_at": "2026-12-20T14:08:17+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50611",
+      "published_at": "2026-12-20T14:06:08+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+      "published_at": "2026-12-20T12:46:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12210625-02",
+    "title": "הצהרת מנהיג חיזבאללה על היקף נפגעיו במערכה מול ישראל",
+    "summary": "מזכ\"ל חיזבאללה נעים קאסם טען בנאומו כי במהלך תקופה של פחות משנתיים נהרגו עשרת אלפים איש ונפצעו לפחות שלושים אלף בני אדם מאש ישראל.",
+    "axis": "לבנון - ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T23:37:50+00:00",
+    "last_update_at": "2026-12-21T00:51:23+00:00",
+    "what_is_not_verified": "אמיתות הנתונים המספריים על אודות האבדות לא אומתה בידי מקור בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "published_at": "2026-12-21T00:51:23+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50623",
+      "published_at": "2026-12-20T23:37:50+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12210625-03",
+    "title": "ביקור שר החוץ של נפאל בבסיס כוח האו\"ם בסוריה בעקבות תקיפה ישראלית",
+    "summary": "שר החוץ הנפאלי ביקר בבסיס האו\"ם בנבע אל-פוואר במחוז קוניטרה בסוריה, שבו מטופלים אנשי כוח השלום שנפצעו מתקיפת צה\"ל שבה נהרגו ארבעה חיילים נפאלים, ודרש חקירה ואחריות בינלאומית.",
+    "axis": "סוריה - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T17:02:37+00:00",
+    "last_update_at": "2026-12-20T20:53:24+00:00",
+    "what_is_not_verified": "נסיבות הירי המדויקות והסיבה לסטיית הפגז נותרו תחת טענת צה\"ל לשגגה ללא חקירה עצמאית שהושלמה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_aa12660e82ffce6c",
+      "url": "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza",
+      "published_at": "2026-12-20T20:53:24+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_aa12660e82ffce6c",
+      "url": "https://www.newarab.com/news/nepalese-fm-visits-un-base-after-deadly-israeli-strike",
+      "published_at": "2026-12-20T17:02:37+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12210625-04",
+    "title": "פגישת שרי החוץ של ישראל וצרפת בירושלים על המצב בלבנון",
+    "summary": "שר החוץ הצרפתי נפגש עם שר החוץ הישראלי וקרא לנסיגת כוחות צה\"ל מדרום לבנון, לצד קידום הסדר מול לבנון והרחבת הסיוע.",
+    "axis": "ישראל - לבנון - מעורבות בינלאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T16:30:22+00:00",
+    "last_update_at": "2026-12-21T00:05:58+00:00",
+    "what_is_not_verified": "ההסכמות המעשיות וההיתכנות להסדר מדיני מיידי אינן מאומתות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israel-s-foreign-minister-calls-for-stronger-ties-with-france-despite-differences-over-palestinian-statehood/4165462",
+      "published_at": "2026-12-21T00:05:58+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza",
+      "published_at": "2026-12-20T20:53:24+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135610",
+      "published_at": "2026-12-20T18:14:21+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
+      "published_at": "2026-12-20T16:30:22+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ירושלים, ישראל",
+      "lat": 31.7788,
+      "lon": 35.2258
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12210625-05",
+    "title": "השבתת חוק המאבק בטרור בסוריה על ידי בית המשפט החוקתי",
+    "summary": "בית המשפט החוקתי בסוריה החליט להשעות את החוק נגד טרור משנת 2012 ששימש את ממשל אסד לרדיפת מתנגדים והחרמת רכושם.",
+    "axis": "סוריה - שינוי שלטוני ופנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T00:28:46+00:00",
+    "last_update_at": "2026-12-21T00:28:46+00:00",
+    "what_is_not_verified": "האופן המעשי שבו תבוצע ההחלטה וההשפעה על תיקים קיימים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-s-constitutional-court-suspends-assad-era-counterterrorism-law/4165463",
+      "published_at": "2026-12-21T00:28:46+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12210625-06",
+    "title": "מינוי בכירים חדשים בממשל הסורי",
+    "summary": "נשיא סוריה אחמד א-שרע פרסם צווים למינוי סגן שר לניהול מצבי חירום וראש רשות התכנון והסטטיסטיקה.",
+    "axis": "סוריה - שינוי שלטוני ופנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T20:29:02+00:00",
+    "last_update_at": "2026-12-20T20:29:02+00:00",
+    "what_is_not_verified": "פרטי המדיניות והיישום הצפויים של הממונים החדשים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/al-sharaa-appoints-planning-chief-deputy-emergency-minister/",
+      "published_at": "2026-12-20T20:29:02+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12210625-07",
+    "title": "טיסת ניסוי לפתיחה מחדש של נמל התעופה קליעאת בצפון לבנון",
+    "summary": "נמל התעופה על שם רנה מעווד ביצע טיסת מבחן לקפריסין כצעד לקראת פתיחתו מחדש לפעילות מסחרית בינלאומית.",
+    "axis": "לבנון - פנים ותשתיות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T16:43:20+00:00",
+    "last_update_at": "2026-12-20T16:43:20+00:00",
+    "what_is_not_verified": "האם לוח הטיסות המתוכנן ייצא לפועל כמתוכנן החל מ-23 בדצמבר ללא שיבושים ביטחוניים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/lebanons-second-airport-conducts-test-flight-ahead-launch",
+      "published_at": "2026-12-20T16:43:20+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קליעאת, לבנון",
+      "lat": 34.5906,
+      "lon": 36.0099
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12210625-08",
+    "title": "היערכות לפגישת מנהיגי ארה\"ב וישראל בנושאי סוריה ולבנון",
+    "summary": "מזכיר המדינה האמריקני הצהיר כי הנשיא טראמפ וראש הממשלה איזנקוט ידונו באפשרות לחידוש המשא ומתן להסדרי ביטחון ושלום עם סוריה ולבנון.",
+    "axis": "ישראל - ארה\"ב - סוריה/לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T04:38:23+00:00",
+    "last_update_at": "2026-12-20T14:43:26+00:00",
+    "what_is_not_verified": "היתכנות ממשית להשגת הסכמי ביטחון או שלום בגבולות הצפוניים.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/us-cautiously-optimistic-about-resuming-syria-israel-talks/",
+      "published_at": "2026-12-20T14:43:26+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues",
+      "published_at": "2026-12-20T04:38:23+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12210625-09",
+    "title": "פעילות צבאית והמשך שהיית כוחות צה\"ל בדרום לבנון",
+    "summary": "צה\"ל שוהה במרחב אבטחה בדרום לבנון ומבצע פיצוץ מבנים בכפרים סמוכים לעיירה רמיש, במקביל לניתוח ביטחוני המצביע על ניסיונות שיקום יכולות של חיזבאללה.",
+    "axis": "לבנון - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T09:00:01+00:00",
+    "last_update_at": "2026-12-21T04:03:10+00:00",
+    "what_is_not_verified": "קצב התקדמות שיקום התשתיות של חיזבאללה ומשך הזמן שבו ימשיך צה\"ל להחזיק ברצועת הביטחון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383966848",
+      "published_at": "2026-12-21T04:03:10+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/20/christmas-israeli-occupied-south-lebanon-rmeish",
+      "published_at": "2026-12-20T09:00:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "רמיש, לבנון",
+      "lat": 33.0778,
+      "lon": 35.3678
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר המשתתפים בהפגנת חיזבאללה בביירות (בין עשרות אלפים למאתיים אלף)",
+   "זהות ומניע הגורמים שירו לעבר תומכי חיזבאללה בצומת קולה בביירות",
+   "מספר הנפגעים הכולל של חיזבאללה במערכה כפי שהציג נעים קאסם",
+   "מידת ההתקדמות הממשית בשיקום אתרי ייצור הטילים של חיזבאללה בבקעת הלבנון",
+   "ההיתכנות המעשית של הסכם שלום או ביטחון בין ישראל לסוריה או לבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "להביא לביטול החלטות ממשלת לבנון האוסרות על פעילותו הצבאית והביטחונית",
+     "לדרוש את גירוש שגריר ארצות הברית מלבנון",
+     "לשמר את מעמד ההתנגדות כגורם מגן הכרחי במדינה"
+    ],
+    "inferred": [
+     "להפעיל כוח פוליטי וציבורי כדי להרתיע את הממשל והצבא מעימות ישיר עמו",
+     "לשקם את יכולותיו הצבאיות ומחסני הנשק שנפגעו בעימות עם ישראל"
+    ],
+    "forecast": [
+     "המשך הסלמת המחאות והפגנות הרחוב בביירות ובבקעה במטרה להפעיל לחץ על מקבלי ההחלטות",
+     "המשך מאמצים חשאיים לחידוש מלאי אמצעי הלחימה חרף פעילות צה\"ל"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הגעה להסדר עם לבנון המבטיח את הביטחון ושיפור הקשרים הדיפלומטיים עם צרפת",
+     "בחינת אפשרויות למשא ומתן להסדרי ביטחון ושלום מול סוריה ולבנון בשיחות מול ארצות הברית"
+    ],
+    "inferred": [
+     "שמירה על חופש פעולה התקפי ונוכחות קרקעית באזורי חיץ בדרום לבנון ובגולן לסיכול איומים",
+     "מניעת התעצמות מחדש של חיזבאללה ושיקום מערכי הטילים המדויקים שלו"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות בלבנון למניעת שיקום תשתיות צבאיות",
+     "המשך אחיזה מבצעית בשטחי הביטחון עד להשגת ערובות בינלאומיות או הסדר מדיני יציב"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "הטלת ריבונות המדינה והחלת שליטה מלאה על החלטות שלום, מלחמה והחזקת נשק",
+     "איסור פעילויות צבאיות וביטחוניות של חיזבאללה וטיפול בפרשות הברחת חומרי נפץ דרך מערכת המשפט",
+     "פתיחה מחדש של נמל התעופה קליעאת להרחבת התעופה המסחרית והוזלת עלויות"
+    ],
+    "inferred": [
+     "צמצום השפעתו העצמאית של חיזבאללה ללא גרירת המדינה למלחמת אזרחים כוללת"
+    ],
+    "forecast": [
+     "המשך פריסת כוחות הביטחון והצבא במוקדי חיכוך בבירה להכלת תסיסה אלימה"
+    ]
+   },
+   {
+    "actor": "הממשל החדש בסוריה",
+    "declared": [
+     "השעיית חוקי חירום ומאבק בטרור מתקופת אסד ששימשו לדיכוי האופוזיציה",
+     "מינוי מנהלים וגורמי מקצוע לשיקום המנהל הציבורי, ניהול מצבי חירום ותכנון",
+     "דרישה לאחריות וחקירה בין-לאומית על פגיעות ישראל בשטח המדינה"
+    ],
+    "inferred": [
+     "ייצוב הלגיטימציה הפנימית והבינלאומית של השלטון החדש והרחקת שרידי המשטר הקודם"
+    ],
+    "forecast": [
+     "המשך צעדים לביסוס מנגנוני המדינה לצד ניסיון להימנע מעימות צבאי רחב מול ישראל"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/165407/",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/syria-s-constitutional-court-suspends-assad-era-counterterrorism-law/4165463",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/us-cautiously-optimistic-about-resuming-syria-israel-talks/",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/20/christmas-israeli-occupied-south-lebanon-rmeish",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/lebanons-second-airport-conducts-test-flight-ahead-launch",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135610",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50623",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383966848",
+    "accessed_at": "2026-12-21T06:25:35+00:00"
+   }
+  ]
+ }
+}

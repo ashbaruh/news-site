@@ -1,0 +1,528 @@
+{
+ "status": "draft",
+ "received_sha256_12": "338d722a5521",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 4,
+   "assessment": 1,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-21T06:11:10+00:00",
+  "window": {
+   "from": "2026-12-20T06:11:10+00:00",
+   "to": "2026-12-21T06:11:10+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612210611"
+  },
+  "summary": "העימות בין איראן לבין ארה\"ב וישראל מתמקד במצור ימי ופגיעה בכלי שיט במצר הורמוז, לצד שיבושים קשים במשק האנרגיה האיראני. במקביל, פיצוץ רכב סמוך לטהראן שבו נהרגו שני בני אדם יצר חשד לפעולת סיכול ממוקד נגד גורמי טכנולוגיה וטילים באיראן, בעוד צה\"ל הכחיש מעורבות. בחזית הלבנונית גובר הלחץ הפנימי והאמריקאי על חזבאללה לפירוקו מנשק, מה שהוביל להפגנות המוניות ואירועי ירי קטלניים בביירות.",
+  "fronts": [
+   {
+    "name": "הזירה הימית במצר הורמוז",
+    "status": "הסלמה הכוללת מצור ימי אמריקאי, פגיעות במוקשים ימיים והצתת מכליות נפט"
+   },
+   {
+    "name": "החזית החשאית והסיכולים באיראן",
+    "status": "מתיחות וחקירת פיצוץ רכב בקרבת טהראן שגרם למות מומחה טכנולוגי"
+   },
+   {
+    "name": "הזירה הפוליטית-ביטחונית בלבנון",
+    "status": "הסלמה אלימה בעקבות מחאות חזבאללה מול מאמצי הממשלה לפירוקו מנשק"
+   },
+   {
+    "name": "הציר המדיני-צבאי ישראל-ארה\"ב מול איראן",
+    "status": "תיאום אסטרטגי לקראת פגישת הנהגה והכרעות לגבי פעולה מול תוכנית הגרעין"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12210611-01",
+    "title": "פיצוץ כלי רכב ומותם של שני בני אדם באזור טהראן",
+    "summary": "רכב התפוצץ במחוז טהראן וגרם למותם של שני אנשים, כאשר בדיווחים שונים נטען כי מדובר במדען או מנהל בחברת טכנולוגיה, וגורמים באיראן בודקים חשד לחיסול ממוקד.",
+    "axis": "איראן - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T08:30:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T11:27:07+00:00",
+    "last_update_at": "2026-12-21T04:47:03+00:00",
+    "what_is_not_verified": "זהות ההרוגים המדויקת (האם מדען טילים, מומחה תקשורת או מנהל חברה ונהגו), סיבת הפיצוץ והגורם האחראי לו אינם מאומתים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "published_at": "2026-12-21T04:47:03+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hjzngshwqx",
+      "published_at": "2026-12-20T22:15:41+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hy3tu5b11qx",
+      "published_at": "2026-12-20T18:16:25+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22106353",
+      "published_at": "2026-12-20T16:26:24+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1400661",
+      "published_at": "2026-12-20T15:18:33+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612206529",
+      "published_at": "2026-12-20T14:51:26+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135592",
+      "published_at": "2026-12-20T14:49:57+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135589",
+      "published_at": "2026-12-20T13:32:27+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95421",
+      "published_at": "2026-12-20T12:54:32+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50609",
+      "published_at": "2026-12-20T12:50:13+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135588",
+      "published_at": "2026-12-20T12:48:43+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50606",
+      "published_at": "2026-12-20T11:47:05+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135587",
+      "published_at": "2026-12-20T11:42:36+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135585",
+      "published_at": "2026-12-20T11:27:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ספאדאשת, איראן",
+      "lat": 35.6924,
+      "lon": 50.8483
+     },
+     {
+      "name": "מלארד, איראן",
+      "lat": 35.6668,
+      "lon": 50.979
+     },
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12210611-02",
+    "title": "פגיעות במכליות ואירועי פיצוץ במצר הורמוז",
+    "summary": "ספינות מסחר ומכליות נפגעו ממוקשים ימיים או מקליעים לא מזוהים במצר הורמוז וממזרח לו, ועלו באש תחת מצור ימי אמריקאי מתמשך.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T08:02:39+00:00",
+    "last_update_at": "2026-12-21T05:56:29+00:00",
+    "what_is_not_verified": "הגורם המדויק לשיגור הקליעים או להנחת המוקשים והמספר הכולל של כלי השיט שנפגעו אינם מאומתים באופן עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "fh_5ee0ec92335f252f",
+      "url": "https://www.maariv.co.il/breaking-news/article-1400817",
+      "published_at": "2026-12-21T05:56:29+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_5ee0ec92335f252f",
+      "url": "https://en.irna.ir/news/86355674/Violating-tanker-catches-fire-east-of-Strait-of-Hormuz-Iranian",
+      "published_at": "2026-12-21T05:31:24+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "fh_5ee0ec92335f252f",
+      "url": "https://www.iranintl.com/en/202612212278",
+      "published_at": "2026-12-21T02:30:02+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_5ee0ec92335f252f",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "published_at": "2026-12-21T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_5ee0ec92335f252f",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
+      "published_at": "2026-12-20T08:02:39+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12210611-03",
+    "title": "הפגנת ענק ועימותים קטלניים בביירות על רקע דרישות לפירוק חזבאללה",
+    "summary": "כמאתיים אלף מפגינים תומכי חזבאללה התכנסו במרכז ביירות במחאה נגד הממשלה, אירוע שבו נהרג אדם אחד מירי לאחר אזהרות הנהגת הארגון כי לפעולותיהם אין גבולות.",
+    "axis": "לבנון - חזבאללה - ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T08:30:52+00:00",
+    "last_update_at": "2026-12-21T02:00:16+00:00",
+    "what_is_not_verified": "זהות היורים לעבר המפגינים אינה מאומתת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "published_at": "2026-12-21T02:00:16+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612213671",
+      "published_at": "2026-12-21T01:24:21+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
+      "published_at": "2026-12-20T10:30:22+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+      "published_at": "2026-12-20T08:30:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12210611-04",
+    "title": "אזהרת הרמטכ\"ל האיראני מפני עימות צבאי ישיר מול צבא ארה\"ב",
+    "summary": "מפקד הצבא האיראני עלי עבדאללהי הזהיר כי חידוש הלחימה יעמיד את כוחות צבא ארה\"ב בסכנה מוגברת, וטען כי המערכה פגעה במאגרי התחמושת ובציוד של האמריקאים.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T05:18:44+00:00",
+    "last_update_at": "2026-12-20T08:02:39+00:00",
+    "what_is_not_verified": "מידת הנזק בפועל לכוחות, לציוד ולמאגרים של צבא ארה\"ב אינה מאומתת",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
+      "published_at": "2026-12-20T08:02:39+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-military-chief-warns-greater-risk-us-troops-if-war-resumes",
+      "published_at": "2026-12-20T05:18:44+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12210611-05",
+    "title": "היערכות לפגישת ראש ממשלת ישראל ונשיא ארה\"ב בנושא איראן",
+    "summary": "ראש ממשלת ישראל גדי איזנקוט צפוי להיוועד עם נשיא ארה\"ב דונלד טראמפ לדיונים שיעסקו בהמשך המערכה מול איראן, בסוגיית הגרעין ובהסדרים אזוריים.",
+    "axis": "ישראל - ארה\"ב - איראן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T04:38:23+00:00",
+    "last_update_at": "2026-12-20T21:22:14+00:00",
+    "what_is_not_verified": "חלוקת האחריות המבצעית העתידית בנוגע לפעולה נגד מתקני הגרעין האיראניים",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22107711",
+      "published_at": "2026-12-20T21:22:14+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383966765",
+      "published_at": "2026-12-20T19:35:11+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22106854",
+      "published_at": "2026-12-20T18:13:58+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues",
+      "published_at": "2026-12-20T04:38:23+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12210611-06",
+    "title": "אישור מינוי שר נפט באיראן על רקע משבר אנרגיה ומצור ימי",
+    "summary": "הפרלמנט בטהראן אישר את מינויו של חמיד בווארד לשר הנפט בעת שאיראן מתמודדת עם מצור ימי אמריקאי, פגיעות בתשתיות ייצור, שיבושי חשמל והשבתות נרחבות.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T10:08:48+00:00",
+    "last_update_at": "2026-12-21T03:39:27+00:00",
+    "what_is_not_verified": "היכולת להשיב בפועל שמונים אחוזים מכושר ייצור האנרגיה בתוך 48 שעות אינה מאומתת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612191780",
+      "published_at": "2026-12-21T03:39:27+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "published_at": "2026-12-20T20:19:08+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612206043",
+      "published_at": "2026-12-20T18:26:00+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
+      "published_at": "2026-12-20T10:08:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "זהותם המדויקת של שני ההרוגים בפיצוץ הרכב ממערב לטהראן (פרשאד לאהותי, חוסיין שהראבי פראהאני או מנהל חברה ונהגו)",
+   "הגורם האחראי לפיצוץ הרכב באיראן, כאשר גורמי ביטחון באיראן חושדים בישראל בעוד צה\"ל הכחיש מעורבות",
+   "מספר כלי השיט המדויק שנפגעו במצר הורמוז והגורם שהניח את המוקשים או ירה את הקליעים",
+   "הטענה לפיה כלי טיס בלתי מאויש שוגר מאיראן",
+   "ההערכה האיראנית לפיה 80% מכושר ייצור הנפט שנפגע ישוקם בתוך 48 שעות"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3173,
+    "unit": "ILS",
+    "change_pct": -1.39,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "המשך פיתוח טכנולוגי ועמידה איתנה מול לחצים וסנקציות אמריקאיות מבלי להיכנע",
+     "שיקום תשתיות ייצור הנפט שנפגעו במלחמה מול ארה\"ב בתוך 48 שעות",
+     "אזהרת כוחות ארה\"ב מפני חידוש העימות הצבאי שיוביל לפגיעה באנשיהם ובמאגריהם"
+    ],
+    "inferred": [
+     "עקיפת המצור הימי האמריקאי באמצעות חיפוש נתיבי ייצוא חלופיים וזיקוק נפט מקומי",
+     "הפעלת לחץ כלכלי וביטחוני במצר הורמוז לשיבוש תנועת המכליות במפרץ"
+    ],
+    "forecast": [
+     "המשך ספיגת מחסור באנרגיה והשבתות משק במידה והמצור הכלכלי והימי לא יוסר",
+     "ניסיונות להאצת פרויקטים טכנולוגיים וביטחוניים למרות פגיעות אפשריות בכוח אדם"
+    ]
+   },
+   {
+    "actor": "ארה\"ב",
+    "declared": [
+     "קידום הסדרי שלום וביטחון אזוריים בלבנון, בסוריה וברצועת עזה",
+     "הפעלת לחץ לפירוק חזבאללה מנשקו ומפעילותו הצבאית בלבנון"
+    ],
+    "inferred": [
+     "המשך חניקת הכלכלה האיראנית באמצעות אכיפת מצור ימי והגבלת ייצוא הנפט",
+     "בחינת היקף המעורבות הצבאית הישירה בעימות מול איראן ומול תוכנית הגרעין שלה"
+    ],
+    "forecast": [
+     "המשך תיאום ביטחוני הדוק עם ישראל תוך ניסיון להגביל הסלמה אזורית כוללת"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת השגת נשק גרעיני בידי איראן"
+    ],
+    "inferred": [
+     "שאיפה לשמר מחויבות ושותפות מבצעית מלאה של ארה\"ב לתקיפה באיראן ולהגנה",
+     "פגיעה ביכולות טכנולוגיות וצבאיות איראניות בתחומי הטילים והלוויינים"
+    ],
+    "forecast": [
+     "היערכות לאפשרות של פעולה צבאית עצמאית אם ארה\"ב לא תשתתף במבצע ישיר"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "ניהול מאבק והפגנות חסרות גבולות נגד החלטות הממשלה הלבנונית לפעול לפירוקו",
+     "התנגדות למה שהוגדר כחסות והשפעה אמריקאית על השלטון בלבנון"
+    ],
+    "inferred": [
+     "שימור כוחו הצבאי ומעמדו הפוליטי בלבנון למרות לחצי ארה\"ב והממשל המקומי"
+    ],
+    "forecast": [
+     "החרפת העימותים הפנימיים בלבנון אם יקודמו צעדים ממשלתיים נוספים להגבלת נשקו"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612206043",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86355674/Violating-tanker-catches-fire-east-of-Strait-of-Hormuz-Iranian",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22106854",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1400817",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135585",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50606",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95421",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383966765",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/hy3tu5b11qx",
+    "accessed_at": "2026-12-21T06:11:10+00:00"
+   }
+  ]
+ }
+}

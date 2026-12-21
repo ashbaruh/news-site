@@ -1,0 +1,508 @@
+{
+ "status": "draft",
+ "received_sha256_12": "447d82e5052e",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "initial": 4,
+   "shared_root": 6
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-21T06:13:20+00:00",
+  "window": {
+   "from": "2026-12-20T06:13:20+00:00",
+   "to": "2026-12-21T06:13:20+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "ukraine-202612210613"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה מתאפיינת בחילופי מהלומות עמוקות, כולל תקיפות אוקראיניות על גשר קרים ועומק רוסיה לצד מתקפות כטב\"מים וטילים רוסיות על ערים ותשתיות באוקראינה. בחזית היבשתית כוחות רוסיה מפעילים לחץ כבד בציר דונצק לעבר סלוביאנסק וקרמטורסק, בזמן שברקע מתנהלים מגעים להפוגות אש קצרות סביב החגים בתיווך אמריקני. במקביל נמשך המאמץ האוקראיני לגיוס סיוע כלכלי וצבאי מערבי והידוק שיתוף הפעולה המבצעי עם מדינות אירופה.",
+  "fronts": [
+   {
+    "name": "חזית דונצק (סלוביאנסק וקרמטורסק)",
+    "status": "לחץ רוסי גובר והתקדמות איטית של כוחות רוסיה לעבר הערים, תוך קריאות לפינוי אזרחים"
+   },
+   {
+    "name": "חזית זפוריז'יה",
+    "status": "תקיפות אוויריות רוסיות אינטנסיביות על העיר זפוריז'יה ללא עדות לפריצה קרקעית"
+   },
+   {
+    "name": "חצי האי קרים ומצר קרץ'",
+    "status": "תקיפות כטב\"מים וטילים אוקראיניות שהביאו להשבתת תנועת הרכבות בגשר קרים"
+   },
+   {
+    "name": "עומק רוסיה ודרום רוסיה",
+    "status": "כוננות מתמדת ודיווחים על שיגורי כטב\"מים וטילים לעבר קרסנודאר ומוסקבה"
+   },
+   {
+    "name": "מרחב הים השחור",
+    "status": "הסלמה הכוללת טענות לפגיעה בכלי שיט מסחריים בסמוך למים טריטוריאליים של נאט\"ו"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12210613-01",
+    "title": "מתקפת כטב\"מים רוסית נרחבת על אוקראינה ויירוט מרביתם",
+    "summary": "כוחות רוסיה שיגרו 126 כטב\"מים מדגמי שאהד, גרברה וכלי הטעיה. מערכות ההגנה של אוקראינה יירטו או שיבשו 101 מהם, כאשר נרשמו פגיעות בעשרה מוקדים ונפילות שברי יירוט בחמישה מוקדים.",
+    "axis": "חזית האוויר באוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T05:41:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T05:41:00+00:00",
+    "last_update_at": "2026-12-21T05:41:00+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק בכל המוקדים שנפגעו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068674/",
+      "published_at": "2026-12-21T05:41:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אוריול, רוסיה",
+      "lat": 52.9709,
+      "lon": 36.0642
+     },
+     {
+      "name": "מילרובו, רוסיה",
+      "lat": 48.9196,
+      "lon": 40.3919
+     },
+     {
+      "name": "הוורדייסקה, קרים",
+      "lat": 45.1157,
+      "lon": 34.0239
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12210613-02",
+    "title": "מתקפה אוקראינית משולבת על גשר קרים והשבתת תנועת הרכבות",
+    "summary": "תקיפה אוקראינית באמצעות כטב\"מים וטילים פגעה במסילת הרכבת של גשר קרים. הרשויות הרוסיות עצרו את תנועת הרכבות לצורך בדיקת נזקים ועבודות תיקון.",
+    "axis": "חצי האי קרים / מצר קרץ'",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T15:28:15+00:00",
+    "last_update_at": "2026-12-21T01:15:32+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת למבנה הגשר והאם המסילה נהרסה כליל או ניתנת לשיקום מהיר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2238575",
+      "published_at": "2026-12-21T01:15:32+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2238567",
+      "published_at": "2026-12-21T00:04:08+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-20T22:19:15+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/",
+      "published_at": "2026-12-20T18:29:13+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50619",
+      "published_at": "2026-12-20T18:03:20+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068635/",
+      "published_at": "2026-12-20T17:29:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "published_at": "2026-12-20T15:28:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר קרץ', קרים",
+      "lat": 45.281,
+      "lon": 36.5492
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12210613-03",
+    "title": "תקיפות רוסיות קטלניות בעיר זפוריז'יה",
+    "summary": "חמישה בני אדם נהרגו ולפחות 12 נפצעו בסדרת תקיפות רוסיות על רובעי העיר זפוריז'יה. הממשל המקומי הצהיר כי המתקפות אינן מעידות על התקדמות קרקעית לעבר העיר.",
+    "axis": "חזית זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T17:50:00+00:00",
+    "last_update_at": "2026-12-20T18:53:00+00:00",
+    "what_is_not_verified": "אין אימות עצמאי של גופי חקירה בינלאומיים לנתוני הנפגעים מעבר לדיווחי הרשות המקומית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068639/",
+      "published_at": "2026-12-20T18:53:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/",
+      "published_at": "2026-12-20T17:50:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12210613-04",
+    "title": "הפעלת התרעות ומתקפת כטב\"מים בדרום רוסיה",
+    "summary": "התרעות כטב\"מים הופעלו במחוז קרסנודאר שבדרום רוסיה, והרשויות המקומיות המליצו להורים להשאיר את ילדיהם בבתים.",
+    "axis": "דרום רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T05:45:28+00:00",
+    "last_update_at": "2026-12-21T05:45:28+00:00",
+    "what_is_not_verified": "כמות הכטב\"מים ששוגרו לעבר שטח רוסיה והיקף היירוטים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/drone-attacks-reported-across-southern-russia-krasnodar-advises-children-to-stay-home-from-school/",
+      "published_at": "2026-12-21T05:45:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קרסנודאר, רוסיה",
+      "lat": 45.0352,
+      "lon": 38.9772
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12210613-05",
+    "title": "קריאה לפינוי תושבים מסלוביאנסק לקראת הפוגת חג מתוכננת",
+    "summary": "ראש עיריית סלוביאנסק קרא לאלפי התושבים שנותרו, ובהם מאות ילדים, להתפנות מהעיר בחסות הפוגת אש זמנית בת 48 שעות המתוכננת לחג המולד.",
+    "axis": "חזית דונצק",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T00:58:39+00:00",
+    "last_update_at": "2026-12-21T02:33:00+00:00",
+    "what_is_not_verified": "האם שני הצדדים אכן ינצרו את האש בפועל במהלך המועד שנקבע",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4197280-pope-hopes-truce-between-ukraine-and-russia-will-pave-the-way-for-full-ceasefire.html",
+      "published_at": "2026-12-21T02:33:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
+      "published_at": "2026-12-21T02:25:42+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+      "published_at": "2026-12-21T00:58:39+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סלוביאנסק, אוקראינה",
+      "lat": 48.8523,
+      "lon": 37.6058
+     },
+     {
+      "name": "קרמטורסק, אוקראינה",
+      "lat": 48.7389,
+      "lon": 37.5844
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12210613-06",
+    "title": "טענה רוסית לשיגור טיל אוקראיני לעבר מוסקבה",
+    "summary": "דיווח על טענות מצד גורמים רוסיים לפיהן אוקראינה שיגרה טיל נ\"מ מוסב מדגם S-200 לעבר מוסקבה.",
+    "axis": "מרכז רוסיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T12:54:29+00:00",
+    "last_update_at": "2026-12-20T12:54:29+00:00",
+    "what_is_not_verified": "עצם השיגור, סוג הטיל, נקודת הפגיעה או היירוט",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50610",
+      "published_at": "2026-12-20T12:54:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12210613-07",
+    "title": "טענה לתקיפת ספינות מסחריות סמוך לחופי רומניה",
+    "summary": "נשיא רומניה האשים את רוסיה בפגיעה בשלוש ספינות מסחר סמוך לחופי ארצו, שתיים מהן בתוך המים הטריטוריאליים של המדינה החברה בנאט\"ו.",
+    "axis": "הים השחור",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T05:48:06+00:00",
+    "last_update_at": "2026-12-20T06:13:20+00:00",
+    "what_is_not_verified": "זהות המשגרים והוכחות פורנזיות לפגיעה בספינות בתוך המים הרומניים",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383966768",
+      "published_at": "2026-12-20T05:48:06+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12210613-08",
+    "title": "התחייבות לחבילות סיוע תקציבי לאוקראינה מקנדה והאיחוד האירופי",
+    "summary": "נשיא אוקראינה הודיע על התחייבות קנדית להעברת מענק של 3.15 מיליארד דולר לתמיכה בתקציב המדינה, לצד כספים נוספים שהאיחוד האירופי צפוי להעביר.",
+    "axis": "סיוע בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T21:47:01+00:00",
+    "last_update_at": "2026-12-21T00:58:39+00:00",
+    "what_is_not_verified": "לוחות הזמנים המדויקים ותנאי ההעברה של כלל הכספים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+      "published_at": "2026-12-21T00:58:39+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
+      "published_at": "2026-12-20T21:47:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12210613-09",
+    "title": "אישור אמנת ועדת התביעות הבינלאומית בגרמניה",
+    "summary": "גרמניה אשררה את האמנה להקמת ועדת תביעות בינלאומית לפיצוי נזקי המלחמה באוקראינה, ובכך הפכה למדינה ה-15 שעושה כן.",
+    "axis": "דיפלומטיה ומשפט בינלאומי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-20T16:33:00+00:00",
+    "last_update_at": "2026-12-21T04:25:00+00:00",
+    "what_is_not_verified": "המועד שבו יצטרפו עשר המדינות הנוספות הנדרשות להפעלת הוועדה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_32b5db4cd408861e",
+      "url": "https://www.ukrinform.net/rubric-polytics/4197333-fm-sybiha-welcomes-germanys-ratification-of-convention-establishing-international-claims-commission-for-ukraine.html",
+      "published_at": "2026-12-21T04:25:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_32b5db4cd408861e",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068633/",
+      "published_at": "2026-12-20T16:33:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12210613-10",
+    "title": "התרחבות שיתוף הפעולה הצבאי בין צבא גרמניה לאוקראינה",
+    "summary": "מפקד צבא היבשה הגרמני חתם על הצהרת כוונות להעמקת שיתוף הפעולה עם צבא אוקראינה במטרה להטמיע לקחים מבצעיים בתחומי הכטב\"מים, הדיגיטציה וניהול שדה הקרב.",
+    "axis": "סיוע צבאי ושיתוף פעולה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-20T18:23:00+00:00",
+    "last_update_at": "2026-12-21T04:50:00+00:00",
+    "what_is_not_verified": "היקף היישום המעשי של הדוקטרינה החדשה בצבא הגרמני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197334-russia-is-not-invincible-ukraine-must-be-supported-with-all-available-means-future-bundeswehr-chief.html",
+      "published_at": "2026-12-21T04:50:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197298-bundeswehr-incorporates-ukraines-combat-experience-into-new-army-doctrine.html",
+      "published_at": "2026-12-21T03:24:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068638/",
+      "published_at": "2026-12-20T18:23:00+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת רוסיה על יירוט טיל אוקראיני מסוג S-200 מעל מוסקבה",
+   "טענת נשיא רומניה בדבר תקיפה רוסית מכוונת של שלוש ספינות מול חופי רומניה",
+   "מספר האבדות המדויק של שני הצדדים (טענות אוקראינה ל-1,950 נפגעים רוסים ביממה, וטענות רוסיות ל-7,000 נפגעים אוקראינים בשבוע)",
+   "הדיווח על נוכחות כ-7,000 שכירי חרב מקולומביה הפועלים באוקראינה",
+   "ההערכות בדבר השמדה מוחלטת או רמת הנזק המבני המדויקת של מסילת גשר קרים",
+   "קיום בפועל של הפסקת האש המתוכננת לחג המולד והיקף ההפרות שלה"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0704,
+    "unit": "USD",
+    "change_pct": -0.07,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-18T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגנה על הריבונות והשלמות הטריטוריאלית של המדינה",
+     "הקמת מנגנוני פיצוי בינלאומיים למיצוי הדין עם רוסיה על נזקי המלחמה",
+     "הבטחת סיוע תקציבי וביטחוני בינלאומי לשנים 2026 ו-2027"
+    ],
+    "inferred": [
+     "פגיעה בצירי האספקה הלוגיסטיים של רוסיה בקרים באמצעות השבתת גשר קרץ'",
+     "העברת עומס המלחמה לעומק השטח הרוסי כדי לשחוק את יכולות האויב"
+    ],
+    "forecast": [
+     "המשך מיקוד התקיפות בתשתיות אסטרטגיות של רוסיה בחצי האי קרים ובדרום המדינה",
+     "החרפת הקושי בהגנה על ערי החזית במזרח ללא תוספת מהירה של חימוש ומערכות יירוט"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "כיבוש מלא של כל מחוז דונצק במזרח אוקראינה",
+     "הסרת האיום הנשקף מגורמים עוינים והגנה על התשתיות בקרים ובדרום רוסיה"
+    ],
+    "inferred": [
+     "שחיקת מערכות ההגנה האווירית והמורל האזרחי באוקראינה באמצעות מתקפות כטב\"מים המוניות",
+     "יצירת מנופי לחץ על מדינות אירופה ונאט\"ו באזור הים השחור כדי להחליש את התמיכה בקייב"
+    ],
+    "forecast": [
+     "המשך הפעלת לחץ כבד על הצירים לסלוביאנסק וקרמטורסק לפני כניסת הפוגות אפשריות",
+     "האצת מאמצי השיקום והמיגון של גשר קרים מפני תקיפות נשנות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-21T06:13:20+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+    "accessed_at": "2026-12-21T06:13:20+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
+    "accessed_at": "2026-12-21T06:13:20+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068638/",
+    "accessed_at": "2026-12-21T06:13:20+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2238567",
+    "accessed_at": "2026-12-21T06:13:20+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50610",
+    "accessed_at": "2026-12-21T06:13:20+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4197298-bundeswehr-incorporates-ukraines-combat-experience-into-new-army-doctrine.html",
+    "accessed_at": "2026-12-21T06:13:20+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383966768",
+    "accessed_at": "2026-12-21T06:13:20+00:00"
+   }
+  ]
+ }
+}
