@@ -1,83 +1,89 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-21T04:00:00+02:00",
- "generated_at": "2026-12-21T01:40:19+00:00",
+ "slot": "2026-12-21T12:00:00+02:00",
+ "generated_at": "2026-12-21T09:40:23+00:00",
  "model": "gemini-3.8-flash",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12210140-01",
-     "title": "פיצוץ מוקשים ימיים במכליות נפט במצר הורמוז",
-     "summary": "חיל הים של משמרות המהפכה הודיע כי שתי מכליות נפט נוספות התפוצצו לאחר שפגעו במוקשים ימיים ממערב למצר הורמוז.",
-     "axis": "מצר הורמוז",
-     "claim_type": "incident",
+     "id": "IRAN-12210940-01",
+     "title": "הפרלמנט האיראני אישר הסכם סחר ומכס עם רוסיה",
+     "summary": "הפרלמנט באיראן אישר הסכם המכיר בתוכניות גורמים כלכליים מורשים עם רוסיה במטרה להקל על הליכי המכס ולהאיץ את המסחר הבילטרלי.",
+     "axis": "יחסי איראן-רוסיה",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-20T17:49:13+00:00",
+     "occurred_at": "2026-12-21T09:33:32+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-20T17:49:13+00:00",
-     "last_update_at": "2026-12-21T00:00:00+00:00",
-     "what_is_not_verified": "אין אימות עצמאי לדיווח האיראני על פגיעת המוקשים במכליות",
+     "first_reported_at": "2026-12-21T09:33:32+00:00",
+     "last_update_at": "2026-12-21T09:33:32+00:00",
+     "what_is_not_verified": "אין אימות עצמאי להשלמת יישום ההסכם בפועל מעבר להודעת הפרלמנט שדווחה בסוכנות אירנא",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_irna",
        "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86355492/Two-more-oil-tankers-hit-mines-west-of-Strait-of-Hormuz-IRGC",
-       "published_at": "2026-12-20T17:49:13+00:00"
-      },
+       "url": "https://en.irna.ir/news/86355996/Iran-Parliament-approves-agreement-with-Russia-to-recognize-authorized",
+       "published_at": "2026-12-21T09:33:32+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "טהראן, איראן",
+       "lat": 35.6893,
+       "lon": 51.3896
+      }
+     ]
+    },
+    {
+     "id": "IRAN-12210940-02",
+     "title": "דיווח על תקיפת שתי ספינות נוספות במצר הורמוז",
+     "summary": "שני כלי שיט נוספים הותקפו במצר הורמוז בעוד שר החוץ האיראני מצהיר כי ארצו לא תיכנע ללחץ האמריקאי.",
+     "axis": "שיט במצר הורמוז",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-21T02:30:02+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-21T02:30:02+00:00",
+     "last_update_at": "2026-12-21T08:37:50+00:00",
+     "what_is_not_verified": "זהות התוקפים, סוג כלי השיט ומידת הנזק לא פורטו ולא אומתו בדיווח",
+     "is_new_in_window": true,
+     "reports": [
       {
        "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-       "published_at": "2026-12-21T00:00:00+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12210140-02",
-     "title": "השבתה כלל-ארצית באיראן עקב משבר אנרגיה",
-     "summary": "באיראן הוכרז על השבתה נרחבת של מוסדות ממשל ולימודים כדי להתמודד עם מחסור חריף בחשמל ובאנרגיה.",
-     "axis": "משבר האנרגיה באיראן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-20T18:26:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-20T18:26:00+00:00",
-     "last_update_at": "2026-12-20T18:26:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
+       "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+       "published_at": "2026-12-21T08:37:50+00:00"
+      },
       {
        "source_id": "src_iranintl",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612206043",
-       "published_at": "2026-12-20T18:26:00+00:00"
+       "url": "https://www.iranintl.com/en/202612212278",
+       "published_at": "2026-12-21T02:30:02+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "IRAN-12210140-03",
-     "title": "דיווח על מות מדען טילים בכיר בפיצוץ באיראן",
-     "summary": "לפי דיווחים, מדען בכיר שעמד בראש פרויקט לשיגור לוויינים נהרג באירוע פיצוץ באיראן.",
-     "axis": "פרויקט הטילים של איראן",
+     "id": "IRAN-12210940-03",
+     "title": "מכלית עלתה באש ממזרח למצר הורמוז עקב פגיעת מוקש ימי",
+     "summary": "חיל הים של צבא איראן דיווח כי מכלית שביצעה הפרה עלתה באש במים ממזרח למצר הורמוז לאחר שפגעה במוקש ימי.",
+     "axis": "שיט במצר הורמוז",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-20T22:15:41+00:00",
+     "occurred_at": "2026-12-21T05:31:24+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-20T22:15:41+00:00",
-     "last_update_at": "2026-12-20T22:15:41+00:00",
-     "what_is_not_verified": "מותו של המדען והנסיבות לא אומתו באופן רשמי",
+     "first_reported_at": "2026-12-21T05:31:24+00:00",
+     "last_update_at": "2026-12-21T05:31:24+00:00",
+     "what_is_not_verified": "אין אימות עצמאי או בינלאומי לזהות המכלית ולסיבת הפיצוץ מעבר להודעת צבא איראן",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ynet",
-       "source_root_id": "or_ynet",
-       "url": "https://www.ynet.co.il/news/article/hjzngshwqx",
-       "published_at": "2026-12-20T22:15:41+00:00"
+       "source_id": "src_irna",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86355674/Violating-tanker-catches-fire-east-of-Strait-of-Hormuz-Iranian",
+       "published_at": "2026-12-21T05:31:24+00:00"
       }
      ],
      "places": []
@@ -87,36 +93,65 @@ window.DB.war_brief = {
   "north": {
    "events": [
     {
-     "id": "NORTH-12210140-01",
-     "title": "הרוג ופצועים מירי במהלך הפגנה בביירות",
-     "summary": "פעיל של חיזבאללה נורה למוות ונפצעו נוספים במהלך הפגנה של תומכי הארגון בביירות.",
-     "axis": "המתיחות הפנימית בלבנון",
+     "id": "NORTH-12210940-01",
+     "title": "תקיפת חיל האוויר בדרום לבנון",
+     "summary": "מטוסי קרב תקפו בכפר נבטיה אלפוקא שבדרום לבנון.",
+     "axis": "לבנון",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-21T08:39:45+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-21T09:09:45+00:00",
+     "last_update_at": "2026-12-21T09:09:45+00:00",
+     "what_is_not_verified": "אין פירוט לגבי יעדי התקיפה, נפגעים או נזק שנגרם",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/135634",
+       "published_at": "2026-12-21T09:09:45+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "נבטיה אלפוקא, לבנון",
+       "lat": 33.3619,
+       "lon": 35.4987
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12210940-02",
+     "title": "הפגנת ענק של תומכי חיזבאללה בביירות והרוג מירי",
+     "summary": "עשרות אלפי תומכי חיזבאללה הפגינו במרכז ביירות נגד השלטונות, כאשר הצבא דיווח על אדם שנהרג מירי במהלך המחאה.",
+     "axis": "לבנון",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-20T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-20T15:55:31+00:00",
-     "last_update_at": "2026-12-20T23:35:00+00:00",
-     "what_is_not_verified": "זהות היורים והנסיבות המדויקות אינן מאומתות",
+     "first_reported_at": "2026-12-21T02:00:16+00:00",
+     "last_update_at": "2026-12-21T07:40:22+00:00",
+     "what_is_not_verified": "זהות היורים לעבר המפגינים לא אומתה באופן חד משמעי",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/hezbollah-says-1-supporter-killed-others-injured-in-shooting-during-beirut-protests/4165454",
-       "published_at": "2026-12-20T23:35:00+00:00"
+       "source_id": "src_newarab",
+       "source_root_id": "or_the_new_arab",
+       "url": "https://www.newarab.com/news/despite-harsh-us-sanctions-iran-doubles-down",
+       "published_at": "2026-12-21T07:40:22+00:00"
       },
       {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135608",
-       "published_at": "2026-12-20T17:13:48+00:00"
+       "source_id": "src_bbc",
+       "source_root_id": "or_the_new_arab",
+       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-21T03:20:39+00:00"
       },
       {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135599",
-       "published_at": "2026-12-20T15:55:31+00:00"
+       "source_id": "src_guardian",
+       "source_root_id": "or_the_new_arab",
+       "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+       "published_at": "2026-12-21T02:00:16+00:00"
       }
      ],
      "places": [
@@ -128,66 +163,31 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "NORTH-12210140-02",
-     "title": "מזכ\"ל חיזבאללה נקב בנתוני נפגעים בשורות הארגון",
-     "summary": "נעים קאסם הצהיר כי חיזבאללה איבד עשרת אלפים הרוגים ושלושים אלף פצועים בפרק זמן של פחות משנתיים.",
-     "axis": "חיזבאללה ולחימה בישראל",
+     "id": "NORTH-12210940-03",
+     "title": "הוצא צו מעצר נגד מפקד צבא לבנון לשעבר בפרשת הפיצוץ בנמל",
+     "summary": "שופט המוביל את חקירת אסון הפיצוץ בנמל ביירות הוציא צו מעצר נגד מפקד הצבא לשעבר ובכירים צבאיים נוספים.",
+     "axis": "לבנון",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-20T23:37:50+00:00",
+     "occurred_at": "2026-12-21T08:28:59+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-20T23:37:50+00:00",
-     "last_update_at": "2026-12-21T00:51:23+00:00",
-     "what_is_not_verified": "אין אימות חיצוני של נתוני הנפגעים שהציג מזכ\"ל חיזבאללה",
+     "first_reported_at": "2026-12-21T08:28:59+00:00",
+     "last_update_at": "2026-12-21T08:28:59+00:00",
+     "what_is_not_verified": "מעמדם המשפטי המדויק ומימוש המעצר בפועל אינם מאומתים",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50623",
-       "published_at": "2026-12-20T23:37:50+00:00"
-      },
-      {
        "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-       "published_at": "2026-12-21T00:51:23+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12210140-03",
-     "title": "שריפה במעונות אוניברסיטה בחמאת שבסוריה",
-     "summary": "עשרות סטודנטים נפגעו כתוצאה משאיפת עשן וממנוסה בעקבות שריפה שפרצה במתחם מעונות בעיר חמאת.",
-     "axis": "אירועים בסוריה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-20T22:42:10+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-20T22:42:10+00:00",
-     "last_update_at": "2026-12-20T23:46:22+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/fire-at-syrian-university-dormitory-injures-at-least-50-state-media/4165447",
-       "published_at": "2026-12-20T22:42:10+00:00"
-      },
-      {
-       "source_id": "src_aljazeera",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-       "published_at": "2026-12-20T23:46:22+00:00"
+       "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+       "published_at": "2026-12-21T08:28:59+00:00"
       }
      ],
      "places": [
       {
-       "name": "חמאת, סוריה",
-       "lat": 35.1343,
-       "lon": 36.7496
+       "name": "ביירות, לבנון",
+       "lat": 33.8892,
+       "lon": 35.5026
       }
      ]
     }
@@ -196,30 +196,24 @@ window.DB.war_brief = {
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12210140-01",
-     "title": "תקיפות והשבתת תנועת הרכבות בגשר קרים",
-     "summary": "תנועת הרכבות בגשר קרים הופסקה לצורך בדיקת נזקים בעקבות תקיפות שבוצעו לעבר המבנה.",
-     "axis": "גשר קרים",
+     "id": "UKRAINE-12210940-01",
+     "title": "פתיחה מחדש של תנועת הרכבות בגשר קרים לאחר תקיפה אוקראינית",
+     "summary": "תנועת הרכבות על גשר קרים חודשה לאחר שהושבתה בעקבות תקיפה שביצעו הכוחות האוקראיניים.",
+     "axis": "חזית המלחמה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-20T22:19:15+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-20T22:19:15+00:00",
-     "last_update_at": "2026-12-21T01:15:32+00:00",
-     "what_is_not_verified": "היקף הנזק המדויק בגשר טרם אומת",
+     "occurred_at": "2026-12-21T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-21T09:19:10+00:00",
+     "last_update_at": "2026-12-21T09:19:10+00:00",
+     "what_is_not_verified": "היקף הנזק המדויק שנגרם לגשר בתקיפה אינו מפורט",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_bbc",
-       "source_root_id": "or_bbc",
-       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-20T22:19:15+00:00"
-      },
-      {
-       "source_id": "src_tass",
-       "source_root_id": "or_bbc",
-       "url": "https://tass.com/politics/2238575",
-       "published_at": "2026-12-21T01:15:32+00:00"
+       "source_id": "src_meduza",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://meduza.io/en/news/2026/12/21/train-traffic-on-crimean-bridge-resumes-after-being-halted-by-ukrainian-strike",
+       "published_at": "2026-12-21T09:19:10+00:00"
       }
      ],
      "places": [
@@ -231,152 +225,164 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "UKRAINE-12210140-02",
-     "title": "סיוע כספי מתוכנן מקנדה ומאירופה לאוקראינה",
-     "summary": "אוקראינה הבטיחה סיוע תקציבי בהיקף של יותר משלושה מיליארד דולר מקנדה, לצד כספים נוספים מהאיחוד האירופי.",
-     "axis": "סיוע בינלאומי לאוקראינה",
+     "id": "UKRAINE-12210940-02",
+     "title": "התפטרות שגריר אוקראינה בבריטניה ולרי זלוז'ני",
+     "summary": "משרד החוץ של אוקראינה אישר כי התקבל מכתב התפטרות מהשגריר בבריטניה, ולרי זלוז'ני, בעוד יועצתו ציינה איומים על חייו.",
+     "axis": "מדיני ודיפלומטיה",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-20T21:47:01+00:00",
+     "occurred_at": "2026-12-21T08:30:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-20T21:47:01+00:00",
-     "last_update_at": "2026-12-20T21:47:01+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
-       "published_at": "2026-12-20T21:47:01+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12210140-03",
-     "title": "השבת מסמכים היסטוריים מלטביה לאוקראינה",
-     "summary": "מסמכים היסטוריים שנבזזו בתקופת מלחמת העולם השנייה אותרו בארכיונים בלטביה והוחזרו לרשות אוקראינה.",
-     "axis": "יחסי חוץ של אוקראינה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-20T23:39:28+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-20T23:39:28+00:00",
-     "last_update_at": "2026-12-21T00:29:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-21T08:30:00+00:00",
+     "last_update_at": "2026-12-21T08:41:00+00:00",
+     "what_is_not_verified": "פרטי האיומים המודיעיניים והמועד המדויק לחתימת צו הפיטורין בידי הנשיא אינם מאומתים",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_ukrinform",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-society/4197227-latvia-returns-to-ukraine-historical-documents-seized-by-nazis-during-world-war-ii.html",
-       "published_at": "2026-12-21T00:29:00+00:00"
+       "url": "https://www.ukrinform.net/rubric-polytics/4197393-zaluzhnyi-resigns-as-ukraines-ambassador-to-uk-foreign-minister.html",
+       "published_at": "2026-12-21T08:41:00+00:00"
       },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068696/",
+       "published_at": "2026-12-21T08:40:00+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068694/",
+       "published_at": "2026-12-21T08:30:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קייב, אוקראינה",
+       "lat": 50.45,
+       "lon": 30.5241
+      },
+      {
+       "name": "לונדון, בריטניה",
+       "lat": 51.5074,
+       "lon": -0.1278
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12210940-03",
+     "title": "הרוג ופצוע בתקיפה רוסית במרכז זפוריז'יה לצד מתקפת כטב\"מים נרחבת",
+     "summary": "אדם אחד נהרג ואחר נפצע בתקיפה רוסית ישירה על מרכז העיר זפוריז'יה, כחלק ממתקפה רחבה שכללה שיגור של למעלה ממאה כטב\"מים.",
+     "axis": "עורף אוקראינה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-21T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-21T08:29:00+00:00",
+     "last_update_at": "2026-12-21T08:54:54+00:00",
+     "what_is_not_verified": "אין אימות עצמאי להיקף המדויק של הנפגעים והנזקים בכלל האזורים",
+     "is_new_in_window": true,
+     "reports": [
       {
        "source_id": "src_kyivind",
        "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/historical-documents-taken-by-nazis-during-wwii-returned-to-ukrainian-archives/",
-       "published_at": "2026-12-20T23:39:28+00:00"
+       "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/",
+       "published_at": "2026-12-21T08:54:54+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068692/",
+       "published_at": "2026-12-21T08:29:00+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "זפוריז'יה, אוקראינה",
+       "lat": 47.8508,
+       "lon": 35.1183
+      }
+     ]
     }
    ]
   },
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12210140-01",
-     "title": "פגיעה ברציף נמל בג'אזאן כתוצאה מפעולה חות'ית",
-     "summary": "הקואליציה הודיעה כי רציף ימי בנמל התעשיות בג'אזאן שבסעודיה הותקף בידי כוחות חות'יים.",
-     "axis": "תקיפות החות'ים בסעודיה",
+     "id": "YEMEN-12210940-01",
+     "title": "ספינה עלתה באש בנמל תימני בעקבות תקיפה המיוחסת לקואליציה",
+     "summary": "ספינה החלה לבעור בנמל בתימן כתוצאה מתקיפות שיוחסו לקואליציה בהובלת סעודיה נגד מטרות של החות'ים.",
+     "axis": "תימן",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-20T23:32:32+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-20T23:32:32+00:00",
-     "last_update_at": "2026-12-20T23:32:32+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "occurred_at": "2026-12-21T08:24:17+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-21T08:24:17+00:00",
+     "last_update_at": "2026-12-21T08:24:17+00:00",
+     "what_is_not_verified": "זהות הנמל הספציפי, סוג הספינה והאחריות הרשמית לתקיפה אינם מאומתים בדיווח",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_saba_aden",
+       "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/158104",
-       "published_at": "2026-12-20T23:32:32+00:00"
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+       "published_at": "2026-12-21T08:24:17+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "YEMEN-12210940-02",
+     "title": "החות'ים פגעו בנמל ג'זאן בסעודיה",
+     "summary": "החות'ים פגעו בנמל ג'זאן הנמצא בשטח ערב הסעודית.",
+     "axis": "תימן-סעודיה",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-21T07:40:22+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-21T07:40:22+00:00",
+     "last_update_at": "2026-12-21T07:40:22+00:00",
+     "what_is_not_verified": "היקף הנזק או הנפגעים בנמל ג'זאן לא פורט ולא אומת על ידי מקור רשמי סעודי",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_the_new_arab",
+       "url": "https://www.newarab.com/news/despite-harsh-us-sanctions-iran-doubles-down",
+       "published_at": "2026-12-21T07:40:22+00:00"
       }
      ],
      "places": [
       {
-       "name": "ג'אזאן, סעודיה",
+       "name": "ג'זאן, ערב הסעודית",
        "lat": 16.8947,
        "lon": 42.558
       }
      ]
     },
     {
-     "id": "YEMEN-12210140-02",
-     "title": "תקיפת חברת גז בנמל ג'דה בסעודיה בידי החות'ים",
-     "summary": "החות'ים קיבלו אחריות על תקיפת מתקני חברת גז פחמימני מעובה בג'דה, בתגובה לתקיפות סעודיות בנמל ראס עיסא.",
-     "axis": "תקיפות החות'ים בסעודיה",
-     "claim_type": "incident",
+     "id": "YEMEN-12210940-03",
+     "title": "הקואליציה בהובלת סעודיה פרסמה תיעוד של יירוט טיל וכטב\"ם",
+     "summary": "הקואליציה בראשות סעודיה הציגה תיעוד שלטענתה מראה יירוט של טיל וכלי טיס בלתי מאויש ששוגרו על ידי החות'ים.",
+     "axis": "תימן-סעודיה",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-20T00:00:00+00:00",
+     "occurred_at": "2026-12-21T02:25:07+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-20T19:35:46+00:00",
-     "last_update_at": "2026-12-20T19:35:46+00:00",
-     "what_is_not_verified": "מידת הנזק המדויקת אינה מפורטת",
+     "first_reported_at": "2026-12-21T02:25:07+00:00",
+     "last_update_at": "2026-12-21T02:25:07+00:00",
+     "what_is_not_verified": "מועד ומיקום היירוט המדויקים לא צוינו ולא אומתו על ידי גורם בלתי תלוי",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_newarab",
+       "source_id": "src_aljazeera",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
-       "published_at": "2026-12-20T19:35:46+00:00"
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+       "published_at": "2026-12-21T02:25:07+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "ג'דה, סעודיה",
-       "lat": 21.5504,
-       "lon": 39.1742
-      },
-      {
-       "name": "ראס עיסא, תימן",
-       "lat": 15.1885,
-       "lon": 42.6625
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12210140-03",
-     "title": "דיווח על הרוגים ופצועים מירי והפגזות במחוז תעז",
-     "summary": "מקורות רשמיים דיווחו על שני הרוגים ושישה פצועים בקרב אזרחים כתוצאה מאש של המיליציה החות'ית במחוז תעז.",
-     "axis": "הלחימה הפנימית בתימן",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-20T21:41:38+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-20T21:41:38+00:00",
-     "last_update_at": "2026-12-20T21:41:38+00:00",
-     "what_is_not_verified": "אין אימות עצמאי לדיווח על נסיבות הפגיעה בנפגעים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/158103",
-       "published_at": "2026-12-20T21:41:38+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "תעז, תימן",
-       "lat": 13.5752,
-       "lon": 44.0215
-      }
-     ]
+     "places": []
     }
    ]
   }
