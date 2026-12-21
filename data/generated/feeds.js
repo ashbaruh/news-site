@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-21T19:03:49+00:00",
-  "fetched_at": "2026-12-21T19:03:49+00:00"
+  "checked_at": "2026-12-21T19:17:20+00:00",
+  "fetched_at": "2026-12-21T19:17:20+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-21T19:03:59+00:00",
-  "fetched_at": "2026-12-21T19:03:59+00:00"
+  "checked_at": "2026-12-21T19:17:28+00:00",
+  "fetched_at": "2026-12-21T19:17:28+00:00"
  },
  "av_en": {
   "data": [
@@ -79,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-21T19:03:59+00:00",
-  "fetched_at": "2026-12-21T19:03:59+00:00"
+  "checked_at": "2026-12-21T19:17:29+00:00",
+  "fetched_at": "2026-12-21T19:17:29+00:00"
  },
- "generated_at": "2026-12-21T19:03:59+00:00",
+ "generated_at": "2026-12-21T19:17:29+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "הבור בתקציב הביטחון: במשרד האוצר מבקשים לחקור את ראשי המערכת על החריגות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568426",
-     "date": "2026-12-21T18:08:00+00:00"
+     "title": "הנתון שעושה את ההבדל בין רווח גדול להפסד: באיזו שעה הכי כדאי לקנות מניות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568396",
+     "date": "2026-12-21T19:13:00+00:00"
     },
     {
      "title": "בכיר בצבא האמריקני מאשר: ארה\"ב עומדת מאחורי התקיפה בעיראק",
@@ -99,9 +99,9 @@ window.DB.generated = {
    ],
    "market": [
     {
-     "title": "וול סטריט ממשיכה את הראלי; אנתרופיק צונחת, אלפאבית קופצת",
+     "title": "וול סטריט ממשיכה את הראלי; אנתרופיק צונחת, מניות הסייבר בשיא של כל הזמנים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568268",
-     "date": "2026-12-21T17:06:00+00:00"
+     "date": "2026-12-21T18:21:00+00:00"
     },
     {
      "title": "שוק ההנפקות הצטנן: יבואנית דרימי וחברת ה-AI שדחו גיוס הון בת\"א",
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-21T19:03:50+00:00",
-  "fetched_at": "2026-12-21T19:03:50+00:00"
+  "checked_at": "2026-12-21T19:17:21+00:00",
+  "fetched_at": "2026-12-21T19:17:21+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-21T19:03:51+00:00",
-  "fetched_at": "2026-12-21T19:03:51+00:00"
+  "checked_at": "2026-12-21T19:17:22+00:00",
+  "fetched_at": "2026-12-21T19:17:22+00:00"
  },
  "tv": {
   "data": [
@@ -2445,8 +2445,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-21T19:03:52+00:00",
-  "fetched_at": "2026-12-21T19:03:52+00:00"
+  "checked_at": "2026-12-21T19:17:23+00:00",
+  "fetched_at": "2026-12-21T19:17:23+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2614,24 +2614,16 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-21T19:03:52+00:00",
-  "fetched_at": "2026-12-21T19:03:52+00:00"
+  "checked_at": "2026-12-21T19:17:23+00:00",
+  "fetched_at": "2026-12-21T19:17:23+00:00"
  },
  "ai": {
   "data": {
-   "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/antitrust-pressure-forces-meta-to-unblock-rival-ai-assistant-instinct-on-whatsapp-israel/",
-     "date": "2026-12-21T14:34:40+00:00",
-     "launch": false,
-     "title": "Antitrust Pressure Forces Meta to Unblock Rival AI Assistant Instinct on WhatsApp Israel"
-    }
-   ],
-   "candidates": 7,
+   "news": [],
+   "candidates": 0,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind"
+    "גיקטיים"
    ],
    "tools": [
     {
@@ -2707,8 +2699,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-21T19:03:58+00:00",
-  "fetched_at": "2026-12-21T19:03:58+00:00"
+  "checked_at": "2026-12-21T19:17:28+00:00",
+  "fetched_at": "2026-12-21T19:17:28+00:00"
  },
  "abroad": {
   "data": {
@@ -3051,8 +3043,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-21T19:03:55+00:00",
-  "fetched_at": "2026-12-21T19:03:55+00:00"
+  "checked_at": "2026-12-21T19:17:27+00:00",
+  "fetched_at": "2026-12-21T19:17:27+00:00"
  },
  "idf": {
   "data": [
@@ -3084,7 +3076,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-21T19:03:55+00:00",
+  "checked_at": "2026-12-21T19:17:27+00:00",
   "fetched_at": "2026-12-21T14:17:28+00:00"
  },
  "feed_health": {
@@ -3092,44 +3084,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-21T18:21:00+00:00",
-    "seen_at": "2026-12-21T19:03:59+00:00",
+    "newest": "2026-12-21T19:13:00+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-21T17:06:00+00:00",
-    "seen_at": "2026-12-21T19:03:59+00:00",
+    "newest": "2026-12-21T18:21:00+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-21T17:06:00+00:00",
-    "seen_at": "2026-12-21T19:03:59+00:00",
+    "newest": "2026-12-21T18:21:00+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-21T19:03:59+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-21T19:52:00+00:00",
-    "seen_at": "2026-12-21T19:03:59+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-21T19:57:00+00:00",
-    "seen_at": "2026-12-21T19:03:59+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2026-12-21T18:30:00+00:00",
-    "seen_at": "2026-12-21T19:03:59+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3141,13 +3133,13 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-16T20:03:38+00:00",
-    "seen_at": "2026-12-21T17:17:34+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-18T16:00:00+00:00",
-    "seen_at": "2026-12-21T19:03:59+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3159,13 +3151,13 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-21T19:03:59+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-21T15:46:01+00:00",
-    "seen_at": "2026-12-21T19:03:59+00:00",
+    "seen_at": "2026-12-21T19:17:29+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3175,7 +3167,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-21T19:03:59+00:00"
+  "checked_at": "2026-12-21T19:17:29+00:00"
  },
  "health_news": {
   "data": [
@@ -3332,7 +3324,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-21T19:03:55+00:00",
+  "checked_at": "2026-12-21T19:17:27+00:00",
   "fetched_at": "2026-12-21T18:17:39+00:00"
  }
 };
