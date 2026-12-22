@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-22T15:54:58+00:00",
-  "fetched_at": "2026-12-22T15:54:58+00:00"
+  "checked_at": "2026-12-22T16:17:35+00:00",
+  "fetched_at": "2026-12-22T16:17:35+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T15:55:11+00:00",
-  "fetched_at": "2026-12-22T15:55:11+00:00"
+  "checked_at": "2026-12-22T16:17:45+00:00",
+  "fetched_at": "2026-12-22T16:17:45+00:00"
  },
  "av_en": {
   "data": [
@@ -79,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T15:55:12+00:00",
-  "fetched_at": "2026-12-22T15:55:12+00:00"
+  "checked_at": "2026-12-22T16:17:47+00:00",
+  "fetched_at": "2026-12-22T16:17:47+00:00"
  },
- "generated_at": "2026-12-22T15:55:12+00:00",
+ "generated_at": "2026-12-22T16:17:47+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "רפורמת המס שתכניס מיליארדים לקופת המדינה: מי צפוי לשלם יותר?",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568490",
-     "date": "2026-12-22T14:00:00+00:00"
+     "title": "מנכ\"ל האוצר הבא בטוח שנעבוד 4 ימים בשבוע. ומה הוא חושב על יוקר המחיה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568595",
+     "date": "2026-12-22T16:09:00+00:00"
     },
     {
      "title": "רצף החיסולים המסתורי באיראן, והאיום בנקמה: \"תהיה תגובה כואבת\"",
@@ -221,8 +221,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-22T15:54:59+00:00",
-  "fetched_at": "2026-12-22T15:54:59+00:00"
+  "checked_at": "2026-12-22T16:17:36+00:00",
+  "fetched_at": "2026-12-22T16:17:36+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,8 +1866,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T15:55:00+00:00",
-  "fetched_at": "2026-12-22T15:55:00+00:00"
+  "checked_at": "2026-12-22T16:17:37+00:00",
+  "fetched_at": "2026-12-22T16:17:37+00:00"
  },
  "tv": {
   "data": [
@@ -2426,8 +2426,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T15:55:01+00:00",
-  "fetched_at": "2026-12-22T15:55:01+00:00"
+  "checked_at": "2026-12-22T16:17:38+00:00",
+  "fetched_at": "2026-12-22T16:17:38+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2616,8 +2616,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-22T15:55:01+00:00",
-  "fetched_at": "2026-12-22T15:55:01+00:00"
+  "checked_at": "2026-12-22T16:17:38+00:00",
+  "fetched_at": "2026-12-22T16:17:38+00:00"
  },
  "ai": {
   "data": {
@@ -2639,30 +2639,31 @@ window.DB.generated = {
      "title": "לא כל דבר צריך LLM: הארכיטקטורה שחסכה לנו 94% מעלויות הטוקנים"
     }
    ],
-   "candidates": 10,
+   "candidates": 9,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 999,
+     "likes": 1000,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "ActionMeshV2",
      "desc_en": "Generate animated meshes from video",
      "desc_he": "יצירת רשתות מונפשות מסרטון",
-     "likes": 100,
+     "likes": 102,
      "link": "https://huggingface.co/spaces/facebook/ActionMeshV2"
     },
     {
      "title": "The Smol Training Playbook",
      "desc_en": "The secrets to building world-class LLMs",
      "desc_he": "הסודות לבניית לימודי LLM ברמה עולמית",
-     "likes": 3538,
+     "likes": 3539,
      "link": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"
     },
     {
@@ -2697,7 +2698,7 @@ window.DB.generated = {
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 4058,
+     "likes": 4059,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
@@ -2711,18 +2712,27 @@ window.DB.generated = {
      "title": "Qwen 2511 + Flux.2 Klein",
      "desc_en": "Edit images with Qwen and enhance with FLUX.2 Klein",
      "desc_he": "ערוך תמונות עם Qwen והגבר עם FLUX.2 Klein",
-     "likes": 545,
+     "likes": 547,
      "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-22T15:55:09+00:00",
-  "fetched_at": "2026-12-22T15:55:09+00:00"
+  "checked_at": "2026-12-22T16:17:45+00:00",
+  "fetched_at": "2026-12-22T16:17:45+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "עוד בעיטה חופשית נהדרת: צפו בשער של דיא סבע בטורקיה",
+     "link": "https://sports.walla.co.il/item/3880379",
+     "date": "2026-12-22T17:15:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דיא סבע"
+     ]
+    },
     {
      "title": "בארה\"ב קבעו: לפי ערכו, זה צריך להיות חוזהו של דני אבדיה",
      "link": "https://sports.walla.co.il/item/3880362",
@@ -2840,15 +2850,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דני אבדיה"
-     ]
-    },
-    {
-     "title": "בברצלונה התמוגגו מאוריין גורן: \"רק הוא יצר מצבים\"",
-     "link": "https://sports.walla.co.il/item/3880169",
-     "date": "2026-12-21T06:55:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוריין גורן"
      ]
     },
     {
@@ -3061,8 +3062,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-22T15:55:05+00:00",
-  "fetched_at": "2026-12-22T15:55:05+00:00"
+  "checked_at": "2026-12-22T16:17:42+00:00",
+  "fetched_at": "2026-12-22T16:17:42+00:00"
  },
  "idf": {
   "data": [
@@ -3092,8 +3093,9 @@ window.DB.generated = {
     "date": "2026-12-21T19:10:07+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-22T15:55:05+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-22T16:17:42+00:00",
   "fetched_at": "2026-12-22T15:55:05+00:00"
  },
  "feed_health": {
@@ -3101,44 +3103,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-22T15:36:00+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "newest": "2026-12-22T16:12:00+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-22T15:35:00+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-22T15:06:00+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "newest": "2026-12-22T15:35:00+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-22T16:05:00+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-22T16:36:00+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "newest": "2026-12-22T17:15:00+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-22T15:35:00+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-22T15:25:00+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "newest": "2026-12-22T16:11:00+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3156,35 +3158,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-22T13:48:12+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-22T14:48:14+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-22T12:08:03+00:00",
-    "seen_at": "2026-12-22T15:55:12+00:00",
+    "seen_at": "2026-12-22T16:17:47+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-22T15:55:12+00:00"
+  "checked_at": "2026-12-22T16:17:47+00:00"
  },
  "health_news": {
   "data": [
@@ -3340,7 +3342,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T15:55:06+00:00",
-  "fetched_at": "2026-12-22T15:55:06+00:00"
+  "checked_at": "2026-12-22T16:17:42+00:00",
+  "fetched_at": "2026-12-22T16:17:42+00:00"
  }
 };
