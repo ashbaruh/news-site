@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-22T11:17:21+00:00",
-  "fetched_at": "2026-12-22T11:17:21+00:00"
+  "checked_at": "2026-12-22T12:17:28+00:00",
+  "fetched_at": "2026-12-22T12:17:28+00:00"
  },
  "animals": {
   "data": [
@@ -44,45 +44,45 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T11:17:29+00:00",
-  "fetched_at": "2026-12-22T11:17:29+00:00"
+  "checked_at": "2026-12-22T12:17:39+00:00",
+  "fetched_at": "2026-12-22T12:17:39+00:00"
  },
  "av_en": {
   "data": [
    {
-    "title_en": "Soundbars, particularly the Dolby Atmos variety, are falling to pieces (sort of)",
-    "title_he": "פסי סאונד, במיוחד מגוון ה-Dolby Atmos, מתפרקים (בערך)",
+    "title_en": "Can you identify the TV brand from its remote control? Take our quiz to find out!",
+    "title_he": "האם אתה יכול לזהות את מותג הטלוויזיה מהשלט הרחוק שלו? קח את החידון שלנו כדי לגלות!",
     "translated_by": "google",
-    "link": "https://www.whathifi.com/tv-home-cinema/soundbars/soundbars-particularly-the-dolby-atmos-variety-are-falling-to-pieces-sort-of",
-    "date": "2026-12-22T09:00:00+00:00"
+    "link": "https://www.whathifi.com/av/av-accessories/can-you-identify-the-tv-brand-from-its-remote-control-take-our-quiz-to-find-out",
+    "date": "2026-12-22T11:57:13+00:00"
    },
    {
-    "title_en": "Samsung’s new flagship Dolby Atmos soundbar system comes with two subwoofers with full-range drivers for floor-level sound",
-    "title_he": "מערכת הסאונד-בר החדשה של סמסונג, Dolby Atmos, מגיעה עם שני סאב-וופרים עם דרייברים בטווח מלא לצליל בגובה הרצפה",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/tv-home-cinema/soundbars/samsungs-new-flagship-dolby-atmos-soundbar-system-comes-with-two-subwoofers-with-full-range-drivers-for-floor-level-sound",
-    "date": "2026-12-21T23:00:00+00:00"
+    "title_en": "Conventional hi-fi wisdom claims that using spikes on speaker stands is a good thing – but maybe it isn't",
+    "title_he": "חוכמת ההי-פי הקונבנציונלית טוענת ששימוש בקוצים על מעמדי רמקולים הוא דבר טוב - אבל אולי זה לא",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/hi-fi/conventional-hi-fi-wisdom-claims-that-using-spikes-on-speaker-stands-is-a-good-thing-but-maybe-it-isnt",
+    "date": "2026-12-22T11:52:17+00:00"
    },
    {
-    "title_en": "Still need a last minute gift? These Award-winning Bose earbuds can be delivered before Christmas – if you’re quick enough",
-    "title_he": "עדיין צריכים מתנה של הרגע האחרון? אפשר לקבל את אוזניות ה-Bose עטורות הפרסים האלה לפני חג המולד – אם תמהרו מספיק",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/headphones/wireless-earbuds/bose-quietcomfort-earbuds-2024-deal-december-2026",
-    "date": "2026-12-21T15:46:01+00:00"
+    "title_en": "Watch out, Mini LED – bigger and brighter OLED TVs are officially coming in 2027",
+    "title_he": "היזהרו, מיני LED - טלוויזיות OLED גדולות ומוארות יותר מגיעות רשמית ב-2027",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/tv-home-cinema/televisions/watch-out-mini-led-bigger-and-brighter-oled-tvs-are-officially-coming-in-2027",
+    "date": "2026-12-22T11:43:12+00:00"
    },
    {
-    "title_en": "Revox celebrates 50 years of Pink Floyd’s Animals with a limited-edition tape deck, turntable and wireless speaker",
-    "title_he": "Revox חוגגת 50 שנה לאלבום Animals של פינק פלויד עם מהדורת מגנטופון, פטיפון ורמקול אלחוטי במהדורה מוגבלת",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/hi-fi/revox-celebrates-50-years-of-pink-floyds-animals-with-a-limited-edition-tape-deck-turntable-and-speaker",
-    "date": "2026-12-21T15:41:19+00:00"
+    "title_en": "LG xboom Mini",
+    "title_he": null,
+    "translated_by": null,
+    "link": "https://www.whathifi.com/speakers/wireless-speakers/lg-xboom-mini",
+    "date": "2026-12-22T11:16:18+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T11:17:30+00:00",
-  "fetched_at": "2026-12-22T11:17:30+00:00"
+  "checked_at": "2026-12-22T12:17:45+00:00",
+  "fetched_at": "2026-12-22T12:17:45+00:00"
  },
- "generated_at": "2026-12-22T11:17:30+00:00",
+ "generated_at": "2026-12-22T12:17:45+00:00",
  "globes": {
   "data": {
    "top": [
@@ -94,14 +94,24 @@ window.DB.generated = {
     {
      "title": "דיווח: המדען שחוסל בטהרן עמד בראש פרויקט הנשק הכימי של איראן",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568438",
-     "date": "2026-12-22T08:42:00+00:00"
+     "date": "2026-12-22T11:43:00+00:00"
     }
    ],
    "market": [
     {
-     "title": "הירידות בתל אביב מעמיקות בהובלת מניות השבבים; הבטחוניות מאבדות יותר מ-2%",
+     "title": "מניות השבבים מובילות את הירידות; מדד הבנקים מטפס",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568403",
-     "date": "2026-12-22T10:42:00+00:00"
+     "date": "2026-12-22T11:41:00+00:00"
+    },
+    {
+     "title": "אחרי צניחה של כמעט 50%: בנקי ההשקעות מסמנים את הסקטור שעשוי לעשות קאמבק ב-2027",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568447",
+     "date": "2026-12-22T11:22:00+00:00"
+    },
+    {
+     "title": "\"דבר לא הציל אותנו מלבד צה\"ל\": המנהיג הרוחני שמודה לישראל",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568471",
+     "date": "2026-12-22T11:04:00+00:00"
     },
     {
      "title": "מגמה חיובית באירופה; מניות השבבים מפילות את החוזים בוול סטריט",
@@ -164,11 +174,6 @@ window.DB.generated = {
      "date": "2026-12-21T16:46:00+00:00"
     },
     {
-     "title": "המסחר בבורסת ת\"א ננעל בירידות; הבטחוניות עלו ומניות השבבים ירדו",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568257",
-     "date": "2026-12-21T15:45:00+00:00"
-    },
-    {
      "title": "מנכ\"לית הוט צפויה להתניע מחדש את המהלך לרכישת השליטה בחברה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568409",
      "date": "2026-12-21T15:29:00+00:00"
@@ -212,17 +217,12 @@ window.DB.generated = {
      "title": "פחות מ־1% מפרידים בין וול סטריט לקאמבק שלא נראה 18 שנה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568278",
      "date": "2026-12-21T03:36:00+00:00"
-    },
-    {
-     "title": "עסקת המיליארדים שטראמפ ואיזנקוט ינסו לסגור לפני החלפת הקונגרס",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568220",
-     "date": "2026-12-20T15:43:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-22T11:17:23+00:00",
-  "fetched_at": "2026-12-22T11:17:23+00:00"
+  "checked_at": "2026-12-22T12:17:30+00:00",
+  "fetched_at": "2026-12-22T12:17:30+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,8 +1866,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T11:17:23+00:00",
-  "fetched_at": "2026-12-22T11:17:23+00:00"
+  "checked_at": "2026-12-22T12:17:31+00:00",
+  "fetched_at": "2026-12-22T12:17:31+00:00"
  },
  "tv": {
   "data": [
@@ -2377,8 +2377,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T11:17:24+00:00",
-  "fetched_at": "2026-12-22T11:17:24+00:00"
+  "checked_at": "2026-12-22T12:17:32+00:00",
+  "fetched_at": "2026-12-22T12:17:32+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2567,8 +2567,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-22T11:17:24+00:00",
-  "fetched_at": "2026-12-22T11:17:24+00:00"
+  "checked_at": "2026-12-22T12:17:32+00:00",
+  "fetched_at": "2026-12-22T12:17:32+00:00"
  },
  "ai": {
   "data": {
@@ -2584,10 +2584,10 @@ window.DB.generated = {
     },
     {
      "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/israel-nebius-nvidia-ai-compute-deal/",
-     "date": "2026-12-22T08:55:58+00:00",
+     "link": "https://www.geektime.co.il/llm-architecture-reducing-token-usage/",
+     "date": "2026-12-22T12:02:14+00:00",
      "launch": false,
-     "title": "המדינה תשלם 2.6 מיליארד ש\"ח על תשתית AI, שחלקה בכלל במדינה זרה"
+     "title": "לא כל דבר צריך LLM: הארכיטקטורה שחסכה לנו 94% מעלויות הטוקנים"
     }
    ],
    "candidates": 8,
@@ -2599,21 +2599,21 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 994,
+     "likes": 996,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "ActionMeshV2",
      "desc_en": "Generate animated meshes from video",
      "desc_he": "יצירת רשתות מונפשות מסרטון",
-     "likes": 91,
+     "likes": 97,
      "link": "https://huggingface.co/spaces/facebook/ActionMeshV2"
     },
     {
      "title": "The Smol Training Playbook",
      "desc_en": "The secrets to building world-class LLMs",
      "desc_he": "הסודות לבניית לימודי LLM ברמה עולמית",
-     "likes": 3533,
+     "likes": 3534,
      "link": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"
     },
     {
@@ -2627,7 +2627,7 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 719,
+     "likes": 721,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2668,8 +2668,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-22T11:17:29+00:00",
-  "fetched_at": "2026-12-22T11:17:29+00:00"
+  "checked_at": "2026-12-22T12:17:39+00:00",
+  "fetched_at": "2026-12-22T12:17:39+00:00"
  },
  "abroad": {
   "data": {
@@ -2794,18 +2794,18 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "ריינג'רס בעקבות דור תורג'מן. טוונטה אחרי עילי פיינגולד",
-     "link": "https://sports.walla.co.il/item/3880151",
-     "date": "2026-12-20T22:58:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "עילי פיינגולד"
-     ]
-    },
-    {
      "title": "\"דני אבדיה היה בערך הכי גרוע שהוא יכול\" - ואז הגיע השינוי",
      "link": "https://sports.walla.co.il/item/3880044",
      "date": "2026-12-20T06:29:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
+    {
+     "title": "ערב קליעה רע, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
+     "link": "https://sports.walla.co.il/item/3880007",
+     "date": "2026-12-20T05:10:00+00:00",
      "source": "וואלה",
      "players": [
       "דני אבדיה"
@@ -3012,11 +3012,16 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-22T11:17:27+00:00",
-  "fetched_at": "2026-12-22T11:17:27+00:00"
+  "checked_at": "2026-12-22T12:17:35+00:00",
+  "fetched_at": "2026-12-22T12:17:35+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "תקיפה שנבלמה והאזהרה מאלפי הרוגים: מה לא מספרים לנו על האיום האיראני?",
+    "link": "https://www.walla.co.il/news/military/383967198",
+    "date": "2026-12-22T10:25:22+00:00"
+   },
    {
     "title": "מקלעים ברחובות טהרן - וצלפים על הגגות: היערכות צה\"ל וארה\"ב לאחר חיסול המדען",
     "link": "https://www.walla.co.il/news/military/383966982",
@@ -3036,110 +3041,109 @@ window.DB.generated = {
     "title": "נתניהו טען שליברמן עודכן על פקודה לתקיפה באיראן: שר הביטחון האשים - וסתר את איזנקוט",
     "link": "https://www.walla.co.il/news/military/383967113",
     "date": "2026-12-21T19:10:07+00:00"
-   },
-   {
-    "title": "לקראת מבצע קרקעי משותף? לוחמי המארינס וצה\"ל תרגלו יחד תרחישי לחימה",
-    "link": "https://www.walla.co.il/news/military/383967029",
-    "date": "2026-12-21T18:29:34+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-22T11:17:27+00:00",
-  "fetched_at": "2026-12-22T09:17:33+00:00"
+  "ok": true,
+  "checked_at": "2026-12-22T12:17:35+00:00",
+  "fetched_at": "2026-12-22T12:17:35+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-22T11:05:00+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "newest": "2026-12-22T11:56:00+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-22T10:42:00+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "newest": "2026-12-22T11:41:00+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-22T10:12:00+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "newest": "2026-12-22T11:04:00+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-22T10:14:00+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-22T11:53:00+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "newest": "2026-12-22T13:14:00+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-22T11:32:00+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "newest": "2026-12-22T12:54:00+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-22T11:13:00+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "newest": "2026-12-22T12:03:00+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-22T08:23:58+00:00",
-    "seen_at": "2026-12-22T09:17:38+00:00",
+    "newest": "2026-12-22T10:25:22+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-16T20:03:38+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-22T10:36:47+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "newest": "2026-12-22T12:02:14+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-22T09:00:00+00:00",
-    "seen_at": "2026-12-22T11:17:30+00:00",
+    "newest": "2026-12-22T11:57:13+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-22T06:07:00+00:00",
-    "seen_at": "2026-12-22T09:17:38+00:00",
+    "newest": "2026-12-22T12:08:03+00:00",
+    "seen_at": "2026-12-22T12:17:45+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-22T11:17:30+00:00"
+  "checked_at": "2026-12-22T12:17:45+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "נגיף קטלני ממשפחת הקורונה התגלה בסין - ולא ברור איך נדבקו החולים",
+    "link": "https://www.walla.co.il/healthy/health-news/383967217",
+    "date": "2026-12-22T12:08:03+00:00"
+   },
    {
     "title": "הרופאים פתחו את הבליטה בבטנה של תינוקת וראו את לבה פועם",
     "link": "https://www.walla.co.il/healthy/health-news/383967024",
@@ -3284,16 +3288,10 @@ window.DB.generated = {
     "title": "הנתון המזעזע שמערכת הבריאות חייבת להכיר על אנשים עם HIV",
     "link": "https://www.walla.co.il/healthy/health-news/383964022",
     "date": "2026-12-01T15:00:02+00:00"
-   },
-   {
-    "title": "בדיקות תקינות לא מספיקות: כך נראית הזדקנות טובה",
-    "link": "https://www.walla.co.il/healthy/health-news/383963825",
-    "date": "2026-12-01T10:45:34+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-22T11:17:27+00:00",
-  "fetched_at": "2026-12-22T09:17:33+00:00"
+  "ok": true,
+  "checked_at": "2026-12-22T12:17:36+00:00",
+  "fetched_at": "2026-12-22T12:17:36+00:00"
  }
 };
