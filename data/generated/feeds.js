@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-22T07:17:25+00:00",
-  "fetched_at": "2026-12-22T07:17:25+00:00"
+  "checked_at": "2026-12-22T07:59:14+00:00",
+  "fetched_at": "2026-12-22T07:59:14+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T07:17:39+00:00",
-  "fetched_at": "2026-12-22T07:17:39+00:00"
+  "checked_at": "2026-12-22T07:59:22+00:00",
+  "fetched_at": "2026-12-22T07:59:22+00:00"
  },
  "av_en": {
   "data": [
@@ -79,22 +79,22 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T07:17:39+00:00",
-  "fetched_at": "2026-12-22T07:17:39+00:00"
+  "checked_at": "2026-12-22T07:59:22+00:00",
+  "fetched_at": "2026-12-22T07:59:22+00:00"
  },
- "generated_at": "2026-12-22T07:17:39+00:00",
+ "generated_at": "2026-12-22T07:59:22+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "עם 52 אלף שקל בחודש: אלה העובדים שמובילים את טבלאות השכר בהייטק",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568407",
-     "date": "2026-12-22T03:58:00+00:00"
+     "title": "יועץ ההשקעות שמעריך שת\"א תמשיך להוביל גם ב-2027. \"השוק אוהב ודאות\"",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568388",
+     "date": "2026-12-22T07:53:00+00:00"
     },
     {
-     "title": "קרב הגרסאות על התקיפה באיראן והטענות הקשות",
+     "title": "דיווח: המדען שחוסל בטהראן עמד בראש פרויקט הנשק הכימי של איראן",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568438",
-     "date": "2026-12-22T07:05:00+00:00"
+     "date": "2026-12-22T07:19:00+00:00"
     }
    ],
    "market": [
@@ -216,8 +216,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-22T07:17:27+00:00",
-  "fetched_at": "2026-12-22T07:17:27+00:00"
+  "checked_at": "2026-12-22T07:59:15+00:00",
+  "fetched_at": "2026-12-22T07:59:15+00:00"
  },
  "ifa": {
   "data": [
@@ -1861,8 +1861,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T07:17:28+00:00",
-  "fetched_at": "2026-12-22T07:17:28+00:00"
+  "checked_at": "2026-12-22T07:59:15+00:00",
+  "fetched_at": "2026-12-22T07:59:15+00:00"
  },
  "tv": {
   "data": [
@@ -1896,10 +1896,10 @@ window.DB.generated = {
    },
    {
     "date": "2026-12-22",
-    "time": "18:45",
+    "time": "18:50",
     "channel": "ספורט 5+",
     "sport": "כדורסל",
-    "title": "אליצור נתניה - מכבי פתח תקווה"
+    "title": "א.ס. אשקלון/קריית גת - אליצור שומרון"
    },
    {
     "date": "2026-12-22",
@@ -2135,9 +2135,37 @@ window.DB.generated = {
    {
     "date": "2026-12-25",
     "time": "14:00",
+    "channel": "ספורט 5",
+    "sport": "כדורגל",
+    "title": "הפועל ראשון לציון - הפועל פתח תקווה"
+   },
+   {
+    "date": "2026-12-25",
+    "time": "14:00",
+    "channel": "ספורט 5",
+    "sport": "כדורגל",
+    "title": "מ.ס קרית ים - הפועל קרית שמונה"
+   },
+   {
+    "date": "2026-12-25",
+    "time": "14:00",
     "channel": "ספורט 5 מקס",
     "sport": "כדורגל",
     "title": "הפועל ירושלים - הפועל חיפה"
+   },
+   {
+    "date": "2026-12-25",
+    "time": "14:00",
+    "channel": "ספורט 5",
+    "sport": "כדורגל",
+    "title": "עירוני מודיעין - הפועל רמת גן"
+   },
+   {
+    "date": "2026-12-25",
+    "time": "14:00",
+    "channel": "ספורט 5",
+    "sport": "כדורגל",
+    "title": "הפועל כפר שלם - הפועל עפולה"
    },
    {
     "date": "2026-12-25",
@@ -2344,8 +2372,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-22T07:17:30+00:00",
-  "fetched_at": "2026-12-22T07:17:30+00:00"
+  "checked_at": "2026-12-22T07:59:16+00:00",
+  "fetched_at": "2026-12-22T07:59:16+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2485,6 +2513,27 @@ window.DB.generated = {
     {
      "date": "2026-12-25",
      "time": "14:00",
+     "channel": "ספורט 5",
+     "israeli_team": "הפועל פ\"ת",
+     "title": "הפועל ראשון לציון - הפועל פתח תקווה"
+    },
+    {
+     "date": "2026-12-25",
+     "time": "14:00",
+     "channel": "ספורט 5",
+     "israeli_team": "עירוני ק\"ש",
+     "title": "מ.ס קרית ים - הפועל קרית שמונה"
+    },
+    {
+     "date": "2026-12-25",
+     "time": "14:00",
+     "channel": "ספורט 5",
+     "israeli_team": "הפועל ר\"ג",
+     "title": "עירוני מודיעין - הפועל רמת גן"
+    },
+    {
+     "date": "2026-12-25",
+     "time": "14:00",
      "channel": "אתר ספורט 5",
      "israeli_team": "מכבי פ\"ת",
      "title": "מ.ס. כפר קאסם - מכבי פתח תקווה"
@@ -2513,8 +2562,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-22T07:17:30+00:00",
-  "fetched_at": "2026-12-22T07:17:30+00:00"
+  "checked_at": "2026-12-22T07:59:16+00:00",
+  "fetched_at": "2026-12-22T07:59:16+00:00"
  },
  "ai": {
   "data": {
@@ -2538,8 +2587,7 @@ window.DB.generated = {
    ],
    "candidates": 8,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind"
+    "Anthropic"
    ],
    "tools": [
     {
@@ -2550,18 +2598,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
-     "title": "ActionMeshV2",
-     "desc_en": "Generate animated meshes from video",
-     "desc_he": "יצירת רשתות מונפשות מסרטון",
-     "likes": 85,
-     "link": "https://huggingface.co/spaces/facebook/ActionMeshV2"
-    },
-    {
      "title": "The Smol Training Playbook",
      "desc_en": "The secrets to building world-class LLMs",
      "desc_he": "הסודות לבניית לימודי LLM ברמה עולמית",
-     "likes": 3526,
+     "likes": 3529,
      "link": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"
+    },
+    {
+     "title": "ActionMeshV2",
+     "desc_en": "Generate animated meshes from video",
+     "desc_he": "יצירת רשתות מונפשות מסרטון",
+     "likes": 86,
+     "link": "https://huggingface.co/spaces/facebook/ActionMeshV2"
     },
     {
      "title": "pi-H3",
@@ -2574,7 +2622,7 @@ window.DB.generated = {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 718,
+     "likes": 719,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2599,28 +2647,37 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
+     "title": "Qwen 2511 + Flux.2 Klein",
+     "desc_en": "Edit images with Qwen and enhance with FLUX.2 Klein",
+     "desc_he": "ערוך תמונות עם Qwen והגבר עם FLUX.2 Klein",
+     "likes": 545,
+     "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
+    },
+    {
      "title": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
      "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
      "desc_he": "הדגמה של אוסף ה-Qwen Image Edit LoRAs",
      "likes": 66,
      "link": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental"
-    },
-    {
-     "title": "Qwen 2511 + Flux.2 Klein",
-     "desc_en": "Edit images with Qwen and enhance with FLUX.2 Klein",
-     "desc_he": "ערוך תמונות עם Qwen והגבר עם FLUX.2 Klein",
-     "likes": 543,
-     "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-22T07:17:38+00:00",
-  "fetched_at": "2026-12-22T07:17:38+00:00"
+  "checked_at": "2026-12-22T07:59:21+00:00",
+  "fetched_at": "2026-12-22T07:59:21+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "\"למרות הביקורת, אייאקס מרוויחה הכי הרבה מגלוך\"",
+     "link": "https://www.one.co.il/Article/542443.html?ref=rss",
+     "date": "2026-12-22T07:30:00+00:00",
+     "source": "ONE",
+     "players": [
+      "אוסקר גלוך"
+     ]
+    },
     {
      "title": "יהב גורפינקל הוא רק ההתחלה: התוכניות של בית\"ר",
      "link": "https://www.one.co.il/Article/542441.html?ref=rss",
@@ -2721,15 +2778,6 @@ window.DB.generated = {
      "source": "ONE",
      "players": [
       "אוריין גורן"
-     ]
-    },
-    {
-     "title": "בהולנד ביקרו את מיצ'ל: גלוך היה צריך לצאת קודם",
-     "link": "https://www.one.co.il/Article/542388.html?ref=rss",
-     "date": "2026-12-21T14:07:00+00:00",
-     "source": "ONE",
-     "players": [
-      "אוסקר גלוך"
      ]
     },
     {
@@ -2960,8 +3008,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-22T07:17:34+00:00",
-  "fetched_at": "2026-12-22T07:17:34+00:00"
+  "checked_at": "2026-12-22T07:59:19+00:00",
+  "fetched_at": "2026-12-22T07:59:19+00:00"
  },
  "idf": {
   "data": [
@@ -2993,7 +3041,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-22T07:17:34+00:00",
+  "checked_at": "2026-12-22T07:59:19+00:00",
   "fetched_at": "2026-12-22T06:17:27+00:00"
  },
  "feed_health": {
@@ -3001,44 +3049,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-22T07:16:00+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "newest": "2026-12-22T07:53:00+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-22T07:16:00+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-22T06:57:00+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-22T07:56:00+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "newest": "2026-12-22T08:40:00+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-22T07:24:00+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-22T06:34:00+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "newest": "2026-12-22T07:49:00+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3050,31 +3098,31 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-16T20:03:38+00:00",
-    "seen_at": "2026-12-22T06:17:33+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-21T16:15:52+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "newest": "2026-12-22T07:20:55+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-21T23:00:00+00:00",
-    "seen_at": "2026-12-22T07:17:39+00:00",
+    "seen_at": "2026-12-22T07:59:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3084,7 +3132,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-22T07:17:39+00:00"
+  "checked_at": "2026-12-22T07:59:22+00:00"
  },
  "health_news": {
   "data": [
@@ -3239,8 +3287,9 @@ window.DB.generated = {
     "date": "2026-12-01T10:45:34+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-22T07:17:34+00:00",
+  "ok": false,
+  "error": "not well-formed (invalid token): line 1, column 0",
+  "checked_at": "2026-12-22T07:59:19+00:00",
   "fetched_at": "2026-12-22T07:17:34+00:00"
  }
 };
