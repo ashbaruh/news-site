@@ -1,0 +1,226 @@
+{
+ "status": "draft",
+ "received_sha256_12": "aa93421f2915",
+ "preview": {
+  "events": 3,
+  "levels": {
+   "verified": 2,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-22T09:45:43+00:00",
+  "window": {
+   "from": "2026-12-21T09:45:43+00:00",
+   "to": "2026-12-22T09:45:43+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612220945"
+  },
+  "summary": "הלחימה בתימן ובחזית מול סעודיה מתאפיינת בהסלמה משמעותית, כאשר החות'ים תוקפים באמצעות כטב\"מים וטילים מטרות בסעודיה ובאזור הים האדום, בעוד הקואליציה בראשות סעודיה מגיבה בתקיפות אוויריות נרחבות. במקביל, נרשמת מצוקה הומניטרית חמורה באזורים כמו תעז בעקבות המצור והלחימה.",
+  "fronts": [
+   {
+    "name": "חזית תימן הפנימית ותעז",
+    "status": "פעיל ואינטנסיבי"
+   },
+   {
+    "name": "החזית מול סעודיה (שיגורי טילים וכטב\"מים)",
+    "status": "פעיל"
+   },
+   {
+    "name": "מרחב הים האדום ומצר באב אל-מנדב",
+    "status": "פעיל ומתוח"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12220945-01",
+    "title": "תקיפות והסלמה סביב העיר תעז",
+    "summary": "התחדשות הלחימה סביב העיר תעז בתימן, כולל תקיפות אוויריות מצד הקואליציה ועימותים קקשים.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T23:33:53+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T23:33:53+00:00",
+    "last_update_at": "2026-12-22T09:07:35+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק בכל תקרית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_ca944c414571bad3",
+      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+      "published_at": "2026-12-22T09:07:35+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_ca944c414571bad3",
+      "url": "https://www.newarab.com/news/us-approves-possible-sale-saudi-ballistic-missile-warning",
+      "published_at": "2026-12-22T08:29:09+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_ca944c414571bad3",
+      "url": "https://www.sabanew.net/viewstory/158174",
+      "published_at": "2026-12-22T00:00:39+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_27b46d68483ea24c",
+      "url": "https://www.sabanew.net/viewstory/158173",
+      "published_at": "2026-12-21T23:33:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12220945-02",
+    "title": "יירוט טילים וכטב\"מים שהושקו לעבר סעודיה",
+    "summary": "הקואליציה בראשות סעודיה הודיעה על יירוט והשמדת טילים בליסטיים וכטב\"מים שכוון לעבר ערב הסעודית וריאד.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T22:16:35+00:00",
+    "last_update_at": "2026-12-21T23:09:38+00:00",
+    "what_is_not_verified": "היקף הנזק המלא בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_30801fc7176b3b29",
+      "url": "https://www.sabanew.net/viewstory/158171",
+      "published_at": "2026-12-21T23:09:38+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_16d64abcde13877e",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh",
+      "published_at": "2026-12-21T22:49:16+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_30801fc7176b3b29",
+      "url": "https://t.me/alexmehacarmel/50638",
+      "published_at": "2026-12-21T22:16:35+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12220945-03",
+    "title": "תקיפה על נמל ג'אזאן",
+    "summary": "פגיעת קוז'ייל עוין בנמל ג'אזאן שבדרום סעודיה גרמה להרג אדם אחד ולפציעת אחרים.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T11:01:47+00:00",
+    "last_update_at": "2026-12-21T11:01:47+00:00",
+    "what_is_not_verified": "זהות כלל הנפגעים המלאה מעבר למדווח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_68f5f34ff433eccd",
+      "url": "https://www.newarab.com/news/saudi-says-strike-jazan-port-sunday-killed-one-person",
+      "published_at": "2026-12-21T11:01:47+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות על רשת הברחת אמצעי לחימה דרך ג'יבוטי",
+   "מספר הנפגעים המדויק בכל תקיפה בתימן ובסעודיה"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.325,
+    "unit": "ILS",
+    "change_pct": 0.23,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-21T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "תגובה על תקיפות הקואליציה בתימן",
+     "פגיעה בתשתיות אנרגיה ומסחר של סעודיה"
+    ],
+    "inferred": [
+     "שימור השליטה בקו החוף של הים האדום ובבאב אל-מנדב",
+     "הפעלת לחץ על סעודיה ובעלות בריתה במסגרת העימות האזורי"
+    ],
+    "forecast": [
+     "המשך ניסיונות תקיפה לעבר סעודיה",
+     "המשך הלחימה הקרקעית והמצור סביב תעז"
+    ]
+   },
+   {
+    "actor": "הקואליציה בראשות סעודיה",
+    "declared": [
+     "תגובה תקיפה על מתקפות החות'ים נגד אזרחים ותשתיות",
+     "פגיעה ביעדי אספקה ותשתיות של החות'ים"
+    ],
+    "inferred": [
+     "בלימת ההתקדמות החות'ית באזור חוף הים האדום ומצר באב אל-מנדב",
+     "הגנה על מתקני האנרגיה והכלכלה של הממלכה"
+    ],
+    "forecast": [
+     "המשך התקיפות האוויריות נגד מעוזי החות'ים בתימן",
+     "חיזוק מערכות ההגנה האווירית והמותרות של סעודיה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+    "accessed_at": "2026-12-22T09:45:43+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh",
+    "accessed_at": "2026-12-22T09:45:43+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/saudi-says-strike-jazan-port-sunday-killed-one-person",
+    "accessed_at": "2026-12-22T09:45:43+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158171",
+    "accessed_at": "2026-12-22T09:45:43+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50638",
+    "accessed_at": "2026-12-22T09:45:43+00:00"
+   }
+  ]
+ }
+}

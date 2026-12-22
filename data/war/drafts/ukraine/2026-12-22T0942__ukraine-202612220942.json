@@ -1,0 +1,498 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ab7cc99b271c",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "shared_root": 6,
+   "initial": 2,
+   "verified": 1,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-22T09:42:49+00:00",
+  "window": {
+   "from": "2026-12-21T09:42:49+00:00",
+   "to": "2026-12-22T09:42:49+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612220942"
+  },
+  "summary": "הלחימה בין צבא רוסיה לצבא אוקראינה נמשכת בעוצמה גבוהה עם מאות עימותים קרביים בקווי המגע במזרח ומתקפות אוויריות נרחבות על תשתיות וריכוזי אוכלוסייה בעורף האוקראיני. אוקראינה הגבירה את הלחץ על צירי האספקה הרוסיים בדרום ובחצי האי קרים באמצעות פגיעה בגשרים ושימוש מבצעי ראשון בטיל בליסטי מייצור עצמי, לצד טענות להחזרת שטחים במזרח. במקביל מתרחבת המערכה העקיפה סביב אספקת הנשק האירופית ופריסת מערכות הגנה במדינות הגובלות באזור העימות.",
+  "fronts": [
+   {
+    "name": "גזרת קונסטנטינובקה ומזרח דונבאס",
+    "status": "קרבות עזים במוקד החזית, עם עשרות היתקלויות יומיות ופעולות תקיפה נגדיות במסגרת מבצע אוקראיני מקומי"
+   },
+   {
+    "name": "חזית הדרום ומבואות חצי האי קרים",
+    "status": "פגיעות בכטב\"מים וטילים בגשרים המחברים בין קרים למחוז חרסון והשבתת תנועת הרכבות בגשר קרים"
+   },
+   {
+    "name": "מרחב זפוריז'יה",
+    "status": "הפגזות ושיגורי טילים חוזרים ונשנים על מבנים ותשתיות אזרחיות ותקשורתיות סמוך לקו המגע"
+   },
+   {
+    "name": "מרחב הים השחור וגבול רומניה",
+    "status": "חדירות כטב\"מים ותגבור מערכי יירוט ולוחמה אלקטרונית על ידי מדינות נאט\"ו"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12220942-01",
+    "title": "שיגור מבצעי ראשון של טיל בליסטי אוקראיני מדגם FP-7 לעבר יעד רוסי",
+    "summary": "נשיא אוקראינה הודיע על שימוש מבצעי ראשון ומוצלח בטיל בליסטי מייצור מקומי נגד מטרה צבאית רוסית, שלפי ניתוח מקורות גלויים פגע במתחמי נופש ששימשו כוחות רוסיים בין הכפרים לזורנה ופרימורסקה.",
+    "axis": "חזית הדרום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T09:03:00+00:00",
+    "last_update_at": "2026-12-22T09:40:23+00:00",
+    "what_is_not_verified": "מידת הפגיעה המדויקת והנזק ביעד לא אומתו באופן עצמאי מעבר להצהרות אוקראיניות וניתוחי מודיעין גלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197794-zelensky-ukraine-uses-fp7-ballistic-missile-for-first-time-to-strike-russian-target.html",
+      "published_at": "2026-12-22T09:40:23+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+      "published_at": "2026-12-22T09:04:33+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068858/",
+      "published_at": "2026-12-22T09:03:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לזורנה, אוקראינה",
+      "lat": 46.0861,
+      "lon": 32.5276
+     },
+     {
+      "name": "פרימורסקה, אוקראינה",
+      "lat": 45.9706,
+      "lon": 30.2824
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12220942-02",
+    "title": "תקיפת כטב\"מים על גשר לשון ערבט בהניצ'סק והשבתת תנועת רכבות בגשר קרים",
+    "summary": "המושל מטעם רוסיה במחוז חרסון דיווח על תקיפה של למעלה מעשרה כטב\"מים אוקראיניים לעבר גשר המוביל ללשון ערבט שגרמה להשבתת התנועה, במקביל להשבתת תנועת הרכבות בגשר קרים בעקבות פגיעה קודמת.",
+    "axis": "חצי האי קרים ודרום אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T09:41:29+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T09:41:29+00:00",
+    "last_update_at": "2026-12-22T08:44:34+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק בגשרים והצפי לחזרת התנועה לסדרה המלא אינם מאומתים באופן עצמאי.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
+      "published_at": "2026-12-22T08:44:34+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/22/ukraine-s-military-attacks-bridge-connecting-crimea-to-occupied-part-of-kherson-region",
+      "published_at": "2026-12-22T08:33:51+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+      "published_at": "2026-12-21T13:49:18+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T09:41:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הניצ'סק, אוקראינה",
+      "lat": 46.1662,
+      "lon": 34.8089
+     },
+     {
+      "name": "קרץ', קרים",
+      "lat": 45.3563,
+      "lon": 36.4671
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12220942-03",
+    "title": "מתקפת כטב\"מים וטילים רוסית נרחבת על יעדים ותשתיות באוקראינה",
+    "summary": "רוסיה שיגרה 154 כטב\"מים ושורת טילי תקיפה שגרמו להרוגים ולפצועים, לפגיעות ברשתות תקשורת ובמבנים בזפוריז'יה, כאשר מערכות ההגנה האווירית יירטו 114 מהכטב\"מים.",
+    "axis": "העורף האוקראיני וזפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T12:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T12:00:00+00:00",
+    "last_update_at": "2026-12-22T08:12:00+00:00",
+    "what_is_not_verified": "מספר הנפגעים הכולל המדויק ומידת הפגיעה בכלל יעדי התשתית האזרחית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068843/",
+      "published_at": "2026-12-22T08:12:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197722-air-defences-shoot-down-114-russian-drones-launched-against-ukraine-since-evening.html",
+      "published_at": "2026-12-22T08:00:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/",
+      "published_at": "2026-12-22T06:54:38+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T18:35:49+00:00"
+     },
+     {
+      "source_id": "src_un_news",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "published_at": "2026-12-21T12:00:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12220942-04",
+    "title": "התעצמות הלחימה בקו המגע והתקדמות אוקראינית במזרח דונבאס",
+    "summary": "נרשמו 226 היתקלויות קרביות ביממה אחת כשמוקד הלחימה בגזרת קונסטנטינובקה, לצד טענת צבא אוקראינה על השבת 100 קמ\"ר משטחי קו החזית במסגרת מבצע ויוואלדי בדונבאס.",
+    "axis": "חזית המזרח / דונבאס",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T00:48:33+00:00",
+    "last_update_at": "2026-12-22T08:43:00+00:00",
+    "what_is_not_verified": "היקף השטח המדויק ששוחרר בדונבאס במסגרת המבצע האוקראיני לא אומת באופן עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4197767-226-clashes-reported-on-front-line-in-24-hours-with-fighting-fiercest-in-kostiantynivka-sector.html",
+      "published_at": "2026-12-22T08:43:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas",
+      "published_at": "2026-12-22T00:48:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קונסטנטינובקה, אוקראינה",
+      "lat": 48.5349,
+      "lon": 37.6924
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12220942-05",
+    "title": "תיעוד שימוש רוסי ראשון בטיל השיוט הקטן פילין",
+    "summary": "פורסמו צילומים רשמיים של שיגור טיל השיוט הרוסי הקטן פילין ממשגר נייד על ידי מרכז רוביקון, אשר כוון נגד מרכז שליטה והפעלת כלי טיס בלתי מאוישים של אוקראינה.",
+    "axis": "חזית האוויר והטילים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T01:59:44+00:00",
+    "last_update_at": "2026-12-22T01:59:44+00:00",
+    "what_is_not_verified": "מיקום התקיפה המדויק ותוצאות הפגיעה בפועל במרכז השליטה האוקראיני.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50641",
+      "published_at": "2026-12-22T01:59:44+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12220942-06",
+    "title": "דרישה לסיום תפקידו של ולרי זלוז'ני כשגריר אוקראינה בבריטניה",
+    "summary": "יועצת התקשורת של שגריר אוקראינה בבריטניה הודיעה כי עליו להתפטר מתפקידו החל מ-1 בינואר 2027 ללא נוהל מיוחד, בעקבות העובדה שלא הוענקה לו דרגה דיפלומטית של שגריר בעל סמכויות מלאות.",
+    "axis": "מדיני / יחסי חוץ",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T06:44:00+00:00",
+    "last_update_at": "2026-12-22T07:46:41+00:00",
+    "what_is_not_verified": "האם זלנסקי יחתום על הצו הרשמי עד המועד הנקוב.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2239161",
+      "published_at": "2026-12-22T07:46:41+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068835/",
+      "published_at": "2026-12-22T06:44:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12220942-07",
+    "title": "הריגת מתנדב בינוי אוקראיני בתקיפת רכב סמוך לקרמטורסק",
+    "summary": "מתנדב בינוי בן 50 מארגון הסיוע מזרח SOS נהרג ב-18 בדצמבר כאשר הרכב שבו נסע נפגע מתקיפה רוסית בסמוך לעיר קרמטורסק במחוז דונצק.",
+    "axis": "חזית המזרח / דונצק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-18T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T08:30:00+00:00",
+    "last_update_at": "2026-12-22T08:30:00+00:00",
+    "what_is_not_verified": "סוג החימוש המדויק שפגע ברכב הספציפי של המתנדב.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_sos",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068847/",
+      "published_at": "2026-12-22T08:30:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קרמטורסק, אוקראינה",
+      "lat": 48.7389,
+      "lon": 37.5844
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12220942-08",
+    "title": "חשיפת נתוני נפילת חיילים רוסים בשבי אוקראיני פעם שנייה ברציפות",
+    "summary": "מיזם אוקראיני דיווח כי 33 אנשי צבא רוסים מוחזקים בשבי לאחר שנכנעו בשנית לאחר שחרורם בעסקאות חילופי שבויים קודמות, לצד רשימת שמות של מאות משוחררים שנהרגו לאחר שובם לחזית.",
+    "axis": "עורף הלחימה ושבויי מלחמה",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T08:22:02+00:00",
+    "last_update_at": "2026-12-22T08:22:02+00:00",
+    "what_is_not_verified": "אמיתות כלל הנתונים המלאים על מספר החיילים שנהרגו לאחר שחרורם מול מאגרי המידע הרשמיים ברוסיה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/22/ukraine-holds-33-russian-pows-who-surrendered-a-second-time-ukrainian-project-says-after-being-released-the-first-time-they-were-sent-back-to-fight",
+      "published_at": "2026-12-22T08:22:02+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12220942-09",
+    "title": "הגברת אמצעי האבטחה בחברות ביטחוניות באירופה מפני חבלות רוסיות",
+    "summary": "חברות ביטחוניות אירופיות המספקות ציוד צבאי לאוקראינה הידקו את אמצעי האבטחה הפיזיים והדיגיטליים בעקבות אזהרות סוכנויות ביון מפני פעולות חבלה, תקיפות סייבר וניסיונות התנקשות מטעם רוסיה.",
+    "axis": "הזירה הבינלאומית והסיוע הצבאי",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T07:00:59+00:00",
+    "last_update_at": "2026-12-22T09:04:28+00:00",
+    "what_is_not_verified": "מעורבות ישירה של סוכנויות מודיעין רוסיות בכלל המקרים והאיומים שצוינו, שמוכחשת על ידי מוסקבה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/22/european-defense-companies-step-up-security-amid-threats-from-russia",
+      "published_at": "2026-12-22T09:04:28+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+      "published_at": "2026-12-22T07:00:59+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12220942-10",
+    "title": "הצבת מערכות הגנה נגד כטב\"מים של נאט\"ו בשטח רומניה",
+    "summary": "מדינות נאט\"ו פרסו ברומניה מערכות לוחמה אלקטרונית ומערכות יירוט כטב\"מים כדי להתמודד עם תקיפות וחדירות למרחב האווירי בסמוך לגבול עם אוקראינה.",
+    "axis": "הגנת גבולות נאט\"ו",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T22:21:09+00:00",
+    "last_update_at": "2026-12-22T09:00:59+00:00",
+    "what_is_not_verified": "המועד המדויק להפעלה מבצעית מלאה של כלל המערכות שהועברו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2239183",
+      "published_at": "2026-12-22T09:00:59+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50639",
+      "published_at": "2026-12-21T22:21:09+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת אוקראינה בדבר שחרור מדויק של 100 קמ\"ר בדונבאס במסגרת מבצע ויוואלדי",
+   "מידת הנזק המדויקת שנגרמה ליעדים הצבאיים הרוסיים מפגיעת הטיל הבליסטי האוקראיני FP-7",
+   "טענות על מעורבות סוכנויות מודיעין רוסיות בפיצוצים במפעל חומרי הנפץ בסרביה",
+   "טענות שלפיהן תושבי מחוז חרקוב מסתירים ילדים כדי למנוע פינוי כפוי",
+   "הערכות על קריסה כלכלית רוסית קרובה או צפי להפסקת הלחימה באביב"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0707,
+    "unit": "USD",
+    "change_pct": 0.03,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-21T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "פגיעה ביעדים צבאיים של רוסיה באמצעות חימוש בליסטי וכטב\"מים מייצור עצמי",
+     "החזרת שטחים כבושים במזרח דונבאס ובדרום המדינה"
+    ],
+    "inferred": [
+     "ניתוק ושיבוש צירי האספקה הלוגיסטיים של הצבא הרוסי המובילים לחצי האי קרים",
+     "הפחתת התלות המוחלטת בסיוע צבאי מערבי באמצעות פיתוח אמצעי לחימה עצמאיים"
+    ],
+    "forecast": [
+     "המשך מיקוד מאמצי תקיפה בעומק נתיבי התחבורה והתשתיות של רוסיה בדרום",
+     "החרפת האתגרים סביב שימור יציבות התשתיות האזרחיות והאנרגטיות בעונת החורף"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "המשך המתקפה הצבאית להשגת יעדי הפלישה והפעלת לחץ רציף על כוחות אוקראינה בחזית",
+     "שלילת האשמות על פעולות חבלה היברידיות באירופה והגדרתן כהתקפות הסברה"
+    ],
+    "inferred": [
+     "שחיקת כושר העמידה האזרחי והאנרגטי של אוקראינה על ידי תקיפות מסיביות בעורף",
+     "הרחבת הלחץ החשאי וההרתעה כלפי חברות ומדינות אירופיות המספקות נשק לקייב"
+    ],
+    "forecast": [
+     "המשך שימוש בנחילי כטב\"מים וטילים מגוונים לפגיעה במטרות תשתית לפני סוף החורף",
+     "הגברת מאמצי המיגון והמענה הלוגיסטי לנתיבי המעבר לחצי האי קרים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-22T09:42:49+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+    "accessed_at": "2026-12-22T09:42:49+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/",
+    "accessed_at": "2026-12-22T09:42:49+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/22/european-defense-companies-step-up-security-amid-threats-from-russia",
+    "accessed_at": "2026-12-22T09:42:49+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068847/",
+    "accessed_at": "2026-12-22T09:42:49+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2239183",
+    "accessed_at": "2026-12-22T09:42:49+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50639",
+    "accessed_at": "2026-12-22T09:42:49+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4197767-226-clashes-reported-on-front-line-in-24-hours-with-fighting-fiercest-in-kostiantynivka-sector.html",
+    "accessed_at": "2026-12-22T09:42:49+00:00"
+   },
+   {
+    "source_id": "src_un_news",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+    "accessed_at": "2026-12-22T09:42:49+00:00"
+   }
+  ]
+ }
+}

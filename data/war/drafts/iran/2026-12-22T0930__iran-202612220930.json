@@ -1,0 +1,465 @@
+{
+ "status": "draft",
+ "received_sha256_12": "af076ed03a66",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 4,
+   "verified": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-22T09:30:22+00:00",
+  "window": {
+   "from": "2026-12-21T09:30:22+00:00",
+   "to": "2026-12-22T09:30:22+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "iran-202612220930"
+  },
+  "summary": "העימות בין איראן לבין ארה\"ב וישראל מתרחב וכולל סיכולים ממוקדים של אנשי מקצוע וקצינים באיראן ובעיראק, לצד פעולות תגמול ישירות של משמרות המהפכה נגד מטרות צבאיות אמריקניות במפרץ. במקביל נרשמת החרפה בלוחמה הימית במצר הורמוז, כאשר בישראל ובארה\"ב נבחנים צעדי ההמשך ומתקיימים מגעים ברמת ההנהגה לתיאום מבצעי נוסף.",
+  "fronts": [
+   {
+    "name": "זירת איראן הישירה",
+    "status": "חיסולים ממוקדים בתוך המדינה, כוננות גבוהה ואיומים בהסלמה צבאית"
+   },
+   {
+    "name": "זירת המפרץ וכווית",
+    "status": "ירי טילים וכטב\"מים לעבר בסיסים אמריקניים ופגיעות מכליות במצר הורמוז"
+   },
+   {
+    "name": "הזירה העיראקית",
+    "status": "תקיפות אוויריות נגד פעילי מיליציות פרו-איראניות ויועצים איראנים בדרום המדינה"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12220930-01",
+    "title": "סיכול או מות מדען כימיה בפיצוץ רכב מערבית לטהראן",
+    "summary": "מדען איראני בשם רזא שהראבי פרהאני נהרג בפיצוץ רכב באזור ספאדשת מערבית לטהראן, על רקע עיסוק חברתו בחומרים כימיים המפוקחים באמנת הנשק הכימי.",
+    "axis": "איראן - ישראל/ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T15:49:28+00:00",
+    "last_update_at": "2026-12-22T08:59:57+00:00",
+    "what_is_not_verified": "זהות המבצעים אינה מאומתת, וכן הועלו דיווחים סותרים לגבי זהותו המדויקת של ההרוג (מהנדס חלל מול כימאי).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22115881",
+      "published_at": "2026-12-22T08:59:57+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612218615",
+      "published_at": "2026-12-22T08:49:47+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383966982",
+      "published_at": "2026-12-22T08:23:58+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612217216",
+      "published_at": "2026-12-21T21:36:00+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95432",
+      "published_at": "2026-12-21T18:09:29+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135667",
+      "published_at": "2026-12-21T15:49:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ספאדשת, איראן",
+      "lat": 35.6924,
+      "lon": 50.8483
+     },
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12220930-02",
+    "title": "תקיפה מהאוויר נגד אנשי גדודי חזבאללה ואזרחים איראנים בעיראק",
+    "summary": "ארבעה בני אדם, בהם פעיל בכיר במיליציית גדודי חזבאללה העיראקית ויועצים או אזרחים איראנים, נהרגו בתקיפת כלי טיס על רכבם במחוז ד'י קאר בעיראק.",
+    "axis": "עיראק - ארה\"ב/ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T16:45:40+00:00",
+    "last_update_at": "2026-12-22T07:46:29+00:00",
+    "what_is_not_verified": "זהות התוקפים אינה מאומתת רשמית, אף שיוחסה לארה\"ב או לישראל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_a406a3ad0b2baf70",
+      "url": "https://www.al-monitor.com/originals/2026/12/irans-security-chief-promises-revenge-hasty-assassinations",
+      "published_at": "2026-12-22T07:46:29+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_a406a3ad0b2baf70",
+      "url": "https://t.me/abualiexpress/135699",
+      "published_at": "2026-12-22T07:45:11+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_a406a3ad0b2baf70",
+      "url": "https://www.al-monitor.com/originals/2026/12/drone-strike-iraq-kills-kataeb-hezbollah-commander-3-iranians",
+      "published_at": "2026-12-22T03:30:20+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_a406a3ad0b2baf70",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members",
+      "published_at": "2026-12-21T22:43:54+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_bfac3cf6f2cd738d",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/baghdad-condemns-killing-iranian-citizens-iraq",
+      "published_at": "2026-12-21T21:36:58+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_a406a3ad0b2baf70",
+      "url": "https://t.me/alexmehacarmel/50635",
+      "published_at": "2026-12-21T18:49:26+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_a406a3ad0b2baf70",
+      "url": "https://t.me/abualiexpress/135673",
+      "published_at": "2026-12-21T16:45:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בצרה, עיראק",
+      "lat": 30.4952,
+      "lon": 47.8091
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12220930-03",
+    "title": "משמרות המהפכה תקפו סוללת פטריוט אמריקנית בכווית",
+    "summary": "חיל האוויר והחלל של משמרות המהפכה שיגר טילים וכטב\"מים ופגע בסוללת הגנה אווירית פטריוט בבסיס עלי אל-סאלם בכווית, בתגובה לפעולה אמריקנית בג'אסק שבדרום איראן.",
+    "axis": "איראן - המפרץ/ארה\"ב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T21:45:55+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-21T21:45:55+00:00",
+    "last_update_at": "2026-12-22T08:14:20+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת לסוללת הפטריוט אינה מאומתת ממקור אמריקני או עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_b769b87de63ac90d",
+      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+      "published_at": "2026-12-22T08:14:20+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_b769b87de63ac90d",
+      "url": "https://en.irna.ir/news/86356496/Iran-targets-US-Patriot-system-in-Kuwait-in-response-to-US-aggression",
+      "published_at": "2026-12-22T07:23:29+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_b769b87de63ac90d",
+      "url": "https://www.ynet.co.il/news/article/r1wct5dbqg",
+      "published_at": "2026-12-22T07:06:10+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_b769b87de63ac90d",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+      "published_at": "2026-12-22T00:20:07+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_b769b87de63ac90d",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "published_at": "2026-12-22T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "fh_b769b87de63ac90d",
+      "url": "https://t.me/lelotsenzura/95434",
+      "published_at": "2026-12-21T21:45:55+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בסיס חיל האוויר עלי אל-סאלם, כווית",
+      "lat": 29.3498,
+      "lon": 47.5202
+     },
+     {
+      "name": "כווית סיטי, כווית",
+      "lat": 29.3797,
+      "lon": 47.9734
+     },
+     {
+      "name": "ג'אסק, איראן",
+      "lat": 25.6436,
+      "lon": 57.7746
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12220930-04",
+    "title": "פיצוצי מכליות מוקשים במצר הורמוז",
+    "summary": "משמרות המהפכה דיווחו כי שתי מכליות נפט נפגעו והתפוצצו לאחר שפגעו במוקשים במזרח ובמערב מצר הורמוז, על רקע ריבוי פגיעות בכלי שיט במרחב.",
+    "axis": "מצר הורמוז והמפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T14:02:10+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-21T14:02:10+00:00",
+    "last_update_at": "2026-12-21T22:24:55+00:00",
+    "what_is_not_verified": "זהות המכליות ומיקום הנחת המוקשים המדויק אינם מפורטים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_b858373e505c3559",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says",
+      "published_at": "2026-12-21T22:24:55+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_b858373e505c3559",
+      "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21T14:02:10+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12220930-05",
+    "title": "איומי הנהגת הביטחון באיראן בנקמה על הסיכולים",
+    "summary": "מזכיר המועצה העליונה לביטחון לאומי באיראן, מוחסן רזאי, איים כי תגובה כואבת תופנה כלפי אויבי ארצו שפנו לחיסולים לאחר כישלונותיהם הצבאיים והכלכליים.",
+    "axis": "איראן - ישראל/ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T07:06:10+00:00",
+    "last_update_at": "2026-12-22T09:15:52+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_525d5a845dc546c4",
+      "url": "https://en.irna.ir/news/86356691/Iran-s-security-chief-vows-painful-retaliation-against-enemies",
+      "published_at": "2026-12-22T09:15:52+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_525d5a845dc546c4",
+      "url": "https://www.al-monitor.com/originals/2026/12/irans-security-chief-promises-revenge-hasty-assassinations",
+      "published_at": "2026-12-22T07:46:29+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_525d5a845dc546c4",
+      "url": "https://www.ynet.co.il/news/article/r1wct5dbqg",
+      "published_at": "2026-12-22T07:06:10+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12220930-06",
+    "title": "פגישת ראש ממשלת ישראל ונשיא ארה\"ב בנושא המערכה מול איראן",
+    "summary": "ראש הממשלה גדי איזנקוט יצא לפגישה בארה\"ב עם הנשיא דונלד טראמפ באחוזת מאר-א-לאגו לדיון בהמשך הפעולות מול האיום האיראני ובזירות האזוריות.",
+    "axis": "ישראל - ארה\"ב מול איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T03:24:45+00:00",
+    "last_update_at": "2026-12-22T08:34:37+00:00",
+    "what_is_not_verified": "תוכן ההחלטות המבצעיות שיתקבלו בין המנהיגים טרם נקבע.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_10f288d33e3845c3",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22115869",
+      "published_at": "2026-12-22T08:34:37+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_10f288d33e3845c3",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
+      "published_at": "2026-12-22T06:46:28+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_ecfe7c00320be236",
+      "url": "https://www.ynet.co.il/news/article/hji0qsvwxl",
+      "published_at": "2026-12-22T03:24:45+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פאלם ביץ', ארה\"ב",
+      "lat": 26.628,
+      "lon": -80.4494
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "שאלת האחראי הישיר לפיצוץ הרכב של המדען סמוך לטהראן",
+   "היקף הנזק והנפגעים בתקיפת משמרות המהפכה על מערכת הפטריוט בכווית",
+   "נסיבות פיצוצי המכליות במצר הורמוז ומבצעי המיקוש",
+   "זהות הגורם המדויק שביצע את התקיפה האווירית נגד אנשי גדודי חזבאללה בדרום עיראק"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.325,
+    "unit": "ILS",
+    "change_pct": 0.23,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-21T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "גביית מחיר כואב והפעלת נקמה על סיכול אנשיה",
+     "תגובה צבאית מדויקת נגד תוקפנות אמריקנית באזור"
+    ],
+    "inferred": [
+     "שימור כוח ההרתעה של המשטר מול לחץ צבאי ישראלי ואמריקני",
+     "איום על נתיבי הסחר הימיים במפרץ כאמצעי לחץ על הכלכלה העולמית"
+    ],
+    "forecast": [
+     "המשך שיגורי טילים לעבר נכסים אמריקניים באזור המפרץ ומינוף מיליציות בעיראק לתגובה מקבילה"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "המשך הסיכולים הממוקדים של בכירים ותשתיות איום",
+     "מניעת התעצמות צבאית של שלוחות איראן ושמירה על חופש פעולה ביטחוני"
+    ],
+    "inferred": [
+     "תיאום מכת פתע או פעולה צבאית משותפת ונרחבת עם ארה\"ב לפגיעה ביכולות אסטרטגיות באיראן",
+     "החלשת המערכים הטכנולוגיים והצבאיים האיראניים בעוד הממשל המקומי נתון בלחץ פנימי"
+    ],
+    "forecast": [
+     "חיזוק שיתוף הפעולה המבצעי עם וושינגטון לצד המשך פעילות ממוקדת של סיכולים ושיבוש תוכניות צבאיות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-eisenkot-meet-first-time-iran-and-gaza-agenda",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612217216",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86356691/Iran-s-security-chief-vows-painful-retaliation-against-enemies",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22115869",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135673",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50635",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95434",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383966982",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/hji0qsvwxl",
+    "accessed_at": "2026-12-22T09:30:22+00:00"
+   }
+  ]
+ }
+}
