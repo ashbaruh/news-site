@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-23T15:17:28+00:00",
-  "fetched_at": "2026-12-23T15:17:28+00:00"
+  "checked_at": "2026-12-23T16:17:22+00:00",
+  "fetched_at": "2026-12-23T16:17:22+00:00"
  },
  "animals": {
   "data": [
@@ -42,11 +42,18 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T15:17:35+00:00",
-  "fetched_at": "2026-12-23T15:17:35+00:00"
+  "checked_at": "2026-12-23T16:17:33+00:00",
+  "fetched_at": "2026-12-23T16:17:33+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Bigger OLEDs, improved RGB Mini LEDs and upgraded Dolby Atmos soundbars – here's what to expect from CES 2027",
+    "title_he": "מסכי OLED גדולים יותר, נוריות RGB Mini משופרות וסאונדברים משודרגים של Dolby Atmos – הנה מה שאפשר לצפות לו ב-CES 2027",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/av/bigger-oleds-improved-rgb-mini-leds-and-upgraded-dolby-atmos-soundbars-heres-what-to-expect-from-ces-2027",
+    "date": "2026-12-23T15:39:16+00:00"
+   },
    {
     "title_en": "Samsung S90H 42-inch (QE42S90H)",
     "title_he": "Samsung S90H 42 אינץ' (QE42S90H)",
@@ -67,44 +74,37 @@
     "translated_by": "mymemory",
     "link": "https://www.whathifi.com/headphones/wired-headphones/sonys-revived-walkman-headphones-are-more-fashion-statement-than-audio-must-have-but-im-addicted-to-them",
     "date": "2026-12-23T10:44:34+00:00"
-   },
-   {
-    "title_en": "It turns out that Sonos soundbars do have movie and music modes – it’s just that you can’t see them",
-    "title_he": "מתברר שלסאונדברים של Sonos יש מצבי סרט ומוזיקה – פשוט אי אפשר לראות אותם",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/tv-home-cinema/soundbars/it-turns-out-that-sonos-soundbars-do-have-movie-and-music-modes-its-just-that-you-cant-see-them",
-    "date": "2026-12-23T09:00:00+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T15:17:36+00:00",
-  "fetched_at": "2026-12-23T15:17:36+00:00"
+  "checked_at": "2026-12-23T16:17:35+00:00",
+  "fetched_at": "2026-12-23T16:17:35+00:00"
  },
- "generated_at": "2026-12-23T15:17:36+00:00",
+ "generated_at": "2026-12-23T16:17:35+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "אלעד גיל, המשקיע שהסעיר את העולם, מדבר",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568655",
-     "date": "2026-12-23T13:30:00+00:00"
+     "title": "מאבד את הוט, מתרחב בנווה צדק: עסקאות הנדל\"ן של פטריק דרהי",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568731",
+     "date": "2026-12-23T15:30:00+00:00"
     },
     {
      "title": "אש בביירות: נחסמו הדרכים לעיר, ישראל מאיימת להתערב",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568643",
-     "date": "2026-12-23T14:55:00+00:00"
+     "date": "2026-12-23T15:43:00+00:00"
     }
    ],
    "market": [
     {
-     "title": "מגמה חיובית בת\"א; מניות אנרג'יקס ומיטרוניקס ממשיכות לטפס",
+     "title": "נעילה מעורבת בת\"א: מניות האנרגיה המתחדשת טיפסו, קמטק ונובה נפלו",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568603",
-     "date": "2026-12-23T15:11:00+00:00"
+     "date": "2026-12-23T15:45:00+00:00"
     },
     {
      "title": "עליות בוול סטריט; אנתרופיק ומניות המתכות הנדירות מזנקות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568638",
-     "date": "2026-12-23T14:46:00+00:00"
+     "date": "2026-12-23T15:16:00+00:00"
     },
     {
      "title": "אלעד גיל, המשקיע שהסעיר את העולם, מדבר",
@@ -224,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T15:17:29+00:00",
-  "fetched_at": "2026-12-23T15:17:29+00:00"
+  "checked_at": "2026-12-23T16:17:24+00:00",
+  "fetched_at": "2026-12-23T16:17:24+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T15:17:30+00:00",
-  "fetched_at": "2026-12-23T15:17:30+00:00"
+  "checked_at": "2026-12-23T16:17:24+00:00",
+  "fetched_at": "2026-12-23T16:17:24+00:00"
  },
  "tv": {
   "data": [
@@ -2345,8 +2345,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T15:17:30+00:00",
-  "fetched_at": "2026-12-23T15:17:30+00:00"
+  "checked_at": "2026-12-23T16:17:26+00:00",
+  "fetched_at": "2026-12-23T16:17:26+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2549,8 +2549,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T15:17:30+00:00",
-  "fetched_at": "2026-12-23T15:17:30+00:00"
+  "checked_at": "2026-12-23T16:17:26+00:00",
+  "fetched_at": "2026-12-23T16:17:26+00:00"
  },
  "ai": {
   "data": {
@@ -2572,31 +2572,30 @@
      "title": "רגולציה, דיגיטציה ו-AI: המחלקות המשפטיות בהייטק מתכוננות ל-2027"
     }
    ],
-   "candidates": 12,
+   "candidates": 13,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind"
+    "Anthropic"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 590,
+     "likes": 607,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 1022,
+     "likes": 1028,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "ActionMeshV2",
      "desc_en": "Generate animated meshes from video",
      "desc_he": "יצירת רשתות מונפשות מסרטון",
-     "likes": 108,
+     "likes": 109,
      "link": "https://huggingface.co/spaces/facebook/ActionMeshV2"
     },
     {
@@ -2610,21 +2609,21 @@
      "title": "ACE Music V1 Flash",
      "desc_en": "Full songs from a description and lyrics, streamed live",
      "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
-     "likes": 141,
+     "likes": 142,
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 566,
+     "likes": 567,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 728,
+     "likes": 729,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2642,17 +2641,17 @@
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
-     "title": "Diffusers.js",
-     "desc_en": "Image, video and music generation in your browser on WebGPU",
-     "desc_he": "יצירת תמונה, וידאו ומוזיקה בדפדפן שלך ב-WebGPU",
-     "likes": 61,
-     "link": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js"
+     "title": "Qwen 2511 + Flux.2 Klein",
+     "desc_en": "Edit images with Qwen and enhance with FLUX.2 Klein",
+     "desc_he": "ערוך תמונות עם Qwen והגבר עם FLUX.2 Klein",
+     "likes": 548,
+     "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T15:17:35+00:00",
-  "fetched_at": "2026-12-23T15:17:35+00:00"
+  "checked_at": "2026-12-23T16:17:33+00:00",
+  "fetched_at": "2026-12-23T16:17:33+00:00"
  },
  "abroad": {
   "data": {
@@ -2994,16 +2993,11 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-23T15:17:33+00:00",
-  "fetched_at": "2026-12-23T15:17:33+00:00"
+  "checked_at": "2026-12-23T16:17:29+00:00",
+  "fetched_at": "2026-12-23T16:17:29+00:00"
  },
  "idf": {
   "data": [
-   {
-    "title": "הכשרה מלאה בזמן מלחמה: הטייסים והטייסות החדשים בחיל האוויר",
-    "link": "https://www.walla.co.il/news/military/383967409",
-    "date": "2026-12-23T12:11:34+00:00"
-   },
    {
     "title": "עולים לצה\"ל: זינוק בגיוס מתנדבים מחו\"ל על רקע המלחמה והאנטישמיות | פרסום ראשון",
     "link": "https://www.walla.co.il/news/military/383967214",
@@ -3023,105 +3017,114 @@
     "title": "מחדל בגבול עזה: חשד לגניבת רימונים ממוצב צה\"ל - חייל נעצר",
     "link": "https://www.walla.co.il/news/military/383967161",
     "date": "2026-12-22T07:19:32+00:00"
+   },
+   {
+    "title": "קרב הנרטיבים סביב התקיפה באיראן - כשהפוליטיקה מחלחלת לחדר המלחמה",
+    "link": "https://www.walla.co.il/news/military/383967122",
+    "date": "2026-12-21T21:50:55+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-23T15:17:33+00:00",
-  "fetched_at": "2026-12-23T12:17:42+00:00"
+  "ok": true,
+  "checked_at": "2026-12-23T16:17:29+00:00",
+  "fetched_at": "2026-12-23T16:17:29+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-23T15:11:00+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "newest": "2026-12-23T16:00:00+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-23T15:11:00+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "newest": "2026-12-23T15:45:00+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-23T11:55:00+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-23T14:21:00+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-23T16:18:00+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-23T14:07:00+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "newest": "2026-12-23T16:52:00+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-23T15:08:00+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "newest": "2026-12-23T15:50:00+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-23T12:11:34+00:00",
-    "seen_at": "2026-12-23T12:17:49+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-22T14:02:46+00:00",
-    "seen_at": "2026-12-23T14:17:47+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-23T14:23:11+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "newest": "2026-12-23T15:36:42+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-23T12:02:15+00:00",
-    "seen_at": "2026-12-23T15:17:36+00:00",
+    "newest": "2026-12-23T15:39:16+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-23T10:03:00+00:00",
-    "seen_at": "2026-12-23T13:17:36+00:00",
+    "newest": "2026-12-23T13:30:00+00:00",
+    "seen_at": "2026-12-23T16:17:35+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-23T15:17:36+00:00"
+  "checked_at": "2026-12-23T16:17:35+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "בלעה עצם של דג. כעבור חמישה ימים גילו הרופאים שהיא חדרה ללב",
+    "link": "https://www.walla.co.il/healthy/health-news/383967286",
+    "date": "2026-12-23T13:30:00+00:00"
+   },
    {
     "title": "מה קורה כשהרופא נותן ל־AI לכתוב את סיכום הביקור?",
     "link": "https://www.walla.co.il/healthy/health-news/383967389",
@@ -3266,16 +3269,10 @@
     "title": "עבר ניתוח מוח - ומאז רואה את החתולה שלו בפנים של אנשים",
     "link": "https://www.walla.co.il/healthy/health-news/383964146",
     "date": "2026-12-02T09:22:26+00:00"
-   },
-   {
-    "title": "זה תלוי בכם: 2 הרגלים שאחראים לכ-50% ממקרי הסרטן שאפשר למנוע",
-    "link": "https://www.walla.co.il/healthy/health-news/383964072",
-    "date": "2026-12-02T07:55:09+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-23T15:17:33+00:00",
-  "fetched_at": "2026-12-23T13:17:32+00:00"
+  "ok": true,
+  "checked_at": "2026-12-23T16:17:30+00:00",
+  "fetched_at": "2026-12-23T16:17:30+00:00"
  }
 }
