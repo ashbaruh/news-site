@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-23T08:50:47+00:00",
-  "fetched_at": "2026-12-23T08:50:47+00:00"
+  "checked_at": "2026-12-23T09:17:32+00:00",
+  "fetched_at": "2026-12-23T09:17:32+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,18 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T08:50:58+00:00",
-  "fetched_at": "2026-12-23T08:50:58+00:00"
+  "checked_at": "2026-12-23T09:17:44+00:00",
+  "fetched_at": "2026-12-23T09:17:44+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "It turns out that Sonos soundbars do have movie and music modes – it’s just that you can’t see them",
+    "title_he": "מתברר שלסאונדברים של Sonos יש מצבי סרט ומוזיקה – פשוט אי אפשר לראות אותם",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/tv-home-cinema/soundbars/it-turns-out-that-sonos-soundbars-do-have-movie-and-music-modes-its-just-that-you-cant-see-them",
+    "date": "2026-12-23T09:00:00+00:00"
+   },
    {
     "title_en": "A huge change for hi-fi’s biggest show, fixing turntables, turning 50 and more – What Hi-Fi? reveals its 2026 highlights",
     "title_he": "שינוי עצום בתערוכת האודיו-היי-פיי הגדולה ביותר, תיקון פטיפונים, חגיגת 50 שנה ועוד – What Hi-Fi? חושף את נקודות השיא של 2026",
@@ -69,20 +76,13 @@ window.DB.generated = {
     "translated_by": "google",
     "link": "https://www.whathifi.com/av/av-accessories/can-you-identify-the-tv-brand-from-its-remote-control-take-our-quiz-to-find-out",
     "date": "2026-12-22T11:57:13+00:00"
-   },
-   {
-    "title_en": "Conventional hi-fi wisdom claims that using spikes on speaker stands is a good thing – but maybe it isn't",
-    "title_he": "חוכמת ההי-פי הקונבנציונלית טוענת ששימוש בקוצים על מעמדי רמקולים הוא דבר טוב - אבל אולי זה לא",
-    "translated_by": "google",
-    "link": "https://www.whathifi.com/hi-fi/conventional-hi-fi-wisdom-claims-that-using-spikes-on-speaker-stands-is-a-good-thing-but-maybe-it-isnt",
-    "date": "2026-12-22T11:52:17+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T08:51:01+00:00",
-  "fetched_at": "2026-12-23T08:51:01+00:00"
+  "checked_at": "2026-12-23T09:17:47+00:00",
+  "fetched_at": "2026-12-23T09:17:47+00:00"
  },
- "generated_at": "2026-12-23T08:51:01+00:00",
+ "generated_at": "2026-12-23T09:17:47+00:00",
  "globes": {
   "data": {
    "top": [
@@ -99,6 +99,11 @@ window.DB.generated = {
    ],
    "market": [
     {
+     "title": "עליות בתל אביב; מניות הקלינטק והביטוח מטפסות, קמטק ונובה יורדות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568603",
+     "date": "2026-12-23T08:35:00+00:00"
+    },
+    {
      "title": "עליות שערים באירופה; בוול סטריט מצפים בדריכות לנתוני האינפלציה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568638",
      "date": "2026-12-23T08:15:00+00:00"
@@ -107,11 +112,6 @@ window.DB.generated = {
      "title": "השורה התחתונה מפלורידה: לישראל חסרים מיליארדים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568651",
      "date": "2026-12-23T08:06:00+00:00"
-    },
-    {
-     "title": "עליות בתל אביב; מניות הקלינטק והביטוח מטפסות, קמטק ונובה יורדות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568603",
-     "date": "2026-12-23T08:01:00+00:00"
     },
     {
      "title": "קבוצת לוזון מכניסה שותף בקוהאן פרופרטיס לפי שווי של 36 מיליון דולר",
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T08:50:49+00:00",
-  "fetched_at": "2026-12-23T08:50:49+00:00"
+  "checked_at": "2026-12-23T09:17:33+00:00",
+  "fetched_at": "2026-12-23T09:17:33+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T08:50:50+00:00",
-  "fetched_at": "2026-12-23T08:50:50+00:00"
+  "checked_at": "2026-12-23T09:17:34+00:00",
+  "fetched_at": "2026-12-23T09:17:34+00:00"
  },
  "tv": {
   "data": [
@@ -2347,8 +2347,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T08:50:51+00:00",
-  "fetched_at": "2026-12-23T08:50:51+00:00"
+  "checked_at": "2026-12-23T09:17:35+00:00",
+  "fetched_at": "2026-12-23T09:17:35+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2551,8 +2551,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T08:50:51+00:00",
-  "fetched_at": "2026-12-23T08:50:51+00:00"
+  "checked_at": "2026-12-23T09:17:35+00:00",
+  "fetched_at": "2026-12-23T09:17:35+00:00"
  },
  "ai": {
   "data": {
@@ -2568,10 +2568,10 @@ window.DB.generated = {
     },
     {
      "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/israel-2027-budget-tech-tax-proposals/",
-     "date": "2026-12-23T08:32:10+00:00",
+     "link": "https://www.geektime.co.il/the-ai-advantage-nice-meetup/",
+     "date": "2026-12-23T09:00:29+00:00",
      "launch": false,
-     "title": "על הכוונת של האוצר: קלוד ו-ChatGPT, נטפליקס, הרכב החשמלי והקניות בעלי אקספרס ואילת"
+     "title": "מנהלי קהילות טכנולוגיה, בואו ללמוד איך עובדים עם AI בלי כל הסיסמאות מסביב"
     }
    ],
    "candidates": 11,
@@ -2583,7 +2583,7 @@ window.DB.generated = {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 428,
+     "likes": 437,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
@@ -2604,7 +2604,7 @@ window.DB.generated = {
      "title": "The Smol Training Playbook",
      "desc_en": "The secrets to building world-class LLMs",
      "desc_he": "הסודות לבניית לימודי LLM ברמה עולמית",
-     "likes": 3553,
+     "likes": 3554,
      "link": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"
     },
     {
@@ -2618,7 +2618,7 @@ window.DB.generated = {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 564,
+     "likes": 565,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -2652,8 +2652,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T08:50:58+00:00",
-  "fetched_at": "2026-12-23T08:50:58+00:00"
+  "checked_at": "2026-12-23T09:17:42+00:00",
+  "fetched_at": "2026-12-23T09:17:42+00:00"
  },
  "abroad": {
   "data": {
@@ -2671,6 +2671,15 @@ window.DB.generated = {
      "title": "ארד: קוראת לכולנו להשמיע את קולנו נגד גזענות",
      "link": "https://www.one.co.il/Article/542524.html?ref=rss",
      "date": "2026-12-23T06:43:00+00:00",
+     "source": "ONE",
+     "players": [
+      "עופרי ארד"
+     ]
+    },
+    {
+     "title": "יעל ארד בטורניר התרמה: \"לכל אחד יש מוגבלות\"",
+     "link": "https://www.one.co.il/Article/542502.html?ref=rss",
+     "date": "2026-12-22T18:59:00+00:00",
      "source": "ONE",
      "players": [
       "עופרי ארד"
@@ -2783,15 +2792,6 @@ window.DB.generated = {
      "players": [
       "דני אבדיה",
       "דני וולף"
-     ]
-    },
-    {
-     "title": "\"הכימיה עוד לא שם\": אבדיה ומוראנט דורכים זה לזה על הרגליים?",
-     "link": "https://sports.walla.co.il/item/3880170",
-     "date": "2026-12-21T07:02:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "דני אבדיה"
      ]
     }
    ],
@@ -2995,8 +2995,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-23T08:50:54+00:00",
-  "fetched_at": "2026-12-23T08:50:54+00:00"
+  "checked_at": "2026-12-23T09:17:38+00:00",
+  "fetched_at": "2026-12-23T09:17:38+00:00"
  },
  "idf": {
   "data": [
@@ -3027,98 +3027,98 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T08:50:54+00:00",
-  "fetched_at": "2026-12-23T08:50:54+00:00"
+  "checked_at": "2026-12-23T09:17:39+00:00",
+  "fetched_at": "2026-12-23T09:17:39+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-23T08:35:00+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "newest": "2026-12-23T09:04:00+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-23T08:15:00+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "newest": "2026-12-23T08:35:00+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-23T08:15:00+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-23T06:43:00+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-23T09:58:00+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-23T09:26:00+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-23T08:44:00+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "newest": "2026-12-23T09:04:00+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-22T18:49:23+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-22T14:02:46+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-23T08:32:10+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "newest": "2026-12-23T09:00:29+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-23T07:00:00+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "newest": "2026-12-23T09:00:00+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-22T12:08:03+00:00",
-    "seen_at": "2026-12-23T08:51:01+00:00",
+    "seen_at": "2026-12-23T09:17:47+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-23T08:51:01+00:00"
+  "checked_at": "2026-12-23T09:17:47+00:00"
  },
  "health_news": {
   "data": [
@@ -3274,7 +3274,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T08:50:55+00:00",
-  "fetched_at": "2026-12-23T08:50:55+00:00"
+  "checked_at": "2026-12-23T09:17:39+00:00",
+  "fetched_at": "2026-12-23T09:17:39+00:00"
  }
 };
