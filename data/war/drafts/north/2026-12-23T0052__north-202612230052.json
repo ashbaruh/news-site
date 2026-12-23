@@ -1,0 +1,251 @@
+{
+ "status": "draft",
+ "received_sha256_12": "a09f07215c6a",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "verified": 1,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-23T00:52:52+00:00",
+  "window": {
+   "from": "2026-12-22T00:52:52+00:00",
+   "to": "2026-12-23T00:52:52+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612230052"
+  },
+  "summary": "בזירה הצפונית מתנהל שילוב של מגעים מדיניים בינלאומיים (כגון פגישות טראמפ עם הנהגת ישראל וביקור מקרון בלבנון) לצד הפרות הפסקת אש ותקיפות אוויריות ממוקדות של צה\"ל בדרום לבנון. בסוריה, המשטר ממשיך בצעדי התארגנות פנימיים ושינויים משפטיים לצד מבצעי אכיפת חוק מקומיים, תוך דיונים על גבול רמת הגולן והסכמי הפרדת הכוחות.",
+  "fronts": [
+   {
+    "name": "החזית הלבנונית",
+    "status": "פעילה עם תקיפות אוויריות והפרות הפסקת אש"
+   },
+   {
+    "name": "החזית הסורית",
+    "status": "יציבה יחסית סביב קו הגבול, לצד שינויים מנהליים ומשפטיים של המשטר"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12230052-01",
+    "title": "תקיפות אוויריות בדרום לבנון",
+    "summary": "חיל האוויר הישראלי ביצע תקיפות בנפת בינת ג'ובייל ובמספר מוקדים בדרום לבנון.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T17:02:11+00:00",
+    "last_update_at": "2026-12-22T21:50:47+00:00",
+    "what_is_not_verified": "היקף הנזק המלא והנפגעים אינם מאומתים במלואם בכל המוקדים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_f80536601be51f1e",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-drones-hit-homes-in-southern-lebanon-as-warplanes-strike-bint-jbeil-district/4167896",
+      "published_at": "2026-12-22T21:50:47+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_f80536601be51f1e",
+      "url": "https://english.almanar.com.lb/article/166427/",
+      "published_at": "2026-12-22T18:38:28+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_0b5ef3b89c61863d",
+      "url": "https://english.almanar.com.lb/article/166357/",
+      "published_at": "2026-12-22T17:02:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בינת ג'ובייל, לבנון",
+      "lat": 33.1195,
+      "lon": 35.4328
+     },
+     {
+      "name": "עייתארון, לבנון",
+      "lat": 33.1164,
+      "lon": 35.4715
+     },
+     {
+      "name": "רשף, לבנון",
+      "lat": 33.1442,
+      "lon": 35.3611
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12230052-02",
+    "title": "הפגנות בביירות נגד שגריר ארה\"ב וצעדי הממשלה",
+    "summary": "התקיימו הפגנות בביירות הדורשות את גירוש שגריר ארה\"ב ומחות על צעדי הממשלה נגד ההתנגדות.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T17:31:43+00:00",
+    "last_update_at": "2026-12-22T17:31:43+00:00",
+    "what_is_not_verified": "מספר המשתתפים המדויק לא אומת ממקור ניטרלי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_7a93b7a0b3908504",
+      "url": "https://english.almanar.com.lb/article/166372/",
+      "published_at": "2026-12-22T17:31:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12230052-03",
+    "title": "הנחיית משרד המשפטים בסוריה להפסקת יישום חוק הטרור",
+    "summary": "משרד המשפטים בסוריה הורה לכל הערכאות להפסיק ליישום חוק הטרור על מעשים שבוצעו לאחר ינואר 2025.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T16:52:15+00:00",
+    "last_update_at": "2026-12-22T16:52:15+00:00",
+    "what_is_not_verified": "לא מאומת האם כל בתי המשפט יישמו את ההנחיה במלואה בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_b58c2ce6350dc818",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syrias-justice-ministry-directs-courts-to-stop-applying-anti-terrorism-law/",
+      "published_at": "2026-12-22T16:52:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12230052-04",
+    "title": "מבצעי ביטחון נגד סחר בסמים וכנופיות באל-חצכה",
+    "summary": "כוחות הביטחון הפנימי בסוריה ביצעו פעולות אכיפה נגד סוחרי סמים וכנופיות גניבה במחוז אל-חצכה.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T18:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T18:00:00+00:00",
+    "last_update_at": "2026-12-22T18:00:00+00:00",
+    "what_is_not_verified": "היקף ההצלחה המבצעית לטווח הארוך אינו מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_3fb89aee63e85a12",
+      "url": "https://english.enabbaladi.net/archives/2026/12/security-operations-target-drug-traffickers-and-robbery-gangs-in-syrias-al-hasakah/",
+      "published_at": "2026-12-22T18:00:00+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "ההיתכנות המדויקת של נסיגה ישראלית מלאה מהשטחים בסוריה או מלבנון",
+   "לוחות הזמנים המדויקים לנסיגת כוחות יוניפי\"ל ופריסת צבא לבנון",
+   "מידת היציבות והאמינות של משטר א-שרע ומשטר אל-ג'ולאני לפי מערכת הביטחון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3508,
+    "unit": "ILS",
+    "change_pct": 0.78,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-22T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "המשך סיכול ממוקד בעת הצורך",
+     "דרישה לפירוז חמאס"
+    ],
+    "inferred": [
+     "שמירת חופש פעולה אווירי וקרקעי באזורי החיץ בסוריה ובלבנון",
+     "בחינת פשרות אפשריות בהתאם לאינטרסים ביטחוניים מול השלטון החדש בסוריה"
+    ],
+    "forecast": [
+     "שמירת כוננות גבוהה בגבול סוריה ולבנון",
+     "המשך תקיפות ממוקדות בע הפרה"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "הגנה על קיומו ועל נשק ההתנגדות בלבנון",
+     "דרישה לגירוש שגריר ארה\"ב בטענה להתערבות פוליטית"
+    ],
+    "inferred": [
+     "ניסיון לבלום צעדים משפטיים ושלטוניים לבנוניים נגד כוחו הצבאי"
+    ],
+    "forecast": [
+     "המשך הפגנות ומאבק פוליטי פנימי בלבנון נגד צעדי הממשלה"
+    ]
+   },
+   {
+    "actor": "צרפת",
+    "declared": [
+     "תמיכה בריבונות לבנון ובשיקומה",
+     "מניעת וואקום ביטחוני לאחר סיום מנדט יוניפי\"ל"
+    ],
+    "inferred": [
+     "רצון לייצר נוכחות רב-לאומית חלופית או מדורגת בדרום לבנון"
+    ],
+    "forecast": [
+     "המשך מעורבות דיפלומטית מול ישראל ולבנון להסדרת מתווה ביטחוני"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/166372/",
+    "accessed_at": "2026-12-23T00:52:52+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/israeli-drones-hit-homes-in-southern-lebanon-as-warplanes-strike-bint-jbeil-district/4167896",
+    "accessed_at": "2026-12-23T00:52:52+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/security-operations-target-drug-traffickers-and-robbery-gangs-in-syrias-al-hasakah/",
+    "accessed_at": "2026-12-23T00:52:52+00:00"
+   }
+  ]
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "status": "draft",
+ "received_sha256_12": "027fcabefbdc",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 2,
+   "initial": 1,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-23T00:43:13+00:00",
+  "window": {
+   "from": "2026-12-22T00:43:13+00:00",
+   "to": "2026-12-23T00:43:13+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612230043"
+  },
+  "summary": "הלחימה בתימן ובחזית מול סעודיה מתאפיינת בהסלמה משמעותית וחילופי תקיפות כמעט יומיות, לאחר קריסת הפפיונים הקודמים והשתלטות החות'ים על אזורים אסטרטגיים. סעודיה פועלת לשדרג את יכולות ההגנה האווירית שלה בעזרת ארה\"ב, בעוד ארגונים בינלאומיים מתריעים מפני משבר הומניטרי חמור ועקירת מאות אלפים.",
+  "fronts": [
+   {
+    "name": "חזית תימן הפנימית",
+    "status": "פעילה ומתאפיינת בלחימה קרקעית, תקיפות אוויריות ומשבר הומניטרי קשה"
+   },
+   {
+    "name": "החזית מול סעודיה",
+    "status": "פעילה עם שיגורי טילים וכטב\"מים מצד החות'ים ותקיפות תגובה"
+   },
+   {
+    "name": "מרחב הים האדום ובאב אל-מנדב",
+    "status": "אזור חיכוך אסטרטגי לאחר התקדמות החות'ים בספטמבר"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12230043-01",
+    "title": "תקיפה במחנה עקורים בסנעא והאשמות הדדיות",
+    "summary": "התקפה במחנה עקורים בסנעא הביאה לנפגעים, כאשר החות'ים מאשימים את סעודיה והממשלה מטילה את האחריות על טיל בליסטי חות'י.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T15:37:51+00:00",
+    "last_update_at": "2026-12-22T17:11:51+00:00",
+    "what_is_not_verified": "הזהות המדויקת של האחראי לתקיפה על המחנה אינה מאומתת נוכח גרסאות סותרות של הצדדים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T17:11:51+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
+      "published_at": "2026-12-22T15:46:30+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israels-eisenkot-meets-trump-first-talks",
+      "published_at": "2026-12-22T15:37:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12230043-02",
+    "title": "יירוט כטב\"ם וטיל שייט לעבר מערב סעודיה",
+    "summary": "כוחות הקאפלה (הקואליציה) יירטו והשמידו כטב\"ם וטיל שייט שנורו מצד מיליציית החות'ים לעבר מערב סעודיה.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T23:36:32+00:00",
+    "last_update_at": "2026-12-22T23:36:32+00:00",
+    "what_is_not_verified": "לא צוינו פרטים מלאים על נזק מעבר להשמדת הכלים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_f1009439c8dbce15",
+      "url": "https://www.sabanew.net/viewstory/158237",
+      "published_at": "2026-12-22T23:36:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מערב סעודיה",
+      "lat": 6.9117,
+      "lon": 79.8688
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12230043-03",
+    "title": "פגיעה באזרחים במחוז תעז",
+    "summary": "דווח על תקיפות ומעשי פגיעה באזרחים ובאישה שניסתה לאסוף גופות בבתי קברות/כפרים במחוז תעז.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T16:34:51+00:00",
+    "last_update_at": "2026-12-22T17:03:38+00:00",
+    "what_is_not_verified": "פרטי הנפגעים המדויקים והזהות של כלל המעורבים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-condemns-houthi-attacks-taiz-governorate",
+      "published_at": "2026-12-22T17:03:38+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158224",
+      "published_at": "2026-12-22T16:34:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12230043-04",
+    "title": "אישור עסקת נשק אמריקאית לסעודיה",
+    "summary": "מחלקת המדינה האמריקאית הודיעה על אישור מכירת מערכת התרעה מפני טילים בליסטיים ומערכות תקשורת סעודיות בשווי 12 מיליארד דולר.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T08:29:09+00:00",
+    "last_update_at": "2026-12-22T20:04:36+00:00",
+    "what_is_not_verified": "מועד אספקה מדויק טרם נקבע סופית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_fd88c40d7a846066",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
+      "published_at": "2026-12-22T20:04:36+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_c0fdfaf2f4300e2f",
+      "url": "https://www.newarab.com/news/us-approves-12bn-saudi-missile-warning-system-sale",
+      "published_at": "2026-12-22T08:29:09+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים המדויק במחנה העקורים בסנעא שנוי במחלוקת בין הצדדים",
+   "היקף הנזק המלא מן היירוטים במערב סעודיה"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3508,
+    "unit": "ILS",
+    "change_pct": 0.78,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-22T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "תגובה על תקיפות נגד מחנות עקורים ואוכלוסייה",
+     "המשך פעולות מול סעודיה"
+    ],
+    "inferred": [
+     "ביסוס שליטה בנתיבי הסחר הימיים באזור באב אל-מנדב",
+     "הרחבת הלחץ הצבאי על הממשלה המוכרת ועל סעודיה"
+    ],
+    "forecast": [
+     "המשך שיגורים לעבר יעדים בסעודיה",
+     "ניסיונות נוספים לאתגר את חופש השיט באזור"
+    ]
+   },
+   {
+    "actor": "סעודיה והקואליציה",
+    "declared": [
+     "הגנה על שטחי הממלכה ותשתיותיה",
+     "בלימת התקפות החות'ים"
+    ],
+    "inferred": [
+     "התעצמות והיערכות מחדש באמצעות רכש הגנתי מתקדם מארה\"ב",
+     "שמירת יכולת תגובה אווירית בתימן"
+    ],
+    "forecast": [
+     "הטמעת מערכות ההתרעה החדשות",
+     "המשך התקיפות האוויריות נגד מעוזי החות'ים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
+    "accessed_at": "2026-12-23T00:43:13+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-23T00:43:13+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
+    "accessed_at": "2026-12-23T00:43:13+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/us-approves-12bn-saudi-missile-warning-system-sale",
+    "accessed_at": "2026-12-23T00:43:13+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158224",
+    "accessed_at": "2026-12-23T00:43:13+00:00"
+   }
+  ]
+ }
+}

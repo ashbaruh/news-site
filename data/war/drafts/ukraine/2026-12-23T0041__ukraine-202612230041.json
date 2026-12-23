@@ -1,0 +1,484 @@
+{
+ "status": "draft",
+ "received_sha256_12": "b65ab046058c",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "shared_root": 5,
+   "initial": 4,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-23T00:41:47+00:00",
+  "window": {
+   "from": "2026-12-22T00:41:47+00:00",
+   "to": "2026-12-23T00:41:47+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612230041"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה מתאפיינת בלחץ התקפי מוגבר של הצבא הרוסי על ערי מפתח ותשתיות אסטרטגיות, בדגש על ניסיון לפגוע ברציפות התחבורתית בזפוריז'יה ותקיפות בבירה קייב. במקביל, כוחות אוקראינה מפעילים יכולות פגיעה חדשות בעומק באמצעות טילים בליסטיים מפיתוח מקומי וממשיכים בבלימת התקפות בגזרת פוקרובסק. ברקע מתנהלים מגעים לחילופי שבויים וסבבי שיחות נוספים, לצד מחלוקות סביב אספקת מטוסי קרב מערביים וביטחון השיט בים השחור.",
+  "fronts": [
+   {
+    "name": "זפוריז'יה",
+    "status": "תקיפות אוויריות ממוקדות על גשרים ותשתיות אזרחיות במטרה לנתק את חלקי העיר"
+   },
+   {
+    "name": "פוקרובסק",
+    "status": "קרבות עצימים לאורך קו המגע עם אבדות לכוחות התוקפים"
+   },
+   {
+    "name": "קייב",
+    "status": "פגיעות של כטב\"מים וטילים במבני מגורים ושיבושי חשמל"
+   },
+   {
+    "name": "חרקוב (איזיום)",
+    "status": "הפצצות של פצצות דואות על ריכוזי אוכלוסייה והשמדת רק\"ם"
+   },
+   {
+    "name": "הים השחור",
+    "status": "פגיעה בנתיבי שיט מסחריים ותגבור מערכי יירוט ברומניה"
+   },
+   {
+    "name": "דונצק",
+    "status": "המשך ירי הדדי ופינוי של עשרות אלפי תושבים מאזורי הלחימה"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12230041-01",
+    "title": "תקיפות והרס גשרים בזפוריז'יה",
+    "summary": "מתקפות רוסיות כבדות פגעו בעיר זפוריז'יה, גרמו להרוגים ולפצועים, והביאו להשבתת גשרים על נהר הדנייפרו באופן שמאיים לפצל את תפקוד העיר לשני חלקים נפרדים.",
+    "axis": "זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T13:42:12+00:00",
+    "last_update_at": "2026-12-22T21:33:45+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק ומידת הנזק הסופית לגשרים שונים בעיר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "published_at": "2026-12-22T21:33:45+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2239669",
+      "published_at": "2026-12-22T20:51:53+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4198038-russian-strikes-on-zaporizhzhia-leave-six-dead-nine-injured.html",
+      "published_at": "2026-12-22T20:31:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4198036-russian-fpv-drone-strike-on-zaporizhzhia-apartment-kills-55yearold-woman.html",
+      "published_at": "2026-12-22T20:17:08+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068927/",
+      "published_at": "2026-12-22T17:41:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves",
+      "published_at": "2026-12-22T13:42:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12230041-02",
+    "title": "פגיעות כטב\"מים וטילים בבירה קייב",
+    "summary": "מתקפות רוסיות על מתחמי מגורים במספר רבעים בקייב הובילו לנפגעים, שריפות, ונזק למבנים ולתשתיות אנרגיה.",
+    "axis": "קייב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T18:52:00+00:00",
+    "last_update_at": "2026-12-22T21:20:00+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק בין המקורות השונים (הרוג אחד ו-14 פצועים מול דיווחים ראשוניים על שלושה פצועים).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+      "published_at": "2026-12-22T21:20:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068962/",
+      "published_at": "2026-12-22T18:52:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12230041-03",
+    "title": "שימוש מבצעי ראשון בטיל בליסטי מפיתוח אוקראיני",
+    "summary": "הנהגת אוקראינה הודיעה על שיגור ופגיעה מוצלחת של טיל בליסטי חדש מתוצרת מקומית לעבר מטרה צבאית רוסית.",
+    "axis": "העורף הרוסי / שטח הלחימה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T19:08:18+00:00",
+    "last_update_at": "2026-12-22T22:53:52+00:00",
+    "what_is_not_verified": "היעד המדויק שנפגע ותוצאות הפגיעה בפועל בשטח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50658",
+      "published_at": "2026-12-22T22:53:52+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T21:32:03+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T20:04:03+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense/",
+      "published_at": "2026-12-22T19:08:18+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12230041-04",
+    "title": "קרבות עזים בגזרת פוקרובסק",
+    "summary": "עשרות עימותים חמושים התרחשו לאורך קו המגע, כאשר מוקד הלחימה העיקרי נרשם בגזרת פוקרובסק עם אבדות לכוחות הרוסיים.",
+    "axis": "פוקרובסק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T22:03:00+00:00",
+    "last_update_at": "2026-12-22T22:03:00+00:00",
+    "what_is_not_verified": "היקף הנפגעים והאבדות של שני הצדדים בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4198042-war-update-88-clashes-along-front-line-35-russian-troops-killed-in-pokrovsk-sector.html",
+      "published_at": "2026-12-22T22:03:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פוקרובסק, אוקראינה",
+      "lat": 48.2771,
+      "lon": 37.1772
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12230041-05",
+    "title": "הפצצה אווירית רוסית באיזיום",
+    "summary": "פצצות דואות פגעו באזור מגורים בעיר איזיום שבמחוז חרקוב וגרמו למותו של אדם אחד ולשריפות רחבות היקף.",
+    "axis": "חרקוב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T19:15:00+00:00",
+    "last_update_at": "2026-12-22T19:15:00+00:00",
+    "what_is_not_verified": "זהות הקורבן ומידת הפגיעה המלאה בתשתיות נוספות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068989/",
+      "published_at": "2026-12-22T19:15:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "איזיום, אוקראינה",
+      "lat": 49.1913,
+      "lon": 37.2784
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12230041-06",
+    "title": "הכחשה איטלקית להעברת מטוסי יורופייטר",
+    "summary": "משרד ההגנה האיטלקי דחה בתוקף דיווחים בתקשורת לפיהם חבילת הסיוע הצבאי החדשה של רומא כוללת 12 מטוסי קרב מסוג יורופייטר.",
+    "axis": "סיוע צבאי בין-לאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T18:41:00+00:00",
+    "last_update_at": "2026-12-22T20:38:36+00:00",
+    "what_is_not_verified": "הרכב חבילת הסיוע האיטלקית המדויק, המסווג לפי משרד ההגנה האיטלקי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_d300d5bdd6989024",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22121053",
+      "published_at": "2026-12-22T20:38:36+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_d300d5bdd6989024",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068987/",
+      "published_at": "2026-12-22T18:41:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12230041-07",
+    "title": "מגעים לקראת סבב שיחות משולש וחילופי שבויים",
+    "summary": "דובר הקרמלין ציין כי רוסיה ואוקראינה פועלות לעריכת חילופי שבויים נוספים, וכי צפוי סבב שיחות תלת-צדדי לאחר חגיגות השנה החדשה.",
+    "axis": "משא ומתן ודיפלומטיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T18:57:05+00:00",
+    "last_update_at": "2026-12-22T19:13:54+00:00",
+    "what_is_not_verified": "זהות הצדדים הנוספים בשיחות התלת-צדדיות ומועדי הביצוע של חילופי השבויים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2239647",
+      "published_at": "2026-12-22T19:13:54+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2239641",
+      "published_at": "2026-12-22T18:57:05+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12230041-08",
+    "title": "העברת ציוד נאט\"ו ליירוט כטב\"מים לרומניה",
+    "summary": "בעלות ברית בנאט\"ו העבירו לרומניה מערכות חסימה ויירוט כטב\"מים בעקבות תקיפות על ספינות מסחר הפועלות באזור הים השחור.",
+    "axis": "הים השחור",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T15:20:44+00:00",
+    "last_update_at": "2026-12-22T15:20:44+00:00",
+    "what_is_not_verified": "פירוט הדגמים המדויקים של הציוד שנמסר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount",
+      "published_at": "2026-12-22T15:20:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סולינה, רומניה",
+      "lat": 45.1558,
+      "lon": 29.655
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12230041-09",
+    "title": "שינויי מינויים בצמרת הדיפלומטית האוקראינית",
+    "summary": "הנשיא זלנסקי מינה שגרירים חדשים לבריטניה ולארצות הברית בעקבות התפטרותו של ולרי זלוז'ני בלונדון ועזיבת השגרירה הקודמת בוושינגטון.",
+    "axis": "מדיניות חוץ אוקראינית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T15:41:44+00:00",
+    "last_update_at": "2026-12-22T15:41:44+00:00",
+    "what_is_not_verified": "הסיבות הפוליטיות המדויקות מאחורי התפטרותו של זלוז'ני, המוזכרות מפי יועצו בלבד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/22/zelensky-names-ukraine-s-current-ambassador-to-denmark-as-replacement-for-zaluzhnyi-in-london",
+      "published_at": "2026-12-22T15:41:44+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12230041-10",
+    "title": "שילוב מודול ניהול מטרות דיגיטלי בצבא אוקראינה",
+    "summary": "המטכ\"ל האוקראיני מטמיע את מודול טארגט-האב במערכת הלחימה דלתא במטרה לחבר גורמי מודיעין, כטב\"מים וארטילריה בסביבה דיגיטלית אחידה.",
+    "axis": "טכנולוגיה צבאית ופיקוד",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-22T12:10:49+00:00",
+    "last_update_at": "2026-12-22T12:10:49+00:00",
+    "what_is_not_verified": "מידת השלמת ההטמעה בכלל הקורפוסים טרם יעד הסיום המתוכנן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50644",
+      "published_at": "2026-12-22T12:10:49+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת הדיווח האיטלקי על אספקת מטוסי יורופייטר, אשר הוכחשה רשמית על ידי רומא",
+   "היקף האבדות וההרוגים המדויק בצבא הרוסי מתחילת המלחמה",
+   "פרטי וטיב היעד שהותקף על ידי הטיל הבליסטי האוקראיני החדש",
+   "החשד בדבר מעורבות רוסית בפיצוץ מפעל חומרי הנפץ בסרביה",
+   "טענות המטכ\"ל הרוסי בדבר הגעה למבואות המידיים של זפוריז'יה"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.069,
+    "unit": "USD",
+    "change_pct": -0.16,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-22T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "קיום שיחות תלת-צדדיות לאחר השנה החדשה והמשך קידום עסקאות חילופי שבויים",
+     "פגיעה במטרות ובתשתיות של הצד האוקראיני כחלק מהמערכה הצבאית"
+    ],
+    "inferred": [
+     "ביתור העיר זפוריז'יה באמצעות הרס המעברים על נהר הדנייפרו לשם שיבוש הלוגיסטיקה האוקראינית",
+     "הפעלת לחץ מרבי על מרכזי אוכלוסייה לקראת הפוגות אפשריות כדי לשפר עמדות מיקוח"
+    ],
+    "forecast": [
+     "המשך ריכוז מאמצי אש על גשרים ומתקני אנרגיה בערים סמוכות לחזית",
+     "שמירה על קצב לחימה גבוה עד לבירור מסגרת השיחות הדיפלומטיות הבאה"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "השגת מערכות הגנה אווירית נוספות ומטוסי קרב מתקדמים דרך שיחות עם הממשל האמריקאי",
+     "פיתוח ושימוש ביכולות ייצור נשק עצמאיות, לרבות טילים בליסטיים ארוכי טווח",
+     "אי-הסכמה להסדרים ביטחוניים אירופיים כל עוד נמשכת התוקפנות הרוסית"
+    ],
+    "inferred": [
+     "שימור רציפות השליטה האזרחית והצבאית בזפוריז'יה חרף הפגיעה במעברי הנהר",
+     "ייעול ודיגיטציה של תהליך סגירת מעגלי האש בחזית המזרחית באמצעות מערכות דיגיטליות"
+    ],
+    "forecast": [
+     "הגברת מאמצי המיגון האווירי סביב מוקדי שלד תחבורתיים ותשתיות קריטיות",
+     "הרחבת השימוש בטילים בליסטיים מתוצרת עצמית לפגיעה בעומק הלוגיסטיקה הרוסית"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-23T00:41:47+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+    "accessed_at": "2026-12-23T00:41:47+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22121053",
+    "accessed_at": "2026-12-23T00:41:47+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense/",
+    "accessed_at": "2026-12-23T00:41:47+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/22/zelensky-names-ukraine-s-current-ambassador-to-denmark-as-replacement-for-zaluzhnyi-in-london",
+    "accessed_at": "2026-12-23T00:41:47+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068987/",
+    "accessed_at": "2026-12-23T00:41:47+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2239641",
+    "accessed_at": "2026-12-23T00:41:47+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50644",
+    "accessed_at": "2026-12-23T00:41:47+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4198042-war-update-88-clashes-along-front-line-35-russian-troops-killed-in-pokrovsk-sector.html",
+    "accessed_at": "2026-12-23T00:41:47+00:00"
+   }
+  ]
+ }
+}
