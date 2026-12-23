@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-23T09:17:32+00:00",
-  "fetched_at": "2026-12-23T09:17:32+00:00"
+  "checked_at": "2026-12-23T10:17:23+00:00",
+  "fetched_at": "2026-12-23T10:17:23+00:00"
  },
  "animals": {
   "data": [
@@ -42,8 +42,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T09:17:44+00:00",
-  "fetched_at": "2026-12-23T09:17:44+00:00"
+  "checked_at": "2026-12-23T10:17:34+00:00",
+  "fetched_at": "2026-12-23T10:17:34+00:00"
  },
  "av_en": {
   "data": [
@@ -77,10 +77,10 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T09:17:47+00:00",
-  "fetched_at": "2026-12-23T09:17:47+00:00"
+  "checked_at": "2026-12-23T10:17:36+00:00",
+  "fetched_at": "2026-12-23T10:17:36+00:00"
  },
- "generated_at": "2026-12-23T09:17:47+00:00",
+ "generated_at": "2026-12-23T10:17:36+00:00",
  "globes": {
   "data": {
    "top": [
@@ -90,21 +90,26 @@
      "date": "2026-12-23T08:06:00+00:00"
     },
     {
-     "title": "לבנון: תומכי חיזבאללה הבעירו צמיגים וחסמו הבוקר כבישים בביירות",
+     "title": "אש בביירות: נחסמו הדרכים לעיר, ישראל מאיימת להתערב",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568643",
-     "date": "2026-12-23T06:16:00+00:00"
+     "date": "2026-12-23T09:21:00+00:00"
     }
    ],
    "market": [
     {
-     "title": "עליות בתל אביב; מניות הקלינטק והביטוח מטפסות, קמטק ונובה יורדות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568603",
-     "date": "2026-12-23T08:35:00+00:00"
+     "title": "העמלה הנסתרת למוסדיים: כמה עולה להנפיק אג\"ח בת\"א ומי מרוויחים מכך",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568557",
+     "date": "2026-12-23T10:01:00+00:00"
     },
     {
      "title": "עליות שערים באירופה; בוול סטריט מצפים בדריכות לנתוני האינפלציה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568638",
-     "date": "2026-12-23T08:15:00+00:00"
+     "date": "2026-12-23T09:30:00+00:00"
+    },
+    {
+     "title": "עליות בתל אביב; מניות הקלינטק והביטוח מטפסות, קמטק ונובה יורדות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568603",
+     "date": "2026-12-23T09:20:00+00:00"
     },
     {
      "title": "השורה התחתונה מפלורידה: לישראל חסרים מיליארדים",
@@ -215,17 +220,12 @@
      "title": "עם תשואה של 260%: המניה ששינתה את פני השוק",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568394",
      "date": "2026-12-22T04:08:00+00:00"
-    },
-    {
-     "title": "השנה שמשקיעי אנבידיה היו שמחים לשכוח",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568419",
-     "date": "2026-12-22T04:05:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T09:17:33+00:00",
-  "fetched_at": "2026-12-23T09:17:33+00:00"
+  "checked_at": "2026-12-23T10:17:24+00:00",
+  "fetched_at": "2026-12-23T10:17:24+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T09:17:34+00:00",
-  "fetched_at": "2026-12-23T09:17:34+00:00"
+  "checked_at": "2026-12-23T10:17:25+00:00",
+  "fetched_at": "2026-12-23T10:17:25+00:00"
  },
  "tv": {
   "data": [
@@ -2345,8 +2345,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T09:17:35+00:00",
-  "fetched_at": "2026-12-23T09:17:35+00:00"
+  "checked_at": "2026-12-23T10:17:26+00:00",
+  "fetched_at": "2026-12-23T10:17:26+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2549,8 +2549,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T09:17:35+00:00",
-  "fetched_at": "2026-12-23T09:17:35+00:00"
+  "checked_at": "2026-12-23T10:17:26+00:00",
+  "fetched_at": "2026-12-23T10:17:26+00:00"
  },
  "ai": {
   "data": {
@@ -2566,29 +2566,30 @@
     },
     {
      "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/the-ai-advantage-nice-meetup/",
-     "date": "2026-12-23T09:00:29+00:00",
+     "link": "https://www.geektime.co.il/google-deletes-cloud-blog-post-ai-search-traffic-decline/",
+     "date": "2026-12-23T09:59:33+00:00",
      "launch": false,
-     "title": "מנהלי קהילות טכנולוגיה, בואו ללמוד איך עובדים עם AI בלי כל הסיסמאות מסביב"
+     "title": "גוגל הודתה בטעות ששיקרה על השפעות ה-AI. ואז מיהרה למחוק"
     }
    ],
    "candidates": 11,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 437,
+     "likes": 456,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 1015,
+     "likes": 1016,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2616,7 +2617,7 @@
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 565,
+     "likes": 567,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
@@ -2630,8 +2631,15 @@
      "title": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
      "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
      "desc_he": "הדגמה של אוסף ה-Qwen Image Edit LoRAs",
-     "likes": 81,
+     "likes": 82,
      "link": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental"
+    },
+    {
+     "title": "Qwen 2511 + Flux.2 Klein",
+     "desc_en": "Edit images with Qwen and enhance with FLUX.2 Klein",
+     "desc_he": "ערוך תמונות עם Qwen והגבר עם FLUX.2 Klein",
+     "likes": 554,
+     "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
     },
     {
      "title": "Wan2.2 14B Fast",
@@ -2639,19 +2647,12 @@
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
      "likes": 4064,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
-    },
-    {
-     "title": "Qwen 2511 + Flux.2 Klein",
-     "desc_en": "Edit images with Qwen and enhance with FLUX.2 Klein",
-     "desc_he": "ערוך תמונות עם Qwen והגבר עם FLUX.2 Klein",
-     "likes": 553,
-     "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T09:17:42+00:00",
-  "fetched_at": "2026-12-23T09:17:42+00:00"
+  "checked_at": "2026-12-23T10:17:34+00:00",
+  "fetched_at": "2026-12-23T10:17:34+00:00"
  },
  "abroad": {
   "data": {
@@ -2993,11 +2994,16 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-23T09:17:38+00:00",
-  "fetched_at": "2026-12-23T09:17:38+00:00"
+  "checked_at": "2026-12-23T10:17:30+00:00",
+  "fetched_at": "2026-12-23T10:17:30+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "עולים לצה\"ל: זינוק בגיוס מתנדבים מחו\"ל על רקע המלחמה והאנטישמיות | פרסום ראשון",
+    "link": "https://www.walla.co.il/news/military/383967214",
+    "date": "2026-12-23T09:44:43+00:00"
+   },
    {
     "title": "התקיפה שנבלמה והאזהרה מאלפי הרוגים: מה לא מספרים לנו על האיום האיראני?",
     "link": "https://www.walla.co.il/news/military/383967198",
@@ -3017,66 +3023,61 @@
     "title": "קרב הנרטיבים סביב התקיפה באיראן - כשהפוליטיקה מחלחלת לחדר המלחמה",
     "link": "https://www.walla.co.il/news/military/383967122",
     "date": "2026-12-21T21:50:55+00:00"
-   },
-   {
-    "title": "נתניהו טען שליברמן עודכן על פקודה לתקיפה באיראן: שר הביטחון האשים - וסתר את איזנקוט",
-    "link": "https://www.walla.co.il/news/military/383967113",
-    "date": "2026-12-21T19:10:07+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T09:17:39+00:00",
-  "fetched_at": "2026-12-23T09:17:39+00:00"
+  "checked_at": "2026-12-23T10:17:30+00:00",
+  "fetched_at": "2026-12-23T10:17:30+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-23T09:04:00+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "newest": "2026-12-23T10:01:00+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-23T08:35:00+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "newest": "2026-12-23T10:01:00+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-23T08:15:00+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "newest": "2026-12-23T09:30:00+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-23T06:43:00+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-23T09:58:00+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-23T09:26:00+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "newest": "2026-12-23T10:30:00+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-23T09:04:00+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "newest": "2026-12-23T09:54:00+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-22T18:49:23+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "newest": "2026-12-23T09:44:43+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3088,38 +3089,43 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-23T09:00:29+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "newest": "2026-12-23T09:59:33+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-23T09:00:00+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-22T12:08:03+00:00",
-    "seen_at": "2026-12-23T09:17:47+00:00",
+    "newest": "2026-12-23T10:03:00+00:00",
+    "seen_at": "2026-12-23T10:17:36+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-23T09:17:47+00:00"
+  "checked_at": "2026-12-23T10:17:36+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "מה קורה כשהרופא נותן ל־AI לכתוב את סיכום הביקור?",
+    "link": "https://www.walla.co.il/healthy/health-news/383967389",
+    "date": "2026-12-23T10:03:00+00:00"
+   },
    {
     "title": "נגיף קטלני ממשפחת הקורונה התגלה בסין - ולא ברור איך נדבקו החולים",
     "link": "https://www.walla.co.il/healthy/health-news/383967217",
@@ -3264,15 +3270,10 @@
     "title": "זה תלוי בכם: 2 הרגלים שאחראים לכ-50% ממקרי הסרטן שאפשר למנוע",
     "link": "https://www.walla.co.il/healthy/health-news/383964072",
     "date": "2026-12-02T07:55:09+00:00"
-   },
-   {
-    "title": "הנתון המזעזע שמערכת הבריאות חייבת להכיר על אנשים עם HIV",
-    "link": "https://www.walla.co.il/healthy/health-news/383964022",
-    "date": "2026-12-01T15:00:02+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T09:17:39+00:00",
-  "fetched_at": "2026-12-23T09:17:39+00:00"
+  "checked_at": "2026-12-23T10:17:31+00:00",
+  "fetched_at": "2026-12-23T10:17:31+00:00"
  }
 }
