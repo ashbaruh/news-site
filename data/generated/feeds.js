@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-23T11:17:25+00:00",
-  "fetched_at": "2026-12-23T11:17:25+00:00"
+  "checked_at": "2026-12-23T12:17:34+00:00",
+  "fetched_at": "2026-12-23T12:17:34+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,25 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T11:17:36+00:00",
-  "fetched_at": "2026-12-23T11:17:36+00:00"
+  "checked_at": "2026-12-23T12:17:46+00:00",
+  "fetched_at": "2026-12-23T12:17:46+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Samsung S90H 42-inch (QE42S90H)",
+    "title_he": "Samsung S90H 42 אינץ' (QE42S90H)",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-s90h-42-inch-qe42s90h",
+    "date": "2026-12-23T12:02:15+00:00"
+   },
+   {
+    "title_en": "Samsung Display unveils its biggest and brightest QD-OLED panels yet – and they’re coming sooner than you might expect",
+    "title_he": "Samsung Display חושפת את פאנלי ה-QD-OLED הגדולים והבהירים ביותר שלה עד כה – והם יגיעו מוקדם ממה שאתם עשויים לצפות",
+    "translated_by": "mymemory",
+    "link": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-display-unveils-its-biggest-and-brightest-qd-oled-panels-yet-and-theyre-coming-sooner-than-you-might-expect",
+    "date": "2026-12-23T11:49:39+00:00"
+   },
    {
     "title_en": "Sony’s revived Walkman headphones are more fashion statement than audio must-have, but I’m addicted to them",
     "title_he": "אוזניות הווקמן המחודשות של סוני הן יותר הצהרה אופנתית מאשר פריט חובה לאודיו, אבל התמכרתי אליהן",
@@ -62,42 +76,43 @@ window.DB.generated = {
     "translated_by": "mymemory",
     "link": "https://www.whathifi.com/tv-home-cinema/soundbars/it-turns-out-that-sonos-soundbars-do-have-movie-and-music-modes-its-just-that-you-cant-see-them",
     "date": "2026-12-23T09:00:00+00:00"
-   },
-   {
-    "title_en": "A huge change for hi-fi’s biggest show, fixing turntables, turning 50 and more – What Hi-Fi? reveals its 2026 highlights",
-    "title_he": "שינוי עצום בתערוכת האודיו-היי-פיי הגדולה ביותר, תיקון פטיפונים, חגיגת 50 שנה ועוד – What Hi-Fi? חושף את נקודות השיא של 2026",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/av/a-huge-change-for-hi-fis-biggest-show-fixing-turntables-turning-50-and-more-what-hi-fi-reveals-its-2026-highlights",
-    "date": "2026-12-23T07:00:00+00:00"
-   },
-   {
-    "title_en": "Samsung HW-Q1000J",
-    "title_he": null,
-    "translated_by": null,
-    "link": "https://www.whathifi.com/tv-home-cinema/soundbars/samsung-hw-q1000j",
-    "date": "2026-12-22T14:48:14+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T11:17:39+00:00",
-  "fetched_at": "2026-12-23T11:17:39+00:00"
+  "checked_at": "2026-12-23T12:17:49+00:00",
+  "fetched_at": "2026-12-23T12:17:49+00:00"
  },
- "generated_at": "2026-12-23T11:17:39+00:00",
+ "generated_at": "2026-12-23T12:17:49+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "מרוץ ה־AI מטלטל גם את שוק האג\"ח: גל גיוסי חוב ענק בדרך ב־2027",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568551",
-     "date": "2026-12-23T10:47:00+00:00"
+     "title": "ב־260 מיליון שקל: אלה החברות שיקימו את מרכז המחשוב הקוונטי הלאומי",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568696",
+     "date": "2026-12-23T11:56:00+00:00"
     },
     {
      "title": "אש בביירות: נחסמו הדרכים לעיר, ישראל מאיימת להתערב",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568643",
-     "date": "2026-12-23T10:28:00+00:00"
+     "date": "2026-12-23T12:02:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "עליות שערים באירופה; בוול סטריט מצפים בדריכות לנתוני האינפלציה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568638",
+     "date": "2026-12-23T11:55:00+00:00"
+    },
+    {
+     "title": "עליות בתל אביב בהובלת מניות הבנייה; קמטק ונובה יורדות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568603",
+     "date": "2026-12-23T11:20:00+00:00"
+    },
+    {
+     "title": "הכפילה את השווי ל-2 מיליארד דולר: מה הקפיץ את מניית הסייבר של רועי זיסאפל",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568555",
+     "date": "2026-12-23T11:07:00+00:00"
+    },
     {
      "title": "כל ההכנסות של איראן מהנפט הלכו לצבא, ולאזרחים לא נשאר",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568680",
@@ -109,19 +124,9 @@ window.DB.generated = {
      "date": "2026-12-23T10:47:00+00:00"
     },
     {
-     "title": "עליות בתל אביב; מניות הקלינטק והביטוח מטפסות, קמטק ונובה יורדות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568603",
-     "date": "2026-12-23T10:25:00+00:00"
-    },
-    {
      "title": "העמלה הנסתרת למוסדיים: כמה עולה להנפיק אג\"ח בת\"א ומי מרוויחים מכך",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568557",
      "date": "2026-12-23T10:01:00+00:00"
-    },
-    {
-     "title": "עליות שערים באירופה; בוול סטריט מצפים בדריכות לנתוני האינפלציה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568638",
-     "date": "2026-12-23T09:30:00+00:00"
     },
     {
      "title": "השורה התחתונה מפלורידה: לישראל חסרים מיליארדים",
@@ -129,7 +134,7 @@ window.DB.generated = {
      "date": "2026-12-23T08:06:00+00:00"
     },
     {
-     "title": "קבוצת לוזון מכניסה שותף בקוהאן פרופרטיס לפי שווי של 36 מיליון דולר",
+     "title": "סיבוב מהיר בארה\"ב צפוי להניב לעמוס לוזון רווח של עשרות מיליוני שקלים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568659",
      "date": "2026-12-23T07:21:00+00:00"
     },
@@ -214,11 +219,6 @@ window.DB.generated = {
      "date": "2026-12-22T10:10:00+00:00"
     },
     {
-     "title": "האוצר צופה צמיחה של 6.3% ב-2027 ומעלה את תחזית ההכנסות ב-24 מיליארד שקל",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568466",
-     "date": "2026-12-22T09:57:00+00:00"
-    },
-    {
      "title": "החברה שחתמה על \"חוזה לכל החיים\" וביטלה אותו כעבור פחות מארבע שנים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568439",
      "date": "2026-12-22T05:07:00+00:00"
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T11:17:26+00:00",
-  "fetched_at": "2026-12-23T11:17:26+00:00"
+  "checked_at": "2026-12-23T12:17:36+00:00",
+  "fetched_at": "2026-12-23T12:17:36+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T11:17:27+00:00",
-  "fetched_at": "2026-12-23T11:17:27+00:00"
+  "checked_at": "2026-12-23T12:17:37+00:00",
+  "fetched_at": "2026-12-23T12:17:37+00:00"
  },
  "tv": {
   "data": [
@@ -2347,8 +2347,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T11:17:28+00:00",
-  "fetched_at": "2026-12-23T11:17:28+00:00"
+  "checked_at": "2026-12-23T12:17:38+00:00",
+  "fetched_at": "2026-12-23T12:17:38+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2551,8 +2551,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T11:17:28+00:00",
-  "fetched_at": "2026-12-23T11:17:28+00:00"
+  "checked_at": "2026-12-23T12:17:38+00:00",
+  "fetched_at": "2026-12-23T12:17:38+00:00"
  },
  "ai": {
   "data": {
@@ -2583,7 +2583,7 @@ window.DB.generated = {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 482,
+     "likes": 497,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
@@ -2618,14 +2618,14 @@ window.DB.generated = {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 567,
+     "likes": 569,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 728,
+     "likes": 730,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
@@ -2652,12 +2652,21 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-23T11:17:35+00:00",
-  "fetched_at": "2026-12-23T11:17:35+00:00"
+  "checked_at": "2026-12-23T12:17:46+00:00",
+  "fetched_at": "2026-12-23T12:17:46+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "באנגליה מתלהבים, וקובעים: למה דניאל פרץ השוער הכי טוב בליגה",
+     "link": "https://sports.walla.co.il/item/3880450",
+     "date": "2026-12-23T12:21:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דניאל פרץ"
+     ]
+    },
     {
      "title": "בארה\"ב מסמנים: כך דני אבדיה יחזור לגדולתו",
      "link": "https://sports.walla.co.il/item/3880397",
@@ -2740,33 +2749,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "משמעות אורך החוזה של יהב גורפינקל וההשפעה על ירדן כהן",
-     "link": "https://sports.walla.co.il/item/3880262",
-     "date": "2026-12-21T17:01:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "יהב גורפינקל"
-     ]
-    },
-    {
-     "title": "יהב גורפינקל חתם רשמית בבית\"ר ירושלים",
-     "link": "https://sports.walla.co.il/item/3880260",
-     "date": "2026-12-21T16:41:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "יהב גורפינקל"
-     ]
-    },
-    {
-     "title": "חמש קבוצות בעקבותיו: המאבק האנגלי על ליאל עבדה",
-     "link": "https://sports.walla.co.il/item/3880259",
-     "date": "2026-12-21T16:30:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "ליאל עבדה"
-     ]
-    },
-    {
      "title": "וולף מחכה לאבדיה: ברוקלין נערכת לערב כחול-לבן",
      "link": "https://sports.walla.co.il/item/3880224",
      "date": "2026-12-21T16:00:00+00:00",
@@ -2789,6 +2771,24 @@ window.DB.generated = {
      "title": "\"דני אבדיה היה בערך הכי גרוע שהוא יכול\" - ואז הגיע השינוי",
      "link": "https://sports.walla.co.il/item/3880044",
      "date": "2026-12-20T06:29:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
+    {
+     "title": "ערב קליעה רע, כמעט טריפל דאבל וניצחון דרמטי לדני אבדיה",
+     "link": "https://sports.walla.co.il/item/3880007",
+     "date": "2026-12-20T05:10:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
+    {
+     "title": "\"דני אבדיה מהשחקנים הטובים בעולם, אי אפשר להתווכח על זה\"",
+     "link": "https://sports.walla.co.il/item/3879970",
+     "date": "2026-12-19T08:08:00+00:00",
      "source": "וואלה",
      "players": [
       "דני אבדיה"
@@ -2995,11 +2995,16 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-23T11:17:32+00:00",
-  "fetched_at": "2026-12-23T11:17:32+00:00"
+  "checked_at": "2026-12-23T12:17:42+00:00",
+  "fetched_at": "2026-12-23T12:17:42+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "הכשרה מלאה בזמן מלחמה: הטייסים והטייסות החדשים בחיל האוויר",
+    "link": "https://www.walla.co.il/news/military/383967409",
+    "date": "2026-12-23T12:11:34+00:00"
+   },
    {
     "title": "עולים לצה\"ל: זינוק בגיוס מתנדבים מחו\"ל על רקע המלחמה והאנטישמיות | פרסום ראשון",
     "link": "https://www.walla.co.il/news/military/383967214",
@@ -3019,107 +3024,101 @@ window.DB.generated = {
     "title": "מחדל בגבול עזה: חשד לגניבת רימונים ממוצב צה\"ל - חייל נעצר",
     "link": "https://www.walla.co.il/news/military/383967161",
     "date": "2026-12-22T07:19:32+00:00"
-   },
-   {
-    "title": "קרב הנרטיבים סביב התקיפה באיראן - כשהפוליטיקה מחלחלת לחדר המלחמה",
-    "link": "https://www.walla.co.il/news/military/383967122",
-    "date": "2026-12-21T21:50:55+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-23T11:17:32+00:00",
-  "fetched_at": "2026-12-23T10:17:30+00:00"
+  "ok": true,
+  "checked_at": "2026-12-23T12:17:42+00:00",
+  "fetched_at": "2026-12-23T12:17:42+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-23T11:13:00+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "newest": "2026-12-23T12:07:00+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-23T10:25:00+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "newest": "2026-12-23T11:55:00+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-23T11:05:00+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "newest": "2026-12-23T11:55:00+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-23T06:43:00+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-23T09:58:00+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "newest": "2026-12-23T12:21:00+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-23T10:30:00+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "newest": "2026-12-23T12:55:00+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-23T11:00:00+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "newest": "2026-12-23T12:07:00+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-23T09:44:43+00:00",
-    "seen_at": "2026-12-23T10:17:36+00:00",
+    "newest": "2026-12-23T12:11:34+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-22T14:02:46+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-23T09:59:33+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "newest": "2026-12-23T12:12:23+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-23T10:44:34+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "newest": "2026-12-23T12:02:15+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-23T10:03:00+00:00",
-    "seen_at": "2026-12-23T11:17:39+00:00",
+    "seen_at": "2026-12-23T12:17:49+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-23T11:17:39+00:00"
+  "checked_at": "2026-12-23T12:17:49+00:00"
  },
  "health_news": {
   "data": [
@@ -3275,7 +3274,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-23T11:17:32+00:00",
-  "fetched_at": "2026-12-23T11:17:32+00:00"
+  "checked_at": "2026-12-23T12:17:43+00:00",
+  "fetched_at": "2026-12-23T12:17:43+00:00"
  }
 };
