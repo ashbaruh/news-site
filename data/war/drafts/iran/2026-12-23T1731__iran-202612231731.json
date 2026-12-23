@@ -1,0 +1,411 @@
+{
+ "status": "draft",
+ "received_sha256_12": "fc08862bb5b0",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 4,
+   "verified": 1,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-23T17:31:21+00:00",
+  "window": {
+   "from": "2026-12-22T17:31:21+00:00",
+   "to": "2026-12-23T17:31:21+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "iran-202612231731"
+  },
+  "summary": "העימות בין איראן לבין ארצות הברית וישראל מתאפיין בלחץ כלכלי ומצור ימי אמריקני שפגעו קשות ביצוא הנפט האיראני, לצד חיכוך ביטחוני גובר הכולל פגיעות במכליות במצר הורמוז ותקיפות נגד מפקדים איראנים בעיראק. בפגישת פסגה ראשונה בין נשיא ארצות הברית לראש ממשלת ישראל החדש הובהר כי אין כרגע כוונה אמריקנית לפעולה צבאית מיידית באיראן, אך נמסרו אזהרות חמורות מפני שימוש בנשק לא קונבנציונלי. במקביל, טהרן מפגינה עמדה תקיפה, מאיימת בנקמה על פגיעה באנשיה ומנסה לשמר את כושר ההרתעה שלה במרחב הימי והאזורי.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ",
+    "status": "הסלמה ימית ושיבוש שיט בעקבות פגיעות מוקשים ותקיפות של מכליות נפט וגז"
+   },
+   {
+    "name": "הזירה האווירית והפנימית באיראן",
+    "status": "מתיחות סביב איומי תקיפה צבאית, דיווחים על חיסולי מדענים ואיומי תגובה מצד טהרן"
+   },
+   {
+    "name": "עיראק",
+    "status": "חיכוך צבאי פעיל הכולל תקיפות כטב\"מים אמריקניות נגד מפקדי משמרות המהפכה ומיליציות מקומיות"
+   },
+   {
+    "name": "המערכה המדינית והכלכלית של ארה\"ב וישראל",
+    "status": "תיאום אסטרטגי בין וושינגטון לירושלים בדגש על מניעת גרעין, לצד מצור ימי וסנקציות חריפות"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12231731-01",
+    "title": "פגישת פסגה בין דונלד טראמפ לגדי איזנקוט במאר א-לאגו",
+    "summary": "נשיא ארצות הברית נועד בפלורידה עם ראש ממשלת ישראל. בסיום הפגישה הצהיר טראמפ כי אין תוכנית מיידית לפעולה צבאית נוספת נגד איראן, בעוד איזנקוט הזהיר כי איראן תשלם מחיר כבד על כל תקיפה בנשק שאינו קונבנציונלי.",
+    "axis": "ישראל - ארה\"ב - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:39:40+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T00:39:40+00:00",
+    "last_update_at": "2026-12-23T15:29:02+00:00",
+    "what_is_not_verified": "פרטי ההבנות שהושגו בשיחות הסגורות בין המנהיגים לגבי איראן וזירות נוספות אינם מפורטים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_fdd",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.fdd.org/in_the_news/trump-and-eisenkot-meet-in-florida-focus-on-iran/",
+      "published_at": "2026-12-23T15:29:02+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T15:26:37+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-eisenkot-trade-israel-give-ground-syria-win-opening-new-gaza-op",
+      "published_at": "2026-12-23T13:55:48+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T13:44:37+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135781",
+      "published_at": "2026-12-23T13:09:27+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+      "published_at": "2026-12-23T12:11:20+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "published_at": "2026-12-23T00:57:38+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+      "published_at": "2026-12-23T00:39:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פאלם ביץ', ארצות הברית",
+      "lat": 26.628,
+      "lon": -80.4494
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12231731-02",
+    "title": "פגיעות של מכליות במוקשים ימיים במצר הורמוז ובמימי המפרץ",
+    "summary": "הזרוע הימית של משמרות המהפכה הודיעה כי מכלית גז פגעה במוקש ועלתה באש בקצה המזרחי של מצר הורמוז לאחר שלטענתה הפרה הנחיות, זאת בהמשך לדיווח על שש מכליות נפט שנפגעו ממוקשים מאז הלילה הקודם. במקביל, ממשלת עיראק שלחה צוות לטהרן לחקור תקיפות כטב\"מים על מכליות במימי המפרץ.",
+    "axis": "איראן - המפרץ ומצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T10:32:15+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T10:32:15+00:00",
+    "last_update_at": "2026-12-23T16:30:09+00:00",
+    "what_is_not_verified": "זהות הגורמים שהטמינו את המוקשים או שיגרו את הכטב\"מים לעבר כלי השיט אינה מאומתת רשמית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_731c56b44a066b8f",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz",
+      "published_at": "2026-12-23T16:30:09+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_731c56b44a066b8f",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks",
+      "published_at": "2026-12-23T10:32:15+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12231731-03",
+    "title": "תקיפת כטב\"ם אמריקנית נגד מפקדים איראנים ובכיר מיליציה בדרום עיראק",
+    "summary": "תקיפת כלי טיס בלתי מאויש שיוחסה לארצות הברית פגעה ברכב במחוז ד'י קאר וגרמה למותם של מפקדים ממשמרות המהפכה האיראניים ובכיר בגדודי חיזבאללה. הממשל העיראקי גינה את הפגיעה בריבונותו, ומשמרות המהפכה איימו בתגובה נחרצת.",
+    "axis": "ארה\"ב - שלוחות איראן בעיראק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-21T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T20:27:11+00:00",
+    "last_update_at": "2026-12-23T01:23:46+00:00",
+    "what_is_not_verified": "מספר ההרוגים המדויק מקרב משמרות המהפכה (שלושה או ארבעה) שנוי במחלוקת בין הדיווחים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612231428",
+      "published_at": "2026-12-23T01:23:46+00:00"
+     },
+     {
+      "source_id": "src_lwj",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.longwarjournal.org/archives/2026/12/iraq-condemns-reported-us-drone-strike-as-baghdad-increases-pressure-on-kataib-hezbollah.php",
+      "published_at": "2026-12-22T20:33:24+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95440",
+      "published_at": "2026-12-22T20:27:11+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12231731-04",
+    "title": "דיווח על חיסול מדען נשק בטהרן ואיומי ענישה מצד איראן",
+    "summary": "מקורות לא רשמיים דיווחו כי ישראל חיסלה מדען בתחום הנשק הכימי בטהרן. במקביל, דובר משרד ההגנה של איראן הצהיר כי ענישת האחראים להתנקשויות באזרחים איראנים היא בלתי נמנעת.",
+    "axis": "ישראל - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T12:21:03+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T12:21:03+00:00",
+    "last_update_at": "2026-12-23T15:39:35+00:00",
+    "what_is_not_verified": "עצם ביצוע החיסול של מדען הנשק הכימי וזהות המבצעים לא אושרו על ידי אף גורם רשמי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_dcfac8727afe1b8f",
+      "url": "https://en.irna.ir/news/86357618/Punishment-of-those-behind-assassinations-inevitable-Defense",
+      "published_at": "2026-12-23T15:39:35+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "fh_dcfac8727afe1b8f",
+      "url": "https://t.me/lelotsenzura/95446",
+      "published_at": "2026-12-23T12:21:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12231731-05",
+    "title": "מצור ימי וסנקציות כלכליות של ארצות הברית על יצוא הנפט האיראני",
+    "summary": "הסנקציות הכלכליות והמצור הימי האמריקני על נמלי איראן הובילו לצניחה דרמטית ביצוא הנפט הימי שלה כמעט לאפס, לפגיעה חמורה בערך הריאל ולעליית האינפלציה, בעוד טהרן מנסה לבנות עמידות כלכלית.",
+    "axis": "ארה\"ב - איראן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T11:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T11:00:00+00:00",
+    "last_update_at": "2026-12-23T17:26:41+00:00",
+    "what_is_not_verified": "האומדנים המדויקים על שיעור האינפלציה והיקף שחיקת היצוא מבוססים על הערכות מכוני מחקר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_fdd",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.fdd.org/in_the_news/how-the-u-s-blockade-has-crushed-irans-oil-exports/",
+      "published_at": "2026-12-23T17:26:41+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+      "published_at": "2026-12-23T15:43:05+00:00"
+     },
+     {
+      "source_id": "src_fdd",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.fdd.org/analysis/tehrans-theory-of-victory/",
+      "published_at": "2026-12-23T11:00:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12231731-06",
+    "title": "החמרת עונש מאסר בישראל בגין מגע עם סוכן מודיעין איראני",
+    "summary": "בית המשפט העליון בישראל החמיר את עונשו של אזרח ישראלי שהורשע במגע עם סוכן חוץ ובקשירת קשר לאיומים לארבע שנים וחצי מאסר, בציינו את הצורך בהרתעה מול מאמצי הגיוס של המודיעין האיראני.",
+    "axis": "ישראל - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T16:32:34+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T16:32:34+00:00",
+    "last_update_at": "2026-12-23T16:32:34+00:00",
+    "what_is_not_verified": "פרטי המשימות המדויקות שהוטלו על האזרח אינם מפורטים במלואם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/law/article/22128970",
+      "published_at": "2026-12-23T16:32:34+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "הטענה לפיה ישראל חיסלה מדען נשק כימי בטהרן אינה מאומתת על ידי גורם רשמי",
+   "מידע מודיעיני אודות מזימה איראנית לחיסול מוקתדא א-סדר במבצע דגל כוזב",
+   "מידת המעורבות הישירה של איראן בהנחת המוקשים הימיים או בשיגור הכטב\"מים לעבר מכליות במימי המפרץ",
+   "מספר ההרוגים המדויק בתקיפת הכטב\"ם בדרום עיראק (שלושה או ארבעה אנשי משמרות המהפכה)"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3086,
+    "unit": "ILS",
+    "change_pct": -1.26,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-23T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "אין תוכנית מיידית לפעולה צבאית נוספת נגד איראן",
+     "המשך אכיפת סנקציות ומצור ימי לפגיעה בהכנסות הנפט של המשטר האיראני"
+    ],
+    "inferred": [
+     "שאיפה לסיים את המערכה הצבאית בתנאים שיוצגו כהישג מבלי להיגרר להסלמה מתמשכת מדי כמה חודשים",
+     "הרתעת המיליציות והכוחות האיראניים בעיראק ובאזור מפני פגיעה באנשי וכוחות ארצות הברית"
+    ],
+    "forecast": [
+     "ארצות הברית תימנע מתקיפות רחבות היקף בתוך שטח איראן בטווח הזמן המיידי",
+     "יימשך שימוש בסיכולים ממוקדים נקודתיים בעיראק במקרה של איומים על כוחותיה"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הצבת יעד למניעת השגת נשק גרעיני בידי איראן",
+     "אזהרה כי איראן תשלם מחיר כבד על כל תקיפה בנשק שאינו קונבנציונלי"
+    ],
+    "inferred": [
+     "חתירה לשמירה על חופש פעולה צבאי מול איראן בתיאום מלא עם הממשל האמריקני",
+     "המשך פעילות סיכול חשאית נגד תוכניות נשק ואיסוף מודיעין של איראן"
+    ],
+    "forecast": [
+     "ישראל תתמקד בתיאום מהלכים מול וושינגטון ותימנע מפעולה חד-צדדית גלויה בעומק איראן כל עוד ארה\"ב מתנגדת",
+     "תימשך הפעילות לסיכול רשתות ריגול וגיוס אזרחים מבית"
+    ]
+   },
+   {
+    "actor": "איראן",
+    "declared": [
+     "ענישה בלתי נמנעת ותגובה נחרצת נגד ארצות הברית וישראל על חיסול אנשיה",
+     "המשך עמידה איתנה במערכה עד להודאת ארצות הברית בתבוסתה"
+    ],
+    "inferred": [
+     "שימוש בשיבוש נתיבי השיט במצר הורמוז ובמפרץ כמנוף לחץ נגד הסנקציות והמצור הימי",
+     "בניית עמידות כלכלית וארגון מחדש של המשק כדי לשרוד את המצור הכלכלי"
+    ],
+    "forecast": [
+     "איראן תמשיך להפעיל לחץ עקיף בנתיבי השיט תוך שמירה על עמימות לגבי אחריותה הישירה",
+     "טהרן תנסה להגיב באופן נקודתי נגד יעדים אמריקניים או ישראליים באמצעות שלוחותיה באזור"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/trump-eisenkot-trade-israel-give-ground-syria-win-opening-new-gaza-op",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_fdd",
+    "url": "https://www.fdd.org/analysis/tehrans-theory-of-victory/",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612231428",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86357618/Punishment-of-those-behind-assassinations-inevitable-Defense",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/law/article/22128970",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_lwj",
+    "url": "https://www.longwarjournal.org/archives/2026/12/iraq-condemns-reported-us-drone-strike-as-baghdad-increases-pressure-on-kataib-hezbollah.php",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135781",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95446",
+    "accessed_at": "2026-12-23T17:31:21+00:00"
+   }
+  ]
+ }
+}

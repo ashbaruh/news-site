@@ -1,0 +1,278 @@
+{
+ "status": "draft",
+ "received_sha256_12": "24b587bfb869",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "initial": 2,
+   "verified": 2,
+   "shared_root": 1,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-23T17:46:34+00:00",
+  "window": {
+   "from": "2026-12-22T17:46:34+00:00",
+   "to": "2026-12-23T17:46:34+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612231746"
+  },
+  "summary": "הלחימה בתימן הסלימה מחדש בעקבות קריסת שביתת הנשק, כאשר מתנהלים חילופי מהלומות יומיומיים כמעט בין החות'ים לבין סעודיה וממשלת תימן המוכרת. מוקדי עימות קרקעיים בולטים, ובראשם מרחב תעז, מלווים בתקיפות הדדיות של טילים, כטב\"מים והפצצות שגובות מחיר אזרחי כבד. העימות גורר גלי עקירה של מאות אלפי תושבים ופוגע באירועים אזוריים ובביטחון התעופה והעורף בסעודיה.",
+  "fronts": [
+   {
+    "name": "חזית תעז",
+    "status": "קרבות עזים, מצור והפעלת אש שגורמים לאבדות כבדות ולדרישת התערבות בינלאומית"
+   },
+   {
+    "name": "חזית תימן - סעודיה",
+    "status": "שיגור כטב\"מים וטילים לעבר שטח סעודיה, יירוטים אוויריים ותקיפות תגובה בצנעא ובאזורים נוספים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12231746-01",
+    "title": "יירוט כטב\"ם חות'י בקרבת ריאד ופיצוצים בצנעא",
+    "summary": "הקואליציה בהובלת סעודיה הודיעה כי יירטה כלי טיס בלתי מאויש של החות'ים שכיוון לעבר מרחב ריאד, במקביל לדיווחים על פיצוצים שנשמעו בבירת תימן.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T07:36:50+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T07:36:50+00:00",
+    "last_update_at": "2026-12-23T07:36:50+00:00",
+    "what_is_not_verified": "הסיבה והתוצאות של הפיצוצים בצנעא לא אומתו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed",
+      "published_at": "2026-12-23T07:36:50+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12231746-02",
+    "title": "פגיעה קטלנית במחנה אזרחים וחילופי האשמות הדדיים",
+    "summary": "תקיפה הובילה למותם של שבעה עשר בני אדם, כאשר החות'ים טוענים כי מטוסי קרב סעודיים הפציצו מחנה אזרחים, בעוד ממשלת תימן טוענת כי טיל בליסטי חות'י פגע באזור.",
+    "axis": "הלחימה הפנימית בתימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T17:11:51+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T17:11:51+00:00",
+    "last_update_at": "2026-12-22T17:46:34+00:00",
+    "what_is_not_verified": "זהות הגורם היורה וסוג החימוש שפגע במחנה אינם מאומתים עקב גרסאות סותרות",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T17:11:51+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12231746-03",
+    "title": "דיווח על פגיעה במאות פעילי חות'ים במחוז תעז",
+    "summary": "הכוחות המזוינים של ממשלת תימן דיווחו כי ניטרלו חמש מאות ארבעים ותשעה לוחמים ומפקדים חות'ים במחוז תעז, בהם מאתיים עשרים ואחד הרוגים ושלוש מאות עשרים ושמונה פצועים.",
+    "axis": "הלחימה הפנימית בתימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T16:09:28+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T16:09:28+00:00",
+    "last_update_at": "2026-12-23T16:09:28+00:00",
+    "what_is_not_verified": "מספרי הנפגעים בצד החות'י נמסרו על ידי צד אחד בלבד ולא אומתו ממקור עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158278",
+      "published_at": "2026-12-23T16:09:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12231746-04",
+    "title": "פנייה דחופה למועצת הביטחון של האו\"ם בעניין תעז",
+    "summary": "ממשלת תימן דורשת ממועצת הביטחון לנקוט צעדים דחופים לבלימת ההפרות והפגיעות של המיליציה החות'ית באזור תעז, לצד דיונים של רשויות מקומיות בהשלכות המצור ושיגור סיוע.",
+    "axis": "הלחימה הפנימית בתימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T14:26:59+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T14:26:59+00:00",
+    "last_update_at": "2026-12-23T16:18:43+00:00",
+    "what_is_not_verified": "היקף ההפרות והמצור הנטענים בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158279",
+      "published_at": "2026-12-23T16:18:43+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158274",
+      "published_at": "2026-12-23T14:26:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12231746-05",
+    "title": "דחיית טורניר גביע אסיה עקב התקפות חות'יות על סעודיה",
+    "summary": "מועד גביע אסיה בכדורגל נדחה מינואר לדצמבר העוקב בעקבות מתקפות שביצעו החות'ים נגד המדינה המארחת, סעודיה.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T12:56:43+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T12:56:43+00:00",
+    "last_update_at": "2026-12-23T12:56:43+00:00",
+    "what_is_not_verified": "פרטי המתקפות הספציפיות שהובילו ישירות להחלטת הדחייה אינם מפורטים בטקסט",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/analysis/how-football-could-help-shape-syrias-new-identity",
+      "published_at": "2026-12-23T12:56:43+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12231746-06",
+    "title": "התרחבות העקירה ההמונית והתמוטטות הפסקת האש בתימן",
+    "summary": "סוכנות הפליטים של האו\"ם דיווחה על יותר מארבע מאות אלף עקורים פנימיים חדשים מאז אוגוסט בעקבות קריסת שביתת נשק של ארבע שנים וחידוש חילופי המהלומות בין החות'ים לסעודיה וממשלת תימן.",
+    "axis": "הלחימה הפנימית בתימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:20:16+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T00:20:16+00:00",
+    "last_update_at": "2026-12-23T00:20:16+00:00",
+    "what_is_not_verified": "התממשות התחזית לעלייה למעל שמונה מאות אלף עקורים עד חודש מאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_dead3dbda6061eaa",
+      "url": "https://www.newarab.com/news/un-refugee-agency-issues-urgent-yemen-appeal",
+      "published_at": "2026-12-23T00:20:16+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "זהות האחראי לתקיפה שגרמה למותם של שבעה עשר אזרחים במחנה",
+   "מספר הנפגעים המדויק בקרב החות'ים בתעז",
+   "הסיבה המדויקת והנזקים של הפיצוצים שנשמעו בצנעא"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3086,
+    "unit": "ILS",
+    "change_pct": -1.26,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-23T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "המשך הלחימה נגד הקואליציה הסעודית וממשלת תימן",
+     "הפעלת לחץ צבאי על שטח סעודיה באמצעות כטב\"מים וטילים"
+    ],
+    "inferred": [
+     "הכנעת כוחות הממשלה במרחב תעז והרחבת השליטה הטריטוריאלית",
+     "שיבוש שגרת החיים והאירועים בסעודיה כדי לאלץ אותה לוויתורים"
+    ],
+    "forecast": [
+     "המשך שיגורי כטב\"מים וטילים בליסטיים לעבר יעדים בעומק סעודיה",
+     "החרפת הלחץ הצבאי על מוקדי שליטה של ממשלת תימן"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן והקואליציה בהובלת סעודיה",
+    "declared": [
+     "הגנה על העורף הסעודי מפני תקיפות כטב\"מים",
+     "בלימת התקפות החות'ים והסרת המצור על תעז",
+     "גיוס מועצת הביטחון של האו\"ם לפעולה נגד החות'ים"
+    ],
+    "inferred": [
+     "החלשת היכולת הצבאית של החות'ים באמצעות פגיעה במאגרי כוח אדם ושיגור",
+     "מניעת השתלטות חות'ית על מוקדים אסטרטגיים במרכז ובדרום תימן"
+    ],
+    "forecast": [
+     "המשך יירוטים והתקפות אוויריות נגד יעדים חות'יים בתימן",
+     "העמקת המשבר ההומניטרי והתגברות זרם העקורים באזורי הקרבות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-23T17:46:34+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/un-refugee-agency-issues-urgent-yemen-appeal",
+    "accessed_at": "2026-12-23T17:46:34+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158274",
+    "accessed_at": "2026-12-23T17:46:34+00:00"
+   }
+  ]
+ }
+}

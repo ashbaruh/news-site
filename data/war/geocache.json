@@ -2302,6 +2302,7 @@
 33.552,
 35.6924
 ],
+"lithuania": null,
 "lod, israel": [
 31.9489,
 34.8885
@@ -2521,6 +2522,10 @@
 "mayfadoun, lebanon": [
 33.3451,
 35.4741
+],
+"maykop, russia": [
+44.6062,
+40.1041
 ],
 "mays al-jabal, lebanon": [
 33.17,
@@ -2818,6 +2823,10 @@
 52.0043,
 33.278
 ],
+"novodanylivka, ukraine": [
+47.9645,
+32.8014
+],
 "novofedorivka, ukraine": [
 45.0943,
 33.5752
@@ -2917,6 +2926,10 @@
 "omsk, russia": [
 54.9914,
 73.3715
+],
+"orikhiv, ukraine": [
+47.5754,
+35.7855
 ],
 "oryol oblast, russia": null,
 "oryol region, russia": [
@@ -3280,6 +3293,7 @@
 22.244
 ],
 "russia": null,
+"ruwayhina, syria": null,
 "ruwaysat al-jadida, beirut, lebanon": null,
 "ryazan, russia": [
 54.6296,

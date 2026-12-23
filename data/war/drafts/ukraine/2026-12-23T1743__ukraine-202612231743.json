@@ -1,0 +1,480 @@
+{
+ "status": "draft",
+ "received_sha256_12": "f735a6193960",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 5,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-23T17:43:15+00:00",
+  "window": {
+   "from": "2026-12-22T17:43:15+00:00",
+   "to": "2026-12-23T17:43:15+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612231743"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה הגיעה לשיא של תקיפות אוויריות וקרקעיות בשעות שקדמו לכניסתה לתוקף של הפסקת אש זמנית לרגל חג המולד. צבא רוסיה ביצע הפצצות מסיביות על קייב, זפוריז'יה ותשתיות אסטרטגיות, וכן הסתערות ממוכנת בחזית הדרום, בעוד אוקראינה הגיבה בניסיונות שיגור טילים לעומק שטח רוסיה. במקביל לתמרונים הצבאיים, שני הצדדים השלימו מגעים לתיאום מועד נצירת האש ומדינות אירופה הגבירו את צעדי ההגנה והאכיפה בגבולותיהן.",
+  "fronts": [
+   {
+    "name": "ציר קייב והעורף האוקראיני",
+    "status": "מתקפה אווירית רוסית כבדה של טילים וכטב\"מים על תשתיות אנרגיה, תחבורה ומבני מגורים"
+   },
+   {
+    "name": "ציר אוריחיב (חזית זפוריז'יה)",
+    "status": "הסתערות ממוכנת רוסית של עשרות כלי רכב ועימותים סביב נובודניליבקה לשיפור עמדות"
+   },
+   {
+    "name": "העורף הרוסי (מחוז לנינגרד ומייקופ)",
+    "status": "כוננות טילי נ\"מ בעקבות ניסיונות תקיפה אוקראיניים באמצעות טילים מייצור עצמי"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12231743-01",
+    "title": "מתקפה אווירית רוסית נרחבת על קייב ותשתיות אוקראיניות",
+    "summary": "צבא רוסיה שיגר מטחי טילים וכטב\"מים לעבר הבירה קייב ואזורים נוספים, שפגעו במבני מגורים, בגשרים, ברשתות אנרגיה ובתחנה ההידרואלקטרית, וגרמו למותם ולפציעתם של עשרות בני אדם שעות ספורות לפני כניסת הפסקת האש לתוקף.",
+    "axis": "חזית האוויר והעורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T04:30:04+00:00",
+    "last_update_at": "2026-12-23T17:32:00+00:00",
+    "what_is_not_verified": "היקף הפגיעה המדויק בסכר תחנת הכוח ההידרואלקטרית בקייב ומספר הנפגעים הכולל ברחבי אוקראינה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/23/ukraine-says-russian-forces-tried-to-damage-dam-at-kyiv-hydroelectric-plant",
+      "published_at": "2026-12-23T17:32:00+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2240223",
+      "published_at": "2026-12-23T17:21:34+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "published_at": "2026-12-23T17:21:09+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50673",
+      "published_at": "2026-12-23T17:02:39+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4198330-russian-drone-crashes-into-international-organisations-building-in-central-kyiv.html",
+      "published_at": "2026-12-23T16:58:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html",
+      "published_at": "2026-12-23T16:27:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069165/",
+      "published_at": "2026-12-23T16:12:00+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22118184",
+      "published_at": "2026-12-23T14:57:52+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4198268-injuries-from-russian-attack-on-kyiv-region-rise-to-three.html",
+      "published_at": "2026-12-23T14:57:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/video/2026/dec/23/when-will-this-finally-end-10-killed-in-ukraine-hours-before-christmas-truce-video",
+      "published_at": "2026-12-23T13:13:07+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50662",
+      "published_at": "2026-12-23T04:30:04+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     },
+     {
+      "name": "וישהורוד, אוקראינה",
+      "lat": 50.5824,
+      "lon": 30.4851
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12231743-02",
+    "title": "תקיפות כטב\"מים רוסיים בעיר זפוריז'יה",
+    "summary": "פגיעות של כלי טיס בלתי מאוישים רוסיים במחוז דניפרובסקי בעיר זפוריז'יה גרמו לשריפות בבניין רב-קומות, לפגיעה באזרחים ולהרוגים ופצועים.",
+    "axis": "חזית זפוריז'יה והעורף",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T13:13:07+00:00",
+    "last_update_at": "2026-12-23T17:40:58+00:00",
+    "what_is_not_verified": "מספר הנפגעים וההרוגים המדויק מתקיפות הכטב\"מים בזפוריז'יה במועדים השונים במהלך היום.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4198359-two-injured-in-fresh-drone-attack-on-zaporizhzhia.html",
+      "published_at": "2026-12-23T17:40:58+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069174/",
+      "published_at": "2026-12-23T16:53:00+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T13:37:26+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/video/2026/dec/23/when-will-this-finally-end-10-killed-in-ukraine-hours-before-christmas-truce-video",
+      "published_at": "2026-12-23T13:13:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12231743-03",
+    "title": "הסתערות ממוכנת של כוחות רוסיה בציר אוריחיב",
+    "summary": "הכוחות הרוסיים ביצעו מתקפה ממוכנת באמצעות עשרות כלי רכב, נגמ\"שים, אופנועים ורכבי שטח לעבר נובודניליבקה, בניסיון לשפר עמדות טקטיות טרם תחילת הפסקת האש.",
+    "axis": "ציר אוריחיב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T17:12:00+00:00",
+    "last_update_at": "2026-12-23T17:12:00+00:00",
+    "what_is_not_verified": "מספר כלי הרכב המשוריינים המדויק שהושמד או נפגע על ידי כוחות ההגנה האוקראיניים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069177/",
+      "published_at": "2026-12-23T17:12:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נובודניליבקה, אוקראינה",
+      "lat": 47.9645,
+      "lon": 32.8014
+     },
+     {
+      "name": "אוריחיב, אוקראינה",
+      "lat": 47.5754,
+      "lon": 35.7855
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12231743-04",
+    "title": "תיאום וקביעת לוח זמנים להפסקת אש לחג המולד",
+    "summary": "הצדדים סיכמו על הפסקת אש שתחל בשעה 23:01, לאחר התייעצויות נוספות בין המשלחות ובתווך אמריקאי, כאשר שני הצדדים הצהירו על כוונתם לקיים אותה לצד אזהרות מפני הפרות.",
+    "axis": "משא ומתן ומדיני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T16:20:36+00:00",
+    "last_update_at": "2026-12-23T17:15:50+00:00",
+    "what_is_not_verified": "האם הפסקת האש אכן תיושם באופן מלא בפועל על ידי כלל הכוחות בשטח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2240221",
+      "published_at": "2026-12-23T17:15:50+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4198351-ceasefire-to-begin-at-1101-pm-arakhamia-publishes-updated-schedule-following-further-talks-with-russia.html",
+      "published_at": "2026-12-23T17:12:30+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+      "published_at": "2026-12-23T16:20:36+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12231743-05",
+    "title": "שיגור טילים אוקראיניים לעבר מטרות ברוסיה ויירוטם",
+    "summary": "אוקראינה דיווחה על תקיפה מוצלחת ראשונה באמצעות טיל בליסטי מייצור עצמי, בעוד ברוסיה דיווחו על הפלת טילים אוקראיניים במחוז לנינגרד מעל אגם לדוגה וכן במייקופ.",
+    "axis": "העורף הרוסי וחזית הטילים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T20:04:03+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-22T20:04:03+00:00",
+    "last_update_at": "2026-12-23T17:18:02+00:00",
+    "what_is_not_verified": "סוג הטיל שפגע או יורט במדויק, מיקום היעד המדויק שנפגע לפי טענת אוקראינה, ומסלול מעופו של הטיל במרחב האווירי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50674",
+      "published_at": "2026-12-23T17:18:02+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/society/2240191",
+      "published_at": "2026-12-23T16:30:34+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/23/ukrainian-missile-shot-down-over-russia-s-leningrad-region-for-first-time-since-start-of-war",
+      "published_at": "2026-12-23T11:24:39+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+      "published_at": "2026-12-23T02:16:54+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T20:04:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מייקופ, רוסיה",
+      "lat": 44.6062,
+      "lon": 40.1041
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12231743-06",
+    "title": "חשיפת פרשת שוחד בבניית מיגון למתקני אנרגיה במחוז קייב",
+    "summary": "רשויות המאבק בשחיתות באוקראינה חשפו מנגנון שוחד שבו היו מעורבים סגן שר לשעבר וקצין שירות הביטחון, אשר קיבלו כספים ורכב תמורת קידום תשלומים לקבלני ביצורים לתחנות כוח.",
+    "axis": "העורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T16:46:00+00:00",
+    "last_update_at": "2026-12-23T16:46:00+00:00",
+    "what_is_not_verified": "האם שר השיקום הנוכחי שביתו נסרק מעורב ישירות בפרשה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069173/",
+      "published_at": "2026-12-23T16:46:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12231743-07",
+    "title": "חקיקת הגבלות בליטא על אזרחי רוסיה ובלארוס",
+    "summary": "הפרלמנט של ליטא אישר תיקוני חקיקה המחייבים אזרחים רוסים ובלארוסים לגנות בכתב את המלחמה באוקראינה כתנאי לפעילות ציבורית, ואוסרים עליהם לרכוש נדל\"ן סמוך למתקנים ביטחוניים.",
+    "axis": "סנקציות והזירה הבינלאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T09:51:22+00:00",
+    "last_update_at": "2026-12-23T15:37:00+00:00",
+    "what_is_not_verified": "אופן האכיפה המלא של התיקונים שייכנסו לתוקף בתחילת שנת 2027.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069157/",
+      "published_at": "2026-12-23T15:37:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/23/lithuania-requires-russian-artists-to-sign-declaration-condemning-russia-s-aggression-against-ukraine",
+      "published_at": "2026-12-23T09:51:22+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12231743-08",
+    "title": "חתימת חוזה להרחבת מערך זיהוי כטב\"מים בגבולות פולין",
+    "summary": "משמר הגבול הפולני חתם על הסכם בהיקף של יותר מ-45 מיליון אירו לפריסת מערכת גילוי כלי טיס בלתי מאוישים לאורך הגבולות עם רוסיה, בלארוס ואוקראינה.",
+    "axis": "סיוע ביטחוני וגבולות נאט\"ו",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T15:52:00+00:00",
+    "last_update_at": "2026-12-23T15:52:00+00:00",
+    "what_is_not_verified": "האם המערכת תהיה פעילה ומבצעית באופן מלא בכל 1,200 הקילומטרים לפני סוף השנה הבאה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069159/",
+      "published_at": "2026-12-23T15:52:00+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת אוקראינה בדבר דיוק ופגיעה של 100% בתקיפת הטיל הבליסטי הראשון מייצור עצמי",
+   "טענות על מסלול מעוף של טיל אוקראיני דרך שטח מדינות ברית נאט\"ו בדרכו לצפון-מערב רוסיה",
+   "מספר ההרוגים והפצועים הכולל ברחבי אוקראינה במתקפה הרוסית לפני הפסקת האש (דיווחים שנעים בין 10, 14 ו-19 הרוגים)"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0678,
+    "unit": "USD",
+    "change_pct": -0.11,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-23T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "עמידה בהסכם הפסקת האש לחגים תוך מתן תגובה צבאית לכל הפרה אוקראינית",
+     "פגיעה בגשרים ובתשתיות תחבורה המשמשים להעברת אמצעי לחימה לצבא אוקראינה"
+    ],
+    "inferred": [
+     "הסבת נזק מרבי למערך החשמל והתשתיות בקייב לפני עצירת האש",
+     "תפיסת עמדות טקטיות משופרות בקו המגע באמצעות תקיפות ממוכנות ברגע האחרון"
+    ],
+    "forecast": [
+     "המשך תגובות אש מקומיות במידה ותזהה תנועות כוחות אוקראיניים בקו המגע",
+     "חידוש מתקפות עומק על תשתיות אסטרטגיות לאחר תום ימי הפסקת האש"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "קיום הפסקת האש החל מהשעה 23:01 בהתאם להסכמות",
+     "פיתוח יכולות ייצור עצמאיות של טילים בליסטיים וכלי טיס בלתי מאוישים להפחתת התלות בחוץ"
+    ],
+    "inferred": [
+     "הפגנת יכולת פגיעה בעומק רוסיה כדי לבסס מאזן הרתעה לקראת הפסקת האש",
+     "השגת מרווח נשימה לייצוב משק האנרגיה ושיקום תשתיות אספקת המים והחימום"
+    ],
+    "forecast": [
+     "מיקוד מאמצים בהגנה אווירית וקליטת מיירטים נוספים מארצות הברית",
+     "קידום חילופי שבויים מתוכננים במהלך ימי הרגיעה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-23T17:43:15+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+    "accessed_at": "2026-12-23T17:43:15+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22118184",
+    "accessed_at": "2026-12-23T17:43:15+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+    "accessed_at": "2026-12-23T17:43:15+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/23/lithuania-requires-russian-artists-to-sign-declaration-condemning-russia-s-aggression-against-ukraine",
+    "accessed_at": "2026-12-23T17:43:15+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069159/",
+    "accessed_at": "2026-12-23T17:43:15+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/society/2240191",
+    "accessed_at": "2026-12-23T17:43:15+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50674",
+    "accessed_at": "2026-12-23T17:43:15+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4198351-ceasefire-to-begin-at-1101-pm-arakhamia-publishes-updated-schedule-following-further-talks-with-russia.html",
+    "accessed_at": "2026-12-23T17:43:15+00:00"
+   }
+  ]
+ }
+}

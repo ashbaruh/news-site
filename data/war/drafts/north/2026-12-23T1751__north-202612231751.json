@@ -1,0 +1,510 @@
+{
+ "status": "draft",
+ "received_sha256_12": "bc8b387a7042",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "verified": 1,
+   "shared_root": 4,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-23T17:51:51+00:00",
+  "window": {
+   "from": "2026-12-22T17:51:51+00:00",
+   "to": "2026-12-23T17:51:51+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "north-202612231751"
+  },
+  "summary": "צה\"ל שומר על אזורי חיץ קרקעיים בדרום לבנון ובדרום-מערב סוריה, תוך ביצוע תקיפות ממוקדות בבקאע ופעילות מעצרים וחישוף מעבר לקווי הגבול. במקביל, המערכת הפוליטית בלבנון מצויה במתיחות פנימית גוברת לנוכח התנגדות עממית עיקשת של חיזבאללה לדרישות הממשלה לפירוק נשקו וסיום מנדט יוניפי\"ל הקרב. בסוריה, המשטר החדש בראשות א-שרע מתמודד עם נוכחות כוחות ישראליים במרחב החרמון וקוניטרה, ומנהל מגעים מדיניים וביטחוניים לייצוב הגבולות והסדרת בסיסים זרים.",
+  "fronts": [
+   {
+    "name": "דרום לבנון (אזור החיץ והקו הצהוב)",
+    "status": "נוכחות פעילה של צה\"ל הכוללת סריקות, שימוש בחומרי נפץ ושמירה על רצועת ביטחון מול תשתית חיזבאללה"
+   },
+   {
+    "name": "בקעת הלבנון (אל-בקאע)",
+    "status": "תקיפות אוויריות ממוקדות של צה\"ל נגד תשתיות ייצור ושיקום טילים של חיזבאללה"
+   },
+   {
+    "name": "הזירה הפנים-לבנונית (ביירות)",
+    "status": "משבר פוליטי ועימותים סביב דרישת הממשלה לפירוק נשק חיזבאללה, המלווים בהפגנות המוניות וחסימות עורקי תחבורה"
+   },
+   {
+    "name": "דרום-מערב סוריה (קוניטרה והחרמון)",
+    "status": "פשיטות ומעצרים נקודתיים של צה\"ל ביישובי הגבול לצד מגעים מדיניים להסדרי ביטחון ושאלת נסיגה עתידית"
+   },
+   {
+    "name": "צפון סוריה ומרחב ההשפעה הטורקי",
+    "status": "היערכות טורקית והידוק מגעים צבאיים ודיפלומטיים מול דמשק ברקע מבוי סתום בשילוב הכוחות הכורדיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12231751-01",
+    "title": "תקיפת צה\"ל באתר צבאי לייצור טילים של חיזבאללה בבקאע",
+    "summary": "חיל האוויר הישראלי תקף רכיבים באתר צבאי של חיזבאללה ששימש לייצור טילים באזור ג'נתא שבבקאע, במטרה לסכל שיקום יכולות ייצור נשק לאחר שזוהתה פעילות פעילי הארגון במקום.",
+    "axis": "ישראל–לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T09:25:53+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T09:25:53+00:00",
+    "last_update_at": "2026-12-23T14:54:55+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת שנגרמה באתר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25884",
+      "published_at": "2026-12-23T10:24:59+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135785",
+      "published_at": "2026-12-23T14:54:55+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95444",
+      "published_at": "2026-12-23T09:25:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'נתא, לבנון",
+      "lat": 33.8391,
+      "lon": 36.0996
+     },
+     {
+      "name": "א-נבי שית, לבנון",
+      "lat": 33.8887,
+      "lon": 36.1181
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12231751-02",
+    "title": "הפגנות וחסימות צירים של תומכי חיזבאללה בביירות נגד פירוק הנשק",
+    "summary": "תומכי ארגון חיזבאללה חסמו צירים מרכזיים בביירות, כולל הגישה לשדה התעופה הבינלאומי, במחאה על ניסיונות ממשלת לבנון לפעול לפירוק הארגון מנשקו.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T08:10:13+00:00",
+    "last_update_at": "2026-12-23T16:56:28+00:00",
+    "what_is_not_verified": "היקף הנפגעים בעימותים המדווחים עם כוחות הביטחון",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_bbc",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T16:56:28+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_bbc",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+      "published_at": "2026-12-23T16:38:11+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_bbc",
+      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-protests-escalate-lebanon-pm-vows-tougher-response-what-know",
+      "published_at": "2026-12-23T15:40:19+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_bbc",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+      "published_at": "2026-12-23T13:27:48+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_bbc",
+      "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+      "published_at": "2026-12-23T08:10:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12231751-03",
+    "title": "מעצר חמישה תושבים ופשיטות של צה\"ל בדרום-מערב סוריה",
+    "summary": "כוחות צה\"ל נכנסו לכפר רוויחינה במחוז קוניטרה, עצרו חמישה חקלאים ורועי צאן תוך שימוש בירי, במקביל לפיצוץ מוקשים לאורך קו הגבול, ופעלו בכפרים מעריה ואל-חוריה.",
+    "axis": "ישראל–סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T17:11:19+00:00",
+    "last_update_at": "2026-12-23T17:11:19+00:00",
+    "what_is_not_verified": "מצבם של העצורים והאם הופעל נגדם כוח פיזי בעת המעצר כפי שטוענים גורמים מקומיים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israeli-forces-abduct-five-men-southwestern-syria",
+      "published_at": "2026-12-23T17:11:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מעריה, סוריה",
+      "lat": 32.7646,
+      "lon": 35.7994
+     },
+     {
+      "name": "אל-חוריה, סוריה",
+      "lat": 36.2579,
+      "lon": 38.8643
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12231751-04",
+    "title": "פעילות חבלה וסריקות צה\"ל בדרום לבנון",
+    "summary": "הצבא הישראלי ביצע פעולות סריקה נרחבות תוך הפעלת חומרי נפץ וירי מקלעים באזור אל-חיאם, ופיצוץ נרשם גם במרחב ואדי זבקין.",
+    "axis": "ישראל–לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T16:43:41+00:00",
+    "last_update_at": "2026-12-23T16:43:41+00:00",
+    "what_is_not_verified": "מטרות הפיצוצים המדויקות והיקף הנזק בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_nna",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-set-explosives-southern-lebanon",
+      "published_at": "2026-12-23T16:43:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל-חיאם, לבנון",
+      "lat": 33.3272,
+      "lon": 35.609
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12231751-05",
+    "title": "נאום מזכ\"ל חיזבאללה למשתתפי עצרת התמיכה בביירות",
+    "summary": "מזכ\"ל חיזבאללה נעים קאסם פנה באיגרת תודה להמונים שהפגינו בכיכר ריאד א-סולח ובכיכר השהידים בביירות, ושיבח את עמידתם האיתנה והמחויבות להגנה על ההתנגדות ושחרור האדמות.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T14:55:23+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T14:55:23+00:00",
+    "last_update_at": "2026-12-23T17:29:07+00:00",
+    "what_is_not_verified": "מספרי המשתתפים המדויקים בעצרת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_c56a7fa220c4cd60",
+      "url": "https://english.almanar.com.lb/article/166787/",
+      "published_at": "2026-12-23T17:29:07+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_c56a7fa220c4cd60",
+      "url": "https://english.almanar.com.lb/article/166752/",
+      "published_at": "2026-12-23T14:55:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12231751-06",
+    "title": "היערכות לבנונית לסיום מנדט יוניפי\"ל ובחינת סיוע איטלקי",
+    "summary": "נשיא לבנון ג'וזף עון הצהיר על נכונות לקבל תמיכה מאיטליה ומדינות אירופיות נוספות להסדרי ביטחון ושמירת היציבות בדרום לבנון בעקבות פקיעת מנדט יוניפי\"ל בסוף דצמבר.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T13:38:49+00:00",
+    "last_update_at": "2026-12-23T17:06:04+00:00",
+    "what_is_not_verified": "הרכב ומבנה הכוח הרב-לאומי העתידי והאם המהלך יאושר בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/lebanon-welcomes-italy-s-readiness-to-support-post-unifil-security-arrangements/4169016",
+      "published_at": "2026-12-23T17:06:04+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135782",
+      "published_at": "2026-12-23T13:38:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום לבנון, לבנון",
+      "lat": 33.2481,
+      "lon": 35.5119
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12231751-07",
+    "title": "שיחות פגישת איזנקוט וטראמפ בנושאי לבנון, סוריה והסדרי הביטחון",
+    "summary": "ראש ממשלת ישראל גדי איזנקוט נועד עם נשיא ארה\"ב דונלד טראמפ בפלורידה; השניים דנו בהסדר ביטחוני מול סוריה (הנהגת א-שרע), באי-נסיגה מיידית מלבנון, ובהיעדר תוכנית לתקיפות מיידיות באיראן.",
+    "axis": "ישראל–סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-22T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T00:39:40+00:00",
+    "last_update_at": "2026-12-23T17:39:12+00:00",
+    "what_is_not_verified": "פרטי הפשרות הטריטוריאליות וההסכמות המדויקות סביב אזורי הביטחון",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_ynet",
+      "url": "https://www.ynet.co.il/news/article/b1fjzfywqg",
+      "published_at": "2026-12-23T17:39:12+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_ynet",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22127948",
+      "published_at": "2026-12-23T15:05:19+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_ynet",
+      "url": "https://www.middleeasteye.net/news/hamas-dismantling-not-discussion-eisenkot-tells-trump",
+      "published_at": "2026-12-23T12:51:09+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_ynet",
+      "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+      "published_at": "2026-12-23T00:39:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פאלם ביץ', ארצות הברית",
+      "lat": 26.628,
+      "lon": -80.4494
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12231751-08",
+    "title": "התקדמות במגעים להסדרת מעמד הבסיסים הצבאיים של רוסיה בסוריה",
+    "summary": "סגן שר החוץ הרוסי מסר כי רוסיה מקווה לחתום בקרוב על הסכם להסדרת מעמד בסיסיה הצבאיים בסוריה, נושא שצפוי לעלות בביקור שר החוץ הסורי במוסקבה.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T16:03:24+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T16:03:24+00:00",
+    "last_update_at": "2026-12-23T16:03:24+00:00",
+    "what_is_not_verified": "מועד החתימה ותנאי ההסכם הסופיים של הבסיסים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/russia-hopes-to-sign-deal-on-status-of-military-bases-in-syria-soon-official/4168962",
+      "published_at": "2026-12-23T16:03:24+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות על הכאת עצורים סורים בידי כוחות צה\"ל בכפר רוויחינה",
+   "הדיווח הזר על כוונת כוח קודס האיראני להתנקש במוקתדא א-סדר במבצע דגל כוזב",
+   "היקף הנכונות הישראלית לויתורים טריטוריאליים ספציפיים באזור כתר החרמון",
+   "קיומו של מתווה עסקת העברת טילי נ\"מ אס-400 מטורקיה לאינדונזיה (הוכחש רשמית)",
+   "מספרם הכולל והמדויק של המפגינים בעצרות חיזבאללה בביירות"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3086,
+    "unit": "ILS",
+    "change_pct": -1.26,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-23T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "פירוק היכולות הצבאיות של ארגון חיזבאללה ומניעת שיקום מפעלי ייצור הטילים שלו",
+     "החזקת אזורי ביטחון בדרום לבנון ובגבול סוריה להגנה על היישובים עד השגת הסדרים מתאימים",
+     "הגעה להסדר ביטחוני מול ההנהגה החדשה בסוריה (א-שרע) על בסיס הסכמות 1974"
+    ],
+    "inferred": [
+     "מניעת התבססות של גורמים עוינים וטורקיה בוואקום השלטוני בלבנון ובסוריה",
+     "שימור חופש הפעולה המודיעיני והמבצעי באזור החיץ בסוריה ובלבנון ללא תלות מלאה בכוחות זרים"
+    ],
+    "forecast": [
+     "צה\"ל ימשיך לבצע תקיפות כירורגיות בעומק לבנון כנגד ניסיונות התעצמות של חיזבאללה",
+     "ישראל תימנע מנסיגה קרקעית מהירה מגזרת דרום לבנון וסוריה ללא ערבויות ביטחוניות מוצקות"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "שמירה עיקשת על הנשק ועל תפקיד ההתנגדות מפני דרישות הממשלה לפירוקו",
+     "המשך המאבק לשחרור כלל השטחים והשבת הריבונות הלבנונית מול הנוכחות הישראלית"
+    ],
+    "inferred": [
+     "הפעלת לחץ אזרחי ופוליטי נרחב ברחובות ביירות כדי להרתיע את ממשלת לבנון מצעדי אכיפה",
+     "שיקום הדרגתי של יכולות ייצור האמל\"ח בעומק המדינה תחת מעטה של פעילות אזרחית"
+    ],
+    "forecast": [
+     "הסלמת פעולות המחאה והחסימות בביירות עד כדי שיתוק מתמשך של מוסדות המדינה",
+     "הימנעות מעימות חזיתי כולל עם צה\"ל בטווח הזמן המיידי תוך התמקדות בשימור הנכסים האסטרטגיים"
+    ]
+   },
+   {
+    "actor": "סוריה (המשטר החדש)",
+    "declared": [
+     "כיבוד הסכם הפרדת הכוחות משנת 1974 מול ישראל",
+     "החזרת הריבונות המלאה ואכיפת החוק על כל שטחי המדינה"
+    ],
+    "inferred": [
+     "השלמה זמנית עם נוכחות צה\"ל באזור החיץ ברמת הגולן במטרה לזכות בלגיטימציה ותמיכה מארה\"ב",
+     "מיסוד יחסים מול מוסקבה ואנקרה כדי לייצב את גבולות המדינה והסדרי הביטחון הפנימיים"
+    ],
+    "forecast": [
+     "המשך הידוק שיתוף הפעולה הביטחוני עם טורקיה תוך ניסיון להגיע להבנות שקטות עם ישראל בתיווך אמריקאי"
+    ]
+   },
+   {
+    "actor": "טורקיה",
+    "declared": [
+     "העמקת התיאום הביטחוני והמדיני מול השלטון החדש בדמשק",
+     "פירוק המסגרות והמיליציות הכורדיות בצפון סוריה"
+    ],
+    "inferred": [
+     "ביסוס דריסת רגל והשפעה אסטרטגית בלבנון ובסוריה לצורך מילוי הוואקום הביטחוני",
+     "שיפור היחסים המדיניים עם ארה\"ב כדי לאפשר רכישת מטוסי קרב מתקדמים"
+    ],
+    "forecast": [
+     "הגברת מאמצי המעורבות בשיקום דרום לבנון והרחבת התיאום הצבאי עם סוריה חרף המבוי הסתום מול הכורדים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/166752/",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-protests-escalate-lebanon-pm-vows-tougher-response-what-know",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/russia-hopes-to-sign-deal-on-status-of-military-bases-in-syria-soon-official/4168962",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22127948",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/news/hamas-dismantling-not-discussion-eisenkot-tells-trump",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/israeli-forces-abduct-five-men-southwestern-syria",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135782",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25884",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95444",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/b1fjzfywqg",
+    "accessed_at": "2026-12-23T17:51:51+00:00"
+   }
+  ]
+ }
+}

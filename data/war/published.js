@@ -276,290 +276,202 @@ window.DB.war_published = {
   }
  },
  "iran": {
-  "draft": "drafts/iran/2026-12-23T0040__iran-202612230040.json",
+  "draft": "drafts/iran/2026-12-23T1731__iran-202612231731.json",
   "analysis": {
    "contract_version": 1,
    "arena": "iran",
-   "generated_at": "2026-12-23T00:40:31+00:00",
+   "generated_at": "2026-12-23T17:31:21+00:00",
    "window": {
-    "from": "2026-12-22T00:40:31+00:00",
-    "to": "2026-12-23T00:40:31+00:00"
+    "from": "2026-12-22T17:31:21+00:00",
+    "to": "2026-12-23T17:31:21+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "iran-202612230040"
+    "name": "gemini-3.7-flash",
+    "run_id": "iran-202612231731"
    },
-   "summary": "העימות בין איראן לבין ארצות הברית וישראל מתאפיין בפעולות סיכול ממוקדות ובתקיפות גומלין נקודתיות, לצד המשך החיכוך הימי במצר הורמוז ומצור כלכלי על טהרן. במקביל לתקיפה אמריקנית בעיראק וירי תגובה איראני לעבר בסיס צבאי בכווית, הבהירה הנהגת ארצות הברית בפגישתה עם ראש ממשלת ישראל כי אין כוונה מיידית לצאת למתקפה רחבה נגד איראן. בזירה הדיפלומטית מתנהלים מגעים בחסות האו\"ם להסדרת מנגנון בינלאומי שיאפשר שיט מסחרי בטוח במצרי המפרץ.",
+   "summary": "העימות בין איראן לבין ארצות הברית וישראל מתאפיין בלחץ כלכלי ומצור ימי אמריקני שפגעו קשות ביצוא הנפט האיראני, לצד חיכוך ביטחוני גובר הכולל פגיעות במכליות במצר הורמוז ותקיפות נגד מפקדים איראנים בעיראק. בפגישת פסגה ראשונה בין נשיא ארצות הברית לראש ממשלת ישראל החדש הובהר כי אין כרגע כוונה אמריקנית לפעולה צבאית מיידית באיראן, אך נמסרו אזהרות חמורות מפני שימוש בנשק לא קונבנציונלי. במקביל, טהרן מפגינה עמדה תקיפה, מאיימת בנקמה על פגיעה באנשיה ומנסה לשמר את כושר ההרתעה שלה במרחב הימי והאזורי.",
    "fronts": [
     {
-     "name": "ציר ארצות הברית - איראן במפרץ הפרסי ובכווית",
-     "status": "חילופי אש ישירים שכללו ירי טילים לעבר בסיס אמריקני לצד התרעות ביטחוניות לאזרחים"
+     "name": "מצר הורמוז והמפרץ",
+     "status": "הסלמה ימית ושיבוש שיט בעקבות פגיעות מוקשים ותקיפות של מכליות נפט וגז"
     },
     {
-     "name": "החזית הימית במצר הורמוז וחופי עיראק",
-     "status": "התקפות כמעט יומיומיות על מכליות וספינות בליווי ליווי צבאי אמריקני ומגעים להסדר בחסות האו\"ם"
+     "name": "הזירה האווירית והפנימית באיראן",
+     "status": "מתיחות סביב איומי תקיפה צבאית, דיווחים על חיסולי מדענים ואיומי תגובה מצד טהרן"
     },
     {
-     "name": "הזירה העיראקית מול המיליציות הפרו-איראניות",
-     "status": "סיכול ממוקד של מפקדים איראנים ובכירי מיליציות לצד לחץ ממשלתי עיראקי לפירוק חטיבות חמושות"
+     "name": "עיראק",
+     "status": "חיכוך צבאי פעיל הכולל תקיפות כטב\"מים אמריקניות נגד מפקדי משמרות המהפכה ומיליציות מקומיות"
     },
     {
-     "name": "הציר המדיני והביטחוני ישראל - ארצות הברית",
-     "status": "תיאום הדוק בין הממשל בוושינגטון להנהגה החדשה בירושלים תוך שלילת פעולה צבאית מיידית נגד איראן"
-    },
-    {
-     "name": "הזירה הפנימית באיראן",
-     "status": "כוננות ביטחונית גבוהה ופריסת צלפים ברחובות טהרן לאחר סיכול מדען טילים ומשבר כלכלי מחריף"
+     "name": "המערכה המדינית והכלכלית של ארה\"ב וישראל",
+     "status": "תיאום אסטרטגי בין וושינגטון לירושלים בדגש על מניעת גרעין, לצד מצור ימי וסנקציות חריפות"
     }
    ],
    "events": [
     {
-     "id": "IRAN-12230040-01",
-     "title": "פגישת טראמפ ואיזנקוט והצהרה על היעדר תוכנית מיידית לתקיפה באיראן",
-     "summary": "נשיא ארצות הברית דונלד טראמפ נפגש באחוזתו בפלורידה עם ראש ממשלת ישראל גדי איזנקוט, וציין כי אין כרגע כוונה מיידית לפעולה צבאית נגד איראן, לצד אזהרה כי תתקבל החלטה אם טהרן לא תיכנע.",
-     "axis": "ארצות הברית - ישראל - איראן",
+     "id": "IRAN-12231731-01",
+     "title": "פגישת פסגה בין דונלד טראמפ לגדי איזנקוט במאר א-לאגו",
+     "summary": "נשיא ארצות הברית נועד בפלורידה עם ראש ממשלת ישראל. בסיום הפגישה הצהיר טראמפ כי אין תוכנית מיידית לפעולה צבאית נוספת נגד איראן, בעוד איזנקוט הזהיר כי איראן תשלם מחיר כבד על כל תקיפה בנשק שאינו קונבנציונלי.",
+     "axis": "ישראל - ארה\"ב - איראן",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
+     "occurred_at": "2026-12-23T00:39:40+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-22T21:06:41+00:00",
-     "last_update_at": "2026-12-23T00:39:40+00:00",
-     "what_is_not_verified": "מידת ההסכמה המעשית בין המנהיגים לגבי אופן הטיפול בתוכנית הגרעין האיראנית מעבר להצהרות הפומביות",
+     "first_reported_at": "2026-12-23T00:39:40+00:00",
+     "last_update_at": "2026-12-23T15:29:02+00:00",
+     "what_is_not_verified": "פרטי ההבנות שהושגו בשיחות הסגורות בין המנהיגים לגבי איראן וזירות נוספות אינם מפורטים.",
      "is_new_in_window": true,
      "reports": [
+      {
+       "source_id": "src_fdd",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.fdd.org/in_the_news/trump-and-eisenkot-meet-in-florida-focus-on-iran/",
+       "published_at": "2026-12-23T15:29:02+00:00"
+      },
+      {
+       "source_id": "src_bbc",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-23T15:26:37+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.al-monitor.com/originals/2026/12/trump-eisenkot-trade-israel-give-ground-syria-win-opening-new-gaza-op",
+       "published_at": "2026-12-23T13:55:48+00:00"
+      },
+      {
+       "source_id": "src_bbc",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-23T13:44:37+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/135781",
+       "published_at": "2026-12-23T13:09:27+00:00"
+      },
+      {
+       "source_id": "src_france24",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+       "published_at": "2026-12-23T12:11:20+00:00"
+      },
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+       "published_at": "2026-12-23T00:57:38+00:00"
+      },
       {
        "source_id": "src_france24",
        "source_root_id": "or_unknown_origin",
        "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
        "published_at": "2026-12-23T00:39:40+00:00"
-      },
-      {
-       "source_id": "src_maariv",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.maariv.co.il/breaking-news/article-1401552",
-       "published_at": "2026-12-23T00:27:20+00:00"
-      },
-      {
-       "source_id": "src_ynet",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ynet.co.il/news/article/hkmhyhobxx",
-       "published_at": "2026-12-22T22:12:56+00:00"
-      },
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/geopolitics/article/22121504",
-       "published_at": "2026-12-22T21:06:41+00:00"
       }
      ],
      "places": [
       {
-       "name": "מאר-א-לאגו, פלורידה, ארצות הברית",
-       "lat": 26.677,
-       "lon": -80.0379
+       "name": "פאלם ביץ', ארצות הברית",
+       "lat": 26.628,
+       "lon": -80.4494
       }
      ]
     },
     {
-     "id": "IRAN-12230040-02",
-     "title": "תקיפת כלי טיס בלתי מאויש בעיראק ואיומי תגובה של משמרות המהפכה נגד ארצות הברית",
-     "summary": "בתקיפה המיוחסת לארצות הברית על כלי רכב בדרום עיראק נהרגו אזרחים ואנשי צבא איראנים לצד מפקד בגדודי חזבאללה, ובעקבותיה איימו משמרות המהפכה של איראן בתגובה חריפה.",
-     "axis": "ארצות הברית - איראן - עיראק",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-21T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-22T13:27:25+00:00",
-     "last_update_at": "2026-12-22T22:48:26+00:00",
-     "what_is_not_verified": "זהות ההרוגים המדויקת, כאשר באיראן נטען שמדובר בעולי רגל ואילו מקורות אחרים מציינים שמדובר במפקדי כוח קודס",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_irna",
-       "source_root_id": "fh_a6d0c348d9751f6e",
-       "url": "https://en.irna.ir/news/86357169/IRGC-Aggressor-US-will-receive-harsh-response-within-framework",
-       "published_at": "2026-12-22T22:48:26+00:00"
-      },
-      {
-       "source_id": "src_lwj",
-       "source_root_id": "fh_a6d0c348d9751f6e",
-       "url": "https://www.longwarjournal.org/archives/2026/12/iraq-condemns-reported-us-drone-strike-as-baghdad-increases-pressure-on-kataib-hezbollah.php",
-       "published_at": "2026-12-22T20:33:24+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "fh_a6d0c348d9751f6e",
-       "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-       "published_at": "2026-12-22T13:27:25+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "כביש בצרה-בגדאד, דרום עיראק",
-       "lat": 33.1224,
-       "lon": 44.3674
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12230040-03",
-     "title": "ירי טילים בליסטיים מאיראן לעבר בסיס חיל האוויר האמריקני בכווית",
-     "summary": "איראן שיגרה טילי קרקע-קרקע לעבר בסיס חיל האוויר האמריקני עלי אל-סאלם בכווית, בטענה שמדובר בתגובה להפרת המרחב האווירי שלה באזור ג'אסכ.",
-     "axis": "איראן - ארצות הברית",
+     "id": "IRAN-12231731-02",
+     "title": "פגיעות של מכליות במוקשים ימיים במצר הורמוז ובמימי המפרץ",
+     "summary": "הזרוע הימית של משמרות המהפכה הודיעה כי מכלית גז פגעה במוקש ועלתה באש בקצה המזרחי של מצר הורמוז לאחר שלטענתה הפרה הנחיות, זאת בהמשך לדיווח על שש מכליות נפט שנפגעו ממוקשים מאז הלילה הקודם. במקביל, ממשלת עיראק שלחה צוות לטהרן לחקור תקיפות כטב\"מים על מכליות במימי המפרץ.",
+     "axis": "איראן - המפרץ ומצר הורמוז",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-22T13:27:25+00:00",
-     "last_update_at": "2026-12-22T13:27:25+00:00",
-     "what_is_not_verified": "מידת הנזק והנפגעים בבסיס כתוצאה מפגיעת הטילים",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-       "published_at": "2026-12-22T13:27:25+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "בסיס חיל האוויר עלי אל-סאלם, כווית",
-       "lat": 29.3498,
-       "lon": 47.5202
-      },
-      {
-       "name": "ג'אסכ, איראן",
-       "lat": 25.6436,
-       "lon": 57.7746
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12230040-04",
-     "title": "התקדמות במגעים בין איראן לאו\"ם להסדרת מנגנון במצר הורמוז",
-     "summary": "ראש סוכנות האו\"ם לשירותי פרויקטים נועד בטהרן עם שר החוץ האיראני עבאס עראקצ'י ודיווח על התקדמות ברורה בשיחות על מנגנון מוצע למצר הורמוז.",
-     "axis": "איראן - האו\"ם - המפרץ הפרסי",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
+     "occurred_at": "2026-12-23T10:32:15+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-22T22:12:46+00:00",
-     "last_update_at": "2026-12-22T22:12:46+00:00",
-     "what_is_not_verified": "פרטי המנגנון המוצע ומידת הנכונות של יתר הצדדים לקבל את ההסדר",
+     "first_reported_at": "2026-12-23T10:32:15+00:00",
+     "last_update_at": "2026-12-23T16:30:09+00:00",
+     "what_is_not_verified": "זהות הגורמים שהטמינו את המוקשים או שיגרו את הכטב\"מים לעבר כלי השיט אינה מאומתת רשמית.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_mee",
-       "source_root_id": "fh_e6c7605f643e8b2e",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks",
-       "published_at": "2026-12-22T22:12:46+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "טהרן, איראן",
-       "lat": 35.6893,
-       "lon": 51.3896
-      },
-      {
-       "name": "מצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12230040-05",
-     "title": "עימותים ופגיעות בכלי שיט במצר הורמוז ומול חופי עיראק",
-     "summary": "נרשמת עלייה בהתקפות על כלי שיט במצר הורמוז ובסמוך לחופי עיראק, לצד פעילות אמריקנית להגנה על שיירות ימיות ומצור ימי אמריקני מתמשך.",
-     "axis": "איראן - ארצות הברית - עיראק",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-22T13:27:25+00:00",
-     "last_update_at": "2026-12-22T22:03:00+00:00",
-     "what_is_not_verified": "זהות הגורמים המבצעים את התקיפות מול חופי עיראק, שאינן נלקחות באחריות רשמית",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_iranintl",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612223757",
-       "published_at": "2026-12-22T22:03:00+00:00"
+       "source_root_id": "fh_731c56b44a066b8f",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz",
+       "published_at": "2026-12-23T16:30:09+00:00"
       },
       {
        "source_id": "src_mee",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-likely-behind-ship-attacks-iraq-maritime-experts",
-       "published_at": "2026-12-22T19:40:29+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-       "published_at": "2026-12-22T13:27:25+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12230040-06",
-     "title": "איתור רכיבים טכנולוגיים אמריקניים בשברי כלי טיס בלתי מאוישים איראניים",
-     "summary": "רכיבים ושבבים של חברת אנבידיה האמריקנית אותרו בשברי כטב\"מים שפגעו בבסיסי ארצות הברית במזרח התיכון, ככל הנראה באמצעות רכש בשוק השחור שמקורו בסין.",
-     "axis": "ארצות הברית - איראן",
-     "claim_type": "data",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-22T21:41:52+00:00",
-     "last_update_at": "2026-12-22T21:41:52+00:00",
-     "what_is_not_verified": "נתיבי ההברחה המדויקים והיקף השימוש ברכיבים אלו בכלל מערך הכטב\"מים האיראני",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22121786",
-       "published_at": "2026-12-22T21:41:52+00:00"
+       "source_root_id": "fh_731c56b44a066b8f",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks",
+       "published_at": "2026-12-23T10:32:15+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "IRAN-12230040-07",
-     "title": "דריכות ביטחונית בטהרן בעקבות חיסול מומחה טילים בליסטיים",
-     "summary": "כוחות הביטחון באיראן פרסו מקלעים וצלפים ברחובות טהרן לאחר חיסולו של חוסיין שהראבי פראהאני, מומחה בכיר לטילים וללוויינים, בפיצוץ רכב בספאדשט.",
-     "axis": "ישראל - איראן",
+     "id": "IRAN-12231731-03",
+     "title": "תקיפת כטב\"ם אמריקנית נגד מפקדים איראנים ובכיר מיליציה בדרום עיראק",
+     "summary": "תקיפת כלי טיס בלתי מאויש שיוחסה לארצות הברית פגעה ברכב במחוז ד'י קאר וגרמה למותם של מפקדים ממשמרות המהפכה האיראניים ובכיר בגדודי חיזבאללה. הממשל העיראקי גינה את הפגיעה בריבונותו, ומשמרות המהפכה איימו בתגובה נחרצת.",
+     "axis": "ארה\"ב - שלוחות איראן בעיראק",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-22T08:23:58+00:00",
-     "last_update_at": "2026-12-22T08:23:58+00:00",
-     "what_is_not_verified": "זהות הגורם המבצע שעמד מאחורי פיצוץ הרכב והחיסול בספאדשט",
+     "occurred_at": "2026-12-21T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-22T20:27:11+00:00",
+     "last_update_at": "2026-12-23T01:23:46+00:00",
+     "what_is_not_verified": "מספר ההרוגים המדויק מקרב משמרות המהפכה (שלושה או ארבעה) שנוי במחלוקת בין הדיווחים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_walla",
+       "source_id": "src_iranintl",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.walla.co.il/news/military/383966982",
-       "published_at": "2026-12-22T08:23:58+00:00"
+       "url": "https://www.iranintl.com/en/202612231428",
+       "published_at": "2026-12-23T01:23:46+00:00"
+      },
+      {
+       "source_id": "src_lwj",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.longwarjournal.org/archives/2026/12/iraq-condemns-reported-us-drone-strike-as-baghdad-increases-pressure-on-kataib-hezbollah.php",
+       "published_at": "2026-12-22T20:33:24+00:00"
+      },
+      {
+       "source_id": "src_tg_lelotsenzura",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/lelotsenzura/95440",
+       "published_at": "2026-12-22T20:27:11+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12231731-04",
+     "title": "דיווח על חיסול מדען נשק בטהרן ואיומי ענישה מצד איראן",
+     "summary": "מקורות לא רשמיים דיווחו כי ישראל חיסלה מדען בתחום הנשק הכימי בטהרן. במקביל, דובר משרד ההגנה של איראן הצהיר כי ענישת האחראים להתנקשויות באזרחים איראנים היא בלתי נמנעת.",
+     "axis": "ישראל - איראן",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-23T12:21:03+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-23T12:21:03+00:00",
+     "last_update_at": "2026-12-23T15:39:35+00:00",
+     "what_is_not_verified": "עצם ביצוע החיסול של מדען הנשק הכימי וזהות המבצעים לא אושרו על ידי אף גורם רשמי.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_irna",
+       "source_root_id": "fh_dcfac8727afe1b8f",
+       "url": "https://en.irna.ir/news/86357618/Punishment-of-those-behind-assassinations-inevitable-Defense",
+       "published_at": "2026-12-23T15:39:35+00:00"
+      },
+      {
+       "source_id": "src_tg_lelotsenzura",
+       "source_root_id": "fh_dcfac8727afe1b8f",
+       "url": "https://t.me/lelotsenzura/95446",
+       "published_at": "2026-12-23T12:21:03+00:00"
       }
      ],
      "places": [
-      {
-       "name": "ספאדשט, איראן",
-       "lat": 35.6924,
-       "lon": 50.8483
-      },
       {
        "name": "טהרן, איראן",
        "lat": 35.6893,
@@ -568,35 +480,69 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "IRAN-12230040-08",
-     "title": "בדיקת ועדת הכנסת בנוגע לתוכנית תקיפה נגד איראן",
-     "summary": "ראש הממשלה גדי איזנקוט הנחה ועדת כנסת לבדוק טענות שלפיהן ראש הממשלה לשעבר בנימין נתניהו תכנן לתקוף באיראן טרם השבעת הממשלה החדשה.",
-     "axis": "ישראל - איראן",
-     "claim_type": "statement",
+     "id": "IRAN-12231731-05",
+     "title": "מצור ימי וסנקציות כלכליות של ארצות הברית על יצוא הנפט האיראני",
+     "summary": "הסנקציות הכלכליות והמצור הימי האמריקני על נמלי איראן הובילו לצניחה דרמטית ביצוא הנפט הימי שלה כמעט לאפס, לפגיעה חמורה בערך הריאל ולעליית האינפלציה, בעוד טהרן מנסה לבנות עמידות כלכלית.",
+     "axis": "ארה\"ב - איראן",
+     "claim_type": "data",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-22T16:10:32+00:00",
-     "last_update_at": "2026-12-22T16:10:32+00:00",
-     "what_is_not_verified": "האם אכן הייתה תוכנית מבצעית מוכנה לתקיפה ומי בפועל מנע או עצר את ביצועה",
+     "occurred_at": "2026-12-23T11:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-23T11:00:00+00:00",
+     "last_update_at": "2026-12-23T17:26:41+00:00",
+     "what_is_not_verified": "האומדנים המדויקים על שיעור האינפלציה והיקף שחיקת היצוא מבוססים על הערכות מכוני מחקר.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_france24",
+       "source_id": "src_fdd",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-       "published_at": "2026-12-22T16:10:32+00:00"
+       "url": "https://www.fdd.org/in_the_news/how-the-u-s-blockade-has-crushed-irans-oil-exports/",
+       "published_at": "2026-12-23T17:26:41+00:00"
+      },
+      {
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+       "published_at": "2026-12-23T15:43:05+00:00"
+      },
+      {
+       "source_id": "src_fdd",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.fdd.org/analysis/tehrans-theory-of-victory/",
+       "published_at": "2026-12-23T11:00:00+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12231731-06",
+     "title": "החמרת עונש מאסר בישראל בגין מגע עם סוכן מודיעין איראני",
+     "summary": "בית המשפט העליון בישראל החמיר את עונשו של אזרח ישראלי שהורשע במגע עם סוכן חוץ ובקשירת קשר לאיומים לארבע שנים וחצי מאסר, בציינו את הצורך בהרתעה מול מאמצי הגיוס של המודיעין האיראני.",
+     "axis": "ישראל - איראן",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-23T16:32:34+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-23T16:32:34+00:00",
+     "last_update_at": "2026-12-23T16:32:34+00:00",
+     "what_is_not_verified": "פרטי המשימות המדויקות שהוטלו על האזרח אינם מפורטים במלואם.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_israelhayom",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.israelhayom.co.il/news/law/article/22128970",
+       "published_at": "2026-12-23T16:32:34+00:00"
       }
      ],
      "places": []
     }
    ],
    "not_verified": [
-    "מספר והגדרת ההרוגים בתקיפה האווירית בעיראק (עולי רגל אזרחיים לפי טענת איראן מול מפקדי כוח קודס ומיליציה לפי דיווחים אחרים)",
-    "מידת הנזק והפגיעה שנגרמו בבסיס עלי אל-סאלם בכווית בעקבות ירי הטילים האיראני",
-    "הגורם האחראי לחיסול מדען הטילים חוסיין שהראבי פראהאני בספאדשט",
-    "הזהות המדויקת של מבצעי התקיפות הימיות מול חופי עיראק",
-    "הטענות ההדדיות בין נתניהו לאיזנקוט בנוגע לביטול תקיפה ישראלית מתוכננת באיראן"
+    "הטענה לפיה ישראל חיסלה מדען נשק כימי בטהרן אינה מאומתת על ידי גורם רשמי",
+    "מידע מודיעיני אודות מזימה איראנית לחיסול מוקתדא א-סדר במבצע דגל כוזב",
+    "מידת המעורבות הישירה של איראן בהנחת המוקשים הימיים או בשיגור הכטב\"מים לעבר מכליות במימי המפרץ",
+    "מספר ההרוגים המדויק בתקיפת הכטב\"ם בדרום עיראק (שלושה או ארבעה אנשי משמרות המהפכה)"
    ],
    "map": {
     "confidence": "medium",
@@ -607,245 +553,328 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.3508,
+     "value": 3.3086,
      "unit": "ILS",
-     "change_pct": 0.78,
+     "change_pct": -1.26,
      "source_id": "src_ecb",
-     "as_of": "2026-12-22T15:00:00+00:00"
+     "as_of": "2026-12-23T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
      "actor": "ארצות הברית",
      "declared": [
-      "מניעת השגת נשק גרעיני בידי איראן",
-      "היעדר תוכנית מיידית לתקיפה צבאית חדשה נגד איראן",
-      "הגנה על חופש השיט ואבטחת כלי שיט במפרץ"
+      "אין תוכנית מיידית לפעולה צבאית נוספת נגד איראן",
+      "המשך אכיפת סנקציות ומצור ימי לפגיעה בהכנסות הנפט של המשטר האיראני"
      ],
      "inferred": [
-      "שאיפה להפחתת המתיחות האזורית תוך המשך לחץ כלכלי וסיכולים ממוקדים",
-      "קידום נורמליזציה אזורית עם סעודיה כמשקל נגד לציר האיראני"
+      "שאיפה לסיים את המערכה הצבאית בתנאים שיוצגו כהישג מבלי להיגרר להסלמה מתמשכת מדי כמה חודשים",
+      "הרתעת המיליציות והכוחות האיראניים בעיראק ובאזור מפני פגיעה באנשי וכוחות ארצות הברית"
      ],
      "forecast": [
-      "הימנעות ממתקפה כוללת באיראן כל עוד נמשכים המגעים המדיניים ואין פגיעה המונית בכוחותיה",
-      "המשך פעולות ממוקדות נגד מיליציות בעיראק במקרה של איומים על חיילים אמריקניים"
-     ]
-    },
-    {
-     "actor": "איראן",
-     "declared": [
-      "הטלת עונש ותגובה נחרצת וקשה נגד ארצות הברית על תקיפותיה ופגיעה באזרחיה",
-      "הגנה על ריבונותה ומרחבה האווירי באזור ג'אסכ ומצר הורמוז",
-      "שיתוף פעולה עם האו\"ם להסדרת מנגנון פעולה במצר הורמוז"
-     ],
-     "inferred": [
-      "הפעלת לחץ מבוקר על נתיבי הנפט והסחר הימי כדי לכפות הקלות במצור הכלכלי",
-      "שמירה על מאזן הרתעה נקודתי מול ארצות הברית בלי להיגרר לעימות רחב היקף"
-     ],
-     "forecast": [
-      "המשך הטרדות ספינות ושיגורי טילים סמליים לעבר בסיסים אמריקניים בתגובה לסיכולים",
-      "ניסיון להגיע להסכמות ימיות מוגבלות עם מנגנוני האו\"ם כדי להפחית את הלחץ הכלכלי"
+      "ארצות הברית תימנע מתקיפות רחבות היקף בתוך שטח איראן בטווח הזמן המיידי",
+      "יימשך שימוש בסיכולים ממוקדים נקודתיים בעיראק במקרה של איומים על כוחותיה"
      ]
     },
     {
      "actor": "ישראל",
      "declared": [
-      "ביסוס שיתוף הפעולה האסטרטגי והתיאום עם ממשל ארצות הברית",
-      "בדיקת נסיבות ההחלטות הביטחוניות והתקיפות שתוכננו בעבר באיראן"
+      "הצבת יעד למניעת השגת נשק גרעיני בידי איראן",
+      "אזהרה כי איראן תשלם מחיר כבד על כל תקיפה בנשק שאינו קונבנציונלי"
      ],
      "inferred": [
-      "התמקדות בייצוב החזיתות ובלימת התעצמות הטילים והגרעין של איראן בתיאום מלא עם וושינגטון",
-      "הימנעות ממהלכים צבאיים עצמאיים נרחבים באיראן ללא גיבוי אמריקני ישיר"
+      "חתירה לשמירה על חופש פעולה צבאי מול איראן בתיאום מלא עם הממשל האמריקני",
+      "המשך פעילות סיכול חשאית נגד תוכניות נשק ואיסוף מודיעין של איראן"
      ],
      "forecast": [
-      "המשך פעילות חשאית לשיבוש תוכניות הטילים והגרעין בתוך איראן",
-      "הידוק התיאום המדיני עם הממשל האמריקני במטרה לשמר תמיכה ביטחונית ודיפלומטית"
+      "ישראל תתמקד בתיאום מהלכים מול וושינגטון ותימנע מפעולה חד-צדדית גלויה בעומק איראן כל עוד ארה\"ב מתנגדת",
+      "תימשך הפעילות לסיכול רשתות ריגול וגיוס אזרחים מבית"
+     ]
+    },
+    {
+     "actor": "איראן",
+     "declared": [
+      "ענישה בלתי נמנעת ותגובה נחרצת נגד ארצות הברית וישראל על חיסול אנשיה",
+      "המשך עמידה איתנה במערכה עד להודאת ארצות הברית בתבוסתה"
+     ],
+     "inferred": [
+      "שימוש בשיבוש נתיבי השיט במצר הורמוז ובמפרץ כמנוף לחץ נגד הסנקציות והמצור הימי",
+      "בניית עמידות כלכלית וארגון מחדש של המשק כדי לשרוד את המצור הכלכלי"
+     ],
+     "forecast": [
+      "איראן תמשיך להפעיל לחץ עקיף בנתיבי השיט תוך שמירה על עמימות לגבי אחריותה הישירה",
+      "טהרן תנסה להגיב באופן נקודתי נגד יעדים אמריקניים או ישראליים באמצעות שלוחותיה באזור"
      ]
     }
    ],
    "sources_cited": [
     {
+     "source_id": "src_aljazeera",
+     "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
+    },
+    {
+     "source_id": "src_almonitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/trump-eisenkot-trade-israel-give-ground-syria-win-opening-new-gaza-op",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
+    },
+    {
+     "source_id": "src_bbc",
+     "url": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
+    },
+    {
+     "source_id": "src_fdd",
+     "url": "https://www.fdd.org/analysis/tehrans-theory-of-victory/",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
+    },
+    {
      "source_id": "src_france24",
-     "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-     "accessed_at": "2026-12-23T00:40:31+00:00"
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
     },
     {
      "source_id": "src_guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-     "accessed_at": "2026-12-23T00:40:31+00:00"
+     "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
     },
     {
      "source_id": "src_iranintl",
-     "url": "https://www.iranintl.com/en/202612223757",
-     "accessed_at": "2026-12-23T00:40:31+00:00"
+     "url": "https://www.iranintl.com/en/202612231428",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
     },
     {
      "source_id": "src_irna",
-     "url": "https://en.irna.ir/news/86357169/IRGC-Aggressor-US-will-receive-harsh-response-within-framework",
-     "accessed_at": "2026-12-23T00:40:31+00:00"
+     "url": "https://en.irna.ir/news/86357618/Punishment-of-those-behind-assassinations-inevitable-Defense",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
     },
     {
      "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22121786",
-     "accessed_at": "2026-12-23T00:40:31+00:00"
+     "url": "https://www.israelhayom.co.il/news/law/article/22128970",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
     },
     {
      "source_id": "src_lwj",
      "url": "https://www.longwarjournal.org/archives/2026/12/iraq-condemns-reported-us-drone-strike-as-baghdad-increases-pressure-on-kataib-hezbollah.php",
-     "accessed_at": "2026-12-23T00:40:31+00:00"
-    },
-    {
-     "source_id": "src_maariv",
-     "url": "https://www.maariv.co.il/breaking-news/article-1401552",
-     "accessed_at": "2026-12-23T00:40:31+00:00"
+     "accessed_at": "2026-12-23T17:31:21+00:00"
     },
     {
      "source_id": "src_mee",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-likely-behind-ship-attacks-iraq-maritime-experts",
-     "accessed_at": "2026-12-23T00:40:31+00:00"
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
     },
     {
-     "source_id": "src_walla",
-     "url": "https://www.walla.co.il/news/military/383966982",
-     "accessed_at": "2026-12-23T00:40:31+00:00"
+     "source_id": "src_tg_abualiexpress",
+     "url": "https://t.me/abualiexpress/135781",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
     },
     {
-     "source_id": "src_ynet",
-     "url": "https://www.ynet.co.il/news/article/hkmhyhobxx",
-     "accessed_at": "2026-12-23T00:40:31+00:00"
+     "source_id": "src_tg_lelotsenzura",
+     "url": "https://t.me/lelotsenzura/95446",
+     "accessed_at": "2026-12-23T17:31:21+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-22T09:30:22+00:00",
+  "previous_generated_at": "2026-12-23T00:40:31+00:00",
   "changes": {
-   "IRAN-12230040-01": {
-    "kind": "possible",
-    "prev": "פגישת ראש ממשלת ישראל ונשיא ארה\"ב בנושא המערכה מול איראן",
-    "score": 0.467
+   "IRAN-12231731-01": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "פגישת טראמפ ואיזנקוט והצהרה על היעדר תוכנית מיידית לתקיפה באיראן",
+    "score": 1.0
    },
-   "IRAN-12230040-02": {
+   "IRAN-12231731-02": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "עימותים ופגיעות בכלי שיט במצר הורמוז ומול חופי עיראק",
+    "score": 0.65
+   },
+   "IRAN-12231731-03": {
+    "kind": "same",
+    "from": "shared_root",
+    "to": "shared_root",
+    "prev": "תקיפת כלי טיס בלתי מאויש בעיראק ואיומי תגובה של משמרות המהפכה נגד ארצות הברית",
+    "score": 1.0
+   },
+   "IRAN-12231731-04": {
+    "kind": "same",
+    "from": "initial",
+    "to": "shared_root",
+    "prev": "דריכות ביטחונית בטהרן בעקבות חיסול מומחה טילים בליסטיים",
+    "score": 0.817
+   },
+   "IRAN-12231731-05": {
     "kind": "new"
    },
-   "IRAN-12230040-03": {
-    "kind": "possible",
-    "prev": "משמרות המהפכה תקפו סוללת פטריוט אמריקנית בכווית",
-    "score": 0.633
-   },
-   "IRAN-12230040-04": {
-    "kind": "possible",
-    "prev": "איומי הנהגת הביטחון באיראן בנקמה על הסיכולים",
-    "score": 0.633
-   },
-   "IRAN-12230040-05": {
-    "kind": "possible",
-    "prev": "פיצוצי מכליות מוקשים במצר הורמוז",
-    "score": 0.467
-   },
-   "IRAN-12230040-06": {
-    "kind": "new"
-   },
-   "IRAN-12230040-07": {
-    "kind": "possible",
-    "prev": "סיכול או מות מדען כימיה בפיצוץ רכב מערבית לטהראן",
-    "score": 0.4
-   },
-   "IRAN-12230040-08": {
+   "IRAN-12231731-06": {
     "kind": "new"
    }
   }
  },
  "ukraine": {
-  "draft": "drafts/ukraine/2026-12-23T0041__ukraine-202612230041.json",
+  "draft": "drafts/ukraine/2026-12-23T1743__ukraine-202612231743.json",
   "analysis": {
    "contract_version": 1,
    "arena": "ukraine",
-   "generated_at": "2026-12-23T00:41:47+00:00",
+   "generated_at": "2026-12-23T17:43:15+00:00",
    "window": {
-    "from": "2026-12-22T00:41:47+00:00",
-    "to": "2026-12-23T00:41:47+00:00"
+    "from": "2026-12-22T17:43:15+00:00",
+    "to": "2026-12-23T17:43:15+00:00"
    },
    "model": {
     "name": "gemini-3.8-flash",
-    "run_id": "ukraine-202612230041"
+    "run_id": "ukraine-202612231743"
    },
-   "summary": "הלחימה בין רוסיה לאוקראינה מתאפיינת בלחץ התקפי מוגבר של הצבא הרוסי על ערי מפתח ותשתיות אסטרטגיות, בדגש על ניסיון לפגוע ברציפות התחבורתית בזפוריז'יה ותקיפות בבירה קייב. במקביל, כוחות אוקראינה מפעילים יכולות פגיעה חדשות בעומק באמצעות טילים בליסטיים מפיתוח מקומי וממשיכים בבלימת התקפות בגזרת פוקרובסק. ברקע מתנהלים מגעים לחילופי שבויים וסבבי שיחות נוספים, לצד מחלוקות סביב אספקת מטוסי קרב מערביים וביטחון השיט בים השחור.",
+   "summary": "הלחימה בין רוסיה לאוקראינה הגיעה לשיא של תקיפות אוויריות וקרקעיות בשעות שקדמו לכניסתה לתוקף של הפסקת אש זמנית לרגל חג המולד. צבא רוסיה ביצע הפצצות מסיביות על קייב, זפוריז'יה ותשתיות אסטרטגיות, וכן הסתערות ממוכנת בחזית הדרום, בעוד אוקראינה הגיבה בניסיונות שיגור טילים לעומק שטח רוסיה. במקביל לתמרונים הצבאיים, שני הצדדים השלימו מגעים לתיאום מועד נצירת האש ומדינות אירופה הגבירו את צעדי ההגנה והאכיפה בגבולותיהן.",
    "fronts": [
     {
-     "name": "זפוריז'יה",
-     "status": "תקיפות אוויריות ממוקדות על גשרים ותשתיות אזרחיות במטרה לנתק את חלקי העיר"
+     "name": "ציר קייב והעורף האוקראיני",
+     "status": "מתקפה אווירית רוסית כבדה של טילים וכטב\"מים על תשתיות אנרגיה, תחבורה ומבני מגורים"
     },
     {
-     "name": "פוקרובסק",
-     "status": "קרבות עצימים לאורך קו המגע עם אבדות לכוחות התוקפים"
+     "name": "ציר אוריחיב (חזית זפוריז'יה)",
+     "status": "הסתערות ממוכנת רוסית של עשרות כלי רכב ועימותים סביב נובודניליבקה לשיפור עמדות"
     },
     {
-     "name": "קייב",
-     "status": "פגיעות של כטב\"מים וטילים במבני מגורים ושיבושי חשמל"
-    },
-    {
-     "name": "חרקוב (איזיום)",
-     "status": "הפצצות של פצצות דואות על ריכוזי אוכלוסייה והשמדת רק\"ם"
-    },
-    {
-     "name": "הים השחור",
-     "status": "פגיעה בנתיבי שיט מסחריים ותגבור מערכי יירוט ברומניה"
-    },
-    {
-     "name": "דונצק",
-     "status": "המשך ירי הדדי ופינוי של עשרות אלפי תושבים מאזורי הלחימה"
+     "name": "העורף הרוסי (מחוז לנינגרד ומייקופ)",
+     "status": "כוננות טילי נ\"מ בעקבות ניסיונות תקיפה אוקראיניים באמצעות טילים מייצור עצמי"
     }
    ],
    "events": [
     {
-     "id": "UKRAINE-12230041-01",
-     "title": "תקיפות והרס גשרים בזפוריז'יה",
-     "summary": "מתקפות רוסיות כבדות פגעו בעיר זפוריז'יה, גרמו להרוגים ולפצועים, והביאו להשבתת גשרים על נהר הדנייפרו באופן שמאיים לפצל את תפקוד העיר לשני חלקים נפרדים.",
-     "axis": "זפוריז'יה",
+     "id": "UKRAINE-12231743-01",
+     "title": "מתקפה אווירית רוסית נרחבת על קייב ותשתיות אוקראיניות",
+     "summary": "צבא רוסיה שיגר מטחי טילים וכטב\"מים לעבר הבירה קייב ואזורים נוספים, שפגעו במבני מגורים, בגשרים, ברשתות אנרגיה ובתחנה ההידרואלקטרית, וגרמו למותם ולפציעתם של עשרות בני אדם שעות ספורות לפני כניסת הפסקת האש לתוקף.",
+     "axis": "חזית האוויר והעורף האוקראיני",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-22T13:42:12+00:00",
-     "last_update_at": "2026-12-22T21:33:45+00:00",
-     "what_is_not_verified": "מספר הנפגעים המדויק ומידת הנזק הסופית לגשרים שונים בעיר.",
+     "occurred_at": "2026-12-23T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-23T04:30:04+00:00",
+     "last_update_at": "2026-12-23T17:32:00+00:00",
+     "what_is_not_verified": "היקף הפגיעה המדויק בסכר תחנת הכוח ההידרואלקטרית בקייב ומספר הנפגעים הכולל ברחבי אוקראינה.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_guardian",
+       "source_id": "src_meduza",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-       "published_at": "2026-12-22T21:33:45+00:00"
+       "url": "https://meduza.io/en/news/2026/12/23/ukraine-says-russian-forces-tried-to-damage-dam-at-kyiv-hydroelectric-plant",
+       "published_at": "2026-12-23T17:32:00+00:00"
       },
       {
        "source_id": "src_tass",
        "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/world/2239669",
-       "published_at": "2026-12-22T20:51:53+00:00"
+       "url": "https://tass.com/defense/2240223",
+       "published_at": "2026-12-23T17:21:34+00:00"
+      },
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+       "published_at": "2026-12-23T17:21:09+00:00"
+      },
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50673",
+       "published_at": "2026-12-23T17:02:39+00:00"
       },
       {
        "source_id": "src_ukrinform",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4198038-russian-strikes-on-zaporizhzhia-leave-six-dead-nine-injured.html",
-       "published_at": "2026-12-22T20:31:00+00:00"
+       "url": "https://www.ukrinform.net/rubric-ato/4198330-russian-drone-crashes-into-international-organisations-building-in-central-kyiv.html",
+       "published_at": "2026-12-23T16:58:00+00:00"
       },
       {
        "source_id": "src_ukrinform",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4198036-russian-fpv-drone-strike-on-zaporizhzhia-apartment-kills-55yearold-woman.html",
-       "published_at": "2026-12-22T20:17:08+00:00"
+       "url": "https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html",
+       "published_at": "2026-12-23T16:27:00+00:00"
       },
       {
        "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068927/",
-       "published_at": "2026-12-22T17:41:00+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069165/",
+       "published_at": "2026-12-23T16:12:00+00:00"
       },
       {
-       "source_id": "src_meduza",
+       "source_id": "src_israelhayom",
        "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves",
-       "published_at": "2026-12-22T13:42:12+00:00"
+       "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22118184",
+       "published_at": "2026-12-23T14:57:52+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-ato/4198268-injuries-from-russian-attack-on-kyiv-region-rise-to-three.html",
+       "published_at": "2026-12-23T14:57:00+00:00"
+      },
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/video/2026/dec/23/when-will-this-finally-end-10-killed-in-ukraine-hours-before-christmas-truce-video",
+       "published_at": "2026-12-23T13:13:07+00:00"
+      },
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50662",
+       "published_at": "2026-12-23T04:30:04+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "קייב, אוקראינה",
+       "lat": 50.45,
+       "lon": 30.5241
+      },
+      {
+       "name": "וישהורוד, אוקראינה",
+       "lat": 50.5824,
+       "lon": 30.4851
+      }
+     ]
+    },
+    {
+     "id": "UKRAINE-12231743-02",
+     "title": "תקיפות כטב\"מים רוסיים בעיר זפוריז'יה",
+     "summary": "פגיעות של כלי טיס בלתי מאוישים רוסיים במחוז דניפרובסקי בעיר זפוריז'יה גרמו לשריפות בבניין רב-קומות, לפגיעה באזרחים ולהרוגים ופצועים.",
+     "axis": "חזית זפוריז'יה והעורף",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-23T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-23T13:13:07+00:00",
+     "last_update_at": "2026-12-23T17:40:58+00:00",
+     "what_is_not_verified": "מספר הנפגעים וההרוגים המדויק מתקיפות הכטב\"מים בזפוריז'יה במועדים השונים במהלך היום.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-ato/4198359-two-injured-in-fresh-drone-attack-on-zaporizhzhia.html",
+       "published_at": "2026-12-23T17:40:58+00:00"
+      },
+      {
+       "source_id": "src_pravda_ua",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069174/",
+       "published_at": "2026-12-23T16:53:00+00:00"
+      },
+      {
+       "source_id": "src_bbc",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-23T13:37:26+00:00"
+      },
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/video/2026/dec/23/when-will-this-finally-end-10-killed-in-ukraine-hours-before-christmas-truce-video",
+       "published_at": "2026-12-23T13:13:07+00:00"
       }
      ],
      "places": [
@@ -857,279 +886,207 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "UKRAINE-12230041-02",
-     "title": "פגיעות כטב\"מים וטילים בבירה קייב",
-     "summary": "מתקפות רוסיות על מתחמי מגורים במספר רבעים בקייב הובילו לנפגעים, שריפות, ונזק למבנים ולתשתיות אנרגיה.",
-     "axis": "קייב",
+     "id": "UKRAINE-12231743-03",
+     "title": "הסתערות ממוכנת של כוחות רוסיה בציר אוריחיב",
+     "summary": "הכוחות הרוסיים ביצעו מתקפה ממוכנת באמצעות עשרות כלי רכב, נגמ\"שים, אופנועים ורכבי שטח לעבר נובודניליבקה, בניסיון לשפר עמדות טקטיות טרם תחילת הפסקת האש.",
+     "axis": "ציר אוריחיב",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-22T18:52:00+00:00",
-     "last_update_at": "2026-12-22T21:20:00+00:00",
-     "what_is_not_verified": "מספר הנפגעים המדויק בין המקורות השונים (הרוג אחד ו-14 פצועים מול דיווחים ראשוניים על שלושה פצועים).",
+     "occurred_at": "2026-12-23T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-23T17:12:00+00:00",
+     "last_update_at": "2026-12-23T17:12:00+00:00",
+     "what_is_not_verified": "מספר כלי הרכב המשוריינים המדויק שהושמד או נפגע על ידי כוחות ההגנה האוקראיניים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
-       "published_at": "2026-12-22T21:20:00+00:00"
-      },
-      {
        "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068962/",
-       "published_at": "2026-12-22T18:52:00+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069177/",
+       "published_at": "2026-12-23T17:12:00+00:00"
       }
      ],
      "places": [
       {
-       "name": "קייב, אוקראינה",
-       "lat": 50.45,
-       "lon": 30.5241
+       "name": "נובודניליבקה, אוקראינה",
+       "lat": 47.9645,
+       "lon": 32.8014
+      },
+      {
+       "name": "אוריחיב, אוקראינה",
+       "lat": 47.5754,
+       "lon": 35.7855
       }
      ]
     },
     {
-     "id": "UKRAINE-12230041-03",
-     "title": "שימוש מבצעי ראשון בטיל בליסטי מפיתוח אוקראיני",
-     "summary": "הנהגת אוקראינה הודיעה על שיגור ופגיעה מוצלחת של טיל בליסטי חדש מתוצרת מקומית לעבר מטרה צבאית רוסית.",
-     "axis": "העורף הרוסי / שטח הלחימה",
+     "id": "UKRAINE-12231743-04",
+     "title": "תיאום וקביעת לוח זמנים להפסקת אש לחג המולד",
+     "summary": "הצדדים סיכמו על הפסקת אש שתחל בשעה 23:01, לאחר התייעצויות נוספות בין המשלחות ובתווך אמריקאי, כאשר שני הצדדים הצהירו על כוונתם לקיים אותה לצד אזהרות מפני הפרות.",
+     "axis": "משא ומתן ומדיני",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
+     "occurred_at": "2026-12-23T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-22T19:08:18+00:00",
-     "last_update_at": "2026-12-22T22:53:52+00:00",
-     "what_is_not_verified": "היעד המדויק שנפגע ותוצאות הפגיעה בפועל בשטח.",
+     "first_reported_at": "2026-12-23T16:20:36+00:00",
+     "last_update_at": "2026-12-23T17:15:50+00:00",
+     "what_is_not_verified": "האם הפסקת האש אכן תיושם באופן מלא בפועל על ידי כלל הכוחות בשטח.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tass",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://tass.com/politics/2240221",
+       "published_at": "2026-12-23T17:15:50+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-ato/4198351-ceasefire-to-begin-at-1101-pm-arakhamia-publishes-updated-schedule-following-further-talks-with-russia.html",
+       "published_at": "2026-12-23T17:12:30+00:00"
+      },
+      {
+       "source_id": "src_kyivind",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+       "published_at": "2026-12-23T16:20:36+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "UKRAINE-12231743-05",
+     "title": "שיגור טילים אוקראיניים לעבר מטרות ברוסיה ויירוטם",
+     "summary": "אוקראינה דיווחה על תקיפה מוצלחת ראשונה באמצעות טיל בליסטי מייצור עצמי, בעוד ברוסיה דיווחו על הפלת טילים אוקראיניים במחוז לנינגרד מעל אגם לדוגה וכן במייקופ.",
+     "axis": "העורף הרוסי וחזית הטילים",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-22T20:04:03+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-22T20:04:03+00:00",
+     "last_update_at": "2026-12-23T17:18:02+00:00",
+     "what_is_not_verified": "סוג הטיל שפגע או יורט במדויק, מיקום היעד המדויק שנפגע לפי טענת אוקראינה, ומסלול מעופו של הטיל במרחב האווירי.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50658",
-       "published_at": "2026-12-22T22:53:52+00:00"
+       "url": "https://t.me/alexmehacarmel/50674",
+       "published_at": "2026-12-23T17:18:02+00:00"
       },
       {
-       "source_id": "src_bbc",
+       "source_id": "src_tass",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-22T21:32:03+00:00"
+       "url": "https://tass.com/society/2240191",
+       "published_at": "2026-12-23T16:30:34+00:00"
+      },
+      {
+       "source_id": "src_meduza",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://meduza.io/en/news/2026/12/23/ukrainian-missile-shot-down-over-russia-s-leningrad-region-for-first-time-since-start-of-war",
+       "published_at": "2026-12-23T11:24:39+00:00"
+      },
+      {
+       "source_id": "src_guardian",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+       "published_at": "2026-12-23T02:16:54+00:00"
       },
       {
        "source_id": "src_bbc",
        "source_root_id": "or_unknown_origin",
        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
        "published_at": "2026-12-22T20:04:03+00:00"
-      },
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense/",
-       "published_at": "2026-12-22T19:08:18+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12230041-04",
-     "title": "קרבות עזים בגזרת פוקרובסק",
-     "summary": "עשרות עימותים חמושים התרחשו לאורך קו המגע, כאשר מוקד הלחימה העיקרי נרשם בגזרת פוקרובסק עם אבדות לכוחות הרוסיים.",
-     "axis": "פוקרובסק",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-22T22:03:00+00:00",
-     "last_update_at": "2026-12-22T22:03:00+00:00",
-     "what_is_not_verified": "היקף הנפגעים והאבדות של שני הצדדים בפועל.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4198042-war-update-88-clashes-along-front-line-35-russian-troops-killed-in-pokrovsk-sector.html",
-       "published_at": "2026-12-22T22:03:00+00:00"
       }
      ],
      "places": [
       {
-       "name": "פוקרובסק, אוקראינה",
-       "lat": 48.2771,
-       "lon": 37.1772
+       "name": "מייקופ, רוסיה",
+       "lat": 44.6062,
+       "lon": 40.1041
       }
      ]
     },
     {
-     "id": "UKRAINE-12230041-05",
-     "title": "הפצצה אווירית רוסית באיזיום",
-     "summary": "פצצות דואות פגעו באזור מגורים בעיר איזיום שבמחוז חרקוב וגרמו למותו של אדם אחד ולשריפות רחבות היקף.",
-     "axis": "חרקוב",
+     "id": "UKRAINE-12231743-06",
+     "title": "חשיפת פרשת שוחד בבניית מיגון למתקני אנרגיה במחוז קייב",
+     "summary": "רשויות המאבק בשחיתות באוקראינה חשפו מנגנון שוחד שבו היו מעורבים סגן שר לשעבר וקצין שירות הביטחון, אשר קיבלו כספים ורכב תמורת קידום תשלומים לקבלני ביצורים לתחנות כוח.",
+     "axis": "העורף האוקראיני",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
+     "occurred_at": "2026-12-23T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-22T19:15:00+00:00",
-     "last_update_at": "2026-12-22T19:15:00+00:00",
-     "what_is_not_verified": "זהות הקורבן ומידת הפגיעה המלאה בתשתיות נוספות.",
+     "first_reported_at": "2026-12-23T16:46:00+00:00",
+     "last_update_at": "2026-12-23T16:46:00+00:00",
+     "what_is_not_verified": "האם שר השיקום הנוכחי שביתו נסרק מעורב ישירות בפרשה.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068989/",
-       "published_at": "2026-12-22T19:15:00+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069173/",
+       "published_at": "2026-12-23T16:46:00+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "איזיום, אוקראינה",
-       "lat": 49.1913,
-       "lon": 37.2784
-      }
-     ]
+     "places": []
     },
     {
-     "id": "UKRAINE-12230041-06",
-     "title": "הכחשה איטלקית להעברת מטוסי יורופייטר",
-     "summary": "משרד ההגנה האיטלקי דחה בתוקף דיווחים בתקשורת לפיהם חבילת הסיוע הצבאי החדשה של רומא כוללת 12 מטוסי קרב מסוג יורופייטר.",
-     "axis": "סיוע צבאי בין-לאומי",
+     "id": "UKRAINE-12231743-07",
+     "title": "חקיקת הגבלות בליטא על אזרחי רוסיה ובלארוס",
+     "summary": "הפרלמנט של ליטא אישר תיקוני חקיקה המחייבים אזרחים רוסים ובלארוסים לגנות בכתב את המלחמה באוקראינה כתנאי לפעילות ציבורית, ואוסרים עליהם לרכוש נדל\"ן סמוך למתקנים ביטחוניים.",
+     "axis": "סנקציות והזירה הבינלאומית",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
+     "occurred_at": "2026-12-23T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-22T18:41:00+00:00",
-     "last_update_at": "2026-12-22T20:38:36+00:00",
-     "what_is_not_verified": "הרכב חבילת הסיוע האיטלקית המדויק, המסווג לפי משרד ההגנה האיטלקי.",
+     "first_reported_at": "2026-12-23T09:51:22+00:00",
+     "last_update_at": "2026-12-23T15:37:00+00:00",
+     "what_is_not_verified": "אופן האכיפה המלא של התיקונים שייכנסו לתוקף בתחילת שנת 2027.",
      "is_new_in_window": true,
      "reports": [
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "fh_d300d5bdd6989024",
-       "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22121053",
-       "published_at": "2026-12-22T20:38:36+00:00"
-      },
       {
        "source_id": "src_pravda_ua",
-       "source_root_id": "fh_d300d5bdd6989024",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068987/",
-       "published_at": "2026-12-22T18:41:00+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12230041-07",
-     "title": "מגעים לקראת סבב שיחות משולש וחילופי שבויים",
-     "summary": "דובר הקרמלין ציין כי רוסיה ואוקראינה פועלות לעריכת חילופי שבויים נוספים, וכי צפוי סבב שיחות תלת-צדדי לאחר חגיגות השנה החדשה.",
-     "axis": "משא ומתן ודיפלומטיה",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-22T18:57:05+00:00",
-     "last_update_at": "2026-12-22T19:13:54+00:00",
-     "what_is_not_verified": "זהות הצדדים הנוספים בשיחות התלת-צדדיות ומועדי הביצוע של חילופי השבויים.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tass",
        "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/politics/2239647",
-       "published_at": "2026-12-22T19:13:54+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069157/",
+       "published_at": "2026-12-23T15:37:00+00:00"
       },
       {
-       "source_id": "src_tass",
+       "source_id": "src_meduza",
        "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/politics/2239641",
-       "published_at": "2026-12-22T18:57:05+00:00"
+       "url": "https://meduza.io/en/news/2026/12/23/lithuania-requires-russian-artists-to-sign-declaration-condemning-russia-s-aggression-against-ukraine",
+       "published_at": "2026-12-23T09:51:22+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "UKRAINE-12230041-08",
-     "title": "העברת ציוד נאט\"ו ליירוט כטב\"מים לרומניה",
-     "summary": "בעלות ברית בנאט\"ו העבירו לרומניה מערכות חסימה ויירוט כטב\"מים בעקבות תקיפות על ספינות מסחר הפועלות באזור הים השחור.",
-     "axis": "הים השחור",
+     "id": "UKRAINE-12231743-08",
+     "title": "חתימת חוזה להרחבת מערך זיהוי כטב\"מים בגבולות פולין",
+     "summary": "משמר הגבול הפולני חתם על הסכם בהיקף של יותר מ-45 מיליון אירו לפריסת מערכת גילוי כלי טיס בלתי מאוישים לאורך הגבולות עם רוסיה, בלארוס ואוקראינה.",
+     "axis": "סיוע ביטחוני וגבולות נאט\"ו",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-22T15:20:44+00:00",
-     "last_update_at": "2026-12-22T15:20:44+00:00",
-     "what_is_not_verified": "פירוט הדגמים המדויקים של הציוד שנמסר.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/22/nato-sends-drone-interception-equipment-to-romania-as-black-sea-attacks-mount",
-       "published_at": "2026-12-22T15:20:44+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "סולינה, רומניה",
-       "lat": 45.1558,
-       "lon": 29.655
-      }
-     ]
-    },
-    {
-     "id": "UKRAINE-12230041-09",
-     "title": "שינויי מינויים בצמרת הדיפלומטית האוקראינית",
-     "summary": "הנשיא זלנסקי מינה שגרירים חדשים לבריטניה ולארצות הברית בעקבות התפטרותו של ולרי זלוז'ני בלונדון ועזיבת השגרירה הקודמת בוושינגטון.",
-     "axis": "מדיניות חוץ אוקראינית",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-22T15:41:44+00:00",
-     "last_update_at": "2026-12-22T15:41:44+00:00",
-     "what_is_not_verified": "הסיבות הפוליטיות המדויקות מאחורי התפטרותו של זלוז'ני, המוזכרות מפי יועצו בלבד.",
+     "first_reported_at": "2026-12-23T15:52:00+00:00",
+     "last_update_at": "2026-12-23T15:52:00+00:00",
+     "what_is_not_verified": "האם המערכת תהיה פעילה ומבצעית באופן מלא בכל 1,200 הקילומטרים לפני סוף השנה הבאה.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_meduza",
+       "source_id": "src_pravda_ua",
        "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/22/zelensky-names-ukraine-s-current-ambassador-to-denmark-as-replacement-for-zaluzhnyi-in-london",
-       "published_at": "2026-12-22T15:41:44+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "UKRAINE-12230041-10",
-     "title": "שילוב מודול ניהול מטרות דיגיטלי בצבא אוקראינה",
-     "summary": "המטכ\"ל האוקראיני מטמיע את מודול טארגט-האב במערכת הלחימה דלתא במטרה לחבר גורמי מודיעין, כטב\"מים וארטילריה בסביבה דיגיטלית אחידה.",
-     "axis": "טכנולוגיה צבאית ופיקוד",
-     "claim_type": "data",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-22T12:10:49+00:00",
-     "last_update_at": "2026-12-22T12:10:49+00:00",
-     "what_is_not_verified": "מידת השלמת ההטמעה בכלל הקורפוסים טרם יעד הסיום המתוכנן.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50644",
-       "published_at": "2026-12-22T12:10:49+00:00"
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069159/",
+       "published_at": "2026-12-23T15:52:00+00:00"
       }
      ],
      "places": []
     }
    ],
    "not_verified": [
-    "טענת הדיווח האיטלקי על אספקת מטוסי יורופייטר, אשר הוכחשה רשמית על ידי רומא",
-    "היקף האבדות וההרוגים המדויק בצבא הרוסי מתחילת המלחמה",
-    "פרטי וטיב היעד שהותקף על ידי הטיל הבליסטי האוקראיני החדש",
-    "החשד בדבר מעורבות רוסית בפיצוץ מפעל חומרי הנפץ בסרביה",
-    "טענות המטכ\"ל הרוסי בדבר הגעה למבואות המידיים של זפוריז'יה"
+    "טענת אוקראינה בדבר דיוק ופגיעה של 100% בתקיפת הטיל הבליסטי הראשון מייצור עצמי",
+    "טענות על מסלול מעוף של טיל אוקראיני דרך שטח מדינות ברית נאט\"ו בדרכו לצפון-מערב רוסיה",
+    "מספר ההרוגים והפצועים הכולל ברחבי אוקראינה במתקפה הרוסית לפני הפסקת האש (דיווחים שנעים בין 10, 14 ו-19 הרוגים)"
    ],
    "map": {
     "confidence": "high",
@@ -1140,43 +1097,42 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "אירו/דולר",
-     "value": 1.069,
+     "value": 1.0678,
      "unit": "USD",
-     "change_pct": -0.16,
+     "change_pct": -0.11,
      "source_id": "src_ecb",
-     "as_of": "2026-12-22T15:00:00+00:00"
+     "as_of": "2026-12-23T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
      "actor": "רוסיה",
      "declared": [
-      "קיום שיחות תלת-צדדיות לאחר השנה החדשה והמשך קידום עסקאות חילופי שבויים",
-      "פגיעה במטרות ובתשתיות של הצד האוקראיני כחלק מהמערכה הצבאית"
+      "עמידה בהסכם הפסקת האש לחגים תוך מתן תגובה צבאית לכל הפרה אוקראינית",
+      "פגיעה בגשרים ובתשתיות תחבורה המשמשים להעברת אמצעי לחימה לצבא אוקראינה"
      ],
      "inferred": [
-      "ביתור העיר זפוריז'יה באמצעות הרס המעברים על נהר הדנייפרו לשם שיבוש הלוגיסטיקה האוקראינית",
-      "הפעלת לחץ מרבי על מרכזי אוכלוסייה לקראת הפוגות אפשריות כדי לשפר עמדות מיקוח"
+      "הסבת נזק מרבי למערך החשמל והתשתיות בקייב לפני עצירת האש",
+      "תפיסת עמדות טקטיות משופרות בקו המגע באמצעות תקיפות ממוכנות ברגע האחרון"
      ],
      "forecast": [
-      "המשך ריכוז מאמצי אש על גשרים ומתקני אנרגיה בערים סמוכות לחזית",
-      "שמירה על קצב לחימה גבוה עד לבירור מסגרת השיחות הדיפלומטיות הבאה"
+      "המשך תגובות אש מקומיות במידה ותזהה תנועות כוחות אוקראיניים בקו המגע",
+      "חידוש מתקפות עומק על תשתיות אסטרטגיות לאחר תום ימי הפסקת האש"
      ]
     },
     {
      "actor": "אוקראינה",
      "declared": [
-      "השגת מערכות הגנה אווירית נוספות ומטוסי קרב מתקדמים דרך שיחות עם הממשל האמריקאי",
-      "פיתוח ושימוש ביכולות ייצור נשק עצמאיות, לרבות טילים בליסטיים ארוכי טווח",
-      "אי-הסכמה להסדרים ביטחוניים אירופיים כל עוד נמשכת התוקפנות הרוסית"
+      "קיום הפסקת האש החל מהשעה 23:01 בהתאם להסכמות",
+      "פיתוח יכולות ייצור עצמאיות של טילים בליסטיים וכלי טיס בלתי מאוישים להפחתת התלות בחוץ"
      ],
      "inferred": [
-      "שימור רציפות השליטה האזרחית והצבאית בזפוריז'יה חרף הפגיעה במעברי הנהר",
-      "ייעול ודיגיטציה של תהליך סגירת מעגלי האש בחזית המזרחית באמצעות מערכות דיגיטליות"
+      "הפגנת יכולת פגיעה בעומק רוסיה כדי לבסס מאזן הרתעה לקראת הפסקת האש",
+      "השגת מרווח נשימה לייצוב משק האנרגיה ושיקום תשתיות אספקת המים והחימום"
      ],
      "forecast": [
-      "הגברת מאמצי המיגון האווירי סביב מוקדי שלד תחבורתיים ותשתיות קריטיות",
-      "הרחבת השימוש בטילים בליסטיים מתוצרת עצמית לפגיעה בעומק הלוגיסטיקה הרוסית"
+      "מיקוד מאמצים בהגנה אווירית וקליטת מיירטים נוספים מארצות הברית",
+      "קידום חילופי שבויים מתוכננים במהלך ימי הרגיעה"
      ]
     }
    ],
@@ -1184,312 +1140,214 @@ window.DB.war_published = {
     {
      "source_id": "src_bbc",
      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-     "accessed_at": "2026-12-23T00:41:47+00:00"
+     "accessed_at": "2026-12-23T17:43:15+00:00"
     },
     {
      "source_id": "src_guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-     "accessed_at": "2026-12-23T00:41:47+00:00"
+     "url": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+     "accessed_at": "2026-12-23T17:43:15+00:00"
     },
     {
      "source_id": "src_israelhayom",
-     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22121053",
-     "accessed_at": "2026-12-23T00:41:47+00:00"
+     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22118184",
+     "accessed_at": "2026-12-23T17:43:15+00:00"
     },
     {
      "source_id": "src_kyivind",
-     "url": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense/",
-     "accessed_at": "2026-12-23T00:41:47+00:00"
+     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+     "accessed_at": "2026-12-23T17:43:15+00:00"
     },
     {
      "source_id": "src_meduza",
-     "url": "https://meduza.io/en/news/2026/12/22/zelensky-names-ukraine-s-current-ambassador-to-denmark-as-replacement-for-zaluzhnyi-in-london",
-     "accessed_at": "2026-12-23T00:41:47+00:00"
+     "url": "https://meduza.io/en/news/2026/12/23/lithuania-requires-russian-artists-to-sign-declaration-condemning-russia-s-aggression-against-ukraine",
+     "accessed_at": "2026-12-23T17:43:15+00:00"
     },
     {
      "source_id": "src_pravda_ua",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068987/",
-     "accessed_at": "2026-12-23T00:41:47+00:00"
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069159/",
+     "accessed_at": "2026-12-23T17:43:15+00:00"
     },
     {
      "source_id": "src_tass",
-     "url": "https://tass.com/politics/2239641",
-     "accessed_at": "2026-12-23T00:41:47+00:00"
+     "url": "https://tass.com/society/2240191",
+     "accessed_at": "2026-12-23T17:43:15+00:00"
     },
     {
      "source_id": "src_tg_carmel",
-     "url": "https://t.me/alexmehacarmel/50644",
-     "accessed_at": "2026-12-23T00:41:47+00:00"
+     "url": "https://t.me/alexmehacarmel/50674",
+     "accessed_at": "2026-12-23T17:43:15+00:00"
     },
     {
      "source_id": "src_ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4198042-war-update-88-clashes-along-front-line-35-russian-troops-killed-in-pokrovsk-sector.html",
-     "accessed_at": "2026-12-23T00:41:47+00:00"
+     "url": "https://www.ukrinform.net/rubric-ato/4198351-ceasefire-to-begin-at-1101-pm-arakhamia-publishes-updated-schedule-following-further-talks-with-russia.html",
+     "accessed_at": "2026-12-23T17:43:15+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-22T09:42:49+00:00",
+  "previous_generated_at": "2026-12-23T00:41:47+00:00",
   "changes": {
-   "UKRAINE-12230041-01": {
-    "kind": "new"
-   },
-   "UKRAINE-12230041-02": {
+   "UKRAINE-12231743-01": {
     "kind": "possible",
-    "prev": "מתקפת כטב\"מים וטילים רוסית נרחבת על יעדים ותשתיות באוקראינה",
-    "score": 0.467
+    "prev": "פגיעות כטב\"מים וטילים בבירה קייב",
+    "score": 0.633
    },
-   "UKRAINE-12230041-03": {
-    "kind": "same",
-    "from": "initial",
-    "to": "shared_root",
-    "prev": "תיעוד שימוש רוסי ראשון בטיל השיוט הקטן פילין",
-    "score": 0.65
-   },
-   "UKRAINE-12230041-04": {
-    "kind": "new"
-   },
-   "UKRAINE-12230041-05": {
-    "kind": "new"
-   },
-   "UKRAINE-12230041-06": {
-    "kind": "new"
-   },
-   "UKRAINE-12230041-07": {
-    "kind": "new"
-   },
-   "UKRAINE-12230041-08": {
+   "UKRAINE-12231743-02": {
     "kind": "same",
     "from": "shared_root",
-    "to": "initial",
-    "prev": "הצבת מערכות הגנה נגד כטב\"מים של נאט\"ו בשטח רומניה",
-    "score": 0.65
+    "to": "shared_root",
+    "prev": "תקיפות והרס גשרים בזפוריז'יה",
+    "score": 0.817
    },
-   "UKRAINE-12230041-09": {
+   "UKRAINE-12231743-03": {
     "kind": "new"
    },
-   "UKRAINE-12230041-10": {
+   "UKRAINE-12231743-04": {
+    "kind": "new"
+   },
+   "UKRAINE-12231743-05": {
+    "kind": "possible",
+    "prev": "שימוש מבצעי ראשון בטיל בליסטי מפיתוח אוקראיני",
+    "score": 0.4
+   },
+   "UKRAINE-12231743-06": {
+    "kind": "new"
+   },
+   "UKRAINE-12231743-07": {
+    "kind": "new"
+   },
+   "UKRAINE-12231743-08": {
     "kind": "new"
    }
   }
  },
  "north": {
-  "draft": "drafts/north/2026-12-22T1140__north-202612221140.json",
+  "draft": "drafts/north/2026-12-23T1751__north-202612231751.json",
   "analysis": {
    "contract_version": 1,
    "arena": "north",
-   "generated_at": "2026-12-22T11:40:37+00:00",
+   "generated_at": "2026-12-23T17:51:51+00:00",
    "window": {
-    "from": "2026-12-21T11:40:37+00:00",
-    "to": "2026-12-22T11:40:37+00:00"
+    "from": "2026-12-22T17:51:51+00:00",
+    "to": "2026-12-23T17:51:51+00:00"
    },
    "model": {
-    "name": "gemini-3.8-flash",
-    "run_id": "north-202612221140"
+    "name": "gemini-3.7-flash",
+    "run_id": "north-202612231751"
    },
-   "summary": "בזירה הצפונית מתעצם המתח הפוליטי והביטחוני בתוך לבנון, כאשר חיזבאללה מפעיל לחץ עממי נרחב נגד ממשלת לבנון והמערכת המשפטית בדרישה להגן על נשקו, בעוד גורמים שיעיים אחרים כדוגמת אמל אינם מיישרים קו עם המחאות. במקביל, סיום מנדט יוניפיל הקרב יוצר דריכות בינלאומית המובילה ליוזמות צרפתיות להקמת כוח חלופי, לצד דרישות מלבנון ומסוריה לנסיגת ישראל מדרום לבנון ומדרום סוריה. בחזית הדיפלומטית-אזורית, ישראל מהדקת קשרים עם קפריסין ויוון בתגובה למדיניות טורקיה ונוכחותה האזורית, בשעה שסוריה מתמקדת בשיקום תשתיות ודרישה להסרת סנקציות.",
+   "summary": "צה\"ל שומר על אזורי חיץ קרקעיים בדרום לבנון ובדרום-מערב סוריה, תוך ביצוע תקיפות ממוקדות בבקאע ופעילות מעצרים וחישוף מעבר לקווי הגבול. במקביל, המערכת הפוליטית בלבנון מצויה במתיחות פנימית גוברת לנוכח התנגדות עממית עיקשת של חיזבאללה לדרישות הממשלה לפירוק נשקו וסיום מנדט יוניפי\"ל הקרב. בסוריה, המשטר החדש בראשות א-שרע מתמודד עם נוכחות כוחות ישראליים במרחב החרמון וקוניטרה, ומנהל מגעים מדיניים וביטחוניים לייצוב הגבולות והסדרת בסיסים זרים.",
    "fronts": [
     {
-     "name": "דרום לבנון / גבול ישראל-לבנון",
-     "status": "פעילות צבאית ישראלית נמשכת, לחץ בינלאומי לנסיגה לקראת סיום מנדט כוח יוניפיל"
+     "name": "דרום לבנון (אזור החיץ והקו הצהוב)",
+     "status": "נוכחות פעילה של צה\"ל הכוללת סריקות, שימוש בחומרי נפץ ושמירה על רצועת ביטחון מול תשתית חיזבאללה"
     },
     {
-     "name": "פנים לבנון (ביירות)",
-     "status": "הפגנות המוניות של חיזבאללה נגד הממשלה והמערכת המשפטית, חיכוכי רחוב ומעצרי בכירים לשעבר"
+     "name": "בקעת הלבנון (אל-בקאע)",
+     "status": "תקיפות אוויריות ממוקדות של צה\"ל נגד תשתיות ייצור ושיקום טילים של חיזבאללה"
     },
     {
-     "name": "דרום סוריה",
-     "status": "דרישה של הממשל הסורי לחזרה להסכמי 1974 ונסיגת ישראל"
+     "name": "הזירה הפנים-לבנונית (ביירות)",
+     "status": "משבר פוליטי ועימותים סביב דרישת הממשלה לפירוק נשק חיזבאללה, המלווים בהפגנות המוניות וחסימות עורקי תחבורה"
     },
     {
-     "name": "ישראל - טורקיה והמזרח הים-תיכוני",
-     "status": "מתיחות מול טורקיה והידוק הברית הישראלית עם קפריסין ויוון"
+     "name": "דרום-מערב סוריה (קוניטרה והחרמון)",
+     "status": "פשיטות ומעצרים נקודתיים של צה\"ל ביישובי הגבול לצד מגעים מדיניים להסדרי ביטחון ושאלת נסיגה עתידית"
+    },
+    {
+     "name": "צפון סוריה ומרחב ההשפעה הטורקי",
+     "status": "היערכות טורקית והידוק מגעים צבאיים ודיפלומטיים מול דמשק ברקע מבוי סתום בשילוב הכוחות הכורדיים"
     }
    ],
    "events": [
     {
-     "id": "NORTH-12221140-01",
-     "title": "הפגנת ענק של תומכי חיזבאללה בביירות ועימות עם כוחות הביטחון",
-     "summary": "המוני מפגינים תומכי חיזבאללה ובעלי בריתם התכנסו במרכז ביירות במחאה על החלטות הממשלה נגד נשק הארגון. באזור קסקס נרשם עימות נקודתי עם כוחות הביטחון שכלל ירי לפיזור, ובהמשך נטען כי אחד המפגינים נהרג.",
-     "axis": "לבנון",
+     "id": "NORTH-12231751-01",
+     "title": "תקיפת צה\"ל באתר צבאי לייצור טילים של חיזבאללה בבקאע",
+     "summary": "חיל האוויר הישראלי תקף רכיבים באתר צבאי של חיזבאללה ששימש לייצור טילים באזור ג'נתא שבבקאע, במטרה לסכל שיקום יכולות ייצור נשק לאחר שזוהתה פעילות פעילי הארגון במקום.",
+     "axis": "ישראל–לבנון",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-20T00:00:00+00:00",
+     "occurred_at": "2026-12-23T09:25:53+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-21T12:02:30+00:00",
-     "last_update_at": "2026-12-22T10:50:07+00:00",
-     "what_is_not_verified": "המספר המדויק של המפגינים אינו מאומת ונע בין עשרות אלפים ליותר ממאתיים אלף; נסיבות הפגיעה במפגין אינן מאומתות.",
+     "first_reported_at": "2026-12-23T09:25:53+00:00",
+     "last_update_at": "2026-12-23T14:54:55+00:00",
+     "what_is_not_verified": "מידת הנזק המדויקת שנגרמה באתר",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_almanar",
+       "source_id": "src_tg_idf",
        "source_root_id": "or_unknown_origin",
-       "url": "https://english.almanar.com.lb/article/166097/",
-       "published_at": "2026-12-22T10:50:07+00:00"
+       "url": "https://t.me/idf_telegram/25884",
+       "published_at": "2026-12-23T10:24:59+00:00"
       },
       {
-       "source_id": "src_alma",
+       "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://israel-alma.org/hezbollah-demonstration-in-riad-al-solh-square/",
-       "published_at": "2026-12-21T12:02:30+00:00"
+       "url": "https://t.me/abualiexpress/135785",
+       "published_at": "2026-12-23T14:54:55+00:00"
+      },
+      {
+       "source_id": "src_tg_lelotsenzura",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/lelotsenzura/95444",
+       "published_at": "2026-12-23T09:25:53+00:00"
       }
      ],
      "places": [
       {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
+       "name": "ג'נתא, לבנון",
+       "lat": 33.8391,
+       "lon": 36.0996
+      },
+      {
+       "name": "א-נבי שית, לבנון",
+       "lat": 33.8887,
+       "lon": 36.1181
       }
      ]
     },
     {
-     "id": "NORTH-12221140-02",
-     "title": "אזהרות חברי פרלמנט מחיזבאללה לממשלת לבנון על רקע משאית הנשק והמחאות",
-     "summary": "חברי סיעת חיזבאללה בפרלמנט הלבנוני, חסן עז א-דין וחסן פדלאללה, הצהירו כי המחאה תימשך ותסלים אם הממשלה לא תחזור בה מהחלטותיה, גינו פוליטיזציה בפרקליטות בעניין משאית הנשק, ודרשו לחקור תקיפת מפגינים.",
+     "id": "NORTH-12231751-02",
+     "title": "הפגנות וחסימות צירים של תומכי חיזבאללה בביירות נגד פירוק הנשק",
+     "summary": "תומכי ארגון חיזבאללה חסמו צירים מרכזיים בביירות, כולל הגישה לשדה התעופה הבינלאומי, במחאה על ניסיונות ממשלת לבנון לפעול לפירוק הארגון מנשקו.",
      "axis": "לבנון",
-     "claim_type": "statement",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
+     "occurred_at": "2026-12-23T00:00:00+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-22T10:50:07+00:00",
-     "last_update_at": "2026-12-22T11:07:57+00:00",
-     "what_is_not_verified": "הטענה בדבר התערבות ישירה של מחלקת המדינה האמריקאית בהנחיות לשר המשפטים.",
+     "first_reported_at": "2026-12-23T08:10:13+00:00",
+     "last_update_at": "2026-12-23T16:56:28+00:00",
+     "what_is_not_verified": "היקף הנפגעים בעימותים המדווחים עם כוחות הביטחון",
      "is_new_in_window": true,
      "reports": [
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.almanar.com.lb/article/166112/",
-       "published_at": "2026-12-22T11:07:57+00:00"
-      },
-      {
-       "source_id": "src_almanar",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.almanar.com.lb/article/166097/",
-       "published_at": "2026-12-22T10:50:07+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12221140-03",
-     "title": "ביקור נשיא צרפת עמנואל מקרון בלבנון וקריאה להקמת כוח רב-לאומי חדש",
-     "summary": "נשיא צרפת מקרון ביקר אצל חיילי יוניפיל הצרפתים בלבנון לקראת תחילת נסיגת כוח האו\"ם בסוף דצמבר, הציע להציב כוח רב-לאומי חדש וקרא לישראל לסגת משטחי דרום לבנון.",
-     "axis": "לבנון / יחסי חוץ",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-21T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-21T16:13:33+00:00",
-     "last_update_at": "2026-12-22T09:25:38+00:00",
-     "what_is_not_verified": "מבנה הכוח הרב-לאומי המוצע והסכמת הצדדים לקבלתו אינם מפורטים או מאומתים.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_france24",
-       "source_root_id": "or_france24",
-       "url": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
-       "published_at": "2026-12-22T09:25:38+00:00"
-      },
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_france24",
-       "url": "https://t.me/abualiexpress/135702",
-       "published_at": "2026-12-22T09:02:12+00:00"
-      },
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_france24",
-       "url": "https://t.me/abualiexpress/135685",
-       "published_at": "2026-12-21T19:17:36+00:00"
-      },
-      {
-       "source_id": "src_france24",
-       "source_root_id": "or_france24",
-       "url": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
-       "published_at": "2026-12-21T16:13:33+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דרום לבנון, לבנון",
-       "lat": 33.2481,
-       "lon": 35.5119
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12221140-04",
-     "title": "התרעת האו\"ם מפני ואקום ביטחוני בעקבות סיום מנדט יוניפיל בדרום לבנון",
-     "summary": "תת-מזכיר האו\"ם למבצעי שלום התריע כי קיים חשש ממשי מוואקום ביטחוני בדרום לבנון עם תום מנדט כוח יוניפיל ונסיגתו ההדרגתית.",
-     "axis": "לבנון",
-     "claim_type": "assessment",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-21T20:46:28+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-21T20:46:28+00:00",
-     "last_update_at": "2026-12-21T20:46:28+00:00",
-     "what_is_not_verified": "קיומו של מנגנון בינלאומי חלופי מוסכם למניעת ההידרדרות הביטחונית.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_almonitor",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.al-monitor.com/originals/2026/12/un-official-says-lebanon-needs-international-support-unifil-mandate-set-end",
-       "published_at": "2026-12-21T20:46:28+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דרום לבנון, לבנון",
-       "lat": 33.2481,
-       "lon": 35.5119
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12221140-05",
-     "title": "הוצאת צווי מעצר ובכירים לשעבר נעצרו בחקירת הפיצוץ בנמל ביירות",
-     "summary": "השופט החוקר טארק ביטאר הוציא צווי מעצר חדשים בפרשת הפיצוץ בנמל ביירות משנת 2020, והרשויות עצרו בכירים ביטחוניים וצבאיים לשעבר, בהם מפקד צבא לבנון לשעבר ז'אן קהווג'י.",
-     "axis": "לבנון",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-21T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-21T09:50:55+00:00",
-     "last_update_at": "2026-12-22T09:26:53+00:00",
-     "what_is_not_verified": "האם כל שלושים הבכירים שזומנו אכן יתייצבו לחקירה.",
-     "is_new_in_window": false,
-     "reports": [
-      {
-       "source_id": "src_france24",
-       "source_root_id": "or_france24",
-       "url": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
-       "published_at": "2026-12-22T09:26:53+00:00"
-      },
       {
        "source_id": "src_bbc",
-       "source_root_id": "or_france24",
-       "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-21T17:38:19+00:00"
+       "source_root_id": "or_bbc",
+       "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+       "published_at": "2026-12-23T16:56:28+00:00"
       },
       {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_france24",
-       "url": "https://t.me/abualiexpress/135662",
-       "published_at": "2026-12-21T14:59:01+00:00"
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_bbc",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+       "published_at": "2026-12-23T16:38:11+00:00"
+      },
+      {
+       "source_id": "src_almonitor",
+       "source_root_id": "or_bbc",
+       "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-protests-escalate-lebanon-pm-vows-tougher-response-what-know",
+       "published_at": "2026-12-23T15:40:19+00:00"
+      },
+      {
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_bbc",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+       "published_at": "2026-12-23T13:27:48+00:00"
       },
       {
        "source_id": "src_france24",
-       "source_root_id": "or_france24",
-       "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-       "published_at": "2026-12-21T09:50:55+00:00"
+       "source_root_id": "or_bbc",
+       "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+       "published_at": "2026-12-23T08:10:13+00:00"
       }
      ],
      "places": [
@@ -1501,177 +1359,221 @@ window.DB.war_published = {
      ]
     },
     {
-     "id": "NORTH-12221140-06",
-     "title": "פתיחה מחודשת של מעבר הגבול אל-ערידה בין סוריה ללבנון",
-     "summary": "מעבר הגבול אל-ערידה שבין סוריה ללבנון נפתח מחדש לתנועה מלאה לאחר ששוקם הגשר על נהר א-נהר אל-כביר שקרס בעקבות שיטפונות, ובכך חזרו כל חמשת המעברים בין המדינות לפעילות.",
-     "axis": "סוריה - לבנון",
+     "id": "NORTH-12231751-03",
+     "title": "מעצר חמישה תושבים ופשיטות של צה\"ל בדרום-מערב סוריה",
+     "summary": "כוחות צה\"ל נכנסו לכפר רוויחינה במחוז קוניטרה, עצרו חמישה חקלאים ורועי צאן תוך שימוש בירי, במקביל לפיצוץ מוקשים לאורך קו הגבול, ופעלו בכפרים מעריה ואל-חוריה.",
+     "axis": "ישראל–סוריה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-20T00:00:00+00:00",
+     "occurred_at": "2026-12-23T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-21T19:46:34+00:00",
-     "last_update_at": "2026-12-21T19:46:34+00:00",
-     "what_is_not_verified": "היקף הגידול המדויק בתנועת הסחר מאז הפתיחה המחודשת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/12/what-the-reopening-of-the-al-arida-border-crossing-means-for-syria-lebanon-travel-and-trade/",
-       "published_at": "2026-12-21T19:46:34+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12221140-07",
-     "title": "דרישה סורית לנסיגת ישראל מדרום סוריה וחזרה להסכם הפרדת הכוחות",
-     "summary": "שר החוץ הסורי קיים פגישה עם שר החוץ של אסטוניה בדמשק, דרש מישראל לחזור להסכם הפרדת הכוחות מ-1974 ולסגת משטחים שכבשה בדרום סוריה, והודיע על פתיחת קונסוליית כבוד אסטונית.",
-     "axis": "סוריה / מדיני",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-21T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-21T18:31:17+00:00",
-     "last_update_at": "2026-12-21T18:31:17+00:00",
-     "what_is_not_verified": "עמדת ישראל הרשמית בנוגע לדרישה זו.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/12/eu-support-economic-ties-lead-syria-estonia-talks/",
-       "published_at": "2026-12-21T18:31:17+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דמשק, סוריה",
-       "lat": 33.5131,
-       "lon": 36.3096
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12221140-08",
-     "title": "הצהרת שר החוץ הישראלי על חיזוק הברית עם יוון וקפריסין ברקע איומי טורקיה",
-     "summary": "שר החוץ יאיר לפיד נפגש עם מקבילו הקפריסאי, הדגיש את החשיבות של הברית המשולשת עם יוון וקפריסין מול מי שאינם מכבדים גבולות ביבשה ובים, ברמיזה לפעולותיה ומדיניותה של טורקיה.",
-     "axis": "ישראל - טורקיה / אזורי",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-21T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-21T21:22:18+00:00",
-     "last_update_at": "2026-12-21T21:22:18+00:00",
-     "what_is_not_verified": "תגובה רשמית של טורקיה להצהרות אלו.",
+     "first_reported_at": "2026-12-23T17:11:19+00:00",
+     "last_update_at": "2026-12-23T17:11:19+00:00",
+     "what_is_not_verified": "מצבם של העצורים והאם הופעל נגדם כוח פיזי בעת המעצר כפי שטוענים גורמים מקומיים",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/new-israel-fm-backs-cyprus-greece-pact-amid-turkey-tension",
-       "published_at": "2026-12-21T21:22:18+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12221140-09",
-     "title": "האיחוד האירופי הותיר את סוריה ברשימת המדינות בסיכון גבוה",
-     "summary": "הנציבות האירופית הודיעה בעדכון תקופתי על השארתה של סוריה ברשימת המדינות בעלות סיכון גבוה להלבנת הון ומימון טרור.",
-     "axis": "סוריה / יחסי חוץ",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-07T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-21T22:31:50+00:00",
-     "last_update_at": "2026-12-21T22:31:50+00:00",
-     "what_is_not_verified": "השפעת ההחלטה על עסקאות בנקאיות פעילות בזמן אמת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/12/eu-keeps-syria-on-its-list-of-high-risk-countries/",
-       "published_at": "2026-12-21T22:31:50+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12221140-10",
-     "title": "שיקום תחנת שאיבת המים בג'ובר במימון יפני וסיוע יוניסף",
-     "summary": "רשות המים של ריף דמשק השלימה עבודות שיקום בתחנת המים בג'ובר, המספקת מי שתייה לערים באזור ע'וטה המזרחית וחלקי דמשק, בסיוע יוניסף ומימון ממשלת יפן.",
-     "axis": "סוריה / פנים",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-21T15:51:13+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-21T15:51:13+00:00",
-     "last_update_at": "2026-12-21T15:51:13+00:00",
-     "what_is_not_verified": "האם התפוקה הגיעה למקסימום המתוכנן (24,000 מטר מעוקב ליום).",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://english.enabbaladi.net/archives/2026/12/12-wells-in-jobar-supply-water-to-nine-towns-east-of-damascus/",
-       "published_at": "2026-12-21T15:51:13+00:00"
+       "url": "https://www.newarab.com/news/israeli-forces-abduct-five-men-southwestern-syria",
+       "published_at": "2026-12-23T17:11:19+00:00"
       }
      ],
      "places": [
       {
-       "name": "ג'ובר, סוריה",
-       "lat": 33.5278,
-       "lon": 36.3342
+       "name": "מעריה, סוריה",
+       "lat": 32.7646,
+       "lon": 35.7994
       },
       {
-       "name": "דמשק, סוריה",
-       "lat": 33.5131,
-       "lon": 36.3096
+       "name": "אל-חוריה, סוריה",
+       "lat": 36.2579,
+       "lon": 38.8643
       }
      ]
     },
     {
-     "id": "NORTH-12221140-11",
-     "title": "נחיתת משלוח אמצעי לחימה וציוד צבאי בנמלי אשדוד וחיפה",
-     "summary": "משרד הביטחון הודיע כי שתי אוניות מטען פרקו מעל 3,700 טונות של חימוש, כלי רכב טקטיים, משאיות וציוד צבאי בנמלי אשדוד וחיפה לתמיכה בצה\"ל.",
-     "axis": "ישראל / מערך ביטחוני",
+     "id": "NORTH-12231751-04",
+     "title": "פעילות חבלה וסריקות צה\"ל בדרום לבנון",
+     "summary": "הצבא הישראלי ביצע פעולות סריקה נרחבות תוך הפעלת חומרי נפץ וירי מקלעים באזור אל-חיאם, ופיצוץ נרשם גם במרחב ואדי זבקין.",
+     "axis": "ישראל–לבנון",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-21T00:00:00+00:00",
+     "occurred_at": "2026-12-23T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-21T13:02:59+00:00",
-     "last_update_at": "2026-12-21T13:02:59+00:00",
-     "what_is_not_verified": "ייעוד החימוש הספציפי בין הגזרות השונות (לבנון, עזה או איראן).",
+     "first_reported_at": "2026-12-23T16:43:41+00:00",
+     "last_update_at": "2026-12-23T16:43:41+00:00",
+     "what_is_not_verified": "מטרות הפיצוצים המדויקות והיקף הנזק בשטח",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_walla",
-       "source_root_id": "fh_d2685a3108916ca5",
-       "url": "https://www.walla.co.il/news/military/383967046",
-       "published_at": "2026-12-21T13:02:59+00:00"
+       "source_id": "src_mee",
+       "source_root_id": "or_nna",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-set-explosives-southern-lebanon",
+       "published_at": "2026-12-23T16:43:41+00:00"
       }
      ],
      "places": [
       {
-       "name": "חיפה, ישראל",
-       "lat": 32.8191,
-       "lon": 34.9984
+       "name": "אל-חיאם, לבנון",
+       "lat": 33.3272,
+       "lon": 35.609
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12231751-05",
+     "title": "נאום מזכ\"ל חיזבאללה למשתתפי עצרת התמיכה בביירות",
+     "summary": "מזכ\"ל חיזבאללה נעים קאסם פנה באיגרת תודה להמונים שהפגינו בכיכר ריאד א-סולח ובכיכר השהידים בביירות, ושיבח את עמידתם האיתנה והמחויבות להגנה על ההתנגדות ושחרור האדמות.",
+     "axis": "לבנון",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-23T14:55:23+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-23T14:55:23+00:00",
+     "last_update_at": "2026-12-23T17:29:07+00:00",
+     "what_is_not_verified": "מספרי המשתתפים המדויקים בעצרת",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "fh_c56a7fa220c4cd60",
+       "url": "https://english.almanar.com.lb/article/166787/",
+       "published_at": "2026-12-23T17:29:07+00:00"
       },
       {
-       "name": "אשדוד, ישראל",
-       "lat": 31.7977,
-       "lon": 34.653
+       "source_id": "src_almanar",
+       "source_root_id": "fh_c56a7fa220c4cd60",
+       "url": "https://english.almanar.com.lb/article/166752/",
+       "published_at": "2026-12-23T14:55:23+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ביירות, לבנון",
+       "lat": 33.8892,
+       "lon": 35.5026
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12231751-06",
+     "title": "היערכות לבנונית לסיום מנדט יוניפי\"ל ובחינת סיוע איטלקי",
+     "summary": "נשיא לבנון ג'וזף עון הצהיר על נכונות לקבל תמיכה מאיטליה ומדינות אירופיות נוספות להסדרי ביטחון ושמירת היציבות בדרום לבנון בעקבות פקיעת מנדט יוניפי\"ל בסוף דצמבר.",
+     "axis": "לבנון",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-23T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-23T13:38:49+00:00",
+     "last_update_at": "2026-12-23T17:06:04+00:00",
+     "what_is_not_verified": "הרכב ומבנה הכוח הרב-לאומי העתידי והאם המהלך יאושר בפועל",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_anadolu",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aa.com.tr/en/middle-east/lebanon-welcomes-italy-s-readiness-to-support-post-unifil-security-arrangements/4169016",
+       "published_at": "2026-12-23T17:06:04+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/135782",
+       "published_at": "2026-12-23T13:38:49+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "דרום לבנון, לבנון",
+       "lat": 33.2481,
+       "lon": 35.5119
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12231751-07",
+     "title": "שיחות פגישת איזנקוט וטראמפ בנושאי לבנון, סוריה והסדרי הביטחון",
+     "summary": "ראש ממשלת ישראל גדי איזנקוט נועד עם נשיא ארה\"ב דונלד טראמפ בפלורידה; השניים דנו בהסדר ביטחוני מול סוריה (הנהגת א-שרע), באי-נסיגה מיידית מלבנון, ובהיעדר תוכנית לתקיפות מיידיות באיראן.",
+     "axis": "ישראל–סוריה",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-22T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-23T00:39:40+00:00",
+     "last_update_at": "2026-12-23T17:39:12+00:00",
+     "what_is_not_verified": "פרטי הפשרות הטריטוריאליות וההסכמות המדויקות סביב אזורי הביטחון",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_ynet",
+       "source_root_id": "or_ynet",
+       "url": "https://www.ynet.co.il/news/article/b1fjzfywqg",
+       "published_at": "2026-12-23T17:39:12+00:00"
+      },
+      {
+       "source_id": "src_israelhayom",
+       "source_root_id": "or_ynet",
+       "url": "https://www.israelhayom.co.il/news/geopolitics/article/22127948",
+       "published_at": "2026-12-23T15:05:19+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_ynet",
+       "url": "https://www.middleeasteye.net/news/hamas-dismantling-not-discussion-eisenkot-tells-trump",
+       "published_at": "2026-12-23T12:51:09+00:00"
+      },
+      {
+       "source_id": "src_france24",
+       "source_root_id": "or_ynet",
+       "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+       "published_at": "2026-12-23T00:39:40+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "פאלם ביץ', ארצות הברית",
+       "lat": 26.628,
+       "lon": -80.4494
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12231751-08",
+     "title": "התקדמות במגעים להסדרת מעמד הבסיסים הצבאיים של רוסיה בסוריה",
+     "summary": "סגן שר החוץ הרוסי מסר כי רוסיה מקווה לחתום בקרוב על הסכם להסדרת מעמד בסיסיה הצבאיים בסוריה, נושא שצפוי לעלות בביקור שר החוץ הסורי במוסקבה.",
+     "axis": "סוריה",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-23T16:03:24+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-23T16:03:24+00:00",
+     "last_update_at": "2026-12-23T16:03:24+00:00",
+     "what_is_not_verified": "מועד החתימה ותנאי ההסכם הסופיים של הבסיסים",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_anadolu",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aa.com.tr/en/middle-east/russia-hopes-to-sign-deal-on-status-of-military-bases-in-syria-soon-official/4168962",
+       "published_at": "2026-12-23T16:03:24+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "מוסקבה, רוסיה",
+       "lat": 55.7505,
+       "lon": 37.6175
       }
      ]
     }
    ],
    "not_verified": [
-    "היקף המשתתפים המדויק בהפגנות חיזבאללה בביירות (קיימים פערים בין עשרות אלפים למאות אלפים)",
-    "נסיבות הריגתו או פגיעתו של המפגין באירועי יום ראשון בביירות",
-    "טענות חיזבאללה על התערבות ישירה של גורמי ממשל אמריקאים במערכת המשפט הלבנונית",
-    "היתכנות ומבנה הכוח הרב-לאומי שצרפת מציעה לפרוס במקום יוניפיל בדרום לבנון"
+    "טענות על הכאת עצורים סורים בידי כוחות צה\"ל בכפר רוויחינה",
+    "הדיווח הזר על כוונת כוח קודס האיראני להתנקש במוקתדא א-סדר במבצע דגל כוזב",
+    "היקף הנכונות הישראלית לויתורים טריטוריאליים ספציפיים באזור כתר החרמון",
+    "קיומו של מתווה עסקת העברת טילי נ\"מ אס-400 מטורקיה לאינדונזיה (הוכחש רשמית)",
+    "מספרם הכולל והמדויק של המפגינים בעצרות חיזבאללה בביירות"
    ],
    "map": {
     "confidence": "medium",
@@ -1682,163 +1584,179 @@ window.DB.war_published = {
    "economy": [
     {
      "indicator": "דולר/שקל",
-     "value": 3.325,
+     "value": 3.3086,
      "unit": "ILS",
-     "change_pct": 0.23,
+     "change_pct": -1.26,
      "source_id": "src_ecb",
-     "as_of": "2026-12-21T15:00:00+00:00"
+     "as_of": "2026-12-23T15:00:00+00:00"
     }
    ],
    "strategic_goals": [
     {
-     "actor": "חיזבאללה",
-     "declared": [
-      "הגנה על זכות ההתנגדות ונשקה, וביטול החלטות ממשלת לבנון הנוגעות למשאיות הנשק ולהעמדה לדין",
-      "דרישה לחקירת הפגיעה במפגינים בביירות ומיצוי הדין עם המעורבים"
-     ],
-     "inferred": [
-      "שימור הלגיטימציה העממית והפוליטית של הארגון בלבנון על רקע ביקורת וריחוק מצידה של תנועת אמל",
-      "בלימת ניסיונות ממשלתיים ומשפטיים לצמצם את חופש הפעולה הצבאי שלו"
-     ],
-     "forecast": [
-      "המשך גיוס הרחוב והסלמת הצעדים העממיים בביירות ובבקאע עד לקבלת ערבויות מהרשויות בלבנון"
-     ]
-    },
-    {
-     "actor": "סוריה",
-     "declared": [
-      "דרישה לנסיגת ישראל מהשטחים שכבשה בדרום המדינה וחזרה להסכם הפרדת הכוחות מ-1974",
-      "הסרת הסנקציות האירופיות ושיקום היחסים הדיפלומטיים והכלכליים עם מדינות אירופה"
-     ],
-     "inferred": [
-      "מיקוד בשיקום תשתיות פנים וייצוב השלטון לאחר שנות המלחמה",
-      "הרחבת ההכרה הבינלאומית והדיפלומטית בממשל לצורך משיכת השקעות וסיוע לשיקום"
-     ],
-     "forecast": [
-      "המשך פעילות דיפלומטית מול האיחוד האירופי וארגונים בינלאומיים לשיקום התשתיות ולדחיקת ישראל מהגבול בדרום"
-     ]
-    },
-    {
      "actor": "ישראל",
      "declared": [
-      "חיזוק הבריתות האזוריות עם יוון וקפריסין מול מי שאינם מכבדים גבולות (ברמיזה לטורקיה)"
+      "פירוק היכולות הצבאיות של ארגון חיזבאללה ומניעת שיקום מפעלי ייצור הטילים שלו",
+      "החזקת אזורי ביטחון בדרום לבנון ובגבול סוריה להגנה על היישובים עד השגת הסדרים מתאימים",
+      "הגעה להסדר ביטחוני מול ההנהגה החדשה בסוריה (א-שרע) על בסיס הסכמות 1974"
      ],
      "inferred": [
-      "שמירה על חופש פעולה ביטחוני בגזרות הצפוניות והצטיידות נרחבת בחימוש וציוד לחימה",
-      "מניעת התבססות צבאית טורקית או שיקומם של כוחות עוינים בסוריה ובלבנון"
+      "מניעת התבססות של גורמים עוינים וטורקיה בוואקום השלטוני בלבנון ובסוריה",
+      "שימור חופש הפעולה המודיעיני והמבצעי באזור החיץ בסוריה ובלבנון ללא תלות מלאה בכוחות זרים"
      ],
      "forecast": [
-      "המשך לחץ צבאי ומודיעיני לאורך הגבולות בצפון לצד מאמצים דיפלומטיים לבלימת השפעתה של טורקיה"
+      "צה\"ל ימשיך לבצע תקיפות כירורגיות בעומק לבנון כנגד ניסיונות התעצמות של חיזבאללה",
+      "ישראל תימנע מנסיגה קרקעית מהירה מגזרת דרום לבנון וסוריה ללא ערבויות ביטחוניות מוצקות"
      ]
     },
     {
-     "actor": "צרפת",
+     "actor": "חיזבאללה",
      "declared": [
-      "תמיכה בריבונות לבנון, קריאה לנסיגת כוחות ישראל מדרום המדינה והצבת כוח רב-לאומי במקום יוניפיל"
+      "שמירה עיקשת על הנשק ועל תפקיד ההתנגדות מפני דרישות הממשלה לפירוקו",
+      "המשך המאבק לשחרור כלל השטחים והשבת הריבונות הלבנונית מול הנוכחות הישראלית"
      ],
      "inferred": [
-      "מניעת ואקום ביטחוני בגבול ישראל-לבנון שעלול להוביל להסלמה רחבה לאחר עזיבת כוחות האו\"ם",
-      "שימור מעמדה המדיני של צרפת כגורם מתווך ומשפיע בזירה הלבנונית"
+      "הפעלת לחץ אזרחי ופוליטי נרחב ברחובות ביירות כדי להרתיע את ממשלת לבנון מצעדי אכיפה",
+      "שיקום הדרגתי של יכולות ייצור האמל\"ח בעומק המדינה תחת מעטה של פעילות אזרחית"
      ],
      "forecast": [
-      "ניסיונות לגבש קואליציה של מדינות שיתרמו כוחות למשימה חלופית בדרום לבנון בטרם יפוג מנדט יוניפיל"
+      "הסלמת פעולות המחאה והחסימות בביירות עד כדי שיתוק מתמשך של מוסדות המדינה",
+      "הימנעות מעימות חזיתי כולל עם צה\"ל בטווח הזמן המיידי תוך התמקדות בשימור הנכסים האסטרטגיים"
+     ]
+    },
+    {
+     "actor": "סוריה (המשטר החדש)",
+     "declared": [
+      "כיבוד הסכם הפרדת הכוחות משנת 1974 מול ישראל",
+      "החזרת הריבונות המלאה ואכיפת החוק על כל שטחי המדינה"
+     ],
+     "inferred": [
+      "השלמה זמנית עם נוכחות צה\"ל באזור החיץ ברמת הגולן במטרה לזכות בלגיטימציה ותמיכה מארה\"ב",
+      "מיסוד יחסים מול מוסקבה ואנקרה כדי לייצב את גבולות המדינה והסדרי הביטחון הפנימיים"
+     ],
+     "forecast": [
+      "המשך הידוק שיתוף הפעולה הביטחוני עם טורקיה תוך ניסיון להגיע להבנות שקטות עם ישראל בתיווך אמריקאי"
+     ]
+    },
+    {
+     "actor": "טורקיה",
+     "declared": [
+      "העמקת התיאום הביטחוני והמדיני מול השלטון החדש בדמשק",
+      "פירוק המסגרות והמיליציות הכורדיות בצפון סוריה"
+     ],
+     "inferred": [
+      "ביסוס דריסת רגל והשפעה אסטרטגית בלבנון ובסוריה לצורך מילוי הוואקום הביטחוני",
+      "שיפור היחסים המדיניים עם ארה\"ב כדי לאפשר רכישת מטוסי קרב מתקדמים"
+     ],
+     "forecast": [
+      "הגברת מאמצי המעורבות בשיקום דרום לבנון והרחבת התיאום הצבאי עם סוריה חרף המבוי הסתום מול הכורדים"
      ]
     }
    ],
    "sources_cited": [
     {
-     "source_id": "src_alma",
-     "url": "https://israel-alma.org/hezbollah-demonstration-in-riad-al-solh-square/",
-     "accessed_at": "2026-12-22T11:40:37+00:00"
+     "source_id": "src_aljazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
     },
     {
      "source_id": "src_almanar",
-     "url": "https://english.almanar.com.lb/article/166097/",
-     "accessed_at": "2026-12-22T11:40:37+00:00"
+     "url": "https://english.almanar.com.lb/article/166752/",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
     },
     {
      "source_id": "src_almonitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/un-official-says-lebanon-needs-international-support-unifil-mandate-set-end",
-     "accessed_at": "2026-12-22T11:40:37+00:00"
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-protests-escalate-lebanon-pm-vows-tougher-response-what-know",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
+    },
+    {
+     "source_id": "src_anadolu",
+     "url": "https://www.aa.com.tr/en/middle-east/russia-hopes-to-sign-deal-on-status-of-military-bases-in-syria-soon-official/4168962",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
     },
     {
      "source_id": "src_bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-     "accessed_at": "2026-12-22T11:40:37+00:00"
-    },
-    {
-     "source_id": "src_enabbaladi",
-     "url": "https://english.enabbaladi.net/archives/2026/12/12-wells-in-jobar-supply-water-to-nine-towns-east-of-damascus/",
-     "accessed_at": "2026-12-22T11:40:37+00:00"
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
     },
     {
      "source_id": "src_france24",
-     "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-     "accessed_at": "2026-12-22T11:40:37+00:00"
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
+    },
+    {
+     "source_id": "src_israelhayom",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22127948",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
+    },
+    {
+     "source_id": "src_mee",
+     "url": "https://www.middleeasteye.net/news/hamas-dismantling-not-discussion-eisenkot-tells-trump",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
     },
     {
      "source_id": "src_newarab",
-     "url": "https://www.newarab.com/news/new-israel-fm-backs-cyprus-greece-pact-amid-turkey-tension",
-     "accessed_at": "2026-12-22T11:40:37+00:00"
+     "url": "https://www.newarab.com/news/israeli-forces-abduct-five-men-southwestern-syria",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
     },
     {
      "source_id": "src_tg_abualiexpress",
-     "url": "https://t.me/abualiexpress/135662",
-     "accessed_at": "2026-12-22T11:40:37+00:00"
+     "url": "https://t.me/abualiexpress/135782",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
     },
     {
-     "source_id": "src_walla",
-     "url": "https://www.walla.co.il/news/military/383967046",
-     "accessed_at": "2026-12-22T11:40:37+00:00"
+     "source_id": "src_tg_idf",
+     "url": "https://t.me/idf_telegram/25884",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
+    },
+    {
+     "source_id": "src_tg_lelotsenzura",
+     "url": "https://t.me/lelotsenzura/95444",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
+    },
+    {
+     "source_id": "src_ynet",
+     "url": "https://www.ynet.co.il/news/article/b1fjzfywqg",
+     "accessed_at": "2026-12-23T17:51:51+00:00"
     }
    ]
   },
   "auto": true,
-  "previous_generated_at": "2026-12-21T20:16:41+00:00",
+  "previous_generated_at": "2026-12-22T11:40:37+00:00",
   "changes": {
-   "NORTH-12221140-01": {
+   "NORTH-12231751-01": {
+    "kind": "new"
+   },
+   "NORTH-12231751-02": {
     "kind": "same",
     "from": "shared_root",
     "to": "shared_root",
-    "prev": "הפגנת ענק של חזבאללה בביירות ועימותים עם כוחות הביטחון",
+    "prev": "הפגנת ענק של תומכי חיזבאללה בביירות ועימות עם כוחות הביטחון",
     "score": 1.0
    },
-   "NORTH-12221140-02": {
+   "NORTH-12231751-03": {
+    "kind": "possible",
+    "prev": "דרישה סורית לנסיגת ישראל מדרום סוריה וחזרה להסכם הפרדת הכוחות",
+    "score": 0.467
+   },
+   "NORTH-12231751-04": {
     "kind": "new"
    },
-   "NORTH-12221140-03": {
+   "NORTH-12231751-05": {
+    "kind": "possible",
+    "prev": "הוצאת צווי מעצר ובכירים לשעבר נעצרו בחקירת הפיצוץ בנמל ביירות",
+    "score": 0.633
+   },
+   "NORTH-12231751-06": {
     "kind": "same",
-    "from": "shared_root",
+    "from": "assessment",
     "to": "shared_root",
-    "prev": "ביקור נשיא צרפת מקרון בדרום לבנון וקריאה לכוח רב-לאומי",
+    "prev": "התרעת האו\"ם מפני ואקום ביטחוני בעקבות סיום מנדט יוניפיל בדרום לבנון",
     "score": 1.0
    },
-   "NORTH-12221140-04": {
+   "NORTH-12231751-07": {
     "kind": "new"
    },
-   "NORTH-12221140-05": {
-    "kind": "new"
-   },
-   "NORTH-12221140-06": {
-    "kind": "same",
-    "from": "initial",
-    "to": "initial",
-    "prev": "פתיחה מחדש של מעבר הגבול אל-ערידה בין סוריה ללבנון",
-    "score": 1.0
-   },
-   "NORTH-12221140-07": {
-    "kind": "new"
-   },
-   "NORTH-12221140-08": {
-    "kind": "new"
-   },
-   "NORTH-12221140-09": {
-    "kind": "new"
-   },
-   "NORTH-12221140-10": {
-    "kind": "new"
-   },
-   "NORTH-12221140-11": {
+   "NORTH-12231751-08": {
     "kind": "new"
    }
   }
