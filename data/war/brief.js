@@ -1,338 +1,159 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-23T18:00:00+02:00",
- "generated_at": "2026-12-23T15:57:53+00:00",
- "model": "gemini-3.8-flash",
+ "slot": "2026-12-24T04:00:00+02:00",
+ "generated_at": "2026-12-24T01:40:28+00:00",
+ "model": "gemini-3.5-flash-lite",
  "arenas": {
-  "iran": {
-   "events": [
-    {
-     "id": "IRAN-12231557-01",
-     "title": "הצהרת טראמפ בנוגע לפעולה באיראן",
-     "summary": "נשיא ארצות הברית דונלד טראמפ הצהיר לאחר פגישה עם ראש הממשלה הישראלי גדי אייזנקוט כי אין תוכנית מיידית לפעולה צבאית באיראן.",
-     "axis": "iran",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-23T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-23T13:09:27+00:00",
-     "last_update_at": "2026-12-23T15:26:37+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135781",
-       "published_at": "2026-12-23T13:09:27+00:00"
-      },
-      {
-       "source_id": "src_bbc",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-23T15:26:37+00:00"
-      },
-      {
-       "source_id": "src_bbc",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-23T13:44:37+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מאר א-לאגו, פלורידה, ארצות הברית",
-       "lat": 26.677,
-       "lon": -80.0379
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12231557-02",
-     "title": "איום איראני בענישה בעקבות התנקשויות",
-     "summary": "דובר משרד ההגנה האיראני אמר כי תוטל ענישה על מי שהורה וביצע התנקשויות באזרחים איראנים.",
-     "axis": "iran",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-23T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-23T15:39:35+00:00",
-     "last_update_at": "2026-12-23T15:39:35+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_irna",
-       "source_root_id": "fh_dcfac8727afe1b8f",
-       "url": "https://en.irna.ir/news/86357618/Punishment-of-those-behind-assassinations-inevitable-Defense",
-       "published_at": "2026-12-23T15:39:35+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "טהראן, איראן",
-       "lat": 35.6893,
-       "lon": 51.3896
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12231557-03",
-     "title": "דיווח על התנקשות במדען נשק כימי",
-     "summary": "ערוץ טלגרם מדווח על חיסול מדען בתחום הנשק הכימי בטהראן על ידי ישראל ביום שקדם לדיווח.",
-     "axis": "iran",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-23T12:21:03+00:00",
-     "last_update_at": "2026-12-23T12:21:03+00:00",
-     "what_is_not_verified": "לא אומת ממקורות רשמיים, דיווח יחיד בערוץ טלגרם",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_lelotsenzura",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/lelotsenzura/95446",
-       "published_at": "2026-12-23T12:21:03+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "טהראן, איראן",
-       "lat": 35.6893,
-       "lon": 51.3896
-      }
-     ]
-    }
-   ]
-  },
   "north": {
    "events": [
     {
-     "id": "NORTH-12231557-01",
-     "title": "תקיפת צה\"ל בבקאע נגד אתר ייצור טילים של חיזבאללה",
-     "summary": "חיל האוויר הישראלי תקף רכיבים באתר צבאי של חיזבאללה ששימש בעבר לייצור אמצעי לחימה באזור ג'נתא בבקאע שבלבנון.",
+     "id": "NORTH-12240140-01",
+     "title": "סיכול משלוח סמים בגבול סוריה",
+     "summary": "הרשות הכללית לנמלים ומכס בסוריה דיווחה על סיכול ניסיון הברחת עשרות קילוגרמים של חשיש ומאות אלפי כדורי קפטגון לכיוון טורקיה.",
      "axis": "north",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-23T00:00:00+00:00",
+     "occurred_at": "2026-12-23T19:36:07+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-23T10:24:59+00:00",
-     "last_update_at": "2026-12-23T10:24:59+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-23T19:36:07+00:00",
+     "last_update_at": "2026-12-23T19:36:07+00:00",
+     "what_is_not_verified": "זהות המבריחים המלאה והקשרים שלהם",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_idf",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/idf_telegram/25884",
-       "published_at": "2026-12-23T10:24:59+00:00"
+       "source_id": "src_enabbaladi",
+       "source_root_id": "fh_a8f98e3d6954cd6c",
+       "url": "https://english.enabbaladi.net/archives/2026/12/syria-foils-bid-to-smuggle-62-kg-of-hashish-and-400000-captagon-pills-into-turkey/",
+       "published_at": "2026-12-23T19:36:07+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "NORTH-12231557-02",
-     "title": "דיווח על תקיפה ישראלית ליד א-נבי שית",
-     "summary": "צה\"ל ביצע תקיפה באזור אלבקאע בסמוך לכפר א-נבי שית במזרח לבנון.",
-     "axis": "north",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-23T14:54:55+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-23T14:54:55+00:00",
-     "last_update_at": "2026-12-23T14:54:55+00:00",
-     "what_is_not_verified": "הדיווח התבסס על הודעה מערוץ טלגרם ללא הודעת דובר רשמית מצורפת",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135785",
-       "published_at": "2026-12-23T14:54:55+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "א-נבי שית, בקאע, לבנון",
-       "lat": 33.8995,
-       "lon": 36.051
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12231557-03",
-     "title": "התייחסות נשיא לבנון לכוח רב לאומי בדרום המדינה",
-     "summary": "נשיא לבנון ג'וזף עון הצהיר על ברכה להשתתפות איטליה בכוח בינלאומי לשמירת היציבות בדרום לבנון בסיום משימת יוניפי\"ל.",
+     "id": "NORTH-12240140-02",
+     "title": "הסרת סנקציות בריטיות מחברת תקשורת",
+     "summary": "משרד החוץ הבריטי הוציא החלטה רשמית להסרת חברת התקשורת הסורית סאריאטל מרשימת הסנקציות שלו.",
      "axis": "north",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-23T00:00:00+00:00",
+     "occurred_at": "2026-12-22T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-23T13:38:49+00:00",
-     "last_update_at": "2026-12-23T13:38:49+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-23T18:38:01+00:00",
+     "last_update_at": "2026-12-23T18:38:01+00:00",
+     "what_is_not_verified": "ההשלכות הכלכליות המדויקות של המהלך",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/135782",
-       "published_at": "2026-12-23T13:38:49+00:00"
+       "source_id": "src_enabbaladi",
+       "source_root_id": "fh_d216255bd9b3521f",
+       "url": "https://english.enabbaladi.net/archives/2026/12/uk-lifts-sanctions-on-syrian-telecom-operator-syriatel/",
+       "published_at": "2026-12-23T18:38:01+00:00"
       }
      ],
-     "places": [
+     "places": []
+    },
+    {
+     "id": "NORTH-12240140-03",
+     "title": "הכחשת שינויים בשירותי תשלום אלקטרוני בסוריה",
+     "summary": "חברת התשלומים האלקטרוניים הסורית שאם קאש פרסמה הודעה רשמית שבה הכחישה שמועות על כוונה לשנות או להפסיק שירותים פיננסיים כלשהם באפליקציה.",
+     "axis": "north",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-23T19:48:09+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-23T19:48:09+00:00",
+     "last_update_at": "2026-12-23T19:48:09+00:00",
+     "what_is_not_verified": "מקור השמועות שהופצו ברשתות",
+     "is_new_in_window": true,
+     "reports": [
       {
-       "name": "דרום לבנון, לבנון",
-       "lat": 33.2481,
-       "lon": 35.5119
+       "source_id": "src_enabbaladi",
+       "source_root_id": "fh_f054633418926a41",
+       "url": "https://english.enabbaladi.net/archives/2026/12/sham-cash-denies-rumors-of-changes-to-payment-services/",
+       "published_at": "2026-12-23T19:48:09+00:00"
       }
-     ]
+     ],
+     "places": []
     }
    ]
   },
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12231557-01",
-     "title": "סיכום על לוח זמנים להפוגות אש בחגים",
-     "summary": "אוקראינה ורוסיה הגיעו להסכמות על מועדי הפסקות אש קצרות לתקופת חג המולד והשנה החדשה למשך שישה ימים בסך הכול.",
+     "id": "UKRAINE-12240140-01",
+     "title": "תחילת הפסקת אש לכבוד חג המולד",
+     "summary": "דיווח על כניסתה לתוקף של הפסקת אש בין רוסיה לאוקראינה לכבוד חג המולד הקתולי עד ה-26 בדצמבר.",
      "axis": "ukraine",
-     "claim_type": "statement",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-23T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-23T15:31:00+00:00",
-     "last_update_at": "2026-12-23T15:31:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "occurred_at": "2026-12-23T21:08:03+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-23T21:08:03+00:00",
+     "last_update_at": "2026-12-23T21:08:03+00:00",
+     "what_is_not_verified": "מידת הציות המלאה בשטח לאורך כל ימי ההפוגה",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_pravda_ua",
+       "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069142/",
-       "published_at": "2026-12-23T15:31:00+00:00"
+       "url": "https://t.me/alexmehacarmel/50679",
+       "published_at": "2026-12-23T21:08:03+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "UKRAINE-12231557-02",
-     "title": "מתקפת טילים וכטב\"מים רוסית מסיבית על אוקראינה",
-     "summary": "רוסיה שיגרה מתקפת טילים וכטב\"מים נרחבת שפגעה בקייב ובאזורים נוספים וגרמה להרוגים ולפצועים שעות לפני הפסקת אש מתוכננת.",
+     "id": "UKRAINE-12240140-02",
+     "title": "יירוט טיל אוקראיני במחוז לנינגרד",
+     "summary": "דובר ממשלתי אזורי ברוסיה טען כי כוחות ההגנה האווירית הפילו לראשונה טיל אוקראיני בשמי מחוז לנינגרד.",
      "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-23T00:00:00+00:00",
+     "occurred_at": "2026-12-23T23:57:55+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-23T14:07:25+00:00",
-     "last_update_at": "2026-12-23T14:57:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-23T23:57:55+00:00",
+     "last_update_at": "2026-12-23T23:57:55+00:00",
+     "what_is_not_verified": "סוג הטיל המדויק וממדי הנזק בשטח",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4198268-injuries-from-russian-attack-on-kyiv-region-rise-to-three.html",
-       "published_at": "2026-12-23T14:57:00+00:00"
-      },
-      {
-       "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4198266-russian-attack-on-zaporizhzhia-apartment-block-injures-three-people.html",
-       "published_at": "2026-12-23T14:33:00+00:00"
-      },
-      {
-       "source_id": "src_guardian",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-       "published_at": "2026-12-23T14:07:25+00:00"
+       "source_id": "src_kyivind",
+       "source_root_id": "fh_34946990f7808d3d",
+       "url": "https://kyivindependent.com/gas-station-reportedly-damaged-in-southern-russia-authorities-claim-ukrainian-missile-downed-over-leningrad-oblast-for-first-time/",
+       "published_at": "2026-12-23T23:57:55+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "קייב, אוקראינה",
-       "lat": 50.45,
-       "lon": 30.5241
-      },
-      {
-       "name": "זפוריז'יה, אוקראינה",
-       "lat": 47.8508,
-       "lon": 35.1183
-      },
-      {
-       "name": "וישהורוד, מחוז קייב, אוקראינה",
-       "lat": 50.5824,
-       "lon": 30.4851
-      }
-     ]
+     "places": []
     },
     {
-     "id": "UKRAINE-12231557-03",
-     "title": "גזר דין ראשון באוקראינה בגין פשע אקוסייד",
-     "summary": "בית משפט באוקראינה גזר בהיעדרם 15 שנות מאסר על חמישה מפקדים רוסים בגין תקיפת מתקן מחקר גרעיני בחרקוב בשנת 2022.",
+     "id": "UKRAINE-12240140-03",
+     "title": "יירוט עצם בלתי מזוהה בפינלנד",
+     "summary": "שר ההגננה של פינלנד אישר כי המדינה יירו עצם אווירי בלתי מזוהה שחצה לשטחה האווירי מרוסיה.",
      "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-23T00:00:00+00:00",
+     "occurred_at": "2026-12-23T20:48:48+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-23T14:23:00+00:00",
-     "last_update_at": "2026-12-23T14:23:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-23T20:48:48+00:00",
+     "last_update_at": "2026-12-23T20:48:48+00:00",
+     "what_is_not_verified": "זהותו המדויקת של העצם שהופל",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_pravda_ua",
-       "source_root_id": "fh_4660806722ac92bf",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069137/",
-       "published_at": "2026-12-23T14:23:00+00:00"
+       "source_id": "src_kyivind",
+       "source_root_id": "fh_ea181408a8cabd90",
+       "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
+       "published_at": "2026-12-23T20:48:48+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "חרקוב, אוקראינה",
-       "lat": 49.9923,
-       "lon": 36.231
-      }
-     ]
-    }
-   ]
-  },
-  "yemen": {
-   "events": [
-    {
-     "id": "YEMEN-12231557-01",
-     "title": "יירוט כטב\"ם חות'י בדרכו לריאד",
-     "summary": "כוחות הקואליציה יירטו והשמידו כלי טיס בלתי מאויש ששוגר על ידי החות'ים לכיוון העיר ריאד.",
-     "axis": "yemen",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-23T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-23T10:43:48+00:00",
-     "last_update_at": "2026-12-23T10:43:48+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_saba_aden",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.sabanew.net/viewstory/158249",
-       "published_at": "2026-12-23T10:43:48+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ריאד, ערב הסעודית",
-       "lat": 24.6389,
-       "lon": 46.716
-      }
-     ]
+     "places": []
     }
    ]
   }
  },
- "skipped": {}
+ "skipped": {
+  "iran": "אותיות בשפה זרה בתוך הטקסט העברי (1) (גם בניסיון חוזר)",
+  "yemen": "אותיות בשפה זרה בתוך הטקסט העברי (1) (גם בניסיון חוזר)"
+ }
 };
