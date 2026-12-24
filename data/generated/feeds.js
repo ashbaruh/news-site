@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-24T06:17:33+00:00",
-  "fetched_at": "2026-12-24T06:17:33+00:00"
+  "checked_at": "2026-12-24T07:17:19+00:00",
+  "fetched_at": "2026-12-24T07:17:19+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,25 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T06:17:43+00:00",
-  "fetched_at": "2026-12-24T06:17:43+00:00"
+  "checked_at": "2026-12-24T07:17:30+00:00",
+  "fetched_at": "2026-12-24T07:17:30+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "Better Dolby Atmos soundbars, proper high-res wireless audio and a portable CD player comeback – What Hi-Fi?’s letter to Santa 2026",
+    "title_he": "סרגלי סאונד טובים יותר של Dolby Atmos, אודיו אלחוטי מתאים ברזולוציה גבוהה וקאמבק של נגן תקליטורים נייד - המכתב של איזה Hi-Fi? לסנטה 2026",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/av/better-dolby-atmos-soundbars-proper-high-res-wireless-audio-and-a-portable-cd-player-comeback-what-hi-fi-s-letter-to-santa-2026",
+    "date": "2026-12-24T07:00:00+00:00"
+   },
+   {
+    "title_en": "The £70 TV accessory that saved Christmas – and the other one that almost ruined it",
+    "title_he": "אביזר הטלוויזיה 70 פאונד שהציל את חג המולד - והשני שכמעט הרס אותו",
+    "translated_by": "google",
+    "link": "https://www.whathifi.com/av/av-accessories/the-gbp70-tv-accessory-that-saved-christmas-and-the-other-one-that-almost-ruined-it",
+    "date": "2026-12-24T07:00:00+00:00"
+   },
    {
     "title_en": "Bigger OLEDs, improved RGB Mini LEDs and upgraded Dolby Atmos soundbars – here's what to expect from CES 2027",
     "title_he": "מסכי OLED גדולים יותר, נוריות RGB Mini משופרות וסאונדברים משודרגים של Dolby Atmos – הנה מה שאפשר לצפות לו ב-CES 2027",
@@ -62,27 +76,13 @@ window.DB.generated = {
     "translated_by": "mymemory",
     "link": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-s90h-42-inch-qe42s90h",
     "date": "2026-12-23T12:02:15+00:00"
-   },
-   {
-    "title_en": "Samsung Display unveils its biggest and brightest QD-OLED panels yet – and they’re coming sooner than you might expect",
-    "title_he": "Samsung Display חושפת את פאנלי ה-QD-OLED הגדולים והבהירים ביותר שלה עד כה – והם יגיעו מוקדם ממה שאתם עשויים לצפות",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-display-unveils-its-biggest-and-brightest-qd-oled-panels-yet-and-theyre-coming-sooner-than-you-might-expect",
-    "date": "2026-12-23T11:49:39+00:00"
-   },
-   {
-    "title_en": "Sony’s revived Walkman headphones are more fashion statement than audio must-have, but I’m addicted to them",
-    "title_he": "אוזניות הווקמן המחודשות של סוני הן יותר הצהרה אופנתית מאשר פריט חובה לאודיו, אבל התמכרתי אליהן",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/headphones/wired-headphones/sonys-revived-walkman-headphones-are-more-fashion-statement-than-audio-must-have-but-im-addicted-to-them",
-    "date": "2026-12-23T10:44:34+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T06:17:43+00:00",
-  "fetched_at": "2026-12-24T06:17:43+00:00"
+  "checked_at": "2026-12-24T07:17:32+00:00",
+  "fetched_at": "2026-12-24T07:17:32+00:00"
  },
- "generated_at": "2026-12-24T06:17:43+00:00",
+ "generated_at": "2026-12-24T07:17:32+00:00",
  "globes": {
   "data": {
    "top": [
@@ -92,12 +92,17 @@ window.DB.generated = {
      "date": "2026-12-24T03:14:00+00:00"
     },
     {
-     "title": "טראמפ ואיזנקוט סיכמו: אלו הקווים האדומים באיראן",
+     "title": "האסטרטגיה הביטחונית החדשה של איזנקוט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568802",
-     "date": "2026-12-24T03:09:00+00:00"
+     "date": "2026-12-24T06:54:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568764",
+     "date": "2026-12-24T06:35:00+00:00"
+    },
     {
      "title": "מצב השווקים: בורסות אסיה מטפסות, וסכום העתק שקרנות הפנסיה צפויות להזרים לוול סטריט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568797",
@@ -109,7 +114,7 @@ window.DB.generated = {
      "date": "2026-12-24T03:29:00+00:00"
     },
     {
-     "title": "\"תשואת חסר\" לדמרי: בית ההשקעות שלא ממליץ לקנות אף מניית בנייה",
+     "title": "אי.בי.אי בהמלצה חריגה: אל תתקרבו למניות הסקטור הזה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568758",
      "date": "2026-12-24T03:25:00+00:00"
     },
@@ -209,11 +214,6 @@ window.DB.generated = {
      "date": "2026-12-23T04:41:00+00:00"
     },
     {
-     "title": "מנכ\"לית ג'י סיטי על עסקת הבזק: \"יהיה יהיר מבחינתי לסמן וי, זו ספינה גדולה\"",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568583",
-     "date": "2026-12-23T03:51:00+00:00"
-    },
-    {
      "title": "רק הצטרפה השנה לגוש האירו וכבר עלתה בכ־95%: הבורסה שעקפה את כולן",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568553",
      "date": "2026-12-23T03:50:00+00:00"
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-24T06:17:34+00:00",
-  "fetched_at": "2026-12-24T06:17:34+00:00"
+  "checked_at": "2026-12-24T07:17:20+00:00",
+  "fetched_at": "2026-12-24T07:17:20+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T06:17:35+00:00",
-  "fetched_at": "2026-12-24T06:17:35+00:00"
+  "checked_at": "2026-12-24T07:17:21+00:00",
+  "fetched_at": "2026-12-24T07:17:21+00:00"
  },
  "tv": {
   "data": [
@@ -2333,8 +2333,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T06:17:36+00:00",
-  "fetched_at": "2026-12-24T06:17:36+00:00"
+  "checked_at": "2026-12-24T07:17:22+00:00",
+  "fetched_at": "2026-12-24T07:17:22+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2555,8 +2555,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-24T06:17:36+00:00",
-  "fetched_at": "2026-12-24T06:17:36+00:00"
+  "checked_at": "2026-12-24T07:17:22+00:00",
+  "fetched_at": "2026-12-24T07:17:22+00:00"
  },
  "ai": {
   "data": {
@@ -2569,20 +2569,25 @@ window.DB.generated = {
      "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
      "title_he": "ChatGPT החדש לשירותים פיננסיים נעשה חכם יותר עם GPT-6.3 Astra",
      "translated_by": "mymemory"
+    },
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/legal-and-governance-2027-meetup/",
+     "date": "2026-12-23T12:57:57+00:00",
+     "launch": false,
+     "title": "רגולציה, דיגיטציה ו-AI: המחלקות המשפטיות בהייטק מתכוננות ל-2027"
     }
    ],
-   "candidates": 3,
+   "candidates": 13,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind",
-    "גיקטיים"
+    "Anthropic"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 780,
+     "likes": 789,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
@@ -2596,29 +2601,22 @@ window.DB.generated = {
      "title": "ActionMeshV2",
      "desc_en": "Generate animated meshes from video",
      "desc_he": "יצירת רשתות מונפשות מסרטון",
-     "likes": 112,
+     "likes": 113,
      "link": "https://huggingface.co/spaces/facebook/ActionMeshV2"
     },
     {
      "title": "The Smol Training Playbook",
      "desc_en": "The secrets to building world-class LLMs",
      "desc_he": "הסודות לבניית לימודי LLM ברמה עולמית",
-     "likes": 3559,
+     "likes": 3560,
      "link": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"
     },
     {
      "title": "pi-H3",
      "desc_en": "MiniMax H3 video in 2–4 steps without a VAE decoder",
      "desc_he": "וידאו MiniMax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 573,
+     "likes": 574,
      "link": "https://huggingface.co/spaces/Lakonik/pi-H3"
-    },
-    {
-     "title": "ACE Music V1 Flash",
-     "desc_en": "Full songs from a description and lyrics, streamed live",
-     "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
-     "likes": 144,
-     "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
      "title": "MiniMax-H3-Image",
@@ -2628,10 +2626,17 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
+     "title": "ACE Music V1 Flash",
+     "desc_en": "Full songs from a description and lyrics, streamed live",
+     "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
+     "likes": 144,
+     "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
      "title": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
      "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
      "desc_he": "הדגמה של אוסף ה-Qwen Image Edit LoRAs",
-     "likes": 83,
+     "likes": 84,
      "link": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental"
     },
     {
@@ -2651,8 +2656,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-24T06:17:41+00:00",
-  "fetched_at": "2026-12-24T06:17:41+00:00"
+  "checked_at": "2026-12-24T07:17:30+00:00",
+  "fetched_at": "2026-12-24T07:17:30+00:00"
  },
  "abroad": {
   "data": {
@@ -2994,8 +2999,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-24T06:17:39+00:00",
-  "fetched_at": "2026-12-24T06:17:39+00:00"
+  "checked_at": "2026-12-24T07:17:25+00:00",
+  "fetched_at": "2026-12-24T07:17:25+00:00"
  },
  "idf": {
   "data": [
@@ -3026,98 +3031,98 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T06:17:40+00:00",
-  "fetched_at": "2026-12-24T06:17:40+00:00"
+  "checked_at": "2026-12-24T07:17:26+00:00",
+  "fetched_at": "2026-12-24T07:17:26+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-24T05:04:00+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "newest": "2026-12-24T06:54:00+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-24T05:04:00+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "newest": "2026-12-24T06:35:00+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-24T05:04:00+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-23T14:21:00+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-24T06:43:00+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-24T06:15:00+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "newest": "2026-12-24T08:08:00+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-24T06:08:00+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "newest": "2026-12-24T06:47:00+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-24T04:08:21+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-22T14:02:46+00:00",
-    "seen_at": "2026-12-24T05:17:39+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-23T15:36:42+00:00",
-    "seen_at": "2026-12-24T05:17:39+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-24T02:32:00+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "newest": "2026-12-24T07:00:00+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-23T13:30:00+00:00",
-    "seen_at": "2026-12-24T06:17:43+00:00",
+    "seen_at": "2026-12-24T07:17:32+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-24T06:17:43+00:00"
+  "checked_at": "2026-12-24T07:17:32+00:00"
  },
  "health_news": {
   "data": [
@@ -3273,7 +3278,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T06:17:40+00:00",
-  "fetched_at": "2026-12-24T06:17:40+00:00"
+  "checked_at": "2026-12-24T07:17:26+00:00",
+  "fetched_at": "2026-12-24T07:17:26+00:00"
  }
 };
