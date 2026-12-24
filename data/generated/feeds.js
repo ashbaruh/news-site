@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-24T08:55:23+00:00",
-  "fetched_at": "2026-12-24T08:55:23+00:00"
+  "checked_at": "2026-12-24T09:17:23+00:00",
+  "fetched_at": "2026-12-24T09:17:23+00:00"
  },
  "animals": {
   "data": [
@@ -44,11 +44,18 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T08:55:33+00:00",
-  "fetched_at": "2026-12-24T08:55:33+00:00"
+  "checked_at": "2026-12-24T09:17:35+00:00",
+  "fetched_at": "2026-12-24T09:17:35+00:00"
  },
  "av_en": {
   "data": [
+   {
+    "title_en": "LG MRGB95 / MRGB96 (75MRGB95)",
+    "title_he": null,
+    "translated_by": null,
+    "link": "https://www.whathifi.com/tv-home-cinema/televisions/lg-mrgb95-mrgb96-75mrgb95",
+    "date": "2026-12-24T09:00:00+00:00"
+   },
    {
     "title_en": "Better Dolby Atmos soundbars, proper high-res wireless audio and a portable CD player comeback – What Hi-Fi?’s letter to Santa 2026",
     "title_he": "סרגלי סאונד טובים יותר של Dolby Atmos, אודיו אלחוטי מתאים ברזולוציה גבוהה וקאמבק של נגן תקליטורים נייד - המכתב של איזה Hi-Fi? לסנטה 2026",
@@ -69,27 +76,20 @@ window.DB.generated = {
     "translated_by": "mymemory",
     "link": "https://www.whathifi.com/av/bigger-oleds-improved-rgb-mini-leds-and-upgraded-dolby-atmos-soundbars-heres-what-to-expect-from-ces-2027",
     "date": "2026-12-23T15:39:16+00:00"
-   },
-   {
-    "title_en": "Samsung S90H 42-inch (QE42S90H)",
-    "title_he": "Samsung S90H 42 אינץ' (QE42S90H)",
-    "translated_by": "mymemory",
-    "link": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-s90h-42-inch-qe42s90h",
-    "date": "2026-12-23T12:02:15+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T08:55:33+00:00",
-  "fetched_at": "2026-12-24T08:55:33+00:00"
+  "checked_at": "2026-12-24T09:17:36+00:00",
+  "fetched_at": "2026-12-24T09:17:36+00:00"
  },
- "generated_at": "2026-12-24T08:55:33+00:00",
+ "generated_at": "2026-12-24T09:17:36+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "אי.בי.אי בהמלצה חריגה: אל תתקרבו למניות הסקטור הזה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568758",
-     "date": "2026-12-24T03:25:00+00:00"
+     "title": "שבוע לדד־ליין: באוצר מנסים למצוא פתרון לחוב של 20 מיליארד שקל",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568744",
+     "date": "2026-12-24T09:12:00+00:00"
     },
     {
      "title": "האסטרטגיה הביטחונית החדשה של איזנקוט",
@@ -101,12 +101,17 @@ window.DB.generated = {
     {
      "title": "יציבות בפתיחה בתל אביב; מניות השבבים הדואליות מטפסות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568764",
-     "date": "2026-12-24T08:20:00+00:00"
+     "date": "2026-12-24T09:10:00+00:00"
     },
     {
      "title": "עליות קלות באירופה ובחוזים העתידיים על וול סטריט",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568797",
-     "date": "2026-12-24T08:11:00+00:00"
+     "date": "2026-12-24T09:10:00+00:00"
+    },
+    {
+     "title": "מי ירוויח מבועת ה־AI? קרן הפנסיה האמריקאית שמהמרת על החשמל של גוגל",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001568828",
+     "date": "2026-12-24T08:35:00+00:00"
     },
     {
      "title": "שטראוס השלימה את רכישת השליטה בחברת החטיפים פריטו-ליי",
@@ -217,17 +222,12 @@ window.DB.generated = {
      "title": "שימשו נגד ישראל: שבבי אנבידיה מתקדמים נמצאו במל\"טים מתאבדים איראניים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568652",
      "date": "2026-12-23T05:47:00+00:00"
-    },
-    {
-     "title": "סוף עידן בהוליווד: קלינט איסטווד נפטר בגיל 96",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001568647",
-     "date": "2026-12-23T05:05:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-24T08:55:24+00:00",
-  "fetched_at": "2026-12-24T08:55:24+00:00"
+  "checked_at": "2026-12-24T09:17:24+00:00",
+  "fetched_at": "2026-12-24T09:17:24+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T08:55:25+00:00",
-  "fetched_at": "2026-12-24T08:55:25+00:00"
+  "checked_at": "2026-12-24T09:17:25+00:00",
+  "fetched_at": "2026-12-24T09:17:25+00:00"
  },
  "tv": {
   "data": [
@@ -2333,8 +2333,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T08:55:25+00:00",
-  "fetched_at": "2026-12-24T08:55:25+00:00"
+  "checked_at": "2026-12-24T09:17:26+00:00",
+  "fetched_at": "2026-12-24T09:17:26+00:00"
  },
  "ligat_haal": {
   "data": {
@@ -2555,8 +2555,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-24T08:55:25+00:00",
-  "fetched_at": "2026-12-24T08:55:25+00:00"
+  "checked_at": "2026-12-24T09:17:26+00:00",
+  "fetched_at": "2026-12-24T09:17:26+00:00"
  },
  "ai": {
   "data": {
@@ -2578,23 +2578,24 @@ window.DB.generated = {
      "title": "רגולציה, דיגיטציה ו-AI: המחלקות המשפטיות בהייטק מתכוננות ל-2027"
     }
    ],
-   "candidates": 12,
+   "candidates": 11,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 800,
+     "likes": 807,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 1049,
+     "likes": 1050,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2633,13 +2634,6 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     },
     {
-     "title": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
-     "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
-     "desc_he": "הדגמה של אוסף ה-Qwen Image Edit LoRAs",
-     "likes": 84,
-     "link": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental"
-    },
-    {
      "title": "Qwen 2511 + Flux.2 Klein",
      "desc_en": "Edit images with Qwen and enhance with FLUX.2 Klein",
      "desc_he": "ערוך תמונות עם Qwen והגבר עם FLUX.2 Klein",
@@ -2652,12 +2646,19 @@ window.DB.generated = {
      "desc_he": "צור מוזיקה 100% באופן מקומי בדפדפן שלך בחינם",
      "likes": 46,
      "link": "https://huggingface.co/spaces/webml-community/songpress-studio"
+    },
+    {
+     "title": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
+     "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
+     "desc_he": "הדגמה של אוסף ה-Qwen Image Edit LoRAs",
+     "likes": 84,
+     "link": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-24T08:55:32+00:00",
-  "fetched_at": "2026-12-24T08:55:32+00:00"
+  "checked_at": "2026-12-24T09:17:34+00:00",
+  "fetched_at": "2026-12-24T09:17:34+00:00"
  },
  "abroad": {
   "data": {
@@ -2745,15 +2746,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "לא קנבארו: פירלו או אומטיטי יאמנו את גאנדלמן?",
-     "link": "https://www.one.co.il/Article/542567.html?ref=rss",
-     "date": "2026-12-23T13:40:00+00:00",
-     "source": "ONE",
-     "players": [
-      "עומרי גאנדלמן"
-     ]
-    },
-    {
      "title": "באנגליה מתלהבים, וקובעים: למה דניאל פרץ השוער הכי טוב בליגה",
      "link": "https://sports.walla.co.il/item/3880450",
      "date": "2026-12-23T12:21:00+00:00",
@@ -2793,6 +2785,15 @@ window.DB.generated = {
      "title": "בארה\"ב קבעו: לפי ערכו, זה צריך להיות חוזהו של דני אבדיה",
      "link": "https://sports.walla.co.il/item/3880362",
      "date": "2026-12-22T16:05:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
+     ]
+    },
+    {
+     "title": "עדיין מקדים כוכבי ענק: הדירוג החדש של דני אבדיה",
+     "link": "https://sports.walla.co.il/item/3880357",
+     "date": "2026-12-22T15:47:00+00:00",
      "source": "וואלה",
      "players": [
       "דני אבדיה"
@@ -2999,11 +3000,16 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-24T08:55:28+00:00",
-  "fetched_at": "2026-12-24T08:55:28+00:00"
+  "checked_at": "2026-12-24T09:17:30+00:00",
+  "fetched_at": "2026-12-24T09:17:30+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "לקראת חג המולד: דריכות בצה\"ל מחשש מפרובוקציות נגד נוצרים ופגיעה בכנסיות",
+    "link": "https://www.walla.co.il/news/military/383967552",
+    "date": "2026-12-24T08:03:59+00:00"
+   },
    {
     "title": "צה\"ל חיסל מחבל חמאס שהשתתף בחטיפת חיילים ב-7 באוקטובר",
     "link": "https://www.walla.co.il/news/military/383967544",
@@ -3023,67 +3029,61 @@ window.DB.generated = {
     "title": "התקיפה שנבלמה והאזהרה מאלפי הרוגים: מה לא מספרים לנו על האיום האיראני?",
     "link": "https://www.walla.co.il/news/military/383967198",
     "date": "2026-12-22T10:25:22+00:00"
-   },
-   {
-    "title": "מקלעים ברחובות טהרן - וצלפים על הגגות: היערכות צה\"ל וארה\"ב לאחר חיסול המדען",
-    "link": "https://www.walla.co.il/news/military/383966982",
-    "date": "2026-12-22T08:23:58+00:00"
    }
   ],
-  "ok": false,
-  "error": "not well-formed (invalid token): line 1, column 0",
-  "checked_at": "2026-12-24T08:55:28+00:00",
-  "fetched_at": "2026-12-24T08:17:29+00:00"
+  "ok": true,
+  "checked_at": "2026-12-24T09:17:31+00:00",
+  "fetched_at": "2026-12-24T09:17:31+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-24T08:50:00+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "newest": "2026-12-24T09:12:00+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-24T08:20:00+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "newest": "2026-12-24T09:10:00+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-24T08:11:00+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "newest": "2026-12-24T09:10:00+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-23T14:21:00+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-24T09:27:00+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-24T09:40:00+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "newest": "2026-12-24T10:12:00+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-24T08:46:00+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "newest": "2026-12-24T09:08:00+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-24T07:27:59+00:00",
-    "seen_at": "2026-12-24T08:17:34+00:00",
+    "newest": "2026-12-24T08:03:59+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3095,35 +3095,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-24T08:03:32+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "newest": "2026-12-24T09:11:51+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-18T14:00:32+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-24T07:00:00+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "newest": "2026-12-24T09:00:00+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-23T13:30:00+00:00",
-    "seen_at": "2026-12-24T08:55:33+00:00",
+    "seen_at": "2026-12-24T09:17:36+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-24T08:55:33+00:00"
+  "checked_at": "2026-12-24T09:17:36+00:00"
  },
  "health_news": {
   "data": [
@@ -3279,7 +3279,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-24T08:55:28+00:00",
-  "fetched_at": "2026-12-24T08:55:28+00:00"
+  "checked_at": "2026-12-24T09:17:31+00:00",
+  "fetched_at": "2026-12-24T09:17:31+00:00"
  }
 };
