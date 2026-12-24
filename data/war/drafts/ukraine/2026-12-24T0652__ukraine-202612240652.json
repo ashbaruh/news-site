@@ -1,0 +1,450 @@
+{
+ "status": "draft",
+ "received_sha256_12": "a87fd6be0ec7",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "initial": 7,
+   "shared_root": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-24T06:52:41+00:00",
+  "window": {
+   "from": "2026-12-23T06:52:41+00:00",
+   "to": "2026-12-24T06:52:41+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "ukraine-202612240652"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה מתאפיינת בתקיפות אוויריות נרחבות של צבא רוסיה הכוללות טילים וכטבמים נגד תשתיות ואזורים עירוניים, לצד פעילות קרקעיים ממוקדת. במקביל לכך, נכנסה לתוקפה הפסקת אש זמנית לחג המולד בתיווך ארצות הברית, תוך המשך דיווחים על שמירתה בשטח והיערכות לקבלת סיוע צבאי חיצוני נוסף באוקראינה.",
+  "fronts": [
+   {
+    "name": "חזית אוריחיב",
+    "status": "פעילה עם מתקפה מכנית רוסית"
+   },
+   {
+    "name": "החזית האווירית",
+    "status": "תקיפות טילים וכטבמים נרחבות לקראת הפסקת האש"
+   },
+   {
+    "name": "מרחב הגבול ומדינות שכנות",
+    "status": "אירועי נפילת שברים וירוט במולדובה ובמחוזות רוסיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12240652-01",
+    "title": "יירוט רחפן תקיפה",
+    "summary": "רחפן היירוט הרוסי יולקה ביצע יירוט קינטי של רחפן תקיפה אוקראיני מסוג הורנט.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T06:48:39+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T06:48:39+00:00",
+    "last_update_at": "2026-12-24T06:48:39+00:00",
+    "what_is_not_verified": "לא מאומת מעבר לדיווח הערוץ.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135807",
+      "published_at": "2026-12-24T06:48:39+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12240652-02",
+    "title": "תקיפה אוקראינית על מחוז רוסטוב",
+    "summary": "תקיפה אוקראינית במהלך הלילה במחוז רוסטוב בדרום רוסיה גרמה למותו של אדם אחד ולפציעת שישה נוספים.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T05:22:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T05:22:00+00:00",
+    "last_update_at": "2026-12-24T05:22:00+00:00",
+    "what_is_not_verified": "לא מאומת מעבר להודעת סוכנות הידיעות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2240349",
+      "published_at": "2026-12-24T05:22:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז רוסטוב, רוסיה",
+      "lat": 44.4977,
+      "lon": 42.5301
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12240652-03",
+    "title": "תקיפות נרחבות של רוסיה טרם הפסקת האש",
+    "summary": "רוסיה ביצעה מתקפת טילים וכטבמים נרחבת לעבר מספר ערים באוקראינה, שהביאה להרג של לפחות 19 בני אדם ולפגיעה בתשתיות אזרחיות.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T13:13:07+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T13:13:07+00:00",
+    "last_update_at": "2026-12-24T02:24:07+00:00",
+    "what_is_not_verified": "היקף הנזק המלא והנתונים המדויקים אינם מאומתים במלואם מעבר לגורמי החירום.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect",
+      "published_at": "2026-12-24T02:24:07+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "published_at": "2026-12-23T17:21:09+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/video/2026/dec/23/when-will-this-finally-end-10-killed-in-ukraine-hours-before-christmas-truce-video",
+      "published_at": "2026-12-23T13:13:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     },
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12240652-04",
+    "title": "פגיעה במשרד הצלב האדום בקייב",
+    "summary": "במהלך התקיפות הרוסיות נפגע בניין המשרדים של הצלב האדום הבינלאומי בקייב.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T02:24:07+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T02:24:07+00:00",
+    "last_update_at": "2026-12-24T02:24:07+00:00",
+    "what_is_not_verified": "לא מאומת מעבר להצהרת ארגון הצלב האדום.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_96ec12de9ad8d8de",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect",
+      "published_at": "2026-12-24T02:24:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12240652-05",
+    "title": "פגיעת טיל איסקנדר בגשר בקייב",
+    "summary": "טיל איסקנדר פגע בכלי רכב אזרחיים שנסעו על גשר פודולסק בקייב.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:46:23+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T00:46:23+00:00",
+    "last_update_at": "2026-12-24T00:46:23+00:00",
+    "what_is_not_verified": "לא מאומת מעבר לתיעוד בערוץ הטלגרם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50683",
+      "published_at": "2026-12-24T00:46:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12240652-06",
+    "title": "כניסת הפסקת האש לתוקף",
+    "summary": "הפסקת אש לחג המולד בין רוסיה לאוקראינה נכנסה לתוקף בהסכמת הצדדים ובתיווך אמריקאי.",
+    "axis": "משא ומתן והפסקת אש",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T21:08:03+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T21:08:03+00:00",
+    "last_update_at": "2026-12-24T00:36:14+00:00",
+    "what_is_not_verified": "משך הישענות ההסכם אינו מאומת לטווח ארוך.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_76d27d302f6bca81",
+      "url": "https://www.israelhayom.co.il/news/world-news/article/22130874",
+      "published_at": "2026-12-24T00:36:14+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "fh_76d27d302f6bca81",
+      "url": "https://www.maariv.co.il/breaking-news/article-1401870",
+      "published_at": "2026-12-24T00:02:03+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_76d27d302f6bca81",
+      "url": "https://t.me/alexmehacarmel/50679",
+      "published_at": "2026-12-23T21:08:03+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12240652-07",
+    "title": "יירוט טיל אוקראיני במחוז לנינגרד",
+    "summary": "לראשונה מאז תחילת המלחמה, מערכות ההגנה אווירית של רוסיה יירטו טיל אוקראיני מעל מחוז לנינגרד.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T11:24:39+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T11:24:39+00:00",
+    "last_update_at": "2026-12-23T23:57:55+00:00",
+    "what_is_not_verified": "הפרט כי זו הפעם הראשונה מאומת רק חלקית על ידי דובר מקומי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/gas-station-reportedly-damaged-in-southern-russia-authorities-claim-ukrainian-missile-downed-over-leningrad-oblast-for-first-time/",
+      "published_at": "2026-12-23T23:57:55+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/23/ukrainian-missile-shot-down-over-russia-s-leningrad-region-for-first-time-since-start-of-war",
+      "published_at": "2026-12-23T11:24:39+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12240652-08",
+    "title": "יירוט עצם אווירי בלתי מזוהה בפינלנד",
+    "summary": "פינלנד הפילה עצם אווירי בלתי מזוהה שנכנס למרחב האווירי שלה מרוסיה.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T20:48:48+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T20:48:48+00:00",
+    "last_update_at": "2026-12-23T20:48:48+00:00",
+    "what_is_not_verified": "זהות העצם המדויקת אינה מפורטת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_ea181408a8cabd90",
+      "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
+      "published_at": "2026-12-23T20:48:48+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12240652-09",
+    "title": "שברי רחפן נמצאו במולדובה",
+    "summary": "שברי רחפן התגלו בשדה במחוז סורוקה במולדובה.",
+    "axis": "תקיפות והגנה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T20:20:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T20:20:00+00:00",
+    "last_update_at": "2026-12-23T20:20:00+00:00",
+    "what_is_not_verified": "מקור הרחפן המדויק נבדק על ידי הרשויות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069206/",
+      "published_at": "2026-12-23T20:20:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12240652-10",
+    "title": "מתקפה מכנית רוסית בחזית אוריחיב",
+    "summary": "כוחות רוסיים פתחו במתקפה מכנית רחבת היקף לעבר נובודניליבקה שבחזית אוריחיב, הכוללת עשרות כלי רכב.",
+    "axis": "החזית היבשתית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T18:34:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T18:34:00+00:00",
+    "last_update_at": "2026-12-23T18:34:00+00:00",
+    "what_is_not_verified": "הנתונים על מספר הכלים שנפגעו מבוססים על דיווחים ראשוניים של אנליסטים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069177/",
+      "published_at": "2026-12-23T18:34:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נובודניליבקה, אוקראינה",
+      "lat": 47.9645,
+      "lon": 32.8014
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "היקף האבדות המדויק בצד הרוסי והאוקראיני",
+   "מידת הציות המלאה והיציבות של הפסקת האש בטווח הארוך",
+   "הפרטים המדויקים אודות ניסיונות הפגיעה בסכר תחנת הכוח ההידרואלקטרית בקייב"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0678,
+    "unit": "USD",
+    "change_pct": -0.11,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-23T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "שמירה על הפסקת האש כל עוד הצד השני מכבד אותה",
+     "קבלת גיבוי ביטחוני ומדיני מאירופה ומארצות הברית"
+    ],
+    "inferred": [
+     "בלימת התקיפות הרוסיות על תשתיות האנרגיה הקריטיות",
+     "המשך קבלת אספחי חימוש מתקדם והסרת מגבלות טכנולוגיות על כטבמים"
+    ],
+    "forecast": [
+     "התארגנות מחדש בתקופת הפסקת האש",
+     "פנייה לגורמים בינלאומיים להארכת הפסקות האש"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "הגנה על האינטרסים וסיכול האיומים במרחב",
+     "עמידה בהסכמות זמניות על הפסקת אש בכפוף לתנאים"
+    ],
+    "inferred": [
+     "החלשת התשתיות האזרחיות והכלכליות של אוקראינה טרם יישום הפסקות אש",
+     "ניצול תנאי מזג האוויר לשיפור עמדות טקטיות בשטח"
+    ],
+    "forecast": [
+     "הפרות נקודתיות של הפסקת האש במקרה של זיהוי הזדמנויות מבצעיות",
+     "המשך לחץ צבאי ואווירי לאחר תום מועדי הפוגות החגים"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "תיווך והשגת הפסקת אש זמנית בתקופת החגים בין הצדדים"
+    ],
+    "inferred": [
+     "שאיפה להפחתת ההסלמה הרגעית ומניעת משברים הומניטריים רחבים בחורף",
+     "הורדת הלחץ הדיפלומטי סביב סוגיות טכנולוגיות רגישות כמו סטארלינק"
+    ],
+    "forecast": [
+     "ניסיון להאריך את הפסקת האש מעבר למועד שנקבע"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect",
+    "accessed_at": "2026-12-24T06:52:41+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/article/22130874",
+    "accessed_at": "2026-12-24T06:52:41+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
+    "accessed_at": "2026-12-24T06:52:41+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1401870",
+    "accessed_at": "2026-12-24T06:52:41+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/23/ukrainian-missile-shot-down-over-russia-s-leningrad-region-for-first-time-since-start-of-war",
+    "accessed_at": "2026-12-24T06:52:41+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069177/",
+    "accessed_at": "2026-12-24T06:52:41+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2240349",
+    "accessed_at": "2026-12-24T06:52:41+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135807",
+    "accessed_at": "2026-12-24T06:52:41+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50679",
+    "accessed_at": "2026-12-24T06:52:41+00:00"
+   }
+  ]
+ }
+}

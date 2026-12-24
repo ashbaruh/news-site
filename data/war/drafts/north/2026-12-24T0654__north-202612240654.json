@@ -1,0 +1,328 @@
+{
+ "status": "draft",
+ "received_sha256_12": "a58c3dcd2583",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 1,
+   "verified": 1,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-24T06:54:35+00:00",
+  "window": {
+   "from": "2026-12-23T06:54:35+00:00",
+   "to": "2026-12-24T06:54:35+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612240654"
+  },
+  "summary": "הגזרה הצפונית סוערת כאשר בלבנון מתחוללת הסלמה במחאות תומכי חיזבאללה נגד צעדי הממשלה לפירוק הארגון מנשקו ולצד תקיפות אוויריות ישראליות חוזרות ונשנות. במקביל, בסוריה נמשכות פעילויות קרקעיות של צה\"ל במרחב קוניטרה, לצד מאמצים של השלטון החדש לייצב את הכלכלה ולנהל דיאלוג אזורי ובינלאומי מול מעצמות.",
+  "fronts": [
+   {
+    "name": "חזית לבנון",
+    "status": "פעיל ומוסלים"
+   },
+   {
+    "name": "חזית סוריה",
+    "status": "פעיל חלקית"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12240654-01",
+    "title": "הסלמת מחאות חיזבאללה בלבנון",
+    "summary": "תומכי חיזבאללה מקיימים מחאות ממושכות, חוסמים כבישים, מציתים עצי חג מולד ומתעמתים עם כוחות הביטחון על רקע הלחץ הממשלתי לצמצם את נשק הארגון.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T08:10:13+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T08:10:13+00:00",
+    "last_update_at": "2026-12-24T05:39:58+00:00",
+    "what_is_not_verified": "אחריות ישירה של הנהגת חיזבאללה למעשי ההשחתה הספציפיים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22131142",
+      "published_at": "2026-12-24T05:39:58+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/skog33fz7x",
+      "published_at": "2026-12-23T22:05:50+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/lebanese-army-begins-reopening-roads-amid-ongoing-hezbollah-protests/4169251",
+      "published_at": "2026-12-23T22:02:18+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T16:56:28+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-protests-escalate-lebanon-pm-vows-tougher-response-what-know",
+      "published_at": "2026-12-23T15:40:19+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+      "published_at": "2026-12-23T08:10:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12240654-02",
+    "title": "תקיפות צה\"ל בלבנון",
+    "summary": "חיל האוויר הישראלי תקף רכיבים במרחב אתר צבאי של חיזבאללה ששימש לייצור טילי אסטרטגיה בג'נתא, לצד תקיפות נוספות בדרום לבנון.",
+    "axis": "לבנון וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T09:25:53+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T09:25:53+00:00",
+    "last_update_at": "2026-12-23T19:34:14+00:00",
+    "what_is_not_verified": "היקף הנזק המלא שנגרם לאתר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/166782/",
+      "published_at": "2026-12-23T19:34:14+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95447",
+      "published_at": "2026-12-23T18:50:05+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/166802/",
+      "published_at": "2026-12-23T18:47:42+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135785",
+      "published_at": "2026-12-23T14:54:55+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25884",
+      "published_at": "2026-12-23T10:24:59+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95444",
+      "published_at": "2026-12-23T09:25:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'נתא, לבנון",
+      "lat": 33.8391,
+      "lon": 36.0996
+     },
+     {
+      "name": "מייפדון, לבנון",
+      "lat": 33.3485,
+      "lon": 35.4772
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12240654-03",
+    "title": "פשיטות כוחות צה\"ל בדרום-מערב סוריה וחטיפת אזרחים",
+    "summary": "כוחות צה\"ל נכנסו למספר כפרים במחוז קוניטרה, ביצעו ירי, הקימו מחסומים זמניים וחטפו חמישה אזרחים מקומיים.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T17:11:19+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T17:11:19+00:00",
+    "last_update_at": "2026-12-23T17:11:19+00:00",
+    "what_is_not_verified": "מצבם הנוכחי של העצורים והאם הוגשו נגדם כתבי אישום רשמיים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israeli-forces-abduct-five-men-southwestern-syria",
+      "published_at": "2026-12-23T17:11:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מעריה, סוריה",
+      "lat": 32.7646,
+      "lon": 35.7994
+     },
+     {
+      "name": "אל-חוריה, סוריה",
+      "lat": 36.2579,
+      "lon": 38.8643
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12240654-04",
+    "title": "סיכול משלוח סמים בגבול סוריה-טורקיה",
+    "summary": "רשויות המכס ומשמר הגבול בסוריה סיכלו ניסיון הברחה של חשיש וכדורי קפטגון לשטח טורקיה.",
+    "axis": "מעורבות טורקיה בסוריה ובלבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T19:36:07+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-23T19:36:07+00:00",
+    "last_update_at": "2026-12-23T19:36:07+00:00",
+    "what_is_not_verified": "זהות העצורים המעורבים בניסיון ההברחה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_a8f98e3d6954cd6c",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-foils-bid-to-smuggle-62-kg-of-hashish-and-400000-captagon-pills-into-turkey/",
+      "published_at": "2026-12-23T19:36:07+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות חיזבאללה כי אינם קשורים למעשי ההשחתה ושריפת העצים בביירות",
+   "הפרטים המדויקים סביב מתווה הסדר עתידי אפשרי בין ישראל לממשלת סוריה החדשה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3086,
+    "unit": "ILS",
+    "change_pct": -1.26,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-23T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "המשך הגנה על קיומו של הארגון ודבקות בלחימה ושחרור אדמות"
+    ],
+    "inferred": [
+     "הפעלת לחץ פנימי כבד על השלטון הלבנוני כדי למנוע צעדים לחיסול התשתיות הצבאיות של הארגון"
+    ],
+    "forecast": [
+     "הגברת החיכוך האזרחי בתוך לבנון מול מוסדות המדינה וכוחות הביטחון"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת בנייה מחדש של יכולות צבאיות וייצור אמצעי לחימה של חיזבאללה",
+     "הסרת איומים צבאיים תוך הקפדה על סיכומי ההסכמים"
+    ],
+    "inferred": [
+     "שמירה על חופש פעולה מבצעי בתוך שטח סוריה ולבנון"
+    ],
+    "forecast": [
+     "המשך תקיפות נקודתיות נגד תשתיות טרור וחיזוק מנופי הלחץ הביטחוניים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/166802/",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-protests-escalate-lebanon-pm-vows-tougher-response-what-know",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/lebanese-army-begins-reopening-roads-amid-ongoing-hezbollah-protests/4169251",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/syria-foils-bid-to-smuggle-62-kg-of-hashish-and-400000-captagon-pills-into-turkey/",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22131142",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/israeli-forces-abduct-five-men-southwestern-syria",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135785",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25884",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95444",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/skog33fz7x",
+    "accessed_at": "2026-12-24T06:54:35+00:00"
+   }
+  ]
+ }
+}

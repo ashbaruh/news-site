@@ -1,0 +1,220 @@
+{
+ "status": "draft",
+ "received_sha256_12": "7924d288f925",
+ "preview": {
+  "events": 2,
+  "levels": {
+   "shared_root": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-24T06:53:57+00:00",
+  "window": {
+   "from": "2026-12-23T06:53:57+00:00",
+   "to": "2026-12-24T06:53:57+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612240653"
+  },
+  "summary": "הלחימה בזירת תימן והחות'ים כוללת חילופי תקיפות בין המיליציה החות'ית לבין הקואליציה בהובלת סעודיה. החות'ים ממשיכים לשגר טילים וכטב\"מים לעבר שטח סעודיה ומתקני אנרגיה, ובתגובה מבוצעות תקיפות נגד וירוטים באזורים שונים בתימן ובממלכה, לצד עיחim קרקעיים מרובים במחוז תעז.",
+  "fronts": [
+   {
+    "name": "חזית סעודיה-תימן",
+    "status": "פעיל - שיגורי טילים וכטב\"מים של החות'ים לעבר סעודיה ויירוטים מצד הקואליציה"
+   },
+   {
+    "name": "הזירה הפנימית בתימן",
+    "status": "פעיל - עימותים קשים, הפגזות ותקיפות הדדיות במחוז תעז ובאזורים נוספים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12240653-01",
+    "title": "פגיעות וירי טילים וכטב\"מים בסעודיה ובתימן",
+    "summary": "החות'ים טענו שביצעו תקיפות על שלושה מתקני אנרגיה בסעודיה, בעוד כוחות סעודיים והקואליציה יירטו והפילו טילים וכטב\"מים ששוגרו לעבר שטח סעודיה, בין היתר לכיוון אזור ריאד ומזרח המדינה. במקביל דווח על תקיפות אוויריות בתימן.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T07:36:50+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T07:36:50+00:00",
+    "last_update_at": "2026-12-24T05:44:23+00:00",
+    "what_is_not_verified": "האם טענות החות'ים על פגיעה מוצלחת במתקני אנרגיה נכונות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158302",
+      "published_at": "2026-12-24T05:44:23+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "published_at": "2026-12-24T04:36:40+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-24T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-drones-intercepted-and-destroyed-over-riyadh-saudi-led-coalition",
+      "published_at": "2026-12-23T20:39:35+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158295",
+      "published_at": "2026-12-23T20:00:15+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed",
+      "published_at": "2026-12-23T07:36:50+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12240653-02",
+    "title": "נפגעים ואזרחים פצועים כתוצאה מתקיפות בתימן",
+    "summary": "נמסר על אזרחים שנפצעו כתוצאה מהפגזות ותקיפות במחוז תעז בתימן, וכן על פעילות מבצעית והתנגשות צבאית באזור.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-23T16:09:28+00:00",
+    "last_update_at": "2026-12-24T06:18:07+00:00",
+    "what_is_not_verified": "המספר המדויק של הנפגעים והנזקים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158308",
+      "published_at": "2026-12-24T06:18:07+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz",
+      "published_at": "2026-12-23T22:49:54+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people",
+      "published_at": "2026-12-23T19:26:54+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158278",
+      "published_at": "2026-12-23T16:09:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות החות'ים על פגיעה מדויקת בשלושה מתקני אנרגיה בסעודיה",
+   "המספר המדויק של הנפגעים וההרוגים בעימותים ובתקיפות האוויריות בתעז ובצנעא"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3086,
+    "unit": "ILS",
+    "change_pct": -1.26,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-23T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "פגיעה במתקני אנרגיה ובתשתיות בסעודיה"
+    ],
+    "inferred": [
+     "הפעלת לחץ צבאי וכלכלי על סעודיה ועל כוחות הקואליציה",
+     "הרחבת מרחב הפעולה וההשפעה בתוך תימן באמצעות לחץ צבאי"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור של כטב\"מים וטילים לעבר יעדים בסעודיה",
+     "המשך הלחימה וההתנגשות הקרקעית בתוך מחוזות תימן כמו תעז"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה",
+    "declared": [
+     "יירוט והשמדת איומים אוויריים בדמות טילים וכטב\"מים שמשגרים החות'ים"
+    ],
+    "inferred": [
+     "מניעת פגיעה בתשתיות קריטיות ובמרכזי אוכלוסין בסעודיה",
+     "בלימת ההתקדמות והיכולות הצבאיות של החות'ים בתוך תימן"
+    ],
+    "forecast": [
+     "המשך תקיפות אוויריות והגנה אקטיבית מפני שיגורים חות'יים",
+     "תמיכה בפעילות צבאית מקומית נגד מעוזי החות'ים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+    "accessed_at": "2026-12-24T06:53:57+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people",
+    "accessed_at": "2026-12-24T06:53:57+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed",
+    "accessed_at": "2026-12-24T06:53:57+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158278",
+    "accessed_at": "2026-12-24T06:53:57+00:00"
+   }
+  ]
+ }
+}
