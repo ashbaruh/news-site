@@ -1,150 +1,292 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-24T04:00:00+02:00",
- "generated_at": "2026-12-24T01:40:28+00:00",
- "model": "gemini-3.5-flash-lite",
+ "slot": "2026-12-24T12:00:00+02:00",
+ "generated_at": "2026-12-24T09:40:25+00:00",
+ "model": "gemini-3.8-flash",
  "arenas": {
-  "north": {
+  "iran": {
    "events": [
     {
-     "id": "NORTH-12240140-01",
-     "title": "סיכול משלוח סמים בגבול סוריה",
-     "summary": "הרשות הכללית לנמלים ומכס בסוריה דיווחה על סיכול ניסיון הברחת עשרות קילוגרמים של חשיש ומאות אלפי כדורי קפטגון לכיוון טורקיה.",
-     "axis": "north",
-     "claim_type": "incident",
+     "id": "IRAN-12240940-01",
+     "title": "השמדת כלי שיט בלתי מאויש אמריקני במצר הורמוז",
+     "summary": "חיל הים של משמרות המהפכה הודיע כי השמיד כלי שיט בלתי מאויש אמריקני רביעי במצר הורמוז.",
+     "axis": "iran",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-23T19:36:07+00:00",
+     "occurred_at": "2026-12-24T09:26:23+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-23T19:36:07+00:00",
-     "last_update_at": "2026-12-23T19:36:07+00:00",
-     "what_is_not_verified": "זהות המבריחים המלאה והקשרים שלהם",
+     "first_reported_at": "2026-12-24T09:26:23+00:00",
+     "last_update_at": "2026-12-24T09:26:23+00:00",
+     "what_is_not_verified": "אין אימות עצמאי לטענת משמרות המהפכה בדבר השמדת הכלי האמריקני.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "fh_a8f98e3d6954cd6c",
-       "url": "https://english.enabbaladi.net/archives/2026/12/syria-foils-bid-to-smuggle-62-kg-of-hashish-and-400000-captagon-pills-into-turkey/",
-       "published_at": "2026-12-23T19:36:07+00:00"
+       "source_id": "src_irna",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86358012/IRGC-Fourth-US-unmanned-surface-vessel-destroyed-in-Strait-of",
+       "published_at": "2026-12-24T09:26:23+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "NORTH-12240140-02",
-     "title": "הסרת סנקציות בריטיות מחברת תקשורת",
-     "summary": "משרד החוץ הבריטי הוציא החלטה רשמית להסרת חברת התקשורת הסורית סאריאטל מרשימת הסנקציות שלו.",
-     "axis": "north",
+     "id": "IRAN-12240940-02",
+     "title": "הפלת כלי טיס בלתי מאויש אמריקני בדרום איראן",
+     "summary": "משמרות המהפכה דיווחו על הפלת כטב\"ם אמריקני מדגם אם-קיו-9 באזור דרומית לג'אסכ.",
+     "axis": "iran",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-22T00:00:00+00:00",
+     "occurred_at": "2026-12-24T08:09:58+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-23T18:38:01+00:00",
-     "last_update_at": "2026-12-23T18:38:01+00:00",
-     "what_is_not_verified": "ההשלכות הכלכליות המדויקות של המהלך",
+     "first_reported_at": "2026-12-24T08:09:58+00:00",
+     "last_update_at": "2026-12-24T08:09:58+00:00",
+     "what_is_not_verified": "אין אישור עצמאי או אמריקני להפלת כלי הטיס.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "fh_d216255bd9b3521f",
-       "url": "https://english.enabbaladi.net/archives/2026/12/uk-lifts-sanctions-on-syrian-telecom-operator-syriatel/",
-       "published_at": "2026-12-23T18:38:01+00:00"
+       "source_id": "src_irna",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86357968/IRGC-downs-60th-US-MQ-9-drone-near-Jask",
+       "published_at": "2026-12-24T08:09:58+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "ג'אסכ, איראן",
+       "lat": 25.6436,
+       "lon": 57.7746
+      }
+     ]
     },
     {
-     "id": "NORTH-12240140-03",
-     "title": "הכחשת שינויים בשירותי תשלום אלקטרוני בסוריה",
-     "summary": "חברת התשלומים האלקטרוניים הסורית שאם קאש פרסמה הודעה רשמית שבה הכחישה שמועות על כוונה לשנות או להפסיק שירותים פיננסיים כלשהם באפליקציה.",
-     "axis": "north",
+     "id": "IRAN-12240940-03",
+     "title": "פגיעת מוקשים ימיים במכליות במצר הורמוז",
+     "summary": "צבא איראן מסר כי ארבע מכליות נוספות עלו באש לאחר שפגעו במוקשים ימיים באזור סגור ממזרח למצר הורמוז.",
+     "axis": "iran",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-23T19:48:09+00:00",
+     "occurred_at": "2026-12-24T06:15:57+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-23T19:48:09+00:00",
-     "last_update_at": "2026-12-23T19:48:09+00:00",
-     "what_is_not_verified": "מקור השמועות שהופצו ברשתות",
+     "first_reported_at": "2026-12-24T06:15:57+00:00",
+     "last_update_at": "2026-12-24T06:15:57+00:00",
+     "what_is_not_verified": "אין אימות בלתי תלוי לזהות המכליות או לנזק שנגרם ממוקשים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_enabbaladi",
-       "source_root_id": "fh_f054633418926a41",
-       "url": "https://english.enabbaladi.net/archives/2026/12/sham-cash-denies-rumors-of-changes-to-payment-services/",
-       "published_at": "2026-12-23T19:48:09+00:00"
+       "source_id": "src_irna",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86357858/More-tankers-catch-fire-after-striking-sea-mines-in-Strait-of",
+       "published_at": "2026-12-24T06:15:57+00:00"
       }
      ],
      "places": []
     }
    ]
   },
+  "north": {
+   "events": [
+    {
+     "id": "NORTH-12240940-01",
+     "title": "תקיפות חיל האוויר הישראלי בדרום לבנון",
+     "summary": "מטוסי קרב ישראליים תקפו יעדים בסביבת נבטיה אלפוקא וכפר תבנית שבדרום לבנון.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-24T08:31:23+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-24T08:31:23+00:00",
+     "last_update_at": "2026-12-24T09:17:15+00:00",
+     "what_is_not_verified": "לא אומתו היקף הנזק או תוצאות התקיפות המדויקות.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/135816",
+       "published_at": "2026-12-24T08:31:23+00:00"
+      },
+      {
+       "source_id": "src_almanar",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://english.almanar.com.lb/article/166902/",
+       "published_at": "2026-12-24T09:17:15+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "נבטיה אלפוקא, לבנון",
+       "lat": 33.3619,
+       "lon": 35.4987
+      },
+      {
+       "name": "כפר תבנית, לבנון",
+       "lat": 33.35,
+       "lon": 35.5111
+      }
+     ]
+    },
+    {
+     "id": "NORTH-12240940-02",
+     "title": "כתב אישום נגד תושב סורי בגין הברחת אמל\"ח לחייל צה\"ל",
+     "summary": "הוגש כתב אישום נגד אזרח סורי מהכפר חצ'ר בגין מכירת אמצעי לחימה שהוברחו לישראל על ידי חייל צה\"ל.",
+     "axis": "north",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-24T08:33:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-24T08:33:00+00:00",
+     "last_update_at": "2026-12-24T08:39:10+00:00",
+     "what_is_not_verified": "הפרטים נשענים על הודעת הפרקליטות וכתב האישום ללא פסק דין.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_israelhayom",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.israelhayom.co.il/news/defense/article/22131573",
+       "published_at": "2026-12-24T08:39:10+00:00"
+      },
+      {
+       "source_id": "src_ynet",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ynet.co.il/news/article/hye3nscbmx",
+       "published_at": "2026-12-24T08:33:00+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "חצ'ר, סוריה",
+       "lat": 35.9644,
+       "lon": 37.0424
+      }
+     ]
+    }
+   ]
+  },
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12240140-01",
-     "title": "תחילת הפסקת אש לכבוד חג המולד",
-     "summary": "דיווח על כניסתה לתוקף של הפסקת אש בין רוסיה לאוקראינה לכבוד חג המולד הקתולי עד ה-26 בדצמבר.",
+     "id": "UKRAINE-12240940-01",
+     "title": "הצעה אוקראינית להארכת הפסקת האש לחבוקי חג המולד",
+     "summary": "נשיא אוקראינה וולודימיר זלנסקי קרא להאריך את הפסקת האש של חג המולד עם רוסיה למשך שבועיים מלאים.",
      "axis": "ukraine",
-     "claim_type": "incident",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-23T21:08:03+00:00",
+     "occurred_at": "2026-12-24T09:00:00+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-23T21:08:03+00:00",
-     "last_update_at": "2026-12-23T21:08:03+00:00",
-     "what_is_not_verified": "מידת הציות המלאה בשטח לאורך כל ימי ההפוגה",
+     "first_reported_at": "2026-12-24T09:00:00+00:00",
+     "last_update_at": "2026-12-24T09:21:48+00:00",
+     "what_is_not_verified": "לא אומתה הסכמת הצד הרוסי להארכת הפסקת האש מעבר ל-48 שעות.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_carmel",
+       "source_id": "src_guardian",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50679",
-       "published_at": "2026-12-23T21:08:03+00:00"
+       "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+       "published_at": "2026-12-24T09:21:48+00:00"
+      },
+      {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-polytics/4198487-zelensky-thanks-trump-for-christmas-ceasefire-says-ukraine-would-prefer-not-to-return-to-war.html",
+       "published_at": "2026-12-24T09:00:00+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "UKRAINE-12240140-02",
-     "title": "יירוט טיל אוקראיני במחוז לנינגרד",
-     "summary": "דובר ממשלתי אזורי ברוסיה טען כי כוחות ההגנה האווירית הפילו לראשונה טיל אוקראיני בשמי מחוז לנינגרד.",
+     "id": "UKRAINE-12240940-02",
+     "title": "הפעלת מנגנון אמריקני לפיקוח על הפסקת האש",
+     "summary": "בפיקוד אירופה של צבא ארה\"ב הופעל מנגנון פיקוח על קיום הפסקת האש בהשתתפות נציגי רוסיה ואוקראינה.",
      "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-23T23:57:55+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-23T23:57:55+00:00",
-     "last_update_at": "2026-12-23T23:57:55+00:00",
-     "what_is_not_verified": "סוג הטיל המדויק וממדי הנזק בשטח",
+     "occurred_at": "2026-12-24T08:32:09+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-24T08:32:09+00:00",
+     "last_update_at": "2026-12-24T08:40:00+00:00",
+     "what_is_not_verified": "מידת האפקטיביות ושיתוף הפעולה המעשי של שני הצדדים במנגנון לא אומתו.",
      "is_new_in_window": true,
      "reports": [
       {
+       "source_id": "src_ukrinform",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ukrinform.net/rubric-ato/4198476-us-launches-mechanism-to-monitor-compliance-with-christmas-ceasefire.html",
+       "published_at": "2026-12-24T08:40:00+00:00"
+      },
+      {
        "source_id": "src_kyivind",
-       "source_root_id": "fh_34946990f7808d3d",
-       "url": "https://kyivindependent.com/gas-station-reportedly-damaged-in-southern-russia-authorities-claim-ukrainian-missile-downed-over-leningrad-oblast-for-first-time/",
-       "published_at": "2026-12-23T23:57:55+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+       "published_at": "2026-12-24T08:32:09+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "UKRAINE-12240140-03",
-     "title": "יירוט עצם בלתי מזוהה בפינלנד",
-     "summary": "שר ההגננה של פינלנד אישר כי המדינה יירו עצם אווירי בלתי מזוהה שחצה לשטחה האווירי מרוסיה.",
+     "id": "UKRAINE-12240940-03",
+     "title": "תכנון חילופי גופות לוחמים בין רוסיה לאוקראינה",
+     "summary": "רוסיה ואוקראינה מקיימות הליך של חילופי גופות של לוחמים שנפלו במחוז הומל.",
      "axis": "ukraine",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-23T20:48:48+00:00",
+     "occurred_at": "2026-12-24T08:48:25+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-23T20:48:48+00:00",
-     "last_update_at": "2026-12-23T20:48:48+00:00",
-     "what_is_not_verified": "זהותו המדויקת של העצם שהופל",
+     "first_reported_at": "2026-12-24T08:48:25+00:00",
+     "last_update_at": "2026-12-24T08:48:25+00:00",
+     "what_is_not_verified": "מספר הגופות והשלמת ההליך בפועל לא אומתו סופית.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_kyivind",
-       "source_root_id": "fh_ea181408a8cabd90",
-       "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/",
-       "published_at": "2026-12-23T20:48:48+00:00"
+       "source_id": "src_tass",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://tass.com/world/2240411",
+       "published_at": "2026-12-24T08:48:25+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "מחוז הומל, בלארוס",
+       "lat": 52.4029,
+       "lon": 30.9648
+      }
+     ]
+    }
+   ]
+  },
+  "yemen": {
+   "events": [
+    {
+     "id": "YEMEN-12240940-01",
+     "title": "יירוט טיל בליסטי וכטב\"מים שנורו לעבר סעודיה",
+     "summary": "כוחות סעודיים והקואליציה יירטו טיל בליסטי וכטב\"מים ששיגרו החות'ים לעבר מזרח ערב הסעודית, במקביל לטענות חות'יות על פגיעה באתרי אנרגיה.",
+     "axis": "yemen",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-24T04:36:40+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-24T04:36:40+00:00",
+     "last_update_at": "2026-12-24T07:45:04+00:00",
+     "what_is_not_verified": "טענת החות'ים על פגיעה מוצלחת בשלושה אתרי אנרגיה בסעודיה אינה מאומתת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_the_new_arab",
+       "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza",
+       "published_at": "2026-12-24T07:45:04+00:00"
+      },
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_the_new_arab",
+       "url": "https://www.sabanew.net/viewstory/158302",
+       "published_at": "2026-12-24T05:44:23+00:00"
+      },
+      {
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_the_new_arab",
+       "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+       "published_at": "2026-12-24T04:36:40+00:00"
       }
      ],
      "places": []
@@ -152,8 +294,5 @@ window.DB.war_brief = {
    ]
   }
  },
- "skipped": {
-  "iran": "אותיות בשפה זרה בתוך הטקסט העברי (1) (גם בניסיון חוזר)",
-  "yemen": "אותיות בשפה זרה בתוך הטקסט העברי (1) (גם בניסיון חוזר)"
- }
+ "skipped": {}
 };
