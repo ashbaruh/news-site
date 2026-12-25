@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-25T16:37:45+00:00",
-  "fetched_at": "2026-12-25T16:37:45+00:00"
+  "checked_at": "2026-12-25T17:17:31+00:00",
+  "fetched_at": "2026-12-25T17:17:31+00:00"
  },
  "animals": {
   "data": [
@@ -42,8 +42,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-25T16:37:57+00:00",
-  "fetched_at": "2026-12-25T16:37:57+00:00"
+  "checked_at": "2026-12-25T17:17:41+00:00",
+  "fetched_at": "2026-12-25T17:17:41+00:00"
  },
  "av_en": {
   "data": [
@@ -77,10 +77,10 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-25T16:37:59+00:00",
-  "fetched_at": "2026-12-25T16:37:59+00:00"
+  "checked_at": "2026-12-25T17:17:43+00:00",
+  "fetched_at": "2026-12-25T17:17:43+00:00"
  },
- "generated_at": "2026-12-25T16:37:59+00:00",
+ "generated_at": "2026-12-25T17:17:43+00:00",
  "globes": {
   "data": {
    "top": [
@@ -224,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-25T16:37:46+00:00",
-  "fetched_at": "2026-12-25T16:37:46+00:00"
+  "checked_at": "2026-12-25T17:17:32+00:00",
+  "fetched_at": "2026-12-25T17:17:32+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-25T16:37:47+00:00",
-  "fetched_at": "2026-12-25T16:37:47+00:00"
+  "checked_at": "2026-12-25T17:17:33+00:00",
+  "fetched_at": "2026-12-25T17:17:33+00:00"
  },
  "tv": {
   "data": [
@@ -2332,7 +2332,7 @@
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2026-12-25T16:37:49+00:00",
+  "checked_at": "2026-12-25T17:17:35+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2554,8 +2554,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-25T16:37:49+00:00",
-  "fetched_at": "2026-12-25T16:37:49+00:00"
+  "checked_at": "2026-12-25T17:17:35+00:00",
+  "fetched_at": "2026-12-25T17:17:35+00:00"
  },
  "ai": {
   "data": {
@@ -2568,33 +2568,26 @@
      "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
      "title_he": "ChatGPT החדש לשירותים פיננסיים נעשה חכם יותר עם GPT-6.3 Astra",
      "translated_by": "mymemory"
-    },
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/ai-prototypes-rebuilt-from-scratch/",
-     "date": "2026-12-25T14:17:16+00:00",
-     "launch": false,
-     "title": "מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח"
     }
    ],
-   "candidates": 7,
+   "candidates": 2,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind"
+    "גיקטיים"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 1045,
+     "likes": 1048,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 1081,
+     "likes": 1083,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2615,28 +2608,28 @@
      "title": "pi-H3 MysticXXX_MMH3-V5",
      "desc_en": "Minimax H3 Video in 2–4 Steps Without a VAE Decoder",
      "desc_he": "סרטון Minimax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 64,
+     "likes": 66,
      "link": "https://huggingface.co/spaces/gabrielpor/pi-H3ROS"
     },
     {
      "title": "MiniMax-H3-Image",
      "desc_en": "Text-to-image and multi-image editing in 6 steps",
      "desc_he": "עריכת טקסט לתמונה וריבוי תמונות ב-6 שלבים",
-     "likes": 737,
+     "likes": 738,
      "link": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image"
     },
     {
      "title": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
      "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
      "desc_he": "הדגמה של אוסף ה-Qwen Image Edit LoRAs",
-     "likes": 87,
+     "likes": 88,
      "link": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental"
     },
     {
      "title": "Wan2.2 14B Fast",
      "desc_en": "generate a video from an image with a text prompt",
      "desc_he": "ליצור סרטון מתמונה באמצעות הנחיית טקסט",
-     "likes": 4067,
+     "likes": 4068,
      "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster"
     },
     {
@@ -2647,17 +2640,17 @@
      "link": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js"
     },
     {
-     "title": "Qwen 2511 + Flux.2 Klein",
-     "desc_en": "Edit images with Qwen and enhance with FLUX.2 Klein",
-     "desc_he": "ערוך תמונות עם Qwen והגבר עם FLUX.2 Klein",
-     "likes": 553,
-     "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
+     "title": "ACE Music V1 Flash",
+     "desc_en": "Full songs from a description and lyrics, streamed live",
+     "desc_he": "שירים מלאים מתיאור ומילים, בסטרימינג בשידור חי",
+     "likes": 146,
+     "link": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-25T16:37:57+00:00",
-  "fetched_at": "2026-12-25T16:37:57+00:00"
+  "checked_at": "2026-12-25T17:17:40+00:00",
+  "fetched_at": "2026-12-25T17:17:40+00:00"
  },
  "abroad": {
   "data": {
@@ -2998,8 +2991,8 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-25T16:37:53+00:00",
-  "fetched_at": "2026-12-25T16:37:53+00:00"
+  "checked_at": "2026-12-25T17:17:38+00:00",
+  "fetched_at": "2026-12-25T17:17:38+00:00"
  },
  "idf": {
   "data": [
@@ -3030,8 +3023,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-25T16:37:53+00:00",
-  "fetched_at": "2026-12-25T16:37:53+00:00"
+  "checked_at": "2026-12-25T17:17:39+00:00",
+  "fetched_at": "2026-12-25T17:17:39+00:00"
  },
  "feed_health": {
   "ok": true,
@@ -3039,61 +3032,61 @@
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2026-12-25T14:00:00+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-25T12:16:00+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-25T12:16:00+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-25T07:39:00+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-25T10:51:00+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-25T17:02:00+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-25T16:07:00+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "newest": "2026-12-25T17:02:00+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-25T11:58:31+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-22T14:02:46+00:00",
-    "seen_at": "2026-12-25T16:17:45+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3105,23 +3098,23 @@
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-24T16:30:59+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-25T14:00:00+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-23T13:30:00+00:00",
-    "seen_at": "2026-12-25T16:37:59+00:00",
+    "seen_at": "2026-12-25T17:17:43+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-25T16:37:59+00:00"
+  "checked_at": "2026-12-25T17:17:43+00:00"
  },
  "health_news": {
   "data": [
@@ -3277,7 +3270,7 @@
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-25T16:37:54+00:00",
-  "fetched_at": "2026-12-25T16:37:54+00:00"
+  "checked_at": "2026-12-25T17:17:39+00:00",
+  "fetched_at": "2026-12-25T17:17:39+00:00"
  }
 }
