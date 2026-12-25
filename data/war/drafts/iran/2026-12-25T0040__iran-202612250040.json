@@ -1,0 +1,443 @@
+{
+ "status": "draft",
+ "received_sha256_12": "0197dcbee463",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 3,
+   "initial": 5,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-25T00:40:42+00:00",
+  "window": {
+   "from": "2026-12-24T00:40:42+00:00",
+   "to": "2026-12-25T00:40:42+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612250040"
+  },
+  "summary": "העימות בין איראן לבין ארצות הברית וישראל מחריף במישור הימי במצר הורמוז ובמפרץ הפרסי לצד פעילות צבאית בעיראק. ארצות הברית מובילה מהלכי סגר ימי ולחץ כלכלי על ייצוא הנפט, בעוד איראן פועלת ליירוט כלי טיס בלתי מאוישים אמריקניים ולשיבוש התנועה הימית. במקביל, ישראל נערכת להשתלב במערכה הימית ופועלת לסיכול ניסיונות ריגול והשפעה איראניים בשטחה.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ הפרסי",
+    "status": "הסלמה ימית הכוללת תקריות מיקוש, יירוט כטב\"מים אמריקניים והכנות לסגר ימי"
+   },
+   {
+    "name": "הזירה העיראקית",
+    "status": "מתיחות סביב מיליציות פרו-איראניות, פיצוצים ומאמץ לחסימת הברחות נפט"
+   },
+   {
+    "name": "הזירה הפנימית בישראל",
+    "status": "פעילות סיכול מול מאמצי ריגול והסתה של איראן ברשתות ובשטח"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12250040-01",
+    "title": "דיווחים סותרים על פגיעת מכליות נפט במוקשים ימיים במצר הורמוז ומפרץ עומאן",
+    "summary": "גורמים רשמיים באיראן טענו כי מכליות נפט נפגעו ממוקשים ימיים באזור מצר הורמוז וכי כלי שיט עלה באש, בעוד ארצות הברית הכחישה את הדיווחים וטענה כי מדובר במידע כוזב. כמו כן דווח על אנשי צוות הודים שנעדרו.",
+    "axis": "מצר הורמוז והמפרץ הפרסי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T16:04:11+00:00",
+    "last_update_at": "2026-12-25T00:00:00+00:00",
+    "what_is_not_verified": "קיומן של הפגיעות במכליות מוכחש על ידי ארצות הברית ומספר כלי השיט שנפגעו אינו מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-25T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86358422/Iranian-Navy-Another-tanker-ablaze-after-striking-naval-mine",
+      "published_at": "2026-12-24T21:59:59+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "published_at": "2026-12-24T16:04:11+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12250040-02",
+    "title": "יירוט כטב\"ם אמריקני מעל החלק המערבי של מצר הורמוז",
+    "summary": "כוחות ההגנה האווירית של צבא איראן הודיעו כי יירטו כלי טיס בלתי מאויש אמריקני מדגם MQM-170 באמצעות מערכות נשק מייצור מקומי.",
+    "axis": "מצר הורמוז והמפרץ הפרסי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T23:07:14+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T23:07:14+00:00",
+    "last_update_at": "2026-12-24T23:07:14+00:00",
+    "what_is_not_verified": "אין אימות או תגובה מצד ארצות הברית על הפלת כלי הטיס.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86358441/Iran-Army-shoots-down-US-MQM-170-drone-over-Strait-of-Hormuz",
+      "published_at": "2026-12-24T23:07:14+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12250040-03",
+    "title": "הנחתת כטב\"ם אמריקני מסוג MQ-9 במפרץ הפרסי בידי משמרות המהפכה",
+    "summary": "משמרות המהפכה הודיעו כי צוותי לוחמה אלקטרונית אילצו כלי טיס בלתי מאויש אמריקני לנחות במפרץ הפרסי, וכי לאחר מכן כלי טיס אמריקניים השמידו אותו בטילי הלפייר.",
+    "axis": "מצר הורמוז והמפרץ הפרסי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T20:07:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T20:07:00+00:00",
+    "last_update_at": "2026-12-24T20:07:00+00:00",
+    "what_is_not_verified": "ההשמדה העצמית והשתלטות הלוחמה האלקטרונית נסמכות על דיווח איראני בלבד ללא אישור אמריקני.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86358378/Iran-brings-down-US-MQ-9-Drone-over-Persian-Gulf",
+      "published_at": "2026-12-24T20:07:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "המפרץ הפרסי",
+      "lat": 36.3237,
+      "lon": 50.012
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12250040-04",
+    "title": "דיווחים סותרים על פיצוץ או תקיפה של כלי רכב של כתאיב חזבאללה בעיראק",
+    "summary": "דיווחים ראשוניים ייחסו תקיפה אווירית אמריקנית נגד כלי רכב של המיליציה הפרו-איראנית כתאיב חזבאללה בג'ורף א-סחר וטענו למספר הרוגים, אך גורמי ביטחון עיראקיים הכחישו תקיפה וטענו כי המכוניות עלו באש או התפוצצו בסמוך לצינור נפט ללא מעורבות צבאית זרה.",
+    "axis": "עיראק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T19:06:01+00:00",
+    "last_update_at": "2026-12-24T21:45:59+00:00",
+    "what_is_not_verified": "סיבת הפיצוץ אינה מאומתת: קיימת מחלוקת האם מדובר בתקיפה אווירית או בהתלקחות ליד תשתית נפט, וכן מספר הנפגעים המדויק אינו ברור.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold",
+      "published_at": "2026-12-24T21:45:59+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hyz11hyowme",
+      "published_at": "2026-12-24T20:11:22+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22137852",
+      "published_at": "2026-12-24T19:12:31+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135847",
+      "published_at": "2026-12-24T19:06:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'ורף א-סחר, עיראק",
+      "lat": 32.8733,
+      "lon": 44.2191
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12250040-05",
+    "title": "היערכות ישראלית לסיוע בסגר הימי האמריקני נגד איראן",
+    "summary": "ראש ממשלת ישראל עדכן את הקבינט המדיני-ביטחוני על הכנות למערכה צבאית שנועדה לתמוך בהטלת סגר ימי של ארצות הברית על איראן, בעקבות התייעצויות במטה המוסד.",
+    "axis": "ישראל - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T21:41:01+00:00",
+    "last_update_at": "2026-12-24T21:41:01+00:00",
+    "what_is_not_verified": "פרטי המערכה הצבאית ומועד הפעלתה לא נמסרו רשמית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612244290",
+      "published_at": "2026-12-24T21:41:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12250040-06",
+    "title": "מאמצי סיכול של ריגול והסתה איראנית בתוך ישראל",
+    "summary": "שירות הביטחון הכללי פרסם אזהרה מפני ניסיונות של גורמים איראניים להתסיס מחאות ולפנות לאזרחים כדי להעמיק את השסע הפנימי, ובמקביל הורשעו בני זוג ישראלים בריגול ובאיסוף מידע על מתקנים אסטרטגיים עבור איראן.",
+    "axis": "הזירה הפנימית בישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T11:07:42+00:00",
+    "last_update_at": "2026-12-24T19:50:47+00:00",
+    "what_is_not_verified": "הקשר הישיר של איראן לארגון הקריאות להפגנה בטייבה מצוי בבדיקה ואינו מאומת סופית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hj8vreozme",
+      "published_at": "2026-12-24T19:50:47+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/h1iw00yi11xe",
+      "published_at": "2026-12-24T19:21:27+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383967667",
+      "published_at": "2026-12-24T14:58:04+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95451",
+      "published_at": "2026-12-24T11:07:42+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טייבה",
+      "lat": 32.2671,
+      "lon": 35.0089
+     },
+     {
+      "name": "לוד",
+      "lat": 31.9489,
+      "lon": 34.8885
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12250040-07",
+    "title": "הצטיידות יחידות צבא איראן ברחפני תקיפה",
+    "summary": "באיראן פורסם תיעוד של קווי ייצור תת-קרקעיים ונטען כי כלל יחידות היבשה והים של הצבא הסדיר צוידו ברחפני תקיפה מסוג FPV.",
+    "axis": "איראן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T12:53:53+00:00",
+    "last_update_at": "2026-12-24T20:00:00+00:00",
+    "what_is_not_verified": "היקף ההצטיידות בפועל וחלוקת הרחפנים לארגוני שלוחה נסמכים על פרסומי תקשורת איראנית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612247007",
+      "published_at": "2026-12-24T20:00:00+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135825",
+      "published_at": "2026-12-24T12:53:53+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12250040-08",
+    "title": "קידום חקיקה אמריקנית לפיקוח על שבבים בעקבות רכיבים שנמצאו בכטב\"מים איראניים",
+    "summary": "הנשיא טראמפ הודיע כי יחתום על חוק להידוק הפיקוח על יצוא שבבים מתקדמים לאחר שבמודיעין האמריקני אותרו רכיבים בכטב\"מים איראניים שלא התפוצצו, שהועברו דרך אסיה.",
+    "axis": "ארצות הברית - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T23:54:07+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T23:54:07+00:00",
+    "last_update_at": "2026-12-24T23:54:07+00:00",
+    "what_is_not_verified": "אופן העברת הרכיבים והגורמים המעורבים בשרשרת האספקה נסמכים על דיווח עיתונאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22138702",
+      "published_at": "2026-12-24T23:54:07+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12250040-09",
+    "title": "לחץ אמריקני על ממשלת עיראק לעצירת הברחות נפט איראני",
+    "summary": "הממשל האמריקני מפעיל לחץ על בגדאד להדק את הפיקוח בגבול עם איראן ולבלום הברחות נפט, במטרה לפגוע במקורות ההכנסה של טהראן.",
+    "axis": "עיראק - ארצות הברית - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T09:51:14+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T09:51:14+00:00",
+    "last_update_at": "2026-12-24T09:51:14+00:00",
+    "what_is_not_verified": "צעדי האכיפה המעשיים שנקטה עיראק לא פורטו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612242569",
+      "published_at": "2026-12-24T09:51:14+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת איראן בדבר 14 מכליות שנפגעו ממוקשים ימיים במצר הורמוז מוכחשת בידי ארצות הברית",
+   "הסיבה לפיצוץ כלי הרכב של כתאיב חזבאללה בג'ורף א-סחר ומספר ההרוגים המדויק שנויים במחלוקת",
+   "טענות משמרות המהפכה על השתלטות אלקטרונית על כטב\"ם אמריקני לא אומתו בידי גורם רשמי בארצות הברית",
+   "מידת המעורבות האיראנית הישירה בקריאות להתססה ולהפגנות בטייבה נתונה בחקירה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "הגנה על מרחב מצר הורמוז והמפרץ הפרסי ויירוט כלי טיס עוינים",
+     "הטלת אחריות על ארצות הברית וישראל על פגיעה באזרחים ודרישת פיצויים"
+    ],
+    "inferred": [
+     "שיבוש חופש השיט והפעלת לחץ נגדי לאיומי הסגר הימי",
+     "הרחבת יכולות לוחמה אסימטרית באמצעות רחפנים ומיליציות אזוריות"
+    ],
+    "forecast": [
+     "המשך ניסיונות פגיעה בכלי שיט ובכלי טיס אמריקניים במפרץ",
+     "הגברת מאמצי הלוחמה הפסיכולוגית והפעלת שלוחים ברחבי האזור"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "אזהרה כלפי טהראן לחדול מפעולות תוקפניות והידוק הפיקוח על ייצוא שבבים",
+     "בלימת הברחות הנפט האיראני דרך עיראק"
+    ],
+    "inferred": [
+     "חניקת מקורות המימון וההתעצמות הטכנולוגית של איראן",
+     "הטלת סגר ימי צבאי בשיתוף בעלות ברית לנטרול האיום האיראני"
+    ],
+    "forecast": [
+     "העמקת הסנקציות והאכיפה הימית נגד מכליות איראניות",
+     "תגובות נקודתיות להפלת כלי טיס בלתי מאוישים"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "היערכות להחלטות גורליות מול האיום הלא קונבנציונלי של איראן",
+     "סיכול מוחלט של רשתות ריגול והסתה המופעלות בידי טהראן"
+    ],
+    "inferred": [
+     "השתלבות פעילה במערכה הימית וסיוע למצור הימי האמריקני",
+     "דחיקת התבססות שלוחות איראן בעיראק ובסוריה"
+    ],
+    "forecast": [
+     "תיאום מבצעי מוגבר מול ארצות הברית בזירה הימית והאזורית",
+     "החרפת צעדי הסיכול הפנימיים נגד מנגנוני המודיעין האיראניים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+    "accessed_at": "2026-12-25T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612242569",
+    "accessed_at": "2026-12-25T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86358378/Iran-brings-down-US-MQ-9-Drone-over-Persian-Gulf",
+    "accessed_at": "2026-12-25T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22138702",
+    "accessed_at": "2026-12-25T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold",
+    "accessed_at": "2026-12-25T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135825",
+    "accessed_at": "2026-12-25T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95451",
+    "accessed_at": "2026-12-25T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383967667",
+    "accessed_at": "2026-12-25T00:40:42+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/h1iw00yi11xe",
+    "accessed_at": "2026-12-25T00:40:42+00:00"
+   }
+  ]
+ }
+}

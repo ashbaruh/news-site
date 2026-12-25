@@ -1,0 +1,448 @@
+{
+ "status": "draft",
+ "received_sha256_12": "39b3c178062f",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 2,
+   "initial": 6
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-25T00:48:31+00:00",
+  "window": {
+   "from": "2026-12-24T00:48:31+00:00",
+   "to": "2026-12-25T00:48:31+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612250048"
+  },
+  "summary": "הגזרה הצפונית מאופיינת במתיחות פנימית גוברת בלבנון לצד פעילות ביטחונית ישראלית ממוקדת ותסיסה ביטחונית בסוריה. בלבנון מתמודדת הממשלה עם לחץ ומחאות רחוב של ארגון חיזבאללה, במקביל לחילופי מהלומות ותקיפות אוויריות בדרום המדינה. בסוריה, הממשל החדש של אחמד א-שרע מנסה לייצב את סמכותו המדינתית תוך התמודדות עם פיגועי תופת בדמשק, שיקום צבאי והברחות נשק לעבר הגבול הישראלי.",
+  "fronts": [
+   {
+    "name": "דרום לבנון",
+    "status": "תקיפות אוויריות ישראליות ופיצוצי מטענים בסמוך לכפרים כגון נבטיה, כפר תבנית וזיבקין."
+   },
+   {
+    "name": "פנים לבנון",
+    "status": "משבר שלטוני והפגנות חסימת צירים מצד חיזבאללה נגד איסור פעילותו הצבאית, שהושעו זמנית לחג המולד."
+   },
+   {
+    "name": "דמשק וסוריה הפנימית",
+    "status": "אי-יציבות ביטחונית הכוללת פיגועי תופת כדוגמת פיצוץ המונית במזה שמונים ושש, לצד צעדים משפטיים ומשפטי מעבר."
+   },
+   {
+    "name": "גבול ישראל - סוריה",
+    "status": "ניסיונות הברחת אמצעי לחימה וחשש בישראל מבניית כוח צבאי סורי סדיר מחודש."
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12250048-01",
+    "title": "פיצוץ מונית באמצעות מטען חבלה בשכונת מזה בדמשק",
+    "summary": "פיצוץ מכונית תופת במונית בשכונת מזה שמונהים ושש בבירת סוריה גרם למותם של שלושה בני אדם ולפציעת שבעה נוספים.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T15:45:33+00:00",
+    "last_update_at": "2026-12-24T19:28:18+00:00",
+    "what_is_not_verified": "זהות המבצעים או הגורם האחראי להפעלת המטען לא אומתו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "published_at": "2026-12-24T19:28:18+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus",
+      "published_at": "2026-12-24T19:10:36+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50700",
+      "published_at": "2026-12-24T17:05:35+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/three-killed-after-car-explodes-syrian-capital-damascus",
+      "published_at": "2026-12-24T16:31:50+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/167152/",
+      "published_at": "2026-12-24T15:45:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12250048-02",
+    "title": "השעיה זמנית של הפגנות חיזבאללה בלבנון לרגל חג המולד",
+    "summary": "ארגון חיזבאללה השעה את פעולות המחאה וחסימות הכבישים שניהל נגד החלטות ממשלת לבנון למשך יומיים לרגל חג המולד, תוך כוונה לחדשן בהמשך.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T09:46:27+00:00",
+    "last_update_at": "2026-12-24T18:38:02+00:00",
+    "what_is_not_verified": "האחראים להצתת עץ חג המולד במרכז ביירות אינם מאומתים וחיזבאללה הכחיש מעורבות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+      "published_at": "2026-12-24T18:38:02+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/hezbollah-suspends-lebanon-protests-christmas-holiday",
+      "published_at": "2026-12-24T15:35:33+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-suspends-lebanon-protests-christmas-holiday",
+      "published_at": "2026-12-24T09:46:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12250048-03",
+    "title": "תקיפות אוויריות ישראליות באזור נבטיה בדרום לבנון",
+    "summary": "מטוסי קרב ישראליים ביצעו סדרת גיחות תקיפה באזורי נבטיה אל-פוקא וכפר תבנית שבדרום לבנון.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T08:31:23+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T08:31:23+00:00",
+    "last_update_at": "2026-12-24T08:31:23+00:00",
+    "what_is_not_verified": "תוצאות התקיפות ונפגעים לא צוינו ולא אומתו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135816",
+      "published_at": "2026-12-24T08:31:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נבטיה אל-פוקא, לבנון",
+      "lat": 33.3619,
+      "lon": 35.4987
+     },
+     {
+      "name": "כפר תבנית, לבנון",
+      "lat": 33.35,
+      "lon": 35.5111
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12250048-04",
+    "title": "פיצוץ מטען חבלה בפאתי זיבקין בדרום לבנון",
+    "summary": "מטען נפץ יוחס לישראל והתפוצץ בפאתי העיירה זיבקין שבדרום לבנון.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T12:58:41+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T12:58:41+00:00",
+    "last_update_at": "2026-12-24T12:58:41+00:00",
+    "what_is_not_verified": "השתייכות המטען לצד הישראלי ונסיבות הנחתו לא אומתו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_5c40bd4c6e33d35c",
+      "url": "https://english.almanar.com.lb/article/167047/",
+      "published_at": "2026-12-24T12:58:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זיבקין, לבנון",
+      "lat": 33.1644,
+      "lon": 35.2665
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12250048-05",
+    "title": "סיום העברת שישים וארבעה אסירים מלבנון לסוריה",
+    "summary": "סוריה השלימה את הליכי קבלתם של שישים וארבעה אסירים שהועברו משטח לבנון בתיאום בין הרשויות בשתי המדינות.",
+    "axis": "סוריה - לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T22:05:39+00:00",
+    "last_update_at": "2026-12-24T22:05:39+00:00",
+    "what_is_not_verified": "זהות האסירים והעבירות שבגינן הוחזקו אינן מפורטות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-completes-transfer-procedures-for-64-prisoners-from-lebanon/4170502",
+      "published_at": "2026-12-24T22:05:39+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12250048-06",
+    "title": "הגשת כתב אישום בגין הברחת נשק מסוריה לישראל",
+    "summary": "פרקליטות מחוז חיפה הגישה כתב אישום נגד אזרח סורי מהכפר חדר המואשם בהברחת אמצעי לחימה מסוריה לישראל באמצעות איש קבע בצהל.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T10:11:33+00:00",
+    "last_update_at": "2026-12-24T10:11:33+00:00",
+    "what_is_not_verified": "פרטי רשת ההברחה המלאה והיקף הנשק המדויק אינם מפורטים במלואם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383967594",
+      "published_at": "2026-12-24T10:11:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חדר, סוריה",
+      "lat": 35.9644,
+      "lon": 37.0424
+     },
+     {
+      "name": "חיפה, ישראל",
+      "lat": 32.8191,
+      "lon": 34.9984
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12250048-07",
+    "title": "גזר דין מוות למפקד לשעבר של כלא צידנאיא בסוריה",
+    "summary": "בית דין פלילי בדמשק גזר עונש מוות על אכרם סלום אל-עבדאללה, גנרל ומפקד המשטרה הצבאית לשעבר, בעוון עינויים והוצאות להורג של עצורים.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T14:59:02+00:00",
+    "last_update_at": "2026-12-24T14:59:02+00:00",
+    "what_is_not_verified": "מועד ביצוע גזר הדין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syrian-court-sentences-general-who-ran-sednaya-prison-death",
+      "published_at": "2026-12-24T14:59:02+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12250048-08",
+    "title": "פגישה מדינית בין שרי החוץ של סוריה ורוסיה במוסקבה",
+    "summary": "שר החוץ הסורי קיים דיונים עם מקבילו הרוסי לחיזוק שיתוף הפעולה הכלכלי, המדיני והביטחוני בין המדינות.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T18:20:48+00:00",
+    "last_update_at": "2026-12-24T18:20:48+00:00",
+    "what_is_not_verified": "פרטי ההסכמים המעשיים שגובשו בין הצדדים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50705",
+      "published_at": "2026-12-24T18:20:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "זהות האחראים לפיצוץ מונית התופת בשכונת מזה שמונים ושש בדמשק.",
+   "הגורמים שהציתו את עץ חג המולד במרכז ביירות.",
+   "השתייכות מטען הנפץ שהתפוצץ סמוך לזיבקין שבדרום לבנון לישראל.",
+   "הסיבה המדויקת לסטיית הפגז הישראלי שפגע בכוחות אונדוף בחרמון בשישה עשר בדצמבר.",
+   "מידת המעורבות של הנהגת סוריה החדשה ברשתות הברחת אמל\"ח לדרום סוריה ולישראל."
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "להשעות את פעולות המחאה וההפגנות בלבנון למשך יומיים מתוך התחשבות בחג המולד של האזרחים.",
+     "לדרוש מממשלת לבנון לבטל את ההחלטות האוסרות על פעילותו הצבאית ועל העמדה לדין של מבריחי נשק עבורו."
+    ],
+    "inferred": [
+     "שימור חופש הפעולה הצבאי והברחות אמצעי לחימה תוך הפעלת לחץ אזרחי ועדתי על השלטון בביירות.",
+     "מניעת הידרדרות מיידית למלחמת אזרחים כוללת מול הנוצרים והסונים על ידי מחוות טקטיות."
+    ],
+    "forecast": [
+     "הארגון יחדש את חסימות הכבישים וההפגנות האלימות בביירות ומחוצה לה מיד עם תום חג המולד.",
+     "המשך החיכוך הצבאי מול כוחות ישראליים במרחב דרום לבנון."
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "אכיפת מונופול המדינה על הנשק ואמצעי הלחימה.",
+     "נקיטת יד קשה וצעדים משפטיים מחמירים נגד מפגינים אלימים ומבריחי נשק."
+    ],
+    "inferred": [
+     "החלשת האחיזה הצבאית והפוליטית של חיזבאללה במדינה בסיוע גיבוי נוצרי וסוני.",
+     "מניעת גרירת המדינה למלחמת אזרחים נוספת."
+    ],
+    "forecast": [
+     "החרפת העימות הפוליטי והביטחוני מול חיזבאללה ככל שיימשכו ניסיונות האכיפה והמעצרים."
+    ]
+   },
+   {
+    "actor": "השלטון החדש בסוריה (אחמד א-שרע)",
+    "declared": [
+     "שיקום מוסדות המדינה והענקת סיוע כלכלי למשפחות הרוגי ופצועי המהפכה.",
+     "קידום צדק מעברי והעמדה לדין של פושעי משטר אסד הקודם.",
+     "הידוק הקשרים המדיניים והכלכליים עם הפדרציה הרוסית."
+    ],
+    "inferred": [
+     "בנייה מחדש של צבא סדיר ומערכי הגנה שחוקים כדי לבסס ריבונות ולהתמודד עם איומים עתידיים.",
+     "בלימת קבוצות אופוזיציה קיצוניות ונאמני משטר אסד המבצעים פיגועים בדמשק."
+    ],
+    "forecast": [
+     "המשך התמודדות עם פיגועי טרור במרחב הבירה לצד מתיחות גוברת מול ישראל בנוגע לגבול הדרומי."
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הפגיעה בכוחות יוניפי\"ל ואונדו\"ף בחרמון נבעה משגיאה צבאית לא מכוונת של ירי ארטילרי."
+    ],
+    "inferred": [
+     "סיכול התבססות של גורמי טרור ואיסוף מודיעין על בניית כוח סורי חדש מעבר לגבול.",
+     "פגיעה בתשתיות תת-קרקעיות וביכולות צבאיות של חיזבאללה בדרום לבנון.",
+     "מאבק ומניעת הברחות נשק מסוריה דרך הגבול הצפוני."
+    ],
+    "forecast": [
+     "הגברת הדריכות בגבול סוריה מחשש לתרחישי פשיטה והמשך תקיפות מנע ממוקדות בדרום לבנון."
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+    "accessed_at": "2026-12-25T00:48:31+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/167047/",
+    "accessed_at": "2026-12-25T00:48:31+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-suspends-lebanon-protests-christmas-holiday",
+    "accessed_at": "2026-12-25T00:48:31+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/syria-completes-transfer-procedures-for-64-prisoners-from-lebanon/4170502",
+    "accessed_at": "2026-12-25T00:48:31+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus",
+    "accessed_at": "2026-12-25T00:48:31+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syrian-court-sentences-general-who-ran-sednaya-prison-death",
+    "accessed_at": "2026-12-25T00:48:31+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135816",
+    "accessed_at": "2026-12-25T00:48:31+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50705",
+    "accessed_at": "2026-12-25T00:48:31+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383967594",
+    "accessed_at": "2026-12-25T00:48:31+00:00"
+   }
+  ]
+ }
+}

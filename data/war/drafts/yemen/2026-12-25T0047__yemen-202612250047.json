@@ -1,0 +1,256 @@
+{
+ "status": "draft",
+ "received_sha256_12": "a67f66d1a52a",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 1,
+   "initial": 4
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-25T00:47:19+00:00",
+  "window": {
+   "from": "2026-12-24T00:47:19+00:00",
+   "to": "2026-12-25T00:47:19+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612250047"
+  },
+  "summary": "הלחימה בתימן מתמקדת בהסלמה משמעותית בעיר תעז ובסביבתה, כאשר כוחות החות'ים רשמו הישג שטח מכריע עם תפיסת נקודת גובה החולשת על העיר הנצורה ומאיימת על מרכזה. במקביל נמשכים חילופי המהלומות בין החות'ים לערב הסעודית באמצעות שיגורי טילים וכלי טיס בלתי מאוישים לעבר מתקנים אסטרטגיים. בקרב בעלי הברית של ממשלת תימן מתגלעים חיכוכים מקצועיים על אופן ניהול המערכה, לצד לחץ אזרחי וציבורי גובר בעדן לעצירת ההתקדמות החות'ית.",
+  "fronts": [
+   {
+    "name": "חזית תעז",
+    "status": "הסלמה חריפה בעקבות נפילת פסגת הר אל-ערוס בידי החות'ים והתקרבות הלחימה למרכז העיר"
+   },
+   {
+    "name": "חזית תימן מול סעודיה",
+    "status": "שיגורי טילים וכטב\"מים חות'יים לעבר מתקני אנרגיה לצד יירוטים סעודיים"
+   },
+   {
+    "name": "חזית עדן והדרום",
+    "status": "דריכות ביטחונית ומחאות אזרחיות נוכח החשש מהתקדמות חות'ית נוספת דרומה"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12250047-01",
+    "title": "השתלטות החות'ים על פסגת הר אל-ערוס המשקיפה על תעז",
+    "summary": "הכוחות החות'יים כבשו את פסגת הר אל-ערוס ברכס הרי סבר, נקודת השליטה הגבוהה ביותר במחוז תעז, מהלך שמעניק להם עליונות באש ומאפשר התקדמות לכיוון מרכז העיר.",
+    "axis": "תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T10:43:59+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T10:43:59+00:00",
+    "last_update_at": "2026-12-24T16:30:24+00:00",
+    "what_is_not_verified": "אין אימות עצמאי של גורם ניטרלי בשטח באשר לקווי השליטה המדויקים בפסגה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-seize-key-peak-overlooking-besieged-city",
+      "published_at": "2026-12-24T16:30:24+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-seize-key-peak-overlooking-taiz",
+      "published_at": "2026-12-24T10:43:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12250047-02",
+    "title": "פגיעה באזרחים בהפגזות ובירי צלפים בתעז",
+    "summary": "שמונה אזרחים, ביניהם נשים וילדים, נפצעו כתוצאה מפעילות ירי צלפים והפגזות ארטילריות של החות'ים באזור תעז.",
+    "axis": "תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T20:31:44+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T20:31:44+00:00",
+    "last_update_at": "2026-12-24T20:31:44+00:00",
+    "what_is_not_verified": "פרטי הפצועים, נסיבות הפגיעה המדויקות ומספרי הנפגעים מבוססים על הודעה ממשלתית אחת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158352",
+      "published_at": "2026-12-24T20:31:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12250047-03",
+    "title": "שיגורי טילים וכטב\"מים חות'יים לעבר סעודיה ויירוטם",
+    "summary": "סעודיה מסרה כי יירטה טיל וכמה כלי טיס בלתי מאוישים ששוגרו לעברה, במקביל להצהרת החות'ים כי תקפו שלושה אתרי אנרגיה ברחבי הממלכה.",
+    "axis": "חזית סעודיה - תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T07:45:04+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T07:45:04+00:00",
+    "last_update_at": "2026-12-24T07:45:04+00:00",
+    "what_is_not_verified": "מידת הפגיעה באתרים הסעודיים והאם היו פגיעות ישירות כפי שטענו החות'ים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza",
+      "published_at": "2026-12-24T07:45:04+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12250047-04",
+    "title": "עזיבת יועצים צבאיים סורים מסעודיה עקב חילוקי דעות על ניהול המלחמה בתימן",
+    "summary": "קבוצת יועצים צבאיים מסוריה שבה לארצה בעקבות מחלוקות עם הפיקוד הסעודי בנוגע לאופן הפעלת ארטילריה ושימוש בכלי טיס בלתי מאוישים במערכה נגד החות'ים בתימן.",
+    "axis": "סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T12:55:02+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T12:55:02+00:00",
+    "last_update_at": "2026-12-24T12:55:02+00:00",
+    "what_is_not_verified": "מספר היועצים המדויק והעמדה הרשמית של הפיקוד הסעודי ביחס לטענות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50695",
+      "published_at": "2026-12-24T12:55:02+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12250047-05",
+    "title": "הפגנת מחאה המונית בעדן לתמיכה בתושבי תעז",
+    "summary": "אלפי מפגינים יצאו לתהלוכה בעיר עדן במטרה לגנות את התקפות החות'ים ולהביע הזדהות עם האזורים הנצורים בתעז ובאל-סביחה.",
+    "axis": "עדן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T20:27:49+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T20:27:49+00:00",
+    "last_update_at": "2026-12-24T20:27:49+00:00",
+    "what_is_not_verified": "היקף המשתתפים המדויק בעצרת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158351",
+      "published_at": "2026-12-24T20:27:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עדן, תימן",
+      "lat": 12.7896,
+      "lon": 45.0285
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת החות'ים על תקיפה מוצלחת של שלושה אתרי אנרגיה בסעודיה מול הדיווח הסעודי על יירוט מלא",
+   "הכחשת החות'ים בדבר מניעת כניסת אספקת מזון ותרופות לתושבי תעז",
+   "מידת ההשפעה של עזיבת היועצים הסורים על היכולות המבצעיות של הקואליציה הסעודית"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "התנועה החות'ית (אנסאר אללה)",
+    "declared": [
+     "השתלטות על פסגת הר אל-ערוס ואבטחת מרחב הרי סבר",
+     "פגיעה במתקני אנרגיה בתוך שטח סעודיה"
+    ],
+    "inferred": [
+     "הכרעת המערכה על העיר תעז וביסוס רצף שליטה בדרום-מערב תימן",
+     "הפעלת לחץ כלכלי וצבאי על סעודיה כדי להרתיעה מהמשך המעורבות במלחמה"
+    ],
+    "forecast": [
+     "הגברת הלחץ הצבאי הישיר על מרכז תעז בליווי ירי ארטילרי כבד מהפסגות",
+     "המשך ניסיונות שיגור כטב\"מים וטילים לעבר יעדים בעומק סעודיה"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן והקואליציה בהובלת סעודיה",
+    "declared": [
+     "הגנה על שטח סעודיה מפני תקיפות אוויריות",
+     "תמיכה במוסדות המדינה הלגיטימיים והסרת המצור מעל העיר תעז"
+    ],
+    "inferred": [
+     "בלימת התקדמות החות'ים לכיוון עדן ומניעת נפילת מרכזים עירוניים עיקריים",
+     "שימור הפיקוד והשליטה הצבאיים תחת תפיסה סעודית עצמאית"
+    ],
+    "forecast": [
+     "ניסיונות ייצוב קווי הגנה עירוניים בתוך תעז למניעת קריסה מוחלטת של העיר",
+     "תגבור מערכות ההגנה האווירית באתרי תשתיות בסעודיה מפני שיגורים נוספים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-seize-key-peak-overlooking-besieged-city",
+    "accessed_at": "2026-12-25T00:47:19+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza",
+    "accessed_at": "2026-12-25T00:47:19+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158351",
+    "accessed_at": "2026-12-25T00:47:19+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50695",
+    "accessed_at": "2026-12-25T00:47:19+00:00"
+   }
+  ]
+ }
+}

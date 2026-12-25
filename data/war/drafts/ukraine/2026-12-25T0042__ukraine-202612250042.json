@@ -1,0 +1,355 @@
+{
+ "status": "draft",
+ "received_sha256_12": "42c30901266a",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 4,
+   "verified": 1,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-25T00:42:23+00:00",
+  "window": {
+   "from": "2026-12-24T00:42:23+00:00",
+   "to": "2026-12-25T00:42:23+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612250042"
+  },
+  "summary": "רוסיה ואוקראינה נכנסו להפוגת אש זמנית ומוגבלת בת ארבעים ושמונה שעות לרגל חג המולד, בהמשך למתווה בתיווך אמריקאי הכולל שלוש הפוגות נפרדות. לצד החזקת ההפוגה במרבית הגזרות, נרשמו האשמות הדדיות על תקריות ירי מקומיות ופגיעה בתשתיות אזרחיות. במקביל דחה הקרמלין את הצעת קייב ומנהיגי אירופה להאריך את הנצור הרציף של האש לפרק זמן של שבועיים תמימים.",
+  "fronts": [
+   {
+    "name": "ציר גורלובקה / דונצק",
+    "status": "לחימה בעצימות נמוכה וטענות על הפרת הפסקת האש המקומית"
+   },
+   {
+    "name": "ציר קרמטורסק",
+    "status": "הפגזות לעבר מתקני אנרגיה ופגיעה באספקת החשמל"
+   },
+   {
+    "name": "ציר סומי",
+    "status": "שקט מתוח בעקבות כניסת הפסקת האש לתוקף"
+   },
+   {
+    "name": "עורף אוקראינה וקייב",
+    "status": "פגיעות קשות בתשתיות אנרגיה ובמבנים מתקיפות טילים וכטב\"מים שהתרחשו לפני הפסקת האש"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12250042-01",
+    "title": "כניסת הפסקת אש זמנית לתוקף והאשמות הדדיות על הפרות",
+    "summary": "הפסקת אש בת ארבעים ושמונה שעות נכנסה לתוקף לקראת חג המולד, אך שני הצדדים דיווחו על הפרות מקומיות בירי ארטילרי ופגיעה בתשתיות.",
+    "axis": "הפסקת אש חגיגית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T21:01:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T02:24:07+00:00",
+    "last_update_at": "2026-12-24T19:34:56+00:00",
+    "what_is_not_verified": "היקף ההפרות המדויק ומידת השמירה הכוללת על השקט בשטח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/24/if-russia-and-ukraine-can-stop-fighting-for-three-holidays-why-not-for-good-a-viral-war-outage-schedule-mocks-their-on-again-off-again-truces",
+      "published_at": "2026-12-24T19:34:56+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069344/",
+      "published_at": "2026-12-24T17:02:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "published_at": "2026-12-24T14:06:53+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+      "published_at": "2026-12-24T13:59:03+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "published_at": "2026-12-24T13:52:43+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect",
+      "published_at": "2026-12-24T02:24:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קרמטורסק, אוקראינה",
+      "lat": 48.7389,
+      "lon": 37.5844
+     },
+     {
+      "name": "גורלובקה, אוקראינה",
+      "lat": 48.3059,
+      "lon": 38.0028
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12250042-02",
+    "title": "דחיית הקרמלין את ההצעה להארכת הפסקת האש לשבועיים",
+    "summary": "נשיא אוקראינה ומנהיגים באירופה הציעו להאריך את הפסקת האש ברציפות עד ינואר, אך ממשלת רוסיה הודיעה כי היא דבקה רק בשלושת המועדים שהוסכמו מראש.",
+    "axis": "משא ומתן ומגעים מדיניים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T12:31:05+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T12:31:05+00:00",
+    "last_update_at": "2026-12-24T14:15:54+00:00",
+    "what_is_not_verified": "האם יתקיימו מגעים נוספים לשינוי ההסכם לקראת החגים הבאים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T14:15:54+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50694",
+      "published_at": "2026-12-24T12:31:05+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12250042-03",
+    "title": "מגבלות חברת ספייס-אקס על שירותי סטארלינק באוקראינה",
+    "summary": "חברת ספייס-אקס מסרה כי הגבילה את מהירות החיבור של שירות הלוויינים באוקראינה בשל שימוש לא מורשה שנעשה בו לצורכי הפעלת כטב\"מים צבאיים.",
+    "axis": "סיוע טכנולוגי וצבאי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T05:02:56+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T05:02:56+00:00",
+    "last_update_at": "2026-12-24T23:45:35+00:00",
+    "what_is_not_verified": "מידת ההשפעה המדויקת של האטת הרשת על הפעילות הצבאית בשטח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_90ba3f0604fc41b8",
+      "url": "https://tass.com/world/2240937",
+      "published_at": "2026-12-24T23:45:35+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_90ba3f0604fc41b8",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T12:52:12+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_90ba3f0604fc41b8",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "published_at": "2026-12-24T05:02:56+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12250042-04",
+    "title": "החזרת גופות חללים בעסקה בין רוסיה לאוקראינה",
+    "summary": "התבצעה החלפת גופות של אנשי צבא שנהרגו בקרבות, במסגרתה הוחזרו מאות גופות לוחמים לאוקראינה ועשרות גופות הועברו לרוסיה.",
+    "axis": "נושאים הומניטריים וחילופי נפגעים",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T14:06:53+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T14:06:53+00:00",
+    "last_update_at": "2026-12-24T14:06:53+00:00",
+    "what_is_not_verified": "זהות החללים ונסיבות נפילתם המדויקות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "published_at": "2026-12-24T14:06:53+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12250042-05",
+    "title": "אספקת קטרים משופצים למערך הרכבות באוקראינה",
+    "summary": "חברת הרכבות הממשלתית של אוקראינה קיבלה שני קטרים ששופצו במימון קרן התמיכה בתחבורה למדינה.",
+    "axis": "סיוע אזרחי ותשתיות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T23:31:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T23:31:00+00:00",
+    "last_update_at": "2026-12-24T23:31:00+00:00",
+    "what_is_not_verified": "מועד הכנסת הקטרים לפעילות מבצעית מלאה ברשת המסילות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-vidbudova/4198491-ukraine-receives-first-locomotives-bought-through-transport-support-fund.html",
+      "published_at": "2026-12-24T23:31:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12250042-06",
+    "title": "מטחי תקיפה נרחבים של רוסיה על תשתיות אנרגיה טרם תחילת הפוגת האש",
+    "summary": "ערב כניסת הפסקת האש לתוקף תקף צבא רוסיה מטרות שונות ברחבי אוקראינה באמצעות טילים וכטב\"מים, דבר שגרם לעשרות נפגעים ולניתוקי חשמל נרחבים.",
+    "axis": "תקיפות ופגיעה בעורף",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T02:24:07+00:00",
+    "last_update_at": "2026-12-24T19:34:56+00:00",
+    "what_is_not_verified": "המספר הסופי והמדויק של האבדות והיקף הנזק המלא לרשת החשמל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/24/if-russia-and-ukraine-can-stop-fighting-for-three-holidays-why-not-for-good-a-viral-war-outage-schedule-mocks-their-on-again-off-again-truces",
+      "published_at": "2026-12-24T19:34:56+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-attacks-kill-14-injure-93-across-ukraine-over-past-day-leaving-thousands-without-power-on-christmas-eve/",
+      "published_at": "2026-12-24T11:33:36+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect",
+      "published_at": "2026-12-24T02:24:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר ההפרות המדויק של הפסקת האש שיוחס לכל צד",
+   "הטענה בדבר חדירת חוליית חבלה אוקראינית לוולגוגרד",
+   "מספר הנפגעים הכולל בתקיפות האוויריות שנערכו ערב הפסקת האש"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0695,
+    "unit": "USD",
+    "change_pct": 0.16,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "קיום הפסקות האש רק במועדים המוגדרים שנקבעו מראש ללא הארכות נוספות",
+     "תגובה לכל הפרה צבאית מן הצד השני"
+    ],
+    "inferred": [
+     "המשך הפעלת לחץ כבד על רשת האנרגיה האוקראינית לערעור העורף",
+     "שימור חופש הפעולה ההתקפי בין מועדי ההפוגות"
+    ],
+    "forecast": [
+     "חידוש התקיפות הנרחבות עם תום ארבעים ושמונה השעות של ההפוגה הנוכחית"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הארכת הפסקת האש באופן רציף למשך שבועיים שלמים עד לאחר החגים",
+     "הגנה על התשתיות האזרחיות והשבת גופות החללים"
+    ],
+    "inferred": [
+     "ניצול הפוגת האש לצורך התארגנות מחדש ושיקום מתקני אספקת האנרגיה",
+     "הפעלת לחץ בינלאומי על מוסקבה לקבלת הפסקת אש ארוכה יותר"
+    ],
+    "forecast": [
+     "המשך תלונות על הפרות רוסיות והיערכות לבלימת תקיפות נוספות בתום החג"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-25T00:42:23+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect",
+    "accessed_at": "2026-12-25T00:42:23+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/russian-attacks-kill-14-injure-93-across-ukraine-over-past-day-leaving-thousands-without-power-on-christmas-eve/",
+    "accessed_at": "2026-12-25T00:42:23+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/feature/2026/12/24/if-russia-and-ukraine-can-stop-fighting-for-three-holidays-why-not-for-good-a-viral-war-outage-schedule-mocks-their-on-again-off-again-truces",
+    "accessed_at": "2026-12-25T00:42:23+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069344/",
+    "accessed_at": "2026-12-25T00:42:23+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2240937",
+    "accessed_at": "2026-12-25T00:42:23+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50694",
+    "accessed_at": "2026-12-25T00:42:23+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-vidbudova/4198491-ukraine-receives-first-locomotives-bought-through-transport-support-fund.html",
+    "accessed_at": "2026-12-25T00:42:23+00:00"
+   }
+  ]
+ }
+}
