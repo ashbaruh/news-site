@@ -1297,6 +1297,10 @@
 44.0094
 ],
 "estonia": null,
+"euphrates dam, syria": [
+35.8493,
+38.5497
+],
 "fairford, england": [
 51.7108,
 -1.782
@@ -1439,6 +1443,10 @@
 39.2024,
 54.5875
 ],
+"haapajarvi, finland": [
+63.7515,
+25.3135
+],
 "hadatha, lebanon": [
 33.165,
 35.3916
@@ -1561,6 +1569,10 @@
 33.9093
 ],
 "hmeimim airbase, syria": null,
+"hmeimim, latakia, syria": [
+35.412,
+35.9545
+],
 "hodeida, yemen": [
 14.7979,
 42.9545
@@ -3002,7 +3014,15 @@
 50.4372,
 30.346
 ],
+"phuket, thailand": [
+7.9366,
+98.3529
+],
 "pickaxe mountain, iran": null,
+"pihtipudas, finland": [
+63.3706,
+25.5755
+],
 "pisochyn, ukraine": [
 49.9548,
 36.1039
@@ -3427,6 +3447,10 @@
 42.3116
 ],
 "saxony-anhalt, germany": null,
+"say'un, yemen": [
+15.9441,
+48.7926
+],
 "sea of azov": [
 46.1967,
 36.7357
@@ -3789,6 +3813,10 @@
 ],
 "tatarstan, russia": null,
 "taybe, lebanon": null,
+"taybeh, israel": [
+31.9531,
+35.3012
+],
 "taybeh, lebanon": [
 33.9579,
 36.1663

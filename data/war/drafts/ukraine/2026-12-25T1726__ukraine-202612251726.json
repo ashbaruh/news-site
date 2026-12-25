@@ -1,0 +1,492 @@
+{
+ "status": "draft",
+ "received_sha256_12": "3cf0746109a9",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 8,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-25T17:26:32+00:00",
+  "window": {
+   "from": "2026-12-24T17:26:32+00:00",
+   "to": "2026-12-25T17:26:32+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612251726"
+  },
+  "summary": "במוקד הלחימה עומדת הפסקת אש זמנית של חג המולד שנכנסה לתוקפה בתיווך אמריקאי ומחזיקה מעמד באופן חלקי, לצד האשמות הדדיות באלפי הפרות נקודתיות וירי רחפנים וארטילריה בקווי המגע. הזירה מתאפיינת בניסיונות דיפלומטיים להאריך את הפוגת האש ובשיח על עסקאות שבויים, במקביל למתיחות אזורית חריגה בעקבות יירוט טיל שיוט רוסי מעל שטח פינלנד. ארצות הברית ובעלות בריתה ממשיכות לקדם מהלכי סיוע כלכלי ואספקת הגנה אווירית לאוקראינה, בעוד רוסיה ממשיכה לשלול פריצת דרך מהותית במשא ומתן המדיני.",
+  "fronts": [
+   {
+    "name": "חזית חרסון",
+    "status": "תקיפות רחפנים הדדיות ופגיעות באוכלוסייה אזרחית חרף הפסקת האש"
+   },
+   {
+    "name": "חזית זפורוז'יה",
+    "status": "רגיעה יחסית באש כבדה ורחפנים ארוכי טווח עקב הפוגת החג"
+   },
+   {
+    "name": "חזית דונצק",
+    "status": "חילופי אש ארטילרית מקומיים ועימותים סביב עמדות בקו המגע"
+   },
+   {
+    "name": "חזית סומי",
+    "status": "שקט מתוח וחשש מפני חידוש תקיפות בתום הפוגת החג"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12251726-01",
+    "title": "הפסקת האש הזמנית לחג המולד וטענות להפרות הדדיות בקו המגע",
+    "summary": "הפסקת אש בת ארבעים ושמונה שעות נכנסה לתוקפה בתיווך ארצות הברית, כאשר שני הצדדים מדווחים על שקט יחסי ברוב הגזרות אך מאשימים זה את זה בהפרות מקומיות בקווי החזית שכללו תקיפות רחפנים, ירי ארטילרי ונפגעים.",
+    "axis": "קו המגע הכללי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T17:14:35+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T17:14:35+00:00",
+    "last_update_at": "2026-12-25T17:05:54+00:00",
+    "what_is_not_verified": "היקף ההפרות המדויק ומספרי הנפגעים שכל צד מייחס לצד השני אינם ניתנים לאימות עצמאי.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1402430",
+      "published_at": "2026-12-25T17:05:54+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes",
+      "published_at": "2026-12-25T13:14:15+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "published_at": "2026-12-25T11:58:39+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold",
+      "published_at": "2026-12-25T01:45:34+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-24T17:14:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפורוז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     },
+     {
+      "name": "סומי, אוקראינה",
+      "lat": 50.912,
+      "lon": 34.8028
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12251726-02",
+    "title": "פגיעות רחפנים ונפגעים אזרחיים באזור חרסון",
+    "summary": "רחפנים רוסיים פגעו במבנה מגורים ובאזרחים במחוז חרסון במהלך ימי הפסקת האש, והביאו לפציעתם של לפחות שלושה אזרחים ולשריפה במבנה.",
+    "axis": "חזית חרסון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T11:15:31+00:00",
+    "last_update_at": "2026-12-25T16:06:41+00:00",
+    "what_is_not_verified": "זהות הנפגעים המדויקת ומספר הפגיעות המצטבר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
+      "published_at": "2026-12-25T16:06:41+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4198920-russian-forces-target-civilians-despite-ceasefire-injuring-three-in-drone-strikes-in-kherson-region.html",
+      "published_at": "2026-12-25T14:35:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes",
+      "published_at": "2026-12-25T13:14:15+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/",
+      "published_at": "2026-12-25T11:15:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרסון, אוקראינה",
+      "lat": 46.6401,
+      "lon": 32.6144
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12251726-03",
+    "title": "יירוט טיל שיוט רוסי בשמי פינלנד ותגובות בינלאומיות",
+    "summary": "מטוסי קרב פיניים יירטו טיל שיוט רוסי מדגם קה-101 שחדר למרחב האווירי של המדינה ונע לכיוון מחסן נשק, אירוע שעורר גינויים חריפים מנאטו ומהאיחוד האירופי והצעת סיוע מצד קייב.",
+    "axis": "הזירה הצפונית והגבול עם נאטו",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T12:38:08+00:00",
+    "last_update_at": "2026-12-25T16:47:00+00:00",
+    "what_is_not_verified": "האם חדירת הטיל הייתה מכוונת כלפי פינלנד או שמדובר בסטייה ממסלול תקיפה באוקראינה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069452/",
+      "published_at": "2026-12-25T16:47:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50722",
+      "published_at": "2026-12-25T16:15:40+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4198939-ukraine-offers-finland-help-strengthening-air-defences-after-russian-missile-incident.html",
+      "published_at": "2026-12-25T15:37:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069437/",
+      "published_at": "2026-12-25T14:21:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/",
+      "published_at": "2026-12-25T14:10:37+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/25/finland-says-it-shot-down-a-russian-missile-the-first-time-it-has-fired-on-a-hostile-target-within-its-borders-since-world-war-ii",
+      "published_at": "2026-12-25T12:38:08+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "האפאיארבי, פינלנד",
+      "lat": 63.7515,
+      "lon": 25.3135
+     },
+     {
+      "name": "פיחטיפודס, פינלנד",
+      "lat": 63.3706,
+      "lon": 25.5755
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12251726-04",
+    "title": "קריאה להארכת הפסקת האש לפרק זמן של שבועיים",
+    "summary": "נשיא אוקראינה יחד עם מנהיגים אירופיים קראו להאריך את הפסקת האש הזמנית של חג המולד לשבועיים רצופים במקום הפסקות נקודתיות של ארבעים ושמונה שעות.",
+    "axis": "ערוצים מדיניים ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-25T01:45:34+00:00",
+    "last_update_at": "2026-12-25T02:59:32+00:00",
+    "what_is_not_verified": "האם רוסיה קיבלה פנייה רשמית בנושא או שתסכים להארכה מעבר למתווה הקיים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "published_at": "2026-12-25T02:59:32+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold",
+      "published_at": "2026-12-25T01:45:34+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12251726-05",
+    "title": "הצעה אוקראינית לחילופי שבויים במתכונת כולם תמורת כולם כולל שבי אפור",
+    "summary": "מטה התיאום האוקראיני הביע נכונות לבצע חילופי שבויים מלאים ולכלול בהם כמעט אלף לוחמים המוחזקים במעמד שאינו מאושר רשמית על ידי מוסקבה.",
+    "axis": "משא ומתן וסוגיות הומניטריות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T14:42:00+00:00",
+    "last_update_at": "2026-12-25T14:59:00+00:00",
+    "what_is_not_verified": "נכונות הצד הרוסי להיענות להצעה ולפרסם רשימות מקבילות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4198921-ukraine-offers-to-exchange-989-servicemen-held-in-grey-captivity-in-allforall-prisoner-swap-with-russia.html",
+      "published_at": "2026-12-25T14:59:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069439/",
+      "published_at": "2026-12-25T14:42:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12251726-06",
+    "title": "פתיחה וסגירה מהירה של תנועת רכבים על גשר קרים",
+    "summary": "הרשויות הרוסיות הודיעו על חידוש תנועת כלי רכב על גשר קרים תחת מתווה זמני, אולם התנועה נסגרה מחדש תוך שעות ספורות בעקבות נזקים מתקיפות קודמות.",
+    "axis": "חצי האי קרים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-25T13:37:33+00:00",
+    "last_update_at": "2026-12-25T15:13:12+00:00",
+    "what_is_not_verified": "האופי המדויק של המתווה הזמני וההיקף שבו הגשר כשיר בפועל לתנועה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/",
+      "published_at": "2026-12-25T15:13:12+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/25/russia-reopens-crimean-bridge-to-car-traffic-under-unspecified-temporary-scheme-what-that-means-is-unclear-a-span-of-the-bridge-s-road-section-is-completely-destroyed",
+      "published_at": "2026-12-25T13:37:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קרץ', קרים",
+      "lat": 45.3563,
+      "lon": 36.4671
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12251726-07",
+    "title": "העברת סיוע כספי של מיליארד וארבע מאות מיליון דולר מהבנק העולמי לאוקראינה",
+    "summary": "אוקראינה קיבלה חבילת סיוע כספית בהיקף נרחב בתמיכת יפן למימון תקציב המדינה, מערכת החינוך, הבריאות והתחבורה המסילתית.",
+    "axis": "סיוע כלכלי בינלאומי",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T15:27:00+00:00",
+    "last_update_at": "2026-12-25T15:27:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069444/",
+      "published_at": "2026-12-25T15:27:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12251726-08",
+    "title": "הצהרות נשיא ארצות הברית בנוגע לאספקת מערכות פטריוט לאוקראינה",
+    "summary": "נשיא ארצות הברית ציין כי אוקראינה זקוקה באופן דחוף לטילי יירוט ומערכות פטריוט, והודיע כי המערכות יישלחו דרך נאטו שתממן אותן, מבלי לפרט לוחות זמנים.",
+    "axis": "סיוע צבאי חיצוני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-25T00:50:00+00:00",
+    "last_update_at": "2026-12-25T12:52:25+00:00",
+    "what_is_not_verified": "כמות המערכות שתימסר, מועדי ההגעה ליעדם ואופן המימון הסופי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/",
+      "published_at": "2026-12-25T12:52:25+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50712",
+      "published_at": "2026-12-25T00:50:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12251726-09",
+    "title": "עמדת רוסיה לגבי השיחות עם ארצות הברית והסדר עתידי",
+    "summary": "שר החוץ הרוסי הצהיר כי אין פריצת דרך בשיחות עם ארצות הברית, אף שציין שיתוף פעולה בעניין שחרור שבויים, והתייחס לאפשרות של חלון הזדמנויות מדיני באביב.",
+    "axis": "ערוצים מדיניים ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-25T15:42:24+00:00",
+    "last_update_at": "2026-12-25T15:45:33+00:00",
+    "what_is_not_verified": "תוכן המגעים המתקיימים בפועל בין מוסקבה לוושינגטון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2241319",
+      "published_at": "2026-12-25T15:45:33+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2241317",
+      "published_at": "2026-12-25T15:42:24+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענה להגעת חוליית סיור וחבלה אוקראינית לעיר וולגוגרד ברוסיה",
+   "הסיבה המדויקת למסלול הטיל הרוסי שיורט בפינלנד והאם היווה ניסיון תקיפה מכוון",
+   "מספר ההפרות המדויק של הפסקת האש שכל צד טוען שביצע יריבו",
+   "אופי מתווה התנועה הזמני בגשר קרים ומצב שרידותו ההנדסית",
+   "מעורבות רוסית לכאורה בפיצוץ מפעל התחמושת בסרביה"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0695,
+    "unit": "USD",
+    "change_pct": 0.16,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הארכת הפסקת האש הזמנית לשבועיים רצופים",
+     "הוצאה לפועל של חילופי שבויים מלאים במתכונת כולם תמורת כולם כולל שבי אפור",
+     "השגת מערכות הגנה אווירית מדגם פטריוט להגנה מפני טילים ורחפנים"
+    ],
+    "inferred": [
+     "ניצול הפוגת האש לייצוב קווי המגננה והפחתת עומס האבדות",
+     "העמקת הקשר הביטחוני עם מדינות אירופה לנוכח תקריות חוצות גבול"
+    ],
+    "forecast": [
+     "המשך לחץ דיפלומטי על המערב לאספקה מואצת של חימוש נגד טילים",
+     "חידוש הלחימה בעצימות גבוהה במידה שלא יושג הסכם הארכה לאחר החגים"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "שמירה עקרונית על תנאי הפסקת האש הזמנית תוך מתן מענה צבאי לכל הפרה",
+     "המשך שיחות מוגבלות עם ארצות הברית בנושאים הומניטריים כגון שבויים"
+    ],
+    "inferred": [
+     "הפעלת לחץ צבאי ופסיכולוגי מתמשך בקו המגע כדי למנוע התארגנות אוקראינית",
+     "איתות והרתעה מול מדינות נאטו בגבולותיהן הצפוניים והמזרחיים"
+    ],
+    "forecast": [
+     "שמירה על קו נוקשה במשא ומתן המדיני ללא ויתורים טריטוריאליים מהותיים",
+     "המשך תקיפות ממוקדות על תשתיות אספקה וצירים לוגיסטיים בדרום ובמזרח"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-25T17:26:32+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold",
+    "accessed_at": "2026-12-25T17:26:32+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/",
+    "accessed_at": "2026-12-25T17:26:32+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1402430",
+    "accessed_at": "2026-12-25T17:26:32+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/25/russia-reopens-crimean-bridge-to-car-traffic-under-unspecified-temporary-scheme-what-that-means-is-unclear-a-span-of-the-bridge-s-road-section-is-completely-destroyed",
+    "accessed_at": "2026-12-25T17:26:32+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069444/",
+    "accessed_at": "2026-12-25T17:26:32+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2241317",
+    "accessed_at": "2026-12-25T17:26:32+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50712",
+    "accessed_at": "2026-12-25T17:26:32+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-society/4198921-ukraine-offers-to-exchange-989-servicemen-held-in-grey-captivity-in-allforall-prisoner-swap-with-russia.html",
+    "accessed_at": "2026-12-25T17:26:32+00:00"
+   }
+  ]
+ }
+}

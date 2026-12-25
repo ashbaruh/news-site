@@ -1,0 +1,465 @@
+{
+ "status": "draft",
+ "received_sha256_12": "a59517497038",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "verified": 1,
+   "shared_root": 2,
+   "initial": 4,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-25T17:31:40+00:00",
+  "window": {
+   "from": "2026-12-24T17:31:40+00:00",
+   "to": "2026-12-25T17:31:40+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612251731"
+  },
+  "summary": "בגזרה הצפונית צה\"ל ממשיך לפעול בעומק דרום לבנון לחיסול מנהרות ומצבורי נשק של חזבאללה, במקביל למתיחות של הארגון מול הממשל הלבנוני והאזהרות האמריקניות מפני הסלמה פנימית. בסוריה מתמודד הממשל החדש עם אתגרי ביטחון פנים לצד ניהול משא ומתן מול רוסיה על עתיד בסיסיה, בעוד בגבול הדרומי מדווח על פעילות צבאית ישראלית. בזירה המדינית נרשמים מגעים והצהרות סביב עמדות ישראל ומוכנותה להסדרים ביטחוניים מול השלטון החדש בדמשק.",
+  "fronts": [
+   {
+    "name": "דרום לבנון",
+    "status": "פעילות צבאית יזומה של צה\"ל להשמדת תוואי תת-קרקע ואמצעי לחימה של חזבאללה"
+   },
+   {
+    "name": "הזירה הפנים-לבנונית",
+    "status": "חיכוך פוליטי ודתי בין חזבאללה לרשויות ולפטריארך, בצד איומים אמריקניים בהתערבות"
+   },
+   {
+    "name": "דרום סוריה / רמת הגולן",
+    "status": "חיכוך בגבול עם דיווחים על מעצר חשודים בקוניטרה ובחינת מדיניות ישראל ביחס לחרמון"
+   },
+   {
+    "name": "פנים סוריה (דמשק)",
+    "status": "פיגועי מטען ופעילות מעצרים של אנשי המשטר הקודם בידי השלטון החדש"
+   },
+   {
+    "name": "הציר הסורי-רוסי",
+    "status": "משא ומתן רשמי להסדרת הבסיסים הצבאיים והשליטה במתקנים אזרחיים"
+   },
+   {
+    "name": "יחסי טורקיה-סוריה",
+    "status": "תיאום וזרימות מים מוגברות בנהר הפרת בצד מעורבות בפרויקטי שיקום בדמשק"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12251731-01",
+    "title": "השמדת מנהרות ותשתיות תת-קרקעיות של חזבאללה בדרום לבנון",
+    "summary": "כוחות צה\"ל פוצצו והשמידו חמישה תוואים תת-קרקעיים של חזבאללה, כולל חדרי שהייה, עמדות שמירה ומצבורי נשק, במבצע שנמשך כשבועיים בוואדי זבקין ובמרחב שמצפון לזרעית.",
+    "axis": "ישראל - חזבאללה / לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T11:58:31+00:00",
+    "last_update_at": "2026-12-25T16:26:37+00:00",
+    "what_is_not_verified": "אין אימות עצמאי לטענות חזבאללה בדבר היקף הנזק הסביבתי או הפגיעה בשמורת טבע.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135884",
+      "published_at": "2026-12-25T16:26:37+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135868",
+      "published_at": "2026-12-25T12:21:20+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25901",
+      "published_at": "2026-12-25T12:04:49+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/defense/article/22140832",
+      "published_at": "2026-12-25T11:59:21+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/bks67cj117g",
+      "published_at": "2026-12-25T11:58:35+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383967770",
+      "published_at": "2026-12-25T11:58:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זרעית, ישראל",
+      "lat": 33.0996,
+      "lon": 35.2886
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12251731-02",
+    "title": "פיצוץ מונית בשכונת אל-מזה בדמשק",
+    "summary": "פיצוץ שאירע בתוך מונית באזור מזה בדמשק גרם למותם של שלושה בני אדם ולפציעת שבעה נוספים, וגרר גינויים ממדינות ערביות שונות.",
+    "axis": "סוריה - ביטחון פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T17:05:35+00:00",
+    "last_update_at": "2026-12-25T16:33:37+00:00",
+    "what_is_not_verified": "נסיבות הפיצוץ והגורם האחראי לו טרם אומתו ונמצאים בחקירה; דיווחים ראשוניים תיארו זאת כמכונית תופת סמוך למחסום.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/qatari-emir-condemns-damascus-blast-in-call-with-syrian-president/4171230",
+      "published_at": "2026-12-25T16:33:37+00:00"
+     },
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/arab-states-condemn-damascus-mezzeh-blast-back-syrias-stability/",
+      "published_at": "2026-12-25T15:30:04+00:00"
+     },
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.dailysabah.com/politics/turkiye-condemns-damascus-bombing-reiterates-support-for-syria/news",
+      "published_at": "2026-12-25T12:15:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50700",
+      "published_at": "2026-12-24T17:05:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל-מזה, דמשק, סוריה",
+      "lat": 33.4792,
+      "lon": 36.2287
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12251731-03",
+    "title": "דיווח על לכידת שלושה אזרחים בדרום סוריה על ידי כוחות ישראליים",
+    "summary": "כלי תקשורת ממלכתיים בסוריה דיווחו כי כוחות צה\"ל ביצעו חדירה לכפר במחוז קוניטרה הסמוך לרמת הגולן ועצרו שלושה בני אדם.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T16:15:09+00:00",
+    "last_update_at": "2026-12-25T16:15:09+00:00",
+    "what_is_not_verified": "הדיווח נסמך על כלי תקשורת ממלכתיים בסוריה בלבד ללא אישור ישראלי רשמי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-abduct-3-people-in-southern-syria-state-media-report/4171218",
+      "published_at": "2026-12-25T16:15:09+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12251731-04",
+    "title": "שיחות מוסקבה-דמשק על המשך הנוכחות הצבאית הרוסית בסוריה",
+    "summary": "שרי החוץ של סוריה ורוסיה נפגשו במוסקבה ודנו בהסדרת שיתוף הפעולה הצבאי ועתיד הבסיסים הרוסיים בחמיימים ובטרטוס.",
+    "axis": "סוריה - רוסיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T18:20:48+00:00",
+    "last_update_at": "2026-12-25T15:58:56+00:00",
+    "what_is_not_verified": "נוסח ההסכם הסופי והאפשרות להמרת בסיסים למרכזי אימון טרם נסגרו או אושרו רשמית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syria-russia-hold-talks-future-moscows-military-presence",
+      "published_at": "2026-12-25T15:58:56+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50705",
+      "published_at": "2026-12-24T18:20:48+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     },
+     {
+      "name": "חמיימים, לטקיה, סוריה",
+      "lat": 35.412,
+      "lon": 35.9545
+     },
+     {
+      "name": "טרטוס, סוריה",
+      "lat": 34.8936,
+      "lon": 35.8852
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12251731-05",
+    "title": "מעצר קצין לשעבר במשטר אסד ובנו בדמשק",
+    "summary": "משרד הפנים הסורי הודיע על מעצרם של הקצין לשעבר טלאל טלאס ובנו, ששירתו שניהם תחת המשטר המודח.",
+    "axis": "סוריה - ביטחון פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T15:42:21+00:00",
+    "last_update_at": "2026-12-25T15:42:21+00:00",
+    "what_is_not_verified": "לא פורטו הסיבות המדויקות או סעיפי האישום בגינם נעצרו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-arrests-former-assad-regime-officer-talal-tlass-his-son/4171191",
+      "published_at": "2026-12-25T15:42:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12251731-06",
+    "title": "אזהרה אמריקנית לחזבאללה מפני ניסיון השתלטות בלבנון",
+    "summary": "עיתון לבנוני דיווח כי ארצות הברית העבירה מסר לנשיא לבנון ג'וזף עון לפיו תתערב צבאית ישירות נגד חזבאללה אם הארגון ינסה להשתלט על מוסדות המדינה.",
+    "axis": "לבנון - ארצות הברית - חזבאללה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T15:17:35+00:00",
+    "last_update_at": "2026-12-25T15:17:35+00:00",
+    "what_is_not_verified": "מבוסס על דיווח בעיתון נדאא אל-וטן ללא אישור רשמי של ממשלת ארצות הברית או נשיאות לבנון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135883",
+      "published_at": "2026-12-25T15:17:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12251731-07",
+    "title": "העברת עשרות אסירים מלבנון לסוריה",
+    "summary": "משרד המשפטים בסוריה הודיע על השלמת הליכי העברתם של 64 אסירים מלבנון בתיאום בין הרשויות בשתי המדינות.",
+    "axis": "סוריה - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T22:05:39+00:00",
+    "last_update_at": "2026-12-24T22:05:39+00:00",
+    "what_is_not_verified": "זהות האסירים, השתייכותם ומהות העבירות לא צוינו בפרסום.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-completes-transfer-procedures-for-64-prisoners-from-lebanon/4170502",
+      "published_at": "2026-12-24T22:05:39+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12251731-08",
+    "title": "העלאת קצב שחרור המים בסכר הפרת עקב זרימות מטורקיה",
+    "summary": "הנהלת סכר הפרת בסוריה פתחה פתח גלישה נוסף והעלתה את קצב שחרור המים בעקבות זרימות מוגברות ומשקעים כבדים מטורקיה.",
+    "axis": "טורקיה - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-25T14:06:23+00:00",
+    "last_update_at": "2026-12-25T14:06:23+00:00",
+    "what_is_not_verified": "לא אומת היקף הנזק או ההצפות בפועל לשטחים חקלאיים לאורך גדות הנהר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/increased-water-flows-from-turkey-raise-euphrates-dam-discharge/",
+      "published_at": "2026-12-25T14:06:23+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סכר הפרת, סוריה",
+      "lat": 35.8493,
+      "lon": 38.5497
+     },
+     {
+      "name": "דיר א-זור, סוריה",
+      "lat": 35.3333,
+      "lon": 40.15
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "נסיבות הפיצוץ במונית בדמשק והגורם העומד מאחוריו",
+   "טענות כלי תקשורת ממלכתיים בסוריה על פשיטה וחטיפת 3 אנשים בקוניטרה בידי צה\"ל",
+   "דיווח עיתון נדאא אל-וטן בדבר אזהרה אמריקנית רשמית לתקיפה צבאית ישירה נגד חזבאללה",
+   "התנאי המדויק שבו ישראל תסכים לשקול נסיגה ממרחב החרמון",
+   "פרטי וזהות 64 האסירים שהועברו מלבנון לסוריה",
+   "טענות חזבאללה לפגיעה ישראלית בשמורת טבע בדרום לבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "השמדת תשתיות תת-קרקעיות ואמצעי לחימה של חזבאללה לאורך הגבול בלבנון"
+    ],
+    "inferred": [
+     "מניעת התעצמות מחודשת של חזבאללה וצבא סוריה החדש בגבולות הצפון",
+     "יצירת מנופי לחץ דיפלומטיים מול וושינגטון והשלטון החדש בסוריה לגבי הסדרי גבול"
+    ],
+    "forecast": [
+     "המשך פעולות ממוקדות לחשיפת והשמדת תשתיות טרור בדרום לבנון",
+     "המשך שמירה על נוכחות דרוכה בגולן ובחרמון כל עוד לא גובש הסדר ביטחוני"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "התנגדות ללחצים פוליטיים פנימיים ולתכתיבים זרים בלבנון",
+     "המשך המאבק המזוין נגד ישראל ודחיית כל ויתור מדיני"
+    ],
+    "inferred": [
+     "שימור מעמדו הצבאי והפוליטי מול הלחץ של צבא לבנון, הפטריארך וארצות הברית",
+     "מזעור פגיעת צה\"ל במערכיו התת-קרקעיים שנותרו בדרום המדינה"
+    ],
+    "forecast": [
+     "המשך התעמתות רטורית עם גורמי הממשל בביירות והימנעות מעימות צבאי רחב מול ארה\"ב"
+    ]
+   },
+   {
+    "actor": "הממשל הסורי החדש",
+    "declared": [
+     "שמירה על ריבונות סוריה, שלמותה הטריטוריאלית וביטחון אזרחיה",
+     "ארגון מחדש של הנוכחות הצבאית הרוסית והחזרת מתקנים אזרחיים לניהול סורי"
+    ],
+    "inferred": [
+     "ביסוס משילות פנימית באמצעות מעצר גורמי המשטר הקודם וגיוס השקעות לשיקום",
+     "בניית כוח צבאי סדיר והגבלת התלות בבסיסים זרים"
+    ],
+    "forecast": [
+     "המשך דיונים מול מוסקבה וחיזוק קשרים כלכליים ומדיניים עם מדינות האזור וטורקיה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/syria-completes-transfer-procedures-for-64-prisoners-from-lebanon/4170502",
+    "accessed_at": "2026-12-25T17:31:40+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/turkiye-condemns-damascus-bombing-reiterates-support-for-syria/news",
+    "accessed_at": "2026-12-25T17:31:40+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/increased-water-flows-from-turkey-raise-euphrates-dam-discharge/",
+    "accessed_at": "2026-12-25T17:31:40+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/defense/article/22140832",
+    "accessed_at": "2026-12-25T17:31:40+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syria-russia-hold-talks-future-moscows-military-presence",
+    "accessed_at": "2026-12-25T17:31:40+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135883",
+    "accessed_at": "2026-12-25T17:31:40+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50705",
+    "accessed_at": "2026-12-25T17:31:40+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25901",
+    "accessed_at": "2026-12-25T17:31:40+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383967770",
+    "accessed_at": "2026-12-25T17:31:40+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/bks67cj117g",
+    "accessed_at": "2026-12-25T17:31:40+00:00"
+   }
+  ]
+ }
+}

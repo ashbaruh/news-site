@@ -1,0 +1,337 @@
+{
+ "status": "draft",
+ "received_sha256_12": "e35f5469d25b",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "initial": 3,
+   "shared_root": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-25T17:28:28+00:00",
+  "window": {
+   "from": "2026-12-24T17:28:28+00:00",
+   "to": "2026-12-25T17:28:28+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612251728"
+  },
+  "summary": "הזירה התימנית מאופיינת בהסלמה צבאית משמעותית בין החות'ים לבין כוחות ממשלת תימן והקואליציה בהובלת סעודיה. הלחימה מתמקדת בהידוק המצור ובקרבות סביב העיר תעז לצד פגיעה הדדית בתשתיות כלכליות ונמלים, דוגמת ראס עיסא. במקביל, העימות גולש אל מעבר לגבול באמצעות שיגור כטב\"מים חות'יים לעבר יעדים בעומק סעודיה ואיומים על נמליה בים האדום.",
+  "fronts": [
+   {
+    "name": "חזית תעז",
+    "status": "קרבות עזים, הידוק המצור החות'י עם כיבוש נקודת גובה ומבצעי תקיפה מסיביים של צבא תימן"
+   },
+   {
+    "name": "חזית חוף הים האדום ונמלי חודידה",
+    "status": "פגיעות בכלי שיט, פעילות נגד הברחות דלק ותקיפות קואליציה בנמל ראס עיסא"
+   },
+   {
+    "name": "חזית תימן - עומק סעודיה",
+    "status": "שיגורי כטב\"מים חות'יים שיורטו בריאד ואיומי תקיפה נגד נמלי סעודיה בים האדום"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12251728-01",
+    "title": "תקיפה אווירית נגד כלי שיט בנמל ראס עיסא",
+    "summary": "כלי שיט שניסה לפרוק מטען דלק בנמל ראס עיסא הותקף מהאוויר. גורמי תקשורת המזוהים עם החות'ים טענו כי מדובר בתקיפה סעודית שגרמה לשני הרוגים ועשרה פצועים, בעוד הקואליציה ציינה קודם לכן שפעלה נגד כלי שיט מבריחים.",
+    "axis": "הים האדום / חופי תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T14:52:38+00:00",
+    "last_update_at": "2026-12-25T14:52:38+00:00",
+    "what_is_not_verified": "זהות התוקף המדויקת, היקף הנזק ומספר הנפגעים הסופי אינם מאומתים באופן עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port",
+      "published_at": "2026-12-25T14:52:38+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     },
+     {
+      "name": "חודידה, תימן",
+      "lat": 14.7979,
+      "lon": 42.9545
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12251728-02",
+    "title": "יירוט כלי טיס בלתי מאויש ששוגר לעבר ריאד",
+    "summary": "כוחות ההגנה האווירית של הקואליציה בהובלת סעודיה יירטו והשמידו כלי טיס בלתי מאויש ששיגרו החות'ים לעבר העיר ריאד.",
+    "axis": "תימן - סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T09:58:12+00:00",
+    "last_update_at": "2026-12-25T12:38:04+00:00",
+    "what_is_not_verified": "מיקום השיגור המדויק ואופי הנזק של שברי היירוט לא צוינו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_04b9e1b601f5ef06",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/recap-iran-steps-diplomatic-and-military-messaging-over-hormuz",
+      "published_at": "2026-12-25T12:38:04+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_04b9e1b601f5ef06",
+      "url": "https://www.sabanew.net/viewstory/158369",
+      "published_at": "2026-12-25T11:53:10+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_04b9e1b601f5ef06",
+      "url": "https://www.newarab.com/news/jurf-al-sakhr-iraq-denies-reported-strike-kataeb-hezbollah",
+      "published_at": "2026-12-25T09:58:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12251728-03",
+    "title": "מבצעים צבאיים נרחבים של כוחות ממשלת תימן נגד החות'ים",
+    "summary": "כוחות ממשלת תימן ביצעו מעל אלף תקיפות ארטילריה, גיחות אוויר ושיגורי רקטות, וטענו לנטרול קרוב לאלף לוחמים חות'ים, במיוחד סביב העיר תעז.",
+    "axis": "הלחימה בתוך תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-25T12:37:42+00:00",
+    "last_update_at": "2026-12-25T14:44:14+00:00",
+    "what_is_not_verified": "מספר הנפגעים החות'ים המדויק ומספר התקיפות לא אומתו באופן בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_b742d76d4a03f3b7",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-say-nearly-1000-houthis-killed-latest-operations",
+      "published_at": "2026-12-25T14:44:14+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_b742d76d4a03f3b7",
+      "url": "https://www.sabanew.net/viewstory/158370",
+      "published_at": "2026-12-25T12:37:42+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12251728-04",
+    "title": "השתלטות החות'ים על פסגה אסטרטגית המשקיפה על תעז",
+    "summary": "החות'ים כבשו פסגה הררית אסטרטגית המשקיפה על העיר הנצורה תעז, מהלך המחזק את אחיזתם במצור על העיר שבה גוברים הקרבות מאז קריסת שביתת הנשק.",
+    "axis": "הלחימה בתוך תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-24T16:30:24+00:00",
+    "last_update_at": "2026-12-24T17:28:28+00:00",
+    "what_is_not_verified": "שמה המדויק של הפסגה וההשפעה הטקטית המיידית בשטח לא פורטו.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_al_monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-seize-key-peak-overlooking-besieged-city",
+      "published_at": "2026-12-24T16:30:24+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12251728-05",
+    "title": "הפגזה וצליפה חות'ית פצעו שמונה אזרחים בתעז",
+    "summary": "שמונה אזרחים, ביניהם נשים וילדים, נפצעו כתוצאה מהפגזות ומירי צלפים שביצעו החות'ים בעיר תעז.",
+    "axis": "הלחימה בתוך תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T20:31:44+00:00",
+    "last_update_at": "2026-12-24T20:31:44+00:00",
+    "what_is_not_verified": "חומרת הפציעות ומיקומי הפגיעה המדויקים בתוך העיר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_366a74baf4864631",
+      "url": "https://www.sabanew.net/viewstory/158352",
+      "published_at": "2026-12-24T20:31:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12251728-06",
+    "title": "מחאות עממיות ודרישה להסרת המצור על תעז",
+    "summary": "הפגנות נערכו בערים עדן וסיאון בדרישה לפעולה בינלאומית דחופה לשבירת המצור שמשליטים החות'ים על העיר תעז, לצד קריאה דומה של שרת החוץ התימנית.",
+    "axis": "הלחימה בתוך תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-24T20:27:49+00:00",
+    "last_update_at": "2026-12-25T15:17:42+00:00",
+    "what_is_not_verified": "היקף המשתתפים המדויק בהפגנות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_829e6a044b4ccc8f",
+      "url": "https://www.sabanew.net/viewstory/158371",
+      "published_at": "2026-12-25T15:17:42+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_32625505c8afa08b",
+      "url": "https://www.sabanew.net/viewstory/158367",
+      "published_at": "2026-12-25T11:45:05+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_e87ed15607157bea",
+      "url": "https://www.sabanew.net/viewstory/158351",
+      "published_at": "2026-12-24T20:27:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עדן, תימן",
+      "lat": 12.7896,
+      "lon": 45.0285
+     },
+     {
+      "name": "סיאון, תימן",
+      "lat": 15.9441,
+      "lon": 48.7926
+     },
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת צבא תימן על חיסול 987 לוחמים חות'ים במבצעים האחרונים",
+   "טענת החות'ים על שני הרוגים ועשרה פצועים בתקיפה הסעודית בנמל ראס עיסא",
+   "היקף הנזק המדויק לכלי השיט שהותקף בנמל ראס עיסא"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "להטיל מצור על נמלי סעודיה בים האדום ולדרוש מחברות ספנות לפנות את עובדיהן",
+     "להכניע ולהשתלט על העיר תעז"
+    ],
+    "inferred": [
+     "שימור עורקי אספקת דלק דרך נמל ראס עיסא תוך עקיפת מנגנוני הפיקוח",
+     "הפעלת לחץ צבאי ישיר על סעודיה באמצעות שיגורים לעבר ריאד כדי להרתיע מתקיפות נמלים"
+    ],
+    "forecast": [
+     "המשך ניסיונות תקיפה אווירית ושיגור כטב\"מים לעבר יעדים אסטרטגיים וכלכליים בסעודיה",
+     "החרפת הלחץ הצבאי וההפגזות סביב מובלעת תעז"
+    ]
+   },
+   {
+    "actor": "הקואליציה בראשות סעודיה וממשלת תימן",
+    "declared": [
+     "לסכל הברחות נשק ואספקה לחות'ים העוקפות את מנגנון האו\"ם בים האדום",
+     "לשבור את המצור החות'י על העיר תעז ולהגן על אזרחיה",
+     "להגן על שטח סעודיה מפני איומי כטב\"מים וטילים"
+    ],
+    "inferred": [
+     "פגיעה ביכולות הכלכליות והמבצעיות של החות'ים בנמלי הים האדום",
+     "בלימת ההתקדמות הקרקעית של החות'ים באמצעות ריכוז עוצמת אש אווירית וארטילרית"
+    ],
+    "forecast": [
+     "הגברת הסיכולים הימיים והפגיעה בתשתיות נמל המשמשות את החות'ים",
+     "המשך פעולות יירוט מוגברות של איומים אוויריים מעל שטח הממלכה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-seize-key-peak-overlooking-besieged-city",
+    "accessed_at": "2026-12-25T17:28:28+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-say-nearly-1000-houthis-killed-latest-operations",
+    "accessed_at": "2026-12-25T17:28:28+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/jurf-al-sakhr-iraq-denies-reported-strike-kataeb-hezbollah",
+    "accessed_at": "2026-12-25T17:28:28+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158351",
+    "accessed_at": "2026-12-25T17:28:28+00:00"
+   }
+  ]
+ }
+}
