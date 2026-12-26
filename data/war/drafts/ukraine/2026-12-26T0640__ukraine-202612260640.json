@@ -1,0 +1,488 @@
+{
+ "status": "draft",
+ "received_sha256_12": "7a9c16b7c751",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 5,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-26T06:40:48+00:00",
+  "window": {
+   "from": "2026-12-25T06:40:48+00:00",
+   "to": "2026-12-26T06:40:48+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612260640"
+  },
+  "summary": "הפוגת חג המולד הזמנית בין רוסיה לאוקראינה פקעה, ולוותה בהאשמות הדדיות נרחבות על הפרות לאורך קווי המגע. מיד עם תום ההפוגה חידשה רוסיה תקיפות טילים בליסטיים וכטב\"מים לעבר יעדי תשתית ואזורי מגורים בקייב ובמחוזות נוספים. במקביל נרשמה מתיחות ביטחונית ישירה עם נאט\"ו בעקבות יירוט טיל רוסי וחשד לחדירת כלי טיס במרחב האווירי של פינלנד.",
+  "fronts": [
+   {
+    "name": "העורף האוקראיני וקייב",
+    "status": "תקיפות טילים בליסטיים וכטב\"מים רוסיים על תשתיות ומבני מגורים"
+   },
+   {
+    "name": "חזית דונצק ומזרח אוקראינה",
+    "status": "המשך פעולות לחימה, הפגזות ושימוש ברחפנים בקו המגע סביב דרוז'קיבקה"
+   },
+   {
+    "name": "מחוז זפוריז'יה והדרום",
+    "status": "תקיפות ארטילריה ותקיפות אוויריות רוסיות על עשרות יישובים"
+   },
+   {
+    "name": "חצי האי קרים והגזרה הימית",
+    "status": "שיבושים מתמשכים בתנועה על גשר קרים והלאמת רכוש על ידי השלטון הרוסי"
+   },
+   {
+    "name": "המרחב האווירי בפינלנד ובמדינות הנורדיות",
+    "status": "יירוט טיל שיוט רוסי ואירועי חדירה למרחב האווירי של מדינת נאט\"ו"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12260640-01",
+    "title": "תקיפת טילים רוסית על קייב עם סיום הפסקת האש",
+    "summary": "כוחות רוסיים שיגרו מתקפת טילים בליסטיים לעבר קייב כשעה לאחר פקיעת הפסקת אש בת 48 שעות, פגעו במתקן תשתית ובבניין מגורים, גרמו לניתוקי מים וחשמל ולפציעת לפחות 11 בני אדם.",
+    "axis": "העורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T22:01:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T22:08:00+00:00",
+    "last_update_at": "2026-12-26T05:18:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199020-at-least-11-injured-in-russian-missile-attack-on-kyiv-water-supply-disrupted-in-several-districts.html",
+      "published_at": "2026-12-26T05:18:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "published_at": "2026-12-26T05:10:34+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T04:59:12+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069473/",
+      "published_at": "2026-12-26T02:43:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50730",
+      "published_at": "2026-12-25T22:24:09+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+      "published_at": "2026-12-25T22:21:48+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069469/",
+      "published_at": "2026-12-25T22:08:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12260640-02",
+    "title": "האשמות הדדיות על הפרות של הפסקת האש לחג המולד",
+    "summary": "הפסקת האש בת 48 השעות הסתיימה, כאשר המטה הכללי של צבא אוקראינה טען כי רוסיה הפרה אותה מעל 7,300 פעמים ברחבי המדינה, בעוד משרד ההגנה הרוסי טען לאלפי הפרות מצד אוקראינה.",
+    "axis": "הלחימה בחזית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T13:14:15+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T13:14:15+00:00",
+    "last_update_at": "2026-12-26T06:20:00+00:00",
+    "what_is_not_verified": "היקף ההפרות המדויק ומספרי הנפגעים של שני הצדדים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199027-russia-breaches-48hour-ceasefire-more-than-7300-times-ukraines-general-staff-says.html",
+      "published_at": "2026-12-26T06:20:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069475/",
+      "published_at": "2026-12-26T04:40:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "published_at": "2026-12-25T21:54:32+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
+      "published_at": "2026-12-25T16:06:41+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes",
+      "published_at": "2026-12-25T13:14:15+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12260640-03",
+    "title": "תקיפות רוסיות במחוז זפוריז'יה",
+    "summary": "כוחות רוסיים ביצעו מאות תקיפות באזור זפוריז'יה, כולל תקיפות אוויריות על העיר זפוריז'יה עצמה, שהובילו להרג אישה קשישה ולפציעת שני גברים.",
+    "axis": "חזית הדרום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T05:15:00+00:00",
+    "last_update_at": "2026-12-26T05:15:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069476/",
+      "published_at": "2026-12-26T05:15:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12260640-04",
+    "title": "יירוט טיל שיוט רוסי וחשד לחדירת מטוס במרחב האווירי של פינלנד",
+    "summary": "פינלנד דיווחה כי יירטה טיל שיוט רוסי מדגם קה-101 במרחבה האווירי ליד פיהטיפודס, ובהמשך זיהתה חשד להפרה נוספת בידי מטוס צבאי רוסי באזור מפרץ פינלנד ליד פורבו.",
+    "axis": "ביטחון אירופי והתרחבות העימות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T12:38:08+00:00",
+    "last_update_at": "2026-12-26T03:14:49+00:00",
+    "what_is_not_verified": "האם הפרת המרחב על ידי המטוס הייתה מכוונת ומה היו נסיבות מסלול הטיל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+      "published_at": "2026-12-26T03:14:49+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "published_at": "2026-12-25T22:54:57+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069468/",
+      "published_at": "2026-12-25T21:55:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50722",
+      "published_at": "2026-12-25T16:15:40+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/",
+      "published_at": "2026-12-25T14:10:37+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/25/finland-says-it-shot-down-a-russian-missile-the-first-time-it-has-fired-on-a-hostile-target-within-its-borders-since-world-war-ii",
+      "published_at": "2026-12-25T12:38:08+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פיהטיפודס, פינלנד",
+      "lat": 63.3706,
+      "lon": 25.5755
+     },
+     {
+      "name": "פורבו, פינלנד",
+      "lat": 60.3944,
+      "lon": 25.662
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12260640-05",
+    "title": "הצהרת צרפת ונאט\"ו על הגברת הלחץ על רוסיה",
+    "summary": "צרפת הודיעה על כוונתה להגביר את התמיכה באוקראינה ולהחריף את הלחץ על רוסיה בעקבות תקריות הטילים בפינלנד, ונאט\"ו הודיעה על חיזוק ההגנה באגף המזרחי.",
+    "axis": "סיוע בינלאומי ומדיניות חוץ",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T22:54:57+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T22:54:57+00:00",
+    "last_update_at": "2026-12-26T05:39:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4199021-france-vows-to-step-up-pressure-on-russia-support-for-ukraine-following-incident-in-finland.html",
+      "published_at": "2026-12-26T05:39:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "published_at": "2026-12-25T22:54:57+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12260640-06",
+    "title": "פתיחה וסגירה מחדש של תנועת הרכבים בגשר קרים",
+    "summary": "השלטונות הרוסיים חידשו את תנועת כלי הרכב על גשר קרים במתכונת זמנית לאחר שנפגע בתקיפות קודמות, אך סגרו אותו מחדש תוך שעות ספורות.",
+    "axis": "חצי האי קרים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T13:37:33+00:00",
+    "last_update_at": "2026-12-25T15:13:12+00:00",
+    "what_is_not_verified": "מהות המתווה הזמני המדויק של הנסיעה בגשר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/",
+      "published_at": "2026-12-25T15:13:12+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/25/russia-reopens-crimean-bridge-to-car-traffic-under-unspecified-temporary-scheme-what-that-means-is-unclear-a-span-of-the-bridge-s-road-section-is-completely-destroyed",
+      "published_at": "2026-12-25T13:37:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "גשר קרים, קרים",
+      "lat": 45.2786,
+      "lon": 36.5393
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12260640-07",
+    "title": "שימוש ברחפן אוקראיני כבד בקו החזית בדרוז'קיבקה",
+    "summary": "כוחות אוקראינים השתמשו ברחפן כבד כדי להעביר עץ חג מולד לחיילים המוצבים בעמדות קו החזית.",
+    "axis": "חזית המזרח",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T20:50:18+00:00",
+    "last_update_at": "2026-12-25T20:50:18+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135891",
+      "published_at": "2026-12-25T20:50:18+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרוז'קיבקה, אוקראינה",
+      "lat": 48.6199,
+      "lon": 37.5249
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12260640-08",
+    "title": "החרמת יקבים וכרמים בחצי האי קרים הכבוש",
+    "summary": "שלטונות הכיבוש הרוסיים בחצי האי קרים הודיעו על הלאמה ותפיסה של שלושה יקבים נוספים, שטחי כרמים ומתקן ייצור שאינו גמור תחת החוק הרוסי.",
+    "axis": "השטחים הכבושים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T01:37:00+00:00",
+    "last_update_at": "2026-12-26T01:37:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4198907-russian-occupation-authorities-nationalise-three-wineries-vineyards-and-unfinished-production-facility-in-crimea.html",
+      "published_at": "2026-12-26T01:37:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חצי האי קרים",
+      "lat": 45.2835,
+      "lon": 34.2008
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הפרות הפסקת האש המדויק שנטען על ידי הצבא האוקראיני או משרד ההגנה הרוסי",
+   "הדיווחים של מקורות ביטחון רוסיים על תעריפי מתן פטור מגיוס באוקראינה",
+   "טענות בנוגע ליירוט תקיפות באמצעות מערכות בינה מלאכותית ושיחות עבר בין זלנסקי לסטארמר",
+   "טענות בדבר מעורבות מודיעין צבאי רוסי בפיצוצים במפעל התחמושת בסרביה",
+   "נתוני הנפגעים והאבדות של הצבא הרוסי כפי שמפרסם המטה הכללי האוקראיני"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0695,
+    "unit": "USD",
+    "change_pct": 0.16,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "שמירה על הפסקת האש תוך מתן מענה להפרות אוקראיניות",
+     "הלאמת נכסים ותשתיות בשטחים שבשליטתה"
+    ],
+    "inferred": [
+     "שחיקת רשת החשמל, המים והאנרגיה של אוקראינה בחורף",
+     "בחינת יכולות התגובה של ברית נאט\"ו לאורך הגבול המזרחי"
+    ],
+    "forecast": [
+     "המשך שיגורי טילים לעבר ערי מפתח באוקראינה",
+     "התמשכות הלחימה והיערכות כלכלית וצבאית לעימות ממושך"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "תיעוד הפרות רוסיות של הפסקות האש והגנה על יישובי קו העימות",
+     "צורך דחוף במערכות הגנה אווירית מתקדמות כגון טילי פטריוט"
+    ],
+    "inferred": [
+     "שימור תמיכת המערב ואספקת מיירטים לנוכח התקיפות על הבירה",
+     "המשך פגיעה בנתיבי אספקה רוסיים באזור גשר קרים"
+    ],
+    "forecast": [
+     "דריכות מוגברת לקראת תקיפות נוספות על תשתיות מים ואנרגיה",
+     "העמקת התלות הכלכלית והצבאית בסיוע בינלאומי"
+    ]
+   },
+   {
+    "actor": "מדינות המערב ונאט\"ו",
+    "declared": [
+     "חיזוק ההגנה באגף המזרחי של נאט\"ו בעקבות התקרית בפינלנד",
+     "הגברת הסנקציות והלחץ המדיני על רוסיה לתמיכה באוקראינה"
+    ],
+    "inferred": [
+     "מניעת זליגה ישירה של העימות לשטח הברית תוך הפגנת נחישות בהגנה אווירית",
+     "המשך מתן תמיכה כספית ואזרחית לייצוב הכלכלה האוקראינית"
+    ],
+    "forecast": [
+     "תגבור סיורים ומערכות גילוי במרחב הים הבלטי והגבולות הנורדיים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-26T06:40:48+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+    "accessed_at": "2026-12-26T06:40:48+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/",
+    "accessed_at": "2026-12-26T06:40:48+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/25/russia-reopens-crimean-bridge-to-car-traffic-under-unspecified-temporary-scheme-what-that-means-is-unclear-a-span-of-the-bridge-s-road-section-is-completely-destroyed",
+    "accessed_at": "2026-12-26T06:40:48+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069468/",
+    "accessed_at": "2026-12-26T06:40:48+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135891",
+    "accessed_at": "2026-12-26T06:40:48+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50722",
+    "accessed_at": "2026-12-26T06:40:48+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-society/4198907-russian-occupation-authorities-nationalise-three-wineries-vineyards-and-unfinished-production-facility-in-crimea.html",
+    "accessed_at": "2026-12-26T06:40:48+00:00"
+   }
+  ]
+ }
+}

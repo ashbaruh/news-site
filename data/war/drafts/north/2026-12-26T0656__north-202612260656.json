@@ -1,0 +1,464 @@
+{
+ "status": "draft",
+ "received_sha256_12": "6f4250771429",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "verified": 1,
+   "initial": 6,
+   "shared_root": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-26T06:56:12+00:00",
+  "window": {
+   "from": "2026-12-25T06:56:12+00:00",
+   "to": "2026-12-26T06:56:12+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612260656"
+  },
+  "summary": "הגזרה הצפונית מאופיינת בפעילות קרקעית ישראלית להשמדת מתחמי תת-קרקע של חזבאללה בסמוך לגבול, במקביל למתיחות שלטונית פנימית חריפה ועימותים סביב מוסדות הממשל בביירות. בסוריה, המשטר החדש פועל לביסוס סמכותו באמצעות מעצר קצינים בכירים ממשטר אסד, בעוד מטעני חבלה מתפוצצים בבירה ומגעים מתקיימים לגבי עתיד הבסיסים הרוסיים במדינה. במקביל, כוחות צה\"ל ממשיכים בפעולות נקודתיות באזור קוניטרה שבדרום סוריה.",
+  "fronts": [
+   {
+    "name": "דרום לבנון",
+    "status": "מבצעים הנדסיים ממוקדים של צה\"ל לנטרול תשתיות ומנהרות חזבאללה"
+   },
+   {
+    "name": "ביירות ופנים לבנון",
+    "status": "חיכוך פוליטי חריף, התחדשות עימותים וקולות ירי בסמוך למטה הממשלה"
+   },
+   {
+    "name": "דמשק ודרום סוריה",
+    "status": "חוסר יציבות ביטחוני הכולל פיגועי מטענים ופעילות סיכול ומעצרים נגד אנשי משטר אסד"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12260656-01",
+    "title": "השמדת חמישה תוואים תת-קרקעיים של חזבאללה בדרום לבנון",
+    "summary": "כוחות צה\"ל השלימו מבצע הנדסי שנמשך כשבועיים והשמידו חמישה תוואי מנהרות ומפקדות תת-קרקעיות של חזבאללה, כולל תוואי באורך של מעל 150 מטרים הממוקם מצפון לזרעית.",
+    "axis": "ישראל–לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T11:58:31+00:00",
+    "last_update_at": "2026-12-25T12:04:49+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק ומספר התשתיות המלא שנפגעו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25901",
+      "published_at": "2026-12-25T12:04:49+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/defense/article/22140832",
+      "published_at": "2026-12-25T11:59:21+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/bks67cj117g",
+      "published_at": "2026-12-25T11:58:35+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383967770",
+      "published_at": "2026-12-25T11:58:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זרעית, ישראל",
+      "lat": 33.0996,
+      "lon": 35.2886
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12260656-02",
+    "title": "התחדשות עימותים וקולות ירי בסמוך למטה הממשלה בביירות",
+    "summary": "עימותים מחודשים וירי נשמעו בקרבת מטה הממשלה הלבנונית בעיר ביירות, על רקע מתיחות פוליטית והפגנות במדינה.",
+    "axis": "לבנון פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T22:45:30+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-25T22:45:30+00:00",
+    "last_update_at": "2026-12-25T22:45:30+00:00",
+    "what_is_not_verified": "זהות המשתתפים בירי ומספר הנפגעים בעימותים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1402487",
+      "published_at": "2026-12-25T22:45:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12260656-03",
+    "title": "מעצר סגן שר ההגנה לשעבר של משטר אסד ובנו בסוריה",
+    "summary": "כוחות הביטחון הפנימי בסוריה עצרו את טלאל תלאס, לשעבר סגן שר ההגנה וסגן הרמטכ\"ל של משטר אסד, יחד עם בנו מוסטפא ששירת בדיוויזיה 4, והעבירו אותם להמשך חקירה והליכים משפטיים.",
+    "axis": "סוריה פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T15:42:21+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T15:42:21+00:00",
+    "last_update_at": "2026-12-26T02:51:45+00:00",
+    "what_is_not_verified": "סעיפי האישום המדויקים ומיקום המעצר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/syrias-assad-era-deputy-defence-minister-son-arrested",
+      "published_at": "2026-12-26T02:51:45+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-arrests-former-assad-regime-deputy-defense-minister-and-son/4171191",
+      "published_at": "2026-12-25T15:42:21+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12260656-04",
+    "title": "פיצוץ מונית בשכונת אל-מזה בדמשק וגינויים דיפלומטיים",
+    "summary": "מטען חבלה התפוצץ בתוך מונית בשכונת אל-מזה 86 במערב דמשק, וגרם למותם של שלושה בני אדם ולפציעתם של שבעה נוספים; מדינות באזור כולל טורקיה גינו את האירוע.",
+    "axis": "סוריה פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T12:15:00+00:00",
+    "last_update_at": "2026-12-25T16:33:37+00:00",
+    "what_is_not_verified": "הגורם האחראי להנחת המטען",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/qatari-emir-condemns-damascus-blast-in-call-with-syrian-president/4171230",
+      "published_at": "2026-12-25T16:33:37+00:00"
+     },
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/arab-states-condemn-damascus-mezzeh-blast-back-syrias-stability/",
+      "published_at": "2026-12-25T15:30:04+00:00"
+     },
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.dailysabah.com/politics/turkiye-condemns-damascus-bombing-reiterates-support-for-syria/news",
+      "published_at": "2026-12-25T12:15:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12260656-05",
+    "title": "דיווח על חטיפת שלושה אזרחים בדרום סוריה בידי כוחות ישראליים",
+    "summary": "כלי תקשורת רשמיים בסוריה דיווחו כי כוחות צה\"ל ביצעו חדירה לעיירה במחוז קוניטרה בסמוך לגבול רמת הגולן ועצרו שלושה מקומיים.",
+    "axis": "ישראל–סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T16:15:09+00:00",
+    "last_update_at": "2026-12-25T16:15:09+00:00",
+    "what_is_not_verified": "אישור רשמי ישראלי לאירוע או זהות העצורים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-abduct-3-people-in-southern-syria-state-media-report/4171218",
+      "published_at": "2026-12-25T16:15:09+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12260656-06",
+    "title": "תלונה משפטית בארגנטינה נגד חייל צה\"ל על פעילות בבינת ג'בייל",
+    "summary": "ארגון הינד רג'ב הגיש תלונה פלילית בארגנטינה בדרישה לחקור חייל מחטיבת הצנחנים ששהה במדינה, בטענה למעורבות בהרס תשתיות ומבנים בבינת ג'בייל שבדרום לבנון.",
+    "axis": "ישראל–לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-23T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-26T01:00:46+00:00",
+    "last_update_at": "2026-12-26T01:00:46+00:00",
+    "what_is_not_verified": "תגובת הרשויות בארגנטינה או פתיחה בהליך רשמי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldier-faces-war-crimes-complaint-argentina-over-southern",
+      "published_at": "2026-12-26T01:00:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בינת ג'בייל, לבנון",
+      "lat": 33.1195,
+      "lon": 35.4328
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12260656-07",
+    "title": "מגעים בין סוריה לרוסיה על עתיד הנוכחות הצבאית בבסיסי חמימים וטרטוס",
+    "summary": "משלחת סורית בראשות שר החוץ קיימה שיחות במוסקבה כדי לגבש הסכם להסדרת שיתוף הפעולה הצבאי וניהול הבסיסים בלטקיה ובנמל טרטוס בהתאם לריבונות הסורית.",
+    "axis": "סוריה–רוסיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-24T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-25T15:58:56+00:00",
+    "last_update_at": "2026-12-25T15:58:56+00:00",
+    "what_is_not_verified": "מועד החתימה הסופי על ההסכם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syria-russia-hold-talks-future-moscows-military-presence",
+      "published_at": "2026-12-25T15:58:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מוסקבה, רוסיה",
+      "lat": 55.7505,
+      "lon": 37.6175
+     },
+     {
+      "name": "טרטוס, סוריה",
+      "lat": 34.8936,
+      "lon": 35.8852
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12260656-08",
+    "title": "מתקפה מילולית של חזבאללה על נשיא לבנון בעקבות איומים ישראליים",
+    "summary": "חבר המועצה המדינית של חזבאללה, ע'אלב אבו זינב, תקף בחריפות את הנשיא ג'וזף עון וטען כי הוא משתמש באיומים ישראליים מדומים כדי להפחיד את הציבור הלבנוני.",
+    "axis": "לבנון פנים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T18:39:45+00:00",
+    "last_update_at": "2026-12-25T18:39:45+00:00",
+    "what_is_not_verified": "מהות האיומים הישראליים המדויקים שהוזכרו בדברי הנשיא",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/167437/",
+      "published_at": "2026-12-25T18:39:45+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בכרכי, לבנון",
+      "lat": 33.9679,
+      "lon": 35.6339
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12260656-09",
+    "title": "אזהרה אמריקנית מפני ניסיון השתלטות של חזבאללה על מוסדות המדינה בלבנון",
+    "summary": "פורסם כי ארצות הברית העבירה מסר לנשיא לבנון ג'וזף עון, המזהיר כי תתערב צבאית באופן ישיר אם חזבאללה ינסה להשתלט בכוח על מוסדות המדינה או לחזור על אירועי מאי 2008.",
+    "axis": "ישראל–לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T15:17:35+00:00",
+    "last_update_at": "2026-12-25T15:17:35+00:00",
+    "what_is_not_verified": "אימות רשמי של הבית הלבן או נשיאות לבנון למסר זה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135883",
+      "published_at": "2026-12-25T15:17:35+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת העיתון נדאא אל-וטן בדבר איום אמריקאי בהתערבות צבאית ישירה בלבנון",
+   "דיווח סוכנות הידיעות הסורית על תפיסת שלושה אזרחים באזור קוניטרה בידי צה\"ל",
+   "מידת ההתקדמות והפרטים הסופיים בהסכם על הבסיסים הרוסיים בחמימים וטרטוס",
+   "זהות האחראים לפיצוץ המונית בשכונת אל-מזה 86 בדמשק"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "השמדת תשתיות הטרור והתוואים התת-קרקעיים של חזבאללה באזור הגבול",
+     "מניעת התבססות איומים קרובים מעבר לגבול הצפוני"
+    ],
+    "inferred": [
+     "יצירת חיץ ביטחוני מפורז מתשתיות חזבאללה בקו המגע",
+     "שמירה על חופש פעולה מודיעיני ומבצעי בדרום סוריה"
+    ],
+    "forecast": [
+     "המשך פעולות ממוקדות לחשיפת והשמדת מצבורי נשק ותוואי תת-קרקע נוספים",
+     "הגברת החיכוך המדיני מול תלונות משפטיות בינלאומיות"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "התנגדות ללחצים האמריקאיים והישראליים על המערכת הפוליטית בלבנון",
+     "שלילת האיומים הישראליים והצגתם כניסיון הפחדה פנימי"
+    ],
+    "inferred": [
+     "שימור מעמדו הפוליטי והחברתי בלבנון נוכח שחיקת יכולותיו הצבאיות",
+     "בלימת ניסיונות הממשל הלבנוני להגביל את חופש הפעולה שלו"
+    ],
+    "forecast": [
+     "החרפת העימותים הרטוריים והפגנות הכוח מול גורמי הממשל בביירות",
+     "ניסיונות לשמר תשתיות הישרדות תת-קרקעיות הרחק מקו הגבול"
+    ]
+   },
+   {
+    "actor": "הממשל החדש בסוריה",
+    "declared": [
+     "מיצוי הדין עם בכירי המשטר הקודם האחראים לאלימות",
+     "שמירה על הריבונות והשלמות הטריטוריאלית והסדרת היחסים עם רוסיה"
+    ],
+    "inferred": [
+     "ייצוב שליטה ביטחונית בדמשק ודיכוי גורמים מערערים",
+     "העברת מתקנים צבאיים ואזרחיים לידיים מקומיות תחת מגבלות כוח"
+    ],
+    "forecast": [
+     "המשך חקירות ומעצרים של גורמי ביטחון לשעבר לצד מתיחות סביב פיגועים עירוניים",
+     "הגעה להסדר מסגרת מחודש עם מוסקבה לצמצום נוכחות הבסיסים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/167437/",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-abduct-3-people-in-southern-syria-state-media-report/4171218",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/turkiye-condemns-damascus-bombing-reiterates-support-for-syria/news",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/arab-states-condemn-damascus-mezzeh-blast-back-syrias-stability/",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/defense/article/22140832",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1402487",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldier-faces-war-crimes-complaint-argentina-over-southern",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syria-russia-hold-talks-future-moscows-military-presence",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135883",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25901",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383967770",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/bks67cj117g",
+    "accessed_at": "2026-12-26T06:56:12+00:00"
+   }
+  ]
+ }
+}

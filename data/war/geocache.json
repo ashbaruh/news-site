@@ -3061,6 +3061,10 @@
 19.6192,
 37.2117
 ],
+"porvoo, finland": [
+60.3944,
+25.662
+],
 "prague, czechia": [
 50.0875,
 14.4213
@@ -3463,6 +3467,10 @@
 "sea of oman": [
 24.2138,
 58.9846
+],
+"seiyun, yemen": [
+15.9441,
+48.7926
 ],
 "sejoud, lebanon": [
 33.4323,
@@ -4106,6 +4114,7 @@
 ],
 "wadi salouqi, lebanon": null,
 "wadi slouki, lebanon": null,
+"wadi zebqin, lebanon": null,
 "wadi zebqine, lebanon": null,
 "wadi zibqin, lebanon": null,
 "warmian-masurian voivodeship, poland": null,
@@ -4238,6 +4247,10 @@
 ],
 "zaporozhye region, ukraine": null,
 "zar'it, israel": [
+33.0996,
+35.2886
+],
+"zarit, israel": [
 33.0996,
 35.2886
 ],

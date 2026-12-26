@@ -1,0 +1,307 @@
+{
+ "status": "draft",
+ "received_sha256_12": "a5935918ba40",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 3,
+   "initial": 1,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-26T06:44:24+00:00",
+  "window": {
+   "from": "2026-12-25T06:44:24+00:00",
+   "to": "2026-12-26T06:44:24+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612260644"
+  },
+  "summary": "הלחימה בין החות'ים לבין הקואליציה בהובלת סעודיה וכוחות הממשלה התימנית מסלימה במקביל במספר חזיתות. נרשמת פעילות אווירית והדדית שכוללת תקיפת מכליות דלק בנמלים, יירוטי כטב\"מים לעבר ריאד וקרבות קרקעיים נרחבים. החות'ים מהדקים את המצור סביב העיר תעז בעוד הצדדים ממשיכים לפגוע בתשתיות כלכליות ובנתיבי אספקה ימיים ויבשתיים.",
+  "fronts": [
+   {
+    "name": "חזית החוף ונמל ראס עיסא (הים האדום)",
+    "status": "תקיפות אוויריות נגד כלי שיט ואיומים על נמלים"
+   },
+   {
+    "name": "חזית מחוז תעז",
+    "status": "כיתור ומצור חות'י לצד חידוש הפצצות אוויריות"
+   },
+   {
+    "name": "התווך האווירי תימן-סעודיה",
+    "status": "שיגור כטב\"מים לעבר סעודיה ויירוטם, ותקיפות אוויריות סעודיות בתימן"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12260644-01",
+    "title": "תקיפה אווירית נגד כלי שיט בנמל ראס עיסא",
+    "summary": "כלי שיט שניסה לפרוק מטען דלק בנמל ראס עיסא שבמחוז חודיידה נפגע בתקיפה אווירית. גורמים חות'יים טענו כי התקיפה בוצעה בידי סעודיה והביאה להרג שני בני אדם ולפציעת עשרה, בעוד הצד הסעודי הכחיש פגיעה באזרחים.",
+    "axis": "הים האדום וחוף תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T14:52:38+00:00",
+    "last_update_at": "2026-12-25T20:43:34+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת לכלי השיט והיקף הנפגעים המלא",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port",
+      "published_at": "2026-12-25T20:43:34+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port",
+      "published_at": "2026-12-25T14:52:38+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     },
+     {
+      "name": "חודיידה, תימן",
+      "lat": 14.7979,
+      "lon": 42.9545
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12260644-02",
+    "title": "דיווח על הפלת כטב\"מים סעודיים באזור צנעא ומחוזות נוספים",
+    "summary": "סוכנות הידיעות שבשליטת החות'ים דיווחה כי הופלו חמישה כטב\"מים סעודיים שפעלו מעל צנעא ומחוזות אחרים בתימן במהלך פרק זמן של שתים עשרה שעות.",
+    "axis": "תימן מול סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T20:43:34+00:00",
+    "last_update_at": "2026-12-25T20:43:34+00:00",
+    "what_is_not_verified": "אין אימות עצמאי להפלת חמשת הכטב\"מים מעבר להודעת סוכנות הידיעות החות'ית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port",
+      "published_at": "2026-12-25T20:43:34+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12260644-03",
+    "title": "התקדמות החות'ים והטלת מצור על העיר תעז",
+    "summary": "כוחות החות'ים השתלטו על הר צבר המשקיף על תעז וכיתרו את כוחות הממשלה הנתמכים בידי סעודיה. במקביל דווח על חידוש תקיפות אוויריות באזור ועל קריאות רשמיות ומחאות לשבירת המצור.",
+    "axis": "פנים תימן - תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-25T11:45:05+00:00",
+    "last_update_at": "2026-12-25T21:51:18+00:00",
+    "what_is_not_verified": "הטענה בדבר נפילה קרובה של העיר כולה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1402484",
+      "published_at": "2026-12-25T21:51:18+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135886",
+      "published_at": "2026-12-25T19:23:11+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158371",
+      "published_at": "2026-12-25T15:17:42+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158367",
+      "published_at": "2026-12-25T11:45:05+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     },
+     {
+      "name": "ג'בל צבר, תימן",
+      "lat": 13.5828,
+      "lon": 44.0805
+     },
+     {
+      "name": "סיאון, תימן",
+      "lat": 15.9441,
+      "lon": 48.7926
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12260644-04",
+    "title": "יירוט כלי טיס בלתי מאויש של החות'ים בדרכו לריאד",
+    "summary": "הקואליציה בהובלת סעודיה הודיעה כי מערכות ההגנה האווירית יירטו והשמידו כלי טיס בלתי מאויש ששוגר על ידי החות'ים לכיוון הבירה ריאד.",
+    "axis": "תימן מול סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-25T09:58:12+00:00",
+    "last_update_at": "2026-12-25T11:53:10+00:00",
+    "what_is_not_verified": "לא הוצגו פרטים על מיקום היירוט המדויק או שרידי הכטב\"ם",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_04b9e1b601f5ef06",
+      "url": "https://www.sabanew.net/viewstory/158369",
+      "published_at": "2026-12-25T11:53:10+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_04b9e1b601f5ef06",
+      "url": "https://www.newarab.com/news/jurf-al-sakhr-iraq-denies-reported-strike-kataeb-hezbollah",
+      "published_at": "2026-12-25T09:58:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12260644-05",
+    "title": "פעולות צבאיות נגד פעילי החות'ים",
+    "summary": "הכוחות המזוינים של ממשלת תימן דיווחו על ביצוע 1,257 פעולות תקיפה שבהן נוטרלו 987 מפעילי התנועה החות'ית.",
+    "axis": "פנים תימן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-25T12:37:42+00:00",
+    "last_update_at": "2026-12-25T12:37:42+00:00",
+    "what_is_not_verified": "מספרי הנפגעים והתקיפות מבוססים על הודעת צד לחימה אחד ללא אימות עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_b742d76d4a03f3b7",
+      "url": "https://www.sabanew.net/viewstory/158370",
+      "published_at": "2026-12-25T12:37:42+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים המדויק ורמת הנזק בתקיפה בנמל ראס עיסא",
+   "טענת החות'ים על הפלת חמישה כטב\"מים סעודיים מעל צנעא ומחוזות נוספים",
+   "מספרי האבדות והתקיפות שנמסרו על ידי צבא תימן (נטרול 987 פעילים ב-1,257 פעולות)",
+   "ההערכה בדבר מועד נפילתה האפשרי של העיר תעז"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "תקיפת נמלים סעודיים בים האדום ודרישה לפינוי כלי שיט ועובדים",
+     "יירוט כלי טיס סעודיים התוקפים מחוזות בתימן"
+    ],
+    "inferred": [
+     "השלמת כיבוש העיר תעז כדי לבסס שליטה במרכזים כלכליים",
+     "הבטחת נתיבי אספקת דלק דרך נמל ראס עיסא למרות המגבלות והפיקוח"
+    ],
+    "forecast": [
+     "המשך ניסיונות תקיפה ושיגור כטב\"מים לעבר תשתיות ונמלים בסעודיה"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה וממשלת תימן",
+    "declared": [
+     "מניעת הברחות ואספקה בלתי מורשית לנמלים בשליטת החות'ים ללא אישור האו\"ם",
+     "הגנה על שטח סעודיה ויירוט איומים אוויריים הנורים לעבר הבירה ריאד",
+     "שבירת המצור שמשליטים החות'ים על העיר תעז"
+    ],
+    "inferred": [
+     "פגיעה במקורות האנרגיה והיכולות המבצעיות של החות'ים בקו החוף",
+     "בלימת ההתקדמות הקרקעית של החות'ים באזור תעז באמצעות סיוע אווירי"
+    ],
+    "forecast": [
+     "הגברת הלחץ הצבאי והמבצעי סביב נמלי החוף המערבי של תימן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1402484",
+    "accessed_at": "2026-12-26T06:44:24+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port",
+    "accessed_at": "2026-12-26T06:44:24+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/jurf-al-sakhr-iraq-denies-reported-strike-kataeb-hezbollah",
+    "accessed_at": "2026-12-26T06:44:24+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158370",
+    "accessed_at": "2026-12-26T06:44:24+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135886",
+    "accessed_at": "2026-12-26T06:44:24+00:00"
+   }
+  ]
+ }
+}
