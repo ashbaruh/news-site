@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-27T09:17:21+00:00",
-  "fetched_at": "2026-12-27T09:17:21+00:00"
+  "checked_at": "2026-12-27T09:29:40+00:00",
+  "fetched_at": "2026-12-27T09:29:40+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-27T09:17:34+00:00",
-  "fetched_at": "2026-12-27T09:17:34+00:00"
+  "checked_at": "2026-12-27T09:29:51+00:00",
+  "fetched_at": "2026-12-27T09:29:51+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-27T09:17:34+00:00",
-  "fetched_at": "2026-12-27T09:17:34+00:00"
+  "checked_at": "2026-12-27T09:29:52+00:00",
+  "fetched_at": "2026-12-27T09:29:52+00:00"
  },
- "generated_at": "2026-12-27T09:17:34+00:00",
+ "generated_at": "2026-12-27T09:29:52+00:00",
  "globes": {
   "data": {
    "top": [
@@ -94,7 +94,7 @@ window.DB.generated = {
     {
      "title": "חיזבאללה מאשר: מפקד הזרוע הצבאית חוסל בתקיפת צה\"ל",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569047",
-     "date": "2026-12-27T08:49:00+00:00"
+     "date": "2026-12-27T09:16:00+00:00"
     }
    ],
    "market": [
@@ -221,8 +221,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-27T09:17:23+00:00",
-  "fetched_at": "2026-12-27T09:17:23+00:00"
+  "checked_at": "2026-12-27T09:29:41+00:00",
+  "fetched_at": "2026-12-27T09:29:41+00:00"
  },
  "ifa": {
   "data": [
@@ -1866,8 +1866,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-27T09:17:24+00:00",
-  "fetched_at": "2026-12-27T09:17:24+00:00"
+  "checked_at": "2026-12-27T09:29:42+00:00",
+  "fetched_at": "2026-12-27T09:29:42+00:00"
  },
  "tv": {
   "data": [
@@ -2329,7 +2329,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2026-12-27T09:17:25+00:00",
+  "checked_at": "2026-12-27T09:29:43+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2551,8 +2551,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-27T09:17:25+00:00",
-  "fetched_at": "2026-12-27T09:17:25+00:00"
+  "checked_at": "2026-12-27T09:29:43+00:00",
+  "fetched_at": "2026-12-27T09:29:43+00:00"
  },
  "ai": {
   "data": {
@@ -2589,7 +2589,7 @@ window.DB.generated = {
      "title": "ActionMeshV2",
      "desc_en": "Generate animated meshes from video",
      "desc_he": "יצירת רשתות מונפשות מסרטון",
-     "likes": 136,
+     "likes": 137,
      "link": "https://huggingface.co/spaces/facebook/ActionMeshV2"
     },
     {
@@ -2603,7 +2603,7 @@ window.DB.generated = {
      "title": "pi-H3 MysticXXX_MMH3-V5",
      "desc_en": "Minimax H3 Video in 2–4 Steps Without a VAE Decoder",
      "desc_he": "סרטון Minimax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 97,
+     "likes": 98,
      "link": "https://huggingface.co/spaces/gabrielpor/pi-H3ROS"
     },
     {
@@ -2644,8 +2644,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-27T09:17:32+00:00",
-  "fetched_at": "2026-12-27T09:17:32+00:00"
+  "checked_at": "2026-12-27T09:29:50+00:00",
+  "fetched_at": "2026-12-27T09:29:50+00:00"
  },
  "abroad": {
   "data": {
@@ -2986,11 +2986,16 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-27T09:17:28+00:00",
-  "fetched_at": "2026-12-27T09:17:28+00:00"
+  "checked_at": "2026-12-27T09:29:46+00:00",
+  "fetched_at": "2026-12-27T09:29:46+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "דיווחים בלבנון לאחר חיסול רמטכ\"ל חיזבאללה: סדרת תקיפות של צה\"ל בבקעת הלבנון",
+    "link": "https://www.walla.co.il/news/military/383967956",
+    "date": "2026-12-27T09:17:38+00:00"
+   },
    {
     "title": "בדרך לזרוע הרובוטית הראשונה: צה\"ל משנה את חוקי המשחק",
     "link": "https://www.walla.co.il/news/military/383967874",
@@ -3010,66 +3015,61 @@ window.DB.generated = {
     "title": "האיש שהופקד על שיקום חיזבאללה: מי הוא רמטכ\"ל הארגון בילאל דאע'ר, יעד התקיפה בלבנון?",
     "link": "https://www.walla.co.il/news/military/383967889",
     "date": "2026-12-26T20:56:57+00:00"
-   },
-   {
-    "title": "רמטכ\"ל חיזבאללה הותקף סמוך לביירות - מסתמן כי חוסל",
-    "link": "https://www.walla.co.il/news/military/383967879",
-    "date": "2026-12-26T19:44:33+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-27T09:17:29+00:00",
-  "fetched_at": "2026-12-27T09:17:29+00:00"
+  "checked_at": "2026-12-27T09:29:47+00:00",
+  "fetched_at": "2026-12-27T09:29:47+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-27T09:08:00+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "newest": "2026-12-27T09:16:00+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-27T07:30:00+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-27T06:40:00+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-27T07:29:00+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-27T09:30:00+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-27T09:54:00+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-27T09:11:00+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "newest": "2026-12-27T09:23:00+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-27T08:17:17+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "newest": "2026-12-27T09:17:38+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3081,35 +3081,35 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-21T16:00:00+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-27T08:24:44+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-24T16:30:59+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-27T09:00:00+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-27T04:00:00+00:00",
-    "seen_at": "2026-12-27T09:17:34+00:00",
+    "seen_at": "2026-12-27T09:29:52+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-27T09:17:34+00:00"
+  "checked_at": "2026-12-27T09:29:52+00:00"
  },
  "health_news": {
   "data": [
@@ -3265,7 +3265,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-27T09:17:29+00:00",
-  "fetched_at": "2026-12-27T09:17:29+00:00"
+  "checked_at": "2026-12-27T09:29:47+00:00",
+  "fetched_at": "2026-12-27T09:29:47+00:00"
  }
 };
