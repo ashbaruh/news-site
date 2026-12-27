@@ -1,0 +1,483 @@
+{
+ "status": "draft",
+ "received_sha256_12": "9fd6d7adbbc5",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 2,
+   "shared_root": 2,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-27T01:00:44+00:00",
+  "window": {
+   "from": "2026-12-26T01:00:44+00:00",
+   "to": "2026-12-27T01:00:44+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612270100"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת בהסלמה צבאית ומתיחות פנימית גוברת בלבנון ובסוריה מול ישראל. בלבנון ביצעה ישראל סיכול ממוקד נגד רמטכ\"ל חיזבאללה בקרבת ביירות, במקביל למשבר חריף בין חיזבאללה לממשלת לבנון שהוביל לחסימת נמל התעופה הבינלאומי. בדרום סוריה נרשמו חילופי אש בסמוך למוצבי צה\"ל במרחב החיץ, לצד הכחשה ישראלית של כוונות נסיגה מהאזור.",
+  "fronts": [
+   {
+    "name": "גזרת לבנון (ישראל - חיזבאללה)",
+    "status": "הסלמה נקודתית בעקבות ניסיון סיכול ממוקד של רמטכ\"ל הארגון ליד ביירות וכוננות לתגובה"
+   },
+   {
+    "name": "הזירה הפנים-לבנונית (חיזבאללה - ממשלת לבנון)",
+    "status": "עימות פוליטי ואזרחי חריף הכולל חסימת נמל התעופה בביירות ודרישה לביטול הגבלות על פעילות הארגון"
+   },
+   {
+    "name": "גזרת דרום סוריה (ישראל - חמושים ומשטר)",
+    "status": "חיכוך פעיל הכולל ירי לעבר מוצב ישראלי, תגובה ארטילרית ופעילות ביטחונית מתמשכת של צה\"ל"
+   },
+   {
+    "name": "הציר הכלכלי-אזורי בסוריה (סוריה - טורקיה/מדינות ערב)",
+    "status": "מעורבות של חברות טורקיות במיזמי שיקום בדמשק המעוררת התנגדות ומחאות מצד אוכלוסייה מקומית"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12270100-01",
+    "title": "תקיפה ישראלית נגד רמטכ\"ל חיזבאללה מדרום לביירות",
+    "summary": "חיל האוויר הישראלי תקף דירת מגורים בדוחת אל-חוס בהר הלבנון במטרה לסכל את בילאל אבו עיסא, שהוגדר כרמטכ\"ל חיזבאללה האחראי על שיקום היכולות הצבאיות של הארגון וניהול הלחימה.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T19:44:33+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T19:44:33+00:00",
+    "last_update_at": "2026-12-27T00:38:41+00:00",
+    "what_is_not_verified": "האם בילאל אבו עיסא אכן נהרג בתקיפה, שכן צה\"ל וגורמי ביטחון ציינו שתוצאות החיסול טרם אומתו סופית וחיזבאללה לא אישר זאת רשמית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T00:38:41+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "published_at": "2026-12-27T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/by1v6o611qg",
+      "published_at": "2026-12-26T23:32:10+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-it-targeted-hezbollah-chief-staff-strike-south-beirut",
+      "published_at": "2026-12-26T23:31:44+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israel-says-struck-hezbollah-chief-staff-south-beirut",
+      "published_at": "2026-12-26T22:58:20+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "published_at": "2026-12-26T21:51:28+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135955",
+      "published_at": "2026-12-26T21:38:58+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383967889",
+      "published_at": "2026-12-26T20:56:57+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135951",
+      "published_at": "2026-12-26T20:51:25+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25907",
+      "published_at": "2026-12-26T20:47:11+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/167927/",
+      "published_at": "2026-12-26T20:27:52+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-army-claims-it-targeted-senior-hezbollah-military-member-in-mount-lebanon/4172076",
+      "published_at": "2026-12-26T20:07:58+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383967879",
+      "published_at": "2026-12-26T19:44:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוחת אל-חוס, לבנון",
+      "lat": 33.7627,
+      "lon": 35.4607
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12270100-02",
+    "title": "חסימת דרכי הגישה לנמל התעופה בביירות ושיבוש טיסות בידי תומכי חיזבאללה",
+    "summary": "תומכי חיזבאללה הקימו סוללת עפר וחסמו את הכבישים המובילים לנמל התעופה הבינלאומי רפיק אל-חרירי בביירות במסגרת שביתת שבת ומחאה, מה שהוביל להשעיית פעילות ולביטול עשרות טיסות.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-26T18:54:26+00:00",
+    "last_update_at": "2026-12-27T00:10:51+00:00",
+    "what_is_not_verified": "משך הזמן המדויק שבו יישאר נמל התעופה מושבת והאם הטיסות יחודשו במלואן ביום ראשון.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit",
+      "published_at": "2026-12-27T00:10:51+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T23:03:13+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/lebanon-suspends-flights-at-beirut-airport-for-6-hours-over-protests/4172099",
+      "published_at": "2026-12-26T20:56:06+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade",
+      "published_at": "2026-12-26T20:30:23+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "published_at": "2026-12-26T19:35:39+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/167882/",
+      "published_at": "2026-12-26T18:54:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12270100-03",
+    "title": "תקרית ירי ותגובה ארטילרית סמוך למוצב צה\"ל בדרום סוריה",
+    "summary": "קולות ירי נשמעו בקרבת מוצב צה\"ל באזור תל כודנא שבמרחב החיץ בקוניטרה; כוחות צה\"ל הגיבו בירי ארטילרי וביצעו סריקות, ובמקביל הופעל נוהל התרעה ביישובים ברמת הגולן.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T22:41:05+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T22:41:05+00:00",
+    "last_update_at": "2026-12-27T00:04:48+00:00",
+    "what_is_not_verified": "זהות היורים המדויקת, כאשר בדיווחים לא רשמיים הועלתה השערה שמדובר בפעילי אסלאם ממרכז אסיה אך אין לכך אימות רשמי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50768",
+      "published_at": "2026-12-27T00:04:48+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50766",
+      "published_at": "2026-12-26T23:23:07+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/rjqqdp611qg",
+      "published_at": "2026-12-26T23:14:02+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95492",
+      "published_at": "2026-12-26T22:46:50+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1402721",
+      "published_at": "2026-12-26T22:41:51+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25911",
+      "published_at": "2026-12-26T22:41:05+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12270100-04",
+    "title": "הכחשת כוונות נסיגה ישראלית מדרום סוריה והמשך פעילות ביטחונית בשטח",
+    "summary": "סגן השר במשרד ראש הממשלה בישראל הכחיש דיווחים על כוונה לסגת מאזורי הביטחון בדרום סוריה, בעוד כוחות צה\"ל ממשיכים בפעולות סריקה, פריסת מחסומים ומעצרים באזור קוניטרה ודרעא.",
+    "axis": "סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T15:53:31+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-26T15:53:31+00:00",
+    "last_update_at": "2026-12-26T21:15:35+00:00",
+    "what_is_not_verified": "האם מתקיימים מגעים דיפלומטיים ממשיים בתיווך ארצות הברית וצרפת להסדר נסיגה מול המשטר בדמשק.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_46bca442c86657ee",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22145830",
+      "published_at": "2026-12-26T21:15:35+00:00"
+     },
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_46bca442c86657ee",
+      "url": "https://english.enabbaladi.net/archives/2026/12/israel-denies-agreeing-to-withdraw-from-southern-syria/",
+      "published_at": "2026-12-26T15:53:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרעא, סוריה",
+      "lat": 32.6228,
+      "lon": 36.1068
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12270100-05",
+    "title": "מחאות בדמשק נגד מיזם בינוי בהשתתפות חברות מטורקיה וממדינות ערביות",
+    "summary": "תושבים בשכונות ג'ובאר וקבון במזרח דמשק מחו וחסמו את הכביש לחומס בעקבות קידום פרויקט השיקום שער דמשק בהיקף 26 מיליארד דולר בהובלת קונסורציום חברות מטורקיה, קטאר ומצרים, בטענה לפגיעה בזכויות בעלי הנכסים.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-25T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-26T14:33:58+00:00",
+    "last_update_at": "2026-12-26T14:33:58+00:00",
+    "what_is_not_verified": "האם מחוז דמשק והחברות הזרות ישנו את תנאי המיזם או את חלוקת האחוזים לבעלי הקרקעות בעקבות המחאה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_95688d06b41ffa9b",
+      "url": "https://english.enabbaladi.net/archives/2026/12/anger-in-qaboun-and-jobar-over-damascus-gate-governorate-asks-why-the-concern/",
+      "published_at": "2026-12-26T14:33:58+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מותו של רמטכ\"ל חיזבאללה בילאל אבו עיסא בתקיפה בדוחת אל-חוס טרם אומת באופן רשמי או סופי",
+   "זהות החמושים שביצעו את הירי לעבר מוצב צה\"ל באזור תל כודנא (דיווח על חמושים ממרכז אסיה אינו מאומת)",
+   "דיווחים על מגעים מדיניים בהובלת צרפת וארצות הברית להסדר נסיגה ישראלית מדרום סוריה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת שיקום יכולותיו הצבאיות של חיזבאללה והסרת איום מיידי על אזרחי ישראל",
+     "שמירה על אזורי הביטחון בדרום סוריה והגנה על האוכלוסייה הדרוזית ללא כוונת נסיגה"
+    ],
+    "inferred": [
+     "פגיעה שיטתית בשרשרת הפיקוד הבכירה של חיזבאללה כדי למנוע התעצמות מחודשת",
+     "ביסוס אחיזה קרקעית ברצועת החיץ בסוריה כדי לסכל התבססות גורמי טרור על הגבול"
+    ],
+    "forecast": [
+     "המשך סיכולים ממוקדים של בכירים צבאיים בלבנון לצד כוננות לתגובת ירי מחיזבאללה",
+     "שימור חופש הפעולה והנוכחות הביטחונית ברמת הגולן ובמרחב החיץ בסוריה"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "דרישה מממשלת לבנון לבטל את האיסור על פעילותו הצבאית והביטחונית ולשחרר עצורים מאנשיו",
+     "המשך מאבק ומחאה ציבורית עד להפלת החלטות הממשלה הלבנונית"
+    ],
+    "inferred": [
+     "הפעלת לחץ אזרחי ושיבוש תשתיות לאומיות כדי להרתיע את ממשלת לבנון מצעדי פירוק נשק",
+     "שיקום מערכיו הצבאיים ובניין הכוח מול ישראל חרף פגיעות בבכיריו"
+    ],
+    "forecast": [
+     "החרפת העימות הפנימי בלבנון כולל המשך חסימות צירים ונמל התעופה",
+     "בחינת תגובה צבאית מוגבלת או מדודה נגד ישראל בעקבות ניסיון הפגיעה בבכיר הארגון"
+    ]
+   },
+   {
+    "actor": "סוריה (משטר וממשל מקומי)",
+    "declared": [
+     "קידום פרויקטי שיקום עירוניים באזור דמשק בהיקף מיליארדי דולרים"
+    ],
+    "inferred": [
+     "שאיפה להסדר ביטחוני שיביא לנסיגה ישראלית משטחים בדרום המדינה ללא נורמליזציה מלאה",
+     "גיוס השקעות זרות ממדינות האזור לשיקום תשתיות שנהרסו בלחימה"
+    ],
+    "forecast": [
+     "המשך מתיחות וחיכוך מול תושבים מקומיים סביב פרויקטי פיתוח והפקעת קרקעות",
+     "הישענות על לחץ דיפלומטי בינלאומי בניסיון לבלום את הפעילות הצבאית הישראלית בדרום המדינה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/167882/",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/lebanon-suspends-flights-at-beirut-airport-for-6-hours-over-protests/4172099",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/anger-in-qaboun-and-jobar-over-damascus-gate-governorate-asks-why-the-concern/",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22145830",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1402721",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/israel-says-struck-hezbollah-chief-staff-south-beirut",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135951",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50766",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25911",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95492",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383967879",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/rjqqdp611qg",
+    "accessed_at": "2026-12-27T01:00:44+00:00"
+   }
+  ]
+ }
+}

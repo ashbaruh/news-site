@@ -1,0 +1,488 @@
+{
+ "status": "draft",
+ "received_sha256_12": "112ee3e89caa",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "initial": 4,
+   "shared_root": 5
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-27T00:40:47+00:00",
+  "window": {
+   "from": "2026-12-26T00:40:47+00:00",
+   "to": "2026-12-27T00:40:47+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612270040"
+  },
+  "summary": "העימות מתאפיין במתיחות רב-זירתית גוברת בין איראן ושלוחותיה לבין ארצות הברית, ישראל ומדינות האזור. בעיראק ובלבנון ניכר לחץ משמעותי על הפרוקסי של איראן מול ממשלות מקומיות לצד חיסולים צבאיים ממוקדים, בעוד במפרץ נרשמת פגיעה בנתיבי השיט סביב מצר הורמוז. במקביל, ארצות הברית וישראל מצהירות על היעדר כוונה לתקיפה מיידית באיראן, אך העימות נמשך במישור הסיכולים, השיגורים והמאבקים הדיפלומטיים.",
+  "fronts": [
+   {
+    "name": "חזית לבנון וישראל",
+    "status": "מתיחות שיא עקב סיכול ממוקד של בכיר חזבאללה ומחאות פנימיות של הארגון בביירות"
+   },
+   {
+    "name": "חזית עיראק",
+    "status": "כוננות ביטחונית עליונה עקב איומי מיליציות פרו-איראניות על שגרירות ארה\"ב וממשלת עיראק"
+   },
+   {
+    "name": "חזית המפרץ ומצר הורמוז",
+    "status": "הסלמה ימית בעקבות פגיעות במוקשים ותקיפות מכליות גז ונפט"
+   },
+   {
+    "name": "חזית תימן וסעודיה",
+    "status": "המשך ירי טילים של החות'ים לעבר ריאד וגרימת נפגעים"
+   },
+   {
+    "name": "חזית הגרעין והסנקציות",
+    "status": "חילופי הצהרות לגבי מעמדו של פסק ההלכה הגרעיני ומאמצי טהראן לעקוף לחץ אמריקאי"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12270040-01",
+    "title": "התלקחות מכלית נפט במצר הורמוז",
+    "summary": "חיל הים של איראן הודיע כי מכלית נפט עלתה באש לאחר שפגעה במוקש ימי במצר הורמוז.",
+    "axis": "איראן - המפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T16:55:29+00:00",
+    "last_update_at": "2026-12-26T16:55:29+00:00",
+    "what_is_not_verified": "זהות המכלית ומקורה המדויק אינם מפורטים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-26T16:55:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12270040-02",
+    "title": "איומי כתאיב חזבאללה והעלאת כוננות בעיראק",
+    "summary": "מיליציית כתאיב חזבאללה דרשה מתושבים להתרחק מסביבת שגרירות ארצות הברית בבגדאד ושיגרה איומים לעבר ראש ממשלת עיראק, מה שהוביל להכרזת כוננות עליונה במנגנוני הביטחון במדינה.",
+    "axis": "עיראק - ארה\"ב / שלוחות איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-26T12:46:26+00:00",
+    "last_update_at": "2026-12-26T20:54:59+00:00",
+    "what_is_not_verified": "מידת יישום האיומים והיקף המעצרים שבוצעו בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612260660",
+      "published_at": "2026-12-26T20:54:59+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave",
+      "published_at": "2026-12-26T16:09:07+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22143842",
+      "published_at": "2026-12-26T15:52:21+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-threats",
+      "published_at": "2026-12-26T14:46:28+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-security-forces-highest-alert-after-militia-threat",
+      "published_at": "2026-12-26T12:46:26+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בגדאד, עיראק",
+      "lat": 33.3062,
+      "lon": 44.3872
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12270040-03",
+    "title": "תקיפה ישראלית וסיכול בכיר חזבאללה בלבנון",
+    "summary": "ישראל טוענת כי חיסלה את רמטכ\"ל חזבאללה או בכיר בארגון בתקיפה אווירית בלבנון, בעוד גורמים המזוהים עם הציר מגדירים זאת כהסלמה חמורה ומאיימים בתגובה.",
+    "axis": "ישראל - לבנון / חזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T19:43:46+00:00",
+    "last_update_at": "2026-12-27T00:00:00+00:00",
+    "what_is_not_verified": "זהות הבכיר שנהרג ותפקידו המדויק (נטען רמטכ\"ל, מספר שתיים, או בילאל ד'אע'ר).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "published_at": "2026-12-27T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135954",
+      "published_at": "2026-12-26T21:04:05+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135944",
+      "published_at": "2026-12-26T19:52:50+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50757",
+      "published_at": "2026-12-26T19:43:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוחת אל-חוס, לבנון",
+      "lat": 33.7605,
+      "lon": 35.488
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12270040-04",
+    "title": "הפגנות וחסימת נמל התעופה בביירות על ידי חזבאללה",
+    "summary": "תומכי חזבאללה חסמו את דרכי הגישה לנמל התעופה הבינלאומי של ביירות באמצעות סוללות עפר, במחאה על החלטות הממשלה לאסור את פעילותו הצבאית ודרישה לשחרור עצורים, מה שהביא לביטול עשרות טיסות.",
+    "axis": "לבנון / שלוחות איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-26T17:46:30+00:00",
+    "last_update_at": "2026-12-27T00:10:51+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit",
+      "published_at": "2026-12-27T00:10:51+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "published_at": "2026-12-26T19:35:39+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-stages-longest-sit-yet-outside-beirut-airport-cancelling-flights",
+      "published_at": "2026-12-26T17:46:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12270040-05",
+    "title": "פגיעת שרידי טיל חות'י בריאד",
+    "summary": "שרידים של טיל שיוט ששיגרו החות'ים ויורט גרמו למותן של שתי נשים ולפציעת עשרות בני אדם בבירת ערב הסעודית.",
+    "axis": "תימן - סעודיה / שלוחות איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T17:46:30+00:00",
+    "last_update_at": "2026-12-26T20:30:23+00:00",
+    "what_is_not_verified": "המיקום המדויק של נפילת השרידים בתוך הבירה ריאד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
+      "published_at": "2026-12-26T20:30:23+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/two-women-killed-riyadh-shrapnel-intercepted-houthi-missile",
+      "published_at": "2026-12-26T17:46:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12270040-06",
+    "title": "הצהרת פגישת טראמפ ואיזנקוט על היעדר תוכנית תקיפה מיידית באיראן",
+    "summary": "הנשיא טראמפ הודיע במסיבת עיתונאים משותפת עם ראש ממשלת ישראל איזנקוט כי אין תוכנית לפעולה מיידית נגד איראן.",
+    "axis": "ישראל - ארה\"ב - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T16:40:52+00:00",
+    "last_update_at": "2026-12-26T16:40:52+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135924",
+      "published_at": "2026-12-26T16:40:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מאר א-לאגו, פלורידה, ארה\"ב",
+      "lat": 26.677,
+      "lon": -80.0379
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12270040-07",
+    "title": "אישור תוקף פסק ההלכה האיראני בנושא נשק גרעיני",
+    "summary": "שר החוץ של איראן הצהיר בריאיון כי המנהיג העליון מוג'תבא ח'אמנאי הותיר על כנו את האיסור הדתי של אביו בנוגע לייצור נשק גרעיני.",
+    "axis": "גרעין איראני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T17:25:17+00:00",
+    "last_update_at": "2026-12-26T17:25:17+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612266000",
+      "published_at": "2026-12-26T17:25:17+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12270040-08",
+    "title": "תלונת קטר לאו\"ם על פגיעה במכליות גז במפרץ",
+    "summary": "קטר העבירה איגרת רשמית לאו\"ם שבה גינתה פגיעות איראניות בשלוש מכליות גז קטריות במצר הורמוז ובמפרץ מאז תחילת דצמבר, והזהירה מפני הסלמה.",
+    "axis": "איראן - המפרץ",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T09:18:01+00:00",
+    "last_update_at": "2026-12-26T09:18:01+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135897",
+      "published_at": "2026-12-26T09:18:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12270040-09",
+    "title": "הצהרות נשיא איראן לקשרי חוץ חרף לחץ אמריקאי",
+    "summary": "נשיא איראן מסעוד פזשכיאן הדגיש את חשיבות הידוק הקשרים הכלכליים והמדיניים עם מדינות שונות וקרא ליפן לפעול ללא תלות בלחצים של ארצות הברית.",
+    "axis": "איראן - ארה\"ב (זירה מדינית וסנקציות)",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T21:17:37+00:00",
+    "last_update_at": "2026-12-27T00:14:06+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_3d4c5331d5b0273f",
+      "url": "https://en.irna.ir/news/86360004/Pezeshkian-Developing-and-strengthening-ties-with-other-nations",
+      "published_at": "2026-12-27T00:14:06+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_4afe1bb328a2ac91",
+      "url": "https://en.irna.ir/news/86359992/President-Pezeshkian-urges-Japan-to-expand-ties-with-Iran-independent",
+      "published_at": "2026-12-26T22:54:45+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_a82fc4f32c87f611",
+      "url": "https://en.irna.ir/news/86359979/President-Pezeshkian-calls-for-stronger-Iran-Lithuania-ties-based",
+      "published_at": "2026-12-26T21:17:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת מקור מודיעין מערבי בדבר תכנון פיגועים נגד אתרים יהודיים בהודו בידי אזרחים פקיסטנים עבור כוח קודס",
+   "טענות על כוונת קובה לרכוש מאיראן ומרוסיה כטב\"מים לתקיפת יעדים אמריקאיים",
+   "הדיווח לפיו רוב הנהגת הג'יהאד האסלאמי שוקלת לפרק את זרועה הצבאית בעזה",
+   "טענת שגריר רוסיה על היעדר מידע לגבי מיקום האורניום המועשר באיראן בעקבות תקיפות",
+   "זהותו המדויקת ותפקידו של מפקד חזבאללה שסוכל בתקיפה הישראלית בלבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "שמירה על פסק ההלכה האוסר על נשק גרעיני",
+     "הרחבת קשרים דיפלומטיים ומסחריים חרף עיצומים ולחצים אמריקאיים",
+     "פתרון המחלוקות בעיראק בהידברות וגינוי פעולות צבא ארה\"ב בשטחה"
+    ],
+    "inferred": [
+     "הפעלת לחץ ימי במצר הורמוז כדי לאותת על יכולת שיבוש נתיבי סחר בינלאומיים",
+     "שימור מעמדן והשפעתן של המיליציות הנאמנות לה בלבנון ובעיראק נוכח לחצים ממשלתיים"
+    ],
+    "forecast": [
+     "המשך הידוק שיתופי פעולה כלכליים עם מדינות שאינן מערביות לעקיפת העיצומים",
+     "שימוש מבוקר במיליציות כדי לאתגר נוכחות אמריקאית בלי להגיע לעימות ישיר מלא"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הודעת צה\"ל על פגיעה בבכירי חזבאללה בלבנון",
+     "תיאום מדיני-ביטחוני עם הממשל האמריקאי לגבי המערכה מול איראן"
+    ],
+    "inferred": [
+     "המשך סיכולים ממוקדים של דרגי פיקוד בציר הפרו-איראני תוך ניצול שחיקת הארגונים",
+     "הימנעות מתקיפה עצמאית ונרחבת באיראן ללא תמיכה ואישור מוושינגטון"
+    ],
+    "forecast": [
+     "המשך מדיניות הסיכולים הממוקדים בלבנון ובאזור להחלשת הפיקוד של חזבאללה",
+     "שמירה על תיאום הדוק עם ארצות הברית בנוגע לקווים האדומים מול איראן"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "היעדר תוכנית פעולה מיידית לתקיפה צבאית באיראן"
+    ],
+    "inferred": [
+     "הגנה על מתקנים ואינטרסים אמריקאיים בעיראק ובאזור מפני איומי מיליציות",
+     "הרתעת גורמים המזוהים עם טהראן מפגיעה בבסיסים ובשגרירות בבגדאד"
+    ],
+    "forecast": [
+     "תגובות ממוקדות נגד מיליציות בעיראק במקרה של ניסיונות פגיעה בשגרירות או בכוחות",
+     "המשך לחץ מדיני וכלכלי להגבלת חופש הפעולה הדיפלומטי והפיננסי של טהראן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+    "accessed_at": "2026-12-27T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/two-women-killed-riyadh-shrapnel-intercepted-houthi-missile",
+    "accessed_at": "2026-12-27T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+    "accessed_at": "2026-12-27T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612266000",
+    "accessed_at": "2026-12-27T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86359979/President-Pezeshkian-calls-for-stronger-Iran-Lithuania-ties-based",
+    "accessed_at": "2026-12-27T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22143842",
+    "accessed_at": "2026-12-27T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit",
+    "accessed_at": "2026-12-27T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135897",
+    "accessed_at": "2026-12-27T00:40:47+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50757",
+    "accessed_at": "2026-12-27T00:40:47+00:00"
+   }
+  ]
+ }
+}

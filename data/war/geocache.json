@@ -599,6 +599,10 @@
 36.3965,
 44.5485
 ],
+"baltic sea": [
+56.0,
+18.0
+],
 "bandar abbas, iran": [
 27.1842,
 56.2893
@@ -1197,9 +1201,17 @@
 37.0903
 ],
 "dobropillya, ukraine": null,
+"doha aramoun, lebanon": [
+33.7605,
+35.488
+],
 "doha, qatar": [
 25.2856,
 51.5264
+],
+"dohat al-hoss, lebanon": [
+33.7627,
+35.4607
 ],
 "donbas, ukraine": [
 47.9864,
@@ -1617,6 +1629,10 @@
 47.4594,
 37.867
 ],
+"hrubieszow, poland": [
+50.8068,
+23.8863
+],
 "huddersfield, uk": [
 53.6467,
 -1.7822
@@ -1890,6 +1906,10 @@
 "kapotnya, russia": [
 55.6367,
 37.7985
+],
+"karachev, russia": [
+53.1222,
+34.9826
 ],
 "karaj, iran": [
 35.8225,
@@ -3849,6 +3869,7 @@
 32.0853,
 34.7818
 ],
+"tel kudna, syria": null,
 "temryuk, krasnodar krai, russia": [
 45.2824,
 37.3658

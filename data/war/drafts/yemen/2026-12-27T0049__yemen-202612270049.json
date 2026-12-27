@@ -1,0 +1,375 @@
+{
+ "status": "draft",
+ "received_sha256_12": "53d5432ca5be",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 4,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-27T00:49:13+00:00",
+  "window": {
+   "from": "2026-12-26T00:49:13+00:00",
+   "to": "2026-12-27T00:49:13+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612270049"
+  },
+  "summary": "הזירה התימנית חווה הסלמה חדה בלחימה הפנימית ובהתקפות החוצות-גבול בין החות'ים לכוחות ממשלת תימן והקואליציה בראשות סעודיה. במרכז תימן מתנהלים קרבות עזים סביב העיר הנצורה תעז, הכוללים תקיפות כטב\"מים וארטילריה, לצד תפיסת שטחים אסטרטגיים בידי החות'ים. במקביל התרחב העימות לשיגורי טילים לעבר מטרות תשתית בעומק סעודיה ולפעילות סיכול ימית של הקואליציה בים האדום.",
+  "fronts": [
+   {
+    "name": "חזית תעז והר צבר",
+    "status": "הסלמה עצימה עם ניסיונות הבקעה חות'יים, הפגזות ותקיפות תגובה של צבא תימן"
+   },
+   {
+    "name": "החזית החוצה-גבול (תימן - סעודיה)",
+    "status": "חידוש ירי טילי שיוט וכטב\"מים לעבר ריאד ויעדים בדרום הממלכה"
+   },
+   {
+    "name": "חזית החוף המערבי והים האדום (ראס עיסא)",
+    "status": "מתיחות סביב ניסיונות הברחה ימיים ואכיפת פיקוח על ידי הקואליציה"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12270049-01",
+    "title": "שיגור טיל שיוט חות'י וירוטו מעל ריאד",
+    "summary": "החות'ים שיגרו טיל שיוט לעבר הבירה הסעודית במסגרת תקיפת שתי תחנות כוח ומכ\"ם בח'מיס מושיט. הטיל יורט ושבריו גרמו למותן של שתי נשים, אזרחיות מצרים וסוריה, ולפציעת עשרים וארבעה בני אדם וכן לנזק לרכוש.",
+    "axis": "תימן - ערב הסעודית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T09:12:51+00:00",
+    "last_update_at": "2026-12-26T20:30:23+00:00",
+    "what_is_not_verified": "המיקום המדויק של נפילת השברים בתוך הבירה ריאד לא נמסר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_d67fe480037b3539",
+      "url": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
+      "published_at": "2026-12-26T20:30:23+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_d67fe480037b3539",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gulf-states-condemn-riyadh-missile-attack-killed-two-women",
+      "published_at": "2026-12-26T18:27:24+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_d67fe480037b3539",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "published_at": "2026-12-26T17:54:47+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_d67fe480037b3539",
+      "url": "https://www.al-monitor.com/originals/2026/12/two-women-killed-riyadh-shrapnel-intercepted-houthi-missile",
+      "published_at": "2026-12-26T17:46:30+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_d67fe480037b3539",
+      "url": "https://www.newarab.com/news/two-killed-riyadh-shrapnel-intercepted-houthi-missile",
+      "published_at": "2026-12-26T17:16:46+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_d67fe480037b3539",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-women-killed-saudi-arabia-after-missile-interception",
+      "published_at": "2026-12-26T15:34:18+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_d67fe480037b3539",
+      "url": "https://www.sabanew.net/viewstory/158398",
+      "published_at": "2026-12-26T14:51:54+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_d67fe480037b3539",
+      "url": "https://www.sabanew.net/viewstory/158397",
+      "published_at": "2026-12-26T14:30:23+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_d67fe480037b3539",
+      "url": "https://www.newarab.com/news/israel-kills-8-gaza-kataib-hezbollah-warns-us-embassy",
+      "published_at": "2026-12-26T09:12:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "ח'מיס מושיט, ערב הסעודית",
+      "lat": 18.3,
+      "lon": 42.7333
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12270049-02",
+    "title": "פגיעת כטב\"ם חות'י במבנה בית ספר בעיר תעז",
+    "summary": "כטב\"ם ששוגר על ידי החות'ים פגע בבית ספר שבו מצאו מחסה עקורים מהשכונות אל-מטאר ות'עבאת בעיר תעז. בתקיפה נהרגו שבעה אזרחים ונפצעו שישים, במקביל לירי ארטילרי וצליפה שיוחסו לכוחות החות'יים באזור.",
+    "axis": "פנים תימן - מחוז תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T15:41:51+00:00",
+    "last_update_at": "2026-12-26T18:08:45+00:00",
+    "what_is_not_verified": "מקור שיגור הכטב\"ם לא אומת באופן עצמאי על ידי גורמים בלתי תלויים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_9b6c7b7bf5185a58",
+      "url": "https://www.sabanew.net/viewstory/158411",
+      "published_at": "2026-12-26T18:08:45+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_9b6c7b7bf5185a58",
+      "url": "https://www.sabanew.net/viewstory/158407",
+      "published_at": "2026-12-26T17:20:55+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_9b6c7b7bf5185a58",
+      "url": "https://www.newarab.com/news/seven-killed-60-wounded-houthi-drone-strike-school-yemens-taiz",
+      "published_at": "2026-12-26T16:51:55+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_9b6c7b7bf5185a58",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "published_at": "2026-12-26T16:23:08+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_9b6c7b7bf5185a58",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces",
+      "published_at": "2026-12-26T15:41:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12270049-03",
+    "title": "פעולת הקואליציה כנגד ארבע ספינות בנמל ראס עיסא",
+    "summary": "הקואליציה בראשות סעודיה הודיעה כי פעלה כנגד ארבע כלי שיט שהובילו אספקה חיונית לחות'ים בנמל ראס עיסא בים האדום, לאחר שנכנסו למים הטריטוריאליים ללא היתר ותוך הפרת מנגנון הפיקוח של האו\"ם.",
+    "axis": "הים האדום ומישור החוף המערבי של תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T14:55:04+00:00",
+    "last_update_at": "2026-12-26T16:51:55+00:00",
+    "what_is_not_verified": "אופי הפעולה שבוצעה נגד הספינות ומצבן המדויק לא פורטו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_528e0937ea522c2c",
+      "url": "https://www.newarab.com/news/seven-killed-60-wounded-houthi-drone-strike-school-yemens-taiz",
+      "published_at": "2026-12-26T16:51:55+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_528e0937ea522c2c",
+      "url": "https://www.sabanew.net/viewstory/158400",
+      "published_at": "2026-12-26T14:55:04+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12270049-04",
+    "title": "תקיפה אווירית על מחסן ברובע בני אל-חארת' בצנעא",
+    "summary": "תקיפה אווירית פגעה במחסן הסמוך לבית ספר ברובע בני אל-חארת' בבירה צנעא, והביאה להרג אדם אחד ולפציעתם של לפחות שישה עשר בני אדם.",
+    "axis": "פנים תימן - צנעא",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T14:16:34+00:00",
+    "last_update_at": "2026-12-26T14:16:34+00:00",
+    "what_is_not_verified": "זהות הגורם המבצע המדויק של התקיפה האווירית אינה נקובה מפורשות בדיווח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-16-injured-air-strike-sanaa",
+      "published_at": "2026-12-26T14:16:34+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12270049-05",
+    "title": "הסלמת הקרבות והתקיפות במרחב תעז והשתלטות על ג'בל אל-ערוס",
+    "summary": "החות'ים הגבירו את מאמציהם להשתלט על העיר תעז והודיעו על תפיסת הר אל-ערוס. מנגד, כוחות צבא תימן דיווחו על ביצוע 136 תקיפות שפגעו במאות חמושים וציוד לחימה חות'י, לצד דיווחים על הרס בתים בהר צבר.",
+    "axis": "פנים תימן - מחוז תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-26T12:07:53+00:00",
+    "last_update_at": "2026-12-26T16:51:55+00:00",
+    "what_is_not_verified": "מספר הנפגעים והאבדות המדויק בקרב החות'ים נמסר על ידי צד אחד בלבד ולא אומת עצמאית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_9edec23be468ff03",
+      "url": "https://www.newarab.com/news/seven-killed-60-wounded-houthi-drone-strike-school-yemens-taiz",
+      "published_at": "2026-12-26T16:51:55+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_9edec23be468ff03",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "published_at": "2026-12-26T16:23:08+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_9edec23be468ff03",
+      "url": "https://www.sabanew.net/viewstory/158396",
+      "published_at": "2026-12-26T12:49:49+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_9edec23be468ff03",
+      "url": "https://www.sabanew.net/viewstory/158391",
+      "published_at": "2026-12-26T12:07:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מיקום נפילת שברי הטיל הסעודי בתוך שטח העיר ריאד",
+   "האופן המדויק שבו פעלה הקואליציה נגד ארבע הספינות בנמל ראס עיסא",
+   "זהות המטוסים שביצעו את התקיפה על המחסן בצנעא",
+   "טענת צבא תימן על נטרול של 498 לוחמים וכלים חות'יים בתעז"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "התנועה החות'ית",
+    "declared": [
+     "פגיעה בתחנות כוח בבירה ריאד ובעמדת מכ\"ם בח'מיס מושיט",
+     "הידוק השליטה הצבאית סביב העיר תעז והשתלטות על ג'בל אל-ערוס"
+    ],
+    "inferred": [
+     "הפעלת לחץ ישיר על ערב הסעודית כדי להרתיע מתקיפות אוויריות ולהשיג הישגים מדיניים",
+     "הכרעת המערכה הקרקעית בתעז לשבירת כוחות הממשלה במרכז תימן"
+    ],
+    "forecast": [
+     "המשך שיגורים של כטב\"מים וטילי שיוט לעבר תשתיות אנרגיה בסעודיה",
+     "העמקת המצור והלחץ הקרקעי על מרכז העיר תעז"
+    ]
+   },
+   {
+    "actor": "הקואליציה בראשות סעודיה וממשלת תימן",
+    "declared": [
+     "הגנה על שטח סעודיה ויירוט איומים בליסטיים וטילי שיוט",
+     "מניעת הברחות ואספקה לחות'ים דרך נמלי הים האדום",
+     "הסרת המצור החות'י מעל תעז והגנה על אזרחים"
+    ],
+    "inferred": [
+     "בלימת ההתקדמות הקרקעית של החות'ים באמצעות כוח אש אווירי כבד",
+     "חניקת עורקי האספקה והדלק המגיעים לאזורי השליטה החות'יים"
+    ],
+    "forecast": [
+     "הגברת התקיפות האוויריות בצנעא ובסביבות תעז בתגובה לפגיעה בריאד",
+     "החמרת הבידוק הימי והסגר סביב נמלי חודיידה וראס עיסא"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+    "accessed_at": "2026-12-27T00:49:13+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/two-women-killed-riyadh-shrapnel-intercepted-houthi-missile",
+    "accessed_at": "2026-12-27T00:49:13+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+    "accessed_at": "2026-12-27T00:49:13+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-16-injured-air-strike-sanaa",
+    "accessed_at": "2026-12-27T00:49:13+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/seven-killed-60-wounded-houthi-drone-strike-school-yemens-taiz",
+    "accessed_at": "2026-12-27T00:49:13+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158391",
+    "accessed_at": "2026-12-27T00:49:13+00:00"
+   }
+  ]
+ }
+}
