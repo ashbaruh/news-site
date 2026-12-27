@@ -1,0 +1,283 @@
+{
+ "status": "draft",
+ "received_sha256_12": "5fc41b8a164f",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "verified": 3,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-27T17:16:39+00:00",
+  "window": {
+   "from": "2026-12-26T17:16:39+00:00",
+   "to": "2026-12-27T17:16:39+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612271716"
+  },
+  "summary": "בגזרה הצפונית חלה הסלמה משמעותית בעקבות חיסול רמטכ\"ל חיזבאללה בידי צה\"ל בפרברי ביירות ותקיפות נרחבות בבקעת הלבנון. המהלך מציב את חיזבאללה במלכוד בין לחץ להגיב לבין חשש מהרחבת המערכה ועימות מול ממשלת לבנון המבקשת להגביל את נשקו. במקביל, נרשמת פעילות צבאית ישראלית מקומית בדרום סוריה שפגעה בתשתיות אזרחיות.",
+  "fronts": [
+   {
+    "name": "חזית לבנון–ישראל",
+    "status": "הסלמה חריפה בעקבות סיכול בכיר חיזבאללה וגל תקיפות בעומק המדינה חרף הסכם הפסקת האש"
+   },
+   {
+    "name": "חזית סוריה–ישראל",
+    "status": "פעילות באש ממוקדת של כוחות צה\"ל באזור קוניטרה עם פגיעה בתשתיות"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12271716-01",
+    "title": "סיכול ממוקד של רמטכ\"ל חיזבאללה מדרום לביירות",
+    "summary": "ישראל תקפה מהאוויר מבנה מגורים שבו שהה רמטכ\"ל חיזבאללה, בלאל אבו עיסא (מוחמד עלי שרף), וחיסלה אותו יחד עם אנשים נוספים.",
+    "axis": "ישראל–לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T07:16:09+00:00",
+    "last_update_at": "2026-12-27T13:36:18+00:00",
+    "what_is_not_verified": "הטענה כי שהה בבית של מאהבת וזהות כלל הנפגעים הנוספים במבנה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25913",
+      "published_at": "2026-12-27T07:16:09+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+      "published_at": "2026-12-27T13:36:18+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israels-eisenkot-resumes-assassinations-and-strikes-lebanon",
+      "published_at": "2026-12-27T12:08:39+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/israel-kills-hezbollah-chief-staff-bilal-abu-issa-airstrike-near-beirut",
+      "published_at": "2026-12-27T10:43:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הר הלבנון, לבנון",
+      "lat": 34.29,
+      "lon": 36.092
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12271716-02",
+    "title": "גל תקיפות ישראליות בבקעת הלבנון והוצאת התרעת פינוי",
+    "summary": "צה\"ל ביצע סדרת תקיפות אוויריות לעבר מחסן אמצעי לחימה ואתר ייצור טילים של חיזבאללה בבקעת הלבנון, ברכס א-שערה ובכפר א-נבי שית, לאחר הודעת פינוי רשמית.",
+    "axis": "ישראל–לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T10:30:44+00:00",
+    "last_update_at": "2026-12-27T16:53:29+00:00",
+    "what_is_not_verified": "היקף הנפגעים והנזק המדויק בכלל אתרי התקיפה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25915",
+      "published_at": "2026-12-27T12:36:27+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/135994",
+      "published_at": "2026-12-27T16:53:29+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israels-eisenkot-resumes-assassinations-and-strikes-lebanon",
+      "published_at": "2026-12-27T12:08:39+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-injures-two-rescue-workers-lebanon",
+      "published_at": "2026-12-27T10:30:44+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "א-נבי שית, לבנון",
+      "lat": 33.8887,
+      "lon": 36.1181
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12271716-03",
+    "title": "מסע הלוויה של בכיר חיזבאללה בדאחיה של ביירות",
+    "summary": "קהל רב השתתף במסע הלווייתו של מוחמד עלי שרף ברובע הדאחיה, כאשר בכירי הארגון הצהירו כי כל האפשרויות פתוחות להמשך המאבק.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T14:04:36+00:00",
+    "last_update_at": "2026-12-27T16:40:24+00:00",
+    "what_is_not_verified": "כוונות התגובה הצבאית המעשית של חיזבאללה בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_70a080a95a9a24be",
+      "url": "https://english.almanar.com.lb/article/168412/",
+      "published_at": "2026-12-27T15:26:06+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_70a080a95a9a24be",
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T16:40:24+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_9d7e29849634366d",
+      "url": "https://english.almanar.com.lb/article/168382/",
+      "published_at": "2026-12-27T14:04:36+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12271716-04",
+    "title": "ירי ארטילרי ישראלי ופגיעה בתשתיות מים וחשמל בדרום סוריה",
+    "summary": "הפגזה ישראלית השביתה תחנת שאיבת מים המשרתת תושבים בקוניטרה וגרמה לניתוקי חשמל בכפרים סמוכים.",
+    "axis": "ישראל–סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T12:09:47+00:00",
+    "last_update_at": "2026-12-27T12:09:47+00:00",
+    "what_is_not_verified": "היקף הנפגעים או קיומם של יעדים צבאיים במקום",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-shelling-disables-water-station-serving-15-000-in-southern-syria/4172451",
+      "published_at": "2026-12-27T12:09:47+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות לא רשמיות בדבר מיקום הימצאו של רמטכ\"ל חיזבאללה בדירת מאהבת בעת החיסול",
+   "מסר לכאורה שהועבר מטורקיה לישראל",
+   "אופי ומועד התגובה הצבאית המתוכננת של חיזבאללה בעקבות החיסול"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הסרת איומים מיידיים על כוחות צה\"ל ואזרחי ישראל",
+     "פגיעה במערכי ייצור ואחסון אמצעי לחימה של ארגון הטרור חיזבאללה"
+    ],
+    "inferred": [
+     "ביסוס חופש פעולה התקפי וסיכולי שגרתי בלבנון תחת הממשלה החדשה ללא תלות בהפסקת האש",
+     "הפעלת לחץ מרבי על הנהגת חיזבאללה ואיראן באמצעות פגיעה בצמרת הפיקוד"
+    ],
+    "forecast": [
+     "המשך סיכולים ממוקדים ותקיפת תשתיות נשק מדויק ככל שיזוהו התארגנויות התקפיות"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "המשך ההתנגדות והגנה על אדמת לבנון ועמה",
+     "השארת כל האפשרויות פתוחות למניעת קביעת משוואות כוח חדשות בידי ישראל"
+    ],
+    "inferred": [
+     "שמירה על מאזן הרתעה מינימלי תוך הימנעות מגלישה למלחמה כוללת",
+     "התמודדות עם שחיקה פוליטית פנימית בלבנון ומניעת פירוקו מנשקו על ידי הממשל הלבנוני"
+    ],
+    "forecast": [
+     "ניסיון להגיב באופן מדוד ומתוחם שלא יגרור תגובה ישראלית שתערער כליל את מעמדו"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/168382/",
+    "accessed_at": "2026-12-27T17:16:39+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/israeli-shelling-disables-water-station-serving-15-000-in-southern-syria/4172451",
+    "accessed_at": "2026-12-27T17:16:39+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-27T17:16:39+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+    "accessed_at": "2026-12-27T17:16:39+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-injures-two-rescue-workers-lebanon",
+    "accessed_at": "2026-12-27T17:16:39+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/israels-eisenkot-resumes-assassinations-and-strikes-lebanon",
+    "accessed_at": "2026-12-27T17:16:39+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/135994",
+    "accessed_at": "2026-12-27T17:16:39+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25915",
+    "accessed_at": "2026-12-27T17:16:39+00:00"
+   }
+  ]
+ }
+}

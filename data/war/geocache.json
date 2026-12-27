@@ -733,6 +733,7 @@
 ],
 "bekaa valley, lebanon": null,
 "bekaa, lebanon": null,
+"belarus": null,
 "belarus-ukraine border": [
 51.5082,
 23.6178
@@ -772,6 +773,10 @@
 "berlin, germany": [
 52.5174,
 13.3951
+],
+"beryslav, kherson oblast, ukraine": [
+46.8358,
+33.4167
 ],
 "beryslav, ukraine": [
 46.8358,
@@ -1114,6 +1119,7 @@
 33.4588,
 36.2388
 ],
+"dawhet el hoss, lebanon": null,
 "dbayeh, lebanon": [
 33.9388,
 35.5912
@@ -1201,6 +1207,7 @@
 37.0903
 ],
 "dobropillya, ukraine": null,
+"doha al-hoss, lebanon": null,
 "doha aramoun, lebanon": [
 33.7605,
 35.488
@@ -1299,6 +1306,7 @@
 47.4901,
 34.6603
 ],
+"energodar, zaporozhye region, ukraine": null,
 "enerhodar, ukraine": [
 47.4901,
 34.6603
@@ -1907,6 +1915,7 @@
 55.6367,
 37.7985
 ],
+"karachev, bryansk region, russia": null,
 "karachev, russia": [
 53.1222,
 34.9826
@@ -2164,6 +2173,7 @@
 48.7389,
 37.5844
 ],
+"kramatorsk, donetsk region, ukraine": null,
 "kramatorsk, ukraine": [
 48.7389,
 37.5844
@@ -2235,6 +2245,10 @@
 ],
 "kurdistan, iraq": null,
 "kursk oblast, russia": null,
+"kursk region, russia": [
+52.4432,
+78.9225
+],
 "kursk, russia": [
 51.727,
 36.1922
@@ -2950,6 +2964,7 @@
 46.4843,
 30.7323
 ],
+"odessa, black sea, ukraine": null,
 "odessa, ukraine": [
 46.4843,
 30.7323

@@ -1,0 +1,394 @@
+{
+ "status": "draft",
+ "received_sha256_12": "103a67f6c716",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 2,
+   "initial": 2,
+   "verified": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-27T17:04:38+00:00",
+  "window": {
+   "from": "2026-12-26T17:04:38+00:00",
+   "to": "2026-12-27T17:04:38+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612271704"
+  },
+  "summary": "העימות האזורי מחריף עם מעבר ללחימה ישירה ורב-זירתית בין ישראל וארצות הברית לבין איראן ושלוחותיה. במקביל לסיכול רמטכ\"ל חזבאללה ותקיפות ישראליות בלבנון, מתנהלת לחימה ימית הכוללת פגיעה בכלי שיט באמצעות מוקשים במצר הורמוז תחת מצור ימי אמריקני. המערכת המדינתית באיראן מרחיבה את תקציב הביטחון והחימוש, בעוד שלוחותיה בעיראק מאיימים לפגוע ביעדים אמריקניים וממשלתיים.",
+  "fronts": [
+   {
+    "name": "חזית לבנון - ישראל",
+    "status": "הסלמה בעקבות חיסול רמטכ\"ל חזבאללה וגל תקיפות ישראלי בבקאע"
+   },
+   {
+    "name": "חזית המפרץ ומצר הורמוז",
+    "status": "פגיעות בכלי שיט, פיזור מוקשים ימיים ומצור אמריקני על יצוא נפט"
+   },
+   {
+    "name": "חזית עיראק",
+    "status": "כוננות שיא ממשלתית מול איומי מיליציות פרו-איראניות על שגרירות ארצות הברית"
+   },
+   {
+    "name": "חזית ישירה איראן - ארצות הברית וישראל",
+    "status": "מצב מלחמה, סנקציות ומצור ימי, לצד היערכות תקציבית לייצור מוגבר של טילים"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12271704-01",
+    "title": "סיכול ממוקד נגד רמטכ\"ל חזבאללה בילאל אבו עיסא בלבנון",
+    "summary": "חיל האוויר הישראלי תקף מבנה מגורים בדוחת אל-חוס שמדרום לביירות וחיסל את מפקד המערך הצבאי של חזבאללה, בילאל אבו עיסא. חזבאללה אישר את מותו והודיע על קיום הלווייתו בביירות.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T05:40:00+00:00",
+    "last_update_at": "2026-12-27T13:36:18+00:00",
+    "what_is_not_verified": "קיומו של שם נוסף לבכיר (בילאל ד'אע'ר) וסוג החימוש ששימש בתקיפה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+      "published_at": "2026-12-27T13:36:18+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/israel-kills-hezbollah-chief-staff-bilal-abu-issa-airstrike-near-beirut",
+      "published_at": "2026-12-27T10:43:07+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+      "published_at": "2026-12-27T09:31:58+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "published_at": "2026-12-27T05:40:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12271704-02",
+    "title": "גל תקיפות ישראלי בבקעת הלבנון בעקבות הסיכול",
+    "summary": "ישראל פתחה בסדרת תקיפות אוויריות באזור הבקאע במזרח לבנון, מעוז חזבאללה, במטרה לסכל איומים מיידיים לאחר חיסול המפקד הצבאי.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T11:46:28+00:00",
+    "last_update_at": "2026-12-27T11:46:28+00:00",
+    "what_is_not_verified": "היקף הנפגעים והנזק המדויק בתקיפות בבקאע",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
+      "published_at": "2026-12-27T11:46:28+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12271704-03",
+    "title": "פגיעות בכלי שיט ומוקשים ימיים ממזרח למצר הורמוז",
+    "summary": "סגן מפקד חיל הים האיראני טוען כי מעל 112 כלי שיט נפגעו ממוקשים ימיים באזורים אסורים לשיט ממזרח למצר הורמוז; דווח על מכליות שנפגעו ועלו באש ועל הרוגים מקרב הימאים באזור הלחימה.",
+    "axis": "המפרץ הפרסי ומצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T08:06:49+00:00",
+    "last_update_at": "2026-12-27T15:25:56+00:00",
+    "what_is_not_verified": "מספר כלי השיט המדויק שנפגעו בפועל והיקף הנפגעים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_700a0e4391e8722a",
+      "url": "https://en.irna.ir/news/86360793/112-offending-vessels-damaged-east-of-Strait-of-Hormuz-Navy",
+      "published_at": "2026-12-27T15:25:56+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_cc167608f6e7c21b",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "published_at": "2026-12-27T15:06:02+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_700a0e4391e8722a",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-184",
+      "published_at": "2026-12-27T08:06:49+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12271704-04",
+    "title": "העלאת כוננות בעיראק ומינוי מפקדים מול מיליציית גדודי חזבאללה",
+    "summary": "ממשלת עיראק מינתה מפקדים חדשים לחיל הים ולהגנה האווירית והעלתה את הכוננות לשיא, בעקבות איומים מצד גדודי חזבאללה הנתמכים בידי איראן כלפי שותפיו של ראש הממשלה ואזהרת תושבים להתרחק משגרירות ארצות הברית בבגדאד.",
+    "axis": "עיראק",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T12:46:33+00:00",
+    "last_update_at": "2026-12-27T12:46:33+00:00",
+    "what_is_not_verified": "כוונות הפעולה המעשיות של המיליציה נגד שגרירות ארצות הברית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraq-appoints-new-military-commanders-amid-rising-tensions-iran-backed-militia",
+      "published_at": "2026-12-27T12:46:33+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בגדאד, עיראק",
+      "lat": 33.3062,
+      "lon": 44.3872
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12271704-05",
+    "title": "הצגת תקציב הביטחון באיראן בצל עימות ישיר עם ארצות הברית",
+    "summary": "נשיא איראן הציג טיוטת תקציב המקצה קרוב ל-13 אחוזים לחיזוק היכולות הצבאיות, כולל ייצור טילים וכטב\"מים, חרף לחצים כלכליים ומצור ימי אמריקני.",
+    "axis": "איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T11:10:46+00:00",
+    "last_update_at": "2026-12-27T12:46:33+00:00",
+    "what_is_not_verified": "היכולת לעמוד ביעדי הכנסות מנפט תחת המצור הימי האמריקני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_44860c3b74b413e8",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-prioritises-military-spending-war-squeezes-finances",
+      "published_at": "2026-12-27T12:46:33+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_44860c3b74b413e8",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22150420",
+      "published_at": "2026-12-27T12:30:04+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "fh_44860c3b74b413e8",
+      "url": "https://www.iranintl.com/en/202612275000",
+      "published_at": "2026-12-27T11:10:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12271704-06",
+    "title": "כתב אישום בישראל נגד קצין מילואים שהימר על מועדי תקיפות באיראן",
+    "summary": "הפרקליטות בישראל הגישה כתב אישום נגד רב-סרן במילואים בחיל האוויר על שימוש במידע מסווג מתדרוכים צבאיים כדי להמר בפלטפורמת פולימרקט על מועדי תקיפות ישראליות ואמריקניות באיראן.",
+    "axis": "ישראל",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T13:26:00+00:00",
+    "last_update_at": "2026-12-27T14:12:51+00:00",
+    "what_is_not_verified": "הסכום המדויק שנגרף (חמישים אלף או חמישים ושניים אלף דולר)",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hylpgqr117e",
+      "published_at": "2026-12-27T14:12:51+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/crime/article/22151035",
+      "published_at": "2026-12-27T13:29:13+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383968018",
+      "published_at": "2026-12-27T13:26:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תל אביב, ישראל",
+      "lat": 32.0853,
+      "lon": 34.7818
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "הטענה האיראנית לפגיעה ביותר מ-112 כלי שיט במוקשים מזרחית למצר הורמוז",
+   "זהותו המדויקת של בכיר חזבאללה שחוסל (בילאל אבו עיסא לעומת בילאל ד'אע'ר)",
+   "מידת המעורבות האמריקנית המתוכננת במתקפה חדשה נגד איראן",
+   "מספר הנפגעים המדויק בתקיפות האוויריות בבקעת הלבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הסרת איומים מיידיים על אזרחים וכוחות ביטחון",
+     "פגיעה בצמרת הפיקוד של חזבאללה וביכולותיו הצבאיות"
+    ],
+    "inferred": [
+     "ניצול נקודת החולשה הפנימית של חזבאללה כדי לשחוק את יכולותיו ללא גלישה למלחמה כוללת",
+     "הרתעת הציר האיראני משיקום מערכיו בלבנון"
+    ],
+    "forecast": [
+     "המשך סיכולים ממוקדים של דרגי פיקוד בלבנון לצד תקיפות נקודתיות של מחסני אמל\"ח"
+    ]
+   },
+   {
+    "actor": "איראן",
+    "declared": [
+     "הקצאת קרוב ל-13 אחוזים מתקציב המדינה לביטחון וייצור טילים וכטב\"מים מסביב לשעון",
+     "תמיכה בעמידות ציר ההתנגדות וביציבות עיראק"
+    ],
+    "inferred": [
+     "הימנעות מעימות צבאי כולל ישיר מול ארצות הברית תוך הפעלת לחץ ימי במצר הורמוז",
+     "שמירה על שרידות המשטר תחת לחץ כלכלי ומצור ימי כבד"
+    ],
+    "forecast": [
+     "המשך מיקוש חשאי או תקיפות של ספינות סוחר במפרץ כדי להעלות את מחירי האנרגיה ולהפעיל לחץ נגדי"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "מחאה נגד שלטונות לבנון בדרישה לשחרר עצורים ולהשיב אמצעי לחימה",
+     "הגדרת חיסול הבכיר כפעולה תוקפנית ובוגדנית"
+    ],
+    "inferred": [
+     "רצון להימנע ממתן עילה לישראל להרחבת המערכה לנוכח חולשה פנימית ופוליטית בלבנון",
+     "שמירה על כוח ההרתעה מבלי לאבד את נכסיו המדיניים בביירות"
+    ],
+    "forecast": [
+     "הבלגה מוגבלת או תגובה מדודה שאינה שוברת את הכלים מול ישראל כדי לא להיגרר למערכה כוללת"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "הגנה על כוחות ונציגויות דיפלומטיות באזור המזרח התיכון"
+    ],
+    "inferred": [
+     "הידוק המצור הימי והלחץ הכלכלי על איראן כדי להגביל את יכולותיה הצבאיות",
+     "סיוע עקיף או ישיר למהלכים הישראליים לבלימת ההתבססות האיראנית"
+    ],
+    "forecast": [
+     "הגברת האבטחה סביב מתחם השגרירות בבגדאד והמשך פעילות אכיפה ימית נגד מכליות איראניות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+    "accessed_at": "2026-12-27T17:04:38+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/iran-prioritises-military-spending-war-squeezes-finances",
+    "accessed_at": "2026-12-27T17:04:38+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+    "accessed_at": "2026-12-27T17:04:38+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+    "accessed_at": "2026-12-27T17:04:38+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612275000",
+    "accessed_at": "2026-12-27T17:04:38+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86360793/112-offending-vessels-damaged-east-of-Strait-of-Hormuz-Navy",
+    "accessed_at": "2026-12-27T17:04:38+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/crime/article/22151035",
+    "accessed_at": "2026-12-27T17:04:38+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-184",
+    "accessed_at": "2026-12-27T17:04:38+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383968018",
+    "accessed_at": "2026-12-27T17:04:38+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/hylpgqr117e",
+    "accessed_at": "2026-12-27T17:04:38+00:00"
+   }
+  ]
+ }
+}

@@ -1,0 +1,629 @@
+{
+ "status": "draft",
+ "received_sha256_12": "d15d3a45f7ba",
+ "preview": {
+  "events": 15,
+  "levels": {
+   "shared_root": 6,
+   "initial": 9
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-27T17:09:06+00:00",
+  "window": {
+   "from": "2026-12-26T17:09:06+00:00",
+   "to": "2026-12-27T17:09:06+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612271709"
+  },
+  "summary": "הלחימה בין צבא רוסיה לצבא אוקראינה התחדשה במלוא עוצמתה עם פקיעת הפסקת האש הזמנית של חג המולד. רוסיה פתחה במתקפות משולבות של טילים בליסטיים ומאות כלי טיס בלתי מאוישים נגד ערי אוקראינה ותשתיות האנרגיה שלה, תוך גרימת נזק קשה לקווי החשמל והחימום. מנגד, אוקראינה ביצעה תקיפת עומק ראשונה מסוגה על מפעל רכיבי טילים ברוסיה באמצעות מערך טילים בליסטיים ושיוט מפיתוח וייצור מקומי עצמאי.",
+  "fronts": [
+   {
+    "name": "עורף אוקראינה (קייב, פולטבה, דניפרו)",
+    "status": "מתקפות אוויריות אינטנסיביות של כטב\"מים וטילים רוסיים על תשתיות ואזורי מגורים"
+   },
+   {
+    "name": "חזית הדרום (זפוריז'יה וחרסון)",
+    "status": "הפגזות הדדיות, פגיעות בתשתיות אזרחיות ומבצעי חילוץ תחת אש"
+   },
+   {
+    "name": "חזית דונבאס (דונצק וקרמטורסק)",
+    "status": "תקיפות אוויריות והשלמת פעולות חילוץ הריסות"
+   },
+   {
+    "name": "עומק וגבול רוסיה (בריאנסק, קורסק, בלגורוד)",
+    "status": "תקיפות טילים בליסטיים מתוצרת אוקראינה ופשיטות כטב\"מים על יעדים ביטחוניים ואזרחיים"
+   },
+   {
+    "name": "מרחב הים השחור",
+    "status": "תקיפות על תעבורה ימית ותשתיות אספקה סמוך לנמלים"
+   },
+   {
+    "name": "גבול בלארוס - אוקראינה",
+    "status": "העלאת כוננות ועיבוי כוחות ביטחון ופנים בצד הבלארוסי"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12271709-01",
+    "title": "תקיפה אוקראינית בטילים מתוצרת מקומית על מפעל רכיבי טילים בבריאנסק",
+    "summary": "כוחות אוקראינה תקפו את מפעל אלקטרודטאל בעיר קראצ'ב שבמחוז בריאנסק, המייצר רכיבים לטילי איסקנדר וקינז'אל, באמצעות שילוב טילים מייצור עצמי בהם סאפסאן, נפטון, FP-7 ו-FP-5.",
+    "axis": "רוסיה - אוקראינה (עומק רוסיה)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T23:45:13+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T23:45:13+00:00",
+    "last_update_at": "2026-12-27T16:34:37+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק ומספר טילי הסאפסאן ששוגרו לא פורטו במדויק",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/",
+      "published_at": "2026-12-27T16:34:37+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/rkd7scrbqx",
+      "published_at": "2026-12-27T14:01:23+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html",
+      "published_at": "2026-12-27T13:45:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50776",
+      "published_at": "2026-12-27T13:33:57+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069607/",
+      "published_at": "2026-12-27T12:49:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50767",
+      "published_at": "2026-12-26T23:45:13+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12271709-02",
+    "title": "פגיעות במבנים ומוסדות חינוך במחוז בריאנסק ממתקפת טילים",
+    "summary": "למעלה מ-160 בתים, שני גני ילדים, שני בתי ספר ומבנה אוניברסיטה נפגעו במתקפת טילים אוקראינית במחוז בריאנסק.",
+    "axis": "רוסיה - אוקראינה (עומק רוסיה)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T16:03:15+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T16:03:15+00:00",
+    "last_update_at": "2026-12-27T16:03:15+00:00",
+    "what_is_not_verified": "אין אימות עצמאי לדיווח מעבר להודעת המושל המקומי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2241703",
+      "published_at": "2026-12-27T16:03:15+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12271709-03",
+    "title": "תקיפות אוויריות רוסיות על קייב עם סיום הפסקת האש",
+    "summary": "רוסיה חידשה תקיפות טילים וכטב\"מים על קייב לאחר סיום הפסקת האש של חג המולד, גרמה לפגיעה בבנייני מגורים, הרוג ומספר פצועים, ושיבושים באספקת חשמל, מים וחימום.",
+    "axis": "רוסיה - אוקראינה (קייב)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T02:51:11+00:00",
+    "last_update_at": "2026-12-27T16:40:00+00:00",
+    "what_is_not_verified": "נתוני הנפגעים משתנים בין המקורות (בין הרוג אחד לשלושה פצועים עד 13 פצועים בדיווחים שונים)",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199391-injury-toll-in-russian-attack-on-kyiv-rises-to-three-one-person-killed.html",
+      "published_at": "2026-12-27T16:40:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199369-russian-attack-damages-apartment-building-in-kyiv-leaving-one-dead-one-injured.html",
+      "published_at": "2026-12-27T15:05:00+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/rkd7scrbqx",
+      "published_at": "2026-12-27T14:01:23+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069614/",
+      "published_at": "2026-12-27T13:58:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+      "published_at": "2026-12-27T02:51:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12271709-04",
+    "title": "מתקפת כטב\"מים רוסית נרחבת על קרמנצ'וק",
+    "summary": "פגיעת כטב\"מים בבניין מגורים ובבתים בקרמנצ'וק שבמחוז פולטבה גרמה למותה של אישה ולפציעתם של 26 בני אדם, כחלק ממתקפה רחבה של מאות כטב\"מים.",
+    "axis": "רוסיה - אוקראינה (עורף אוקראינה)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T13:40:00+00:00",
+    "last_update_at": "2026-12-27T15:04:34+00:00",
+    "what_is_not_verified": "אין פרטים על זהות כלל הנפגעים מעבר לדיווח מנהל המחוז",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/",
+      "published_at": "2026-12-27T15:04:34+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069596/",
+      "published_at": "2026-12-27T13:40:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קרמנצ'וק, מחוז פולטבה, אוקראינה",
+      "lat": 49.0929,
+      "lon": 33.4308
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12271709-05",
+    "title": "סיום פעולות החילוץ בעקבות תקיפה על בניין מגורים בקרמטורסק",
+    "summary": "כוחות החילוץ השלימו את איתור הגופות בבניין בן חמש קומות בקרמטורסק שנפגע מתקיפה אווירית רוסית, וחולצו גופותיהם של שני הרוגים.",
+    "axis": "חזית דונצק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T16:20:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T16:20:00+00:00",
+    "last_update_at": "2026-12-27T16:20:00+00:00",
+    "what_is_not_verified": "הטקסט מציין תאריך תקיפה מקורי ב-6 בדצמבר שאינו מתיישב בבירור עם מועד סיום החילוץ",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199388-search-and-rescue-operation-completed-at-site-of-russian-airstrike-on-kramatorsk-two-killed.html",
+      "published_at": "2026-12-27T16:20:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12271709-06",
+    "title": "פגיעה בתשתיות ואזרחים באזור זפורוז'יה",
+    "summary": "הפגזות ותקיפות באזור זפורוז'יה גרמו למותה של ילדה בת 10 במכונית, נזק למערכת החימום באנרגודאר, ופגיעה נרחבת בכ-50% מדירות המגורים בעיר זפוריז'יה.",
+    "axis": "חזית זפורוז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T13:38:11+00:00",
+    "last_update_at": "2026-12-27T14:26:00+00:00",
+    "what_is_not_verified": "טענות הדדיות לגבי הפגיעות באנרגודאר ושיעור הנזק בעיר זפוריז'יה מבוססות על הצהרות פקידים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199361-russian-attacks-damage-half-of-zaporizhzhias-apartment-buildings-city-authorities-say.html",
+      "published_at": "2026-12-27T14:26:00+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2241677",
+      "published_at": "2026-12-27T13:42:08+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2241675",
+      "published_at": "2026-12-27T13:38:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12271709-07",
+    "title": "תקיפות כטב\"מים אוקראיניים במחוזות קורסק ובלגורוד ברוסיה",
+    "summary": "שלושה בני אדם נפצעו בפגיעת כטב\"ם אוקראיני בבית במחוז קורסק, ושלושה נוספים נפצעו בפגיעת כטב\"ם ברכב במחוז בלגורוד.",
+    "axis": "רוסיה - אוקראינה (גבול רוסיה)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T15:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T15:00:17+00:00",
+    "last_update_at": "2026-12-27T17:00:10+00:00",
+    "what_is_not_verified": "מיקומי פגיעה מדויקים מעבר לשמות המחוזות לא פורטו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2241709",
+      "published_at": "2026-12-27T17:00:10+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2241695",
+      "published_at": "2026-12-27T15:00:17+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז קורסק, רוסיה",
+      "lat": 52.4432,
+      "lon": 78.9225
+     },
+     {
+      "name": "מחוז בלגורוד, רוסיה",
+      "lat": 50.5966,
+      "lon": 36.5879
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12271709-08",
+    "title": "חדירת כטב\"מים רוסיים למרחב האווירי של פולין ומולדובה",
+    "summary": "כטב\"מים רוסיים ששוגרו במהלך המתקפות חדרו למרחב האווירי של מולדובה (כאשר לפחות אחד התרסק) ופולין (התרסק באזור הרוביישוב עקב לוחמה אלקטרונית).",
+    "axis": "גבולות בינלאומיים (מולדובה ופולין)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T20:38:45+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-26T20:38:45+00:00",
+    "last_update_at": "2026-12-27T12:52:49+00:00",
+    "what_is_not_verified": "סיבת ההתרסקות בפולין מיוחסת להערכות על לוחמה אלקטרונית ללא אישור רשמי עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/",
+      "published_at": "2026-12-27T12:52:49+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+      "published_at": "2026-12-27T02:51:11+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50769",
+      "published_at": "2026-12-27T01:04:41+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50762",
+      "published_at": "2026-12-26T20:38:45+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הרוביישוב, פולין",
+      "lat": 50.8068,
+      "lon": 23.8863
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12271709-09",
+    "title": "חילוץ פקידים אוקראינים שנפצעו במחוז חרסון",
+    "summary": "שני פקידי מנהל מנובה קחובקה שנפגעו מתקיפת כטב\"מים וארטילריה בבריסלב ב-24 בדצמבר חולצו לבית חולים לאחר שלושה ימים של מתקפות בלתי פוסקות.",
+    "axis": "חזית חרסון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T13:56:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T13:56:00+00:00",
+    "last_update_at": "2026-12-27T13:56:00+00:00",
+    "what_is_not_verified": "פרטי הפציעות ומצבם הנוכחי טרם הושלמו בבדיקות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069613/",
+      "published_at": "2026-12-27T13:56:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריסלב, מחוז חרסון, אוקראינה",
+      "lat": 46.8358,
+      "lon": 33.4167
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12271709-10",
+    "title": "השבתת תשתית חשמל ופגיעה בספינת משא על ידי כוחות רוסיה",
+    "summary": "צבא רוסיה פגע בתחנת משנה של חשמל בצפון-מערב אוקראינה ופגע בספינת משא שהובילה מטען צבאי לאוקראינה בים השחור סמוך לאודסה.",
+    "axis": "הים השחור ועורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T14:22:11+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T14:22:11+00:00",
+    "last_update_at": "2026-12-27T14:22:11+00:00",
+    "what_is_not_verified": "זהות הספינה ואופי המטען המדויק מבוססים על דיווח סוכנות הידיעות הרוסית ללא אישור אוקראיני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2241685",
+      "published_at": "2026-12-27T14:22:11+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12271709-11",
+    "title": "קשיים באספקת חלפים ותיקון מטוסי קרב עבור אוקראינה",
+    "summary": "שר ההגנה הבלגי הצהיר כי עיכובים בתיקון מטוסי F-16 עבור אוקראינה נובעים ממחסור עולמי בחלקי חילוף ובמנועים, והציע שימוש במאגרי מטוסים ישנים בארה\"ב.",
+    "axis": "סיוע צבאי ובינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T13:31:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T13:31:00+00:00",
+    "last_update_at": "2026-12-27T13:31:00+00:00",
+    "what_is_not_verified": "טרם אושר האם ארה\"ב תאשר שימוש בחלפים ממאגר המטוסים באריזונה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069611/",
+      "published_at": "2026-12-27T13:31:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12271709-12",
+    "title": "קידום החרמת נכסים רוסיים מוקפאים בבריטניה ואירופה",
+    "summary": "ראש ממשלת בריטניה הצהיר כי יפעל מול מנהיגי אירופה להעברת כספים ריבוניים רוסיים מוקפאים בהיקף 223 מיליארד ליש\"ט לידי אוקראינה לסיום המלחמה.",
+    "axis": "סנקציות וכלכלה בינלאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T12:44:01+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T12:44:01+00:00",
+    "last_update_at": "2026-12-27T12:44:01+00:00",
+    "what_is_not_verified": "הסכמת כלל מדינות אירופה למנגנון העברת הכספים אינה מובטחת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "published_at": "2026-12-27T12:44:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12271709-13",
+    "title": "סירוב סלובקיה להשתתף בהלוואות האיחוד האירופי לאוקראינה",
+    "summary": "ראש ממשלת סלובקיה הודיע כי ממשלתו לא תיקח חלק בהלוואות האיחוד האירופי לקייב, אותן תיאר כמענק שאינו ניתן להחזר.",
+    "axis": "סיוע צבאי ובינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T15:45:49+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T15:45:49+00:00",
+    "last_update_at": "2026-12-27T15:45:49+00:00",
+    "what_is_not_verified": "אין מידע נוסף על תגובת מוסדות האיחוד להחלטה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2241701",
+      "published_at": "2026-12-27T15:45:49+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12271709-14",
+    "title": "העלאת כוננות ופריסת כוחות של בלארוס בגבול עם אוקראינה",
+    "summary": "בלארוס העלתה את כוננות כוחות הביטחון שלה ופרסה כוחות פנים לאורך גבולותיה, לרבות הגבול עם אוקראינה.",
+    "axis": "בלארוס - גבול אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T15:43:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T15:43:00+00:00",
+    "last_update_at": "2026-12-27T15:43:00+00:00",
+    "what_is_not_verified": "המניעים המדויקים לפריסה אינם חד-משמעיים ומוגדרים כגורמים פנימיים בהערכת מומחים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199378-expert-comments-on-belarus-placing-security-forces-on-high-alert.html",
+      "published_at": "2026-12-27T15:43:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12271709-15",
+    "title": "סיום שלב בשימועי משפט פיצוץ נורד סטרים בגרמניה",
+    "summary": "קצין צבא אוקראיני לשעבר הנאשם במעורבות בפיצוץ צינורות הגז נורד סטרים השלים את דיוני המשפט שלו לשנת 2026 בגרמניה.",
+    "axis": "דיפלומטיה ומשפט בינלאומי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T16:45:51+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T16:45:51+00:00",
+    "last_update_at": "2026-12-27T16:45:51+00:00",
+    "what_is_not_verified": "טרם נקבע פסק דין או הכרעה סופית במשפט",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
+      "published_at": "2026-12-27T16:45:51+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות רוסיות על תקיפת ספינת משא שנשאה ציוד צבאי בים השחור",
+   "מספר הנפגעים המדויק בתקיפות בקייב בעקבות פערים בדיווחים השונים",
+   "כמות וסוג הנזק שנגרם לכל מתקן במפעל בבריאנסק מכל סוג טיל אוקראיני",
+   "סיבת הסטת הכטב\"ם הרוסי לפולין באמצעות לוחמה אלקטרונית",
+   "מעורבות רוסית רשמית בשרפות ובפיצוצים במפעלי תעשייה ומחסנים ברחבי אירופה"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0695,
+    "unit": "USD",
+    "change_pct": 0.16,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הכנסת טילים בליסטיים מתוצרת מקומית לשימוש מבצעי מלא להשגת עצמאות חימושית",
+     "פגיעה במפעלי ייצור אמצעי לחימה של רוסיה המספקים טילים לתקיפות באוקראינה",
+     "שיקום רשתות החשמל, המים והחימום שנפגעו בתקיפות בליסטיות"
+    ],
+    "inferred": [
+     "צמצום התלות בספקי נשק מערביים ובהגבלות שימוש בעומק שטח רוסיה",
+     "יצירת הרתעה ושיבוש שרשראות הייצור של טילים רוסיים מתקדמים"
+    ],
+    "forecast": [
+     "המשך והרחבת תקיפות עומק על מתקנים ביטחוניים ברוסיה באמצעות טילי סאפסאן ו-FP-7",
+     "מאמצים מוגברים להצטיידות בחלפים למטוסי קרב ולחיזוק מערכות הגנה אווירית"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "תקיפת מתקני אנרגיה, מטרות תשתית וספינות אספקה צבאית באוקראינה",
+     "פגיעה במאמצי הלחימה וההתעצמות של הכוחות האוקראיניים"
+    ],
+    "inferred": [
+     "הפעלת לחץ כבד על האוכלוסייה וההנהגה האוקראינית לקראת מועדי הפסקות האש הבאים",
+     "שחיקת מערכות ההגנה האווירית של אוקראינה באמצעות מטחי כטב\"מים וטילים המוניים"
+    ],
+    "forecast": [
+     "ביצוע מתקפות מסיביות נוספות לפני כניסת הפוגת השנה החדשה לתוקף",
+     "המשך תקיפת תשתיות חום וחשמל בערי אוקראינה לאורך עונת החורף"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+    "accessed_at": "2026-12-27T17:09:06+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
+    "accessed_at": "2026-12-27T17:09:06+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069611/",
+    "accessed_at": "2026-12-27T17:09:06+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2241701",
+    "accessed_at": "2026-12-27T17:09:06+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50762",
+    "accessed_at": "2026-12-27T17:09:06+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4199378-expert-comments-on-belarus-placing-security-forces-on-high-alert.html",
+    "accessed_at": "2026-12-27T17:09:06+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/rkd7scrbqx",
+    "accessed_at": "2026-12-27T17:09:06+00:00"
+   }
+  ]
+ }
+}
