@@ -2,7 +2,7 @@
 /* ============================================================
    פרסום הניתוח העמוק לערוץ הטלגרם — הודעה (או כמה, אם ארוך) לכל זירה.
    מקור: data/war/published.js (רק ניתוחים שאושרו ופורסמו באתר).
-   התוויות מחושבות ע"י reliability.js של האתר. כל ניתוח מתפרסם פעם אחת: data/war/telegram_deep_status.json.
+   בלי תוויות אימות (בקשת בעל האתר, 28/12/2026). כל ניתוח מתפרסם פעם אחת: data/war/telegram_deep_status.json.
 
    הרצה:  node tools/telegram_deep.js            (מפרסם)
           node tools/telegram_deep.js --dry-run  (רק מדפיס)
@@ -31,11 +31,10 @@ function loadSite() {
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const when = iso => { const d = new Date(iso); return isNaN(d) ? '' :
   d.toLocaleString('he-IL', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jerusalem', hour12: false }); };
-const ICON = { verified: '✅', initial: '🟡', shared_root: '🟠', disputed: '⚠️', assessment: '🔎', unverified: '⚪', retracted: '❌' };
 
 /* בלוקים של זירה אחת — כל בלוק נשאר שלם בתוך הודעה */
 function arenaBlocks(win, arena, a) {
-  const R = win.Reliability, C = win.DB.config;
+  const C = win.DB.config;
   const base = (C.brand.public_url || '').replace(/\/?$/, '/');
   const out = [];
   out.push('🔎 <b><u>ניתוח עומק · ' + esc(arena.name) + '</u></b>\n<i>' + esc(when(a.generated_at)) + ' · ' +
@@ -44,12 +43,7 @@ function arenaBlocks(win, arena, a) {
   if ((a.fronts || []).length) {
     out.push('<b>חזיתות</b>\n' + a.fronts.map(f => '▪️ <b>' + esc(f.name) + '</b> — ' + esc(f.status)).join('\n'));
   }
-  const evs = a.events.map(ev => {
-    const r = R.assess(ev) || {};
-    return (ICON[r.level] || '•') + ' <b>' + esc(ev.title) + '</b>' + (r.label ? ' <i>(' + esc(r.label) + ')</i>' : '') +
-           '\n' + esc(ev.summary) +
-           (ev.what_is_not_verified ? '\n<i>לא אומת: ' + esc(ev.what_is_not_verified) + '</i>' : '');
-  });
+  const evs = a.events.map(ev => '▪️ <b>' + esc(ev.title) + '</b>\n' + esc(ev.summary));
   evs.forEach((t, i) => out.push((i === 0 ? '<b>אירועים מרכזיים</b>\n' : '') + t));
   (a.strategic_goals || []).forEach((g, i) => {
     const part = (lbl, arr) => (arr || []).length ? '\n<u>' + lbl + ':</u> ' + arr.map(esc).join(' · ') : '';
@@ -61,9 +55,8 @@ function arenaBlocks(win, arena, a) {
       '📊 ' + esc(e.indicator || e.name || '') + (e.value != null ? ': ' + esc(e.value) + (e.unit ? ' ' + esc(e.unit) : '') : '') + (e.change_pct != null ? ' (' + (e.change_pct > 0 ? '+' : '') + esc(e.change_pct) + '%)' : '') +
       (e.note || e.description ? ' — ' + esc(e.note || e.description) : '')).join('\n'));
   }
-  if ((a.not_verified || []).length) out.push('<b>מה עדיין לא אומת</b>\n' + a.not_verified.map(x => '• ' + esc(x)).join('\n'));
   out.push('<a href="' + esc(base + '#arena=' + arena.id) + '">מקורות, מפה ופירוט מלא באתר ←</a>\n' +
-           '<i>נכתב בעזרת בינה מלאכותית ועלול לכלול טעויות. התוויות מחושבות לפי מספר המקורות ואינן אישור שהאירוע קרה.</i>' + '\n📢 להצטרפות לערוץ: @chadar_matzav');
+           '<i>נכתב בעזרת בינה מלאכותית ועלול לכלול טעויות.</i>' + '\n📢 להצטרפות לערוץ: @chadar_matzav');
   return out;
 }
 

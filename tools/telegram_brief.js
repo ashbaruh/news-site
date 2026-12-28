@@ -3,8 +3,6 @@
    פרסום עדכון הביניים לערוץ הטלגרם (t.me/chadar_matzav).
    רץ אחרי tools/war_brief.py ב-war-brief.yml.
 
-   - התווית (מאומת / דיווח ראשוני / אושר ע"י צה"ל...) מחושבת ע"י אותו קוד של האתר
-     (assets/js/reliability.js) — לא מחושבת מחדש כאן, כדי שהערוץ והאתר לא יסתרו זה את זה.
    - רק כותרות בניסוח מקורי + קישור לזירה באתר. לא מעתיקים טקסט ממקורות.
    - כל עדכון (slot) מתפרסם פעם אחת בלבד: data/war/telegram_status.json.
    - אין מפתחות (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID ב-GitHub Secrets) — לא קורה כלום.
@@ -143,13 +141,12 @@ function hhmm(iso) {
   return isNaN(d) ? '' : d.toLocaleTimeString('he-IL', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jerusalem', hour12: false });
 }
 
-const ICON = { verified: '✅', initial: '🟡', shared_root: '🟠', disputed: '⚠️', assessment: '🔎', unverified: '⚪', retracted: '❌' };
-
-/* בונה את ההודעות: הודעה נפרדת לכל זירה — כותרת, תקציר מלא, מה לא אומת, מספר מקורות ושעה.
+/* בונה את ההודעות: הודעה נפרדת לכל זירה — כותרת, תקציר מלא ושעה.
+   (28/12/2026: בעל האתר ביקש להוריד מטלגרם את תוויות האימות ו"לא אומת". באתר הן נשארות.)
    (18/11/2026: בעל האתר ביקש ידיעות גדולות וברורות יותר — במקום כותרות בלבד בהודעה אחת.)
    שורת השווקים והכיתוב התחתון — בהודעה האחרונה. מחזיר null אם אין מה לפרסם. */
 function buildMessages(win, now, markets) {
-  const C = win.DB.config, R = win.Reliability, b = win.DB.war_brief;
+  const C = win.DB.config, b = win.DB.war_brief;
   if (!b || !b.arenas) return null;
   const gen = new Date(b.generated_at).getTime();
   if (!(gen > 0) || now - gen > MAX_AGE_H * 3600000) return null;
@@ -161,13 +158,10 @@ function buildMessages(win, now, markets) {
     const a = b.arenas[arena.id];
     if (!a || !Array.isArray(a.events) || !a.events.length) continue;
     const evs = a.events.slice(0, PER_ARENA).map((ev, i) => {
-      const r = R.assess(ev) || {};
-      const n = new Set((ev.reports || []).map(x => x.source_id)).size;
-      const meta = [r.label, n ? n + (n === 1 ? ' מקור' : ' מקורות') : '', hhmm(ev.last_update_at || ev.first_reported_at)].filter(Boolean).join(' · ');
-      return (ICON[r.level] || '•') + ' <b>' + (i + 1) + '. ' + esc(ev.title) + '</b>' +
+      const at = hhmm(ev.last_update_at || ev.first_reported_at);
+      return '▪️ <b>' + (i + 1) + '. ' + esc(ev.title) + '</b>' +
              (ev.summary ? '\n<blockquote>' + esc(ev.summary) + '</blockquote>' : '\n') +
-             (ev.what_is_not_verified && !/^לא צוין/.test(ev.what_is_not_verified.trim()) ? '❔ <i>לא אומת: ' + esc(ev.what_is_not_verified) + '</i>\n' : '') +
-             (meta ? '<i>' + esc(meta) + '</i>' : '');
+             (at ? '<i>' + esc(at) + '</i>' : '');
     });
     let t = '⚡ <b>' + esc(C.brand.site_name) + ' · עדכון ' + time + '</b>\n' +
             '🔹 <b><u>' + esc(arena.name) + '</u></b>\n\n' + evs.join('\n\n') +
@@ -177,7 +171,7 @@ function buildMessages(win, now, markets) {
     texts.push(t);
   }
   if (!texts.length) return null;
-  const foot = '<i>נכתב בעזרת בינה מלאכותית ועלול לכלול טעויות. התווית מחושבת לפי מספר המקורות, ואינה אישור שהאירוע קרה.</i>' + '\n📢 להצטרפות לערוץ: @chadar_matzav';
+  const foot = '<i>נכתב בעזרת בינה מלאכותית ועלול לכלול טעויות.</i>' + '\n📢 להצטרפות לערוץ: @chadar_matzav';
   const tail = (markets ? markets + '\n\n' : '') + foot;
   const last = texts[texts.length - 1] + '\n\n' + tail;
   if (last.length <= TG_LIMIT) texts[texts.length - 1] = last; else texts.push(tail);
