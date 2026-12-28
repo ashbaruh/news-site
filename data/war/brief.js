@@ -1,83 +1,66 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-28T12:00:00+02:00",
- "generated_at": "2026-12-28T09:40:24+00:00",
- "model": "gemini-3.8-flash",
+ "slot": "2026-12-28T18:00:00+02:00",
+ "generated_at": "2026-12-28T15:40:30+00:00",
+ "model": "gemini-3.7-flash",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12280940-01",
-     "title": "שלוש מכליות נפט עלו באש ממזרח למצר הורמוז",
-     "summary": "חיל הים של איראן הודיע כי שלוש מכליות נפט עלו באש לאחר שפגעו במוקשים ימיים ממזרח למצר הורמוז.",
-     "axis": "עימות ימי במפרץ",
+     "id": "IRAN-12281540-01",
+     "title": "פיצוצים במכליות נפט במצר הורמוז",
+     "summary": "משמרות המהפכה של איראן דיווחו על פיצוצים ושריפות בשתי מכליות נפט נוספות שניסו לשוט בנתיבים לא מורשים במצר הורמוז.",
+     "axis": "עימות ימי במצר הורמוז",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-28T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-28T06:50:13+00:00",
-     "last_update_at": "2026-12-28T06:50:13+00:00",
-     "what_is_not_verified": "הפרטים מעבר להודעת חיל הים האיראני אינם מאומתים באופן בלתי תלוי.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_irna",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86361166/Three-oil-tankers-catch-fire-after-striking-naval-mines-east",
-       "published_at": "2026-12-28T06:50:13+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "IRAN-12280940-02",
-     "title": "איראן: שיחות ישירות עם ארה\"ב חסרות משמעות ללא הסרת המצור והסנקציות",
-     "summary": "דובר משרד החוץ של איראן הצהיר כי משא ומתן ישיר עם ארצות הברית אינו בעל משמעות אלא אם תטופל סוגיית הסנקציות והמצור הכלכלי.",
-     "axis": "משא ומתן וסנקציות מול ארה\"ב",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-28T08:19:28+00:00",
+     "occurred_at": "2026-12-28T12:42:58+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-28T08:19:28+00:00",
-     "last_update_at": "2026-12-28T08:32:11+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-28T12:42:58+00:00",
+     "last_update_at": "2026-12-28T13:00:10+00:00",
+     "what_is_not_verified": "זהות המכליות, סיבת הפיצוצים המדויקת ומידת הנזק או הנפגעים אינם מפורטים.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_irna",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://en.irna.ir/news/86361337/Direct-talks-with-US-meaningless-without-addressing-sanctions",
-       "published_at": "2026-12-28T08:32:11+00:00"
+       "source_id": "src_mee",
+       "source_root_id": "fh_03cb28a67c163bb8",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-explode-near-oman-strait-hormuz-irgc",
+       "published_at": "2026-12-28T13:00:10+00:00"
       },
       {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22155777",
-       "published_at": "2026-12-28T08:19:28+00:00"
+       "source_id": "src_irna",
+       "source_root_id": "fh_03cb28a67c163bb8",
+       "url": "https://en.irna.ir/news/86361597/Two-more-offending-tankers-catch-fire-in-Strait-of-Hormuz",
+       "published_at": "2026-12-28T12:42:58+00:00"
       }
      ],
-     "places": []
+     "places": [
+      {
+       "name": "ח'סב, עומאן",
+       "lat": 26.1841,
+       "lon": 56.247
+      }
+     ]
     },
     {
-     "id": "IRAN-12280940-03",
-     "title": "איראן חתכה בחצי את תעבורת הרכבות עקב המצור הימי האמריקאי",
-     "summary": "גורם סחר איראני בכיר מסר כי תעבורת המטענים ברכבות המעבר במדינה צומצמה בחצי כדי לפנות קיבולת עבור יבוא ויצוא מקומיים בשל שיבושי המצור הימי האמריקאי.",
-     "axis": "המצור הימי והכלכלי מול ארה\"ב",
+     "id": "IRAN-12281540-02",
+     "title": "דחיית הצעה אמריקאית לשיחות ישירות",
+     "summary": "ההנהגה האיראנית דחתה מכתב אמריקאי שקרא לשיחות ישירות והגדירה אותו כתעמולה שמטרתה להכשיר מתקפה נוספת נגד המדינה.",
+     "axis": "יחסי איראן-ארה\"ב",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-27T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-28T07:32:46+00:00",
-     "last_update_at": "2026-12-28T07:32:46+00:00",
-     "what_is_not_verified": "מידת הפגיעה המדויקת בנפח הסחר אינה מאומתת ממקור בלתי תלוי.",
+     "occurred_at": "2026-12-28T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-28T12:06:48+00:00",
+     "last_update_at": "2026-12-28T12:06:48+00:00",
+     "what_is_not_verified": "תוכן המכתב המלא והמועד המדויק של שליחתו לא אומתו באופן בלתי תלוי.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_iranintl",
+       "source_id": "src_guardian",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.iranintl.com/en/202612286454",
-       "published_at": "2026-12-28T07:32:46+00:00"
+       "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+       "published_at": "2026-12-28T12:06:48+00:00"
       }
      ],
      "places": []
@@ -87,95 +70,71 @@ window.DB.war_brief = {
   "north": {
    "events": [
     {
-     "id": "NORTH-12280940-01",
-     "title": "סדרת פיצוצים בדאחיה בביירות בעקבות שריפה במפעל",
-     "summary": "פיצוצים עזים נשמעו ברובע הדאחיה בביירות, כאשר לפי הודעת חיזבאללה מדובר בשריפה ובריאקציה כימית במפעל נעליים ללא נפגעים, בעוד גורם ביטחוני מקומי טען כי הרקע אחר.",
-     "axis": "הזירה הפנים-לבנונית והלחימה",
+     "id": "NORTH-12281540-01",
+     "title": "הרוגים בפיצוצים במחסן אמל\"ח בביירות",
+     "summary": "ארבעה פעילי חיזבאללה נהרגו בסדרת פיצוצים במחסן אמל\"ח בדאחייה, בעוד צה\"ל וחיזבאללה הכחישו מעורבות ישראלית באירוע.",
+     "axis": "הגזרה הלבנונית",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-28T01:20:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-28T03:33:01+00:00",
-     "last_update_at": "2026-12-28T08:34:25+00:00",
-     "what_is_not_verified": "הגורם הוודאי לפיצוץ שנוי במחלוקת בין גרסת חיזבאללה על מפעל נעליים לבין טענות על אחסון אמצעי לחימה.",
+     "first_reported_at": "2026-12-28T12:44:44+00:00",
+     "last_update_at": "2026-12-28T15:02:48+00:00",
+     "what_is_not_verified": "סיבת הפיצוצים המדויקת שנויה במחלוקת בין טענה לשריפה לבין חשד למבצע ביטחוני.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_tg_lelotsenzura",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/136009",
-       "published_at": "2026-12-28T06:21:24+00:00"
+       "url": "https://t.me/lelotsenzura/95506",
+       "published_at": "2026-12-28T15:02:48+00:00"
       },
       {
-       "source_id": "src_almanar",
+       "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
-       "url": "https://english.almanar.com.lb/article/168692/",
-       "published_at": "2026-12-28T07:54:48+00:00"
+       "url": "https://www.al-monitor.com/originals/2026/12/israel-military-denies-strikes-caused-large-fire-near-beirut",
+       "published_at": "2026-12-28T13:46:29+00:00"
       },
       {
-       "source_id": "src_france24",
+       "source_id": "src_almonitor",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
-       "published_at": "2026-12-28T03:33:01+00:00"
-      },
-      {
-       "source_id": "src_israelhayom",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22155867",
-       "published_at": "2026-12-28T08:34:25+00:00"
+       "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-denies-israeli-role-or-any-foul-play-explosions-what-know",
+       "published_at": "2026-12-28T12:44:44+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "NORTH-12280940-02",
-     "title": "תקיפה ישראלית במהלך שידור חי במזרח לבנון",
-     "summary": "תקיפה אווירית ישראלית פגעה במבנה בעיירה נבי שית שבמזרח לבנון וקטעה דיווח טלוויזיוני ששודר בשידור חי.",
-     "axis": "הלחימה בלבנון",
+     "id": "NORTH-12281540-02",
+     "title": "חידוש טיסות ישירות בין מצרים לסוריה",
+     "summary": "מצרים וסוריה חידשו את הטיסות הישירות בין קהיר לדמשק, כחלק מחיזוק הקשרים הכלכליים והשתתפות בשיקום סוריה.",
+     "axis": "סוריה ויחסים אזוריים",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-28T07:12:14+00:00",
+     "occurred_at": "2026-12-28T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-28T07:12:14+00:00",
-     "last_update_at": "2026-12-28T07:12:14+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-28T14:17:12+00:00",
+     "last_update_at": "2026-12-28T14:17:12+00:00",
+     "what_is_not_verified": "היקף העסקאות וההסכמים הכלכליים בפועל טרם פורט.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
+       "source_id": "src_newarab",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
-       "published_at": "2026-12-28T07:12:14+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12280940-03",
-     "title": "ביקור שר החוץ המצרי בסוריה לראשונה מאז נפילת שלטון אסד",
-     "summary": "שר החוץ של מצרים הגיע לביקור רשמי בסוריה בראש משלחת כלכלית במטרה לחזק את שיתוף הפעולה הבילטרלי.",
-     "axis": "יחסי החוץ של סוריה",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-28T08:48:43+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-28T08:48:43+00:00",
-     "last_update_at": "2026-12-28T08:48:43+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_anadolu",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.aa.com.tr/en/middle-east/egyptian-foreign-minister-arrives-in-syria-on-1st-visit-since-assad-regime-s-fall/4173125",
-       "published_at": "2026-12-28T08:48:43+00:00"
+       "url": "https://www.newarab.com/news/egypt-and-syria-resume-direct-flights-eye-reconstruction-deals",
+       "published_at": "2026-12-28T14:17:12+00:00"
       }
      ],
      "places": [
       {
-       "name": "סוריה",
+       "name": "דמשק, סוריה",
        "lat": 33.5131,
        "lon": 36.3096
+      },
+      {
+       "name": "קהיר, מצרים",
+       "lat": 30.0444,
+       "lon": 31.2357
       }
      ]
     }
@@ -184,44 +143,33 @@ window.DB.war_brief = {
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12280940-01",
-     "title": "מתקפת כטב\"מים אוקראינית ברוסטוב על הדון ובמפעל תעופה בסמולנסק",
-     "summary": "רחפנים אוקראיניים תקפו יעדים בכמה מחוזות ברוסיה, פצעו שישה בני אדם ברוסטוב על הדון וגרמו נזק למבנים, לצד דיווחים על פגיעה במפעל תעופה צבאי בסמולנסק.",
+     "id": "UKRAINE-12281540-01",
+     "title": "תקיפה אוקראינית במפעל טילים ברוסיה",
+     "summary": "כוחות הביטחון של אוקראינה פגעו במפעל התעופה בסמולנסק המייצר טילים המשמשים לתקיפות נגד אוקראינה.",
      "axis": "תקיפות בעומק רוסיה",
      "claim_type": "incident",
      "lifecycle": "active",
      "occurred_at": "2026-12-28T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-28T07:33:17+00:00",
-     "last_update_at": "2026-12-28T08:59:35+00:00",
-     "what_is_not_verified": "היקף הנזק במפעל התעופה בסמולנסק לא אומת באופן עצמאי.",
+     "first_reported_at": "2026-12-28T14:42:00+00:00",
+     "last_update_at": "2026-12-28T15:32:00+00:00",
+     "what_is_not_verified": "היקף הנזק המדויק שנגרם למפעל התעופה אינו מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_meduza",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
-       "published_at": "2026-12-28T08:59:35+00:00"
-      },
-      {
        "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4199479-russia-reports-attack-on-smolensk-aviation-plant.html",
-       "published_at": "2026-12-28T08:00:00+00:00"
+       "source_root_id": "fh_11925a1ff333afb3",
+       "url": "https://www.ukrinform.net/rubric-ato/4199653-general-staff-confirms-strike-on-smolensk-aircraft-factory-producing-missiles-used-to-attack-ukraine.html",
+       "published_at": "2026-12-28T15:32:00+00:00"
       },
       {
-       "source_id": "src_tass",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://tass.com/politics/2241889",
-       "published_at": "2026-12-28T07:33:17+00:00"
+       "source_id": "src_pravda_ua",
+       "source_root_id": "fh_11925a1ff333afb3",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069767/",
+       "published_at": "2026-12-28T14:42:00+00:00"
       }
      ],
      "places": [
-      {
-       "name": "רוסטוב על הדון, רוסיה",
-       "lat": 47.261,
-       "lon": 39.7249
-      },
       {
        "name": "סמולנסק, רוסיה",
        "lat": 54.7814,
@@ -230,61 +178,102 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "UKRAINE-12280940-02",
-     "title": "תקיפת כטב\"ם רוסית על תשתית רכבת במחוז ז'יטומיר",
-     "summary": "כטב\"ם רוסי פגע במתקן תשתית תחבורה ורכבת במחוז ז'יטומיר באוקראינה, הרג עובד רכבת אחד ופצע אדם נוסף.",
-     "axis": "תקיפות על תשתיות באוקראינה",
-     "claim_type": "incident",
+     "id": "UKRAINE-12281540-02",
+     "title": "הודאת רוסיה בחדירת טיל למרחב האווירי של פינלנד",
+     "summary": "נשיא רוסיה הודה בפני נשיא פינלנד כי טיל שחדר למרחב האווירי הפיני ב-23 בדצמבר היה רוסי ונבע מתקלה טכנית.",
+     "axis": "רוסיה ומדינות אירופה",
+     "claim_type": "statement",
      "lifecycle": "active",
      "occurred_at": "2026-12-28T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-28T07:20:00+00:00",
-     "last_update_at": "2026-12-28T07:20:00+00:00",
-     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "first_reported_at": "2026-12-28T15:18:45+00:00",
+     "last_update_at": "2026-12-28T15:18:45+00:00",
+     "what_is_not_verified": "אין אימות עצמאי לפרטי השיחה מעבר להודעת לשכת נשיא פינלנד.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_pravda_ua",
+       "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069689/",
-       "published_at": "2026-12-28T07:20:00+00:00"
+       "url": "https://t.me/alexmehacarmel/50811",
+       "published_at": "2026-12-28T15:18:45+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "UKRAINE-12280940-03",
-     "title": "יירוט 165 כטב\"מים רוסיים במתקפה נרחבת על אוקראינה",
-     "summary": "חיל האוויר של אוקראינה יירט 165 מתוך 197 רחפנים ששיגרו הכוחות הרוסיים, כאשר תקיפות נוספות פגעו גם במתקן אנרגיה במחוז אודסה.",
-     "axis": "תקיפות אוויריות והגנה אווירית",
-     "claim_type": "incident",
+     "id": "UKRAINE-12281540-03",
+     "title": "אזהרה אוקראינית מפני מתקפה רוסית נרחבת",
+     "summary": "אוקראינה הזהירה רשמית את שותפותיה הבינלאומיות כי רוסיה נערכת למתקפה מסיבית חדשה וקראה לנזוף בשגרירי רוסיה.",
+     "axis": "העימות הצבאי והמדיני",
+     "claim_type": "statement",
      "lifecycle": "active",
      "occurred_at": "2026-12-28T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-28T07:18:00+00:00",
-     "last_update_at": "2026-12-28T08:39:00+00:00",
-     "what_is_not_verified": "נתוני היירוט מבוססים על דיווחי צבא אוקראינה בלבד.",
+     "first_reported_at": "2026-12-28T14:17:15+00:00",
+     "last_update_at": "2026-12-28T14:31:00+00:00",
+     "what_is_not_verified": "מועד וטיב המתקפה המתוכננת לא פורטו מעבר להתרעה המודיעינית.",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_ukrinform",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4199494-russian-attack-damages-energy-facility-in-odesa-region.html",
-       "published_at": "2026-12-28T08:39:00+00:00"
+       "url": "https://www.ukrinform.net/rubric-polytics/4199628-ukraine-officially-warns-partners-that-russia-is-preparing-new-largescale-attack.html",
+       "published_at": "2026-12-28T14:31:00+00:00"
       },
       {
-       "source_id": "src_ukrinform",
+       "source_id": "src_kyivind",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html",
-       "published_at": "2026-12-28T07:18:00+00:00"
+       "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+       "published_at": "2026-12-28T14:17:15+00:00"
       }
      ],
      "places": []
     }
    ]
+  },
+  "yemen": {
+   "events": [
+    {
+     "id": "YEMEN-12281540-01",
+     "title": "התקדמות כוחות ממשלת תימן והפצצת עמדות חות'ים",
+     "summary": "ממשלת תימן דיווחה על תקיפת עמדות של החות'ים במחוזות תעז, לחג' ומאריב במסגרת קרבות עזים והתקדמות כוחותיה.",
+     "axis": "הלחימה הפנימית בתימן",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-28T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-28T14:40:10+00:00",
+     "last_update_at": "2026-12-28T14:40:10+00:00",
+     "what_is_not_verified": "מספר הנפגעים ומידת ההתקדמות המדויקת בשטח לא אומתו באופן בלתי תלוי.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_aljazeera",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
+       "published_at": "2026-12-28T14:40:10+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "תעז, תימן",
+       "lat": 13.5752,
+       "lon": 44.0215
+      },
+      {
+       "name": "לחג', תימן",
+       "lat": 13.0578,
+       "lon": 44.8836
+      },
+      {
+       "name": "מאריב, תימן",
+       "lat": 15.4579,
+       "lon": 45.323
+      }
+     ]
+    }
+   ]
   }
  },
- "skipped": {
-  "yemen": "אין ידיעות"
- }
+ "skipped": {}
 };
