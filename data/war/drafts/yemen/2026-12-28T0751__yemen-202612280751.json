@@ -1,0 +1,277 @@
+{
+ "status": "draft",
+ "received_sha256_12": "936b3571c0ce",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "verified": 1,
+   "shared_root": 2,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-28T07:51:01+00:00",
+  "window": {
+   "from": "2026-12-27T07:51:01+00:00",
+   "to": "2026-12-28T07:51:01+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "yemen-202612280751"
+  },
+  "summary": "הלחימה בתימן מתמקדת במחוז תעז ובסביבתו, שם החות'ים מקדמים פעילות צבאית והתקדמות קרקעית לצד שיגור טילים וכטב\"מים, מול תקיפות נגדיות של הקואליציה בהובלת סעודיה. במקביל, החות'ים ממשיכים לבצע התקפות שיטטות ושיגורי כטב\"מים וטילים לעבר שטח סעודיה, כולל פגיעה בתשתיות אנרגיה בג'דה.",
+  "fronts": [
+   {
+    "name": "חזתי תימן ותעז",
+    "status": "פעיל, כולל קרבות קרקעיים, תקיפות אוויריות ושיגורי טילים."
+   },
+   {
+    "name": "חזית סעודיה והים האדום",
+    "status": "פעיל, כולל יירוט כטב\"מים וטילים לעבר יעדים בסעודיה ותקיפות ימיות."
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12280751-01",
+    "title": "יירוט רחפנים חות'ים ששוגרו לעבר סעודיה",
+    "summary": "הקואליציה בהובלת סעודיה דיווחה כי יירו והשמידו שלושה רחפנים ששוגרו לעבר ממלכת סעודיה, כולל יעד אחד שכוונה לעבר ריאד ושניים לאזורים המערביים.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T23:12:51+00:00",
+    "last_update_at": "2026-12-28T07:22:38+00:00",
+    "what_is_not_verified": "הטענות על עצם השיגור והיירוט מצד החות'ים לא אומתו באופן עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_c15faed3c30973cf",
+      "url": "https://www.newarab.com/news/blast-beirut-factory-triggers-concerns-tankers-hit-hormuz",
+      "published_at": "2026-12-28T07:22:38+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_c15faed3c30973cf",
+      "url": "https://www.sabanew.net/viewstory/158463",
+      "published_at": "2026-12-27T23:42:25+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_e7c2115525ece302",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched",
+      "published_at": "2026-12-27T23:12:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12280751-02",
+    "title": "פגיעת טילים וכטב\"מים בתעז וחילופי האשמות לגבי פגיעה בשוק",
+    "summary": "החות'ים שיגרו טילים וכטב\"מים לעבר העיר תעז, ונרשמו חילופי האשמות בין החות'ים הטוענים לתקיפה סעודית שהרגה אזרחים בשוק, לבין כוחות הממשלה שטוענים שטיל חות'י פגע באתר.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T16:09:40+00:00",
+    "last_update_at": "2026-12-27T19:41:22+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק וזהות אלגורם האחראי הישיר לפגיעה בשוק בתעז אינם מאומתים באופן חד-משמעי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
+      "published_at": "2026-12-27T19:41:22+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-launch-14-ballistic-missiles-drones-towards-taiz-city-report",
+      "published_at": "2026-12-27T19:04:09+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-say-18-killed-strike-taiz-yemen-govt-denies-blame",
+      "published_at": "2026-12-27T18:48:59+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158458",
+      "published_at": "2026-12-27T16:47:07+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike",
+      "published_at": "2026-12-27T16:46:31+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
+      "published_at": "2026-12-27T16:09:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12280751-03",
+    "title": "פגיעה בתחנת כוח בנמל התעופה או בנמל ג'דה בסעודיה",
+    "summary": "דובר הקואליציה בהובלת סעודיה דיווח ששנפגע שנאי בתחנת העברת חשמל בעיר ג'דה כתוצאה מהתקפה מצד המיליציה החות'ית.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T14:10:05+00:00",
+    "last_update_at": "2026-12-27T15:12:21+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק לא אומת בידי גורם ניטרלי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_1875af2b5322de7c",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia",
+      "published_at": "2026-12-27T15:12:21+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_1875af2b5322de7c",
+      "url": "https://www.sabanew.net/viewstory/158439",
+      "published_at": "2026-12-27T14:10:05+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'דה, סעודיה",
+      "lat": 21.5504,
+      "lon": 39.1742
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12280751-04",
+    "title": "תקיפת כלי שיט בים האדום על ידי הקואליציה בהובלת סעודיה",
+    "summary": "הקואליציה בהובלת סעודיה תקפה ארבעה כלי שיט שהואשמו בהברחת אספקה לחות'ים דרך נמל ראס עיסא בים האדום.",
+    "axis": "תימן והחות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T18:21:24+00:00",
+    "last_update_at": "2026-12-27T18:21:24+00:00",
+    "what_is_not_verified": "פרטי הנזק המדויקים לכלי השיט אינם מאומתים במלואם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_gcaptain",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+      "published_at": "2026-12-27T18:21:24+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ראס עיסא, תימן",
+      "lat": 15.1885,
+      "lon": 42.6625
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים המדויק בתקיפה על השוק בתעז והשאלה מי אחראי לה ישירות.",
+   "היקף הנזק המלא בתחנת הכוח בנמל ג'דה."
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "הגנה נגד תקיפות הקואליציה"
+    ],
+    "inferred": [
+     "הגברת הלחץ הצבאי במחוז תעז להשגת שליטה אסטרטגית",
+     "פגיעה בתשתיות חיוניות בסעודיה להפעלת לחץ מדיני וכלכלי"
+    ],
+    "forecast": [
+     "המשך ניסיונות התקדמות קרקעית בתעז ושיגור אמצעי לחימה לעבר סעודיה"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה",
+    "declared": [
+     "מניעת הברחות אספקה לחות'ים"
+    ],
+    "inferred": [
+     "בלימת ההתקדמות של החות'ים בתעז והגנה על תשתיות הממלכה"
+    ],
+    "forecast": [
+     "המשך התקיפות האוויריות והימיות נגד יעדים חות'יים ונמלים המשמשים להם"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike",
+    "accessed_at": "2026-12-28T07:51:01+00:00"
+   },
+   {
+    "source_id": "src_gcaptain",
+    "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+    "accessed_at": "2026-12-28T07:51:01+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia",
+    "accessed_at": "2026-12-28T07:51:01+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/houthis-say-18-killed-strike-taiz-yemen-govt-denies-blame",
+    "accessed_at": "2026-12-28T07:51:01+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158439",
+    "accessed_at": "2026-12-28T07:51:01+00:00"
+   }
+  ]
+ }
+}

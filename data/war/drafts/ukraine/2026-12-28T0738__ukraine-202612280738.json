@@ -1,0 +1,464 @@
+{
+ "status": "draft",
+ "received_sha256_12": "2f074d6f0ccd",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 6,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-28T07:38:05+00:00",
+  "window": {
+   "from": "2026-12-27T07:38:05+00:00",
+   "to": "2026-12-28T07:38:05+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612280738"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה מאופיינת בהסלמה הדדית בתקיפות ארוכות טווח על תשתיות ומטרות צבאיות בעורף שתי המדינות. צבא רוסיה מפעיל גלי כטב\"מים וטילים מסיביים נגד ערים ותשתיות אוקראיניות, תוך זליגת חימושים למרחב האווירי של מדינות שכנות במזרח אירופה. במקביל, אוקראינה הרחיבה את יכולת התקיפה בעומק רוסיה באמצעות ייצור עצמאי של טילים בליסטיים וכטב\"מים, בעוד בזירה הדיפלומטית נמשכת מחלוקת באירופה סביב המשך מימון המלחמה.",
+  "fronts": [
+   {
+    "name": "חזית האוויר ועומק אוקראינה",
+    "status": "מתקפות כטב\"מים וטילים רוסיות אינטנסיביות על קייב, מיקולאייב, זפוריז'יה וקובל"
+   },
+   {
+    "name": "חזית עומק רוסיה",
+    "status": "פגיעות אוקראיניות במפעלי תעשייה ביטחונית ובמתקנים בבריאנסק, סמולנסק ורוסטוב"
+   },
+   {
+    "name": "המרחב האווירי של מזרח נאט\"ו ומולדובה",
+    "status": "חדירות של כטב\"מים וטילי שיוט לפולין, מולדובה ופינלנד המעלות את המתיחות הביטחונית"
+   },
+   {
+    "name": "חזית הקרקע בדרום ובמזרח (זפוריז'יה ודונצק)",
+    "status": "לחימה מקומית, חילופי אש, שימוש ברחפנים לפינוי נפגעים והפגזות ארטילריות"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12280738-01",
+    "title": "מתקפת כטב\"מים רוסית נרחבת על אוקראינה ופגיעות בקייב ובאזורים נוספים",
+    "summary": "צבא רוסיה שיגר 197 כטב\"מים מדגמים שונים אל שטח אוקראינה. מערכות ההגנה האווירית יירטו 165 מהם, אך נרשמו פגיעות ב-15 מוקדים, כולל שריפות ונזק למבנים ברובע דניפרו שבקייב.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T05:02:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-28T05:02:00+00:00",
+    "last_update_at": "2026-12-28T07:18:00+00:00",
+    "what_is_not_verified": "היקף הנזקים המלא באתרים שנפגעו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html",
+      "published_at": "2026-12-28T07:18:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069685/",
+      "published_at": "2026-12-28T06:21:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/",
+      "published_at": "2026-12-28T06:06:52+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199446-drone-attack-damages-buildings-in-kyivs-dnipro-district.html",
+      "published_at": "2026-12-28T05:02:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12280738-02",
+    "title": "מתקפת כטב\"מים אוקראינית על מחוז רוסטוב שברוסיה",
+    "summary": "כוחות אוקראינה שיגרו מתקפת כטב\"מים נרחבת על מחוז רוסטוב ועל רוסטוב על הדון, שבעקבותיה נפצעו שישה אזרחים, מתוכם חמישה פונו לאשפוז, וכ-20 כטב\"מים יורטו במחוז.",
+    "axis": "עורף רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T06:40:06+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T06:40:06+00:00",
+    "last_update_at": "2026-12-28T07:33:17+00:00",
+    "what_is_not_verified": "המספר המדויק של כטב\"מים שפגעו מול אלו שיורטו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2241889",
+      "published_at": "2026-12-28T07:33:17+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/emergencies/2241849",
+      "published_at": "2026-12-28T06:40:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "רוסטוב על הדון, רוסיה",
+      "lat": 47.261,
+      "lon": 39.7249
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12280738-03",
+    "title": "תקיפת מפעל תעופה בסמולנסק שברוסיה בטילים אוקראיניים",
+    "summary": "שריפה נרחבת פרצה במפעל לייצור מטוסים וטילים בסמולנסק בעקבות פגיעת טיל בליסטי אוקראיני, לפי ערוצי ניטור ומקורות מקומיים.",
+    "axis": "עורף רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T21:54:32+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T21:54:32+00:00",
+    "last_update_at": "2026-12-28T00:00:23+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק למפעל וסוג הטיל שפגע",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
+      "published_at": "2026-12-28T00:00:23+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069660/",
+      "published_at": "2026-12-27T22:18:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50790",
+      "published_at": "2026-12-27T21:54:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סמולנסק, רוסיה",
+      "lat": 54.7814,
+      "lon": 32.0461
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12280738-04",
+    "title": "תקיפה אוקראינית על מפעל אלקטרוניקה צבאית במחוז בריאנסק",
+    "summary": "נשיא אוקראינה אישר כי כוחותיו פגעו במפעל אלקטרודטאל במחוז בריאנסק תוך שימוש בלעדי בטילים מתוצרת אוקראינית, בהם טילי שיוט וטילים בליסטיים מדגם סאפסאן.",
+    "axis": "עורף רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T13:33:57+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T13:33:57+00:00",
+    "last_update_at": "2026-12-28T02:12:43+00:00",
+    "what_is_not_verified": "מספר הטילים המדויק שפגעו והנזק שנגרם לכל מתקן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+      "published_at": "2026-12-28T02:12:43+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T23:05:52+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50776",
+      "published_at": "2026-12-27T13:33:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קראצ'ב, מחוז בריאנסק, רוסיה",
+      "lat": 53.1222,
+      "lon": 34.9826
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12280738-05",
+    "title": "תקיפות רוסיות קטלניות על מטרות אזרחיות ותשתיות בזפוריז'יה, מיקולאייב וווהלין",
+    "summary": "תקיפות רוסיות גבו חיי אדם: שלושה הרוגים בזפוריז'יה כתוצאה מפגיעה ברובע מגורים, שתי נשים נהרגו במתקפת כטב\"מים במיקולאייב, ואדם אחד נהרג במחוז ווהלין הסמוך לגבול פולין.",
+    "axis": "דרום ומערב אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T20:08:10+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T20:08:10+00:00",
+    "last_update_at": "2026-12-28T06:06:00+00:00",
+    "what_is_not_verified": "מספר הלכודים תחת ההריסות בזפוריז'יה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199454-death-toll-from-russian-strike-on-zaporizhzhia-rises-to-three.html",
+      "published_at": "2026-12-28T06:06:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199447-russian-strike-on-zaporizhzhia-house-kills-woman-people-may-be-trapped-under-rubble.html",
+      "published_at": "2026-12-28T05:36:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069658/",
+      "published_at": "2026-12-27T21:28:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russia-attacks-volyn-oblast-in-western-ukraine-killing-1-injuring-1/",
+      "published_at": "2026-12-27T20:08:10+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     },
+     {
+      "name": "מיקולאייב, אוקראינה",
+      "lat": 46.9759,
+      "lon": 31.994
+     },
+     {
+      "name": "קובל, אוקראינה",
+      "lat": 51.2121,
+      "lon": 24.7089
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12280738-06",
+    "title": "זליגת חימושים וחדירת כטב\"מים וטילים רוסיים למרחב האווירי של מדינות אירופה",
+    "summary": "כטב\"ם סילוני רוסי התרסק במחוז לובלין שבפולין, כטב\"מים חדרו למרחב האווירי של מולדובה, ופינלנד אישרה כי יירטה טיל שיוט רוסי מדגם חא-101 בשטחה.",
+    "axis": "גבולות מזרח אירופה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T21:22:06+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T21:22:06+00:00",
+    "last_update_at": "2026-12-28T06:12:00+00:00",
+    "what_is_not_verified": "סוג חומר הנפץ וכמותו בטיל שיורט בפינלנד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069684/",
+      "published_at": "2026-12-28T06:12:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+      "published_at": "2026-12-28T02:12:43+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/",
+      "published_at": "2026-12-27T21:22:06+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12280738-07",
+    "title": "ראש ממשלת סלובקיה מתנגד להלוואות אירופיות לאוקראינה ומבקר את התלות בארצות הברית",
+    "summary": "רוברט פיצו הודיע כי סלובקיה לא תשתתף במתן הלוואות או מענקים כספיים למימון המלחמה באוקראינה, והביע נכונות לסיוע הומניטרי ישיר בלבד, כגון גנרטורים וגז.",
+    "axis": "זירה מדינית וסיוע בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T06:46:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T06:46:00+00:00",
+    "last_update_at": "2026-12-28T06:46:00+00:00",
+    "what_is_not_verified": "הדיווחים על כוונתו של פיצו לבקר במוסקבה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069686/",
+      "published_at": "2026-12-28T06:46:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12280738-08",
+    "title": "התחייבות בריטית לקדם העברת נכסים רוסיים מוקפאים לטובת אוקראינה",
+    "summary": "ראש ממשלת בריטניה הצהיר כי יפעל בנחישות מול מנהיגי אירופה להעברת כ-223 מיליארד לירות שטרלינג מנכסי רוסיה המוקפאים לידי קייב לחיזוק מאמץ המלחמה.",
+    "axis": "זירה מדינית וסיוע בינלאומי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T12:44:01+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T12:44:01+00:00",
+    "last_update_at": "2026-12-27T12:44:01+00:00",
+    "what_is_not_verified": "ההיתכנות החוקית והמעשית להפשרת הנכסים בטווח הזמן המוצהר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "published_at": "2026-12-27T12:44:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12280738-09",
+    "title": "שר החוץ של רוסיה: הפעילות הצבאית תימשך עד להשגת הסכמים",
+    "summary": "סרגיי לברוב טען בראיון כי מדינות המערב מעוניינות בהכשלת המשא ומתן, והבהיר כי צבא רוסיה ימשיך בפעולות הלחימה בשטח עד אשר יושגו הסכמות מדיניות.",
+    "axis": "זירה מדינית ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T06:20:10+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T06:20:10+00:00",
+    "last_update_at": "2026-12-28T06:20:10+00:00",
+    "what_is_not_verified": "נכונות המערב להכשיל שיחות באופן מכוון",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2241843",
+      "published_at": "2026-12-28T06:20:10+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת רוסיה על פגיעה בספינות קרב אוקראיניות ובגשרים צבאיים במחוז חרקוב",
+   "מספר האבדות הכולל של הצבא הרוסי המדווח על ידי המטה הכללי של אוקראינה",
+   "טענות על היקף נפגעים של 6,100 חיילים אוקראינים בשבוע באזור כוח המרכז הרוסי",
+   "הדיווחים על כוונת ראש ממשלת סלובקיה לבקר במוסקבה",
+   "דיווחים על תקיפה אוקראינית במוצב צבאי בעיר סוצ'י"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0695,
+    "unit": "USD",
+    "change_pct": 0.16,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הכנסת טילים בליסטיים מתוצרת מקומית לשימוש מבצעי מלא",
+     "יירוט מתקפות אוויריות רוסיות והגנה על התשתיות והאוכלוסייה",
+     "גיוס סיוע כלכלי בינלאומי והפשרת נכסים רוסיים מוקפאים"
+    ],
+    "inferred": [
+     "פגיעה שיטתית בתעשייה הביטחונית הרוסית בעומק כדי לשבש ייצור חימושים",
+     "הגברת הלחץ על בעלות הברית באירופה לנוכח זליגת האיום הרוסי למרחבן"
+    ],
+    "forecast": [
+     "המשך שיגורי טילים בליסטיים אוקראיניים לעבר מטרות אסטרטגיות ברוסיה",
+     "החרפת התלות באספקת מערכות הגנה אווירית מערביות מול גלי הכטב\"מים"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "המשך הפעולות הצבאיות בשטח עד להשגת הסכמות מדיניות",
+     "פגיעה בתשתיות אנרגיה, תחבורה ונמלים המשמשות את צבא אוקראינה"
+    ],
+    "inferred": [
+     "התשת מערך ההגנה האווירית האוקראיני באמצעות שימוש נרחב בכטב\"מים מדגמים שונים",
+     "הפעלת לחץ והרתעה על מדינות אירופה דרך פרובוקציות וזליגות אוויריות"
+    ],
+    "forecast": [
+     "המשך תקיפות מרוכזות נגד מערכות אנרגיה בחודשי החורף",
+     "התגברות החיכוך המתוח מול מדינות גבול נאט\"ו עקב חדירות חוזרות של כלי טיס"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-28T07:38:05+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+    "accessed_at": "2026-12-28T07:38:05+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/",
+    "accessed_at": "2026-12-28T07:38:05+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069686/",
+    "accessed_at": "2026-12-28T07:38:05+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2241843",
+    "accessed_at": "2026-12-28T07:38:05+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50776",
+    "accessed_at": "2026-12-28T07:38:05+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4199447-russian-strike-on-zaporizhzhia-house-kills-woman-people-may-be-trapped-under-rubble.html",
+    "accessed_at": "2026-12-28T07:38:05+00:00"
+   }
+  ]
+ }
+}

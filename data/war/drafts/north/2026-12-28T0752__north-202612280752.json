@@ -1,0 +1,278 @@
+{
+ "status": "draft",
+ "received_sha256_12": "180f672c7859",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "verified": 2,
+   "shared_root": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-28T07:52:28+00:00",
+  "window": {
+   "from": "2026-12-27T07:52:28+00:00",
+   "to": "2026-12-28T07:52:28+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "north-202612280752"
+  },
+  "summary": "הזירה הצפונית מתאפיינת בהסלמה משמעותית הכוללת את חיסולו של רמטכ\"ל חיזבאללה בידי ישראל ותקיפות עמוקות בלבנון ובבקעת הלבנון. במקביל, נרשמים חיכוך ביטחוני ואירועי ירי בגבול סוריה, לצד מתיחות פנימית בלבנון סביב ניסיונות פירוק נשק ופעילות ארגונית של חיזבאללה.",
+  "fronts": [
+   {
+    "name": "החזית הלבנונית",
+    "status": "פעילה והסלמה"
+   },
+   {
+    "name": "החזית הסורית",
+    "status": "מתוחה עם חיכוך נקודתי"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12280752-01",
+    "title": "חיסול רמטכ\"ל חיזבאללה בלאל אבו עיסא",
+    "summary": "צה\"ל תקף והרג את רמטכ\"ל חיזבאללה בלאל אבו עיסא בהר הלבנון.",
+    "axis": "ישראל - חיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T07:16:09+00:00",
+    "last_update_at": "2026-12-27T18:47:22+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "fh_5c01d80358bc8031",
+      "url": "https://t.me/idf_telegram/25913",
+      "published_at": "2026-12-27T07:16:09+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_5c01d80358bc8031",
+      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+      "published_at": "2026-12-27T13:36:18+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_c56405d4280569a2",
+      "url": "https://english.almanar.com.lb/article/168567/",
+      "published_at": "2026-12-27T18:47:22+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הר הלבנון, לבנון",
+      "lat": 34.29,
+      "lon": 36.092
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12280752-02",
+    "title": "תקיפות אוויריות של צה\"ל במזרח לבנון",
+    "summary": "חיל האוויר הישראלי תקף מבנים ואתרים בבקעת הלבנון, בהם בכפר נבי שית.",
+    "axis": "ישראל - חיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T12:36:27+00:00",
+    "last_update_at": "2026-12-28T07:12:14+00:00",
+    "what_is_not_verified": "מטרות מדויקות של כל מבנה שהותקף",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_f48b8418b0140f1f",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+      "published_at": "2026-12-28T07:12:14+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "fh_f48b8418b0140f1f",
+      "url": "https://t.me/idf_telegram/25915",
+      "published_at": "2026-12-27T12:36:27+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_f48b8418b0140f1f",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "published_at": "2026-12-27T18:18:58+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12280752-03",
+    "title": "ירי לעבר מוצב צה\"ל בגבול סוריה ותגובה ישראלית",
+    "summary": "בוצע ירי לעבר מוצב צה\"ל באזור החיץ בדרום סוריה, וצה\"ל הגיב בארטילריה ובתקיפה מהאוויר שבה חוסל חמוש.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T09:48:44+00:00",
+    "last_update_at": "2026-12-28T06:17:31+00:00",
+    "what_is_not_verified": "זהותו ושיוכו הארגוני של החמוש",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_alma",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://israel-alma.org/southern-syria-gunfire-directed-at-an-idf-outpost-in-the-buffer-zone-december-27-2026/",
+      "published_at": "2026-12-27T09:48:44+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/syv8byjfqe",
+      "published_at": "2026-12-28T06:17:31+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12280752-04",
+    "title": "פיצוצים בדאחייה של ביירות שהתבררו כתאונה במפעל",
+    "summary": "נשמעו פיצוצים בדאחייה בביירות שעוררו חשש לתקיפה, אך בהמשך התברר כי מדובר בתגובה כימית במפעל נעליים ללא נפגעים.",
+    "axis": "לבנון פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T00:18:12+00:00",
+    "last_update_at": "2026-12-28T06:21:24+00:00",
+    "what_is_not_verified": "הטענות הראשוניות על תקיפה ישראלית שהוכחשו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136009",
+      "published_at": "2026-12-28T06:21:24+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/3-powerful-explosions-rock-beirut-s-southern-suburbs/4172827",
+      "published_at": "2026-12-28T00:18:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענות ראשוניות בתקשורת הלבנונית על כך שהפיצוצים בדאחייה נבעו מתקיפות ישראליות או ממכוניות תופת",
+   "זהותו המדויקת ושיוכו הארגוני של החמוש שחוסל בדרום סוריה",
+   "מטרתם המדויקת של חלק מהמבנים שהותקפו בנבי שית"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "פגיעה בתשתיות טרור וסיכול בכירי ארגונים",
+     "שמירה על ביטחון בגבול הצפון ובאזור החיץ"
+    ],
+    "inferred": [
+     "שחיקת היכולות הצבאיות של חיזבאללה ועצירת תהליכי התעצמותו",
+     "אכיפת הרתעה בעומק לבנון ובסוריה"
+    ],
+    "forecast": [
+     "המשך מבצעים ממוקדים נגד תשתיות חיזבאללה",
+     "שמירה על כוננות גבוהה מפני ניסיונות תגובה"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "המשך פעילות והתנגדות למאמצי הממשלה לפרק את נשק הארגון",
+     "המשך מחאה נגד החלטות ממשלתיות נגדו"
+    ],
+    "inferred": [
+     "שיקום יכולות צבאיות חרף מכות קשות וחיסול בכירים",
+     "הימנעות לפי שעה מתגובה רחבה שתגרור מלחמה כוללת"
+    ],
+    "forecast": [
+     "קיום פעולות תגובה מדודות או סמליות",
+     "המשך לחץ פוליטי ואזרחי פנים-לבנוני"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+    "accessed_at": "2026-12-28T07:52:28+00:00"
+   },
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/southern-syria-gunfire-directed-at-an-idf-outpost-in-the-buffer-zone-december-27-2026/",
+    "accessed_at": "2026-12-28T07:52:28+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/168567/",
+    "accessed_at": "2026-12-28T07:52:28+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/3-powerful-explosions-rock-beirut-s-southern-suburbs/4172827",
+    "accessed_at": "2026-12-28T07:52:28+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+    "accessed_at": "2026-12-28T07:52:28+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+    "accessed_at": "2026-12-28T07:52:28+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136009",
+    "accessed_at": "2026-12-28T07:52:28+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25915",
+    "accessed_at": "2026-12-28T07:52:28+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/syv8byjfqe",
+    "accessed_at": "2026-12-28T07:52:28+00:00"
+   }
+  ]
+ }
+}

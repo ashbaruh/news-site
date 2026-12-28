@@ -1,0 +1,322 @@
+{
+ "status": "draft",
+ "received_sha256_12": "2a480cf676a6",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "initial": 2,
+   "verified": 2,
+   "shared_root": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-28T07:18:49+00:00",
+  "window": {
+   "from": "2026-12-27T07:18:49+00:00",
+   "to": "2026-12-28T07:18:49+00:00"
+  },
+  "model": {
+   "name": "gemini-3.5-flash-lite",
+   "run_id": "iran-202612280718"
+  },
+  "summary": "הזירה המרכזית כוללת מתחים צבאיים ולחימה עקיפה וישירה בין ישראל, ארה\"ב ובעלות בריתן לבין איראן ושלוחותיה, ובראשן חיזבאללה. בעוד ישראל ממשיכה בפעולות סיכול ממוקד וחיסול בכירים בלבנון, ארה\"ב מנסה לקדם מגעים דיפלומטיים ישירים מול איראן שטרם נענו. במקביל, נרשמות תקריות ימיות במיצר הורמוז ופעילות צבאית גוברת.",
+  "fronts": [
+   {
+    "name": "חזית ישראל-לבנון (חיזבאללה)",
+    "status": "פעילה, כולל חיסול בכירים והצהרות על תגובה אפשרית"
+   },
+   {
+    "name": "החזית הימית במפרץ ובמיצר הורמוז",
+    "status": "מתיחות גבוהה ותקריות ימיות"
+   },
+   {
+    "name": "החזית הדיפלומטית והגרעינית איראן-ארה\"ב",
+    "status": "קיפאון עם יוזמות הידברות ללא מענה"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12280718-01",
+    "title": "פגיעת מוקשים ימיים במכליות נפט מזרחי ממיצר הורמוז",
+    "summary": "חיל הים האיראני הודיע כי שלוש מכליות נפט עלו באש לאחר שפגעו במוקשים ימיים ממזרח למיצר הורמוז.",
+    "axis": "איראן מול ארה\"ב והמפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T06:50:13+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-28T06:50:13+00:00",
+    "last_update_at": "2026-12-28T06:50:13+00:00",
+    "what_is_not_verified": "האם המוקשים הונחו במכוון ועל ידי מי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_830fcff5e3c1923b",
+      "url": "https://en.irna.ir/news/86361166/Three-oil-tankers-catch-fire-after-striking-naval-mines-east",
+      "published_at": "2026-12-28T06:50:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מיצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12280718-02",
+    "title": "פגיעת קליע בלתי מזוהה במכלית נפט מול חופי עומאן",
+    "summary": "מרכז סחר הימי הבריטי דיווח שמכלית נפגעה מקליע לא ידוע צפון-מזרחי לח'סב בעומאן, הצוות בטוח.",
+    "axis": "איראן מול ארה\"ב והמפרץ",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T22:10:02+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T22:10:02+00:00",
+    "last_update_at": "2026-12-27T22:10:02+00:00",
+    "what_is_not_verified": "זהות היורה וסוג הקליע.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_ea222865326b9d58",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says",
+      "published_at": "2026-12-27T22:10:02+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ח'סב, עומאן",
+      "lat": 26.1841,
+      "lon": 56.247
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12280718-03",
+    "title": "חיסול מפקד חיזבאללה בלבנון",
+    "summary": "ישראל ביצעה תקיפה האווירית בה חוסל רמטכ\"ל חיזבאללה בילאל אבו עיסא באזור הר לבנון מדרום לביירות.",
+    "axis": "ישראל מול שלוחk איראן (חיזבאללה)",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-26T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T05:40:00+00:00",
+    "last_update_at": "2026-12-28T00:00:00+00:00",
+    "what_is_not_verified": "לא מאומתות כל השלכות התגובה האזוריות.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_5c01d80358bc8031",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "published_at": "2026-12-28T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_5c01d80358bc8031",
+      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+      "published_at": "2026-12-27T13:36:18+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_12c8e34bf86d242a",
+      "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+      "published_at": "2026-12-27T09:31:58+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_d85c0dc486431f21",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "published_at": "2026-12-27T05:40:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הר לבנון, לבנון",
+      "lat": 34.29,
+      "lon": 36.092
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12280718-04",
+    "title": "פניית ממשל ארה\"ב לשיחות ישירות עם איראן",
+    "summary": "סגן נשיא ארה\"ב ושר האוצר שלחו מסדר עם מספר וואטסאפ הקורא לשיחות ישירות, ואיראן טרם השיבה.",
+    "axis": "איראן מול ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T18:37:30+00:00",
+    "last_update_at": "2026-12-27T22:13:22+00:00",
+    "what_is_not_verified": "התגובה הרשמית של איראן לפנייה (יש דיווחים סותרים או התעלמות).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_reuters_axios",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-asked-iran-direct-talks-says-senior-iranian-official",
+      "published_at": "2026-12-27T22:13:22+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_reuters_axios",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official",
+      "published_at": "2026-12-27T20:46:26+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_reuters_axios",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22153760",
+      "published_at": "2026-12-27T19:00:34+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_reuters_axios",
+      "url": "https://www.ynet.co.il/news/article/s1opscc117g",
+      "published_at": "2026-12-27T18:37:30+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12280718-05",
+    "title": "הכרזת תקציב הביטחון החדש של איראן",
+    "summary": "נשיא איראן הציג פרלמנט תקציב המקצה כמעט 13% לחיזוק היכולות הצבאיות נוכח העימות עם ארה\"ב.",
+    "axis": "איראן מול ארה\"ב",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T12:46:33+00:00",
+    "last_update_at": "2026-12-27T12:46:33+00:00",
+    "what_is_not_verified": "אין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_44860c3b74b413e8",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-prioritises-military-spending-war-squeezes-finances",
+      "published_at": "2026-12-27T12:46:33+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "האם איראן השיבה באופן רשמי להצעת השיחות היירות של ממשל ארה\"ב",
+   "האם המוקשים הימיים ליד הורמוז הונחו על ידי איראן או גורם עוין אחר",
+   "האם התקיפה בעומאן בוצעה על ידי שליח איראני כלשהו"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3028,
+    "unit": "ILS",
+    "change_pct": -0.18,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-24T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "להגדיל את תקציב ההגנה בכמעט 13%",
+     "לא לחדש משא ומתן עם וושינגטון או להסיר הגבלות עד קיום 7 תנאים מוקדמים"
+    ],
+    "inferred": [
+     "ניסיון לעקוף את המצור הימי האמריקאי על ידי מכירת נפט מקומית",
+     "תמיכה בשלוחים האזוריים תוך הימנעות מהיגררות למלחמה כוללת ישירה"
+    ],
+    "forecast": [
+     "המשך הסנקציות והלחץ הכלכלי על איראן",
+     "שמירה על מצב של 'לא מלחמה ולא שלום'"
+    ]
+   },
+   {
+    "actor": "ארה\"ב",
+    "declared": [
+     "קיום ערוץ דיפלומטי ישיר מול טהרן כדי למנוע הסלמה",
+     "שמירה על סנקציות ומצור ימי על ייצוא הנפט האיראני"
+    ],
+    "inferred": [
+     "רצון לבדוק אפשרות לפתרון דיפלומטי ללא מלחמה כוללת",
+     "תמיכה פעילה בישראל מול שלוחk איראן"
+    ],
+    "forecast": [
+     "המשך הלחץ המשולב (סנקציות ודיפלומטיה מותנית)",
+     "היערכות לתרחישים צבאיים במפרץ"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "סיכול איומים ופגיעה במפקדי חיזבאללה בלבנון",
+     "מניעת התבססות איראנית ושלוחותיה בגבולות"
+    ],
+    "inferred": [
+     "ניצול חולשת חיזבאללה לחיסול מפקדים בכירים",
+     "תיאום הדוק עם ארה\"ב במערכה מול הציר האיראני"
+    ],
+    "forecast": [
+     "המשך מבצעים ממוקדים בלבנון",
+     "כוננות גבוהה לתגובת נגד מצד חיזבאללה או איראן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+    "accessed_at": "2026-12-28T07:18:49+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/iran-prioritises-military-spending-war-squeezes-finances",
+    "accessed_at": "2026-12-28T07:18:49+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+    "accessed_at": "2026-12-28T07:18:49+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+    "accessed_at": "2026-12-28T07:18:49+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86361166/Three-oil-tankers-catch-fire-after-striking-naval-mines-east",
+    "accessed_at": "2026-12-28T07:18:49+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22153760",
+    "accessed_at": "2026-12-28T07:18:49+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-asked-iran-direct-talks-says-senior-iranian-official",
+    "accessed_at": "2026-12-28T07:18:49+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/s1opscc117g",
+    "accessed_at": "2026-12-28T07:18:49+00:00"
+   }
+  ]
+ }
+}
