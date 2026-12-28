@@ -141,6 +141,12 @@ function hhmm(iso) {
   return isNaN(d) ? '' : d.toLocaleTimeString('he-IL', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jerusalem', hour12: false });
 }
 
+const DEALS_BUTTON = { text: '🛍 דילים שווים', url: 'https://dealim.net/?utm_source=chadar_matzav&utm_medium=telegram' };
+const keyboard = (base, arenaId) => ({ inline_keyboard: [[
+  { text: '🗺 מפה ופירוט', url: base + '#arena=' + arenaId },
+  { text: '🌐 לאתר', url: base }
+]] });
+
 /* בונה את ההודעות: הודעה נפרדת לכל זירה — כותרת, תקציר מלא ושעה.
    (28/12/2026: בעל האתר ביקש להוריד מטלגרם את תוויות האימות ו"לא אומת". באתר הן נשארות.)
    (18/11/2026: בעל האתר ביקש ידיעות גדולות וברורות יותר — במקום כותרות בלבד בהודעה אחת.)
@@ -153,21 +159,21 @@ function buildMessages(win, now, markets) {
 
   const base = (C.brand.public_url || '').replace(/\/?$/, '/');
   const time = hhmm(b.slot || b.generated_at);
-  const texts = [];
+  const texts = [], buttons = [];
   for (const arena of C.arenas) {
     const a = b.arenas[arena.id];
     if (!a || !Array.isArray(a.events) || !a.events.length) continue;
     const evs = a.events.slice(0, PER_ARENA).map((ev, i) => {
       const at = hhmm(ev.last_update_at || ev.first_reported_at);
       return '▪️ <b>' + (i + 1) + '. ' + esc(ev.title) + '</b>' +
-             (ev.summary ? '\n<blockquote>' + esc(ev.summary) + '</blockquote>' : '\n') +
+             (ev.summary ? '\n<blockquote expandable>' + esc(ev.summary) + '</blockquote>' : '\n') +
              (at ? '<i>' + esc(at) + '</i>' : '');
     });
     let t = '⚡ <b>' + esc(C.brand.site_name) + ' · עדכון ' + time + '</b>\n' +
-            '🔹 <b><u>' + esc(arena.name) + '</u></b>\n\n' + evs.join('\n\n') +
-            '\n\n<a href="' + esc(base + '#arena=' + arena.id) + '">מפה, מקורות ופירוט מלא ←</a>';
+            '🔹 <b><u>' + esc(arena.name) + '</u></b>\n\n' + evs.join('\n\n');
     if (t.length > TG_LIMIT) t = '⚡ <b>' + esc(C.brand.site_name) + ' · עדכון ' + time + '</b>\n🔹 <b><u>' + esc(arena.name) +
-      '</u></b>\n\n' + evs.slice(0, 1).join('') + '\n\n<a href="' + esc(base + '#arena=' + arena.id) + '">מפה, מקורות ופירוט מלא ←</a>';
+      '</u></b>\n\n' + evs.slice(0, 1).join('');
+    buttons.push(keyboard(base, arena.id));
     texts.push(t);
   }
   if (!texts.length) return null;
@@ -175,18 +181,21 @@ function buildMessages(win, now, markets) {
   const tail = (markets ? markets + '\n\n' : '') + foot;
   const last = texts[texts.length - 1] + '\n\n' + tail;
   if (last.length <= TG_LIMIT) texts[texts.length - 1] = last; else texts.push(tail);
-  return { slot: b.slot || b.generated_at, texts };
+  // כפתור הדילים רק בהודעה האחרונה של העדכון, כדי לא להציף
+  const lastKb = buttons[texts.length - 1] || buttons[buttons.length - 1];
+  buttons[texts.length - 1] = { inline_keyboard: lastKb.inline_keyboard.concat([[DEALS_BUTTON]]) };
+  return { slot: b.slot || b.generated_at, texts, buttons };
 }
 
 function readStatus() {
   try { return JSON.parse(fs.readFileSync(STATUS, 'utf8')); } catch (e) { return {}; }
 }
 
-async function send(token, chat, text) {
+async function send(token, chat, text, markup) {
   const res = await fetch('https://api.telegram.org/bot' + token + '/sendMessage', {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ chat_id: chat, text, parse_mode: 'HTML', link_preview_options: { is_disabled: true } })
+    body: JSON.stringify({ chat_id: chat, text, parse_mode: 'HTML', link_preview_options: { is_disabled: true }, reply_markup: markup })
   });
   const body = await res.json().catch(() => ({}));
   // לא מדפיסים את הכתובת (יש בה את המפתח) — רק את תיאור השגיאה של טלגרם
@@ -212,7 +221,7 @@ async function main() {
 
   const ids = [];
   try {
-    for (const t of msg.texts) { ids.push(await send(token, chat, t)); await new Promise(r => setTimeout(r, 1500)); }
+    for (const [i, t] of msg.texts.entries()) { ids.push(await send(token, chat, t, msg.buttons[i])); await new Promise(r => setTimeout(r, 1500)); }
   } catch (e) {
     console.log('טלגרם: הפרסום נכשל אחרי ' + ids.length + ' הודעות — ' + e.message);
     process.exitCode = 1;
@@ -223,4 +232,4 @@ async function main() {
 }
 
 if (require.main === module) main();
-module.exports = { buildMessages, loadSite, marketsLine };
+module.exports = { buildMessages, loadSite, marketsLine, keyboard, DEALS_BUTTON };

@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { keyboard, DEALS_BUTTON } = require('./telegram_brief.js');
 
 const ROOT = path.join(__dirname, '..');
 const STATUS = path.join(ROOT, 'data', 'war', 'telegram_deep_status.json');
@@ -34,8 +35,6 @@ const when = iso => { const d = new Date(iso); return isNaN(d) ? '' :
 
 /* בלוקים של זירה אחת — כל בלוק נשאר שלם בתוך הודעה */
 function arenaBlocks(win, arena, a) {
-  const C = win.DB.config;
-  const base = (C.brand.public_url || '').replace(/\/?$/, '/');
   const out = [];
   out.push('🔎 <b><u>ניתוח עומק · ' + esc(arena.name) + '</u></b>\n<i>' + esc(when(a.generated_at)) + ' · ' +
            a.events.length + ' אירועים · חלון של 24 שעות</i>');
@@ -43,7 +42,7 @@ function arenaBlocks(win, arena, a) {
   if ((a.fronts || []).length) {
     out.push('<b>חזיתות</b>\n' + a.fronts.map(f => '▪️ <b>' + esc(f.name) + '</b> — ' + esc(f.status)).join('\n'));
   }
-  const evs = a.events.map(ev => '▪️ <b>' + esc(ev.title) + '</b>\n' + esc(ev.summary));
+  const evs = a.events.map(ev => '▪️ <b>' + esc(ev.title) + '</b>\n<blockquote expandable>' + esc(ev.summary) + '</blockquote>');
   evs.forEach((t, i) => out.push((i === 0 ? '<b>אירועים מרכזיים</b>\n' : '') + t));
   (a.strategic_goals || []).forEach((g, i) => {
     const part = (lbl, arr) => (arr || []).length ? '\n<u>' + lbl + ':</u> ' + arr.map(esc).join(' · ') : '';
@@ -55,8 +54,7 @@ function arenaBlocks(win, arena, a) {
       '📊 ' + esc(e.indicator || e.name || '') + (e.value != null ? ': ' + esc(e.value) + (e.unit ? ' ' + esc(e.unit) : '') : '') + (e.change_pct != null ? ' (' + (e.change_pct > 0 ? '+' : '') + esc(e.change_pct) + '%)' : '') +
       (e.note || e.description ? ' — ' + esc(e.note || e.description) : '')).join('\n'));
   }
-  out.push('<a href="' + esc(base + '#arena=' + arena.id) + '">מקורות, מפה ופירוט מלא באתר ←</a>\n' +
-           '<i>נכתב בעזרת בינה מלאכותית ועלול לכלול טעויות.</i>' + '\n📢 להצטרפות לערוץ: @chadar_matzav');
+  out.push('<i>נכתב בעזרת בינה מלאכותית ועלול לכלול טעויות.</i>' + '\n📢 להצטרפות לערוץ: @chadar_matzav');
   return out;
 }
 
@@ -80,15 +78,18 @@ function build(win, now) {
     const a = p && p.analysis;
     if (!a || !Array.isArray(a.events) || !a.events.length) continue;
     if (now - new Date(a.generated_at).getTime() > MAX_AGE_H * 3600000) continue;
-    res.push({ arena: arena.id, generated_at: a.generated_at, messages: pack(arenaBlocks(win, arena, a)) });
+    const base = (C.brand.public_url || '').replace(/\/?$/, '/');
+    const kb = keyboard(base, arena.id);
+    kb.inline_keyboard.push([DEALS_BUTTON]);
+    res.push({ arena: arena.id, generated_at: a.generated_at, messages: pack(arenaBlocks(win, arena, a)), buttons: kb });
   }
   return res;
 }
 
-async function send(token, chat, text) {
+async function send(token, chat, text, markup) {
   const r = await fetch('https://api.telegram.org/bot' + token + '/sendMessage', {
     method: 'POST', headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ chat_id: chat, text, parse_mode: 'HTML', link_preview_options: { is_disabled: true } })
+    body: JSON.stringify({ chat_id: chat, text, parse_mode: 'HTML', link_preview_options: { is_disabled: true }, reply_markup: markup })
   });
   const b = await r.json().catch(() => ({}));
   if (!r.ok || !b.ok) throw new Error(b.description || String(r.status));   // בלי הכתובת — יש בה את המפתח
@@ -109,7 +110,7 @@ async function main() {
   for (const it of items) {
     if (st[it.arena] === it.generated_at) { console.log(`טלגרם (עומק): ${it.arena} כבר פורסם`); continue; }
     try {
-      for (const m of it.messages) { await send(token, chat, m); await new Promise(r => setTimeout(r, 1500)); }
+      for (const [i, m] of it.messages.entries()) { await send(token, chat, m, i === it.messages.length - 1 ? it.buttons : undefined); await new Promise(r => setTimeout(r, 1500)); }
       st[it.arena] = it.generated_at;
       fs.writeFileSync(STATUS, JSON.stringify(st, null, 1) + '\n');
       console.log(`טלגרם (עומק): ${it.arena} פורסם (${it.messages.length} הודעות)`);
