@@ -1,0 +1,298 @@
+{
+ "status": "draft",
+ "received_sha256_12": "cf7c33f478e0",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 1,
+   "initial": 4,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-28T21:21:02+00:00",
+  "window": {
+   "from": "2026-12-27T21:21:02+00:00",
+   "to": "2026-12-28T21:21:02+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612282121"
+  },
+  "summary": "הלחימה בתימן מתמקדת במחוז תעז, שבו מנהלים כוחות ממשלת תימן הנתמכים בידי סעודיה קרבות עזים מול החות'ים בניסיון לשבור את המצור על העיר. במקביל נמשכים חילופי מהלומות הכוללים יירוט כלי טיס חות'יים בידי סעודיה וטענות חות'יות לתקיפות אוויריות סעודיות נרחבות, לצד מאמצי תעמולה חות'יים נגד ישראל.",
+  "fronts": [
+   {
+    "name": "מחוז תעז",
+    "status": "לחימה בעצימות גבוהה סביב המצור על העיר ומות מפקד בכיר בצבא תימן"
+   },
+   {
+    "name": "גבול סעודיה-תימן והמרחב האווירי",
+    "status": "יירוט כטב\"מים חות'יים ודיווחים על תקיפות אוויריות של מטוסי קרב סעודיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12282121-01",
+    "title": "הריגתו של מפקד בכיר בצבא תימן בקרבות בתעז",
+    "summary": "מפקד בכיר בצבא תימן, חמדי שוכרי א-סביחי, נהרג במהלך הובלת מערכה לפריצת המצור שהטילו החות'ים על העיר תעז. דובר החות'ים קיבל אחריות על הפגיעה בו.",
+    "axis": "תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T16:34:16+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T16:34:16+00:00",
+    "last_update_at": "2026-12-28T20:23:58+00:00",
+    "what_is_not_verified": "הפרטים המדויקים על נסיבות הפגיעה ואופן הפעולה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+      "published_at": "2026-12-28T20:23:58+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22161527",
+      "published_at": "2026-12-28T16:34:16+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12282121-02",
+    "title": "דיווח של החות'ים על תקיפות אוויריות סעודיות נרחבות",
+    "summary": "דובר צבאי מטעם החות'ים טען כי מטוסי קרב סעודיים שהמריאו מנג'ראן ומח'מיס מושייט ביצעו 204 תקיפות אוויריות ושיגורי טילים לעבר מטרות אזרחיות בצנעא ובמחוזות נוספים, וגרמו לנפגעים.",
+    "axis": "סעודיה-תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T17:33:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T17:33:00+00:00",
+    "last_update_at": "2026-12-28T17:33:00+00:00",
+    "what_is_not_verified": "מספר התקיפות, היות המטרות אזרחיות ומידת הנפגעים מבוססים על טענת החות'ים בלבד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attacks-targeted-civilians-killed-children-yemen-houthis-say",
+      "published_at": "2026-12-28T17:33:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "נג'ראן, סעודיה",
+      "lat": 17.544,
+      "lon": 44.2247
+     },
+     {
+      "name": "ח'מיס מושייט, סעודיה",
+      "lat": 18.3,
+      "lon": 42.7333
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12282121-03",
+    "title": "דיווח צבא תימן על פגיעה במאות פעילי חות'ים בתעז",
+    "summary": "צבא תימן הודיע על ביצוע למעלה מאלף מבצעים צבאיים נגד עמדות והתקהלויות של החות'ים במחוז תעז, וטען כי נוטרלו מאות חמושים בין הרוגים לפצועים.",
+    "axis": "תעז",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T17:13:43+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-28T17:13:43+00:00",
+    "last_update_at": "2026-12-28T17:13:43+00:00",
+    "what_is_not_verified": "מספרי המבצעים ומספר הנפגעים בצד החות'י לא אומתו באופן עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_a975e5d9a0189936",
+      "url": "https://www.sabanew.net/viewstory/158516",
+      "published_at": "2026-12-28T17:13:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12282121-04",
+    "title": "החלטה שלטונית בתימן להידוק הפיקוח על חברות באזורי החות'ים",
+    "summary": "שר התעשייה והמסחר בממשלת תימן פרסם החלטה רשמית להגברת הבקרה והפיקוח על חברות ומתקנים הפועלים בשטחים הנתונים לשליטת החות'ים.",
+    "axis": "כלכלי-פנימי בתימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T13:34:36+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T13:34:36+00:00",
+    "last_update_at": "2026-12-28T13:34:36+00:00",
+    "what_is_not_verified": "דרכי האכיפה המעשיות של ההחלטה בשטחי השליטה של החות'ים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_daf21430af602a1d",
+      "url": "https://www.sabanew.net/viewstory/158497",
+      "published_at": "2026-12-28T13:34:36+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12282121-05",
+    "title": "שידור תעמולה של החות'ים המציג ריאיון מזויף עם ראש ממשלת ישראל",
+    "summary": "בתוכנית טלוויזיה של כלי תקשורת המזוהה עם החות'ים שודרו תכנים נגד ישראל שכללו שימוש בבינה מלאכותית ליצירת ריאיון מזויף עם ראש הממשלה בנימין נתניהו.",
+    "axis": "תעמולה חות'ית מול ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T11:33:34+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T11:33:34+00:00",
+    "last_update_at": "2026-12-28T11:33:34+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/r1opejkfme",
+      "published_at": "2026-12-28T11:33:34+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12282121-06",
+    "title": "יירוט כלי טיס בלתי מאוישים של החות'ים בידי סעודיה",
+    "summary": "כוחות הביטחון של סעודיה יירטו שלושה כלי טיס בלתי מאוישים ששוגרו על ידי החות'ים, במקביל להתמשכות הקרבות בין הצדדים במחוז תעז שבתימן.",
+    "axis": "סעודיה-תימן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T07:22:38+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T07:22:38+00:00",
+    "last_update_at": "2026-12-28T07:22:38+00:00",
+    "what_is_not_verified": "מיקום היירוט המדויק ויעדי התקיפה של כלי הטיס",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/us-turns-its-sights-cuba-iran-rejects-terms-talks",
+      "published_at": "2026-12-28T07:22:38+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת החות'ים ל-204 תקיפות אוויריות סעודיות ופגיעה באזרחים",
+   "מספר הנפגעים והפעולות שטען צבא תימן כי ביצע נגד החות'ים בתעז",
+   "פרטי נסיבות מותו המדויקות של הגנרל חמדי שוכרי א-סביחי"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3249,
+    "unit": "ILS",
+    "change_pct": 0.67,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-28T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "המשך מאבק נגד ישראל וסעודיה",
+     "שמירה על המצור ועל עמדות הכוח במחוז תעז"
+    ],
+    "inferred": [
+     "שימור הלחץ הצבאי על מוקדי הממשל התימני והרחבת השפעתם באמצעות לוחמת כטב\"מים ותעמולה"
+    ],
+    "forecast": [
+     "המשך שיגור כלי טיס לעבר מטרות סעודיות והתבצרות במערכה סביב תעז"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן והקואליציה בהובלת סעודיה",
+    "declared": [
+     "שבירת המצור על העיר תעז והגנה על אוכלוסייתה",
+     "הידוק הפיקוח הכלכלי על מוסדות בשטחי שלטון החות'ים"
+    ],
+    "inferred": [
+     "החלשת היכולות הצבאיות והאחיזה הכלכלית של החות'ים בתימן ומניעת תקיפות חוצות גבול"
+    ],
+    "forecast": [
+     "המשך פעילות צבאית התקפית בתעז למרות אובדן הפיקוד הבכיר בשטח"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+    "accessed_at": "2026-12-28T21:21:02+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22161527",
+    "accessed_at": "2026-12-28T21:21:02+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attacks-targeted-civilians-killed-children-yemen-houthis-say",
+    "accessed_at": "2026-12-28T21:21:02+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/us-turns-its-sights-cuba-iran-rejects-terms-talks",
+    "accessed_at": "2026-12-28T21:21:02+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158497",
+    "accessed_at": "2026-12-28T21:21:02+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/r1opejkfme",
+    "accessed_at": "2026-12-28T21:21:02+00:00"
+   }
+  ]
+ }
+}

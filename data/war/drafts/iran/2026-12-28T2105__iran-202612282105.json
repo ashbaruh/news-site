@@ -1,0 +1,435 @@
+{
+ "status": "draft",
+ "received_sha256_12": "6875a0fd914b",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "initial": 5,
+   "shared_root": 3,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-28T21:05:53+00:00",
+  "window": {
+   "from": "2026-12-27T21:05:53+00:00",
+   "to": "2026-12-28T21:05:53+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612282105"
+  },
+  "summary": "המתיחות בין וושינגטון לטהראן מתמקדת במרחב הימי סביב מצר הורמוז, שם נרשמות פגיעות במכליות נפט לצד חילופי האשמות בין המדינות. ארצות הברית מפעילה מצור ימי ומציגה עמדה תקיפה המשלבת דרישה למשא ומתן עם רמזים על פגיעה במשטר, בעוד איראן פועלת לשינוי נתיבי הסחר היבשתיים שלה ומאשימה את הממשל האמריקאי בהכנת תקיפות חדשות. בזירה הפוליטית בישראל מושמעות קריאות להפלת המשטר האיראני על רקע פעולות צבאיות מול שלוחותיה באזור.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ",
+    "status": "הסלמה ימית הכוללת פגיעה במכליות, דיווחים על פיצוצים ושיבוש נתיבי שייט."
+   },
+   {
+    "name": "המצור הימי והלחץ הכלכלי על איראן",
+    "status": "החרפת המגבלות על ייצוא הנפט האיראני וצמצום תנועת הרכבות הבינלאומית."
+   },
+   {
+    "name": "הזירה המדינית-הרתעתית (ארה\"ב-איראן)",
+    "status": "אזהרות הדדיות, דחיית הצעות מגעים והצהרות בנוגע ליציבות המשטר בטהראן."
+   },
+   {
+    "name": "ישראל - שלוחות איראן",
+    "status": "פגיעות מוצהרות בבכירי ארגונים הנתמכים על ידי טהראן לצד קריאות להפלת המשטר."
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12282105-01",
+    "title": "פגיעה במכלית במצר הורמוז",
+    "summary": "מכלית שיצאה ממצר הורמוז נפגעה מקליע לא מזוהה סמוך לקומזאר שבעומאן, ואיש צוות אחד נפצע.",
+    "axis": "מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T17:04:56+00:00",
+    "last_update_at": "2026-12-28T17:04:56+00:00",
+    "what_is_not_verified": "זהות הקליע והגורם ששיגר אותו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_ukmto",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz",
+      "published_at": "2026-12-28T17:04:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קומזאר, עומאן",
+      "lat": 26.3383,
+      "lon": 56.4099
+     },
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12282105-02",
+    "title": "דיווח משמרות המהפכה על פיצוץ שתי מכליות נפט",
+    "summary": "בזרוע הימית של משמרות המהפכה טענו כי שתי מכליות נפט עלו באש לאחר פיצוצים ליד ח'סב שבעומאן, בטענה שפעלו בנתיבים אסורים.",
+    "axis": "מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T12:42:58+00:00",
+    "last_update_at": "2026-12-28T13:00:10+00:00",
+    "what_is_not_verified": "סיבת הפיצוצים, זהות המכליות ומידת הנזק בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_03cb28a67c163bb8",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-explode-near-oman-strait-hormuz-irgc",
+      "published_at": "2026-12-28T13:00:10+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_03cb28a67c163bb8",
+      "url": "https://en.irna.ir/news/86361597/Two-more-offending-tankers-catch-fire-in-Strait-of-Hormuz",
+      "published_at": "2026-12-28T12:42:58+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ח'סב, עומאן",
+      "lat": 26.1841,
+      "lon": 56.247
+     },
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12282105-03",
+    "title": "התייחסות נשיא ארצות הברית לשליטה במצר הורמוז ולמערכה מול איראן",
+    "summary": "הנשיא טראמפ טען כי ארצות הברית שולטת לחלוטין במצר הורמוז ומפיקה ממנו נפט רב, והציג את המלחמה עם איראן כמערכה שהובילה להחלפת משטרים קודמים.",
+    "axis": "ארצות הברית - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T15:46:59+00:00",
+    "last_update_at": "2026-12-28T18:46:23+00:00",
+    "what_is_not_verified": "טענת הנשיא בדבר שליטה מוחלטת במצר והפלת המשטרים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50817",
+      "published_at": "2026-12-28T18:46:23+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/we-may-go-all-way-trump-says-cuba-strikes-us-national-interest-regime-change-possible",
+      "published_at": "2026-12-28T18:17:34+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-describes-iran-shell-country",
+      "published_at": "2026-12-28T15:46:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12282105-04",
+    "title": "אזהרת ארצות הברית בעקבות פעילות צבאית איראנית",
+    "summary": "הנשיא טראמפ הזהיר את טהראן בשל התגברות הפעילות הצבאית שלה וציין כי עודכן מראש על תקיפה ישראלית נגד בכיר בחזבאללה.",
+    "axis": "ארצות הברית - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T20:49:16+00:00",
+    "last_update_at": "2026-12-27T21:05:53+00:00",
+    "what_is_not_verified": "היקף הפעילות הצבאית האיראנית שאוזכרה",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136008",
+      "published_at": "2026-12-27T20:50:25+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95502",
+      "published_at": "2026-12-27T20:49:16+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12282105-05",
+    "title": "דחיית הצעה אמריקאית לשיחות בידי טהראן",
+    "summary": "באיראן דחו פרסום על אודות מכתב של סגן הנשיא ואנס ושר האוצר בסנט הקורא לשיחות ישירות, וכינו אותו תעמולה שמטרתה הכשרת תקיפה עתידית.",
+    "axis": "ארצות הברית - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T17:16:46+00:00",
+    "last_update_at": "2026-12-28T17:16:46+00:00",
+    "what_is_not_verified": "תוכן המכתב וערוצי העברתו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "published_at": "2026-12-28T17:16:46+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12282105-06",
+    "title": "טענות לתקיפת ספינות ומל\"טים אמריקאיים",
+    "summary": "דובר משמרות המהפכה לעג לנשיא ארצות הברית וטען כי ספינות מלחמה נמלטות, כטב\"מים מופלים ומכליות בוערות על רקע עליית מחירי הנפט.",
+    "axis": "ארצות הברית - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T18:15:18+00:00",
+    "last_update_at": "2026-12-28T18:15:18+00:00",
+    "what_is_not_verified": "אימות טענות משמרות המהפכה בדבר הפלת מל\"טים והימלטות ספינות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-trump-lost-touch-reality",
+      "published_at": "2026-12-28T18:15:18+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12282105-07",
+    "title": "התמודדות איראן עם המצור הימי האמריקאי",
+    "summary": "בשל המצור הימי המוטל עליה, הנהלת הרכבות של איראן צמצמה בחצי את מעבר המטענים הבינלאומי כדי להפנות קיבולת למסחר המקומי, במקביל לתכנון מכירת נפט לציבור.",
+    "axis": "סנקציות ומצור כלכלי",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T22:59:21+00:00",
+    "last_update_at": "2026-12-28T07:32:46+00:00",
+    "what_is_not_verified": "מידת ההשפעה הכלכלית המדויקת של המהלכים על גירעונות הנפט",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612286454",
+      "published_at": "2026-12-28T07:32:46+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612273812",
+      "published_at": "2026-12-27T22:59:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12282105-08",
+    "title": "דיווח על פגישה חשאית בטורקיה בין איש מפלגה איראני לשליח אמריקאי",
+    "summary": "כלי תקשורת באיראן דיווחו על פגישה חשאית שנערכה בטורקיה בין מזכ\"ל מפלגת הבונים הרפורמיסטית לבין השליח האמריקאי סטיב ויטקוף, בנושא עסקת נפט.",
+    "axis": "ארצות הברית - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T18:39:53+00:00",
+    "last_update_at": "2026-12-28T18:39:53+00:00",
+    "what_is_not_verified": "עצם קיום הפגישה ותוכנה, שלא אושרו על ידי המשתתפים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-party-holds-suspicious-meeting-witkoff-iranian-media-reports",
+      "published_at": "2026-12-28T18:39:53+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12282105-09",
+    "title": "הצהרת ראש האופוזיציה בישראל בנושא המשטר בטהראן",
+    "summary": "בנימין נתניהו קרא להפלת המשטר באיראן והבטיח להעניק גיבוי לממשלה בישראל אם תפעל למימוש יעד זה.",
+    "axis": "ישראל - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T13:48:27+00:00",
+    "last_update_at": "2026-12-28T13:48:27+00:00",
+    "what_is_not_verified": "אין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/politics/article/22159347",
+      "published_at": "2026-12-28T13:48:27+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת ארצות הברית כי היא מחזיקה בשליטה מוחלטת במצר הורמוז",
+   "טענות משמרות המהפכה לגבי הימלטות ספינות מלחמה אמריקאיות והפלת כלי טיס",
+   "הגורם ששיגר את הקליע שפגע במכלית סמוך לקומזאר",
+   "דיווח סוכנות תסנים בדבר פגישה חשאית בין השליח סטיב ויטקוף לפוליטיקאי איראני בטורקיה",
+   "טענות נשיא ארצות הברית בדבר חיסול מוחלט של שני משטרים קודמים באיראן"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3249,
+    "unit": "ILS",
+    "change_pct": 0.67,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-28T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "שמירה על מצר הורמוז פתוח לזרימת נפט עולמית",
+     "הגנה על הביטחון הלאומי ומניעת התחמשות עוינת",
+     "קיום מגעים ישירים מול טהראן בתנאים של עמידה בהתחייבויות"
+    ],
+    "inferred": [
+     "הפעלת לחץ מרבי באמצעות מצור ימי לשחיקת כלכלת איראן",
+     "איתות לאיראן על יכולת ונכונות לפעול לפגיעה בהנהגתה כפי שנעשה בזירות אחרות"
+    ],
+    "forecast": [
+     "המשך אכיפת המצור הימי לצד שמירה על מוכנות לפעולות צבאיות ממוקדות"
+    ]
+   },
+   {
+    "actor": "איראן",
+    "declared": [
+     "דחיית הצעות לשיחות המוצגות כמסע תעמולה לפני תקיפה",
+     "הגנה על האינטרסים הלאומיים ושמירה על ריבונותה",
+     "אכיפת הגבלות ימיות על כלי שיט במצר הורמוז"
+    ],
+    "inferred": [
+     "הפעלת לחץ נגדי במצר הורמוז להעלאת מחירי האנרגיה וערעור הביטחון הימי",
+     "מציאת פתרונות עוקפי מצור דרך מסחר יבשתי ושינוע פנימי"
+    ],
+    "forecast": [
+     "המשך חיכוך ימי נקודתי במפרץ ללא גלישה לעימות חזיתי כולל"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "קריאה להפלת המשטר בטהראן והבעת נכונות לתמוך בפעולות בכיוון זה",
+     "פגיעה בבכירי ארגונים הנתמכים על ידי איראן"
+    ],
+    "inferred": [
+     "תיאום צבאי ומדיני הדוק מול וושינגטון לפגיעה ביכולות הציר האיראני",
+     "קידום שינויים אזוריים במקביל להחלשת כוחה של טהראן"
+    ],
+    "forecast": [
+     "המשך פעילות סיכול ומאמץ מדיני להגברת הלחץ הבינלאומי על איראן"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+    "accessed_at": "2026-12-28T21:05:53+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612273812",
+    "accessed_at": "2026-12-28T21:05:53+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86361597/Two-more-offending-tankers-catch-fire-in-Strait-of-Hormuz",
+    "accessed_at": "2026-12-28T21:05:53+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/politics/article/22159347",
+    "accessed_at": "2026-12-28T21:05:53+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-party-holds-suspicious-meeting-witkoff-iranian-media-reports",
+    "accessed_at": "2026-12-28T21:05:53+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136008",
+    "accessed_at": "2026-12-28T21:05:53+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50817",
+    "accessed_at": "2026-12-28T21:05:53+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95502",
+    "accessed_at": "2026-12-28T21:05:53+00:00"
+   }
+  ]
+ }
+}

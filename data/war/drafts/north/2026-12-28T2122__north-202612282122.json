@@ -1,0 +1,479 @@
+{
+ "status": "draft",
+ "received_sha256_12": "fa1b96c0c602",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 3,
+   "verified": 1,
+   "initial": 2,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-28T21:22:04+00:00",
+  "window": {
+   "from": "2026-12-27T21:22:04+00:00",
+   "to": "2026-12-28T21:22:04+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612282122"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת במתיחות מוגברת לצד פעילות דיפלומטית וחיכוך פנימי בלבנון. מול חיזבאללה נשמרת דריכות ביטחונית גבוהה בעקבות חיסול בכיר הארגון, ובמקביל נרשמו פיצוצים מסתוריים במעוזו בדאחייה והפגנות של תומכיו נגד כוונת ממשלת לבנון לפרקו מנשקו. בגזרה הסורית נמשכים חיכוכי ביטחון קרקעיים והפגזות ישראליות בקוניטרה, בעוד שהממשל בדמשק שולל נורמליזציה עם ישראל ומתמקד במאמצי הסדרה ביטחונית ותיאום אזורי עם טורקיה, מצרים וסעודיה.",
+  "fronts": [
+   {
+    "name": "חזית ישראל - לבנון (חיזבאללה)",
+    "status": "דריכות וכוננות שיא בישראל לאחר חיסול בכיר בארגון; חוסר ודאות סביב פיצוצים בדאחייה."
+   },
+   {
+    "name": "החזית הפנים-לבנונית (ממשלת לבנון מול חיזבאללה)",
+    "status": "עימות פוליטי ואזרחי הכולל חסימות צירים ונמלי תעופה במחאה על כוונות פירוק נשק הארגון."
+   },
+   {
+    "name": "חזית ישראל - סוריה (דרום סוריה / רמת הגולן)",
+    "status": "פעילות צבאית הכוללת נוכחות בכוחות מוגברים, הפגזות ארטילריות ישראליות ומתיחות ביטחונית מקומית."
+   },
+   {
+    "name": "הציר הדיפלומטי סוריה - מדינות האזור וטורקיה",
+    "status": "מגעים מדיניים ושיחות תיאום ביטחוני ואזורי מול טורקיה, סעודיה ומצרים, לצד דחיית נורמליזציה עם ישראל."
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12282122-01",
+    "title": "פיצוצים במבנה בדאחייה של ביירות והכחשה ישראלית למעורבות",
+    "summary": "סדרת פיצוצים ושריפה אירעו בשכונת אל-מאדי בדאחייה בדרום ביירות. בעוד שחיזבאללה טען כי מדובר בשריפה במפעל נעליים כתוצאה מתגובה כימית של חומרים מדללים, דיווחים אחרים ייחסו את האירוע למחסן אמצעי לחימה של הארגון שבו נהרגו ארבעה פעילים, או לחשד לפעולת חבלה של המוסד הישראלי. צה\"ל הכחיש שביצע תקיפה אווירית באזור.",
+    "axis": "ישראל - לבנון / חיזבאללה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T23:44:52+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T23:44:52+00:00",
+    "last_update_at": "2026-12-28T20:32:36+00:00",
+    "what_is_not_verified": "סיבת הפיצוץ המדויקת אינה מאומתת - האם מדובר בתאונה במפעל, פיצוץ מחסן אמל\"ח או חבלה מכוונת; מספר הנפגעים אינו מאומת לחלוטין.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50820",
+      "published_at": "2026-12-28T20:32:36+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22162504",
+      "published_at": "2026-12-28T19:29:38+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136070",
+      "published_at": "2026-12-28T18:01:44+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95506",
+      "published_at": "2026-12-28T15:02:48+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/israel-military-denies-strikes-caused-large-fire-near-beirut",
+      "published_at": "2026-12-28T13:46:29+00:00"
+     },
+     {
+      "source_id": "src_alma",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://israel-alma.org/the-explosions-in-the-al-madi-neighborhood-of-beiruts-dahieh-a-shoe-factory-malfunction-or-the-exposure-of-concealed-hezbollah-military-infrastructure/",
+      "published_at": "2026-12-28T12:58:47+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136036",
+      "published_at": "2026-12-28T09:51:09+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
+      "published_at": "2026-12-28T03:33:01+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383968105",
+      "published_at": "2026-12-27T23:44:52+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12282122-02",
+    "title": "חסימות צירים בביירות על ידי תומכי חיזבאללה",
+    "summary": "מפגינים תומכי חיזבאללה חסמו צירים מרכזיים בביירות, בהם גשר הרינג, ציר סלים סלאם וכבישים המובילים לשדה התעופה, במחאה על החלטות הממשלה הלבנונית שנועדו להביא לפירוק נשק הארגון.",
+    "axis": "פנים-לבנון / חיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-28T17:52:07+00:00",
+    "last_update_at": "2026-12-28T19:14:57+00:00",
+    "what_is_not_verified": "היקף ההפגנות המדויק ומשך החסימות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_af60a131b4d37daf",
+      "url": "https://www.newarab.com/news/syria-lebanon-agree-airport-backup-plan-if-beirut-disrupted",
+      "published_at": "2026-12-28T19:14:57+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_af60a131b4d37daf",
+      "url": "https://english.almanar.com.lb/article/168967/",
+      "published_at": "2026-12-28T19:00:19+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_dfaa2fd16e6275d9",
+      "url": "https://english.almanar.com.lb/article/168937/",
+      "published_at": "2026-12-28T17:52:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12282122-03",
+    "title": "הסכם תעופה לחירום בין סוריה ללבנון",
+    "summary": "ראש רשות התעופה האזרחית של סוריה הודיע על השגת הסכם עם לבנון המאפשר שימוש בנמל התעופה הבינלאומי בדמשק כחלופה במקרי חירום שבהם תופרע הפעילות בנמל התעופה בביירות.",
+    "axis": "סוריה - לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T19:14:57+00:00",
+    "last_update_at": "2026-12-28T19:14:57+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/syria-lebanon-agree-airport-backup-plan-if-beirut-disrupted",
+      "published_at": "2026-12-28T19:14:57+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     },
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12282122-04",
+    "title": "הפגזות ארטילריה וטנקים של צה\"ל בקוניטרה",
+    "summary": "תושבים בכפר מזרעת אל-פטיאן בדרום מחוז קוניטרה בסוריה דיווחו על הפגזות כבדות של טנקים וארטילריה ישראליים בליל ה-27 בדצמבר, אשר גרמו להרס שני בתים, לפציעת אזרח ולנזק לרכוש.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T02:30:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T20:23:43+00:00",
+    "last_update_at": "2026-12-28T20:23:43+00:00",
+    "what_is_not_verified": "האם חוסל חמוש במרחב כפי שנטען בהודעה הישראלית שהוזכרה בעדויות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/quneitra-residents-recount-israeli-shelling-of-their-village/",
+      "published_at": "2026-12-28T20:23:43+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12282122-05",
+    "title": "הצהרת שר החוץ הסורי לגבי היחסים עם ישראל",
+    "summary": "שר החוץ הסורי אסעד א-שייבאני הבהיר במסיבת עיתונאים בדמשק כי סוריה רחוקה מלהצטרף להסכמי אברהם או לנרמל יחסים עם ישראל, וכי השיחות מתמקדות בהחייאת הסכם הפרדת הכוחות מ-1974 והסדרי ביטחון.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T17:30:12+00:00",
+    "last_update_at": "2026-12-28T20:31:27+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_e9165f7e49c35ea4",
+      "url": "https://www.ynet.co.il/news/article/rkiriakz7e",
+      "published_at": "2026-12-28T20:31:27+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_e9165f7e49c35ea4",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-seeks-hold-syria-israel-talks-next-month-israeli-media-reports",
+      "published_at": "2026-12-28T18:58:46+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_e9165f7e49c35ea4",
+      "url": "https://www.newarab.com/news/syria-says-nowhere-near-normalisation-israel",
+      "published_at": "2026-12-28T17:30:12+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12282122-06",
+    "title": "שיחות שרי החוץ של סעודיה עם שרי החוץ של סוריה וטורקיה",
+    "summary": "שר החוץ הסעודי שוחח בטלפון בנפרד עם שר החוץ הסורי ועם שר החוץ הטורקי אודות ההתפתחויות האזוריות, הביטחון והיציבות, והדגיש את חשיבות התיאום הדיפלומטי.",
+    "axis": "סוריה - טורקיה - סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T19:38:23+00:00",
+    "last_update_at": "2026-12-28T20:49:32+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish",
+      "published_at": "2026-12-28T20:49:32+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/turkiye/turkish-saudi-foreign-ministers-discuss-regional-developments-over-phone/4173993",
+      "published_at": "2026-12-28T19:38:23+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12282122-07",
+    "title": "דריכות בישראל בעקבות חיסול רמטכ\"ל חיזבאללה",
+    "summary": "בישראל נשמרת כוננות ודריכות בגזרה הצפונית לאחר חיסול רמטכ\"ל חיזבאללה, מוחמד עלי שרף (חאג' אבו עיסא), אף שעל פי ההערכות הארגון מורתע מתגובה נרחבת אך עשוי להגיב באופן מדוד.",
+    "axis": "ישראל - לבנון / חיזבאללה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-27T20:06:04+00:00",
+    "last_update_at": "2026-12-28T20:21:11+00:00",
+    "what_is_not_verified": "כוונות התגובה המדויקות של חיזבאללה.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/s11t0mlgqx",
+      "published_at": "2026-12-28T20:21:11+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/168927/",
+      "published_at": "2026-12-28T17:32:17+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95502",
+      "published_at": "2026-12-27T20:49:16+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95501",
+      "published_at": "2026-12-27T20:06:04+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "גורם הפיצוץ המדויק במבנה בשכונת אל-מאדי בדאחייה (מפעל נעליים, מחסן אמל\"ח של חיזבאללה, או פעולת חבלה ישראלית).",
+   "טענת מקורות לבנוניים על תקיפה ישראלית אווירית בדאחייה שהוכחשה רשמית על ידי צה\"ל.",
+   "הדיווח על מותם של ארבעה פעילי חיזבאללה בפיצוץ בביירות.",
+   "הטענה הישראלית בדבר הימצאות חמוש שנהרג טרם ההפגזה במזרעת אל-פטיאן בקוניטרה.",
+   "אופי והיקף התגובה הצבאית הצפויה מצד חיזבאללה לחיסול מפקדו הצבאי."
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3249,
+    "unit": "ILS",
+    "change_pct": 0.67,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-28T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "המשך הגנה על נשק הארגון ככוח התנגדות ומחאה נגד החלטות ממשלת לבנון לפריקת נשקו.",
+     "הצגת הפיצוצים במעוזו כתאונה אזרחית במפעל תעשייתי כדי להימנע מהודאה בחדירה ביטחונית או פגיעה באמל\"ח."
+    ],
+    "inferred": [
+     "שמירה על מאזן הרתעה זהיר מול ישראל ללא היגררות לעימות כולל לאחר הפגיעה בצמרתו הצבאית.",
+     "הפעלת לחץ אזרחי ושיבוש תשתיות בלבנון לסיכול מהלכים ממשלתיים לפירוק נשקו."
+    ],
+    "forecast": [
+     "המשך שיבושי התנועה במרחב ביירות תוך הימנעות מהסלמה רחבה מול ישראל, תוך חיפוש אחר תגובה מוגבלת או עקיפה לחיסול מפקדו."
+    ]
+   },
+   {
+    "actor": "סוריה",
+    "declared": [
+     "שלילה מוחלטת של הצטרפות להסכמי נורמליזציה או להסכמי אברהם עם ישראל.",
+     "דרישה לנסיגה ישראלית משטחי סוריה והחייאת הסכם הפרדת הכוחות משנת 1974."
+    ],
+    "inferred": [
+     "שאיפה ללגיטימציה בינלאומית ושיקום כלכלי באמצעות הידוק קשרים עם מדינות ערב וטורקיה ורתימת ארה\"ב להקלת סנקציות.",
+     "מניעת חיכוך צבאי ישיר עם ישראל בדרום המדינה תוך הכנת חלופות תעופתיות ותשתיתיות לשעת חירום מול לבנון."
+    ],
+    "forecast": [
+     "המשך שיחות ביטחוניות עקיפות או ישירות בתיווך אמריקאי על הסדרי ביטחון בגולן, ללא הכרה רשמית או כינון יחסים דיפלומטיים עם ישראל."
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "הכחשת פעילות תקיפה בביירות בליל ה-28 בדצמבר.",
+     "שמירה על אזור חיץ ומרחב ביטחוני בדרום סוריה לסיכול התבססות איומים."
+    ],
+    "inferred": [
+     "המשך סיכול ממוקד ופגיעה בבכירי חיזבאללה תוך שימור מודיעין מדויק ומניעת שיקום יכולותיו הצבאיות.",
+     "הפעלת לחץ צבאי נקודתי בדרום סוריה לשימור חופש הפעולה והגנה על מרחב הגבול."
+    ],
+    "forecast": [
+     "שמירה על כוננות גבוהה בגבול הצפון ומוכנות לסיכול איומים מידיים בדרום סוריה, תוך בחינת התפתחויות השיחות המדיניות מול דמשק."
+    ]
+   },
+   {
+    "actor": "טורקיה",
+    "declared": [
+     "קריאה לתיאום דיפלומטי ולהגברת היציבות האזורית בשיחות עם שרי החוץ של סוריה וסעודיה."
+    ],
+    "inferred": [
+     "שאיפה להרחבת ההשפעה המדינית והביטחונית בסוריה ולמניעת יציאה מאיזון בעקבות מעורבות מעצמות או שינויים בשלטון בדמשק."
+    ],
+    "forecast": [
+     "העמקת המעורבות הדיפלומטית בסוריה ובמגעים אזוריים במטרה להבטיח את האינטרסים הביטחוניים הטורקיים."
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_alma",
+    "url": "https://israel-alma.org/the-explosions-in-the-al-madi-neighborhood-of-beiruts-dahieh-a-shoe-factory-malfunction-or-the-exposure-of-concealed-hezbollah-military-infrastructure/",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/168927/",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/israel-military-denies-strikes-caused-large-fire-near-beirut",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/turkiye/turkish-saudi-foreign-ministers-discuss-regional-developments-over-phone/4173993",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/quneitra-residents-recount-israeli-shelling-of-their-village/",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22162504",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/syria-says-nowhere-near-normalisation-israel",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136036",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50820",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95501",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383968105",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/s11t0mlgqx",
+    "accessed_at": "2026-12-28T21:22:04+00:00"
+   }
+  ]
+ }
+}

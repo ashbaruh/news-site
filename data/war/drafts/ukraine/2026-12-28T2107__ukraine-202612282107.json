@@ -1,0 +1,436 @@
+{
+ "status": "draft",
+ "received_sha256_12": "7336172ba054",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 6,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-28T21:07:52+00:00",
+  "window": {
+   "from": "2026-12-27T21:07:52+00:00",
+   "to": "2026-12-28T21:07:52+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "ukraine-202612282107"
+  },
+  "summary": "צבא אוקראינה החל להפעיל מבצעית טילים בליסטיים מתוצרת עצמית לתקיפת מטרות ביטחוניות ותעשייתיות בעומק שטח רוסיה, במקביל לעיכובים קריטיים באספקת טילי יירוט מערביים עבור מערכות ההגנה האווירית שלו. מנגד, הכוחות הרוסיים ממשיכים לפגוע בריכוזי אוכלוסייה אזרחיים, נערכים למתקפת טילים נרחבת נגד מתקני אנרגיה ומים, ומפעילים לוחמה אלקטרונית לשיבוש קשר בחזית זפוריז'יה. לצד הלחימה הושגו הבנות על עסקת חילופי מאות שבויים, בעוד מוסקבה נאלצה להודות באירוע חריג שבו חדר טיל שיוט שלה למרחב האווירי של פינלנד.",
+  "fronts": [
+   {
+    "name": "זפוריז'יה",
+    "status": "שיבושי תקשורת לוויינית כתוצאה מלוחמה אלקטרונית רוסית ופעולות אוקראיניות לביצור קווי ההגנה"
+   },
+   {
+    "name": "סומי",
+    "status": "פגיעות כטב\"מים רוסיים במתקני תשתית אזרחיים ובקרבת מקלטים עם נפגעים בנפש"
+   },
+   {
+    "name": "חזית הדרום (חרסון ומיקולאייב)",
+    "status": "פינוי כפוי וסינון של עשרות תושבים בלשון היבשה קינבורן ודיווחים על חילופי תקיפות הדדיים באולשקי"
+   },
+   {
+    "name": "עומק שטח רוסיה",
+    "status": "תקיפות אוקראיניות ממוקדות נגד מפעלים אוויריים, רכיבים אלקטרוניים ומערכות הגנה באמצעות טילים עצמאיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12282107-01",
+    "title": "תקיפות אוקראיניות בעומק רוסיה באמצעות טילים בליסטיים ושיוט מתוצרת עצמית",
+    "summary": "צבא אוקראינה תקף מפעל רכיבים אלקטרוניים צבאיים בבריאנסק ומפעל אווירי בסמולנסק תוך שימוש ראשון בטילים בליסטיים מייצור עצמי, וכן פגע במערכת פנציר באדלר ובמרכז כטב\"מים בדונצק.",
+    "axis": "עומק רוסיה והשטחים הכבושים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-27T21:54:32+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-27T21:54:32+00:00",
+    "last_update_at": "2026-12-28T19:17:30+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת למפעלים הצבאיים ולמערכות הנשק לא אומתה באופן בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+      "published_at": "2026-12-28T19:17:30+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199704-ukraine-strikes-russian-pantsirs2-system-near-adler-drone-hub-in-donetsk.html",
+      "published_at": "2026-12-28T18:40:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069793/",
+      "published_at": "2026-12-28T17:23:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+      "published_at": "2026-12-28T02:12:43+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T23:05:52+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50790",
+      "published_at": "2026-12-27T21:54:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בריאנסק, רוסיה",
+      "lat": 53.2789,
+      "lon": 34.3659
+     },
+     {
+      "name": "סמולנסק, רוסיה",
+      "lat": 54.7814,
+      "lon": 32.0461
+     },
+     {
+      "name": "אדלר, רוסיה",
+      "lat": 43.4254,
+      "lon": 39.9237
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12282107-02",
+    "title": "הודאת רוסיה בחדירת טיל שיוט למרחב האווירי של פינלנד עקב תקלה",
+    "summary": "נשיא רוסיה שוחח עם נשיא פינלנד והודה כי טיל שיוט רוסי חדר למרחב האווירי הפיני בטעות בעקבות כשל טכני, והתנצל על התקרית.",
+    "axis": "הזירה הבינלאומית והגבול הצפוני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T15:18:45+00:00",
+    "last_update_at": "2026-12-28T19:17:30+00:00",
+    "what_is_not_verified": "האם החדירה נבעה אך ורק מתקלה טכנית או שהייתה מכוונת לעבר מחסן נשק כפי שהעריכו גורמים צבאיים בפינלנד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+      "published_at": "2026-12-28T19:17:30+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/byqptzxmmx",
+      "published_at": "2026-12-28T18:05:43+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069794/",
+      "published_at": "2026-12-28T17:23:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/",
+      "published_at": "2026-12-28T16:45:20+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
+      "published_at": "2026-12-28T16:09:50+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50811",
+      "published_at": "2026-12-28T15:18:45+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12282107-03",
+    "title": "פגיעת כטב\"ם רוסי בסמוך למקלט בעיר שוסטקה",
+    "summary": "מתקפת כטב\"ם רוסית פגעה בכניסה למקלט במתקן תשתית אזרחי בעיר שוסטקה שבמחוז סומי, וגרמה למותם של אישה ושני גברים.",
+    "axis": "סומי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T18:52:00+00:00",
+    "last_update_at": "2026-12-28T20:12:58+00:00",
+    "what_is_not_verified": "מספר הפצועים המדויק שחולצו מבין ההריסות באתר הפגיעה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
+      "published_at": "2026-12-28T20:12:58+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069806/",
+      "published_at": "2026-12-28T18:52:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "שוסטקה, מחוז סומי, אוקראינה",
+      "lat": 51.8644,
+      "lon": 33.4729
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12282107-04",
+    "title": "עיכובים באספקת טילי יירוט מערביים ואזהרה ממתקפת טילים רוסית נרחבת",
+    "summary": "נשיא אוקראינה התריע מפני עיכובים בקבלת משלוחי טילי יירוט למערכות נאסמס, במקביל להיערכות רוסית לשיגור עשרות טילים נגד תשתיות מים, אנרגיה ותחבורה.",
+    "axis": "העורף האוקראיני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-28T18:42:00+00:00",
+    "last_update_at": "2026-12-28T19:33:00+00:00",
+    "what_is_not_verified": "המועד המדויק שבו תחל המתקפה הרוסית המתוכננת וכמות הטילים המדויקת שתיורה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199738-ukraines-defense-ministry-analyzes-how-russia-exploited-christmas-ceasefire.html",
+      "published_at": "2026-12-28T19:33:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4199731-zelensky-air-defense-interceptor-deliveries-delayed-particularly-nasams-missile-shipment.html",
+      "published_at": "2026-12-28T18:59:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069804/",
+      "published_at": "2026-12-28T18:42:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12282107-05",
+    "title": "סיכום על עסקת חילופי שבויים להשבת 700 לוחמים אוקראינים",
+    "summary": "אוקראינה ורוסיה הגיעו להבנות על חילופי שבויים במסגרתם צפויים לחזור 700 שבויים אוקראינים לבתיהם לקראת השנה האזרחית החדשה.",
+    "axis": "משא ומתן וערוצים דיפלומטיים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T17:16:22+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T17:16:22+00:00",
+    "last_update_at": "2026-12-28T19:17:30+00:00",
+    "what_is_not_verified": "זהות ומספר השבויים הרוסים שישוחררו בתמורה במסגרת העסקה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+      "published_at": "2026-12-28T19:17:30+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/",
+      "published_at": "2026-12-28T17:16:22+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12282107-06",
+    "title": "פינוי כפוי של עשרות אזרחים על ידי כוחות רוסיים בלשון היבשה קינבורן",
+    "summary": "כוחות הצבא הרוסי העבירו בכפייה כ-33 אזרחים מלשון היבשה קינבורן למתקן ביטחוני לשם חקירות, בעקבות מבצע סיוע הומניטרי אוקראיני שבוצע באמצעות רחפנים.",
+    "axis": "מיקולאייב והדרום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-28T18:10:00+00:00",
+    "last_update_at": "2026-12-28T18:10:00+00:00",
+    "what_is_not_verified": "הדיווחים שלפיהם האזרחים שהועברו הוכו על ידי הכוחות הרוסיים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069802/",
+      "published_at": "2026-12-28T18:10:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לשון היבשה קינבורן, מחוז מיקולאייב, אוקראינה",
+      "lat": 46.5503,
+      "lon": 31.5377
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12282107-07",
+    "title": "שיבושי תקשורת לוויינית ותגבור מערכי הגנה בחזית זפוריז'יה",
+    "summary": "באוקראינה מדווחים על שיבושים ברשת סטארשילד בחזית זפוריז'יה כתוצאה מלוחמה אלקטרונית רוסית, לצד נקיטת צעדים שלטוניים לתגבור מערכי הביצור וההגנה בעיר ובסביבתה.",
+    "axis": "זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-28T19:10:00+00:00",
+    "last_update_at": "2026-12-28T19:17:30+00:00",
+    "what_is_not_verified": "היקף ההשפעה של שיבושי הלוחמה האלקטרונית על תפקוד הכוחות בשטח.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+      "published_at": "2026-12-28T19:17:30+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199734-zelensky-announces-further-measures-to-bolster-zaporizhzhias-defense.html",
+      "published_at": "2026-12-28T19:10:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "הטענה כי חדירת טיל השיוט הרוסי לשטח פינלנד נבעה מתקלה טכנית בלבד ולא מפעולה מכוונת",
+   "היקף הנפגעים והאבדות בעיירה אולשקי שנטען בדיווחי הצד הרוסי",
+   "הערכת המודיעין האוקראיני בדבר מתקפה רוסית מתוכננת של כשבעים טילים על תשתיות מים ואנרגיה",
+   "הדיווחים שלפיהם האזרחים שהועברו בכפייה מלשון היבשה קינבורן הוכו בידי כוחות הביטחון הרוסיים"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0677,
+    "unit": "USD",
+    "change_pct": -0.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-28T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "השגת יעדי המבצע הצבאי ושחרור שטחים נוספים",
+     "מניעת הסלמה ישירה וחיכוך מכוון עם מדינות ברית נאט\"ו"
+    ],
+    "inferred": [
+     "פגיעה מסיבית במערך האנרגיה, התחבורה והמים של אוקראינה לשבירת כושר העמידה האזרחי והצבאי",
+     "שיבוש מערכות השליטה והתקשורת הלוויינית של צבא אוקראינה בחזית הלחימה",
+     "הידוק השליטה באוכלוסייה האזרחית בשטחים הכבושים ומניעת שיתוף פעולה עם קייב"
+    ],
+    "forecast": [
+     "שיגור מטחי טילים וכטב\"מים כבדים לעבר מטרות תשתית ברחבי אוקראינה בתום תקופת הפסקת האש",
+     "המשך הפעלת מאמצי לוחמה אלקטרונית אינטנסיביים לאורך גזרת זפוריז'יה"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הכנסת טילים בליסטיים מתוצרת מקומית לשימוש מבצעי שוטף",
+     "האצת קבלת טילי יירוט מערביים עבור מערכות ההגנה האווירית",
+     "השבת מאות לוחמים ושבויים במסגרת עסקאות חילופין"
+    ],
+    "inferred": [
+     "פגיעה בתעשייה הביטחונית הרוסית הרחק מקו החזית כדי להפחית את יכולת ההתחמשות של מוסקבה",
+     "הפעלת לחץ דיפלומטי על ארצות הברית ואירופה להתמודדות עם חידוש גלי התקיפה הרוסיים",
+     "ביצור מרחב זפוריז'יה למניעת הבקעה רוסית באזור הדרום"
+    ],
+    "forecast": [
+     "הגברת קצב התקיפות בעומק שטח רוסיה באמצעות חימוש בליסטי ושיוט מייצור עצמי",
+     "מימוש עסקת חילופי השבויים לשחרור מאות לוחמים בימים הקרובים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-28T21:07:52+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+    "accessed_at": "2026-12-28T21:07:52+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+    "accessed_at": "2026-12-28T21:07:52+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
+    "accessed_at": "2026-12-28T21:07:52+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069802/",
+    "accessed_at": "2026-12-28T21:07:52+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50811",
+    "accessed_at": "2026-12-28T21:07:52+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4199734-zelensky-announces-further-measures-to-bolster-zaporizhzhias-defense.html",
+    "accessed_at": "2026-12-28T21:07:52+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/byqptzxmmx",
+    "accessed_at": "2026-12-28T21:07:52+00:00"
+   }
+  ]
+ }
+}
