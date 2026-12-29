@@ -1,0 +1,252 @@
+{
+ "status": "draft",
+ "received_sha256_12": "e670536d4f67",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 2,
+   "initial": 1,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-29T10:00:34+00:00",
+  "window": {
+   "from": "2026-12-28T10:00:34+00:00",
+   "to": "2026-12-29T10:00:34+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612291000"
+  },
+  "summary": "העימות הצבאי בין סעודיה לחות'ים התלקח מחדש בעוצמה גבוהה, כאשר סעודיה מנחיתה תקיפות אוויריות נרחבות בצנעא ובמחוזות נוספים, והחות'ים מגיבים בפגיעה בתשתיות קריטיות בתוך שטח הממלכה. במקביל, נמשכים קרבות עזים בתוך תימן עצמה, במיוחד במחוז תעז, בין כוחות הממשלה המוכרת לבין המיליציה החות'ית. החיכוך הביטחוני משפיע קשות על האוכלוסייה האזרחית ומשבש את שגרת החיים והחינוך בערים הגדולות.",
+  "fronts": [
+   {
+    "name": "חזית תימן – סעודיה",
+    "status": "הסלמה חריפה הכוללת תקיפות אוויריות סעודיות נרחבות ותקיפות תגמול חות'יות על תשתיות בסעודיה"
+   },
+   {
+    "name": "חזית פנים-תימנית (תעז)",
+    "status": "לחימה קרקעית פעילה ומתמשכת בין צבא ממשלת תימן לכוחות החות'יים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12291000-01",
+    "title": "גל תקיפות אוויריות וטיליות של סעודיה ברחבי תימן",
+    "summary": "סעודיה ביצעה מאות תקיפות מהאוויר ושיגורי טילים לעבר צנעא ומחוזות נוספים בהם תעז, לחג ומאריב, תוך פגיעה באזורים מאוכלסים ונפגעים בקרב אזרחים.",
+    "axis": "סעודיה – חות'ים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-28T17:33:00+00:00",
+    "last_update_at": "2026-12-29T09:00:29+00:00",
+    "what_is_not_verified": "מספר התקיפות המדויק (נטען 204) ומספר הנפגעים לא אומתו על ידי גורם בלתי תלוי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attacks-targeted-civilians-killed-children-yemen-houthis-say",
+      "published_at": "2026-12-28T17:33:00+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/middle-east-eye-picks-year-2026",
+      "published_at": "2026-12-29T09:00:29+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+      "published_at": "2026-12-29T07:42:50+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     },
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     },
+     {
+      "name": "מאריב, תימן",
+      "lat": 15.4579,
+      "lon": 45.323
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12291000-02",
+    "title": "חדירת מערכות ההגנה ותקיפת תשתיות סעודיות על ידי החות'ים",
+    "summary": "החות'ים הצליחו לחדור את מערכי ההגנה הסעודיים ולפגוע בשדות תעופה, מתקני נפט, גורדי שחקים ותשתיות אסטרטגיות בממלכה.",
+    "axis": "חות'ים – סעודיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T09:00:29+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T09:00:29+00:00",
+    "last_update_at": "2026-12-29T09:00:29+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק באתרי התשתית בסעודיה ומועדי הפגיעות המדויקים אינם מפורטים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/middle-east-eye-picks-year-2026",
+      "published_at": "2026-12-29T09:00:29+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12291000-03",
+    "title": "הסלמת הלחימה במחוז תעז ומות מפקד בכיר של ממשלת תימן",
+    "summary": "עימותים עזים מתנהלים במחוז תעז שבהם נהרג מפקד בכיר בצבא ממשלת תימן המוכרת, לצד פעולות שבהן נפגעו מאות אנשי המיליציה החות'ית.",
+    "axis": "ממשלת תימן – חות'ים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-28T17:13:43+00:00",
+    "last_update_at": "2026-12-29T07:25:55+00:00",
+    "what_is_not_verified": "המספר הכולל של אבדות החות'ים המדווח על ידי צבא תימן לא אומת על ידי מקור עצמאי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_a975e5d9a0189936",
+      "url": "https://www.newarab.com/news/after-us-strikes-cuba-iran-says-trump-threat-global-peace",
+      "published_at": "2026-12-29T07:25:55+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_a975e5d9a0189936",
+      "url": "https://www.sabanew.net/viewstory/158516",
+      "published_at": "2026-12-28T17:13:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12291000-04",
+    "title": "תיעוד הוצאות להורג ומקרי רצח מצד המיליציה החות'ית",
+    "summary": "ארגון אזרחי תיעד מקרים של הרג והוצאות להורג בשטח שבוצעו בידי כוחות חות'יים נגד עשרות קורבנות.",
+    "axis": "פנים-תימני",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T09:34:05+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T09:34:05+00:00",
+    "last_update_at": "2026-12-29T09:34:05+00:00",
+    "what_is_not_verified": "זהות הקורבנות ופרטי האירועים שבהם נהרגו לא פורטו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158530",
+      "published_at": "2026-12-29T09:34:05+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת החות'ים על 204 תקיפות סעודיות ביממה אחת",
+   "היקף האבדות המדויק בקרב פעילי החות'ים במחוז תעז",
+   "פרטי הפגיעות בתשתיות הנפט ושדות התעופה בסעודיה"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3249,
+    "unit": "ILS",
+    "change_pct": 0.67,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-28T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "התנועה החות'ית (אנצאר אללה)",
+    "declared": [
+     "תגובה והרתעה מול התקיפות האוויריות של הקואליציה הסעודית"
+    ],
+    "inferred": [
+     "שימור השליטה בצפון תימן ובצנעא תוך גביית מחיר כלכלי ותשתיתי מסעודיה",
+     "הרחבת האחיזה הקרקעית במחוזות שבמחלוקת כמו תעז ומאריב"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור כטב\"מים וטילים לעבר מטרות בעומק שטח סעודיה"
+    ]
+   },
+   {
+    "actor": "סעודיה",
+    "declared": [],
+    "inferred": [
+     "החלשת היכולות הצבאיות של החות'ים והגנה על ערי הממלכה ומתקני הנפט",
+     "הפעלת לחץ צבאי כבד באזורי השליטה החות'יים כדי לכפות עצירת מתקפות"
+    ],
+    "forecast": [
+     "המשך גיחות הפצצה אוויריות אינטנסיביות מבסיסים בדרום הממלכה לעבר מטרות בצפון תימן"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן המוכרת בינלאומית",
+    "declared": [
+     "המשך המערכה הצבאית נגד החות'ים ופגיעה בריכוזי כוחותיהם"
+    ],
+    "inferred": [
+     "בלימת התקדמות החות'ים במחוז תעז והשבת שטחים לשליטת הממשלה"
+    ],
+    "forecast": [
+     "המשך קרבות שחיקה מקומיים במוקדי החיכוך המרכזיים ללא הכרעה מהירה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+    "accessed_at": "2026-12-29T10:00:34+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/news/middle-east-eye-picks-year-2026",
+    "accessed_at": "2026-12-29T10:00:34+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/after-us-strikes-cuba-iran-says-trump-threat-global-peace",
+    "accessed_at": "2026-12-29T10:00:34+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158530",
+    "accessed_at": "2026-12-29T10:00:34+00:00"
+   }
+  ]
+ }
+}

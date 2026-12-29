@@ -1,0 +1,580 @@
+{
+ "status": "draft",
+ "received_sha256_12": "8c653c2eff27",
+ "preview": {
+  "events": 13,
+  "levels": {
+   "shared_root": 7,
+   "initial": 4,
+   "verified": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-29T09:59:26+00:00",
+  "window": {
+   "from": "2026-12-28T09:59:26+00:00",
+   "to": "2026-12-29T09:59:26+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612290959"
+  },
+  "summary": "הלחימה בין צבא רוסיה לצבא אוקראינה מתאפיינת בחילופי מהלומות אוויריות נרחבים, כאשר רוסיה משגרת כטב\"מים וטילים לעבר תשתיות אנרגיה ואזורי מגורים ומביאה לנפגעים ולהפסקות חשמל ממושכות באוקראינה. במקביל, כוחות אוקראינה פועלים בעומק השטח הרוסי ובשטחים הכבושים נגד מתקני ייצור צבאיים ומערכי כטב\"מים. במישור המדיני והאסטרטגי, העמדות נותרות נוקשות על רקע דרישות מוסקבה להסדרי ביטחון נרחבים מול נאט\"ו ותקריות גבול באזור הבלטי.",
+  "fronts": [
+   {
+    "name": "חזית זפוריז'יה",
+    "status": "תקיפות אוויריות על אזורי תעשייה ומגורים ודיווחים על שיבושי לוחמה אלקטרונית בתקשורת הלוויינית"
+   },
+   {
+    "name": "עורף אוקראינה (מחוזות אודסה, קייב, חרקוב, סומי ופולטבה)",
+    "status": "מתקפות כטב\"מים רוסיות מסיביות, פגיעה במתקני אנרגיה והפעלת השבתות חשמל נרחבות"
+   },
+   {
+    "name": "חצי האי קינבורן והים השחור",
+    "status": "מתיחות הומניטרית ודיווחים על פינוי כפוי של עשרות תושבים בידי כוחות רוסיים"
+   },
+   {
+    "name": "הגבול הבינלאומי של נאט\"ו (המרחב האווירי של פינלנד)",
+    "status": "מתיחות לאחר יירוט טיל שיוט רוסי שהוגדר על ידי מוסקבה כתקלה טכנית"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12290959-01",
+    "title": "מתקפת כלי טיס בלתי מאוישים רוסית נרחבת על אוקראינה ופגיעה באתרי תשתית",
+    "summary": "כוחות רוסיים שיגרו מאה שישים ותשעה כלי טיס בלתי מאוישים לעבר יעדים באוקראינה. מערכות ההגנה האווירית יירטו או שיבשו מאה ושלושים מהם, בעוד פגיעות אותרו בעשרים ושלושה מוקדים.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T18:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T05:48:00+00:00",
+    "last_update_at": "2026-12-29T06:40:00+00:00",
+    "what_is_not_verified": "אין אימות עצמאי להיקף היירוטים המדויק או לכל אתרי הפגיעה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199796-ukraines-air-defenses-shoot-down-or-jam-130-russian-drones-overnight.html",
+      "published_at": "2026-12-29T06:40:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069855/",
+      "published_at": "2026-12-29T05:48:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אוריול, רוסיה",
+      "lat": 52.9709,
+      "lon": 36.0642
+     },
+     {
+      "name": "מילרובו, רוסיה",
+      "lat": 48.9196,
+      "lon": 40.3919
+     },
+     {
+      "name": "הווארדייסקה, קרים",
+      "lat": 45.1157,
+      "lon": 34.0239
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12290959-02",
+    "title": "פגיעות במחסנים ומתקן אנרגיה במחוז אודסה",
+    "summary": "תקיפה לילית רוסית גרמה לנזקים למחסנים, מבנה מנהלה ומתקן אנרגיה באזור מחוז אודסה.",
+    "axis": "מחוז אודסה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T09:33:00+00:00",
+    "last_update_at": "2026-12-29T09:33:00+00:00",
+    "what_is_not_verified": "היקף הנזק המדויק למתקן האנרגיה אינו מאומת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199864-russian-attack-damages-warehouses-energy-facility-in-odesa-region.html",
+      "published_at": "2026-12-29T09:33:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אודסה, אוקראינה",
+      "lat": 46.4843,
+      "lon": 30.7323
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12290959-03",
+    "title": "תקיפה רוסית על מבני מגורים ומפעל בזפוריז'יה",
+    "summary": "פגיעות רוסיות בשכונות שווצ'נקיבסקי ודניפרובסקי בעיר זפוריז'יה הביאו למותה של אישה ולפציעתם של מספר אזרחים, לצד נזק למבני תעשייה ובתי מגורים.",
+    "axis": "חזית זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T08:02:00+00:00",
+    "last_update_at": "2026-12-29T08:35:00+00:00",
+    "what_is_not_verified": "קיימת סתירה בדיווחים לגבי מספר הפצועים, בין ארבעה לשבעה נפגעים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199845-russian-strike-on-industrial-facility-in-zaporizhzhia-injures-four.html",
+      "published_at": "2026-12-29T08:35:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069867/",
+      "published_at": "2026-12-29T08:02:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12290959-04",
+    "title": "הפסקות חשמל במחוזות קייב, חרקוב, סומי ופולטבה",
+    "summary": "הפסקות חשמל במתכונת חירום הופעלו במספר מחוזות באוקראינה, בעוד באזור קייב נמשכו ניתוקים יזומים תחת הגבלות חמורות ברשת.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T07:19:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T07:19:00+00:00",
+    "last_update_at": "2026-12-29T08:56:00+00:00",
+    "what_is_not_verified": "משך הזמן הצפוי של הפסקות החירום אינו מצוין",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-economy/4199854-emergency-power-outages-affect-three-more-regions.html",
+      "published_at": "2026-12-29T08:56:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-economy/4199840-emergency-power-outages-continue-in-kyiv-extensive-scheduled-cuts-in-surrounding-region.html",
+      "published_at": "2026-12-29T08:21:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-economy/4199816-emergency-power-outages-in-four-districts-of-kyiv-region.html",
+      "published_at": "2026-12-29T07:19:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     },
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     },
+     {
+      "name": "פולטבה, אוקראינה",
+      "lat": 49.5897,
+      "lon": 34.5508
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12290959-05",
+    "title": "תקיפות כטב\"מים רוסיות קטלניות בחרקוב ובסומי",
+    "summary": "פגיעות כלי טיס בלתי מאוישים רוסיים הובילו למותם של ארבעה אזרחים שנעו ברכבים במחוז חרקוב, וכן לשלושה הרוגים מפגיעה במבנה מקלט בעיר שוסטקה שבמחוז סומי.",
+    "axis": "צפון-מזרח אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T20:12:58+00:00",
+    "last_update_at": "2026-12-29T02:52:42+00:00",
+    "what_is_not_verified": "סוג החימוש המדויק שפגע במקלט אינו מאומת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-drone-attack-kills-4-civilians-in-kharkiv-oblast/",
+      "published_at": "2026-12-29T02:52:42+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
+      "published_at": "2026-12-28T20:12:58+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "שוסטקה, אוקראינה",
+      "lat": 51.8644,
+      "lon": 33.4729
+     },
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12290959-06",
+    "title": "הודאת פוטין בחדירת טיל שיוט רוסי למרחב האווירי של פינלנד",
+    "summary": "נשיא רוסיה שוחח בטלפון עם נשיא פינלנד והודה כי טיל שיוט רוסי מדגם קיי-אייץ'-101 חדר למרחב האווירי הפיני בגלל כשל טכני, כאשר נשיא פינלנד מסר שפוטין התנצל על כך.",
+    "axis": "הזירה הבינלאומית והגבול הצפוני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T15:18:45+00:00",
+    "last_update_at": "2026-12-29T01:01:16+00:00",
+    "what_is_not_verified": "הקרמלין טרם פרסם הודעה פומבית רשמית משלו על השיחה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+      "published_at": "2026-12-29T01:01:16+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+      "published_at": "2026-12-28T19:17:30+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
+      "published_at": "2026-12-28T16:09:50+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50811",
+      "published_at": "2026-12-28T15:18:45+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12290959-07",
+    "title": "תקיפות אוקראיניות על מרכז הגנה אווירית באדלר ונמל כטב\"מים בדונייצק",
+    "summary": "המטה הכללי של צבא אוקראינה דיווח כי כוחותיו תקפו מתקן לייצור מערכות פנציר באזור קרסנודאר וכן בסיס לשיגור והכנת כלי טיס בלתי מאוישים בשטח הכבוש בדונייצק.",
+    "axis": "עומק רוסיה ודונייצק הכבושה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T19:17:30+00:00",
+    "last_update_at": "2026-12-29T01:01:16+00:00",
+    "what_is_not_verified": "היקף הנזק בפועל במתקנים הרוסיים לא אומת בידי גורם ניטרלי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+      "published_at": "2026-12-29T01:01:16+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+      "published_at": "2026-12-28T19:17:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אדלר, רוסיה",
+      "lat": 43.4254,
+      "lon": 39.9237
+     },
+     {
+      "name": "דונייצק, אוקראינה",
+      "lat": 48.0159,
+      "lon": 37.8013
+     },
+     {
+      "name": "סמולנסק, רוסיה",
+      "lat": 54.7814,
+      "lon": 32.0461
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12290959-08",
+    "title": "דרישת רוסיה להחזרת נאט\"ו לגבולות 1997 ותגובת הנגד של קייב",
+    "summary": "שר החוץ הרוסי סרגיי לברוב חזר על הדרישה המשפטית שהברית הצפון-אטלנטית תיסוג לקווי שנת 1997. בתגובה הציע שר החוץ של אוקראינה שרוסיה תיסוג קודם משטחי אוקראינה וגאורגיה.",
+    "axis": "מגעים מדיניים ודרישות ביטחון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T07:40:00+00:00",
+    "last_update_at": "2026-12-29T09:20:00+00:00",
+    "what_is_not_verified": "אין אישור לקיומו של משא ומתן פעיל על בסיס דרישות אלו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069875/",
+      "published_at": "2026-12-29T09:20:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069863/",
+      "published_at": "2026-12-29T07:40:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12290959-09",
+    "title": "דיווח אוקראיני על מאה שבעים ותשעה עימותים בחזית",
+    "summary": "צבא אוקראינה דיווח על מאה שבעים ותשעה קרבות לאורך קווי העימות מול הכוחות הרוסיים במהלך יממה אחת.",
+    "axis": "קווי המגע במזרח ובדרום אוקראינה",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T07:02:00+00:00",
+    "last_update_at": "2026-12-29T07:02:00+00:00",
+    "what_is_not_verified": "פירוט המיקומים המדויקים של כלל העימותים אינו מופיע בטקסט",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4199812-ukraine-reports-179-clashes-with-russian-forces-along-front-line.html",
+      "published_at": "2026-12-29T07:02:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12290959-10",
+    "title": "טענות רוסיות ליירוט עשרות כטב\"מים אוקראיניים",
+    "summary": "קבוצת הכוחות הרוסית מערב דיווחה על יירוט שמונים ותשעה כלי טיס בלתי מאוישים אוקראיניים והשמדת עשרות עמדות שליטה במהלך יממה.",
+    "axis": "הגזרה המערבית של צבא רוסיה",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T02:25:28+00:00",
+    "last_update_at": "2026-12-29T02:25:28+00:00",
+    "what_is_not_verified": "הנתונים נמסרו מצד אחד בלבד וללא אימות חיצוני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2242563",
+      "published_at": "2026-12-29T02:25:28+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12290959-11",
+    "title": "שיבושים ברשת סטארשילד בחזית זפוריז'יה",
+    "summary": "אוקראינה דיווחה על שיבושים בתפקוד מערכת סטארשילד בגזרת זפוריז'יה, כאשר החשד מיוחס לפעילות לוחמה אלקטרונית רוסית.",
+    "axis": "חזית זפוריז'יה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T19:17:30+00:00",
+    "last_update_at": "2026-12-28T19:17:30+00:00",
+    "what_is_not_verified": "הגורם המדויק לשיבושים טרם אומת באופן רשמי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+      "published_at": "2026-12-28T19:17:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זפוריז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12290959-12",
+    "title": "פינוי בכפייה של אזרחים מלשון היבשה קינבורן",
+    "summary": "הצבא האוקראיני טען כי כוחות רוסיים העבירו בכפייה למעלה משלושים אזרחים מחצי האי קינבורן שבים השחור בעקבות משלחת סיוע הומניטרי.",
+    "axis": "לשון היבשה קינבורן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T22:01:56+00:00",
+    "last_update_at": "2026-12-28T22:01:56+00:00",
+    "what_is_not_verified": "המניעים המדויקים ויעד העברת האזרחים אינם מאומתים מעבר לטענות צבא אוקראינה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/",
+      "published_at": "2026-12-28T22:01:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לשון היבשה קינבורן, אוקראינה",
+      "lat": 46.5503,
+      "lon": 31.5377
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12290959-13",
+    "title": "מעצר מנהל חברה ברוסיה באשמת סיוע למודיעין האוקראיני",
+    "summary": "שירות הביטחון הפדרלי של רוסיה עצר מנכ\"ל חברה בגין מתן גישה בלתי מורשית למערכות מידע ממשלתיות לצורך איסוף נתונים על גורמי ביטחון רוסיים עבור אוקראינה.",
+    "axis": "הזירה הפנימית ברוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T07:23:27+00:00",
+    "last_update_at": "2026-12-29T07:23:27+00:00",
+    "what_is_not_verified": "זהות העצור והחברה שבראשה עמד לא פורסמו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_fsb",
+      "url": "https://tass.com/society/2242647",
+      "published_at": "2026-12-29T07:23:27+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת הצבא האוקראיני בדבר אבדות רוסיות מצטברות של מעל מיליון ושבע מאות אלף חיילים",
+   "מספר הנפגעים המדויק בתקיפה על העיר זפוריז'יה (קיימת סתירה בין ארבעה לשבעה פצועים)",
+   "מידת המעורבות הרוסית בסדרת פיצוצים והצתות במפעלים צבאיים ומחסנים ברחבי אירופה",
+   "הטענה לגבי ניסיונות כפייה לגיוס צעירות לשירות צבאי במחוז קמרובו ברוסיה"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0677,
+    "unit": "USD",
+    "change_pct": -0.17,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-28T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "החזרת התפרסות ברית נאט\"ו לקווי שנת 1997 ומניעת הרחבתה",
+     "עיגון עקרון אי-חלוקת הביטחון בהסכמים משפטיים מחייבים מול המערב"
+    ],
+    "inferred": [
+     "שחיקת רשת החשמל והתשתיות האזרחיות של אוקראינה להגברת הלחץ החברתי והכלכלי",
+     "פגיעה ביכולות השיגור והשליטה של מערכי הכטב\"מים האוקראיניים"
+    ],
+    "forecast": [
+     "המשך מתקפות אוויריות מרוכזות על מערכות האנרגיה באוקראינה במהלך החורף",
+     "שימור עמדה נוקשה במגעים בינלאומיים והימנעות מוויתורים טריטוריאליים"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "נסיגה מלאה של הכוחות הרוסיים מכל שטחי המדינה ומגאורגיה",
+     "המשך הגנה על המרחב האווירי ושחרור מאות שבויי מלחמה"
+    ],
+    "inferred": [
+     "שיבוש שרשראות הייצור הצבאיות הרוסיות באמצעות פגיעה ממוקדת במפעלים ובסיסי כטב\"מים בעומק רוסיה",
+     "שימור תשומת הלב הבינלאומית והסיוע הצבאי מהמערב מחשש להסטת קשב לעימותים אחרים"
+    ],
+    "forecast": [
+     "האצת חיבור מתקני אנרגיה מתחדשת כמענה לפגיעות בתחנות הכוח המסורתיות",
+     "המשך פעולות ממוקדות נגד מערכי הגנה אווירית ומוקדי ייצור בעומק רוסיה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+    "accessed_at": "2026-12-29T09:59:26+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/",
+    "accessed_at": "2026-12-29T09:59:26+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
+    "accessed_at": "2026-12-29T09:59:26+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069863/",
+    "accessed_at": "2026-12-29T09:59:26+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/society/2242647",
+    "accessed_at": "2026-12-29T09:59:26+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50811",
+    "accessed_at": "2026-12-29T09:59:26+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4199812-ukraine-reports-179-clashes-with-russian-forces-along-front-line.html",
+    "accessed_at": "2026-12-29T09:59:26+00:00"
+   }
+  ]
+ }
+}

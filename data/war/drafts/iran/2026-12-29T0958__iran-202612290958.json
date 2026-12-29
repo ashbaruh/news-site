@@ -1,0 +1,361 @@
+{
+ "status": "draft",
+ "received_sha256_12": "4ef97d62cbb4",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 1,
+   "initial": 6,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-29T09:58:28+00:00",
+  "window": {
+   "from": "2026-12-28T09:58:28+00:00",
+   "to": "2026-12-29T09:58:28+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612290958"
+  },
+  "summary": "המערכה בין איראן לבין ארצות הברית וישראל מתאפיינת בלחץ ימי מתמשך, מצור כלכלי ותקריות פגיעה בכלי שיט במצר הורמוז. טהראן מסרבת לנהל שיחות ישירות עם וושינגטון כל עוד מוטלות עליה סנקציות ומצור, ומגבה תגובה צבאית של שלוחותיה נגד ישראל. במקביל, ארצות הברית מגבירת לחץ בינלאומי להרחבת נוכחות בעלות בריתה בזירה הימית.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ הפרסי",
+    "status": "פגיעות חוזרות במכליות נפט לצד מצור ימי אמריקאי והרחבת נוכחות בינלאומית"
+   },
+   {
+    "name": "העימות המדיני איראן - ארצות הברית",
+    "status": "מבוי סתום במגעים, הצבת תנאים מוקדמים של הסרת סנקציות והאשמות הדדיות"
+   },
+   {
+    "name": "הציר מול ישראל ושלוחות איראן",
+    "status": "מתיחות צבאית על רקע סיכולים ממוקדים ואיומי תגובה מצד חזבאללה וטהראן"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12290958-01",
+    "title": "פגיעות במכליות נפט וכלי שיט במצר הורמוז",
+    "summary": "מספר מכליות נפגעו מעצמים או קליעים לא מזוהים ליד עומאן, כולל מכלית גז קטארית, ומשמרות המהפכה דיווחו על דליקות בשלוש מכליות שלטענתם נעו בנתיבים לא מורשים.",
+    "axis": "מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-28T17:04:56+00:00",
+    "last_update_at": "2026-12-29T07:29:48+00:00",
+    "what_is_not_verified": "זהות המשגרים של העצמים או טיב הקליעים שפגעו בכלי השיט לא אומתה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86362238/Three-oil-tankers-explode-west-of-Strait-of-Hormuz-North-of",
+      "published_at": "2026-12-29T07:29:48+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+      "published_at": "2026-12-29T06:37:58+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-unknown-projectile-hormuz-ukmto",
+      "published_at": "2026-12-28T21:55:56+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz",
+      "published_at": "2026-12-28T17:04:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ח'סב, עומאן",
+      "lat": 26.1841,
+      "lon": 56.247
+     },
+     {
+      "name": "כומזאר, עומאן",
+      "lat": 26.3383,
+      "lon": 56.4099
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12290958-02",
+    "title": "הצבת תנאים איראניים למשא ומתן עם ארצות הברית",
+    "summary": "דובר משרד החוץ של איראן הבהיר כי לא יתקיים משא ומתן מול ארצות הברית ללא הסרת הסנקציות וסיום המצור הימי האמריקאי.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T04:46:29+00:00",
+    "last_update_at": "2026-12-29T04:46:29+00:00",
+    "what_is_not_verified": "האם הועברו מסרים נוספים בערוצים חשאיים מעבר להצהרה הפומבית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-says-no-talks-us-unless-sanctions-lifted-naval-blockade-ended",
+      "published_at": "2026-12-29T04:46:29+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12290958-03",
+    "title": "מצור ימי אמריקאי על מכליות נפט איראניות",
+    "summary": "עשרות מכליות המובילות נפט גולמי ומוצרי אנרגיה איראניים נותרו מרותקות מול חופי המדינה תחת פיקוח מצור ימי אמריקאי.",
+    "axis": "המפרץ הפרסי",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T01:41:29+00:00",
+    "last_update_at": "2026-12-29T01:41:29+00:00",
+    "what_is_not_verified": "המספר המדויק של המכליות המרותקות בפועל נמסר מגוף מחקר ולא מגורם רשמי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612298442",
+      "published_at": "2026-12-29T01:41:29+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12290958-04",
+    "title": "הצהרות טראמפ על הלחימה והשליטה בנתיבי הנפט",
+    "summary": "נשיא ארצות הברית טען כי ארצו שולטת לחלוטין במצר הורמוז, מפיקה נפט רב יותר מבעבר ואינה מנהלת לחימה פעילה עם איראן בחודשים האחרונים.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T15:46:59+00:00",
+    "last_update_at": "2026-12-28T15:46:59+00:00",
+    "what_is_not_verified": "מידת השליטה המוחלטת של ארצות הברית במצר אינה מאומתת נוכח הפגיעות בכלי שיט.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-describes-iran-shell-country",
+      "published_at": "2026-12-28T15:46:59+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12290958-05",
+    "title": "תגובת משמרות המהפכה להצהרות הממשל האמריקאי",
+    "summary": "דובר משמרות המהפכה דחה את דברי נשיא ארצות הברית וטען כי כלי שיט וכטב\"מים נפגעים, מחירי הנפט מאמירים ומכליות עולות באש.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T18:15:18+00:00",
+    "last_update_at": "2026-12-28T18:15:18+00:00",
+    "what_is_not_verified": "היקף הפגיעות המדויק בכוחות אמריקאיים הנטען בדברי הדובר לא אומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_c4a0c80f3a6eba45",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-trump-lost-touch-reality",
+      "published_at": "2026-12-28T18:15:18+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12290958-06",
+    "title": "התרחבות הפריסה הימית של דרום קוריאה בקרבת מצר הורמוז",
+    "summary": "הפרלמנט בסיאול אישר להאריך ולהרחיב את אזור הפעילות של הכוח הימי לאזור דרום עומאן בעקבות לחץ אמריקאי להשתתף במערכה מול איראן.",
+    "axis": "מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T07:46:32+00:00",
+    "last_update_at": "2026-12-29T07:46:32+00:00",
+    "what_is_not_verified": "מועד הכניסה המעשי של הכוח הימי לאזור המורחב לא צוין.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/south-korean-parliament-approves-expanded-naval-mission-near-hormuz",
+      "published_at": "2026-12-29T07:46:32+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12290958-07",
+    "title": "התייחסות יו\"ר הפרלמנט האיראני לחיסול בכיר בחזבאללה",
+    "summary": "יו\"ר הפרלמנט של איראן הכריז כי לחזבאללה יש זכות מלאה להגיב באופן מרתיע על חיסול דמות בכירה בארגון בידי ישראל.",
+    "axis": "איראן - ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T06:47:01+00:00",
+    "last_update_at": "2026-12-29T06:47:01+00:00",
+    "what_is_not_verified": "פרטי הפעולה הישראלית שהביאה לחיסול לא נמסרו במקור.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136087",
+      "published_at": "2026-12-29T06:47:01+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12290958-08",
+    "title": "התכנסות דיפלומטית סביב הצעת שיחות אמריקאית שהודלפה",
+    "summary": "באיראן הגדירו מכתב אמריקאי שדלף ובו הצעה למשא ומתן ישיר כתעמולה שמטרתה להכשיר קרקע לתקיפה צבאית נוספת.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-28T17:16:46+00:00",
+    "last_update_at": "2026-12-28T17:16:46+00:00",
+    "what_is_not_verified": "ערוצי העברת המכתב המדויקים ותוכנו המלא אינם מאומתים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "published_at": "2026-12-28T17:16:46+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "סוג ומקור הקליעים או העצמים שפגעו במכליות במצר הורמוז",
+   "מספרן המדויק של המכליות האיראניות המרותקות תחת המצור",
+   "טענת איראן על פגיעה ממשית בכלי שיט צבאיים של ארצות הברית",
+   "טענות על פגיעה באקדמאים ואוניברסיטאות באיראן במסגרת העימות"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3249,
+    "unit": "ILS",
+    "change_pct": 0.67,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-28T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "הסרת העיצומים הכלכליים של ארצות הברית",
+     "סיום המצור הימי האמריקאי כתנאי לפתיחת שיחות",
+     "מימוש זכות התגובה של בעלות בריתה באזור נגד ישראל"
+    ],
+    "inferred": [
+     "הפעלת לחץ בנתיבי הסחר הימי כדי לייקר מחירי נפט ולשבור את המצור",
+     "שמירה על הנהגת המשטר והישרדות כלכלית מול לחצים גוברים"
+    ],
+    "forecast": [
+     "המשך שיבוש מכוון של תנועת מכליות סביב מצר הורמוז",
+     "הימנעות ממשא ומתן רשמי ללא הקלות כלכליות מוחשיות"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "שמירה על חופש השיט ומעבר פתוח של נפט במצר הורמוז",
+     "חתירה למשא ומתן ישיר עם ההנהגה בטהראן",
+     "פתרון סופי של העימותים המתמשכים מול איראן"
+    ],
+    "inferred": [
+     "חניקת עורקי הייצוא של הנפט האיראני באמצעות מצור פיזי",
+     "גיוס קואליציה בינלאומית להפחתת הנטל הצבאי של אבטחת הנתיבים"
+    ],
+    "forecast": [
+     "הגברת הלחץ הכלכלי והימי על כלי שיט המפרים את המצור",
+     "שילוב כוחות ימיים נוספים של בעלות ברית במרחב עומאן והמצר"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [],
+    "inferred": [
+     "פגיעה ביכולות הפיקוד והשליטה של ארגוני הפרוקסי של איראן",
+     "שימור הלחץ הצבאי והמדיני הבינלאומי נגד תוכנית הגרעין וההתעצמות האיראנית"
+    ],
+    "forecast": [
+     "המשך סיכול מפקדים ותשתיות של שלוחות איראן בצפון",
+     "דריכות לקראת אפשרות של פעולות גמול מצד חזבאללה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+    "accessed_at": "2026-12-29T09:58:28+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/south-korean-parliament-approves-expanded-naval-mission-near-hormuz",
+    "accessed_at": "2026-12-29T09:58:28+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+    "accessed_at": "2026-12-29T09:58:28+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612298442",
+    "accessed_at": "2026-12-29T09:58:28+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86362238/Three-oil-tankers-explode-west-of-Strait-of-Hormuz-North-of",
+    "accessed_at": "2026-12-29T09:58:28+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-trump-lost-touch-reality",
+    "accessed_at": "2026-12-29T09:58:28+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136087",
+    "accessed_at": "2026-12-29T09:58:28+00:00"
+   }
+  ]
+ }
+}
