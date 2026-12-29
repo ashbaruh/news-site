@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-29T19:17:18+00:00",
-  "fetched_at": "2026-12-29T19:17:18+00:00"
+  "checked_at": "2026-12-29T20:17:22+00:00",
+  "fetched_at": "2026-12-29T20:17:22+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-29T19:17:27+00:00",
-  "fetched_at": "2026-12-29T19:17:27+00:00"
+  "checked_at": "2026-12-29T20:17:37+00:00",
+  "fetched_at": "2026-12-29T20:17:37+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-29T19:17:27+00:00",
-  "fetched_at": "2026-12-29T19:17:27+00:00"
+  "checked_at": "2026-12-29T20:17:37+00:00",
+  "fetched_at": "2026-12-29T20:17:37+00:00"
  },
- "generated_at": "2026-12-29T19:17:27+00:00",
+ "generated_at": "2026-12-29T20:17:37+00:00",
  "globes": {
   "data": {
    "top": [
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-29T19:17:18+00:00",
-  "fetched_at": "2026-12-29T19:17:18+00:00"
+  "checked_at": "2026-12-29T20:17:24+00:00",
+  "fetched_at": "2026-12-29T20:17:24+00:00"
  },
  "ifa": {
   "data": [
@@ -1182,7 +1182,7 @@ window.DB.generated = {
     "home": "עירוני טבריה",
     "away": "מכבי פ\"ת",
     "round": "מחזור 16",
-    "score": "",
+    "score": "2-1",
     "link": "https://www.one.co.il/Soccer/League/1"
    },
    {
@@ -1191,7 +1191,7 @@ window.DB.generated = {
     "home": "עירוני ק\"ש",
     "away": "הפועל ירושלים",
     "round": "מחזור 16",
-    "score": "",
+    "score": "0-1",
     "link": "https://www.one.co.il/Soccer/League/1"
    },
    {
@@ -1200,7 +1200,7 @@ window.DB.generated = {
     "home": "הפועל פ\"ת",
     "away": "מכבי חיפה",
     "round": "מחזור 16",
-    "score": "",
+    "score": "2-5",
     "link": "https://www.one.co.il/Soccer/League/1"
    },
    {
@@ -1209,7 +1209,7 @@ window.DB.generated = {
     "home": "בית\"ר ירושלים",
     "away": "בני סכנין",
     "round": "מחזור 16",
-    "score": "",
+    "score": "2-0",
     "link": "https://www.one.co.il/Soccer/League/1"
    },
    {
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-29T19:17:19+00:00",
-  "fetched_at": "2026-12-29T19:17:19+00:00"
+  "checked_at": "2026-12-29T20:17:25+00:00",
+  "fetched_at": "2026-12-29T20:17:25+00:00"
  },
  "tv": {
   "data": [
@@ -2334,7 +2334,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2026-12-29T19:17:20+00:00",
+  "checked_at": "2026-12-29T20:17:27+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2404,66 +2404,39 @@ window.DB.generated = {
    ],
    "results": [
     {
-     "date": "2026-12-18",
-     "time": "14:00",
-     "home": "הפועל ירושלים",
-     "away": "הפועל פ\"ת",
-     "round": "מחזור 15",
-     "score": "0-1",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "15:00",
-     "home": "הפועל ת\"א",
-     "away": "הפועל חיפה",
-     "round": "מחזור 15",
-     "score": "1-1",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "18:00",
-     "home": "מכבי פ\"ת",
-     "away": "בני סכנין",
-     "round": "מחזור 15",
-     "score": "2-2",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "18:00",
-     "home": "עירוני טבריה",
-     "away": "עירוני ק\"ש",
-     "round": "מחזור 15",
-     "score": "0-2",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-19",
+     "date": "2026-12-29",
      "time": "19:30",
-     "home": "מכבי נתניה",
-     "away": "בית\"ר ירושלים",
-     "round": "מחזור 15",
-     "score": "3-1",
+     "home": "עירוני טבריה",
+     "away": "מכבי פ\"ת",
+     "round": "מחזור 16",
+     "score": "2-1",
      "link": "https://www.one.co.il/Soccer/League/1"
     },
     {
-     "date": "2026-12-20",
-     "time": "20:15",
-     "home": "הפועל ב\"ש",
-     "away": "הפועל ר\"ג",
-     "round": "מחזור 15",
-     "score": "1-3",
-     "link": "https://www.one.co.il/Soccer/League/1"
-    },
-    {
-     "date": "2026-12-21",
-     "time": "20:30",
-     "home": "מכבי חיפה",
-     "away": "מכבי ת\"א",
-     "round": "מחזור 15",
+     "date": "2026-12-29",
+     "time": "19:30",
+     "home": "עירוני ק\"ש",
+     "away": "הפועל ירושלים",
+     "round": "מחזור 16",
      "score": "0-1",
+     "link": "https://www.one.co.il/Soccer/League/1"
+    },
+    {
+     "date": "2026-12-29",
+     "time": "19:45",
+     "home": "הפועל פ\"ת",
+     "away": "מכבי חיפה",
+     "round": "מחזור 16",
+     "score": "2-5",
+     "link": "https://www.one.co.il/Soccer/League/1"
+    },
+    {
+     "date": "2026-12-29",
+     "time": "20:00",
+     "home": "בית\"ר ירושלים",
+     "away": "בני סכנין",
+     "round": "מחזור 16",
+     "score": "2-0",
      "link": "https://www.one.co.il/Soccer/League/1"
     }
    ],
@@ -2556,8 +2529,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-29T19:17:20+00:00",
-  "fetched_at": "2026-12-29T19:17:20+00:00"
+  "checked_at": "2026-12-29T20:17:27+00:00",
+  "fetched_at": "2026-12-29T20:17:27+00:00"
  },
  "ai": {
   "data": {
@@ -2579,16 +2552,17 @@ window.DB.generated = {
      "translated_by": "google"
     }
    ],
-   "candidates": 8,
+   "candidates": 7,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 1567,
+     "likes": 1573,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
@@ -2602,7 +2576,7 @@ window.DB.generated = {
      "title": "pi-H3 MysticXXX_MMH3-V5",
      "desc_en": "Minimax H3 Video in 2–4 Steps Without a VAE Decoder",
      "desc_he": "סרטון Minimax H3 ב-2–4 שלבים ללא מפענח VAE",
-     "likes": 154,
+     "likes": 155,
      "link": "https://huggingface.co/spaces/gabrielpor/pi-H3ROS"
     },
     {
@@ -2630,7 +2604,7 @@ window.DB.generated = {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 85,
+     "likes": 86,
      "link": "https://huggingface.co/spaces/Zenx122/Krea2T-Revamped"
     },
     {
@@ -2651,28 +2625,18 @@ window.DB.generated = {
      "title": "Viggle Turbo for Qwen-Image-2.1",
      "desc_en": "6-step Qwen-Image-2.1, T2I + editing, vs-base comparison",
      "desc_he": "6 שלבים Qwen-Image-2.1, T2I + עריכה, השוואה מול בסיס",
-     "likes": 495,
+     "likes": 496,
      "link": "https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-29T19:17:26+00:00",
-  "fetched_at": "2026-12-29T19:17:26+00:00"
+  "checked_at": "2026-12-29T20:17:36+00:00",
+  "fetched_at": "2026-12-29T20:17:36+00:00"
  },
  "abroad": {
   "data": {
    "items": [
-    {
-     "title": "דניאל פרץ בשער סאות'המפטון, מנור סולומון נעדר בווסטהאם",
-     "link": "https://sports.walla.co.il/item/3880998",
-     "date": "2026-12-29T20:00:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "מנור סולומון",
-      "דניאל פרץ"
-     ]
-    },
     {
      "title": "גארסיה היה עם מסיכה, לאמין ימאל וגורן התאמנו",
      "link": "https://www.one.co.il/Article/543099.html?ref=rss",
@@ -2797,6 +2761,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "אוסקר גלוך"
+     ]
+    },
+    {
+     "title": "בארה\"ב מגיבים לחשיפה של אבדיה: \"מצער, פורטלנד זקוקה לו\"",
+     "link": "https://sports.walla.co.il/item/3880736",
+     "date": "2026-12-27T07:29:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "דני אבדיה"
      ]
     }
    ],
@@ -3000,8 +2973,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2026-12-29T19:17:23+00:00",
-  "fetched_at": "2026-12-29T19:17:23+00:00"
+  "checked_at": "2026-12-29T20:17:31+00:00",
+  "fetched_at": "2026-12-29T20:17:31+00:00"
  },
  "idf": {
   "data": [
@@ -3032,58 +3005,58 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-29T19:17:23+00:00",
-  "fetched_at": "2026-12-29T19:17:23+00:00"
+  "checked_at": "2026-12-29T20:17:31+00:00",
+  "fetched_at": "2026-12-29T20:17:31+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-29T19:07:00+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "newest": "2026-12-29T20:02:00+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2026-12-29T18:50:00+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-29T18:50:00+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "newest": "2026-12-29T20:02:00+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-29T10:50:00+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-29T20:00:00+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "newest": "2026-12-29T21:15:00+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-29T19:42:00+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "newest": "2026-12-29T20:57:00+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-29T19:00:00+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "newest": "2026-12-29T20:15:00+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-29T13:07:32+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3095,25 +3068,25 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-29T15:00:00+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-29T14:03:21+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-28T14:00:08+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-29T09:00:00+00:00",
-    "seen_at": "2026-12-29T19:17:27+00:00",
+    "seen_at": "2026-12-29T20:17:37+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
@@ -3123,7 +3096,7 @@ window.DB.generated = {
     "stuck": false
    }
   },
-  "checked_at": "2026-12-29T19:17:27+00:00"
+  "checked_at": "2026-12-29T20:17:37+00:00"
  },
  "health_news": {
   "data": [
@@ -3278,8 +3251,9 @@ window.DB.generated = {
     "date": "2026-12-06T07:06:47+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-29T19:17:23+00:00",
+  "ok": false,
+  "error": "HTTP Error 502: Bad Gateway",
+  "checked_at": "2026-12-29T20:17:32+00:00",
   "fetched_at": "2026-12-29T19:17:23+00:00"
  }
 };
