@@ -319,6 +319,7 @@
 13.2076,
 44.1177
 ],
+"al-wadeea, yemen": null,
 "al-wazi'yah, yemen": null,
 "aleppo international airport, syria": [
 36.181,
@@ -1540,6 +1541,10 @@
 50.3585,
 30.3963
 ],
+"havana, cuba": [
+23.1353,
+-82.359
+],
 "hawsh al-sayyed ali, lebanon": null,
 "hawsh as-sayyid ali, lebanon": null,
 "hawsh bint ismail, lebanon": null,
@@ -2374,6 +2379,10 @@
 35.6924
 ],
 "lithuania": null,
+"liubotyn, ukraine": [
+49.9436,
+35.9185
+],
 "lod, israel": [
 31.9489,
 34.8885
@@ -2717,6 +2726,7 @@
 55.7505,
 37.6175
 ],
+"mouhaibib, lebanon": null,
 "mount al-arous, yemen": null,
 "mount dov, israel": null,
 "mount dov, israel/lebanon": null,
@@ -3987,6 +3997,7 @@
 33.2544,
 35.4399
 ],
+"transnistria, moldova": null,
 "tripoli, lebanon": [
 34.4374,
 35.8349

@@ -1,0 +1,517 @@
+{
+ "status": "draft",
+ "received_sha256_12": "6ea5fb429e3b",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "initial": 3,
+   "shared_root": 4,
+   "assessment": 2,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-30T00:40:51+00:00",
+  "window": {
+   "from": "2026-12-29T00:40:51+00:00",
+   "to": "2026-12-30T00:40:51+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612300040"
+  },
+  "summary": "העימות בין איראן לבין ארצות הברית וישראל מתאפיין בלוחמה רב-זירתית מתמשכת הכוללת פגיעה בנתיבי שיט במצר הורמוז, איומים על נכסים אמריקניים במפרץ וניסיונות של טהרן לחמש מיליציות בעיראק. ארצות הברית מפעילה לחץ צבאי וכלכלי כבד לצד שקילת תגובות לתקיפות ימיות, בעוד בישראל ובארה\"ב מזהים ניסיונות איראניים להרחבת מעגלי האיום. במקביל, המערכה מתנהלת תחת לחץ פנימי ובינלאומי לקראת חילופי שלטון בקונגרס האמריקני ומשבר כלכלי הולך ומעמיק בתוך איראן.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ",
+    "status": "פגיעות במכליות נפט, איומים על נכסים אמריקניים והרחבת נוכחות בינלאומית"
+   },
+   {
+    "name": "עיראק",
+    "status": "הזרמת נשק ומימון איראני למיליציות חמושות מול ניסיונות פירוק של הממשלה המקומית"
+   },
+   {
+    "name": "הזירה המדינית-גרעינית מול ארה\"ב",
+    "status": "מלחמה נמשכת, שיתוק במשא ומתן להסכם וסנקציות כלכליות כבדות"
+   },
+   {
+    "name": "ישראל - חזבאללה - איראן",
+    "status": "סיכולים ממוקדים של מפקדים בכירים ותמיכה איראנית בתגובה צבאית"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12300040-01",
+    "title": "התרעת אבטחה אמריקנית במזרח התיכון בעקבות תקיפות ואיומים איראניים",
+    "summary": "נציגות ארצות הברית בסעודיה פרסמה אזהרה לאזרחיה באזור מפני כוונות פגיעה איראניות בבכירים ובמתקנים, וציינה מתקפות שכבר פגעו בנכסים אמריקניים בבחריין ובכווית וכן שיגורים של החות'ים לעבר תשתיות בסעודיה.",
+    "axis": "איראן - ארה\"ב / המפרץ",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T23:32:16+00:00",
+    "last_update_at": "2026-12-29T23:32:16+00:00",
+    "what_is_not_verified": "היקף הפגיעה המדויק בנכסים בבחריין ובכווית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-mission-saudi-issues-security-alert-americans-middle-east",
+      "published_at": "2026-12-29T23:32:16+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12300040-02",
+    "title": "פגיעת קליע בלתי מזוהה במכלית במצר הורמוז",
+    "summary": "סוכנות הסחר הימי הבריטית דיווחה על פגיעת עצם לא ידוע במכלית נפט בעת מעבר במצר הורמוז, ללא נפגעים בקרב אנשי הצוות וללא נזק סביבתי.",
+    "axis": "מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T22:47:23+00:00",
+    "last_update_at": "2026-12-29T22:47:23+00:00",
+    "what_is_not_verified": "זהות הגורם המשגר וסוג החימוש שפגע במכלית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_ukmto_x",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says",
+      "published_at": "2026-12-29T22:47:23+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12300040-03",
+    "title": "אזהרה איראנית לדרום קוריאה על הרחבת המשימה הימית בהורמוז",
+    "summary": "משרד החוץ של איראן גינה את החלטת סיאול להרחיב את גזרת הפעילות של הכוח הימי שלה לעבר מצר הורמוז ודרום עומאן, והאשים אותה בשותפות לתוקפנות הצבאית של ארצות הברית.",
+    "axis": "מצר הורמוז",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T22:48:43+00:00",
+    "last_update_at": "2026-12-29T23:42:03+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+      "published_at": "2026-12-29T23:42:03+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz",
+      "published_at": "2026-12-29T22:58:18+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86363145/Iran-condemns-South-Korea-s-expanded-naval-mission-near-Hormuz",
+      "published_at": "2026-12-29T22:48:43+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12300040-04",
+    "title": "חשיפת מידע מודיעיני ישראלי בנוגע לאספקת כטב\"מים מאיראן לקובה",
+    "summary": "גורמים חשפו כי ישראל העבירה לארצות הברית מידע מודיעיני בקיץ 2025, שלפיו איראן סיפקה לקובה כלי טיס בלתי מאוישים שעלולים לאיים על ארצות הברית ואחוזתו של טראמפ, מידע שלא אומת בידי המודיעין האמריקני.",
+    "axis": "ישראל - ארה\"ב - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T21:46:27+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T21:46:27+00:00",
+    "last_update_at": "2026-12-30T00:29:43+00:00",
+    "what_is_not_verified": "אמיתות העברת הכטב\"מים מאיראן לקובה וההשפעה על ההחלטה האמריקנית לתקוף",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/sjc0os11zml",
+      "published_at": "2026-12-30T00:29:43+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383968520",
+      "published_at": "2026-12-29T23:21:44+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/reuters-trump-was-briefed-israeli-intelligence-asserting-cuba-drone",
+      "published_at": "2026-12-29T22:44:23+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22171848",
+      "published_at": "2026-12-29T22:08:57+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/exclusive-trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat",
+      "published_at": "2026-12-29T21:46:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הוואנה, קובה",
+      "lat": 23.1353,
+      "lon": -82.359
+     },
+     {
+      "name": "מאר-א-לאגו, ארצות הברית",
+      "lat": 26.677,
+      "lon": -80.0379
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12300040-05",
+    "title": "האשמות אמריקניות באו\"ם על דמיון בין מערכות הנשק בקובה לנשק איראני",
+    "summary": "שגריר ארצות הברית באו\"ם טען כי כלי הנשק באתר הצבאי שהותקף בקובה תואמים דגמים איראניים, בעוד קובה הכחישה החזקת נשק התקפי ונציג איראן גינה את הפעולה האמריקנית.",
+    "axis": "הזירה הבינלאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T21:25:27+00:00",
+    "last_update_at": "2026-12-29T22:54:02+00:00",
+    "what_is_not_verified": "המצאות רכיבים ומערכות איראניות בפועל במתקן שהותקף",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/skz9eqwzqg",
+      "published_at": "2026-12-29T22:54:02+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86363142/Iran-s-Ambassador-to-the-UN-US-military-aggression-against-Cuba",
+      "published_at": "2026-12-29T22:44:08+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-envoy-un-alleges-cubas-weapons-mirror-iranian-designs",
+      "published_at": "2026-12-29T21:25:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ניו יורק, ארצות הברית",
+      "lat": 40.7127,
+      "lon": -74.006
+     },
+     {
+      "name": "הוואנה, קובה",
+      "lat": 23.1353,
+      "lon": -82.359
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12300040-06",
+    "title": "הגברת משלוחי נשק וכספים מאיראן למיליציית גדודי חזבאללה בעיראק",
+    "summary": "איראן העבירה אמצעי לחימה, כולל רכיבים לטילים ולכטב\"מים, וכן מימון למיליציית גדודי חזבאללה בעיראק, כדי להתמודד עם ניסיונות ראש ממשלת עיראק לפרק את הקבוצה מנשקה.",
+    "axis": "עיראק - מיליציות פרו-איראניות",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T15:46:31+00:00",
+    "last_update_at": "2026-12-29T15:46:31+00:00",
+    "what_is_not_verified": "כמויות הנשק והכספים המדויקות שהועברו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure",
+      "published_at": "2026-12-29T15:46:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בגדאד, עיראק",
+      "lat": 33.3062,
+      "lon": 44.3872
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12300040-07",
+    "title": "הצהרות טראמפ על מצב הלחימה והמו\"מ מול איראן",
+    "summary": "הנשיא טראמפ טען כי איראן נואשת לעסקה עקב פגיעה קשה בצבאה ובכלכלתה, אך ממתינה לחילופי השלטון בקונגרס בגלל איומי נקמה מצד המפלגה הדמוקרטית.",
+    "axis": "איראן - ארה\"ב",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T14:31:05+00:00",
+    "last_update_at": "2026-12-30T00:00:00+00:00",
+    "what_is_not_verified": "טענת טראמפ לגבי עמדתה האמיתית של איראן בנוגע לעסקה מיידית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "published_at": "2026-12-30T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136118",
+      "published_at": "2026-12-29T14:45:19+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50837",
+      "published_at": "2026-12-29T14:31:05+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון, ארצות הברית",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12300040-08",
+    "title": "עקיפת סנקציות נפט איראניות באמצעות איש עסקים מסינגפור",
+    "summary": "איש עסקים ממוצא איראני פועל מסינגפור ומסייע בסחר נפט מאיראן לסין חרף קיומן של סנקציות כלכליות אמריקניות הנמשכות מעל עשור.",
+    "axis": "סנקציות ונפט",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T19:10:35+00:00",
+    "last_update_at": "2026-12-29T19:10:35+00:00",
+    "what_is_not_verified": "היקף ההכנסות המדויק שנכנס לקופת איראן מהסחר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612291644",
+      "published_at": "2026-12-29T19:10:35+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12300040-09",
+    "title": "התייעצויות בממשל האמריקני לגבי תגובה לתקיפות במצר הורמוז",
+    "summary": "בממשל האמריקני נערכים דיונים בנוגע לתגובה אפשרית לפגיעות במכליות נפט במצר הורמוז וחשש מהתרחבות התקיפות למדינות המפרץ, במקביל למפגש מתוכנן בין ראש המל\"ל הישראלי לסגן הנשיא ואנס.",
+    "axis": "איראן - ארה\"ב - ישראל",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T20:18:40+00:00",
+    "last_update_at": "2026-12-29T20:18:40+00:00",
+    "what_is_not_verified": "יעדי התקיפה המדויקים שנשקלים על ידי הממשל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22171224",
+      "published_at": "2026-12-29T20:18:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "וושינגטון, ארצות הברית",
+      "lat": 38.8951,
+      "lon": -77.0364
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12300040-10",
+    "title": "התבטאות יו\"ר הפרלמנט האיראני על חיסול בכיר חזבאללה בידי ישראל",
+    "summary": "יו\"ר הפרלמנט האיראני הצהיר כי לחזבאללה עומדת הזכות המלאה לבצע תגובה מרתיעה ונחרצת נגד ישראל בעקבות הריגתו של בכיר הארגון מוחמד שרף.",
+    "axis": "ישראל - חזבאללה - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T06:47:01+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T06:47:01+00:00",
+    "last_update_at": "2026-12-29T06:47:01+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136087",
+      "published_at": "2026-12-29T06:47:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "נכונות המודיעין הישראלי שלפיו איראן סיפקה בפועל כטב\"מים לקובה שיועדו לפגוע באחוזת מאר-א-לאגו",
+   "הטענה כי הנשק באתר הצבאי בקובה משקף מערכות איראניות",
+   "זהות התוקפים שתקפו את מכלית הנפט במצר הורמוז",
+   "טענת הנשיא טראמפ כי איראן נואשת להגיע להסכם מיידי וממתינה רק לשינויים בקונגרס",
+   "היקף העברות הנשק והכספים שהועברו מאיראן למיליציות בעיראק"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3195,
+    "unit": "ILS",
+    "change_pct": -0.16,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-29T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "הגנה על חופש השיט והספנות המסחרית",
+     "הגנה על אנשי ממשל ומתקנים אמריקניים במזרח התיכון",
+     "מניעת התבססות איומי כטב\"מים וטילים מצד שלוחות איראניות וגורמים עוינים"
+    ],
+    "inferred": [
+     "הפלת המשטר בטהרן או הבאתו להסכם כניעה בתנאים אמריקניים",
+     "בלימת היכולות הגרעיניות והתעשיות הצבאיות של איראן",
+     "סיום המערכה הצבאית לפני כניסת הקונגרס החדש לתפקידו"
+    ],
+    "forecast": [
+     "המשך פעולות תגמול אוויריות ממוקדות במקרה של המשך תקיפת מכליות",
+     "הגברת האכיפה והלחץ הכלכלי על מנגנוני הברחת הנפט של איראן"
+    ]
+   },
+   {
+    "actor": "איראן",
+    "declared": [
+     "התנגדות לנוכחות כוחות זרים במצר הורמוז וראייתם כשותפות לתוקפנות אמריקנית",
+     "גינוי פעולות צבאיות של ארצות הברית כהפרה של הדין הבינלאומי",
+     "תמיכה מלאה בזכות השלוחות והארגונים להגיב לפעולות ישראל"
+    ],
+    "inferred": [
+     "משיכת זמן והישרדות כלכלית עד להקלת הלחץ הפוליטי בוושינגטון",
+     "שימור רשת המיליציות האזוריות בעיראק ובאזור כמנוף הרתעה",
+     "שיבוש תנועת הנפט במפרץ כאמצעי לחץ נגדי על כלכלת המערב"
+    ],
+    "forecast": [
+     "המשך העברות נשק חשאיות למיליציות בעיראק",
+     "שימוש בפעולות עקיפות או בלתי מזוהות נגד כלי שיט בנתיבי השיט הבינלאומיים"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "פעולה נחרצת נגד כל איום מתהווה מצד שלוחות איראן",
+     "סיכול התעצמות צבאית ופרויקטים לפיתוח אמצעי לחימה בלתי קונבנציונליים"
+    ],
+    "inferred": [
+     "דחיפת ארצות הברית להמשך ואף להחרפת הלחץ הצבאי הישיר על איראן",
+     "ניתוק הקשר המבצעי והלוגיסטי בין טהרן לחיזבאללה והמיליציות באזור",
+     "פגיעה שיטתית בצמרת הפיקוד של ארגוני הפרוקסי של איראן"
+    ],
+    "forecast": [
+     "המשך סיכולים ממוקדים ותקיפות עומק נגד מטרות והתעצמות שלוחות איראן",
+     "תיאום ביטחוני הדוק עם הממשל האמריקני לגבי יעדי תקיפה נוספים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "accessed_at": "2026-12-30T00:40:51+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure",
+    "accessed_at": "2026-12-30T00:40:51+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612291644",
+    "accessed_at": "2026-12-30T00:40:51+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86363142/Iran-s-Ambassador-to-the-UN-US-military-aggression-against-Cuba",
+    "accessed_at": "2026-12-30T00:40:51+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22171224",
+    "accessed_at": "2026-12-30T00:40:51+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-envoy-un-alleges-cubas-weapons-mirror-iranian-designs",
+    "accessed_at": "2026-12-30T00:40:51+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136087",
+    "accessed_at": "2026-12-30T00:40:51+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50837",
+    "accessed_at": "2026-12-30T00:40:51+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383968520",
+    "accessed_at": "2026-12-30T00:40:51+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/skz9eqwzqg",
+    "accessed_at": "2026-12-30T00:40:51+00:00"
+   }
+  ]
+ }
+}

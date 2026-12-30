@@ -1,0 +1,501 @@
+{
+ "status": "draft",
+ "received_sha256_12": "b5265f6fdf46",
+ "preview": {
+  "events": 13,
+  "levels": {
+   "shared_root": 5,
+   "initial": 8
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-30T00:41:52+00:00",
+  "window": {
+   "from": "2026-12-29T00:41:52+00:00",
+   "to": "2026-12-30T00:41:52+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612300041"
+  },
+  "summary": "רוסיה ממשיכה בלחץ צבאי כבד נגד תשתיות ועורף הערים באוקראינה באמצעות מתקפות כטב\"מים וטילים בליסטיים לעבר קייב ומחוזות נוספים, ערב כניסתה לתוקף של הפסקת אש זמנית לשנה החדשה. מנגד, אוקראינה מקדמת יוזמות ייצור נשק משותפות עם שותפיה האירופיים ומגייסת טילי יירוט נוספים תוך היערכות להמשך הלחימה. במקביל, שני הצדדים נערכים למימוש עסקת חילופי שבויים רחבת היקף הכוללת כ-1,400 בני אדם.",
+  "fronts": [
+   {
+    "name": "קייב ועורף התשתיות של אוקראינה",
+    "status": "מתקפות טילים וכטב\"מים רוסיים, פגיעה במבנים ושיבושים בתחבורה ובחשמל"
+   },
+   {
+    "name": "מחוז חרקוב",
+    "status": "תקיפות כטב\"מים רוסיות ממוקדות שגרמו לפציעת אזרחים"
+   },
+   {
+    "name": "מחוז זפורוז'יה",
+    "status": "לחימה מקומית ודיווחים על פגיעה באוטובוס אזרחי ונפגעים"
+   },
+   {
+    "name": "מחוז דונצק",
+    "status": "המשך קרבות קרקעיים עם טענות אוקראיניות לאבידות כבדות בצד הרוסי"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12300041-01",
+    "title": "מתקפת טילים בליסטיים על קייב",
+    "summary": "רוסיה שיגרה מתקפת טילים בליסטיים לעבר קייב שפגעה במבנה שירותים חברתיים והובילה לפציעת שלושה בני אדם, לצד דיווח על מטוסי הפצצה אסטרטגיים באוויר שעות ספורות לפני תחילת הפסקת האש של השנה החדשה.",
+    "axis": "חזית האוויר והעורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T22:29:21+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T22:29:21+00:00",
+    "last_update_at": "2026-12-29T23:18:46+00:00",
+    "what_is_not_verified": "היקף הפגיעה המדויק ומספר מטוסי ההפצצה האסטרטגיים שהיו באוויר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+      "published_at": "2026-12-29T23:18:46+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50851",
+      "published_at": "2026-12-29T22:29:21+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12300041-02",
+    "title": "מתקפת כטב\"מים רוסית נרחבת על אוקראינה",
+    "summary": "רוסיה שיגרה מאה ושלושים כלי טיס בלתי מאוישים מסוגים שונים, וחיל האוויר של אוקראינה הודיע על יירוט או שיבוש של 96 מהם, בעוד שנרשמו פגיעות בשבעה-עשר מוקדים שונים.",
+    "axis": "חזית האוויר והעורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T16:58:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T16:58:00+00:00",
+    "last_update_at": "2026-12-29T16:58:00+00:00",
+    "what_is_not_verified": "מיקומי הפגיעות המדויקים של שבע-עשרה הפגיעות שנרשמו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_fc660cd58b186b12",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069966/",
+      "published_at": "2026-12-29T16:58:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12300041-03",
+    "title": "פגיעות כטב\"מים ופציעות במחוז חרקוב",
+    "summary": "תקיפות של כלי טיס בלתי מאוישים רוסיים בעיר חרקוב ובעיר ליובוטין גרמו לפציעתם של שבעה אזרחים ולשריפה בגג בית מגורים.",
+    "axis": "מחוז חרקוב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T18:14:00+00:00",
+    "last_update_at": "2026-12-29T18:14:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_cf81a048358107d0",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069977/",
+      "published_at": "2026-12-29T18:14:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     },
+     {
+      "name": "ליובוטין, אוקראינה",
+      "lat": 49.9436,
+      "lon": 35.9185
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12300041-04",
+    "title": "הפסקות חשמל נרחבות במחוז אודסה",
+    "summary": "במהלך התרעת תקיפה אווירית אירעו הפסקות חשמל נרחבות ברחבי אודסה ובסביבתה, וצוותי האנרגיה פעלו להשבת האספקה.",
+    "axis": "חזית האוויר והעורף האוקראיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T21:58:00+00:00",
+    "last_update_at": "2026-12-29T21:58:00+00:00",
+    "what_is_not_verified": "סיבת הפסקות החשמל – האם נבעו מפגיעה ישירה או מניתוק חירום מונע",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_ukrinform",
+      "url": "https://www.ukrinform.net/rubric-ato/4200119-widespread-power-cuts-hit-odesa-region-during-air-raid-alert-as-energy-workers-race-to-restore-supply.html",
+      "published_at": "2026-12-29T21:58:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אודסה, אוקראינה",
+      "lat": 46.4843,
+      "lon": 30.7323
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12300041-05",
+    "title": "אוקראינה מזהירה ממתקפת טילים רוסית נרחבת ערב הפסקת האש",
+    "summary": "נשיא אוקראינה ושר החוץ שלו התריעו על פי מידע מודיעיני כי רוסיה נערכת למתקפה מסיבית הכוללת עשרות טילים נגד תשתיות קריטיות ואנרגיה, רגע לפני כניסת הפסקת האש של השנה החדשה לתוקף.",
+    "axis": "מדיני-ביטחוני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T17:32:00+00:00",
+    "last_update_at": "2026-12-29T19:58:00+00:00",
+    "what_is_not_verified": "עיתוי השיגור המדויק ומספר הטילים בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_300049a8f42117b8",
+      "url": "https://www.ukrinform.net/rubric-ato/4200101-zelensky-warns-russia-is-preparing-new-attack-says-coming-night-and-day-could-be-very-difficult.html",
+      "published_at": "2026-12-29T19:58:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_300049a8f42117b8",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069984/",
+      "published_at": "2026-12-29T19:16:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_300049a8f42117b8",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069969/",
+      "published_at": "2026-12-29T17:32:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12300041-06",
+    "title": "הסכם על עסקת חילופי שבויים רחבה",
+    "summary": "רוסיה ואוקראינה צפויות לבצע עסקת חילופי שבויים הכוללת שבע מאות שבויים מכל צד בימים האחרונים של חודש דצמבר, בהמשך לשחרורים קודמים בתיווך אמריקני.",
+    "axis": "משא ומתן וסוגיות הומניטריות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T11:46:28+00:00",
+    "last_update_at": "2026-12-29T18:54:59+00:00",
+    "what_is_not_verified": "מועד הביצוע הסופי והאם כל שבע מאות השבויים מכל צד יוחלפו בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-war-latest-putin-has-no-intention-of-ending-war-in-next-2-years-ukraines-drone-forces-commander-says/",
+      "published_at": "2026-12-29T18:54:59+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-russia-to-exchange-1-400-pows-on-last-december-days-trump-says/",
+      "published_at": "2026-12-29T18:22:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50834",
+      "published_at": "2026-12-29T11:46:28+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12300041-07",
+    "title": "הקצאת מיליארד אירו מהאיחוד האירופי לייצור נשק משותף באוקראינה",
+    "summary": "ממשלת אוקראינה אישרה הסכם להפניית מיליארד אירו מתוך הלוואת האיחוד האירופי לטובת ייצור אמצעי לחימה ומערכות הגנה בשיתוף חברות בינלאומיות.",
+    "axis": "סיוע צבאי ורכש",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T18:50:00+00:00",
+    "last_update_at": "2026-12-29T20:50:03+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_661312340deb1763",
+      "url": "https://tass.com/world/2243139",
+      "published_at": "2026-12-29T20:50:03+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_661312340deb1763",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069981/",
+      "published_at": "2026-12-29T18:50:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12300041-08",
+    "title": "השגת הסכמות לאספקת טילי פטריוט נוספים לאוקראינה",
+    "summary": "שר החוץ של אוקראינה הודיע כי נשיא המדינה הגיע להסכמות עם מספר מדינות על אספקת טילי יירוט נוספים למערכות הגנה אווירית, כולל פטריוט.",
+    "axis": "סיוע צבאי ורכש",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T17:32:00+00:00",
+    "last_update_at": "2026-12-29T20:22:19+00:00",
+    "what_is_not_verified": "זהות המדינות המספקות וכמות הטילים המדויקת",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2243133",
+      "published_at": "2026-12-29T20:22:19+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069969/",
+      "published_at": "2026-12-29T17:32:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12300041-09",
+    "title": "תרומת קטרים לאוקראינה ממדינות אירופיות",
+    "summary": "צ'כיה, אסטוניה ושוודיה העבירו קטרי רכבת לאוקראינה במטרה לתמוך בתשתיות הרכבת הפגועות מתקיפות רוסיות.",
+    "axis": "סיוע בינלאומי ותשתיות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T21:08:18+00:00",
+    "last_update_at": "2026-12-29T21:08:18+00:00",
+    "what_is_not_verified": "מספר הקטרים שהועברו בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_97c7ea8eaae43743",
+      "url": "https://kyivindependent.com/ukraines-european-allies-donate-locomotives-as-russia-targets-railway-infrastructure/",
+      "published_at": "2026-12-29T21:08:18+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12300041-10",
+    "title": "טענה לתקיפה אוקראינית על אוטובוס במחוז זפורוז'יה",
+    "summary": "משרד הבריאות האזורי דיווח כי שני בני אדם נהרגו ושתים-עשרה נפצעו, בהם ילד, בעקבות תקיפה שיוחסה לכוחות אוקראינה נגד אוטובוס.",
+    "axis": "מחוז זפורוז'יה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T19:35:13+00:00",
+    "last_update_at": "2026-12-29T19:35:13+00:00",
+    "what_is_not_verified": "אחריות כוחות אוקראינה לתקיפה לא אומתה ממקור עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_ecf6ed1154861c32",
+      "url": "https://tass.com/defense/2243123",
+      "published_at": "2026-12-29T19:35:13+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז זפורוז'יה, אוקראינה",
+      "lat": 46.4609,
+      "lon": 34.8643
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12300041-11",
+    "title": "השקת יוזמת 'קו ראשון' לעידוד כניעת חיילים רוסים",
+    "summary": "פרויקט ממשלתי אוקראיני ויחידת סער מחיל היבשה השיקו יוזמה משותפת המיועדת להקל על כניעת חיילים רוסים בתנאי לוחמת רחפנים וכטב\"מים.",
+    "axis": "חזית המגע והלוחמה הפסיכולוגית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T23:36:00+00:00",
+    "last_update_at": "2026-12-29T23:36:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_653783bf580f83ed",
+      "url": "https://www.ukrinform.net/rubric-ato/4199786-ukraine-launches-first-line-initiative-to-help-russian-troops-surrender-amid-drone-warfare.html",
+      "published_at": "2026-12-29T23:36:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12300041-12",
+    "title": "אזהרת ביון החוץ הרוסי לפולין ורומניה",
+    "summary": "שירות ביון החוץ של רוסיה פרסם אזהרה שלפיה פולין ורומניה עלולות לשמש מטרה לתקיפות רוסיות במקרה של עימות ישיר עם נאט\"ו, בעקבות מגעים להצבת מכ\"מים להתרעה על טילים מעל אוקראינה.",
+    "axis": "הזירה האזורית ונאט\"ו",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T17:31:28+00:00",
+    "last_update_at": "2026-12-29T17:31:28+00:00",
+    "what_is_not_verified": "קיומם של הסכמים להצבת המכ\"מים והאם התקבלה החלטה מבצעית לתקוף",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_svr",
+      "url": "https://t.me/alexmehacarmel/50841",
+      "published_at": "2026-12-29T17:31:28+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12300041-13",
+    "title": "רוסיה מזהירה מפרובוקציות בחבל טרנסניסטריה",
+    "summary": "סגן שר החוץ של רוסיה הצהיר כי ארצו ערוכה לכל תרחיש בנוגע לחבל טרנסניסטריה וכי פרובוקציות מצד קייב או קישינב ייתקלו בתגובה קשה.",
+    "axis": "גזרת מולדובה וטרנסניסטריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T22:35:53+00:00",
+    "last_update_at": "2026-12-29T22:35:53+00:00",
+    "what_is_not_verified": "קיומן של פרובוקציות מתוכננות בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_d8dbb2092ba6d75e",
+      "url": "https://tass.com/politics/2243147",
+      "published_at": "2026-12-29T22:35:53+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת רוסיה בדבר תקיפה אוקראינית מכוונת על אוטובוס אזרחי בזפורוז'יה",
+   "היקף האבידות של כוחות רוסיה במחוז דונצק המבוסס על יירוט קשר",
+   "מימושה המלא של עסקת חילופי 1,400 השבויים במועד המתוכנן",
+   "פרטי ומועדי אספקת טילי הפטריוט הנוספים שהוכרזו",
+   "דיווחים על היערכות לשיגור מדויק של שבעים טילים לקראת הפסקת האש",
+   "כוונת נאט\"ו להציב מכ\"מים מבצעיים בפולין וברומניה לגילוי מעל אוקראינה"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0662,
+    "unit": "USD",
+    "change_pct": -0.14,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-29T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגנה על התשתיות האנרגטיות והתחבורתיות מפני תקיפות אוויריות רוסיות",
+     "הרחבת ייצור נשק וטילים בשיתוף חברות אירופיות מכספי הלוואת האיחוד האירופי",
+     "השבת כלל השבויים והחטופים במסגרת עסקאות חילופין"
+    ],
+    "inferred": [
+     "התשה מתמשכת של הכוחות הרוסיים בחזית ועידוד עריקה וכניעה של חיילי האויב",
+     "מניעת ניצול הפסקות האש הקצרות על ידי רוסיה להתחמשות והערכות מחודשת"
+    ],
+    "forecast": [
+     "המשך הישענות על הגנה אווירית ודרישה לסנקציות אירופיות נוספות על מוסקבה",
+     "מאמץ לשמר את הסיוע הצבאי הבינלאומי במקביל ללחימה מתמשכת בחודשים הקרובים"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "תגובה קשה לכל שינוי או איום בגזרת טרנסניסטריה",
+     "אזהרת מדינות נאט\"ו מפני הצבת מערכות מעקב ומכ\"ם הפועלות במרחב האוקראיני"
+    ],
+    "inferred": [
+     "פגיעה שיטתית ברשת החשמל והגשרים באוקראינה לשם שבירת כושר העמידה האזרחי והכלכלי",
+     "הפעלת לחץ צבאי מקסימלי לפני כניסתן לתוקף של הפוגות והפסקות אש זמניות",
+     "המשך הניסיונות להשתלט על מחוזות מזרח אוקראינה"
+    ],
+    "forecast": [
+     "המשך תקיפות מרוכזות של נחילי כטב\"מים וטילים מדויקים נגד מוקדי תשתית",
+     "החרפת הרטוריקה המאיימת כלפי שכנותיה של אוקראינה החברות בברית נאט\"ו"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/ukraines-european-allies-donate-locomotives-as-russia-targets-railway-infrastructure/",
+    "accessed_at": "2026-12-30T00:41:52+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069969/",
+    "accessed_at": "2026-12-30T00:41:52+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2243147",
+    "accessed_at": "2026-12-30T00:41:52+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50841",
+    "accessed_at": "2026-12-30T00:41:52+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4199786-ukraine-launches-first-line-initiative-to-help-russian-troops-surrender-amid-drone-warfare.html",
+    "accessed_at": "2026-12-30T00:41:52+00:00"
+   }
+  ]
+ }
+}

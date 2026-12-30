@@ -1,0 +1,389 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ca4a2b900961",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 4,
+   "initial": 2,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-30T00:45:23+00:00",
+  "window": {
+   "from": "2026-12-29T00:45:23+00:00",
+   "to": "2026-12-30T00:45:23+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "north-202612300045"
+  },
+  "summary": "הגזרה הצפונית מאופיינת בהמשך חיכוך צבאי פעיל לצד מתיחות פנימית גוברת בלבנון ובסוריה. צה\"ל ממשיך לבצע תקיפות אוויריות וארטילריות בדרום לבנון ולנהל מערכה נגד התעצמות חיזבאללה ויכולותיו האסטרטגיות. במקביל, בתוך לבנון מורגשת תסיסה אזרחית ופוליטית סביב מעמדו של חיזבאללה ונשקו, בעוד בסוריה מתמודדים השלטונות החדשים עם אתגרי שיקום וריבונות מול תקיפות צבאיות והשפעות זרות.",
+  "fronts": [
+   {
+    "name": "דרום לבנון",
+    "status": "פעילה עם תקיפות אוויריות וירי ארטילרי ישראלי"
+   },
+   {
+    "name": "ביירות והפנים הלבנוני",
+    "status": "מתיחות פנימית, חסימות כבישים ומחלוקת על נשק חיזבאללה"
+   },
+   {
+    "name": "סוריה והגבול",
+    "status": "עיסוק באזורי חיץ, מעורבות דיפלומטית טורקית ומתיחות ביטחונית מתמשכת"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12300045-01",
+    "title": "תקיפות חיל האוויר הישראלי בדרום לבנון",
+    "summary": "מטוסי קרב ישראליים תקפו יעדים בפאתי העיירות עיטרון, מיס אל-ג'בל ומחיביב בדרום לבנון, לצד ירי ארטילרי באזור ג'בל עלי א-טאהר.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T14:59:01+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T14:59:01+00:00",
+    "last_update_at": "2026-12-29T15:20:14+00:00",
+    "what_is_not_verified": "אין אימות עצמאי לנזק או לתוצאות התקיפות בשטח מעבר לדיווחים המקומיים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/169257/",
+      "published_at": "2026-12-29T15:20:14+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136119",
+      "published_at": "2026-12-29T14:59:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עיטרון, לבנון",
+      "lat": 33.1164,
+      "lon": 35.4715
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12300045-02",
+    "title": "תקרית ירי והפעלת כלי טיס בלתי מאויש בדרום לבנון",
+    "summary": "כלי טיס בלתי מאויש ישראלי התפוצץ מעל בית בדרום לבנון, וכוחות צה\"ל ביצעו ירי ארטילרי וירי מקלעים בפאתי נבטיה אל-פוקא וזוטר א-שרקיה.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T12:13:56+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T12:13:56+00:00",
+    "last_update_at": "2026-12-29T12:13:56+00:00",
+    "what_is_not_verified": "היקף הנזק ונסיבות פיצוץ הרחפן לא אומתו באופן רשמי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-drone-explodes-over-home-in-southern-lebanon-as-army-shells-outskirts-of-2-towns/4174645",
+      "published_at": "2026-12-29T12:13:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "נבטיה אל-פוקא, לבנון",
+      "lat": 33.3619,
+      "lon": 35.4987
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12300045-03",
+    "title": "פיצוץ במבנה ברובע הדאחייה בביירות",
+    "summary": "פיצוץ עז אירע בשכונת מאדי ברובע הדאחייה בביירות. בעוד מקורות ביטחוניים דיווחו על נפגעים וטענו כי המקום שימש לייצור אמל\"ח, בחיזבאללה טענו שמדובר בשריפה במפעל נעליים ללא נפגעים ושלא בוצעה תקיפה ישראלית.",
+    "axis": "לבנון - פנים / חיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T16:43:45+00:00",
+    "last_update_at": "2026-12-29T21:32:58+00:00",
+    "what_is_not_verified": "סיבת הפיצוץ (מתקן רחפנים, חבלה או שריפת חומרים דליקים במפעל נעליים) ומספר הנפגעים שנויים במחלוקת מוחלטת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_c894d0a99f0827ec",
+      "url": "https://t.me/alexmehacarmel/50850",
+      "published_at": "2026-12-29T21:32:58+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_c894d0a99f0827ec",
+      "url": "https://english.almanar.com.lb/article/169402/",
+      "published_at": "2026-12-29T19:18:17+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_c894d0a99f0827ec",
+      "url": "https://t.me/abualiexpress/136128",
+      "published_at": "2026-12-29T17:40:37+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "fh_c894d0a99f0827ec",
+      "url": "https://www.ynet.co.il/news/article/hjs11hu11g7g",
+      "published_at": "2026-12-29T16:43:45+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12300045-04",
+    "title": "חסימות כבישים והפגנות של תומכי חיזבאללה בביירות",
+    "summary": "תומכי חיזבאללה חסמו צירים מרכזיים בביירות באמצעות הבערת צמיגים, כולל את גשר רינג, במחאה על הלחצים לפירוק הארגון מנשקו והחלטת ממשלת לבנון בעניין פיצוץ דהר אל-בידר.",
+    "axis": "לבנון - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T18:46:03+00:00",
+    "last_update_at": "2026-12-29T21:39:58+00:00",
+    "what_is_not_verified": "מידת השפעת החסימות על תנועת התחבורה הכוללת והיקף פריסת צבא לבנון מעבר לשימוש באמצעים לפיזור הפגנות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+      "published_at": "2026-12-29T21:39:58+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-beirut-s-ring-bridge-with-burning-tires-in-fresh-protest/4175036",
+      "published_at": "2026-12-29T18:46:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12300045-05",
+    "title": "גיבוש תוכנית גיבוי תעופתית בין סוריה ללבנון",
+    "summary": "רשויות התעופה האזרחית של סוריה ולבנון סיכמו על תוכנית חירום שתאפשר לחברות תעופה לבנוניות לפעול מנמל התעופה הבינלאומי בדמשק במקרה של שיבוש הפעילות בנמל התעופה בביירות.",
+    "axis": "סוריה - לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-28T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T08:50:34+00:00",
+    "last_update_at": "2026-12-29T08:50:34+00:00",
+    "what_is_not_verified": "מועד יישום בפועל של התוכנית והאם החלו כבר הכנות מעשיות להעברת צוותים לדמשק.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syria-lebanon-agree-on-damascus-backup-plan-for-beirut-flights/",
+      "published_at": "2026-12-29T08:50:34+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     },
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12300045-06",
+    "title": "הצהרת טורקיה בגנות תקיפות ישראל בסוריה",
+    "summary": "ראש מערך ההסברה הטורקי גינה את תקיפות ישראל בסוריה וכינה אותן חסרות אחריות, תוך הדגשת המחויבות של אנקרה לשלמותה הטריטוריאלית ולשיקומה של סוריה.",
+    "axis": "טורקיה - ישראל - סוריה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T11:05:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T11:05:00+00:00",
+    "last_update_at": "2026-12-29T14:16:38+00:00",
+    "what_is_not_verified": "אין פירוט לגבי פעולות מעשיות שטורקיה מתכוונת לנקוט בעקבות ההצהרות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/turkiye/turkiye-prioritizes-syrias-unity-stability-and-reconstruction-communications-director/4174813",
+      "published_at": "2026-12-29T14:16:38+00:00"
+     },
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.dailysabah.com/politics/top-turkish-official-slams-israeli-attacks-on-syria/news",
+      "published_at": "2026-12-29T11:05:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12300045-07",
+    "title": "דיווח על מגעים להסדרי ביטחון ונסיגה ישראלית חלקית בסוריה",
+    "summary": "גורמים אמריקניים טענו כי ראש הממשלה הישראלי מוכן לבחון נסיגה חלקית מאזורים בסוריה בתמורה לקביעת הסדרי ביטחון, במקביל לכוונת ועדת החוץ והביטחון לדון בנושא אזור החיץ.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T14:57:24+00:00",
+    "last_update_at": "2026-12-29T22:09:06+00:00",
+    "what_is_not_verified": "נכונות הדיווח ממקורות אמריקניים ופרטי ההסדרים המדויקים שמוצעים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95522",
+      "published_at": "2026-12-29T22:09:06+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1403669",
+      "published_at": "2026-12-29T14:57:24+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מהות הפיצוץ ברובע הדאחייה: האם מדובר בתקלה במפעל רחפנים, חבלה מכוונת, או שריפה במפעל נעליים מקומי.",
+   "מספר הנפגעים המדויק בפיצוץ בביירות (דיווחים על שבעה הרוגים מול הכחשה מוחלטת של חיזבאללה).",
+   "דיווחים על נכונות ישראלית לסגת באופן חלקי מסוריה תמורת הסדרי ביטחון.",
+   "ההערכות בדבר ניסיונות חיזבאללה לגייס מומחי נשק כימי מסוריה."
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3195,
+    "unit": "ILS",
+    "change_pct": -0.16,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-29T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "תקיפת כל איום מתהווה ומניעת התעצמות אויבים בזירה הצפונית."
+    ],
+    "inferred": [
+     "שימור חופש פעולה מבצעי בלבנון ובסוריה, פגיעה בשרשרת הפיקוד והחימוש של חיזבאללה ועיצוב מחדש של גבולות הביטחון."
+    ],
+    "forecast": [
+     "המשך סיכולים ממוקדים ותקיפות תשתית תוך ניהול מגעים להסדרי ביטחון באזורי החיץ."
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "דחיית כל מהלך לפירוק נשק הארגון והתנגדות ללחצים המדיניים והשיפוטיים בלבנון.",
+     "הכחשת פעילות צבאית או נפגעים באירוע הפיצוץ בביירות."
+    ],
+    "inferred": [
+     "שימור כוחו הצבאי והפוליטי בלבנון, מניעת כניסת גורמי ביטחון רשמיים למעוזיו ושיקום יכולות שנפגעו."
+    ],
+    "forecast": [
+     "המשך הפעלת לחץ רחוב והפגנות פנימיות בלבנון כדי לסכל יוזמות לפירוק מנשק."
+    ]
+   },
+   {
+    "actor": "טורקיה",
+    "declared": [
+     "שמירה על שלמותה הטריטוריאלית, יציבותה ושיקומה של סוריה, לצד שלילת טרור.",
+     "גינוי תקיפות ישראל בסוריה כפעולות חסרות אחריות."
+    ],
+    "inferred": [
+     "חיזוק מעמדה כגורם מפתח בקביעת עתידה המדיני של סוריה והגבלת הפעילות הישראלית במרחב."
+    ],
+    "forecast": [
+     "המשך פעילות דיפלומטית לביסוס השפעתה בסוריה תוך ביקורת רטורית על פעולות ישראל."
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+    "accessed_at": "2026-12-30T00:45:23+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/169402/",
+    "accessed_at": "2026-12-30T00:45:23+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/turkiye/turkiye-prioritizes-syrias-unity-stability-and-reconstruction-communications-director/4174813",
+    "accessed_at": "2026-12-30T00:45:23+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/top-turkish-official-slams-israeli-attacks-on-syria/news",
+    "accessed_at": "2026-12-30T00:45:23+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/syria-lebanon-agree-on-damascus-backup-plan-for-beirut-flights/",
+    "accessed_at": "2026-12-30T00:45:23+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1403669",
+    "accessed_at": "2026-12-30T00:45:23+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136128",
+    "accessed_at": "2026-12-30T00:45:23+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50850",
+    "accessed_at": "2026-12-30T00:45:23+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95522",
+    "accessed_at": "2026-12-30T00:45:23+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/hjs11hu11g7g",
+    "accessed_at": "2026-12-30T00:45:23+00:00"
+   }
+  ]
+ }
+}
