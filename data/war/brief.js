@@ -1,100 +1,89 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-30T04:00:00+02:00",
- "generated_at": "2026-12-30T01:40:19+00:00",
- "model": "gemini-3.5-flash-lite",
+ "slot": "2026-12-30T12:00:00+02:00",
+ "generated_at": "2026-12-30T09:40:27+00:00",
+ "model": "gemini-3.8-flash",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12300140-01",
-     "title": "פגיעת עצם זר במכלית במצר הורמוז",
-     "summary": "סוכנות סחר הימי הבריטית דיווחה כי מכלית נפגעה מקליע לא ידוע בעת מעבר במצר הורמוז, מבלי שדווחו נפגעים בקרב הצוות.",
-     "axis": "iran",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-29T22:47:23+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-29T22:47:23+00:00",
-     "last_update_at": "2026-12-29T22:47:23+00:00",
-     "what_is_not_verified": "זהות אלגורם או המקור ששיגר את הקליע לעבר המכלית אינה מאומתת בטקסט.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_679fd49c39f900ef",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says",
-       "published_at": "2026-12-29T22:47:23+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12300140-02",
-     "title": "גינוי איראני להרחבת הפעילות הימית של דרום קוריאה",
-     "summary": "משרד החוץ של איראן גינה בחריפות את החלטת דרום קוריאה להרחיב את פעילות היחידה הימית שלה לאזור מצר הורמוז.",
-     "axis": "iran",
+     "id": "IRAN-12300940-01",
+     "title": "ארה\"ב פעלה לקרקוע טיסות של אנשי משמרות המהפכה בתאילנד",
+     "summary": "שר האוצר של ארה\"ב הודיע על פעולה מול רשויות תאילנד לעצירת טיסות שנועדו להחזיר לאיראן אנשי משמרות המהפכה ובני משפחותיהם מחופשה.",
+     "axis": "עימות ארה\"ב-איראן",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-29T22:48:43+00:00",
+     "occurred_at": "2026-12-30T06:46:01+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-29T22:48:43+00:00",
-     "last_update_at": "2026-12-29T22:58:18+00:00",
-     "what_is_not_verified": "ההשלכות המעשיות של הגינוי אינן מאומתות.",
+     "first_reported_at": "2026-12-30T06:46:01+00:00",
+     "last_update_at": "2026-12-30T06:46:01+00:00",
+     "what_is_not_verified": "היקף הנוסעים המדויק ומצב הטיסות בפועל בשטח",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "fh_24411c09cee6a5f1",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz",
-       "published_at": "2026-12-29T22:58:18+00:00"
-      },
-      {
-       "source_id": "src_irna",
-       "source_root_id": "fh_2b958e48733834be",
-       "url": "https://en.irna.ir/news/86363145/Iran-condemns-South-Korea-s-expanded-naval-mission-near-Hormuz",
-       "published_at": "2026-12-29T22:48:43+00:00"
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/136139",
+       "published_at": "2026-12-30T06:46:01+00:00"
       }
      ],
      "places": [
       {
-       "name": "מצר הורמוז",
-       "lat": 26.4494,
-       "lon": 56.2028
-      },
-      {
-       "name": "טהראן, איראן",
-       "lat": 35.6893,
-       "lon": 51.3896
+       "name": "פוקט, תאילנד",
+       "lat": 7.9366,
+       "lon": 98.3529
       }
      ]
     },
     {
-     "id": "IRAN-12300140-03",
-     "title": "פרסום נתוני אינפלציה רשמיים באיראן",
-     "summary": "נתונים רשמיים שהתפרסמו באיראן הראו כי האינפלציה בקרב משקי הבית העניים ביותר עברה את רף המאה אחוז, לצד זינוק חד במחירי המזון הבסיסיים.",
-     "axis": "iran",
-     "claim_type": "data",
+     "id": "IRAN-12300940-02",
+     "title": "אזהרת צבא איראן לגבי מצר הורמוז",
+     "summary": "דובר צבא איראן הצהיר כי ניסיונות פעולה אמריקאיים במצר הורמוז ייתקלו במענה תקיף מצד הכוחות המזוינים במדינה.",
+     "axis": "מצר הורמוז",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-29T21:32:48+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-29T21:32:48+00:00",
-     "last_update_at": "2026-12-29T21:32:48+00:00",
-     "what_is_not_verified": "השפעת הנתונים על יציבות המשטר אינה מאומתת.",
+     "occurred_at": "2026-12-30T08:31:54+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-30T08:31:54+00:00",
+     "last_update_at": "2026-12-30T08:31:54+00:00",
+     "what_is_not_verified": "אין אימות עצמאי למידת המוכנות או הפעילות המבצעית בפועל במצר",
      "is_new_in_window": true,
      "reports": [
       {
+       "source_id": "src_irna",
+       "source_root_id": "fh_b1eca38c1076b330",
+       "url": "https://en.irna.ir/news/86363417/Army-spox-vows-crushing-response-to-any-US-adventure-in-Strait",
+       "published_at": "2026-12-30T08:31:54+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-12300940-03",
+     "title": "החלטה עיראקית על שילוב גדודי חזבאללה בארגון אל-חשד א-שעבי",
+     "summary": "דובר המפקד העליון בעיראק הודיע על שילוב אנשי ונשק המיליציה בתוך המסגרת הסמי-צבאית הכפופה לממשלת המדינה.",
+     "axis": "שלוחות איראן בעיראק",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-30T08:19:33+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-30T08:19:33+00:00",
+     "last_update_at": "2026-12-30T09:17:44+00:00",
+     "what_is_not_verified": "יישום השילוב והתפרקות המיליציה מנשקה בפועל",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/136147",
+       "published_at": "2026-12-30T09:17:44+00:00"
+      },
+      {
        "source_id": "src_iranintl",
-       "source_root_id": "fh_8009bb52f2843ac2",
-       "url": "https://www.iranintl.com/en/202612296287",
-       "published_at": "2026-12-29T21:32:48+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.iranintl.com/en/202612307931",
+       "published_at": "2026-12-30T08:19:33+00:00"
       }
      ],
      "places": []
@@ -104,124 +93,122 @@ window.DB.war_brief = {
   "north": {
    "events": [
     {
-     "id": "NORTH-12300140-01",
-     "title": "פיצוץ במבנה בביירות",
-     "summary": "מקורות ביטחוניים בלבנון דיווחו כי שבעה בני אדם נהרגו בפיצוץ שהתרחש במבנה בפרבריה הדרומיים של ביירות.",
-     "axis": "north",
-     "claim_type": "incident",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-29T21:32:58+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-29T21:32:58+00:00",
-     "last_update_at": "2026-12-29T21:32:58+00:00",
-     "what_is_not_verified": "סיבת הפיצוץ המדויקת והקשרו אינם מאומתים במלואם מעבר לדיווחים הראשוניים.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_carmel",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/alexmehacarmel/50850",
-       "published_at": "2026-12-29T21:32:58+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
-      }
-     ]
-    },
-    {
-     "id": "NORTH-12300140-02",
-     "title": "הקמת זרוע רובוטיקה צבאית בישראל",
-     "summary": "צבא ישראל חנך ענף חדש המוקדש לרובוטיקה ואוטונומיה, במטרה לשלב רחפנים וכלים בלתי מאוישים רבים בשנים הבאות.",
-     "axis": "north",
+     "id": "NORTH-12300940-01",
+     "title": "טורקיה הודיעה לארה\"ב על הוצאת מערכות ההגנה האווירית הרוסיות",
+     "summary": "הממשל באנקרה מסר מכתב לשר ההגנה של ארה\"ב שבו הצהיר כי מערכות הנ\"מ הרוסיות עזבו את שטח המדינה, בצעד לקראת קבלת מטוסי קרב מתקדמים.",
+     "axis": "טורקיה ויחסי חוץ/ביטחון",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-29T18:43:48+00:00",
+     "occurred_at": "2026-12-30T08:11:43+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-29T18:43:48+00:00",
-     "last_update_at": "2026-12-29T18:43:48+00:00",
-     "what_is_not_verified": "עמידה ביעדי הרכש העתידיים אינה מאומתת.",
+     "first_reported_at": "2026-12-30T08:11:43+00:00",
+     "last_update_at": "2026-12-30T08:49:51+00:00",
+     "what_is_not_verified": "היעד המדויק שאליו הועברו המערכות ואישור רשמי של קבלתן",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_newarab",
-       "source_root_id": "fh_f984a40ca0374c5c",
-       "url": "https://www.newarab.com/news/israeli-military-launches-robotics-branch-aims-1mln-drones",
-       "published_at": "2026-12-29T18:43:48+00:00"
+       "source_id": "src_almanar",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://english.almanar.com.lb/article/169532/",
+       "published_at": "2026-12-30T08:11:43+00:00"
+      },
+      {
+       "source_id": "src_ynet",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.ynet.co.il/news/article/b1l8rngmqg",
+       "published_at": "2026-12-30T08:49:51+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "NORTH-12300140-03",
-     "title": "הפגנות וחסימות צירים בביירות",
-     "summary": "תומכי חיזבאללה חסמו צירים בביירות באמצעות צמיגים בוערים כמחאה על החלטות ממשלתיות ומשפטיות.",
-     "axis": "north",
+     "id": "NORTH-12300940-02",
+     "title": "דיווח על כניסת כוחות צה\"ל לאזור קוניטרה בסוריה",
+     "summary": "כלי רכב צבאיים של ישראל נכנסו לאזור תל כרום במחוז קוניטרה שבסוריה, לפי דיווח סוכנות הידיעות הטורקית.",
+     "axis": "חזית סוריה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-29T18:46:03+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-29T18:46:03+00:00",
-     "last_update_at": "2026-12-29T21:39:58+00:00",
-     "what_is_not_verified": "משך המחאות והיקפן המלא אינם מאומתים.",
+     "occurred_at": "2026-12-30T08:55:03+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-30T08:55:03+00:00",
+     "last_update_at": "2026-12-30T08:55:03+00:00",
+     "what_is_not_verified": "אין אימות ישראלי רשמי או פרטים על מעצרים כלשהם במהלך הפעולה",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
-       "source_root_id": "fh_19d83095bfb6b1c7",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-       "published_at": "2026-12-29T21:39:58+00:00"
-      },
-      {
        "source_id": "src_anadolu",
-       "source_root_id": "fh_19d83095bfb6b1c7",
-       "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-beirut-s-ring-bridge-with-burning-tires-in-fresh-protest/4175036",
-       "published_at": "2026-12-29T18:46:03+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-advance-into-syria-s-quneitra-with-15-military-vehicles/4175531",
+       "published_at": "2026-12-30T08:55:03+00:00"
       }
      ],
-     "places": [
+     "places": []
+    },
+    {
+     "id": "NORTH-12300940-03",
+     "title": "חברת תקשורת כוויתית מתחילה לפעול ברשת הסלולר בסוריה",
+     "summary": "נציג משרד התקשורת הסורי אישר כי חברת זיין תיכנס להפעלת רשת סלולרית במדינה במקום חברה דרום-אפריקאית שזכיונה פג.",
+     "axis": "סוריה - תשתיות ומשטר",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-30T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-30T09:23:18+00:00",
+     "last_update_at": "2026-12-30T09:23:18+00:00",
+     "what_is_not_verified": "אופן הפריסה ורמת השירות בפועל במועד ההשקה המתוכנן",
+     "is_new_in_window": true,
+     "reports": [
       {
-       "name": "ביירות, לבנון",
-       "lat": 33.8892,
-       "lon": 35.5026
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/kuwaiti-telecoms-firm-zain-launch-syria-services-1-jan",
+       "published_at": "2026-12-30T09:23:18+00:00"
       }
-     ]
+     ],
+     "places": []
     }
    ]
   },
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12300140-01",
-     "title": "מתקפת טילים בליסטית על קייב",
-     "summary": "כוחות רוסיים ביצעו מתקפת טילים בליסטים לעבר הבירה קייב, שפעה על מבנה שירותים חברתיים וגרמה לפצועים.",
-     "axis": "ukraine",
+     "id": "UKRAINE-12300940-01",
+     "title": "תקיפות נרחבות השביתו את אספקת החשמל באזורים שונים באוקראינה",
+     "summary": "פגיעות בתשתיות אנרגיה הובילו להפסקות חשמל חירום בעשרה מחוזות וללכידתם של מאות כורים מתחת לאדמה בעיר קריבוי רוג.",
+     "axis": "תקיפות רוסיות על תשתיות אנרגיה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-29T23:18:46+00:00",
+     "occurred_at": "2026-12-30T00:00:00+00:00",
      "is_ongoing": true,
-     "first_reported_at": "2026-12-29T23:18:46+00:00",
-     "last_update_at": "2026-12-30T01:13:22+00:00",
-     "what_is_not_verified": "היקף הנזק המלא והנתונים הסופיים על הנפגעים אינם מאומתים.",
+     "first_reported_at": "2026-12-30T08:00:00+00:00",
+     "last_update_at": "2026-12-30T08:07:59+00:00",
+     "what_is_not_verified": "מספר הנפגעים הכולל ומצב חילוץ כלל הכורים שנלכדו",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_guardian",
-       "source_root_id": "fh_d1a0df5f123b28e4",
-       "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
-       "published_at": "2026-12-30T01:13:22+00:00"
+       "source_id": "src_meduza",
+       "source_root_id": "fh_70ee8b8b352b1d94",
+       "url": "https://meduza.io/en/news/2026/12/30/russian-strikes-leave-ukraine-s-kryvyi-rih-and-kharkiv-without-power-trapping-223-miners-underground-four-injured-in-kyiv",
+       "published_at": "2026-12-30T08:07:59+00:00"
       },
       {
-       "source_id": "src_kyivind",
-       "source_root_id": "fh_d1a0df5f123b28e4",
-       "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
-       "published_at": "2026-12-29T23:18:46+00:00"
+       "source_id": "src_pravda_ua",
+       "source_root_id": "fh_70ee8b8b352b1d94",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070038/",
+       "published_at": "2026-12-30T08:00:00+00:00"
       }
      ],
      "places": [
+      {
+       "name": "קריבוי רוג, אוקראינה",
+       "lat": 47.9103,
+       "lon": 33.3918
+      },
+      {
+       "name": "חרקוב, אוקראינה",
+       "lat": 49.9923,
+       "lon": 36.231
+      },
       {
        "name": "קייב, אוקראינה",
        "lat": 50.45,
@@ -230,47 +217,47 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "UKRAINE-12300140-02",
-     "title": "יוזמה משותפת לכניעת חיילים רוסים",
-     "summary": "גורמים רשמיים באוקראינה השיקו יוזמה בשם קו ראשון במטרה לסייע לחיילים רוסים להיכנע על רקע לחימת הרחפנים.",
-     "axis": "ukraine",
-     "claim_type": "statement",
+     "id": "UKRAINE-12300940-02",
+     "title": "תקיפה אוקראינית נגד בסיס טיסה בדרום רוסיה",
+     "summary": "כוחות אוקראינה ביצעו מתקפה שכוונה לעבר בסיס חיל אוויר ברפובליקה האדיגאית שבשטח רוסיה.",
+     "axis": "תקיפות אוקראיניות בעומק רוסיה",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-29T23:36:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-29T23:36:00+00:00",
-     "last_update_at": "2026-12-29T23:36:00+00:00",
-     "what_is_not_verified": "מידת ההצלחה וההיענות ליוזמה אינן מאומתות.",
+     "occurred_at": "2026-12-30T05:36:44+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-30T05:36:44+00:00",
+     "last_update_at": "2026-12-30T05:36:44+00:00",
+     "what_is_not_verified": "היקף הנזק או תוצאות התקיפה בבסיס",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_ukrinform",
-       "source_root_id": "fh_653783bf580f83ed",
-       "url": "https://www.ukrinform.net/rubric-ato/4199786-ukraine-launches-first-line-initiative-to-help-russian-troops-surrender-amid-drone-warfare.html",
-       "published_at": "2026-12-29T23:36:00+00:00"
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50858",
+       "published_at": "2026-12-30T05:36:44+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "UKRAINE-12300140-03",
-     "title": "תרומת קטרים לאוקראינה על ידי בעלות ברית אירופיות",
-     "summary": "מדינות אירופיות ובהן צ'כיה, אסטוניה ושוודיה העניקו קטרים לאוקראינה על מנת לסייע בשיקום תשתיות הרכבת שנפגעו.",
-     "axis": "ukraine",
+     "id": "UKRAINE-12300940-03",
+     "title": "משלחת רוסית הגיעה לבלארוס לצורך עסקת חילופי שבויים",
+     "summary": "משלחת מרוסיה בראשות נציבת זכויות אדם הגיעה לבלארוס לשם קידום חילופי שבויים עם אוקראינה.",
+     "axis": "משא ומתן ושבויים",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-29T21:08:18+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-29T21:08:18+00:00",
-     "last_update_at": "2026-12-29T21:08:18+00:00",
-     "what_is_not_verified": "מועד ההפעלה המדויק של הציוד החדש אינו מאומת.",
+     "occurred_at": "2026-12-30T00:00:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-30T08:37:35+00:00",
+     "last_update_at": "2026-12-30T08:37:35+00:00",
+     "what_is_not_verified": "מועד ביצוע העסקה ומספר השבויים שישוחררו בפועל",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_kyivind",
-       "source_root_id": "fh_97c7ea8eaae43743",
-       "url": "https://kyivindependent.com/ukraines-european-allies-donate-locomotives-as-russia-targets-railway-infrastructure/",
-       "published_at": "2026-12-29T21:08:18+00:00"
+       "source_id": "src_tass",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://tass.com/politics/2243235",
+       "published_at": "2026-12-30T08:37:35+00:00"
       }
      ],
      "places": []
@@ -280,94 +267,41 @@ window.DB.war_brief = {
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12300140-01",
-     "title": "קריאת הח'ותים לפינוי נמלי סעודיה בים האדום",
-     "summary": "מרכז תיאום ההפעלה הומניטרית המנוהל על ידי הח'ותים בתימן קרא לפינוי מיידי של כל נמלי סעודיה לאורך הים האדום.",
-     "axis": "yemen",
-     "claim_type": "statement",
+     "id": "YEMEN-12300940-01",
+     "title": "החות'ים קיבלו אחריות על תקיפת מתקני אנרגיה ומכלית בסעודיה",
+     "summary": "ארגון החות'ים טען כי שיגר חימושים לעבר יעדי נפט ומתקני אנרגיה בדרום סעודיה ובאזור ינבוע, בעוד גורם ימי דיווח על פגיעה במכלית ללא נפגעים בצוות.",
+     "axis": "תקיפות החות'ים בסעודיה",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-29T22:51:38+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-29T22:51:38+00:00",
-     "last_update_at": "2026-12-29T22:51:38+00:00",
-     "what_is_not_verified": "יישומה של הקריאה בשטח אינו מאומת.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_c4432c84f2dede37",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports",
-       "published_at": "2026-12-29T22:51:38+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "הים האדום",
-       "lat": 20.2966,
-       "lon": 38.5343
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12300140-02",
-     "title": "הכרזת הח'ותים על תקיפת מתקני אנרגיה בסעודיה",
-     "summary": "דובר צבאי מטעם הח'ותים בתימן טען כי ארגונו ביצע ארבעה התקפות נגד מתקני אנרגיה ואגירת דלק בשטח סעודיה בתגובה לתקיפות נגדם.",
-     "axis": "yemen",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-29T21:19:15+00:00",
+     "occurred_at": "2026-12-30T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-29T21:19:15+00:00",
-     "last_update_at": "2026-12-29T21:19:15+00:00",
-     "what_is_not_verified": "היקף הנזק המדויק במתקנים הסעודיים אינו מאומת ממקור עצמאי.",
+     "first_reported_at": "2026-12-30T09:34:05+00:00",
+     "last_update_at": "2026-12-30T09:34:05+00:00",
+     "what_is_not_verified": "אישור רשמי של ממשלת סעודיה לגבי היקף הנזק במתקנים",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_mee",
-       "source_root_id": "or_yahya_saree",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
-       "published_at": "2026-12-29T21:19:15+00:00"
+       "source_id": "src_france24",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+       "published_at": "2026-12-30T09:34:05+00:00"
       }
      ],
      "places": [
+      {
+       "name": "ג'יזאן, סעודיה",
+       "lat": 16.8947,
+       "lon": 42.558
+      },
       {
        "name": "נג'ראן, סעודיה",
        "lat": 17.544,
        "lon": 44.2247
       },
       {
-       "name": "ג'יזאן, סעודיה",
-       "lat": 16.8947,
-       "lon": 42.558
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12300140-03",
-     "title": "עליית מניין ההרוגים בתקיפה בסעודיה או בתימן",
-     "summary": "משרד הבריאות בתימן עדכן כי מניין ההרוגים מתקיפה אווירית באזור נמל מוח'א ליד מצר באב אל-מנדב עלה ללמעלה משלושים ושבעה.",
-     "axis": "yemen",
-     "claim_type": "data",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-29T20:13:22+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-29T20:13:22+00:00",
-     "last_update_at": "2026-12-29T20:13:22+00:00",
-     "what_is_not_verified": "מספר הנעדרים הסופי והזהויות המלאות אינם מאומתים.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "fh_2d674cd4bc155257",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll",
-       "published_at": "2026-12-29T20:13:22+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "מוח'א, תימן",
-       "lat": 13.3179,
-       "lon": 43.2501
+       "name": "ינבוע, סעודיה",
+       "lat": 24.089,
+       "lon": 38.0687
       }
      ]
     }
