@@ -1,0 +1,342 @@
+{
+ "status": "draft",
+ "received_sha256_12": "326e14fc6f92",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 1,
+   "shared_root": 3,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-30T18:12:56+00:00",
+  "window": {
+   "from": "2026-12-29T18:12:56+00:00",
+   "to": "2026-12-30T18:12:56+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612301812"
+  },
+  "summary": "הלחימה בתימן מסלימה באופן חד עם פתיחת מתקפת נגד נרחבת של כוחות הממשלה בתמיכת הקואליציה לשבירת המצור החות'י על העיר תעז והשתלטות על שטחים סמוכים. במקביל, החות'ים מרחיבים את פעולותיהם ומשגרים טילים וכלי טיס לעבר שורת יעדי תשתית, אנרגיה ונמלים בערב הסעודית לצד איומים ישירים על תנועת השיט בים האדום. חילופי המהלומות מתרחשים על רקע התמוטטות הפסקת האש והחרפת המשבר ההומניטרי והפגיעה באוכלוסייה האזרחית.",
+  "fronts": [
+   {
+    "name": "חזית דרום-מערב תימן (תעז ולחג')",
+    "status": "לחימה עצימה; מתקפת נגד של צבא תימן לשבירת המצור מול תקיפות טילים והפגזות חות'יות על שכונות מגורים"
+   },
+   {
+    "name": "חזית תימן - ערב הסעודית והים האדום",
+    "status": "הסלמה בתקיפות חוצות-גבול; שיגורי טילים ומל\"טים חות'יים לעבר נמלים ומתקני נפט בסעודיה ותקיפות מנע של הקואליציה"
+   },
+   {
+    "name": "החזיתות הצפוניות והמרכזיות (מארב, אל-ג'וף, חג'ה וא-דאלע)",
+    "status": "חילופי אש ותקיפות אוויריות ויבשתיות של כוחות הממשלה נגד עמדות ומחסני נשק של החות'ים"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12301812-01",
+    "title": "פגיעת טיל בליסטי של החות'ים בשכונת מגורים בתעז",
+    "summary": "החות'ים שיגרו טיל בליסטי שפגע בשכונת מגורים בצפון תעז, מה שהביא לנפגעים בקרב אזרחים ולנזק ברכוש, בעוד גורמים מקומיים וממשלתיים גינו את הפעולה.",
+    "axis": "פנים-תימן: מחוז תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T14:54:03+00:00",
+    "last_update_at": "2026-12-30T17:36:56+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק אינו אחיד בדיווחים ונע בין פציעת עשרה אזרחים לדיווח על יותר מארבעים נפגעים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_4fcbc3a712168e62",
+      "url": "https://www.sabanew.net/viewstory/158629",
+      "published_at": "2026-12-30T17:36:56+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_6c439b03a72292e3",
+      "url": "https://www.sabanew.net/viewstory/158628",
+      "published_at": "2026-12-30T17:11:11+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_4fcbc3a712168e62",
+      "url": "https://www.newarab.com/news/houthi-missile-strike-kills-and-wounds-civilians-yemens-taiz",
+      "published_at": "2026-12-30T15:10:06+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_d120c2b1863e87d4",
+      "url": "https://www.sabanew.net/viewstory/158609",
+      "published_at": "2026-12-30T14:54:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12301812-02",
+    "title": "מתקפה נרחבת של כוחות ממשלת תימן להסרת המצור על תעז וקרבות במחוזות שכנים",
+    "summary": "כוחות ממשלת תימן פתחו במבצע צבאי נרחב במספר חזיתות כולל תעז, לחג', מארב ואל-ג'וף כדי לפרוץ את המצור החות'י על תעז, כאשר במהלך הקרבות נהרג מפקד בכיר בצבא התימני ונכבשו מחדש מספר עמדות.",
+    "axis": "פנים-תימן: תעז, לחג' ומחוזות נוספים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T16:26:39+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T16:26:39+00:00",
+    "last_update_at": "2026-12-30T15:10:06+00:00",
+    "what_is_not_verified": "היקף האבדות של הצדדים ומספר המבצעים הצבאיים שנמסרו על ידי דובר הצבא התימני אינם מאומתים ממקור עצמאי.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthi-missile-strike-kills-and-wounds-civilians-yemens-taiz",
+      "published_at": "2026-12-30T15:10:06+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/cuba-rejects-us-drone-claims-iran-reports-hormuz-tanker-attacks",
+      "published_at": "2026-12-30T07:31:03+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50843",
+      "published_at": "2026-12-29T18:46:48+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/houthis-kill-senior-yemeni-army-officer-amid-taiz-offensive",
+      "published_at": "2026-12-29T16:26:39+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     },
+     {
+      "name": "לחג', תימן",
+      "lat": 13.0578,
+      "lon": 44.8836
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12301812-03",
+    "title": "תקיפות ושיגורי טילים ומל\"טים של החות'ים לעבר מתקנים בסעודיה",
+    "summary": "החות'ים הכריזו על תקיפות נגד שורת אתרי אנרגיה ונמלים בסעודיה, כולל פגיעה במכלית נפט במזח ג'אזאן ונפילת קליע בשטח סעודיה, לצד אזהרת פינוי לשבעה נמלים בים האדום.",
+    "axis": "תימן - ערב הסעודית והים האדום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T07:31:03+00:00",
+    "last_update_at": "2026-12-30T17:07:03+00:00",
+    "what_is_not_verified": "היקף הפגיעות המדויק בארבעת האתרים הנטענים בסעודיה לא אושר רשמית על ידי סעודיה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia",
+      "published_at": "2026-12-30T17:07:03+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.sabanew.net/viewstory/158624",
+      "published_at": "2026-12-30T16:32:41+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.al-monitor.com/originals/2026/12/houthis-warn-7-saudi-ports-evacuate-putting-oil-exports-risk",
+      "published_at": "2026-12-30T13:12:09+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+      "published_at": "2026-12-30T09:34:05+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.newarab.com/news/cuba-rejects-us-drone-claims-iran-reports-hormuz-tanker-attacks",
+      "published_at": "2026-12-30T07:31:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'אזאן, ערב הסעודית",
+      "lat": 16.8947,
+      "lon": 42.558
+     },
+     {
+      "name": "ריאד, ערב הסעודית",
+      "lat": 24.6389,
+      "lon": 46.716
+     },
+     {
+      "name": "ג'דה, ערב הסעודית",
+      "lat": 21.5504,
+      "lon": 39.1742
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12301812-04",
+    "title": "תקיפות הקואליציה נגד אתרי ייצור צבאיים של החות'ים",
+    "summary": "הקואליציה בהובלת סעודיה ביצעה תקיפות אוויריות נגד מתקנים חות'יים המשמשים לייצור רכיבים לכלי טיס בלתי מאוישים ולטילים.",
+    "axis": "תימן - ערב הסעודית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T07:31:03+00:00",
+    "last_update_at": "2026-12-30T07:31:03+00:00",
+    "what_is_not_verified": "מיקומם המדויק של אתרי הייצור שהותקפו והנזק שנגרם להם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/cuba-rejects-us-drone-claims-iran-reports-hormuz-tanker-attacks",
+      "published_at": "2026-12-30T07:31:03+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12301812-05",
+    "title": "קריאת מזכ\"ל האו\"ם לשחרור עובדי הארגון המוחזקים בידי החות'ים",
+    "summary": "מזכ\"ל האו\"ם הפורש דרש מהרשויות החות'יות לשחרר עשרות עובדי או\"ם וסיוע הומניטרי המוחזקים במעצר שרירותי בתימן, וציין כי הדבר פוגע באספקת הסיוע לאוכלוסייה.",
+    "axis": "הזירה ההומניטרית והמדינית בתימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T16:55:20+00:00",
+    "last_update_at": "2026-12-30T17:23:59+00:00",
+    "what_is_not_verified": "מצבם ותנאי כליאתם של 71 עובדי האו\"ם המוחזקים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-urges-houthis-free-arbitrarily-detained-un-staff",
+      "published_at": "2026-12-30T17:23:59+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/outgoing-un-chief-urges-yemens-houthis-free-detained-staff",
+      "published_at": "2026-12-30T16:55:20+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספר האבדות המדויק של החות'ים בפעולות צבא תימן (נטען כי נפגעו מאות לוחמים)",
+   "מידת הפגיעה הממשית במתקני האנרגיה בריאד, ינבוע, נג'ראן וג'דה",
+   "המספר המדויק של הנפגעים האזרחים מפגיעת הטיל הבליסטי בשכונת אום אל-קורה בתעז"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3227,
+    "unit": "ILS",
+    "change_pct": 0.1,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "תנועת החות'ים (אנצאר אללה)",
+    "declared": [
+     "תקיפת מתקני אנרגיה ונמלים בסעודיה בתגובה לפעולות נגדם",
+     "דרישה לפינוי שבעה נמלים בים האדום בסעודיה"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי וצבאי על סעודיה כדי לבלום את הסיוע למתקפת ממשלת תימן",
+     "הידוק המצור על תעז ושימור הישגים טריטוריאליים בדרום-מערב תימן"
+    ],
+    "forecast": [
+     "המשך ניסיונות פגיעה בשיט ובנמלים לאורך הים האדום ושיגור כלי טיס וטילים לעומק סעודיה",
+     "החרפת הלחץ הצבאי על מוקדים עירוניים בתימן כקלף מיקוח"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן והקואליציה בהובלת סעודיה",
+    "declared": [
+     "הסרת המצור החות'י מעל העיר תעז במסגרת מבצע שחר תימן",
+     "השמדת יכולות ייצור הטילים והמל\"טים של החות'ים"
+    ],
+    "inferred": [
+     "פגיעה בצירי האספקה של החות'ים בדרום-מערב המדינה ודחיקתם מעמדות שליטה אסטרטגיות",
+     "הגנה על תשתיות הנפט והתחבורה הימית והאווירית בשטח סעודיה"
+    ],
+    "forecast": [
+     "המשך הקרבות הקרקעיים במחוזות תעז ולחג' לצד תקיפות אוויריות ממוקדות של הקואליציה",
+     "קושי בהשגת הכרעה מהירה מול ביצורי החות'ים והמשך שחיקה הדדית"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/houthis-warn-7-saudi-ports-evacuate-putting-oil-exports-risk",
+    "accessed_at": "2026-12-30T18:12:56+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+    "accessed_at": "2026-12-30T18:12:56+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-urges-houthis-free-arbitrarily-detained-un-staff",
+    "accessed_at": "2026-12-30T18:12:56+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/outgoing-un-chief-urges-yemens-houthis-free-detained-staff",
+    "accessed_at": "2026-12-30T18:12:56+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158624",
+    "accessed_at": "2026-12-30T18:12:56+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50843",
+    "accessed_at": "2026-12-30T18:12:56+00:00"
+   }
+  ]
+ }
+}

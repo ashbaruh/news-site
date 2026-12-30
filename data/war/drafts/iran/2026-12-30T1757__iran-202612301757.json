@@ -1,0 +1,456 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ae56ed69c2a0",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 3,
+   "initial": 4,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-30T17:57:54+00:00",
+  "window": {
+   "from": "2026-12-29T17:57:54+00:00",
+   "to": "2026-12-30T17:57:54+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612301757"
+  },
+  "summary": "העימות בין איראן לבין ישראל וארצות הברית כולל מתיחות צבאית, האשמות הדדיות על חיסולים ושיבוש נתיבי סחר ימי. במקביל, נמשכים מאבקים מדיניים וביטחוניים סביב אחיזתה של איראן בזירות הפרוקסי, ובפרט מול התפתחויות בעיראק ולבנון ועיצומים אמריקניים. בישראל ובאיראן מוחלפות הצהרות תקיפות על יעדי המערכה, חסימת נתיבי שיט במפרץ ומניעת התעצמות צבאית.",
+  "fronts": [
+   {
+    "name": "איראן מול ישראל",
+    "status": "האשמות בהתנקשויות בתוך איראן, היערכות ישראלית לאיומים בלתי-קונבנציונליים ודיון על הפלת המשטר"
+   },
+   {
+    "name": "מצר הורמוז והמפרץ",
+    "status": "שיבוש התנועה הימית והצבת תנאים איראניים מוקדמים להסדרים מול ארצות הברית"
+   },
+   {
+    "name": "הזירה העיראקית",
+    "status": "מאמצי ממשלת עיראק להכפיף מיליציות פרו-איראניות למדינה מול השפעה מתמשכת של מפקדים איראנים"
+   },
+   {
+    "name": "הזירה הלבנונית",
+    "status": "תקיפות ממוקדות של צה\"ל נגד שרשראות אספקה ומשלוחי נשק עבור חזבאללה"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12301757-01",
+    "title": "האשמות איראן על חיסול מדען ואיש בסיג בפיצוץ רכב באזור טהראן",
+    "summary": "באיראן פורסם כי איש הבסיג והמדען עלי-אסע'ר אבהרי, וכן מהנדס נוסף, נהרגו בפיצוץ מכונית במחוז מלארד ממערב לטהראן, וסוכנויות הידיעות באיראן ייחסו את הפעולה לישראל.",
+    "axis": "איראן-ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-20T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T11:46:52+00:00",
+    "last_update_at": "2026-12-30T13:53:22+00:00",
+    "what_is_not_verified": "אין אימות או קבלת אחריות ישראלית רשמית בנוגע לחיסול או למעורבות בפרויקט נשק כימי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22176294",
+      "published_at": "2026-12-30T13:53:22+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-israel-assassinating-scientist-near-tehran",
+      "published_at": "2026-12-30T13:40:39+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hyq5rwmzxe",
+      "published_at": "2026-12-30T12:02:23+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136156",
+      "published_at": "2026-12-30T12:02:16+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612300646",
+      "published_at": "2026-12-30T11:55:43+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95526",
+      "published_at": "2026-12-30T11:53:49+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22175447",
+      "published_at": "2026-12-30T11:46:52+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מלארד, איראן",
+      "lat": 35.6668,
+      "lon": 50.979
+     },
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12301757-02",
+    "title": "תקיפה ישראלית נגד משלוח אמל\"ח עבור חזבאללה בטריפולי",
+    "summary": "צבא ישראל תקף כלי רכב אזרחי שהוביל משלוח נשק עבור ארגון חזבאללה בעיר טריפולי שבצפון לבנון.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T16:46:28+00:00",
+    "last_update_at": "2026-12-30T16:46:28+00:00",
+    "what_is_not_verified": "לא פורטו סוגי אמצעי הלחימה שהותקפו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah",
+      "published_at": "2026-12-30T16:46:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טריפולי, לבנון",
+      "lat": 34.4374,
+      "lon": 35.8349
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12301757-03",
+    "title": "היערכות בישראל להגנה מפני אפשרות של נשק כימי איראני",
+    "summary": "בפיקוד העורף החלו בגיבוש תוכניות מיגון לאוכלוסייה ולמוסדות ציבור לקראת תרחיש של נשק כימי מאיראן, לצד עמדת המודיעין כי אין איום מיידי.",
+    "axis": "איראן-ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T16:52:58+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T16:52:58+00:00",
+    "last_update_at": "2026-12-30T16:52:58+00:00",
+    "what_is_not_verified": "מידת ההתקדמות של פרויקט כימי כלשהו באיראן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/sycqoymgml",
+      "published_at": "2026-12-30T16:52:58+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12301757-04",
+    "title": "תנאי איראן לפתיחת מצר הורמוז ומגעים עם ארצות הברית",
+    "summary": "סגן יו\"ר הפרלמנט באיראן הצהיר כי ארצו דוחה שיחות ישירות עם ארצות הברית עד שוושינגטון תקבל שבעה תנאים שהציבה טהראן ביחס למצר הורמוז.",
+    "axis": "מצר הורמוז",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T10:42:35+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T10:42:35+00:00",
+    "last_update_at": "2026-12-30T10:42:35+00:00",
+    "what_is_not_verified": "פירוט שבעת התנאים המדויקים שהציבה איראן.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rules-out-us-talks-until-seven-conditions-strait-hormuz-met",
+      "published_at": "2026-12-30T10:42:35+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12301757-05",
+    "title": "חסימת טיסות של אנשי משמרות המהפכה בתאילנד",
+    "summary": "משרד האוצר של ארצות הברית פעל מול רשויות תאילנד לעצירת טיסות שנועדו להחזיר אנשי משמרות המהפכה ובני משפחותיהם מנופש בפוקט.",
+    "axis": "סנקציות ולחץ כלכלי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T06:46:01+00:00",
+    "last_update_at": "2026-12-30T06:46:01+00:00",
+    "what_is_not_verified": "מספר האנשים המדויק שהושפע מהמהלך והסטטוס הנוכחי שלהם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136139",
+      "published_at": "2026-12-30T06:46:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פוקט, תאילנד",
+      "lat": 7.9366,
+      "lon": 98.3529
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12301757-06",
+    "title": "מידע מודיעיני ישראלי על אספקת כטב\"מים איראניים לקובה",
+    "summary": "פורסם כי ישראל העבירה לארצות הברית מידע מודיעיני שלפיו איראן העבירה כטב\"מים לקובה שעשויים להוות איום על אדמת ארצות הברית.",
+    "axis": "איראן-ארה\"ב",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T23:21:44+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-29T23:21:44+00:00",
+    "last_update_at": "2026-12-30T07:45:15+00:00",
+    "what_is_not_verified": "האם המידע המודיעיני הוא זה שהוביל ישירות לתקיפה האמריקנית בקובה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136143",
+      "published_at": "2026-12-30T07:45:15+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383968520",
+      "published_at": "2026-12-29T23:21:44+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12301757-07",
+    "title": "מהלכים ממשלתיים בעיראק לשילוב מיליציות פרו-איראניות",
+    "summary": "ממשלת עיראק הודיעה על שילוב מיליציות המזוהות עם איראן, בהן גדודי חזבאללה ותנועת נוג'בא, תחת ארגון אל-חשד א-שעבי הממלכתי במקביל לשיחות על פירוק נשק.",
+    "axis": "עיראק",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-29T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-29T18:51:37+00:00",
+    "last_update_at": "2026-12-30T17:20:12+00:00",
+    "what_is_not_verified": "האם הנשק של המיליציות והשליטה המבצעית בהן אכן יועברו בפועל לידי המדינה העיראקית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22177958",
+      "published_at": "2026-12-30T17:20:12+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+      "published_at": "2026-12-30T15:56:32+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612309543",
+      "published_at": "2026-12-30T12:03:17+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136147",
+      "published_at": "2026-12-30T09:17:44+00:00"
+     },
+     {
+      "source_id": "src_lwj",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-integrate-iran-backed-nujaba-units-as-tensions-with-tehran-rise.php",
+      "published_at": "2026-12-29T18:51:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בגדאד, עיראק",
+      "lat": 33.3062,
+      "lon": 44.3872
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12301757-08",
+    "title": "הצהרות על יעדי הפלת המשטר האיראני במערכת הפוליטית בישראל",
+    "summary": "בכנסת נשמעו דברים לפיהם תוכנית להפלת המשטר האיראני הוכנה בעבר, לצד הצהרות כי מניעת התחמשות גרעינית וכימית והפלת השלטון בטהראן צריכות להיות היעד המרכזי.",
+    "axis": "איראן-ישראל",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T16:33:12+00:00",
+    "last_update_at": "2026-12-30T16:59:10+00:00",
+    "what_is_not_verified": "קיומה המעשי ופרטיה של תוכנית מבצעית מוכנה להפלת המשטר.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/bkfcfhmz7x",
+      "published_at": "2026-12-30T16:59:10+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/politics/article/22177798",
+      "published_at": "2026-12-30T16:33:12+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "אחריותה הממשית של ישראל להתנקשות במדען עלי-אסע'ר אבהרי ובמהנדס במלארד",
+   "מידת ההתקדמות של פרויקט נשק כימי באיראן והאיום המיידי ממנו",
+   "הסכמתן בפועל של המיליציות בעיראק לוותר על נשקן העצמאי ועל הפיקוד האיראני",
+   "מהות שבעת התנאים שהציבה איראן עבור פתיחת מצר הורמוז",
+   "הקשר הישיר בין המודיעין הישראלי לתקיפה האמריקנית נגד כטב\"מים בקובה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3227,
+    "unit": "ILS",
+    "change_pct": 0.1,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת השגת נשק גרעיני ונשק כימי בידי איראן",
+     "הפלת משטר השלטון באיראן כיעד מרכזי",
+     "סיכול העברות אמצעי לחימה לחזבאללה בלבנון"
+    ],
+    "inferred": [
+     "החלשת ההשפעה האיראנית דרך לחץ מודיעיני וסיכולים ממוקדים",
+     "דחיפת ארצות הברית לפעולות צבאיות וכלכליות רחבות יותר נגד איראן"
+    ],
+    "forecast": [
+     "המשך תקיפות מנע ממוקדות בלבנון ופגיעה בנתיבי הברחות",
+     "העמקת תוכניות המיגון וההגנה האזרחית מפני תרחישים לא-קונבנציונליים"
+    ]
+   },
+   {
+    "actor": "איראן",
+    "declared": [
+     "התניית פתיחת מצר הורמוז ביישום שבעה תנאים מול ארצות הברית",
+     "דרישה מארצות הברית להכיר בהפסדה במשבר",
+     "תגובה על פעולות של גורמים זרים ואי-מענה ללחצים בינלאומיים"
+    ],
+    "inferred": [
+     "שימור השליטה במרחב האזורי באמצעות מיליציות בעיראק ובלבנון",
+     "שימוש במצר הורמוז כקלף מיקוח אסטרטגי לצמצום העיצומים"
+    ],
+    "forecast": [
+     "המשך שיבוש השיט או דחיית פתרונות דיפלומטיים במפרץ עד להשגת ויתורים",
+     "הידוק פעילות ארגוני השליחים תוך ניסיון להסוות מעורבות רשמית"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "אכיפת הגבלות תנועה ועיצומים נגד אנשי משמרות המהפכה ומשפחותיהם",
+     "סיכול איומי כטב\"מים ופגיעה בפעילות צבאית עוינת"
+    ],
+    "inferred": [
+     "הימנעות מהרחבת מלחמה כוללת לצד הפעלת לחץ כלכלי וסיכולים נקודתיים",
+     "בלימת התפשטות אמצעי לחימה איראניים בזירות שונות"
+    ],
+    "forecast": [
+     "המשך הפעלת צעדים פיננסיים ומנהליים נגד בכירי השלטון האיראני",
+     "התנגדות לחידוש מערכה צבאית ישירה בעצימות גבוהה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+    "accessed_at": "2026-12-30T17:57:54+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah",
+    "accessed_at": "2026-12-30T17:57:54+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612309543",
+    "accessed_at": "2026-12-30T17:57:54+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/politics/article/22177798",
+    "accessed_at": "2026-12-30T17:57:54+00:00"
+   },
+   {
+    "source_id": "src_lwj",
+    "url": "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-integrate-iran-backed-nujaba-units-as-tensions-with-tehran-rise.php",
+    "accessed_at": "2026-12-30T17:57:54+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rules-out-us-talks-until-seven-conditions-strait-hormuz-met",
+    "accessed_at": "2026-12-30T17:57:54+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136147",
+    "accessed_at": "2026-12-30T17:57:54+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95526",
+    "accessed_at": "2026-12-30T17:57:54+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383968520",
+    "accessed_at": "2026-12-30T17:57:54+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/bkfcfhmz7x",
+    "accessed_at": "2026-12-30T17:57:54+00:00"
+   }
+  ]
+ }
+}

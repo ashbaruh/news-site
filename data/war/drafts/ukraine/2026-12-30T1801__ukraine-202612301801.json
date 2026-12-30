@@ -1,0 +1,488 @@
+{
+ "status": "draft",
+ "received_sha256_12": "abba5f3421f5",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 5,
+   "initial": 3
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-30T18:01:54+00:00",
+  "window": {
+   "from": "2026-12-29T18:01:54+00:00",
+   "to": "2026-12-30T18:01:54+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "ukraine-202612301801"
+  },
+  "summary": "הלחימה בין רוסיה לאוקראינה נמשכת בעוצמה גבוהה עם מתקפות אוויריות נרחבות וירי טילים הדדי, שעות ספורות לפני מועד כניסתה לתוקף של הפסקת אש זמנית לרגל השנה החדשה. התקיפות הרוסיות פגעו קשות במערכות אספקת החשמל והאנרגיה במספר אזורים באוקראינה, במקביל לפגיעות שדווחו במחוזות גבול בתוך שטח רוסיה. לצד ההסלמה הצבאית, הצדדים מקדמים מהלכי חילופי שבויים בהיקף נרחב ומתאמים שיחות מדיניות עתידיות.",
+  "fronts": [
+   {
+    "name": "מחוז קורסק והגבול הצפון-מזרחי",
+    "status": "תקיפות כטב\"מים וטילים הדדיות שגרמו לנפגעים ולנזק"
+   },
+   {
+    "name": "העורף האוקראיני ותשתיות האנרגיה",
+    "status": "מתקפות טילים וכטב\"מים מסיביות שגרמו לעלטה ולפגיעה ברשתות חשמל וגז"
+   },
+   {
+    "name": "השטחים הכבושים באוקראינה",
+    "status": "תקיפות פגיעה של צבא אוקראינה נגד יעדים צבאיים וגשרים רוסיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12301801-01",
+    "title": "החלפת מאות שבויי מלחמה בין רוסיה לאוקראינה",
+    "summary": "רוסיה ואוקראינה החלו בביצוע שלב בחילופי שבויים רחבי היקף, שבמסגרתו הוחזרו מאות שבויים לבתיהם.",
+    "axis": "משא ומתן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T13:10:36+00:00",
+    "last_update_at": "2026-12-30T17:46:28+00:00",
+    "what_is_not_verified": "המספרים המדויקים משתנים בין המקורות השונים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T17:46:28+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html",
+      "published_at": "2026-12-30T15:59:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
+      "published_at": "2026-12-30T14:44:12+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50867",
+      "published_at": "2026-12-30T14:20:22+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/s1syadfzxe",
+      "published_at": "2026-12-30T13:10:36+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12301801-02",
+    "title": "מתקפות אוויריות רוסיות על מתקני אנרגיה ותשתיות באוקראינה",
+    "summary": "תקיפות נרחבות של טילים וכלי טיס בלתי מאוישים פגעו במתקני אנרגיה וגרמו להפסקות חשמל ושיבושים באספקה בערים שונות.",
+    "axis": "תקיפות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T01:13:22+00:00",
+    "last_update_at": "2026-12-30T17:46:28+00:00",
+    "what_is_not_verified": "היקף הנפגעים והנזק המדויק בכל אזור",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T17:46:28+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070146/",
+      "published_at": "2026-12-30T17:00:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070133/",
+      "published_at": "2026-12-30T16:52:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-economy/4200397-eight-ukrainian-regions-hit-by-widespread-power-outages-ukrenergo.html",
+      "published_at": "2026-12-30T16:20:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "published_at": "2026-12-30T16:02:46+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/30/explosion-near-nuclear-safety-agency-office-in-kyiv-partially-collapses-building-injures-four",
+      "published_at": "2026-12-30T15:20:47+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/s1syadfzxe",
+      "published_at": "2026-12-30T13:10:36+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
+      "published_at": "2026-12-30T01:13:22+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     },
+     {
+      "name": "קריבי ריה, אוקראינה",
+      "lat": 47.9103,
+      "lon": 33.3918
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12301801-03",
+    "title": "פגיעות וקורבנות באזורי גבול ברוסיה מתקיפות אוקראיניות",
+    "summary": "גורמים רשמיים ברוסיה דיווחו על נפגעים רבים ועל הרוגים כתוצאה מתקיפות אוקראיניות בעיירה לבגוב ובמחוזות סמוכים.",
+    "axis": "תקיפות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T13:10:36+00:00",
+    "last_update_at": "2026-12-30T16:52:57+00:00",
+    "what_is_not_verified": "אופן הפגיעה המדויק וסך ההרוגים הסופי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2243677",
+      "published_at": "2026-12-30T16:52:57+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2243673",
+      "published_at": "2026-12-30T16:34:44+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/s1syadfzxe",
+      "published_at": "2026-12-30T13:10:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לבגוב, רוסיה",
+      "lat": 51.6907,
+      "lon": 35.284
+     },
+     {
+      "name": "קורסק, רוסיה",
+      "lat": 51.727,
+      "lon": 36.1922
+     },
+     {
+      "name": "בריאנסק, רוסיה",
+      "lat": 53.2789,
+      "lon": 34.3659
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12301801-04",
+    "title": "שיחת טלפון בין נשיא ארצות הברית לנשיא רוסיה",
+    "summary": "פוטין וטראמפ שוחחו על המלחמה, החלפות השבויים וקיום סבב שיחות משא ומתן עתידי באבו דאבי.",
+    "axis": "משא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T14:20:22+00:00",
+    "last_update_at": "2026-12-30T16:02:46+00:00",
+    "what_is_not_verified": "פרטי השיחה המלאים מעבר להצהרות של שני הצדדים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "published_at": "2026-12-30T16:02:46+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2243659",
+      "published_at": "2026-12-30T15:52:17+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/30/kremlin-announces-new-round-of-ukraine-peace-talks-in-january-after-putin-calls-trump",
+      "published_at": "2026-12-30T15:48:21+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50878",
+      "published_at": "2026-12-30T15:26:26+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50867",
+      "published_at": "2026-12-30T14:20:22+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אבו דאבי, איחוד האמירויות הערביות",
+      "lat": 24.4538,
+      "lon": 54.3774
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12301801-05",
+    "title": "תקיפת צבא אוקראינה נגד מטרות צבאיות רוסיות בשטחים כבושים",
+    "summary": "הכוחות המזוינים של אוקראינה פגעו באחד-עשר יעדים צבאיים רוסיים בשטחים כבושים, בהם גשר רכבת ומחסנים.",
+    "axis": "תקיפות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T17:41:00+00:00",
+    "last_update_at": "2026-12-30T17:41:00+00:00",
+    "what_is_not_verified": "היקף הנזק הממשי בשטח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4200421-ukraines-defense-forces-strike-11-russian-military-targets-in-tot.html",
+      "published_at": "2026-12-30T17:41:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12301801-06",
+    "title": "פיצוץ במבנה משרדים בסמוך למרכז בטיחות גרעינית בקייב",
+    "summary": "ארבעה בני אדם נפצעו בפיצוץ ברובע סביאטושינסקי בקייב, שלפי הודעת המשטרה נגרם משריפת סוללות במרתף ללא התרעת תקיפה אווירית.",
+    "axis": "תקיפות",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T15:17:51+00:00",
+    "last_update_at": "2026-12-30T17:09:20+00:00",
+    "what_is_not_verified": "הסיבה המוחלטת והסופית לפיצוץ",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/daytime-explosion-with-no-air-raid-alert-near-kyiv-office-of-nuclear-safety-center-injures-4/",
+      "published_at": "2026-12-30T17:09:20+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-emergencies/4200398-explosion-at-kyiv-office-center-leaves-four-injured.html",
+      "published_at": "2026-12-30T16:40:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/30/explosion-near-nuclear-safety-agency-office-in-kyiv-partially-collapses-building-injures-four",
+      "published_at": "2026-12-30T15:20:47+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2243585",
+      "published_at": "2026-12-30T15:17:51+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12301801-07",
+    "title": "העברת אזרחים רוסים במסגרת שחרור עצורים אזרחיים",
+    "summary": "אוקראינה העבירה אזרחים רוסים לידי רוסיה ומצפה לצעדים הדדיים מצד מוסקבה.",
+    "axis": "משא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T17:00:00+00:00",
+    "last_update_at": "2026-12-30T17:00:00+00:00",
+    "what_is_not_verified": "זהות וכמות האזרחים שהועברו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4200402-budanov-reports-progress-on-exchange-of-civilian-detainees.html",
+      "published_at": "2026-12-30T17:00:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12301801-08",
+    "title": "סגירת עשרות חברות וחשבונות בנק בקירגיזסטן בשל חשש מעקיפת סנקציות",
+    "summary": "שלטונות קירגיזסטן הודיעו על סגירת 96 חברות ומאות חשבונות בנק על רקע חסימות אירופיות וחשש מעקיפת סנקציות על רוסיה.",
+    "axis": "סנקציות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T13:07:51+00:00",
+    "last_update_at": "2026-12-30T13:07:51+00:00",
+    "what_is_not_verified": "זהות החברות שנסגרו ומעורבותן המדויקת בסחר עם רוסיה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/after-eus-unprecedented-crypto-ban-kyrgyzstan-shuts-down-96-companies-amid-russia-sanctions-evasion-concerns/",
+      "published_at": "2026-12-30T13:07:51+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות ערוצים צבאיים על מעבר רוסי מוחלט לשימוש בכטב\"מי נפץ סילוניים במקום מנועי בוכנה",
+   "מספרם הכולל והמדויק של האסירים והשבויים שהוחלפו בכל שלב",
+   "הסיבה הרשמית להסרת שירי האמן ורקה סרדוצ'קה מפלטפורמות מוזיקה רוסיות",
+   "שיוך שברי כלי הטיס הבלתי מאוישים שנפלטו לחופי אסטוניה לצבא אוקראינה",
+   "טענת גורמים ברוסיה כי אתר הפרודיה המקוון הופעל כפרובוקציה של המודיעין האוקראיני",
+   "נתוני המטה הכללי של צבא אוקראינה בנוגע להיקף אבדות כלי הרכב הצבאיים של רוסיה בשנת 2026"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0597,
+    "unit": "USD",
+    "change_pct": -0.61,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "השגת הסדר יציב וארוך טווח המבטיח את ביטחונה ולא רק הפסקת אש קצרת מועד",
+     "שמירה על היוזמה האסטרטגית בשדה הקרב במסגרת המערכה הצבאית"
+    ],
+    "inferred": [
+     "הפעלת לחץ כבד על האוכלוסייה וההנהגה באוקראינה באמצעות פגיעה ממוקדת בתשתיות חשמל וגז לפני החורף",
+     "שיפור עמדות המיקוח לקראת סבב השיחות הצפוי"
+    ],
+    "forecast": [
+     "המשך שימוש בלחץ צבאי לסירוגין בין הפסקות האש המתוכננות",
+     "השתתפות במשא ומתן המתוכנן באבו דאבי לקידום דרישותיה הטריטוריאליות והביטחוניות"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "השבת כל השבויים והאזרחים המוחזקים ברוסיה",
+     "פגיעה צבאית ביכולות ובמתקנים של רוסיה בעומק שטחה ובשטחים הכבושים"
+    ],
+    "inferred": [
+     "יצירת מאזן הרתעה וגביית מחיר ישיר מרוסיה באמצעות ירי טילים בליסטיים עצמאיים",
+     "שימור התמיכה והסיוע הפיננסי הבינלאומי לאור עלויות המלחמה הגבוהות"
+    ],
+    "forecast": [
+     "המשך ביצוע תקיפות ארוכות טווח נגד יעדים צבאיים ותשתיות בתוך שטח רוסיה",
+     "המשך ביצוע עסקאות שחרור שבויים מול מוסקבה במקביל להיערכות לשיחות המדיניות"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-30T18:01:54+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+    "accessed_at": "2026-12-30T18:01:54+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/after-eus-unprecedented-crypto-ban-kyrgyzstan-shuts-down-96-companies-amid-russia-sanctions-evasion-concerns/",
+    "accessed_at": "2026-12-30T18:01:54+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/30/explosion-near-nuclear-safety-agency-office-in-kyiv-partially-collapses-building-injures-four",
+    "accessed_at": "2026-12-30T18:01:54+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070133/",
+    "accessed_at": "2026-12-30T18:01:54+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2243585",
+    "accessed_at": "2026-12-30T18:01:54+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50867",
+    "accessed_at": "2026-12-30T18:01:54+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4200402-budanov-reports-progress-on-exchange-of-civilian-detainees.html",
+    "accessed_at": "2026-12-30T18:01:54+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/s1syadfzxe",
+    "accessed_at": "2026-12-30T18:01:54+00:00"
+   }
+  ]
+ }
+}

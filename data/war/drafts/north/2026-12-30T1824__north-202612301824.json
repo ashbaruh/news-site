@@ -1,0 +1,468 @@
+{
+ "status": "draft",
+ "received_sha256_12": "5517e781aeaa",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "verified": 2,
+   "shared_root": 3,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2026-12-30T18:24:17+00:00",
+  "window": {
+   "from": "2026-12-29T18:24:17+00:00",
+   "to": "2026-12-30T18:24:17+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202612301824"
+  },
+  "summary": "בגזרה הצפונית מתרחבת הפעילות המבצעית הישראלית נגד העברות אמל\"ח לחזבאללה לעומק צפון לבנון, לצד חיכוך מתמשך בדרום המדינה. במקביל, בביירות גוברת המתיחות הפנימית סביב צעדי הממשלה נגד משלוחי חבלה המיוחסים לארגון. בזירה הסורית מתנהלים שינויים כלכליים לצד איתותים על שיח מדיני אפשרי, כאשר ישראל השיבה גופות של פעילי חדירה לשטח סוריה.",
+  "fronts": [
+   {
+    "name": "צפון לבנון (טריפולי)",
+    "status": "התרחבות פעילות הסיכול הישראלית לעומק לבנון נגד ניסיונות הברחת אמל\"ח"
+   },
+   {
+    "name": "דרום לבנון",
+    "status": "השלמת פעילות מבצעית והשמדת תשתיות לצד שמירה על מוכנות"
+   },
+   {
+    "name": "הזירה הפנים-לבנונית (ביירות)",
+    "status": "מתיחות פוליטית וביטחונית סביב חסימות כבישים והפגנות תומכי חזבאללה"
+   },
+   {
+    "name": "גבול ישראל-סוריה",
+    "status": "רגיעה מתוחה עם מחוות מסירת גופות חמושים ודיווחים על נכונות לשיח"
+   },
+   {
+    "name": "צפון-מערב סוריה",
+    "status": "התנתקות הדרגתית מהתלות במטבע הטורקי ומעבר למסחר בלירה סורית"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-12301824-01",
+    "title": "תקיפת אוטובוס בצפון לבנון על ידי כוחות ישראליים",
+    "summary": "כלי טיס צבאי ישראלי תקף אוטובוס בעל לוחיות רישוי סוריות באזור העיר טריפולי. מצה\"ל נמסר כי האוטובוס הוביל אמצעי לחימה עבור חזבאללה, בעוד שמקורות לבנוניים דיווחו על נוסעים שנמלטו לפני שהרכב עלה באש.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T14:30:29+00:00",
+    "last_update_at": "2026-12-30T17:00:08+00:00",
+    "what_is_not_verified": "קיומו של משלוח נשק באוטובוס, מספר הנפגעים המדויק, ומספר הטילים ששוגרו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended",
+      "published_at": "2026-12-30T17:00:08+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah",
+      "published_at": "2026-12-30T16:46:28+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/israel-says-hezbollah-arms-shipment-hit-rare-strike-lebanons-tripoli",
+      "published_at": "2026-12-30T16:07:40+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israeli-army-strikes-bus-tripoli-northern-lebanon",
+      "published_at": "2026-12-30T15:32:14+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-drone-targets-passenger-bus-in-northern-lebanon/4176043",
+      "published_at": "2026-12-30T15:24:37+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50877",
+      "published_at": "2026-12-30T15:23:20+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50874",
+      "published_at": "2026-12-30T14:56:05+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136171",
+      "published_at": "2026-12-30T14:46:40+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25935",
+      "published_at": "2026-12-30T14:45:34+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/defense/article/22176946",
+      "published_at": "2026-12-30T14:43:52+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/rkfvu9ffxe",
+      "published_at": "2026-12-30T14:37:34+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1404023",
+      "published_at": "2026-12-30T14:37:10+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95531",
+      "published_at": "2026-12-30T14:30:29+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טריפולי, לבנון",
+      "lat": 34.4374,
+      "lon": 35.8349
+     },
+     {
+      "name": "בדאווי, לבנון",
+      "lat": 34.4459,
+      "lon": 35.8673
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12301824-02",
+    "title": "גינוי חזבאללה לתקיפה באזור טריפולי",
+    "summary": "ארגון חזבאללה פרסם הודעה שבה גינה את הפגיעה באוטובוס ליד טריפולי, הגדיר אותה כפגיעה בריבונות לבנון וטען כי הטענות בדבר הימצאות אמל\"ח על גבי האוטובוס הן שקריות וחסרות בסיס.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T18:21:22+00:00",
+    "last_update_at": "2026-12-30T18:22:14+00:00",
+    "what_is_not_verified": "אין אימות עצמאי לתוכן האוטובוס מעבר לגרסאות הצדדים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_928d40c47826b69f",
+      "url": "https://english.almanar.com.lb/article/169887/",
+      "published_at": "2026-12-30T18:22:14+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_4118b711c871c186",
+      "url": "https://english.almanar.com.lb/article/169872/",
+      "published_at": "2026-12-30T18:21:22+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טריפולי, לבנון",
+      "lat": 34.4374,
+      "lon": 35.8349
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12301824-03",
+    "title": "החזרת שש גופות מחבלים לסוריה",
+    "summary": "ישראל העבירה לסוריה את גופותיהם של שישה חמושים שניסו לחדור לשטחה לפני כשלושה שבועות וחוסלו, במקביל לדיווחים על שיח מדיני אפשרי בין המדינות בתיווך אמריקני.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T10:41:00+00:00",
+    "last_update_at": "2026-12-30T13:39:54+00:00",
+    "what_is_not_verified": "האם העברת הגופות מהווה מחווה רשמית או מהלך שגרתי, ומה מידת ההתקדמות במגעים המדיניים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22176395",
+      "published_at": "2026-12-30T13:39:54+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/rjqn98mzmg",
+      "published_at": "2026-12-30T10:41:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-12301824-04",
+    "title": "הפגנות וחסימות צירים בביירות על ידי תומכי חזבאללה",
+    "summary": "מפגינים המזוהים עם חזבאללה חסמו צירים מרכזיים בביירות, לרבות באמצעות הבערת צמיגים, במחאה על העברת תיק משאית חומרי הנפץ שנתפסה בדהר אל-בידר למועצה המשפטית.",
+    "axis": "לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T11:26:19+00:00",
+    "last_update_at": "2026-12-30T12:18:53+00:00",
+    "what_is_not_verified": "היקף המפגינים המדויק ומשך הזמן שבו נותרו הצירים חסומים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+      "published_at": "2026-12-30T12:18:53+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-lebanese-capital-as-protests-enter-30th-day/4175799",
+      "published_at": "2026-12-30T12:13:51+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95524",
+      "published_at": "2026-12-30T11:26:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12301824-05",
+    "title": "סיום משימת חטיבת כפיר בדרום לבנון",
+    "summary": "כוחות חטיבת כפיר השלימו את פעילותם המבצעית, שכללה השמדת מאות תשתיות לחימה וטרור במרחב דרום לבנון.",
+    "axis": "לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T10:09:53+00:00",
+    "last_update_at": "2026-12-30T10:09:53+00:00",
+    "what_is_not_verified": "אין אימות בלתי תלוי להיקף התשתיות שהושמדו מעבר לדיווח הרשמי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25933",
+      "published_at": "2026-12-30T10:09:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום לבנון",
+      "lat": 33.2481,
+      "lon": 35.5119
+     }
+    ]
+   },
+   {
+    "id": "NORTH-12301824-06",
+    "title": "מעבר לשימוש בלירה סורית והגבלת הלירה הטורקית בצפון-מערב סוריה",
+    "summary": "הנחיה חדשה המחייבת ביצוע עסקאות מסחריות בלירה סורית בלבד גררה תגובות מעורבות בצפון-מערב המדינה, לאחר שנים של שימוש נרחב בלירה הטורקית בשטחים אלה.",
+    "axis": "סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T17:45:31+00:00",
+    "last_update_at": "2026-12-30T17:45:31+00:00",
+    "what_is_not_verified": "מידת האכיפה הכוללת של ההנחיה בכלל האזורים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_enabbaladi",
+      "source_root_id": "fh_027317720908ca60",
+      "url": "https://english.enabbaladi.net/archives/2026/12/syrian-pound-mandate-wins-support-but-strains-currency-exchange-in-northern-syria/",
+      "published_at": "2026-12-30T17:45:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל-באב, סוריה",
+      "lat": 36.3711,
+      "lon": 37.5144
+     },
+     {
+      "name": "אידליב, סוריה",
+      "lat": 35.9302,
+      "lon": 36.6353
+     },
+     {
+      "name": "חלב, סוריה",
+      "lat": 36.1992,
+      "lon": 37.1637
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת צה\"ל כי האוטובוס שהותקף בטריפולי הכיל בפועל אמצעי לחימה",
+   "הכחשת חזבאללה בדבר הימצאות נשק באוטובוס",
+   "הדיווחים שלפיהם ישראל הסכימה לנסיגה משטחים מול סוריה במסגרת דיאלוג",
+   "הסיבה המדויקת לפיצוצים ברובע הדאחייה בביירות (תקלה בייצור כטב\"מים או סיבה אחרת)"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3227,
+    "unit": "ILS",
+    "change_pct": 0.1,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "מניעת התעצמות ובנייה מחדש של כוחו הצבאי של חזבאללה",
+     "הסרת איומים על אזרחי ישראל וכוחות הביטחון תוך מחויבות להסכמים קיימים"
+    ],
+    "inferred": [
+     "שימור חופש פעולה אווירי והרחבת הסיכולים לכל רחבי לבנון",
+     "יצירת מנופי לחץ על סוריה ולבנון לעצירת נתיבי האספקה"
+    ],
+    "forecast": [
+     "המשך סיכול ממוקד של שיירות וכלי רכב חשודים בצירים המחברים את סוריה ולבנון"
+    ]
+   },
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "הגנה על ריבונות לבנון ומניעת הטלת כללי עימות חדשים על ידי ישראל",
+     "שלילת הטענות הישראליות על שימוש בתחבורה אזרחית להעברת אמצעי לחימה"
+    ],
+    "inferred": [
+     "שיקום יכולות צבאיות שנפגעו באמצעות הברחות מסוריה ומקורות נוספים",
+     "הפעלת לחץ פוליטי פנימי בביירות למניעת פיקוח הדוק של צבא וממשלת לבנון"
+    ],
+    "forecast": [
+     "החרפת מחאות הרחוב בלבנון וחיכוך גובר מול מנגנוני המדינה בעניין הברחות נשק"
+    ]
+   },
+   {
+    "actor": "הממשל בסוריה",
+    "declared": [
+     "חיוב השימוש הבלעדי בלירה הסורית במסחר וצמצום השימוש במטבעות זרים",
+     "קידום תוכניות להחזרת עקורים לסגירת מחנות הפליטים"
+    ],
+    "inferred": [
+     "השבת הריבונות הכלכלית והשלטונית באזורי הצפון על חשבון ההשפעה הטורקית",
+     "בחינת אפשרויות להסדרים מול ישראל בתיווך בינלאומי"
+    ],
+    "forecast": [
+     "העמקת תהליך הדחיקה של גורמים ומטבעות זרים מהמסחר המקומי"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/169872/",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/israel-says-hezbollah-arms-shipment-hit-rare-strike-lebanons-tripoli",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-lebanese-capital-as-protests-enter-30th-day/4175799",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_enabbaladi",
+    "url": "https://english.enabbaladi.net/archives/2026/12/syrian-pound-mandate-wins-support-but-strains-currency-exchange-in-northern-syria/",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22176395",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1404023",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/israeli-army-strikes-bus-tripoli-northern-lebanon",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136171",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50874",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25933",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95524",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/rjqn98mzmg",
+    "accessed_at": "2026-12-30T18:24:17+00:00"
+   }
+  ]
+ }
+}
