@@ -8,10 +8,9 @@ window.DB.generated = {
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
-  "ok": false,
-  "error": "Remote end closed connection without response",
-  "checked_at": "2026-12-31T06:32:19+00:00",
-  "fetched_at": "2026-12-31T06:17:32+00:00"
+  "ok": true,
+  "checked_at": "2026-12-31T07:17:29+00:00",
+  "fetched_at": "2026-12-31T07:17:29+00:00"
  },
  "animals": {
   "data": [
@@ -45,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T06:32:28+00:00",
-  "fetched_at": "2026-12-31T06:32:28+00:00"
+  "checked_at": "2026-12-31T07:17:38+00:00",
+  "fetched_at": "2026-12-31T07:17:38+00:00"
  },
  "av_en": {
   "data": [
@@ -80,10 +79,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T06:32:28+00:00",
-  "fetched_at": "2026-12-31T06:32:28+00:00"
+  "checked_at": "2026-12-31T07:17:39+00:00",
+  "fetched_at": "2026-12-31T07:17:39+00:00"
  },
- "generated_at": "2026-12-31T06:32:28+00:00",
+ "generated_at": "2026-12-31T07:17:39+00:00",
  "globes": {
   "data": {
    "top": [
@@ -93,12 +92,17 @@ window.DB.generated = {
      "date": "2026-12-31T03:25:00+00:00"
     },
     {
-     "title": "טראמפ דן בחידוש הלחימה הנרחבת באיראן בימים הקרובים",
+     "title": "נחשפת התוכנית הסודית שאישר חמינאי לפני שחוסל בהפצצה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569743",
-     "date": "2026-12-31T05:46:00+00:00"
+     "date": "2026-12-31T07:00:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "וול סטריט מול ת\"א - המנצחת ב-2026 ברורה: חמישה דברים לקראת יום המסחר",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569719",
+     "date": "2026-12-31T06:35:00+00:00"
+    },
     {
      "title": "מצב השווקים: החוזים בניו יורק אדומים אחרי שלושה ימי ירידות רצופים",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569748",
@@ -195,11 +199,6 @@ window.DB.generated = {
      "date": "2026-12-30T03:39:00+00:00"
     },
     {
-     "title": "מלכת התעשייה הקיבוצית לשעבר התרסקה ב־99% לשווי של פחות ממיליון דולר",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569305",
-     "date": "2026-12-30T03:38:00+00:00"
-    },
-    {
      "title": "יום שני ברציפות של ירידות בוול סטריט, מניות השבבים הכבידו על הנאסד\"ק",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569350",
      "date": "2026-12-29T20:37:00+00:00"
@@ -215,20 +214,20 @@ window.DB.generated = {
      "date": "2026-12-29T16:38:00+00:00"
     },
     {
-     "title": "הסוף לחגיגת השבבים? מחירי שבבי האחסון צפויים לרדת",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569413",
-     "date": "2026-12-29T14:38:00+00:00"
-    },
-    {
      "title": "בדרך לפגוש מיליארד שקל: מנכ\"ל אלביט מכר מניות תמורת 320 מיליון שקל",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569397",
      "date": "2026-12-29T12:06:00+00:00"
+    },
+    {
+     "title": "הרוגים, ביטולי טיסות ומאות אלפים ללא חשמל: סופת הענק שפוקדת את ארה”ב",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569380",
+     "date": "2026-12-29T10:30:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T06:32:20+00:00",
-  "fetched_at": "2026-12-31T06:32:20+00:00"
+  "checked_at": "2026-12-31T07:17:30+00:00",
+  "fetched_at": "2026-12-31T07:17:30+00:00"
  },
  "ifa": {
   "data": [
@@ -1872,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T06:32:21+00:00",
-  "fetched_at": "2026-12-31T06:32:21+00:00"
+  "checked_at": "2026-12-31T07:17:30+00:00",
+  "fetched_at": "2026-12-31T07:17:30+00:00"
  },
  "tv": {
   "data": [
@@ -2335,7 +2334,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2026-12-31T06:32:22+00:00",
+  "checked_at": "2026-12-31T07:17:32+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2557,8 +2556,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T06:32:22+00:00",
-  "fetched_at": "2026-12-31T06:32:22+00:00"
+  "checked_at": "2026-12-31T07:17:32+00:00",
+  "fetched_at": "2026-12-31T07:17:32+00:00"
  },
  "ai": {
   "data": {
@@ -2589,7 +2588,7 @@ window.DB.generated = {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 1673,
+     "likes": 1674,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
@@ -2603,7 +2602,7 @@ window.DB.generated = {
      "title": "NeuTTS Mini 1",
      "desc_en": "Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.",
      "desc_he": "המרת טקסט לדיבור (TTS) מהירה במיוחד באמצעות מעבד: 9 שפות, שיבוט, חותמות זמן למילים.",
-     "likes": 130,
+     "likes": 131,
      "link": "https://huggingface.co/spaces/neuphonic/neutts-mini-1"
     },
     {
@@ -2617,21 +2616,21 @@ window.DB.generated = {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 106,
+     "likes": 107,
      "link": "https://huggingface.co/spaces/Zenx122/Krea2T-Revamped"
     },
     {
      "title": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
      "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
      "desc_he": "הדגמה של אוסף ה-Qwen Image Edit LoRAs",
-     "likes": 159,
+     "likes": 160,
      "link": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental"
     },
     {
      "title": "Viggle Turbo for Qwen-Image-2.1",
      "desc_en": "6-step Qwen-Image-2.1, T2I + editing, vs-base comparison",
      "desc_he": "6 שלבים Qwen-Image-2.1, T2I + עריכה, השוואה מול בסיס",
-     "likes": 510,
+     "likes": 511,
      "link": "https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo"
     },
     {
@@ -2645,7 +2644,7 @@ window.DB.generated = {
      "title": "The Smol Training Playbook",
      "desc_en": "The secrets to building world-class LLMs",
      "desc_he": "הסודות לבניית לימודי LLM ברמה עולמית",
-     "likes": 3629,
+     "likes": 3630,
      "link": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook"
     },
     {
@@ -2658,8 +2657,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T06:32:28+00:00",
-  "fetched_at": "2026-12-31T06:32:28+00:00"
+  "checked_at": "2026-12-31T07:17:37+00:00",
+  "fetched_at": "2026-12-31T07:17:37+00:00"
  },
  "abroad": {
   "data": {
@@ -2689,15 +2688,6 @@ window.DB.generated = {
      "source": "ONE",
      "players": [
       "ענאן חלאילי"
-     ]
-    },
-    {
-     "title": "\"בן ארפה הבא\": באנגליה מתלהבים מאוסקר גלוך",
-     "link": "https://www.one.co.il/Article/543224.html?ref=rss",
-     "date": "2026-12-30T16:47:00+00:00",
-     "source": "ONE",
-     "players": [
-      "אוסקר גלוך"
      ]
     },
     {
@@ -2799,6 +2789,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דני אבדיה"
+     ]
+    },
+    {
+     "title": "עסקה בדרך? \"אייאקס תרוויח מיליונים על אוסקר גלוך\"",
+     "link": "https://sports.walla.co.il/item/3880925",
+     "date": "2026-12-28T21:26:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "אוסקר גלוך"
      ]
     }
    ],
@@ -3001,6 +3000,15 @@ window.DB.generated = {
    ],
    "europe": [
     {
+     "title": "מכבי נתניה בעננים: \"זמן לעדכן את המטרות, רוצים אירופה\"",
+     "link": "https://sports.walla.co.il/item/3881116",
+     "date": "2026-12-31T07:53:00+00:00",
+     "source": "וואלה",
+     "clubs": [
+      "מכבי נתניה"
+     ]
+    },
+    {
      "title": "המועמד של מכבי תל אביב חוזר לאמן בליגת האלופות",
      "link": "https://sports.walla.co.il/item/3881086",
      "date": "2026-12-30T16:40:00+00:00",
@@ -3012,11 +3020,16 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T06:32:25+00:00",
-  "fetched_at": "2026-12-31T06:32:25+00:00"
+  "checked_at": "2026-12-31T07:17:34+00:00",
+  "fetched_at": "2026-12-31T07:17:34+00:00"
  },
  "idf": {
   "data": [
+   {
+    "title": "המרד בגולני: 7 לוחמים נשלחו לכלא, בצה\"ל בודקים טענות לאלימות",
+    "link": "https://www.walla.co.il/news/military/383968761",
+    "date": "2026-12-31T07:14:38+00:00"
+   },
    {
     "title": "ארה”ב נתנה לישראל אור ירוק למבצע קרקעי בעומק לבנון | דיווח",
     "link": "https://www.walla.co.il/news/military/383968755",
@@ -3036,106 +3049,101 @@ window.DB.generated = {
     "title": "ביקורת על מפקד פיקוד העורף: \"היערכות איטית מול האיום הכימי מאיראן\"",
     "link": "https://www.walla.co.il/news/military/383968716",
     "date": "2026-12-30T20:33:33+00:00"
-   },
-   {
-    "title": "נשיא העליון בביקורת על הצבא: \"הגיע הזמן למעצרים מנהליים, התנכלויות לפלסטינים - טרור\"",
-    "link": "https://www.walla.co.il/news/military/383968715",
-    "date": "2026-12-30T19:55:41+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T06:32:25+00:00",
-  "fetched_at": "2026-12-31T06:32:25+00:00"
+  "checked_at": "2026-12-31T07:17:35+00:00",
+  "fetched_at": "2026-12-31T07:17:35+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-31T05:46:00+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "newest": "2026-12-31T07:00:00+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-31T05:09:00+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "newest": "2026-12-31T06:35:00+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-31T03:29:00+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "newest": "2026-12-31T05:09:00+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-31T07:17:00+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2026-12-31T07:24:00+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-31T06:56:00+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "newest": "2026-12-31T07:53:00+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-31T06:21:00+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "newest": "2026-12-31T06:50:00+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-31T06:25:39+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "newest": "2026-12-31T07:14:38+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-27T14:50:31+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-29T15:00:00+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2026-12-30T16:58:43+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-30T16:30:14+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
-    "newest": "2026-12-30T07:00:00+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "newest": "2026-12-31T07:00:00+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-31T06:00:00+00:00",
-    "seen_at": "2026-12-31T06:32:28+00:00",
+    "seen_at": "2026-12-31T07:17:39+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-31T06:32:28+00:00"
+  "checked_at": "2026-12-31T07:17:39+00:00"
  },
  "health_news": {
   "data": [
@@ -3291,7 +3299,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T06:32:26+00:00",
-  "fetched_at": "2026-12-31T06:32:26+00:00"
+  "checked_at": "2026-12-31T07:17:35+00:00",
+  "fetched_at": "2026-12-31T07:17:35+00:00"
  }
 };
