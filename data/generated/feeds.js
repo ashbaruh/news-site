@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-31T07:17:29+00:00",
-  "fetched_at": "2026-12-31T07:17:29+00:00"
+  "checked_at": "2026-12-31T08:17:31+00:00",
+  "fetched_at": "2026-12-31T08:17:31+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T07:17:38+00:00",
-  "fetched_at": "2026-12-31T07:17:38+00:00"
+  "checked_at": "2026-12-31T08:17:40+00:00",
+  "fetched_at": "2026-12-31T08:17:40+00:00"
  },
  "av_en": {
   "data": [
@@ -79,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T07:17:39+00:00",
-  "fetched_at": "2026-12-31T07:17:39+00:00"
+  "checked_at": "2026-12-31T08:17:41+00:00",
+  "fetched_at": "2026-12-31T08:17:41+00:00"
  },
- "generated_at": "2026-12-31T07:17:39+00:00",
+ "generated_at": "2026-12-31T08:17:41+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "נערכים לביטול הפטור ממס: משכירי דירות מכניסים סעיפים חדשים לחוזה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569676",
-     "date": "2026-12-31T03:25:00+00:00"
+     "title": "ירידות בפתיחה בתל אביב, בהובלת מניות הבנייה והטכנולוגיה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569719",
+     "date": "2026-12-31T08:03:00+00:00"
     },
     {
      "title": "נחשפת התוכנית הסודית שאישר חמינאי לפני שחוסל בהפצצה",
@@ -101,7 +101,7 @@ window.DB.generated = {
     {
      "title": "וול סטריט מול ת\"א - המנצחת ב-2026 ברורה: חמישה דברים לקראת יום המסחר",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569719",
-     "date": "2026-12-31T06:35:00+00:00"
+     "date": "2026-12-31T07:30:00+00:00"
     },
     {
      "title": "מצב השווקים: החוזים בניו יורק אדומים אחרי שלושה ימי ירידות רצופים",
@@ -109,7 +109,7 @@ window.DB.generated = {
      "date": "2026-12-31T05:09:00+00:00"
     },
     {
-     "title": "חשד בישראל: הפרצה בסין שמאפשרת לאיראן לעקוף סנקציות",
+     "title": "חשד בישראל: הפירצה בסין שמאפשרת לאיראן לעקוף סנקציות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569693",
      "date": "2026-12-31T03:29:00+00:00"
     },
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T07:17:30+00:00",
-  "fetched_at": "2026-12-31T07:17:30+00:00"
+  "checked_at": "2026-12-31T08:17:32+00:00",
+  "fetched_at": "2026-12-31T08:17:32+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T07:17:30+00:00",
-  "fetched_at": "2026-12-31T07:17:30+00:00"
+  "checked_at": "2026-12-31T08:17:32+00:00",
+  "fetched_at": "2026-12-31T08:17:32+00:00"
  },
  "tv": {
   "data": [
@@ -2334,7 +2334,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2026-12-31T07:17:32+00:00",
+  "checked_at": "2026-12-31T08:17:34+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2556,18 +2556,18 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T07:17:32+00:00",
-  "fetched_at": "2026-12-31T07:17:32+00:00"
+  "checked_at": "2026-12-31T08:17:34+00:00",
+  "fetched_at": "2026-12-31T08:17:34+00:00"
  },
  "ai": {
   "data": {
    "news": [
     {
      "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/ceo-quits-and-company-isnt-rushing-to-find-a-replacement-thanks-to-ai/",
-     "date": "2026-12-30T16:58:43+00:00",
+     "link": "https://www.geektime.co.il/spacex-used-claude-to-train-grok/",
+     "date": "2026-12-31T08:02:51+00:00",
      "launch": false,
-     "title": "מי צריך מנכ\"לית כשיש AI? חברה אחת החליטה לבדוק"
+     "title": "מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק"
     },
     {
      "source": "Google",
@@ -2579,37 +2579,38 @@ window.DB.generated = {
      "translated_by": "google"
     }
    ],
-   "candidates": 11,
+   "candidates": 12,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 1674,
+     "likes": 1676,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 1191,
+     "likes": 1192,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "NeuTTS Mini 1",
      "desc_en": "Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.",
      "desc_he": "המרת טקסט לדיבור (TTS) מהירה במיוחד באמצעות מעבד: 9 שפות, שיבוט, חותמות זמן למילים.",
-     "likes": 131,
+     "likes": 132,
      "link": "https://huggingface.co/spaces/neuphonic/neutts-mini-1"
     },
     {
      "title": "TinyASR",
      "desc_en": "Live speech to text in 70+ languages, in your browser",
      "desc_he": "דיבור חי לטקסט ב-70+ שפות, בדפדפן שלך",
-     "likes": 76,
+     "likes": 78,
      "link": "https://huggingface.co/spaces/mrfakename/tinyasr"
     },
     {
@@ -2651,18 +2652,36 @@ window.DB.generated = {
      "title": "PortraitOrbit — Hybrid Track 4 Studio",
      "desc_en": "Animate a 3D portrait with Hybrid Track 4 in your browser",
      "desc_he": "הנפשת דיוקן תלת מימד עם מסלול היברידי 4 בדפדפן שלך",
-     "likes": 91,
+     "likes": 92,
      "link": "https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T07:17:37+00:00",
-  "fetched_at": "2026-12-31T07:17:37+00:00"
+  "checked_at": "2026-12-31T08:17:40+00:00",
+  "fetched_at": "2026-12-31T08:17:40+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "כבר בעונה הבאה? התוכניות הגדולות של ברצלונה לאוריין גורן",
+     "link": "https://sports.walla.co.il/item/3881121",
+     "date": "2026-12-31T09:03:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "אוריין גורן"
+     ]
+    },
+    {
+     "title": "\"דקו מנהל ישירות את המו\"מ עם גורן על חוזה חדש\"",
+     "link": "https://www.one.co.il/Article/543297.html?ref=rss",
+     "date": "2026-12-31T07:59:00+00:00",
+     "source": "ONE",
+     "players": [
+      "אוריין גורן"
+     ]
+    },
     {
      "title": "אבדיה הותקף, הורפורד מצייצת שוב וב-NBA עדיין שותקים",
      "link": "https://sports.walla.co.il/item/3881111",
@@ -2755,16 +2774,6 @@ window.DB.generated = {
      ]
     },
     {
-     "title": "התאושש: אבדיה השווה שיא עונתי בניצחון על וולף",
-     "link": "https://www.one.co.il/Article/543155.html?ref=rss",
-     "date": "2026-12-30T05:21:00+00:00",
-     "source": "ONE",
-     "players": [
-      "דני אבדיה",
-      "דני וולף"
-     ]
-    },
-    {
      "title": "הפסד בכורה בבית: דניאל פרץ וסאות'המפטון ספגו 3:0 מווסטהאם",
      "link": "https://sports.walla.co.il/item/3880998",
      "date": "2026-12-29T22:59:00+00:00",
@@ -2789,15 +2798,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דני אבדיה"
-     ]
-    },
-    {
-     "title": "עסקה בדרך? \"אייאקס תרוויח מיליונים על אוסקר גלוך\"",
-     "link": "https://sports.walla.co.il/item/3880925",
-     "date": "2026-12-28T21:26:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "אוסקר גלוך"
      ]
     }
    ],
@@ -3020,13 +3020,18 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T07:17:34+00:00",
-  "fetched_at": "2026-12-31T07:17:34+00:00"
+  "checked_at": "2026-12-31T08:17:36+00:00",
+  "fetched_at": "2026-12-31T08:17:36+00:00"
  },
  "idf": {
   "data": [
    {
-    "title": "המרד בגולני: 7 לוחמים נשלחו לכלא, בצה\"ל בודקים טענות לאלימות",
+    "title": "\"על העורף להיות מוכן\": צמרת צה\"ל ושר הביטחון מתכנסים לקראת הסלמה",
+    "link": "https://www.walla.co.il/news/military/383968779",
+    "date": "2026-12-31T08:14:27+00:00"
+   },
+   {
+    "title": "מרד בגולני: 7 לוחמים נשלחו לכלא, בצה\"ל בודקים טענות לאלימות",
     "link": "https://www.walla.co.il/news/military/383968761",
     "date": "2026-12-31T07:14:38+00:00"
    },
@@ -3044,66 +3049,61 @@ window.DB.generated = {
     "title": "יותר מ-14 אלף גיחות מבצעיות ועשרות אלפי מטרות: צה\"ל מסכם את שנת 2026",
     "link": "https://www.walla.co.il/news/military/383968740",
     "date": "2026-12-31T03:59:00+00:00"
-   },
-   {
-    "title": "ביקורת על מפקד פיקוד העורף: \"היערכות איטית מול האיום הכימי מאיראן\"",
-    "link": "https://www.walla.co.il/news/military/383968716",
-    "date": "2026-12-30T20:33:33+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T07:17:35+00:00",
-  "fetched_at": "2026-12-31T07:17:35+00:00"
+  "checked_at": "2026-12-31T08:17:37+00:00",
+  "fetched_at": "2026-12-31T08:17:37+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-31T07:00:00+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "newest": "2026-12-31T08:03:00+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-31T06:35:00+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "newest": "2026-12-31T07:30:00+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2026-12-31T05:09:00+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-31T07:17:00+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-31T07:24:00+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "newest": "2026-12-31T09:03:00+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
-    "newest": "2026-12-31T07:53:00+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "newest": "2026-12-31T08:22:00+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-31T06:50:00+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "newest": "2026-12-31T08:12:00+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
-    "newest": "2026-12-31T07:14:38+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "newest": "2026-12-31T08:14:27+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3115,38 +3115,43 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-29T15:00:00+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2026-12-30T16:58:43+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "newest": "2026-12-31T08:02:51+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-30T16:30:14+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-31T07:00:00+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
-    "newest": "2026-12-31T06:00:00+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "newest": "2026-12-31T06:15:00+00:00",
+    "seen_at": "2026-12-31T08:17:41+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-31T07:17:39+00:00"
+  "checked_at": "2026-12-31T08:17:41+00:00"
  },
  "health_news": {
   "data": [
+   {
+    "title": "בן 57 הזיע רק בחצי גופו - ואז הרופאים גילו למה",
+    "link": "https://www.walla.co.il/healthy/health-news/383968686",
+    "date": "2026-12-31T06:15:00+00:00"
+   },
    {
     "title": "זינוק בניתוחים למתיחת פנים - וגם בתרופות לחרדה: ישראל ב-2026",
     "link": "https://www.walla.co.il/healthy/health-news/383968711",
@@ -3291,15 +3296,10 @@ window.DB.generated = {
     "title": "טיפול מירה דריי: מה קורה כשמזיעים פחות ואיך זה משנה את השגרה",
     "link": "https://www.walla.co.il/healthy/health-news/383964794",
     "date": "2026-12-06T14:47:29+00:00"
-   },
-   {
-    "title": "התחילה לקחת ציפרלקס - ומשהו מוזר קרה לה כל רבע שעה",
-    "link": "https://www.walla.co.il/healthy/health-news/383964371",
-    "date": "2026-12-06T10:07:07+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T07:17:35+00:00",
-  "fetched_at": "2026-12-31T07:17:35+00:00"
+  "checked_at": "2026-12-31T08:17:37+00:00",
+  "fetched_at": "2026-12-31T08:17:37+00:00"
  }
 };
