@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2026-12-31T14:17:37+00:00",
-  "fetched_at": "2026-12-31T14:17:37+00:00"
+  "checked_at": "2026-12-31T14:56:05+00:00",
+  "fetched_at": "2026-12-31T14:56:05+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T14:17:46+00:00",
-  "fetched_at": "2026-12-31T14:17:46+00:00"
+  "checked_at": "2026-12-31T14:56:12+00:00",
+  "fetched_at": "2026-12-31T14:56:12+00:00"
  },
  "av_en": {
   "data": [
@@ -79,32 +79,37 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T14:17:47+00:00",
-  "fetched_at": "2026-12-31T14:17:47+00:00"
+  "checked_at": "2026-12-31T14:56:13+00:00",
+  "fetched_at": "2026-12-31T14:56:13+00:00"
  },
- "generated_at": "2026-12-31T14:17:47+00:00",
+ "generated_at": "2026-12-31T14:56:13+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "הדולר מזנק מול השקל: שלושה גורמים מכבידים על המטבע הישראלי",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569842",
-     "date": "2026-12-31T13:57:00+00:00"
+     "title": "איך שיקולי מס משפיעים על רכישת דירה לילדים ועוד שבעה פסקי דין שכדאי להכיר",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569510",
+     "date": "2026-12-31T14:46:00+00:00"
     },
     {
-     "title": "דריכות אחרי הדיון של טראמפ: היעדים שעל הכוונת באיראן",
+     "title": "על סף הסלמה: מפת היעדים הרגישה באיראן נחשפת",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569743",
-     "date": "2026-12-31T13:53:00+00:00"
+     "date": "2026-12-31T14:24:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "הירידות בת\"א מעמיקות לקראת הנעילה; מדד הביטוח צונח בכ-3%",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569719",
+     "date": "2026-12-31T14:49:00+00:00"
+    },
     {
      "title": "עוד יזמית נדל\"ן הסתבכה בחובות, וחברת המימון הבורסאית מניף נאלצת לדווח",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569704",
      "date": "2026-12-31T14:12:00+00:00"
     },
     {
-     "title": "ירידות בחוזים בניו יורק, הנחושת מזנקת ביותר מ־8%",
+     "title": "יום המסחר האחרון של 2026 נפתח בירידות בוול סטריט, הנאסד\"ק מאבד 0.8%",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569748",
      "date": "2026-12-31T14:01:00+00:00"
     },
@@ -112,11 +117,6 @@ window.DB.generated = {
      "title": "הדולר מזנק מול השקל: שלושה גורמים מכבידים על המטבע הישראלי",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569842",
      "date": "2026-12-31T13:57:00+00:00"
-    },
-    {
-     "title": "הירידות בת\"א נמשכות; מדד הביטוח מאבד כ-2.5%",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569719",
-     "date": "2026-12-31T13:54:00+00:00"
     },
     {
      "title": "עלות התקלה מתנפחת: הבעלים יזרימו 300 מיליון שקל לתחנת אשכול",
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T14:17:38+00:00",
-  "fetched_at": "2026-12-31T14:17:38+00:00"
+  "checked_at": "2026-12-31T14:56:06+00:00",
+  "fetched_at": "2026-12-31T14:56:06+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T14:17:39+00:00",
-  "fetched_at": "2026-12-31T14:17:39+00:00"
+  "checked_at": "2026-12-31T14:56:07+00:00",
+  "fetched_at": "2026-12-31T14:56:07+00:00"
  },
  "tv": {
   "data": [
@@ -2334,7 +2334,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2026-12-31T14:17:41+00:00",
+  "checked_at": "2026-12-31T14:56:08+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2556,8 +2556,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T14:17:41+00:00",
-  "fetched_at": "2026-12-31T14:17:41+00:00"
+  "checked_at": "2026-12-31T14:56:08+00:00",
+  "fetched_at": "2026-12-31T14:56:08+00:00"
  },
  "ai": {
   "data": {
@@ -2575,6 +2575,7 @@ window.DB.generated = {
    "candidates": 3,
    "failed_sources": [
     "Anthropic",
+    "Google DeepMind",
     "גיקטיים"
    ],
    "tools": [
@@ -2582,7 +2583,7 @@ window.DB.generated = {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 1692,
+     "likes": 1695,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
@@ -2603,7 +2604,7 @@ window.DB.generated = {
      "title": "TinyASR",
      "desc_en": "Live speech to text in 70+ languages, in your browser",
      "desc_he": "דיבור חי לטקסט ב-70+ שפות, בדפדפן שלך",
-     "likes": 86,
+     "likes": 87,
      "link": "https://huggingface.co/spaces/mrfakename/tinyasr"
     },
     {
@@ -2621,24 +2622,24 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/Zenx122/Krea2T-Revamped"
     },
     {
-     "title": "PortraitOrbit — Hybrid Track 4 Studio",
-     "desc_en": "Animate a 3D portrait with Hybrid Track 4 in your browser",
-     "desc_he": "הנפשת דיוקן תלת מימד עם מסלול היברידי 4 בדפדפן שלך",
-     "likes": 96,
-     "link": "https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio"
-    },
-    {
      "title": "Viggle Turbo for Qwen-Image-2.1",
      "desc_en": "6-step Qwen-Image-2.1, T2I + editing, vs-base comparison",
      "desc_he": "6 שלבים Qwen-Image-2.1, T2I + עריכה, השוואה מול בסיס",
-     "likes": 511,
+     "likes": 513,
      "link": "https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo"
+    },
+    {
+     "title": "PortraitOrbit — Hybrid Track 4 Studio",
+     "desc_en": "Animate a 3D portrait with Hybrid Track 4 in your browser",
+     "desc_he": "הנפשת דיוקן תלת מימד עם מסלול היברידי 4 בדפדפן שלך",
+     "likes": 97,
+     "link": "https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio"
     },
     {
      "title": "Telperion Capabilities Index",
      "desc_en": "Interactive AI capability & memory index (v0.4-preview)",
      "desc_he": "יכולת בינה מלאכותית אינטראקטיבית ומדד זיכרון (v0.4-preview)",
-     "likes": 69,
+     "likes": 70,
      "link": "https://huggingface.co/spaces/TelperionAI/capabilities-index"
     },
     {
@@ -2651,8 +2652,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T14:17:46+00:00",
-  "fetched_at": "2026-12-31T14:17:46+00:00"
+  "checked_at": "2026-12-31T14:56:12+00:00",
+  "fetched_at": "2026-12-31T14:56:12+00:00"
  },
  "abroad": {
   "data": {
@@ -3013,8 +3014,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T14:17:44+00:00",
-  "fetched_at": "2026-12-31T14:17:44+00:00"
+  "checked_at": "2026-12-31T14:56:11+00:00",
+  "fetched_at": "2026-12-31T14:56:11+00:00"
  },
  "idf": {
   "data": [
@@ -3045,58 +3046,58 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T14:17:45+00:00",
-  "fetched_at": "2026-12-31T14:17:45+00:00"
+  "checked_at": "2026-12-31T14:56:11+00:00",
+  "fetched_at": "2026-12-31T14:56:11+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-31T14:12:00+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "newest": "2026-12-31T14:49:00+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-31T14:12:00+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "newest": "2026-12-31T14:49:00+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-31T12:25:00+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "newest": "2026-12-31T14:01:00+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-31T07:17:00+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-31T15:05:00+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "newest": "2026-12-31T15:32:00+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-31T14:15:00+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-31T13:48:00+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "newest": "2026-12-31T14:37:00+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2026-12-31T12:13:09+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3108,7 +3109,7 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-29T15:00:00+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3120,23 +3121,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-30T16:30:14+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-31T09:00:00+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-31T06:15:00+00:00",
-    "seen_at": "2026-12-31T14:17:47+00:00",
+    "seen_at": "2026-12-31T14:56:13+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-31T14:17:47+00:00"
+  "checked_at": "2026-12-31T14:56:13+00:00"
  },
  "health_news": {
   "data": [
@@ -3292,7 +3293,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T14:17:45+00:00",
-  "fetched_at": "2026-12-31T14:17:45+00:00"
+  "checked_at": "2026-12-31T14:56:11+00:00",
+  "fetched_at": "2026-12-31T14:56:11+00:00"
  }
 };
