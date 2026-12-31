@@ -8,8 +8,9 @@ window.DB.generated = {
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
-  "ok": true,
-  "checked_at": "2026-12-31T10:17:26+00:00",
+  "ok": false,
+  "error": "<urlopen error timed out>",
+  "checked_at": "2026-12-31T11:17:50+00:00",
   "fetched_at": "2026-12-31T10:17:26+00:00"
  },
  "animals": {
@@ -44,8 +45,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T10:17:38+00:00",
-  "fetched_at": "2026-12-31T10:17:38+00:00"
+  "checked_at": "2026-12-31T11:18:06+00:00",
+  "fetched_at": "2026-12-31T11:18:06+00:00"
  },
  "av_en": {
   "data": [
@@ -79,44 +80,69 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T10:17:38+00:00",
-  "fetched_at": "2026-12-31T10:17:38+00:00"
+  "checked_at": "2026-12-31T11:18:06+00:00",
+  "fetched_at": "2026-12-31T11:18:06+00:00"
  },
- "generated_at": "2026-12-31T10:17:38+00:00",
+ "generated_at": "2026-12-31T11:18:06+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "החל ממחר ישתנו 4 דברים שישפיעו על תיק ההשקעות שלכם",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569781",
-     "date": "2026-12-31T08:37:00+00:00"
+     "title": "פרסום ראשון: העמלות ייחתכו, הטיסות והצ'ופרים יבוטלו - המהלך שמתכנן האוצר בשוק סוכני הביטוח",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569796",
+     "date": "2026-12-31T10:50:00+00:00"
     },
     {
      "title": "איראן באיום חריף: \"אנחנו מוכנים למלחמה\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569743",
-     "date": "2026-12-31T08:56:00+00:00"
+     "date": "2026-12-31T11:05:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "מחוות שרתים בפולין ועד טורבינות ברומניה: ההשקעות החדשות של הישראליות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569797",
+     "date": "2026-12-31T11:05:00+00:00"
+    },
+    {
+     "title": "פרסום ראשון: העמלות ייחתכו, הטיסות והצ'ופרים יבוטלו - המהלך שמתכנן האוצר בשוק סוכני הביטוח",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569796",
+     "date": "2026-12-31T10:50:00+00:00"
+    },
+    {
+     "title": "\"תופעה מכוערת של הונאת לקוחות\": בנק לאומי רוצה לקחת את מטא לעליון",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569791",
+     "date": "2026-12-31T10:32:00+00:00"
+    },
+    {
+     "title": "פרדוקס הכוח האיראני: חלשה יותר, אבל תוקפנית ומסוכנת פי כמה",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569794",
+     "date": "2026-12-31T10:28:00+00:00"
+    },
+    {
+     "title": "ת\"א בירידות בהובלת מניות הביטוח והפיננסים; השקל יורד מול הדולר",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569719",
+     "date": "2026-12-31T10:15:00+00:00"
+    },
     {
      "title": "ירידות בחוזים העתידיים בניו יורק; מחיר הנחושת ממריא ב-10%",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569748",
      "date": "2026-12-31T10:05:00+00:00"
     },
     {
-     "title": "למה תשואות האג״ח בארה״ב שוב מטפסות?",
+     "title": "למה תשואות האג\"ח בארה\"ב שוב מטפסות?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569790",
      "date": "2026-12-31T09:51:00+00:00"
+    },
+    {
+     "title": "רגע לפני סוף השנה, רשות המסים דורשת מאות מיליונים מפז ומרציו",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569785",
+     "date": "2026-12-31T09:39:00+00:00"
     },
     {
      "title": "הכנסות של 265 מיליון דולר בשנה: OPC חותמת על הסכם אספקת חשמל ענק בארה\"ב",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569787",
      "date": "2026-12-31T09:36:00+00:00"
-    },
-    {
-     "title": "הירידות בתל אביב מתרחבות; העליות במניות הנפט והגז מתמתנות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569719",
-     "date": "2026-12-31T09:18:00+00:00"
     },
     {
      "title": "שלוש עסקאות ענק בחודשיים: ההימור של חברות האנרגיה באירופה",
@@ -154,24 +180,9 @@ window.DB.generated = {
      "date": "2026-12-30T19:01:00+00:00"
     },
     {
-     "title": "בכספיות ובמניות: בקרנות הנאמנות שוב מקפיצים את דמי הניהול",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569733",
-     "date": "2026-12-30T17:59:00+00:00"
-    },
-    {
-     "title": "רוני בר און הודח מתפקיד יו\"ר תמר פטרוליום",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569728",
-     "date": "2026-12-30T16:50:00+00:00"
-    },
-    {
      "title": "מגמה מעורבת בנעילה בתל אביב; גל עסקאות רגע לפני סוף השנה",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569480",
      "date": "2026-12-30T15:44:00+00:00"
-    },
-    {
-     "title": "מאבו עד לוזון: בליץ עסקאות של כמיליארד שקל לקראת סוף השנה",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569655",
-     "date": "2026-12-30T14:19:00+00:00"
     },
     {
      "title": "אנבידיה הפכה ל\"מניית העם\", והצעירים המשיכו לקנות אותה גם לאחר הירידות",
@@ -182,11 +193,6 @@ window.DB.generated = {
      "title": "עיראק מנסה לפרק את המיליציות מנשקן, אבל לאיראן יש תוכניות אחרות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569622",
      "date": "2026-12-30T12:39:00+00:00"
-    },
-    {
-     "title": "הסולידית תצא לאור? רשות ניירות ערך מטילה מגבלות דרמטיות על משפיעני רשת",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569637",
-     "date": "2026-12-30T12:00:00+00:00"
     },
     {
      "title": "טראמפ עלול להותיר את ישראל מאחור, כמו אוקראינה וטייוואן",
@@ -217,17 +223,12 @@ window.DB.generated = {
      "title": "מעצמת הטכנולוגיה אכזבה את המשקיעים. אז למה וול סטריט שוב מהמרת על סין?",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001568874",
      "date": "2026-12-29T16:53:00+00:00"
-    },
-    {
-     "title": "2026 היתה שנה מוזרה לזהב: הוא נסחר יותר כמו מניה מאשר נכס מקלט",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569448",
-     "date": "2026-12-29T16:38:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T10:17:28+00:00",
-  "fetched_at": "2026-12-31T10:17:28+00:00"
+  "checked_at": "2026-12-31T11:17:51+00:00",
+  "fetched_at": "2026-12-31T11:17:51+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1872,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T10:17:29+00:00",
-  "fetched_at": "2026-12-31T10:17:29+00:00"
+  "checked_at": "2026-12-31T11:17:51+00:00",
+  "fetched_at": "2026-12-31T11:17:51+00:00"
  },
  "tv": {
   "data": [
@@ -2334,7 +2335,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2026-12-31T10:17:30+00:00",
+  "checked_at": "2026-12-31T11:17:53+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2556,19 +2557,12 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T10:17:30+00:00",
-  "fetched_at": "2026-12-31T10:17:30+00:00"
+  "checked_at": "2026-12-31T11:17:53+00:00",
+  "fetched_at": "2026-12-31T11:17:53+00:00"
  },
  "ai": {
   "data": {
    "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/spacex-used-claude-to-train-grok/",
-     "date": "2026-12-31T08:02:51+00:00",
-     "launch": false,
-     "title": "מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק"
-    },
     {
      "source": "Google",
      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -2579,17 +2573,17 @@ window.DB.generated = {
      "translated_by": "google"
     }
    ],
-   "candidates": 11,
+   "candidates": 3,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind"
+    "גיקטיים"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 1681,
+     "likes": 1682,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
@@ -2603,14 +2597,14 @@ window.DB.generated = {
      "title": "NeuTTS Mini 1",
      "desc_en": "Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.",
      "desc_he": "המרת טקסט לדיבור (TTS) מהירה במיוחד באמצעות מעבד: 9 שפות, שיבוט, חותמות זמן למילים.",
-     "likes": 134,
+     "likes": 135,
      "link": "https://huggingface.co/spaces/neuphonic/neutts-mini-1"
     },
     {
      "title": "TinyASR",
      "desc_en": "Live speech to text in 70+ languages, in your browser",
      "desc_he": "דיבור חי לטקסט ב-70+ שפות, בדפדפן שלך",
-     "likes": 78,
+     "likes": 82,
      "link": "https://huggingface.co/spaces/mrfakename/tinyasr"
     },
     {
@@ -2658,8 +2652,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T10:17:37+00:00",
-  "fetched_at": "2026-12-31T10:17:37+00:00"
+  "checked_at": "2026-12-31T11:18:06+00:00",
+  "fetched_at": "2026-12-31T11:18:06+00:00"
  },
  "abroad": {
   "data": {
@@ -2671,6 +2665,15 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "אוסקר גלוך"
+     ]
+    },
+    {
+     "title": "בפער עצום: דני אבדיה נבחר לאיש השנה בספורט",
+     "link": "https://www.one.co.il/Article/543322.html?ref=rss",
+     "date": "2026-12-31T11:01:00+00:00",
+     "source": "ONE",
+     "players": [
+      "דני אבדיה"
      ]
     },
     {
@@ -2704,15 +2707,6 @@ window.DB.generated = {
      "title": "\"חלאילי לא הציג הופעה טובה כמו מול ארסנל\"",
      "link": "https://www.one.co.il/Article/543280.html?ref=rss",
      "date": "2026-12-31T06:01:00+00:00",
-     "source": "ONE",
-     "players": [
-      "ענאן חלאילי"
-     ]
-    },
-    {
-     "title": "79 דקות לחלאילי, פאלאס נכנעה 2:0 לבורנמות'",
-     "link": "https://www.one.co.il/Article/543169.html?ref=rss",
-     "date": "2026-12-30T19:30:00+00:00",
      "source": "ONE",
      "players": [
       "ענאן חלאילי"
@@ -3020,8 +3014,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2026-12-31T10:17:33+00:00",
-  "fetched_at": "2026-12-31T10:17:33+00:00"
+  "checked_at": "2026-12-31T11:17:55+00:00",
+  "fetched_at": "2026-12-31T11:17:55+00:00"
  },
  "idf": {
   "data": [
@@ -3051,8 +3045,9 @@ window.DB.generated = {
     "date": "2026-12-31T06:05:49+00:00"
    }
   ],
-  "ok": true,
-  "checked_at": "2026-12-31T10:17:34+00:00",
+  "ok": false,
+  "error": "HTTP Error 502: Bad Gateway",
+  "checked_at": "2026-12-31T11:18:05+00:00",
   "fetched_at": "2026-12-31T10:17:34+00:00"
  },
  "feed_health": {
@@ -3060,44 +3055,44 @@ window.DB.generated = {
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2026-12-31T10:05:00+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "newest": "2026-12-31T11:12:00+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2026-12-31T10:05:00+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "newest": "2026-12-31T11:05:00+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2026-12-31T10:05:00+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "newest": "2026-12-31T10:28:00+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2026-12-31T07:17:00+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2026-12-31T11:13:00+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "newest": "2026-12-31T11:27:00+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2026-12-31T11:00:00+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2026-12-31T10:00:00+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "newest": "2026-12-31T11:01:00+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
@@ -3109,13 +3104,13 @@ window.DB.generated = {
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-27T14:50:31+00:00",
-    "seen_at": "2026-12-31T07:17:39+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-29T15:00:00+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3127,23 +3122,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2026-12-30T16:30:14+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2026-12-31T09:00:00+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-31T06:15:00+00:00",
-    "seen_at": "2026-12-31T10:17:38+00:00",
+    "seen_at": "2026-12-31T11:18:06+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2026-12-31T10:17:38+00:00"
+  "checked_at": "2026-12-31T11:18:06+00:00"
  },
  "health_news": {
   "data": [
@@ -3299,7 +3294,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2026-12-31T10:17:34+00:00",
-  "fetched_at": "2026-12-31T10:17:34+00:00"
+  "checked_at": "2026-12-31T11:18:05+00:00",
+  "fetched_at": "2026-12-31T11:18:05+00:00"
  }
 };
