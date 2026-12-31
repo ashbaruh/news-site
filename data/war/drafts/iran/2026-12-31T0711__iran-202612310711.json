@@ -1,0 +1,589 @@
+{
+ "status": "draft",
+ "received_sha256_12": "ac7ddb0c2da6",
+ "preview": {
+  "events": 13,
+  "levels": {
+   "shared_root": 3,
+   "assessment": 2,
+   "initial": 7,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2026-12-31T07:11:35+00:00",
+  "window": {
+   "from": "2026-12-30T07:11:35+00:00",
+   "to": "2026-12-31T07:11:35+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202612310711"
+  },
+  "summary": "העימות הצבאי בין ארה\"ב וישראל לבין איראן נמשך בעצימות גבוהה לאחר חודשי לחימה שכללו אלפי תקיפות ופגיעה בבכירי המשטר האיראני. הממשל האמריקני בוחן חידוש מתקפות רחבות היקף באיראן, בעוד ישראל מצויה בכוננות עליונה מחשש לפעולת מנע או ירי תגובה. במקביל, המתיחות הימית סביב מצר הורמוז מסלימה בעקבות פגיעות חוזרות של מוקשים ימיים במכליות נפט, לצד מאמצי אכיפה כלכליים וביטחוניים נגד שלוחותיה של טהראן באזור.",
+  "fronts": [
+   {
+    "name": "המפרץ הפרסי ומצר הורמוז",
+    "status": "הסלמה ימית בעקבות פיצוצי מוקשים במכליות ואיומים על נתיבי שיט בינלאומיים."
+   },
+   {
+    "name": "הזירה האווירית והקרקעית באיראן",
+    "status": "כוננות מפני גל תקיפות אמריקני נרחב לאחר אלפי גיחות ופגיעות ממוקדות שבוצעו במהלך השנה."
+   },
+   {
+    "name": "ישראל - איראן והעורף הישראלי",
+    "status": "כוננות צבאית גבוהה בישראל מפני ירי טילים או מתקפת מנע איראנית, לצד הערכות לאיומים בלתי קונבנציונליים."
+   },
+   {
+    "name": "ציר השלוחות בלבנון והאזור",
+    "status": "פעילות סיכול ישראלית נגד משלוחי אמצעי לחימה ותיאום תגובה משותף בין מרכיבי ציר ההתנגדות."
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-12310711-01",
+    "title": "התייעצות בממשל האמריקני לגבי תקיפות צבאיות נוספות נגד מטרות באיראן",
+    "summary": "הנשיא טראמפ קיים דיון עם יועציו הבכירים לביטחון לאומי בפלורידה בנוגע לאפשרות לפתוח במערכה צבאית חדשה נגד איראן, בין היתר לעבר מתחם הר המכוש, כשברקע מתיחות במפרץ ומחלוקת פנימית בקרב יועציו.",
+    "axis": "ארה\"ב - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T20:22:19+00:00",
+    "last_update_at": "2026-12-31T06:34:01+00:00",
+    "what_is_not_verified": "האם התקבלה החלטה סופית לתקוף ואילו יעדים ייבחרו בפועל.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136195",
+      "published_at": "2026-12-31T06:34:01+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136194",
+      "published_at": "2026-12-31T06:25:21+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22180486",
+      "published_at": "2026-12-31T04:56:20+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/bj8jjixgqg",
+      "published_at": "2026-12-31T04:52:28+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612311624",
+      "published_at": "2026-12-31T03:24:37+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "published_at": "2026-12-31T02:29:02+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say",
+      "published_at": "2026-12-30T22:46:28+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hkze36zgql",
+      "published_at": "2026-12-30T22:28:49+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1404114",
+      "published_at": "2026-12-30T20:22:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מאר-א-לאגו, ארצות הברית",
+      "lat": 26.677,
+      "lon": -80.0379
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12310711-02",
+    "title": "פגיעות מוקשים במכליות נפט באזור מצר הורמוז",
+    "summary": "הצי האיראני דיווח על מכלית נוספת שעלתה באש לאחר שפגעה במוקש ימי באזור מוגבל ממזרח למצר הורמוז, ובכך עלה מספר התקריות הדומות לשישה כלי שיט בתוך יממה.",
+    "axis": "איראן - מצר הורמוז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T00:00:00+00:00",
+    "last_update_at": "2026-12-31T06:05:20+00:00",
+    "what_is_not_verified": "זהות המניחים של המוקשים ומידת הנזק המדויקת למכליות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86364250/Sixth-tanker-catches-fire-east-of-Strait-of-Hormuz-in-24-hours",
+      "published_at": "2026-12-31T06:05:20+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "published_at": "2026-12-31T00:00:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12310711-03",
+    "title": "העלאת כוננות בצה\"ל וחשש מפעולת מנע איראנית",
+    "summary": "ישראל העלתה את רמת הדריכות והכוננות בצבאה על רקע ההערכות כי ארה\"ב שוקלת לתקוף באיראן, לצד בחינת האפשרות שאיראן תבצע ירי תגובה או מכת מנע לעבר שטח ישראל.",
+    "axis": "ישראל - איראן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T22:28:49+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T22:28:49+00:00",
+    "last_update_at": "2026-12-31T06:34:01+00:00",
+    "what_is_not_verified": "כוונותיה המבצעיות הממשיות של איראן לפתוח במתקפה יזומה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136195",
+      "published_at": "2026-12-31T06:34:01+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22180486",
+      "published_at": "2026-12-31T04:56:20+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612311624",
+      "published_at": "2026-12-31T03:24:37+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/hkze36zgql",
+      "published_at": "2026-12-30T22:28:49+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12310711-04",
+    "title": "הצהרת הרמטכ\"ל האיראני על כוונה לנקום את חיסול המנהיג העליון",
+    "summary": "ראש המטה הכללי של הכוחות המזוינים באיראן, עלי עבדולאהי, הצהיר כי הנקמה על הריגתו של המנהיג עלי ח'אמנאי מובטחת וודאית.",
+    "axis": "ישראל/ארה\"ב - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T06:07:39+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T06:07:39+00:00",
+    "last_update_at": "2026-12-31T06:07:39+00:00",
+    "what_is_not_verified": "אופי, עיתוי או יעד פעולת הנקמה האיראנית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86364284/Iran-s-top-military-commander-vows-revenge-for-killing-of-martyred",
+      "published_at": "2026-12-31T06:07:39+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12310711-05",
+    "title": "חקירת חשד לריגול סביב חיסול חמינאי בצמרת האיראנית",
+    "summary": "בטהראן נחקר חשד לפיו יועצו של ח'אמנאי, עלי שמח'אני, שכינס את הבכירים למעון שבו נהרג, שימש כסוכן של שירות ביון זר, לצד חקירה המתנהלת ביחידת עילית.",
+    "axis": "ישראל - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T06:18:49+00:00",
+    "last_update_at": "2026-12-31T06:18:49+00:00",
+    "what_is_not_verified": "אמיתות החשדות והמסקנות הסופיות של חקירת הביון האיראנית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/skt5kpqzqx",
+      "published_at": "2026-12-31T06:18:49+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12310711-06",
+    "title": "היקף תקיפות צה\"ל באיראן בשנת 2026",
+    "summary": "במסגרת סיכום שנת 2026 של צה\"ל דווח כי בוצעו כ-10,800 תקיפות באיראן, לצד עשרות אלפי מטרות שהותקפו בזירות נוספות.",
+    "axis": "ישראל - איראן",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T03:59:00+00:00",
+    "last_update_at": "2026-12-31T03:59:00+00:00",
+    "what_is_not_verified": "רשימת המטרות המדויקת ותוצאות הפגיעה בכל יעד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "fh_2e64e9e2c317b454",
+      "url": "https://www.walla.co.il/news/military/383968740",
+      "published_at": "2026-12-31T03:59:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12310711-07",
+    "title": "הערכת מודיעין אמריקנית על שרידות מאגרי הטילים של איראן",
+    "summary": "לפי מסמכי מודיעין אמריקניים מסווגים, איראן שמרה על מעל שבעים אחוזים ממאגרי הטילים והמשגרים הניידים שלה למרות חודשי לחימה ותקיפות מצד ארה\"ב וישראל.",
+    "axis": "ישראל/ארה\"ב - איראן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T19:13:38+00:00",
+    "last_update_at": "2026-12-30T19:13:38+00:00",
+    "what_is_not_verified": "מידת הדיוק של ההערכה המודיעינית והמצב המבצעי בפועל של המשגרים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612309992",
+      "published_at": "2026-12-30T19:13:38+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12310711-08",
+    "title": "לחץ אמריקני להשעיית טיסות בינלאומיות לאיראן",
+    "summary": "משלחת של משרד האוצר האמריקני הפעילה לחץ על הרשויות בטורקיה להשבית טיסות נוסעים ומסחר לאיראן כחלק מצעדי הסנקציות, ובמקביל דווח על לחץ דומה בתאילנד שגרם להשבתת טיסות.",
+    "axis": "ארה\"ב - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T17:26:44+00:00",
+    "last_update_at": "2026-12-30T20:21:27+00:00",
+    "what_is_not_verified": "האם המדינות יישמו בפועל את הדרישות להפסקת כל הטיסות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202612304170",
+      "published_at": "2026-12-30T20:21:27+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/us-says-irans-irgc-members-stranded-thailand-after-flights-grounded",
+      "published_at": "2026-12-30T17:26:44+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12310711-09",
+    "title": "הערכות בישראל לתרחיש של שימוש איראני בנשק כימי",
+    "summary": "מפקד פיקוד העורף הורה על היערכות רחבה לתרחיש של החזקה ושימוש בנשק כימי בידי איראן כדי לצמצם פערי מוכנות בעורף, צעד שעורר ביקורת על קצב הפעילות.",
+    "axis": "ישראל - איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T20:33:33+00:00",
+    "last_update_at": "2026-12-30T20:33:33+00:00",
+    "what_is_not_verified": "קיומו של נשק כימי מבצעי בידי איראן ומועד אפשרי להפעלתו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383968716",
+      "published_at": "2026-12-30T20:33:33+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-12310711-10",
+    "title": "האשמת שר החוץ האיראני בתקיפה אמריקנית על מינאב",
+    "summary": "שר החוץ האיראני עבאס עראקצ'י טען כי התקיפה בעיר מינאב בוצעה במכוון באמצעות טילים אמריקניים כדי לפגוע באזרחים, וכי איראן תגבר על המערכה הצבאית.",
+    "axis": "ארה\"ב - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T20:28:43+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T20:28:43+00:00",
+    "last_update_at": "2026-12-30T20:28:43+00:00",
+    "what_is_not_verified": "אופי החימושים שפגעו והמטרות שהותקפו במינאב.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86364173/Araghchi-Attack-on-Minab-was-deliberate-carried-out-using-American",
+      "published_at": "2026-12-30T20:28:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מינאב, איראן",
+      "lat": 27.1506,
+      "lon": 57.0753
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12310711-11",
+    "title": "פגיעה במשלוח אמצעי לחימה של חזבאללה בטריפולי שבלבנון",
+    "summary": "צבא ישראל תקף כלי רכב אזרחי שהוביל משלוח נשק עבור חזבאללה בעיר טריפולי שבצפון לבנון; בארגון חזבאללה הכחישו את הטענה וטענו כי מדובר באוטובוס ללא נשק.",
+    "axis": "ישראל - חזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T16:46:28+00:00",
+    "last_update_at": "2026-12-30T16:46:28+00:00",
+    "what_is_not_verified": "האם כלי הרכב שהותקף אכן נשא אמצעי לחימה או שימש להסעה אזרחית בלבד.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah",
+      "published_at": "2026-12-30T16:46:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טריפולי, לבנון",
+      "lat": 34.4374,
+      "lon": 35.8349
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12310711-12",
+    "title": "תיאום תגובה אזורית בתוך ציר ההתנגדות לאחר חיסול בכיר חזבאללה",
+    "summary": "בכיר בארגון חזבאללה מסר כי התקיימה הערכת מצב משותפת בין גורמי הציר הכולל את איראן, חזבאללה, החות'ים ומיליציות עיראקיות, וסוכם כי ההסלמה הישראלית תיענה בתגובה.",
+    "axis": "ישראל - שלוחות איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T15:12:25+00:00",
+    "last_update_at": "2026-12-30T15:12:25+00:00",
+    "what_is_not_verified": "פרטי התגובה הצבאית המתוכננת של הציר ומועדה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-braces-turbulent-new-year-hezbollah-stand-collides-israeli",
+      "published_at": "2026-12-30T15:12:25+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "IRAN-12310711-13",
+    "title": "טענה לחיסול מדען גרעין איראני בפיצוץ רכבו",
+    "summary": "בערוץ טלגרם צוטט דיווח מסוכנות תסנים לפיו ישראל התנקשה בחיי מדען גרעין איראני באמצעות פיצוץ מכוניתו כעשרה ימים קודם לכן.",
+    "axis": "ישראל - איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T11:53:49+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T11:53:49+00:00",
+    "last_update_at": "2026-12-30T11:53:49+00:00",
+    "what_is_not_verified": "זהות המדען, נסיבות הפיצוץ והאימות הרשמי לקיום האירוע.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95526",
+      "published_at": "2026-12-30T11:53:49+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "ההחלטה של נשיא ארה\"ב לפתוח בתקיפה מיידית במתחם הר המכוש או ביעדים אחרים באיראן.",
+   "האחראים הישירים להנחת המוקשים הימיים שפגעו בשש מכליות מחוץ למצר הורמוז.",
+   "החשד שיועצו של ח'אמנאי, עלי שמח'אני, פעל בשירות ביון זר בעת חיסול המנהיג.",
+   "הדיווח לפיו ישראל התנקשה בחיי מדען גרעין איראני בפיצוץ רכבו.",
+   "יכולתה וכוונתה של איראן להשתמש בנשק כימי נגד ישראל.",
+   "היקף מאגרי הטילים והמשגרים שנותרו ברשות איראן לפי הדלפות המודיעין האמריקני."
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3227,
+    "unit": "ILS",
+    "change_pct": 0.1,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "הפעלת לחץ כלכלי וסנקציות לעצירת פעילות המשטר האיראני ובידוד טיסותיו."
+    ],
+    "inferred": [
+     "שימוש באיום צבאי ישיר להרתעת איראן מפגיעה בחופש השיט ובאינטרסים אמריקניים במפרץ.",
+     "הגבלת יכולת התגובה וההתחמשות של איראן לפני כניסת שינויים פוליטיים בקונגרס."
+    ],
+    "forecast": [
+     "המשך התלבטות בממשל לגבי היקף המבצע הצבאי לנוכח חשש מעליית מחירי האנרגיה העולמיים."
+    ]
+   },
+   {
+    "actor": "איראן",
+    "declared": [
+     "הוצאה לפועל של נקמה ודאית על חיסול מנהיג המהפכה עלי ח'אמנאי.",
+     "עמידה איתנה מול המערכה הצבאית האמריקנית והמשך הפעילות בציר ההתנגדות."
+    ],
+    "inferred": [
+     "שיבוש תנועת הנפט במצר הורמוז כמנוף לחץ על הכלכלה הבינלאומית ועל ארה\"ב.",
+     "שימור מאגרי הטילים הקיימים לצורך הרתעה הדדית והימנעות מקריסה פנימית."
+    ],
+    "forecast": [
+     "החרפת העימות האסימטרי בנתיבי השיט והידוק שיתוף הפעולה הצבאי עם השלוחות האזוריות."
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "סיכול העברות אמצעי לחימה מתקדמים לידי שלוחות איראן בלבנון ובאזור."
+    ],
+    "inferred": [
+     "היערכות מקדימה לספיגת מטחי תגובה מאיראן ומניעת הפתעה צבאית באמצעות כוננות שיא.",
+     "פגיעה ממושכת ביכולותיה האסטרטגיות של איראן ובמערכי הגרעין והטילים שלה."
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות נגד שיירות נשק והגברת המוכנות של מערכי ההגנה והעורף."
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202612304170",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86364173/Araghchi-Attack-on-Minab-was-deliberate-carried-out-using-American",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22180486",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1404114",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-braces-turbulent-new-year-hezbollah-stand-collides-israeli",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136195",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95526",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383968716",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/skt5kpqzqx",
+    "accessed_at": "2026-12-31T07:11:35+00:00"
+   }
+  ]
+ }
+}

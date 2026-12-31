@@ -1,0 +1,342 @@
+{
+ "status": "draft",
+ "received_sha256_12": "78184f9cf49c",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 3,
+   "verified": 1,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2026-12-31T07:13:50+00:00",
+  "window": {
+   "from": "2026-12-30T07:13:50+00:00",
+   "to": "2026-12-31T07:13:50+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202612310713"
+  },
+  "summary": "הלחימה בזירה התימנית מסלימה במקביל בשני צירים מרכזיים: חילופי אש ישירים בין החות'ים לסעודיה שכוללים שיגורי טילים בליסטיים לעבר עומק הממלכה ופגיעה במכלית נפט בג'אזאן, לצד התנגשויות עזות בתוך תימן עצמה. כוחות ממשלת תימן מנהלים מבצע צבאי נרחב להסרת המצור על העיר תעז ומבצעים עשרות תקיפות, בעוד העיר סופגת פגיעות טילים באזורי מגורים שגובות נפגעים אזרחיים רבים.",
+  "fronts": [
+   {
+    "name": "גבול תימן - סעודיה ועומק סעודיה",
+    "status": "הסלמה הכוללת שיגורי טילים וכטב\"מים אל ערי סעודיה ונמליה, יירוטים ופגיעה במתקני אנרגיה"
+   },
+   {
+    "name": "מחוז תעז",
+    "status": "מתקפה נרחבת של כוחות ממשלת תימן במקביל לירי טילים ופצמ\"רים חות'יים לעבר שכונות מגורים"
+   },
+   {
+    "name": "מצר באב אל-מנדב והים האדום",
+    "status": "איומים מתמשכים על תנועת השיט ופגיעה במכלית נפט סמוך למתקני זיקוק"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-12310713-01",
+    "title": "פגיעה במכלית נפט בג'אזאן וטענות חות'יות לתקיפות נרחבות בסעודיה",
+    "summary": "סוכנות סחר ימי בריטית דיווחה כי עצם לא מזוהה פגע במכלית נפט במתחם הזיקוק בג'אזאן שלחוף הים האדום ללא נפגעים בצוות. במקביל טענו החות'ים כי תקפו ארבעה יעדים בסעודיה, בהם נמלים, תחנת כוח ונמל תעופה.",
+    "axis": "סעודיה - תימן / ים סוף",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T07:31:03+00:00",
+    "last_update_at": "2026-12-30T22:30:00+00:00",
+    "what_is_not_verified": "אין אימות עצמאי רשמי מסעודיה לטענות החות'ים על תקיפת כלל האתרים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+      "published_at": "2026-12-30T22:30:00+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port",
+      "published_at": "2026-12-30T19:20:26+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia",
+      "published_at": "2026-12-30T17:07:03+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.sabanew.net/viewstory/158624",
+      "published_at": "2026-12-30T16:32:41+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+      "published_at": "2026-12-30T09:34:05+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_f7e336779e148263",
+      "url": "https://www.newarab.com/news/cuba-rejects-us-drone-claims-iran-reports-hormuz-tanker-attacks",
+      "published_at": "2026-12-30T07:31:03+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ג'אזאן, סעודיה",
+      "lat": 16.8947,
+      "lon": 42.558
+     },
+     {
+      "name": "אבהא, סעודיה",
+      "lat": 18.2164,
+      "lon": 42.5044
+     },
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12310713-02",
+    "title": "יירוט טיל בליסטי ואיומים על מגדל מסחרי בריאד",
+    "summary": "הקואליציה יירטה טיל בליסטי ששוגר לעבר ריאד. קודם לכן נשמע פיצוץ בעיר לאחר שהחות'ים פרסמו אזהרה וקראו לפנות מגדל מסחרי בעיר, והרשויות המקומיות הפיצו התרעה לתושבים על איום אווירי.",
+    "axis": "סעודיה - תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T23:43:36+00:00",
+    "last_update_at": "2026-12-31T01:07:52+00:00",
+    "what_is_not_verified": "הקשר המדויק בין הפיצוץ שנשמע לבין האזהרה החות'ית וההתרעה האווירית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_6ac40437b5b53baa",
+      "url": "https://www.sabanew.net/viewstory/158641",
+      "published_at": "2026-12-31T01:07:52+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_6ac40437b5b53baa",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower",
+      "published_at": "2026-12-30T23:43:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12310713-03",
+    "title": "פגיעת טיל בליסטי בשכונת מגורים בתעז והסלמת הקרבות במחוז",
+    "summary": "טיל בליסטי פגע בשכונת מגורים בוואדי אל-קאדי בעיר תעז והוביל להרג של אדם אחד ולפציעת עשרות אזרחים, במקביל למתקפה אווירית וקרקעית של כוחות ממשלת תימן נגד יעדי החות'ים במחוז.",
+    "axis": "פנים תימן - תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T15:10:06+00:00",
+    "last_update_at": "2026-12-30T21:55:25+00:00",
+    "what_is_not_verified": "החות'ים לא קיבלו אחריות על ירי הטיל אל השכונה; מניין הנפגעים הכולל בתקיפות הממשלה מבוסס על הערכות צד אחד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_e53c908320893ebf",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local",
+      "published_at": "2026-12-30T21:55:25+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_e53c908320893ebf",
+      "url": "https://www.sabanew.net/viewstory/158640",
+      "published_at": "2026-12-30T21:19:46+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_9fed4a75d1d37f08",
+      "url": "https://www.sabanew.net/viewstory/158639",
+      "published_at": "2026-12-30T20:07:15+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_4fcbc3a712168e62",
+      "url": "https://www.sabanew.net/viewstory/158629",
+      "published_at": "2026-12-30T17:36:56+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_6c439b03a72292e3",
+      "url": "https://www.sabanew.net/viewstory/158628",
+      "published_at": "2026-12-30T17:11:11+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_e53c908320893ebf",
+      "url": "https://www.newarab.com/news/houthi-missile-strike-kills-and-wounds-civilians-yemens-taiz",
+      "published_at": "2026-12-30T15:10:06+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-12310713-04",
+    "title": "קריאת מזכ\"ל האו\"ם לשחרור אנשי צוות הארגון המוחזקים בתימן",
+    "summary": "מזכ\"ל האו\"ם פנה בדרישה לחות'ים לשחרר עשרות עובדי או\"ם וסיוע הומניטרי המוחזקים במעצר שרירותי באזורי שליטתם בתימן.",
+    "axis": "הזירה הבינלאומית מול החות'ים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T16:55:20+00:00",
+    "last_update_at": "2026-12-30T17:23:59+00:00",
+    "what_is_not_verified": "מצבם ותנאי כליאתם של העצורים בתימן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-urges-houthis-free-arbitrarily-detained-un-staff",
+      "published_at": "2026-12-30T17:23:59+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/outgoing-un-chief-urges-yemens-houthis-free-detained-staff",
+      "published_at": "2026-12-30T16:55:20+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-12310713-05",
+    "title": "הצגת כלי נשק מערביים למכירה בשוק בצפון תימן",
+    "summary": "סוחר נשק תימני הציג למכירה פומבית בצפון תימן שורת רובי סער וצלפים מערביים חדישים, על אף אמברגו הנשק המוטל על האזור.",
+    "axis": "פנים תימן - צפון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T20:59:02+00:00",
+    "last_update_at": "2026-12-30T20:59:02+00:00",
+    "what_is_not_verified": "לא אומת האם כלי הנשק מקוריים במלואם או שמא הורכבו ועברו הסבה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50885",
+      "published_at": "2026-12-30T20:59:02+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות החות'ים לגבי פגיעה מדויקת בכל ארבעת היעדים בתוך סעודיה",
+   "קבלת אחריות רשמית של החות'ים על שיגור הטיל הבליסטי הספציפי שפגע בשכונת ואדי אל-קאדי בתעז",
+   "נתוני הנפגעים והציוד שהושמד בקרב החות'ים כפי שפורסמו בידי כוחות ממשלת תימן",
+   "מקוריותם והרכבם הטכני של כלי הנשק המערביים שנצפו בשוק המקומי בצפון תימן"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.3227,
+    "unit": "ILS",
+    "change_pct": 0.1,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים (אנצאר אללה)",
+    "declared": [
+     "פגיעה במתקני אנרגיה, נמלים ונמלי תעופה בסעודיה בתגובה ללחימה",
+     "דרישה לפינוי מגדל אל-מג'דול בריאד ונמלי הים האדום"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי וביטחוני על סעודיה כדי להרתיע אותה מתמיכה במתקפות צבא תימן",
+     "הסטת תשומת הלב מהלחץ הקרקעי שמופעל עליהם סביב המצור בתעז"
+    ],
+    "forecast": [
+     "המשך ניסיונות שיגור של טילים וכלי טיס בלתי מאוישים לעבר יעדים אסטרטגיים בסעודיה ובים האדום"
+    ]
+   },
+   {
+    "actor": "ממשלת תימן והקואליציה בהובלת סעודיה",
+    "declared": [
+     "שבירת המצור החות'י על העיר תעז במסגרת מבצע צבאי",
+     "יירוט והשמדת איומים בליסטיים ואוויריים המכוונים לעבר שטח סעודיה"
+    ],
+    "inferred": [
+     "ניצול נקודת זמן נוכחית לכרסום במאחזי החות'ים במוקדי מפתח קרקעיים בתימן",
+     "הגברת הלחץ הבינלאומי על החות'ים על ידי הדגשת פגיעתם באזרחים ובסחר הימי"
+    ],
+    "forecast": [
+     "החרפת התקיפות האוויריות והקרקעיות במחוזות תעז, מארב וחג'ה לצד היערכות הגנתית אווירית מוגברת בסעודיה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+    "accessed_at": "2026-12-31T07:13:50+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+    "accessed_at": "2026-12-31T07:13:50+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-urges-houthis-free-arbitrarily-detained-un-staff",
+    "accessed_at": "2026-12-31T07:13:50+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/outgoing-un-chief-urges-yemens-houthis-free-detained-staff",
+    "accessed_at": "2026-12-31T07:13:50+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158628",
+    "accessed_at": "2026-12-31T07:13:50+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50885",
+    "accessed_at": "2026-12-31T07:13:50+00:00"
+   }
+  ]
+ }
+}

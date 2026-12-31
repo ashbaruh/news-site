@@ -1,0 +1,509 @@
+{
+ "status": "draft",
+ "received_sha256_12": "1c4a9b78a4a2",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 7,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2026-12-31T07:12:47+00:00",
+  "window": {
+   "from": "2026-12-30T07:12:47+00:00",
+   "to": "2026-12-31T07:12:47+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202612310712"
+  },
+  "summary": "הפסקת אש זמנית של ארבעים ושמונה שעות לרגל השנה האזרחית החדשה נכנסה לתוקפה בחסות תיווך אמריקאי, לצד השלמת עסקת חילופי שבויים בגבול בלארוס. שעות ספורות לפני נצירת האש החליפו הצדדים מהלומות אוויריות קשות שכללו מתקפה רוסית נרחבת על רשת החשמל של ערי אוקראינה ותקיפת כטב\"מים אוקראינית קטלנית במחוז קורסק. הלחימה הקרקעית נמשכת בעוצמה גבוהה במוקדי החיכוך בדונבאס, בהם גזרת קוסטנטיניבקה ונפת פוקרובסק.",
+  "fronts": [
+   {
+    "name": "גזרת קוסטנטיניבקה",
+    "status": "קרבות עזים ולחימה אינטנסיבית"
+   },
+   {
+    "name": "גזרת פוקרובסק (ביליצקה)",
+    "status": "התקדמות של כוחות רוסיים"
+   },
+   {
+    "name": "מחוז קורסק (לגוב)",
+    "status": "תקיפות כטב\"מים ופגיעה בתשתיות"
+   },
+   {
+    "name": "עומק אוקראינה (קייב, חרקוב, דניפרו, זפוריז'יה, סומי, צ'רניהיב)",
+    "status": "פגיעות קשות בתשתיות אנרגיה וחשמל ממתקפות טילים וכטב\"מים"
+   },
+   {
+    "name": "גבול אוקראינה-בלארוס (נובה הוטה)",
+    "status": "מוקד לוגיסטי לחילופי שבויי מלחמה"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-12310712-01",
+    "title": "כניסת הפסקת האש של השנה האזרחית החדשה לתוקף ופיקוח אמריקאי",
+    "summary": "הפסקת אש בת ארבעים ושמונה שעות נכנסה לתוקף בסוף שלושים בדצמבר ומתוכננת להימשך עד אחד בינואר. פיקוד אירופה של צבא ארצות הברית מפעיל מנגנון מעקב לתיאום ושקיפות בין הצדדים.",
+    "axis": "מדיני / כללי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T21:01:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T21:10:28+00:00",
+    "last_update_at": "2026-12-31T06:49:42+00:00",
+    "what_is_not_verified": "מידת השמירה המלאה על הפסקת האש בכל החזיתות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "fh_8c69798bdc7c6de0",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T06:49:42+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_8c69798bdc7c6de0",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070178/",
+      "published_at": "2026-12-31T05:59:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_8c69798bdc7c6de0",
+      "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
+      "published_at": "2026-12-31T05:46:13+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_8c69798bdc7c6de0",
+      "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
+      "published_at": "2026-12-31T05:22:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_8c69798bdc7c6de0",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+      "published_at": "2026-12-31T01:08:01+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_8c69798bdc7c6de0",
+      "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
+      "published_at": "2026-12-30T21:43:56+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_8c69798bdc7c6de0",
+      "url": "https://t.me/alexmehacarmel/50886",
+      "published_at": "2026-12-30T21:10:28+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12310712-02",
+    "title": "ביצוע חילופי שבויי מלחמה בגבול בלארוס",
+    "summary": "רוסיה ואוקראינה ביצעו חילופי שבויי מלחמה במתכונת של שלוש מאות וחמישים תמורת שלוש מאות וחמישים במעבר הגבול נובה הוטה, בעקבות סיכומים בתיווך אמריקאי שהושגו באבו דאבי.",
+    "axis": "משא ומתן ושבויים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T18:33:54+00:00",
+    "last_update_at": "2026-12-31T05:34:00+00:00",
+    "what_is_not_verified": "מועד השלמת השלב הבא המתוכנן לאחר השנה החדשה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070177/",
+      "published_at": "2026-12-31T05:34:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+      "published_at": "2026-12-31T01:08:01+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange",
+      "published_at": "2026-12-30T18:33:54+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הומל, בלארוס",
+      "lat": 52.4239,
+      "lon": 31.0132
+     },
+     {
+      "name": "נובה הוטה, בלארוס",
+      "lat": 53.6867,
+      "lon": 25.573
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12310712-03",
+    "title": "תקיפה אוקראינית קטלנית בעיר לגוב במחוז קורסק",
+    "summary": "רשויות ברוסיה דיווחו על תקיפה אווירית של כלי טיס בלתי מאוישים בעיר לגוב במחוז קורסק, שגרמה לעשרות נפגעים, הרס מבנים ופגיעה בתשתיות חשמל.",
+    "axis": "עומק רוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T21:38:11+00:00",
+    "last_update_at": "2026-12-31T06:42:16+00:00",
+    "what_is_not_verified": "מספר ההרוגים המדויק (נע בין שמונה עשר לתשעה עשר לפי מקורות שונים) והיעדר תגובה אוקראינית רשמית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/emergencies/2243823",
+      "published_at": "2026-12-31T06:42:16+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
+      "published_at": "2026-12-30T22:25:54+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
+      "published_at": "2026-12-30T21:43:56+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50887",
+      "published_at": "2026-12-30T21:38:11+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לגוב, רוסיה",
+      "lat": 51.6907,
+      "lon": 35.284
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12310712-04",
+    "title": "מתקפת טילים וכטב\"מים רוסית נרחבת על ערי ותשתיות אוקראינה טרם הפסקת האש",
+    "summary": "שעות לפני כניסת הפסקת האש לתוקף תקפו כוחות רוסיים באמצעות טילים וכלי טיס בלתי מאוישים מטרות תשתית אנרגיה בערים רבות, והביאו לניתוקי חשמל באזורים נרחבים כולל קייב.",
+    "axis": "עומק אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T20:05:19+00:00",
+    "last_update_at": "2026-12-31T01:08:01+00:00",
+    "what_is_not_verified": "היקף הנזק המלא לרשת החשמל הארצית",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+      "published_at": "2026-12-31T01:08:01+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "published_at": "2026-12-30T23:18:16+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
+      "published_at": "2026-12-30T21:43:56+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russian-drone-attack-critically-injures-12-day-old-baby-in-kherson-hours-before-new-years-ceasefire/",
+      "published_at": "2026-12-30T20:05:19+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     },
+     {
+      "name": "חרסון, אוקראינה",
+      "lat": 46.6401,
+      "lon": 32.6144
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12310712-05",
+    "title": "התקדמות כוחות רוסיים במחוז דונצק וקרבות בחזית קוסטנטיניבקה",
+    "summary": "אנליסטים צבאיים אוקראינים דיווחו על התקדמות רוסית ליד ביליצקה בנפת פוקרובסק, בעוד הצבא האוקראיני דיווח על מעל מאה היתקלויות קרביות לאורך החזית, עם מוקד לחימה מרכזי בגזרת קוסטנטיניבקה.",
+    "axis": "דונבאס",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T03:45:00+00:00",
+    "last_update_at": "2026-12-31T06:55:00+00:00",
+    "what_is_not_verified": "עומק ההתקדמות המדויק סמוך לביליצקה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4200537-war-update-114-clashes-on-front-line-over-past-day-kostiantynivka-sector-sees-fiercest-fighting.html",
+      "published_at": "2026-12-31T06:55:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070174/",
+      "published_at": "2026-12-31T03:45:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביליצקה, אוקראינה",
+      "lat": 48.4078,
+      "lon": 37.1765
+     },
+     {
+      "name": "קוסטנטיניבקה, אוקראינה",
+      "lat": 48.5349,
+      "lon": 37.6924
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12310712-06",
+    "title": "דיווחים רוסיים על תקיפות אוקראיניות בגורלובקה ואנטרציט",
+    "summary": "גורמים רשמיים באזורים הנתונים לשליטה רוסית דיווחו על תקיפות של צבא אוקראינה באזור גורלובקה ובאנטרציט שבמחוז לוהנסק, שגרמו לנפגעים.",
+    "axis": "דונבאס",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T20:33:31+00:00",
+    "last_update_at": "2026-12-30T23:40:01+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק באנטרציט",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2243763",
+      "published_at": "2026-12-30T23:40:01+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/politics/2243737",
+      "published_at": "2026-12-30T20:33:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "גורלובקה, אוקראינה",
+      "lat": 48.3059,
+      "lon": 38.0028
+     },
+     {
+      "name": "אנטרציט, אוקראינה",
+      "lat": 48.1164,
+      "lon": 39.0886
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-12310712-07",
+    "title": "פרסום נתוני אבדות הצבא הרוסי על ידי המטה הכללי של אוקראינה",
+    "summary": "צבא אוקראינה דיווח כי ביממה האחרונה נהרגו ונפצעו קרוב לאלפיים חיילים רוסים, והציג פירוט אבדות של אמצעי לחימה מאז תחילת הפלישה.",
+    "axis": "נתוני לחימה",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T04:42:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T04:42:00+00:00",
+    "last_update_at": "2026-12-31T06:10:00+00:00",
+    "what_is_not_verified": "אימות עצמאי לנתוני הנפגעים והציוד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "fh_090e244dc0d16b5d",
+      "url": "https://www.ukrinform.net/rubric-ato/4200530-russias-war-casualty-toll-in-ukraine-up-by-1933-over-past-day.html",
+      "published_at": "2026-12-31T06:10:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_090e244dc0d16b5d",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070176/",
+      "published_at": "2026-12-31T04:42:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-12310712-08",
+    "title": "היערכות למגעים מדיניים באבו דאבי ודחיית עמדת מוסקבה בידי קייב",
+    "summary": "עוזר מדיני בקרמלין מסר כי שליחים אמריקאים פועלים לכינוס סבב שיחות באבו דאבי בינואר. במקביל, נשיא אוקראינה דחה את הטענות לפיהן רוסיה חותרת לשלום והגדיר את מתקפותיה כהוכחה לחוסר רצונה בהפוגה.",
+    "axis": "משא ומתן ומדיני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-30T18:55:00+00:00",
+    "last_update_at": "2026-12-31T01:08:01+00:00",
+    "what_is_not_verified": "קיומו ומועדו הוודאי של סבב השיחות באבו דאבי בינואר",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+      "published_at": "2026-12-31T01:08:01+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/",
+      "published_at": "2026-12-30T18:55:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אבו דאבי, איחוד האמירויות",
+      "lat": 24.4538,
+      "lon": 54.3774
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר ההרוגים המדויק בתקיפה בעיר לגוב (דיווחים שנעים בין 18 ל-19 הרוגים)",
+   "מידת ההקפדה המוחלטת על הפסקת האש לאורך כל קווי המגע",
+   "היקף אבדות החיילים והציוד הרוסי שנמסרו בידי צבא אוקראינה",
+   "קיום מועד מדויק לסבב שיחות משא ומתן באבו דאבי בינואר"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0597,
+    "unit": "USD",
+    "change_pct": -0.61,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-30T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "שחרור שבויי מלחמה ושמירה על עצמאות המדינה",
+     "הגנה על מרחב האוויר והמשך יירוט איומים אוויריים"
+    ],
+    "inferred": [
+     "הפעלת לחץ בעומק השטח הרוסי באמצעות פגיעה במטרות שלטון ותשתית במחוזות סמוכים",
+     "המחשת חוסר האמינות של מוסקבה במגעים מדיניים בעיני המערב"
+    ],
+    "forecast": [
+     "המשך חידוש המתקפות האוויריות לאחר תום ארבעים ושמונה שעות ההפוגה",
+     "המשך מאמצים להשלמת פעימות חילופי שבויים נוספות בינואר"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "המשך חיזוק השותפות האסטרטגית עם סין והיענות להסדרי חילופי שבויים",
+     "שמירה על הפסקת האש תוך הבטחה להגיב בהתאם על כל הפרה"
+    ],
+    "inferred": [
+     "שחיקת כושר העמידה האזרחי והאנרגטי של אוקראינה במהלך החורף",
+     "הרחבת השליטה הקרקעית בנפות מחוז דונצק לפני הגעה לשיחות מדיניות"
+    ],
+    "forecast": [
+     "חידוש מתקפות הטילים והכטב\"מים על רשת החשמל מיד עם סיום הפוגת החג",
+     "המשך ניסיונות התקדמות מוגבלים בצירי פוקרובסק וקוסטנטיניבקה"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "הפעלת מנגנון מעקב בפיקוד אירופה להבטחת שקיפות ותקשורת בין הצדדים",
+     "תיווך הפסקות אש וסבבי שיחות לקראת סיום המלחמה"
+    ],
+    "inferred": [
+     "יצירת מסגרת הדרגתית להפחתת הסלמה שתאפשר מגעים ישירים באבו דאבי",
+     "צמצום הסיכונים להתרחבות הלחימה תוך מעורבות מבוקרת"
+    ],
+    "forecast": [
+     "קידום פעימת הפסקת האש השלישית סביב חג המולד האורתודוקסי בינואר",
+     "המשך ניטור מודיעיני וטכנולוגי של מהלכי הצדדים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2026-12-31T07:12:47+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+    "accessed_at": "2026-12-31T07:12:47+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/",
+    "accessed_at": "2026-12-31T07:12:47+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
+    "accessed_at": "2026-12-31T07:12:47+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070176/",
+    "accessed_at": "2026-12-31T07:12:47+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2243737",
+    "accessed_at": "2026-12-31T07:12:47+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50887",
+    "accessed_at": "2026-12-31T07:12:47+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4200530-russias-war-casualty-toll-in-ukraine-up-by-1933-over-past-day.html",
+    "accessed_at": "2026-12-31T07:12:47+00:00"
+   }
+  ]
+ }
+}
