@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2027-01-01T22:17:48+00:00",
-  "fetched_at": "2027-01-01T22:17:48+00:00"
+  "checked_at": "2027-01-01T23:17:11+00:00",
+  "fetched_at": "2027-01-01T23:17:11+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T22:17:57+00:00",
-  "fetched_at": "2027-01-01T22:17:57+00:00"
+  "checked_at": "2027-01-01T23:17:20+00:00",
+  "fetched_at": "2027-01-01T23:17:20+00:00"
  },
  "av_en": {
   "data": [
@@ -79,22 +79,22 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T22:17:57+00:00",
-  "fetched_at": "2027-01-01T22:17:57+00:00"
+  "checked_at": "2027-01-01T23:17:21+00:00",
+  "fetched_at": "2027-01-01T23:17:21+00:00"
  },
- "generated_at": "2027-01-01T22:17:57+00:00",
+ "generated_at": "2027-01-01T23:17:21+00:00",
  "globes": {
   "data": {
    "top": [
     {
+     "title": "התרעות ברחבי הארץ הופעלו בעקבות תקיפה אמריקאית-ישראלית באיראן",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569957",
+     "date": "2027-01-01T23:02:00+00:00"
+    },
+    {
      "title": "האם סוכן אישי יציל אותנו מדמנציה? הדור החדש של מחקרי אלצהיימר",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569885",
      "date": "2027-01-01T18:00:00+00:00"
-    },
-    {
-     "title": "כוננות שיא בישראל לקראת פעולה אפשרית באיראן",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569957",
-     "date": "2027-01-01T20:59:00+00:00"
     }
    ],
    "market": [
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T22:17:48+00:00",
-  "fetched_at": "2027-01-01T22:17:48+00:00"
+  "checked_at": "2027-01-01T23:17:12+00:00",
+  "fetched_at": "2027-01-01T23:17:12+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T22:17:49+00:00",
-  "fetched_at": "2027-01-01T22:17:49+00:00"
+  "checked_at": "2027-01-01T23:17:13+00:00",
+  "fetched_at": "2027-01-01T23:17:13+00:00"
  },
  "tv": {
   "data": [
@@ -2334,7 +2334,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2027-01-01T22:17:52+00:00",
+  "checked_at": "2027-01-01T23:17:15+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2556,8 +2556,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T22:17:52+00:00",
-  "fetched_at": "2027-01-01T22:17:52+00:00"
+  "checked_at": "2027-01-01T23:17:15+00:00",
+  "fetched_at": "2027-01-01T23:17:15+00:00"
  },
  "ai": {
   "data": {
@@ -2573,14 +2573,14 @@ window.DB.generated = {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 1783,
+     "likes": 1787,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
      "title": "TinyASR",
      "desc_en": "Live speech to text in 70+ languages, in your browser",
      "desc_he": "דיבור חי לטקסט ב-70+ שפות, בדפדפן שלך",
-     "likes": 112,
+     "likes": 113,
      "link": "https://huggingface.co/spaces/mrfakename/tinyasr"
     },
     {
@@ -2601,7 +2601,7 @@ window.DB.generated = {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 129,
+     "likes": 130,
      "link": "https://huggingface.co/spaces/Zenx122/Krea2T-Revamped"
     },
     {
@@ -2615,21 +2615,21 @@ window.DB.generated = {
      "title": "Viggle Turbo for Qwen-Image-2.1",
      "desc_en": "6-step Qwen-Image-2.1, T2I + editing, vs-base comparison",
      "desc_he": "6 שלבים Qwen-Image-2.1, T2I + עריכה, השוואה מול בסיס",
-     "likes": 520,
+     "likes": 521,
      "link": "https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo"
     },
     {
      "title": "AI Study Guide Maker",
      "desc_en": "AI Study Guide Maker for notes, PDFs and lectures.",
      "desc_he": "AI Study Guide Maker להערות, קובצי PDF והרצאות.",
-     "likes": 216,
+     "likes": 217,
      "link": "https://huggingface.co/spaces/Lynote/ai-study-guide-maker"
     },
     {
      "title": "ActionMeshV2",
      "desc_en": "Generate animated meshes from video",
      "desc_he": "יצירת רשתות מונפשות מסרטון",
-     "likes": 194,
+     "likes": 195,
      "link": "https://huggingface.co/spaces/facebook/ActionMeshV2"
     },
     {
@@ -2642,8 +2642,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T22:17:57+00:00",
-  "fetched_at": "2027-01-01T22:17:57+00:00"
+  "checked_at": "2027-01-01T23:17:20+00:00",
+  "fetched_at": "2027-01-01T23:17:20+00:00"
  },
  "abroad": {
   "data": {
@@ -2984,8 +2984,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2027-01-01T22:17:55+00:00",
-  "fetched_at": "2027-01-01T22:17:55+00:00"
+  "checked_at": "2027-01-01T23:17:18+00:00",
+  "fetched_at": "2027-01-01T23:17:18+00:00"
  },
  "idf": {
   "data": [
@@ -3016,58 +3016,58 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T22:17:56+00:00",
-  "fetched_at": "2027-01-01T22:17:56+00:00"
+  "checked_at": "2027-01-01T23:17:18+00:00",
+  "fetched_at": "2027-01-01T23:17:18+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2027-01-01T20:59:00+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "newest": "2027-01-01T23:02:00+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2027-01-01T12:38:00+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2027-01-01T14:00:00+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2027-01-01T18:18:00+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2027-01-01T22:54:00+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2027-01-01T19:12:00+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
     "newest": "2027-01-01T21:54:00+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2027-01-01T07:30:49+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3079,7 +3079,7 @@ window.DB.generated = {
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-29T15:00:00+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3091,23 +3091,23 @@ window.DB.generated = {
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2027-01-01T19:30:23+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2027-01-01T17:12:27+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-31T06:15:00+00:00",
-    "seen_at": "2027-01-01T22:17:57+00:00",
+    "seen_at": "2027-01-01T23:17:21+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2027-01-01T22:17:57+00:00"
+  "checked_at": "2027-01-01T23:17:21+00:00"
  },
  "health_news": {
   "data": [
@@ -3263,7 +3263,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T22:17:56+00:00",
-  "fetched_at": "2027-01-01T22:17:56+00:00"
+  "checked_at": "2027-01-01T23:17:19+00:00",
+  "fetched_at": "2027-01-01T23:17:19+00:00"
  }
 };
