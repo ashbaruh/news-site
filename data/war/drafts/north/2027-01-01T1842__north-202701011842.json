@@ -1,0 +1,423 @@
+{
+ "status": "draft",
+ "received_sha256_12": "c015101397f4",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 4,
+   "verified": 1,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2027-01-01T18:42:31+00:00",
+  "window": {
+   "from": "2026-12-31T18:42:31+00:00",
+   "to": "2027-01-01T18:42:31+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202701011842"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת בפעילות קרקעית ישראלית מתחדשת בדרום סוריה לצד תקיפות אוויריות וארטילריות נמשכות בדרום לבנון, במקביל לתחילת פינויו המדורג של כוח יוניפי\"ל. במקביל, המתיחות הפנים-לבנונית מגיעה לנקודת רתיחה עם עימותים אלימים והשלכת רימונים בביירות בין תומכי חיזבאללה לכוחות הביטחון המקומיים על רקע ניסיונות הממשלה להגביל את פעילות הארגון ולהעמיד לדין את פעיליו. תמונת המצב משקפת לחץ צבאי ישראלי מקביל בסוריה ובלבנון אל מול משבר שלטוני חמור המערער את היציבות בתוך לבנון.",
+  "fronts": [
+   {
+    "name": "דרום סוריה (קוניטרה ודרעא)",
+    "status": "כניסת טנקים וירי צה\"ל לאזורי חיץ חקלאיים לצד הצהרות ישראליות השוללות נסיגה"
+   },
+   {
+    "name": "דרום לבנון",
+    "status": "תקיפות אוויריות, ארטילריה ופיצוץ רחפנים ישראליים במקביל לתחילת נסיגת כוח יוניפי\"ל"
+   },
+   {
+    "name": "החזית הפנים-לבנונית (ביירות)",
+    "status": "עימותים חמושים ופצועים רבים בין פעילי חיזבאללה לצבא ולכוחות הביטחון סביב איסור פעילות הנשק"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-01011842-01",
+    "title": "התקדמות טנקים וירי צה\"ל בדרום סוריה",
+    "summary": "טנקים של צה\"ל נכנסו לאזור ואדי אל-רקאד במחוז דרעא ולסביבת סכר אל-מנטרה בקוניטרה, וכוחות ישראליים ביצעו ירי לעבר שטחים חקלאיים ופאתי הכפר אל-מושייריפה.",
+    "axis": "דרום סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T14:58:25+00:00",
+    "last_update_at": "2027-01-01T16:47:45+00:00",
+    "what_is_not_verified": "היקף ההתקדמות המדויק ומידת השהייה של הכוחות בשטח אינם מאומתים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+      "published_at": "2027-01-01T16:47:45+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-open-fire-southern-syrias-quneitra",
+      "published_at": "2027-01-01T15:59:06+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-fire-toward-farmland-advance-with-tanks-in-southeastern-syria/4178143",
+      "published_at": "2027-01-01T14:58:25+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-01011842-02",
+    "title": "הצהרת ראש הממשלה על המשך הלחימה והכחשת נסיגה מסוריה",
+    "summary": "ראש ממשלת ישראל גדי איזנקוט הצהיר כי יעדי המלחמה טרם הושגו בחזיתות השונות והכחיש דיווחים על הסכמות לנסיגת כוחות מגבול סוריה.",
+    "axis": "ישראל - סוריה ולבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T12:30:20+00:00",
+    "last_update_at": "2027-01-01T16:17:44+00:00",
+    "what_is_not_verified": "קיומם של מגעים מדיניים חשאיים או הסכמות לנסיגה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-premier-says-war-remains-unfinished-objectives-unmet-on-multiple-fronts/4178196",
+      "published_at": "2027-01-01T16:17:44+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-open-fire-southern-syrias-quneitra",
+      "published_at": "2027-01-01T15:59:06+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2027/01/eisenkot-keeps-military-pressure-gaza-lebanon-eye-diplomacy",
+      "published_at": "2027-01-01T12:30:20+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-01011842-03",
+    "title": "תקיפות אוויריות, ארטילריה ופיצוץ רחפנים ישראליים בדרום לבנון",
+    "summary": "כוחות צה\"ל תקפו מהאוויר וביצעו ירי ארטילרי לעבר שורת כפרים ואזורים פתוחים בדרום לבנון, לצד פיצוץ מספר רחפני נפץ על גבי מבנים בעיירות קבריח'א ומיפדון.",
+    "axis": "דרום לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T13:59:05+00:00",
+    "last_update_at": "2027-01-01T15:55:15+00:00",
+    "what_is_not_verified": "מספר הנפגעים והיקף הנזק המלא במבנים שהותקפו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_d9ca6dd70321b9df",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-airstrikes-shelling-hit-southern-lebanon-on-new-year-s-day/4178182",
+      "published_at": "2027-01-01T15:55:15+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_d9ca6dd70321b9df",
+      "url": "https://english.almanar.com.lb/article/170717/",
+      "published_at": "2027-01-01T15:54:11+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_d468442eaac005aa",
+      "url": "https://english.almanar.com.lb/article/170642/",
+      "published_at": "2027-01-01T15:36:22+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_d9ca6dd70321b9df",
+      "url": "https://t.me/abualiexpress/136286",
+      "published_at": "2027-01-01T14:14:55+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_2f7441de537f3068",
+      "url": "https://english.almanar.com.lb/article/170607/",
+      "published_at": "2027-01-01T13:59:05+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "אל-מנצורי, לבנון",
+      "lat": 33.1737,
+      "lon": 35.2111
+     },
+     {
+      "name": "מיפדון, לבנון",
+      "lat": 33.3485,
+      "lon": 35.4772
+     },
+     {
+      "name": "קבריח'א, לבנון",
+      "lat": 33.2524,
+      "lon": 35.4663
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01011842-04",
+    "title": "עימותים אלימים בביירות בין תומכי חיזבאללה לצבא ולכוחות הביטחון הלבנוניים",
+    "summary": "הפגנות וחסימות צירים שיזם חיזבאללה בביירות ובסביבת נמל התעופה הידרדרו לעימותים חמושים והשלכת רימון יד לעבר כוחות הביטחון, שהביאו לפציעת עשרות אנשי ביטחון ומפגינים ולמותו של פעיל הארגון.",
+    "axis": "הזירה הפנים-לבנונית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T19:36:43+00:00",
+    "last_update_at": "2027-01-01T15:51:19+00:00",
+    "what_is_not_verified": "מספר הנפגעים הכולל בקרב המפגינים מעבר למספר אנשי הביטחון הפצועים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests",
+      "published_at": "2027-01-01T15:51:19+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+      "published_at": "2027-01-01T14:47:35+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2027/01/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests",
+      "published_at": "2027-01-01T12:46:27+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/lebanese-army-says-24-security-personnel-injured-during-protests-in-beirut/4178020",
+      "published_at": "2027-01-01T12:24:49+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136270",
+      "published_at": "2027-01-01T09:54:09+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50905",
+      "published_at": "2026-12-31T19:39:12+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136245",
+      "published_at": "2026-12-31T19:36:43+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01011842-05",
+    "title": "הפגנות מחאה של חיזבאללה בדרום לבנון נגד ממשלת לבנון",
+    "summary": "הנהגת אזור ג'בל עאמל בחיזבאללה ארגנה עצרות מחאה תחת הכותרת יום שישי של זעם מול מסגדים במספר עיירות בדרום לבנון, במחאה על החלטות הממשלה והתעלמותה מהפעולות הישראליות.",
+    "axis": "דרום לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T17:49:07+00:00",
+    "last_update_at": "2027-01-01T17:49:07+00:00",
+    "what_is_not_verified": "היקף המשתתפים המדויק בהפגנות בעיירות השונות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_49b308a30411a340",
+      "url": "https://english.almanar.com.lb/article/170777/",
+      "published_at": "2027-01-01T17:49:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זיבקין, לבנון",
+      "lat": 33.1644,
+      "lon": 35.2665
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01011842-06",
+    "title": "תחילת צמצום ונסיגת כוח יוניפי\"ל מדרום לבנון",
+    "summary": "כוח שמירת השלום של האו\"ם יוניפי\"ל הודיע על פתיחת תהליך מדורג להפחתת כוחותיו ויציאה מדרום לבנון בעקבות סיום המנדט שלו, תהליך שצפוי להסתיים עד סוף שנת 2027.",
+    "axis": "דרום לבנון",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T09:28:48+00:00",
+    "last_update_at": "2027-01-01T16:07:28+00:00",
+    "what_is_not_verified": "אופן העברת השליטה הביטחונית בפועל לצבא לבנון לאורך כל שלבי הנסיגה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/170727/",
+      "published_at": "2027-01-01T16:07:28+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/un-peacekeeping-force-in-southern-lebanon-begins-troop-drawdown-withdrawal-/4178175",
+      "published_at": "2027-01-01T15:47:41+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-peacekeepers-begin-withdrawing-southern-lebanon-after-nearly-50-years",
+      "published_at": "2027-01-01T15:04:43+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+      "published_at": "2027-01-01T09:28:48+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספר ההרוגים והפצועים המלא מקרב פעילי חיזבאללה בעימותים בביירות",
+   "מידת עומק התקדמות הטנקים הישראליים בתוך שטח סוריה והקמת עמדות קבועות",
+   "פרטי המנגנון המעשי לפירוק נשק של ארגונים חמושים והטמעתם בצבא"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.378,
+    "unit": "ILS",
+    "change_pct": 1.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "המשך הלחימה עד להשגת היעדים המלאים בחזיתות השונות",
+     "שלילת כל הסכמה על נסיגת כוחות צה\"ל מגבול סוריה"
+    ],
+    "inferred": [
+     "שמירה על אזור חיץ ביטחוני בדרום לבנון ובדרום סוריה ומניעת התבססות מחודשת של גורמי אויב",
+     "הפעלת לחץ צבאי רציף לשם יצירת מנוף לפתרונות מדיניים עתידיים"
+    ],
+    "forecast": [
+     "המשך פעילות הסיכול והתקיפות הממוקדות מהאוויר והיבשה בדרום לבנון ובדרום סוריה"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "המשך מאבק והפגנות נגד החלטות ממשלת לבנון הפוגעות בארגון ובהתנגדות",
+     "גינוי שתיקת הרשויות הלבנוניות מול התקיפות וההפרות של צה\"ל בדרום"
+    ],
+    "inferred": [
+     "בלימת הניסיונות של ממשלת לבנון להגביל את ארסנל הנשק והפעילות הצבאית של הארגון",
+     "הפגנת כוח ברחובות ביירות ובדרום כדי להרתיע את מנגנוני הביטחון של המדינה"
+    ],
+    "forecast": [
+     "החרפת החיכוך הישיר מול צבא לבנון ומחאות אלימות סביב מוקדי שלטון ותחבורה"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון וצבא לבנון",
+    "declared": [
+     "החלת מונופול של המדינה על החזקת נשק וקבלת החלטות ביטחוניות",
+     "מניעת תקיפות על אנשי ביטחון והעמדה לדין של פעילי הברחת חומרי נפץ"
+    ],
+    "inferred": [
+     "חיזוק המשילות המדינתית וסמכות הצבא בדרום לבנון עם תחילת עזיבת כוחות האו\"ם",
+     "מניעת גרירת לבנון להמשך הלחימה האזורית באמצעות הגבלת פעילות חיזבאללה"
+    ],
+    "forecast": [
+     "התגברות האתגר הביטחוני באכיפת החוק מול התנגדות עממית וחמושה של תומכי חיזבאללה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+    "accessed_at": "2027-01-01T18:42:31+00:00"
+   },
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/170727/",
+    "accessed_at": "2027-01-01T18:42:31+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2027/01/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests",
+    "accessed_at": "2027-01-01T18:42:31+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/un-peacekeeping-force-in-southern-lebanon-begins-troop-drawdown-withdrawal-/4178175",
+    "accessed_at": "2027-01-01T18:42:31+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+    "accessed_at": "2027-01-01T18:42:31+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-peacekeepers-begin-withdrawing-southern-lebanon-after-nearly-50-years",
+    "accessed_at": "2027-01-01T18:42:31+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests",
+    "accessed_at": "2027-01-01T18:42:31+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136245",
+    "accessed_at": "2027-01-01T18:42:31+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50905",
+    "accessed_at": "2027-01-01T18:42:31+00:00"
+   }
+  ]
+ }
+}

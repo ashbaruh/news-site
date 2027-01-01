@@ -1,0 +1,331 @@
+{
+ "status": "draft",
+ "received_sha256_12": "b385b1ab7942",
+ "preview": {
+  "events": 6,
+  "levels": {
+   "shared_root": 2,
+   "initial": 3,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2027-01-01T18:41:06+00:00",
+  "window": {
+   "from": "2026-12-31T18:41:06+00:00",
+   "to": "2027-01-01T18:41:06+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202701011841"
+  },
+  "summary": "הלחימה במחוז תעז שבתימן מסלימה סביב מצור חות'י ממושך, ירי צלפים והפגזות לעבר יעדים עירוניים ומסגדים, מול מתקפת נגד של כוחות צבא תימן ברכסי ההרים המשקיפים על העיר. במקביל, כוחות הקואליציה ממשיכים לסכל איומים ימיים ואוויריים חות'יים, הכוללים שיגור טילי שיוט, כטב\"מים וסירות נפץ. ממשלת תימן מנסה לפגוע בלכידות שורות החות'ים באמצעות חידוש הצעות חנינה כללית ללוחמים עורקים.",
+  "fronts": [
+   {
+    "name": "חזית מחוז תעז ורכסי ההרים הסמוכים",
+    "status": "פעילה ומתלקחת, כוללת מצור חות'י, ירי צלפים ופגזים, ומתקפת נגד ממשלתית"
+   },
+   {
+    "name": "הזירה הימית והאווירית (הקואליציה מול החות'ים)",
+    "status": "פעילה עם שיגורי טילים, כטב\"מים וסירות נפץ ויירוטם על ידי הקואליציה"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-01011841-01",
+    "title": "הפגזת מסגדים בעיר תעז במהלך תפילת יום שישי",
+    "summary": "החות'ים מואשמים בהפגזת שלושה מסגדים בעיר תעז במהלך תפילת יום שישי, פגיעה שגרמה לפציעת 19 אזרחים ולנפגעים נוספים.",
+    "axis": "תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T09:16:45+00:00",
+    "last_update_at": "2027-01-01T18:19:04+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק נע בדיווחים בין 19 פצועים לעשרות נפגעים, והחות'ים לא אישרו את ביצוע הירי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_9c5d96b7b5f6029c",
+      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "published_at": "2027-01-01T18:19:04+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_9c5d96b7b5f6029c",
+      "url": "https://www.sabanew.net/viewstory/158732",
+      "published_at": "2027-01-01T17:30:31+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_9c5d96b7b5f6029c",
+      "url": "https://www.sabanew.net/viewstory/158727",
+      "published_at": "2027-01-01T14:46:40+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_9c5d96b7b5f6029c",
+      "url": "https://www.sabanew.net/viewstory/158725",
+      "published_at": "2027-01-01T14:21:17+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_9c5d96b7b5f6029c",
+      "url": "https://www.sabanew.net/viewstory/158720",
+      "published_at": "2027-01-01T13:34:26+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_9c5d96b7b5f6029c",
+      "url": "https://www.newarab.com/news/israel-kills-20-gaza-iran-host-six-way-talks-avert-war",
+      "published_at": "2027-01-01T09:16:45+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-01011841-02",
+    "title": "מתקפת נגד של צבא תימן בהרי משרעה וחדנאן בתעז",
+    "summary": "צבא תימן הודיע כי פתח במתקפת נגד באזורי משרעה וחדנאן שברכס ההרים המשקיף על העיר תעז.",
+    "axis": "תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T18:19:04+00:00",
+    "last_update_at": "2027-01-01T18:19:04+00:00",
+    "what_is_not_verified": "תוצאות מתקפת הנגד והיקף השליטה בשטח אינם מאומתים בדיווחים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_66aa21fa7c127ca6",
+      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "published_at": "2027-01-01T18:19:04+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-01011841-03",
+    "title": "יירוט טיל שיוט, כלי טיס בלתי מאוישים וסירת נפץ ששוגרו על ידי החות'ים",
+    "summary": "כוחות הקואליציה הודיעו על יירוט והשמדה של טיל שיוט, שני כלי טיס בלתי מאוישים וסירת נפץ ששוגרו על ידי המיליציה החות'ית.",
+    "axis": "זירת תימן והים האדום",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T21:01:55+00:00",
+    "last_update_at": "2026-12-31T21:01:55+00:00",
+    "what_is_not_verified": "המיקום המדויק של השיגור והיירוט, כמו גם זהות המטרות המיועדות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_8f94300e58c63df8",
+      "url": "https://www.sabanew.net/viewstory/158702",
+      "published_at": "2026-12-31T21:01:55+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-01011841-04",
+    "title": "חידוש קריאת ממשלת תימן לחנינה ללוחמים חות'ים שיערקו",
+    "summary": "הכוחות המזוינים של ממשלת תימן חידשו את קריאתם ללוחמים בשורות החות'ים לנצל צו חנינה כללי ולערוק, ברקע הלחימה במחוז תעז.",
+    "axis": "פוליטי / צבאי תימן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T21:08:37+00:00",
+    "last_update_at": "2026-12-31T23:58:09+00:00",
+    "what_is_not_verified": "היקף ההיענות בפועל לקריאות החנינה בקרב הלוחמים החות'ים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_093eb2c9dc32436b",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors",
+      "published_at": "2026-12-31T23:58:09+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "fh_093eb2c9dc32436b",
+      "url": "https://www.sabanew.net/viewstory/158703",
+      "published_at": "2026-12-31T21:08:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-01011841-05",
+    "title": "החרפת המצור והאיום הצלפים על תעז לאחר כיבוש פסגת הר אל-ערוס",
+    "summary": "התושבים בעיר תעז נתונים במצור מתמשך ותחת איום צליפה והפגזות, לאחר שהחות'ים השתלטו על פסגת הר אל-ערוס הסמוכה לעיר.",
+    "axis": "תעז",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T17:30:24+00:00",
+    "last_update_at": "2027-01-01T09:16:45+00:00",
+    "what_is_not_verified": "מידת התקדמות הכוחות החות'ים מפסגת ההר לתוך מרכז העיר.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israel-kills-20-gaza-iran-host-six-way-talks-avert-war",
+      "published_at": "2027-01-01T09:16:45+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemen-taiz-residents-tormented-fear-snipers",
+      "published_at": "2026-12-31T17:30:24+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-01011841-06",
+    "title": "דרישת מזכ\"ל האו\"ם לשחרור עובדי סיוע המוחזקים בידי החות'ים",
+    "summary": "מזכ\"ל האו\"ם דרש שחרור מיידי של אנשי צוות של האו\"ם ועובדים הומניטריים המוחזקים במעצר על ידי המיליציה החות'ית.",
+    "axis": "דיפלומטי / הומניטרי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T21:57:37+00:00",
+    "last_update_at": "2026-12-31T21:57:37+00:00",
+    "what_is_not_verified": "מספר העצורים המדויק, תנאי החזקתם ומיקומם.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158704",
+      "published_at": "2026-12-31T21:57:37+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספר הנפגעים הכולל בהפגזת המסגדים בתעז",
+   "מיקום השיגור והיעד של טיל השיוט, הכטב\"מים וסירת הנפץ שיורטו על ידי הקואליציה",
+   "מספר עובדי האו\"ם והסיוע המוחזקים במעצר אצל החות'ים",
+   "מספר הלוחמים החות'ים שנענו לקריאות החנינה של הממשלה"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.378,
+    "unit": "ILS",
+    "change_pct": 1.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ממשלת תימן והצבא הממשלתי",
+    "declared": [
+     "הענקת חנינה כללית ללוחמים שיתנתקו משורות החות'ים",
+     "בלימת הפעילות של המיליציה ואיחוד השורות נגדה"
+    ],
+    "inferred": [
+     "הסרת המצור מעל העיר תעז והחזרת השליטה ברכסים השולטים",
+     "ערעור שורות הלוחמים של החות'ים באמצעות עידוד עריקה"
+    ],
+    "forecast": [
+     "המשך פעולות התקפיות ברכסי ההרים סביב תעז לצמצום ירי הצלפים והפגזים"
+    ]
+   },
+   {
+    "actor": "תנועת החות'ים (אנצאר אללה)",
+    "declared": [],
+    "inferred": [
+     "הידוק המצור על תעז והשתלטות על עמדות שולטות ברכסים הסמוכים",
+     "הפעלת לחץ צבאי וימי באמצעות חימוש מגוון (טילים, כטב\"מים וסירות נפץ)"
+    ],
+    "forecast": [
+     "המשך ניסיונות הפגיעה והשיגור לעבר יעדי הקואליציה וצירי תנועה"
+    ]
+   },
+   {
+    "actor": "כוחות הקואליציה",
+    "declared": [
+     "יירוט וסיכול איומי טילים, כלי טיס בלתי מאוישים וסירות נפץ חות'יות"
+    ],
+    "inferred": [
+     "שמירה על חופש השיט והגנה מפני התקפות אסימטריות חות'יות"
+    ],
+    "forecast": [
+     "המשך פעילות הגנה אווירית וימית לסיכול אמצעי לחימה חות'יים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+    "accessed_at": "2027-01-01T18:41:06+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/yemen-taiz-residents-tormented-fear-snipers",
+    "accessed_at": "2027-01-01T18:41:06+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors",
+    "accessed_at": "2027-01-01T18:41:06+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/israel-kills-20-gaza-iran-host-six-way-talks-avert-war",
+    "accessed_at": "2027-01-01T18:41:06+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158704",
+    "accessed_at": "2027-01-01T18:41:06+00:00"
+   }
+  ]
+ }
+}

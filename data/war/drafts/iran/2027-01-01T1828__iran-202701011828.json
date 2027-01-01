@@ -1,0 +1,504 @@
+{
+ "status": "draft",
+ "received_sha256_12": "afd59d78d3ea",
+ "preview": {
+  "events": 8,
+  "levels": {
+   "shared_root": 5,
+   "assessment": 1,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2027-01-01T18:28:24+00:00",
+  "window": {
+   "from": "2026-12-31T18:28:24+00:00",
+   "to": "2027-01-01T18:28:24+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202701011828"
+  },
+  "summary": "העימות בין איראן לבין ארה\"ב וישראל מתאפיין ברמת דריכות שיא, על רקע מצור ימי אמריקני על יצוא הנפט של טהרן ואיומים לפעולה צבאית נוספת במצר הורמוז. במקביל להכנות והצהרות תקיפות מצד ישראל ומשמרות המהפכה, טוענת ארה\"ב כי אין פעולה מיידית על הפרק ואיראן מנסה לקדם מגעים דיפלומטיים מול מדינות האזור. המתיחות מתבטאת בפינוי דיפלומטים מערביים מטהרן ובטענות לפגיעה בכלי שיט בנתיבי השיט המרכזיים.",
+  "fronts": [
+   {
+    "name": "מצר הורמוז והמפרץ הפרסי",
+    "status": "מתיחות גבוהה עקב מצור ימי אמריקני ודיווחים על פגיעה במכליות נפט"
+   },
+   {
+    "name": "הזירה המדינית-ביטחונית מול ישראל וארה\"ב",
+    "status": "כוננות שיא לתקיפה לצד חילופי איומים והכחשות הדדיות על מהלכים מיידיים"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-01011828-01",
+    "title": "פינוי סגל השגרירות הבריטית מטהרן עקב המצב הביטחוני",
+    "summary": "בריטניה החליטה על פינוי זמני של עובדי הנציגות שלה מטהרן בעקבות החמרת הנסיבות הביטחוניות, והודיעה כי הפעילות נמשכת במתכונת מרוחקת.",
+    "axis": "ישראל-ארה\"ב מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T17:28:55+00:00",
+    "last_update_at": "2027-01-01T17:50:21+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191732",
+      "published_at": "2027-01-01T17:50:21+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95578",
+      "published_at": "2027-01-01T17:38:03+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/ry3gmdbzxe",
+      "published_at": "2027-01-01T17:36:00+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136293",
+      "published_at": "2027-01-01T17:28:55+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01011828-02",
+    "title": "שיחות והיערכות בישראל ובארה\"ב לאפשרות של חידוש פעולות צבאיות מול איראן",
+    "summary": "הנשיא טראמפ קיים שיחה עם ראש הממשלה איזנקוט ודן עם יועציו באפשרות לתקיפה; בישראל נשמרת רמת כוננות גבוהה תוך הבהרה כי לא תפעל באופן עצמאי.",
+    "axis": "ישראל-ארה\"ב מול איראן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T03:57:59+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T03:57:59+00:00",
+    "last_update_at": "2027-01-01T18:09:10+00:00",
+    "what_is_not_verified": "האם התקבלה החלטה סופית על פעולה בארה\"ב",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95579",
+      "published_at": "2027-01-01T18:09:10+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191732",
+      "published_at": "2027-01-01T17:50:21+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/ry3gmdbzxe",
+      "published_at": "2027-01-01T17:36:00+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/bkxkb7rmme",
+      "published_at": "2027-01-01T13:00:40+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/politics/article/22190522",
+      "published_at": "2027-01-01T12:58:47+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383968948",
+      "published_at": "2027-01-01T03:57:59+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-01011828-03",
+    "title": "התרסקות מסוק צבאי איראני במחוז יאזד",
+    "summary": "כלי טיס צבאי מסוג מסוק התרסק באזור יאזד שבאיראן.",
+    "axis": "ישראל-ארה\"ב מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T17:41:04+00:00",
+    "last_update_at": "2027-01-01T17:41:04+00:00",
+    "what_is_not_verified": "סיבת ההתרסקות ומספר הנפגעים אינם מפורטים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50921",
+      "published_at": "2027-01-01T17:41:04+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "יאזד, איראן",
+      "lat": 31.9052,
+      "lon": 54.3701
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01011828-04",
+    "title": "הצהרות טראמפ על היעדר תקיפה מיידית לצד גינוי התנהלות איראן",
+    "summary": "נשיא ארצות הברית טען בפני עיתונאים כי שום פעולה צבאית אינה מיידית, אך ביקר את פעולותיה של איראן באזור.",
+    "axis": "ישראל-ארה\"ב מול איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T02:05:53+00:00",
+    "last_update_at": "2027-01-01T17:26:05+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks",
+      "published_at": "2027-01-01T17:26:05+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136258",
+      "published_at": "2027-01-01T07:21:46+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks",
+      "published_at": "2027-01-01T03:46:33+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95571",
+      "published_at": "2027-01-01T02:05:53+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פאלם ביץ', פלורידה, ארצות הברית",
+      "lat": 26.628,
+      "lon": -80.4494
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01011828-05",
+    "title": "אזהרות הדדיות בין בכירי ממשל איראניים לארצות הברית",
+    "summary": "שר החוץ האיראני ובכירי משמרות המהפכה הכריזו על מוכנות מוחלטת למלחמה, טענו לכישלון צבאי של היריב והזהירו מפני מהלכים אמריקניים.",
+    "axis": "ישראל-ארה\"ב מול איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T07:31:23+00:00",
+    "last_update_at": "2027-01-01T17:26:05+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks",
+      "published_at": "2027-01-01T17:26:05+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86365336/IRGC-chief-Enemy-counting-on-undermining-social-economic-resilience",
+      "published_at": "2027-01-01T14:27:27+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-chief-says-enemy-counting-irans-economic-collapse-after-military",
+      "published_at": "2027-01-01T14:03:42+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
+      "published_at": "2027-01-01T11:10:42+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136259",
+      "published_at": "2027-01-01T07:31:23+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-01011828-06",
+    "title": "דיווחים על פגיעה במכליות נפט במצר הורמוז ומצור ימי אמריקני",
+    "summary": "משמרות המהפכה טענו ששתי מכליות נפגעו ממוקשים ימיים באזור מצר הורמוז, על רקע סגר ימי אמריקני הפוגע ביצוא הנפט של איראן.",
+    "axis": "ישראל-ארה\"ב מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T17:05:15+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T17:05:15+00:00",
+    "last_update_at": "2027-01-01T14:54:22+00:00",
+    "what_is_not_verified": "עצם הפגיעה במכליות ממוקשים מבוסס על טענת משמרות המהפכה בלבד ולא אומת באופן עצמאי",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202701017142",
+      "published_at": "2027-01-01T14:54:22+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/news/iranian-press-review-tehran-sanctions-oil-exports-gulf",
+      "published_at": "2027-01-01T11:21:45+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
+      "published_at": "2027-01-01T11:10:42+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "published_at": "2026-12-31T17:05:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01011828-07",
+    "title": "איראן מקדמת כינוס אזורי דיפלומטי בטהרן",
+    "summary": "משרד החוץ של איראן הודיע על כוונה לארח ועידה אזורית בטהרן בהשתתפות שרי חוץ של מדינות האזור ובהן מצרים וסעודיה.",
+    "axis": "ישראל-ארה\"ב מול איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T23:29:15+00:00",
+    "last_update_at": "2027-01-01T13:52:07+00:00",
+    "what_is_not_verified": "קיומה בפועל של הוועידה והגעת כלל הנציגים טרם התממשו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_irna",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://en.irna.ir/news/86365314/Egyptian-FM-to-visit-Tehran-to-discuss-bilateral-ties-regional",
+      "published_at": "2027-01-01T13:52:07+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+      "published_at": "2027-01-01T13:20:02+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees",
+      "published_at": "2026-12-31T23:29:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01011828-08",
+    "title": "הכחשות הדדיות של ארה\"ב ואיראן בדבר תקיפות בדרום המדינה",
+    "summary": "הצדדים האמריקני והאיראני הכחישו טענות שהועלו בערוצים זרים על אודות תקיפות שהתרחשו בדרום איראן.",
+    "axis": "ישראל-ארה\"ב מול איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T00:34:07+00:00",
+    "last_update_at": "2027-01-01T00:34:07+00:00",
+    "what_is_not_verified": "האם התרחשו תקיפות כלשהן בפועל בדרום איראן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50911",
+      "published_at": "2027-01-01T00:34:07+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענת משמרות המהפכה בדבר פגיעת מוקשים ימיים בשתי מכליות במצר הורמוז",
+   "דיווחים על תקיפות שאירעו לכאורה בדרום איראן, אשר הוכחשו בידי שני הצדדים",
+   "אותנטיות הסרטון המציג פגיעת כטב\"ם במטוס בקרה אמריקני בסעודיה במרץ 2026",
+   "קבלת החלטה סופית על ידי נשיא ארה\"ב בדבר חידוש המתקפות הצבאיות"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.378,
+    "unit": "ILS",
+    "change_pct": 1.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ארה\"ב",
+    "declared": [
+     "אין תוכנית לפעולה צבאית מיידית נגד איראן",
+     "גינוי המשך הפעולות האיראניות הבלתי הולמות באזור"
+    ],
+    "inferred": [
+     "הפעלת לחץ כלכלי ומצור ימי שיאלץ את איראן להתפשר בנושא הגרעין",
+     "שימור חופש הפעולה הצבאי בטרם חילופי הרוב בקונגרס"
+    ],
+    "forecast": [
+     "המשך ריכוז כוחות ימיים במפרץ הפרסי לשמירה על אפשרות תקיפה",
+     "הימנעות ממתקפה רחבה אם איראן תפגין גמישות במגעים מדיניים"
+    ]
+   },
+   {
+    "actor": "איראן",
+    "declared": [
+     "מוכנות מלאה למלחמה והתרעה כי ליריב לא תהיה המילה האחרונה",
+     "כינוס פסגה דיפלומטית עם מדינות אזוריות",
+     "הסטת יצוא הנפט למוצרי דלק מזוקקים ומציאת שווקים חלופיים"
+    ],
+    "inferred": [
+     "יצירת איום על תנועת המכליות במצר הורמוז כדי לשבור את המצור הימי",
+     "שימוש בערוצים מדיניים אזוריים לעקיפת הבידוד והסנקציות"
+    ],
+    "forecast": [
+     "המשך פעולות עקיפות לשיבוש השיט במידה והסנקציות יימשכו",
+     "ניסיון לתמרן מול מדינות שכנות כדי להקל על הלחץ הכלכלי"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "קבלת החלטות המבוססות על האינטרס הלאומי ארוך הטווח",
+     "הכרה בכך שמטרות המלחמה טרם הושגו בזירות השונות"
+    ],
+    "inferred": [
+     "הימנעות מפעולה צבאית עצמאית נגד איראן ללא גיבוי והובלה אמריקנית",
+     "היערכות להצטרפות או לתגובה במקרה של עימות ישיר בין ארה\"ב לאיראן"
+    ],
+    "forecast": [
+     "שמירה על כוננות ודריכות מבצעית גבוהה בתיאום צמוד עם וושינגטון"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202701017142",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86365314/Egyptian-FM-to-visit-Tehran-to-discuss-bilateral-ties-regional",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136259",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50911",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95571",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383968948",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/bkxkb7rmme",
+    "accessed_at": "2027-01-01T18:28:24+00:00"
+   }
+  ]
+ }
+}

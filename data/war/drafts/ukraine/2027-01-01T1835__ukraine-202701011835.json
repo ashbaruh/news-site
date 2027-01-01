@@ -1,0 +1,446 @@
+{
+ "status": "draft",
+ "received_sha256_12": "2fe6e208bb18",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 4,
+   "initial": 4,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2027-01-01T18:35:07+00:00",
+  "window": {
+   "from": "2026-12-31T18:35:07+00:00",
+   "to": "2027-01-01T18:35:07+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202701011835"
+  },
+  "summary": "הפסקת האש הזמנית לציון השנה החדשה מתאפיינת בדיווחים על אלפי הפרות הדדיות, תקיפות כטב\"מים ופגיעות באזרחים לאורך קווי המגע. למרות מאמצי תיווך נקודתיים סביב חילופי שבויים, קווי החזית נותרו סטטיים ברובם והצדדים אינם צפויים להיכנס למשא ומתן מדיני כולל בטווח הקרוב. במקביל, אוקראינה ממשיכה לגייס תמיכה ביטחונית וכלכלית מאירופה ופועלת להרחבת הסנקציות על אספקת האנרגיה הרוסית.",
+  "fronts": [
+   {
+    "name": "חזית מחוז דונצק",
+    "status": "לחימה פעילה, תקיפות רחפנים ופגיעות באזרחים במקביל להפרות הפסקת האש"
+   },
+   {
+    "name": "גבול מחוזות בלגורוד, קורסק ובריאנסק",
+    "status": "יירוטי רחפנים ותקיפות ארטילריות מוגבלות מעבר לגבול"
+   },
+   {
+    "name": "מרחב קו המגע הכללי",
+    "status": "קיפאון טריטוריאלי כמעט מלא לאורך שנת 2026 לצד חילופי אש והסתערויות מקומיות"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-01011835-01",
+    "title": "הפרות הדדיות ופגיעות באזרחים במהלך הפסקת האש של השנה החדשה",
+    "summary": "הפסקת אש זמנית של יומיים סביב השנה החדשה לוותה בהאשמות הדדיות על אלפי הפרות, כאשר אוקראינה דיווחה על לפחות שישה אזרחים הרוגים ועשרות פצועים מתקיפות רחפנים והפגזות, בעוד רוסיה דיווחה על יירוט כטב\"מים ופגיעות בשטחה.",
+    "axis": "חזית המגע וגבול רוסיה-אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T20:15:31+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T20:15:31+00:00",
+    "last_update_at": "2027-01-01T16:07:02+00:00",
+    "what_is_not_verified": "היקף ההפרות המדויק שכל צד מייחס ליריבו, ונסיבות הפגיעה המלאות בשני הצדדים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+      "published_at": "2027-01-01T16:07:02+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+      "published_at": "2027-01-01T13:26:36+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/",
+      "published_at": "2027-01-01T09:48:54+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+      "published_at": "2027-01-01T01:10:10+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50908",
+      "published_at": "2026-12-31T21:30:06+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T20:15:31+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בלגורוד, רוסיה",
+      "lat": 50.5956,
+      "lon": 36.5873
+     },
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01011835-02",
+    "title": "תקיפת רחפן קטלנית על רכב בסלוביאנסק",
+    "summary": "רחפן קרב פגע ברכב אזרחי בסלוביאנסק שבמחוז דונצק, פגיעה שגרמה למותו של אדם אחד ולפציעתן של שתי נשים.",
+    "axis": "מחוז דונצק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T08:10:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T17:15:00+00:00",
+    "last_update_at": "2027-01-01T17:15:00+00:00",
+    "what_is_not_verified": "אין אימות עצמאי מעבר להודעת משרד התובע המחוזי האוקראיני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070379/",
+      "published_at": "2027-01-01T17:15:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סלוביאנסק, אוקראינה",
+      "lat": 48.8523,
+      "lon": 37.6058
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01011835-03",
+    "title": "התחייבות נורווגית לסיוע ביטחוני נרחב לאוקראינה לשנת 2027",
+    "summary": "נורווגיה תעביר סיוע צבאי וביטחוני בסך 7 מיליארד אירו לאוקראינה במהלך שנת 2027, בעת שהיא נוטלת את ראשות הארגון לביטחון ולשיתוף פעולה באירופה.",
+    "axis": "סיוע צבאי ודיפלומטיה בינלאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T17:58:00+00:00",
+    "last_update_at": "2027-01-01T18:10:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4201032-norway-to-allocate-eur-7b-for-ukraines-defense-this-year-zelensky.html",
+      "published_at": "2027-01-01T18:10:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070388/",
+      "published_at": "2027-01-01T17:58:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-01011835-04",
+    "title": "פולין הגישה מחאה רשמית לרוסיה בעקבות חדירת כטב\"ם לשטחה",
+    "summary": "משרד החוץ הפולני העביר למוסקבה איגרת מחאה בליווי תצלומים, המאששים לטענתו כי כלי הטיס שחדר למרחב האווירי הפולני והתרסק בסוף דצמבר היה כטב\"ם תקיפה רוסי.",
+    "axis": "זירה דיפלומטית וביטחון אזורי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T15:57:00+00:00",
+    "last_update_at": "2027-01-01T15:57:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070371/",
+      "published_at": "2027-01-01T15:57:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הרובישוב, פולין",
+      "lat": 50.8068,
+      "lon": 23.8863
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01011835-05",
+    "title": "כניסת איסור האיחוד האירופי על גז טבעי נוזלי מרוסיה לתוקף",
+    "summary": "האיחוד האירופי החל ביישום איסור רשמי על יבוא גז טבעי נוזלי מרוסיה, במטרה לצמצם את התלות האנרגטית ולבלום לחץ כלכלי רוסי.",
+    "axis": "סנקציות וכלכלה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T08:47:27+00:00",
+    "last_update_at": "2027-01-01T08:47:27+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/",
+      "published_at": "2027-01-01T08:47:27+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-01011835-06",
+    "title": "הערכות להמשך הלחימה והיעדר סיכוי למו\"מ משמעותי בחודשים הקרובים",
+    "summary": "הערכות מודיעין ומנהיגים אירופים גורסות כי הלחימה תימשך ללא פריצת דרך מדינית עד לאביב 2027 לפחות, כשקווי החזית נותרו כמעט ללא תזוזה טריטוריאלית משמעותית במהלך שנת 2026.",
+    "axis": "משא ומתן והערכת המערכה",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T01:10:10+00:00",
+    "last_update_at": "2027-01-01T15:37:00+00:00",
+    "what_is_not_verified": "כוונותיו המבצעיות והאסטרטגיות המדויקות של פוטין להמשך עונת החורף",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4201002-stubb-sees-no-prospect-of-russiaukraine-war-ending-soon.html",
+      "published_at": "2027-01-01T15:37:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4200990-putin-unlikely-to-enter-talks-to-end-ukraine-war-before-spring-2027-isw.html",
+      "published_at": "2027-01-01T14:30:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070366/",
+      "published_at": "2027-01-01T14:13:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+      "published_at": "2027-01-01T01:10:10+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-01011835-07",
+    "title": "שיחות בתיווך ארצות הברית בנוגע לחילופי שבויים",
+    "summary": "שליח נשיאותי מיוחד מארצות הברית ציין כי מתנהלים מגעים מול רוסיה ואוקראינה להוצאה לפועל של סבבי חילופי שבויים נוספים ולמציאת מכנה משותף דיפלומטי.",
+    "axis": "משא ומתן וסוגיות הומניטריות",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T20:15:31+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T20:15:31+00:00",
+    "last_update_at": "2027-01-01T04:34:01+00:00",
+    "what_is_not_verified": "פרטי המתווה ומספר השבויים המיועדים לשחרור",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2244011",
+      "published_at": "2027-01-01T04:34:01+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T20:15:31+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-01011835-08",
+    "title": "מעצר עובדת בית קפה בחשד לניסיון הרעלת חיילים אוקראינים",
+    "summary": "שירות הביטחון של אוקראינה עצר בריסטה שעל פי החשד גויסה על ידי גורמים רוסיים במטרה להחדיר חומר רעיל למשקאות של לובשי מדים.",
+    "axis": "ביטחון פנים וסיכול ריגול באוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T13:47:52+00:00",
+    "last_update_at": "2027-01-01T13:47:52+00:00",
+    "what_is_not_verified": "אימות ראיות המשפט מעבר להודעת הרשת של שירות הביטחון האוקראיני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_sbu",
+      "url": "https://kyivindependent.com/sbu-arrests-barista-allegedly-recruited-by-russia-to-poison-ukrainian-soldiers-coffee/",
+      "published_at": "2027-01-01T13:47:52+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-01011835-09",
+    "title": "שיחות אוקראיניות מול ליטא ודנמרק לקידום הצטרפות לאיחוד האירופי ופיתוח הגנה אווירית",
+    "summary": "קייב פתחה במגעים רשמיים מול ליטא עם כניסתה לנשיאות מועצת האיחוד האירופי במטרה להאיץ את תהליך ההצטרפות, ותיאמה עם דנמרק פיתוח מערכת הגנה מטילים.",
+    "axis": "זירה מדינית וסיוע צבאי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T15:22:00+00:00",
+    "last_update_at": "2027-01-01T17:23:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4201027-ukraine-to-be-among-lithuanias-priorities-during-its-eu-presidency-zelensky.html",
+      "published_at": "2027-01-01T17:23:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070376/",
+      "published_at": "2027-01-01T17:03:00+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-polytics/4201021-zelensky-discusses-development-of-freyja-antiballistic-missile-system-with-frederiksen.html",
+      "published_at": "2027-01-01T16:56:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070369/",
+      "published_at": "2027-01-01T15:22:00+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "מספרי הנפגעים וההפרות המדויקים שנמסרו על ידי המטות הצבאיים של רוסיה ואוקראינה",
+   "טענות תחקיר עיתונאי על מעורבות כוחות מודיעין אוקראיניים בלחימה או פגיעה באזרחים בסודאן",
+   "טענות השלטונות המקומיים בדונצק בנוגע להיקף הילדים שנפגעו",
+   "קיומו של קשר ישיר בין פיצוץ רימון או שריפות דירה בקייב לבין הלחימה בחזית"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0585,
+    "unit": "USD",
+    "change_pct": -0.11,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "התקדמות מואצת בתהליך ההצטרפות לאיחוד האירופי וסגירת פרקי משא ומתן",
+     "הידוק הסנקציות המערביות נגד המערכת הכלכלית המממנת את המלחמה של רוסיה",
+     "השגת סיוע צבאי, מטוסי קרב ומערכות הגנה אווירית מתקדמות"
+    ],
+    "inferred": [
+     "הישענות מלאה על מדינות המערב כדי לפצות על פערי חימוש ושחיקה בחזית",
+     "שימור קווי ההגנה הקיימים ומניעת הישגים טריטוריאליים מרוסיה במהלך החורף"
+    ],
+    "forecast": [
+     "המשך בלימת מתקפות רוסיות תוך לחץ דיפלומטי מתמיד להזרמת תקציבים ונשק מאירופה"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "המשך ביצוע משימות המבצע הצבאי המיוחד עד להשגת יעדיו",
+     "שמירה על ביטחון המדינה והגנה על עמדותיה מול כוחות אוקראינה"
+    ],
+    "inferred": [
+     "שחיקת ההתנגדות והחוסן האזרחי-צבאי של אוקראינה באמצעות מתקפות כטב\"מים והפגזות בחורף",
+     "דחיית כל משא ומתן מדיני מהותי עד לשיפור העמדות בשטח לקראת האביב"
+    ],
+    "forecast": [
+     "המשך הפעלת לחץ צבאי מקומי לאורך קווי המגע ושימוש נרחב בכטב\"מים תוקפים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2027-01-01T18:35:07+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+    "accessed_at": "2027-01-01T18:35:07+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/sbu-arrests-barista-allegedly-recruited-by-russia-to-poison-ukrainian-soldiers-coffee/",
+    "accessed_at": "2027-01-01T18:35:07+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+    "accessed_at": "2027-01-01T18:35:07+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070369/",
+    "accessed_at": "2027-01-01T18:35:07+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2244011",
+    "accessed_at": "2027-01-01T18:35:07+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50908",
+    "accessed_at": "2027-01-01T18:35:07+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4201021-zelensky-discusses-development-of-freyja-antiballistic-missile-system-with-frederiksen.html",
+    "accessed_at": "2027-01-01T18:35:07+00:00"
+   }
+  ]
+ }
+}
