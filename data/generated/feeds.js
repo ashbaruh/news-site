@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2027-01-01T23:17:11+00:00",
-  "fetched_at": "2027-01-01T23:17:11+00:00"
+  "checked_at": "2027-01-01T23:51:30+00:00",
+  "fetched_at": "2027-01-01T23:51:30+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T23:17:20+00:00",
-  "fetched_at": "2027-01-01T23:17:20+00:00"
+  "checked_at": "2027-01-01T23:51:40+00:00",
+  "fetched_at": "2027-01-01T23:51:40+00:00"
  },
  "av_en": {
   "data": [
@@ -79,25 +79,35 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T23:17:21+00:00",
-  "fetched_at": "2027-01-01T23:17:21+00:00"
+  "checked_at": "2027-01-01T23:51:41+00:00",
+  "fetched_at": "2027-01-01T23:51:41+00:00"
  },
- "generated_at": "2027-01-01T23:17:21+00:00",
+ "generated_at": "2027-01-01T23:51:41+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "התרעות ברחבי הארץ הופעלו בעקבות תקיפה אמריקאית-ישראלית באיראן",
+     "title": "ירי מאיראן לרחבי הארץ; טראמפ: \"צריך לעקור את הסרטן\"",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569957",
-     "date": "2027-01-01T23:02:00+00:00"
+     "date": "2027-01-01T23:42:00+00:00"
     },
     {
-     "title": "האם סוכן אישי יציל אותנו מדמנציה? הדור החדש של מחקרי אלצהיימר",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569885",
-     "date": "2027-01-01T18:00:00+00:00"
+     "title": "פיקוד העורף: מדיניות התגוננות מחמירה ברחבי הארץ עד יום א' ב-20:00",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569986",
+     "date": "2027-01-01T23:33:00+00:00"
     }
    ],
    "market": [
+    {
+     "title": "כבר לא מד\"ב: השנה שבה שלוש מדינות יפעילו מוניות מעופפות",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569572",
+     "date": "2027-01-01T17:00:00+00:00"
+    },
+    {
+     "title": "כך מנסים במטא לבלוע את ספרי העולם בהשקעה של מיליארד דולר",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001569683",
+     "date": "2027-01-01T16:32:00+00:00"
+    },
     {
      "title": "19 במרץ 2027: יום הדין האמיתי של טראמפ. תרשמו",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569546",
@@ -212,22 +222,12 @@ window.DB.generated = {
      "title": "חשד בישראל: הפירצה בסין שמאפשרת לאיראן לעקוף סנקציות",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569693",
      "date": "2026-12-31T03:29:00+00:00"
-    },
-    {
-     "title": "וול סטריט ננעלה בירידות; הפד מאותת על העלאות ריבית נוספות",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569598",
-     "date": "2026-12-30T21:05:00+00:00"
-    },
-    {
-     "title": "הבורסה שזינקה בכמעט 100% וזו שאיבדה 40%: השנה המשוגעת בשווקים בעולם",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001569710",
-     "date": "2026-12-30T19:01:00+00:00"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T23:17:12+00:00",
-  "fetched_at": "2027-01-01T23:17:12+00:00"
+  "checked_at": "2027-01-01T23:51:32+00:00",
+  "fetched_at": "2027-01-01T23:51:32+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T23:17:13+00:00",
-  "fetched_at": "2027-01-01T23:17:13+00:00"
+  "checked_at": "2027-01-01T23:51:32+00:00",
+  "fetched_at": "2027-01-01T23:51:32+00:00"
  },
  "tv": {
   "data": [
@@ -2334,7 +2334,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2027-01-01T23:17:15+00:00",
+  "checked_at": "2027-01-01T23:51:34+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2556,24 +2556,30 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T23:17:15+00:00",
-  "fetched_at": "2027-01-01T23:17:15+00:00"
+  "checked_at": "2027-01-01T23:51:34+00:00",
+  "fetched_at": "2027-01-01T23:51:34+00:00"
  },
  "ai": {
   "data": {
-   "news": [],
-   "candidates": 0,
+   "news": [
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/claude-desktop-sift-chat-titles/",
+     "date": "2026-12-31T15:39:31+00:00",
+     "launch": false,
+     "title": "לא שוב! חוקר גילה עוד כלי מעקב בקלוד"
+    }
+   ],
+   "candidates": 7,
    "failed_sources": [
-    "Anthropic",
-    "Google DeepMind",
-    "גיקטיים"
+    "Anthropic"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 1787,
+     "likes": 1788,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
@@ -2587,7 +2593,7 @@ window.DB.generated = {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 1211,
+     "likes": 1212,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
@@ -2608,7 +2614,7 @@ window.DB.generated = {
      "title": "QIE-2511 Rapid-AIO LoRAs Fast (Experimental)",
      "desc_en": "Demo of the Collection of Qwen Image Edit LoRAs",
      "desc_he": "הדגמה של אוסף ה-Qwen Image Edit LoRAs",
-     "likes": 175,
+     "likes": 177,
      "link": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental"
     },
     {
@@ -2642,8 +2648,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T23:17:20+00:00",
-  "fetched_at": "2027-01-01T23:17:20+00:00"
+  "checked_at": "2027-01-01T23:51:40+00:00",
+  "fetched_at": "2027-01-01T23:51:40+00:00"
  },
  "abroad": {
   "data": {
@@ -2984,8 +2990,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2027-01-01T23:17:18+00:00",
-  "fetched_at": "2027-01-01T23:17:18+00:00"
+  "checked_at": "2027-01-01T23:51:36+00:00",
+  "fetched_at": "2027-01-01T23:51:36+00:00"
  },
  "idf": {
   "data": [
@@ -3016,98 +3022,98 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T23:17:18+00:00",
-  "fetched_at": "2027-01-01T23:17:18+00:00"
+  "checked_at": "2027-01-01T23:51:37+00:00",
+  "fetched_at": "2027-01-01T23:51:37+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2027-01-01T23:02:00+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "newest": "2027-01-01T23:42:00+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2027-01-01T12:38:00+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2027-01-01T14:00:00+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "newest": "2027-01-01T17:00:00+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2027-01-01T18:18:00+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
     "newest": "2027-01-01T22:54:00+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2027-01-01T19:12:00+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2027-01-01T21:54:00+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "newest": "2027-01-01T23:21:00+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2027-01-01T07:30:49+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-27T14:50:31+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-29T15:00:00+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
     "newest": "2027-01-01T12:31:17+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2027-01-01T19:30:23+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2027-01-01T17:12:27+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-31T06:15:00+00:00",
-    "seen_at": "2027-01-01T23:17:21+00:00",
+    "seen_at": "2027-01-01T23:51:41+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2027-01-01T23:17:21+00:00"
+  "checked_at": "2027-01-01T23:51:41+00:00"
  },
  "health_news": {
   "data": [
@@ -3263,7 +3269,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T23:17:19+00:00",
-  "fetched_at": "2027-01-01T23:17:19+00:00"
+  "checked_at": "2027-01-01T23:51:37+00:00",
+  "fetched_at": "2027-01-01T23:51:37+00:00"
  }
 };
