@@ -1,0 +1,512 @@
+{
+ "status": "draft",
+ "received_sha256_12": "69fb04568d5b",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "shared_root": 7,
+   "initial": 1,
+   "verified": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2027-01-01T00:45:44+00:00",
+  "window": {
+   "from": "2026-12-31T00:45:44+00:00",
+   "to": "2027-01-01T00:45:44+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202701010045"
+  },
+  "summary": "המלחמה בין רוסיה לאוקראינה נמשכת תוך יישום חלקי של הפוגת אש בת 48 שעות לרגל השנה החדשה, שסוכמה בתיווך אמריקני. לצד ביצוע עסקת חילופי שבויים גדולה של 350 איש מכל צד, הצדדים מדווחים על הפרות הדדיות ועימותים מתמשכים לאורך קווי המגע. בעורף, תקיפות רוסיות על תשתיות חשמל הובילו לשיבושים נרחבים באספקת האנרגיה ברחבי אוקראינה, במקביל לתקיפה קטלנית שיוחסה לאוקראינה בעיר לבגוב שבמחוז קורסק.",
+  "fronts": [
+   {
+    "name": "ציר פוקרובסק",
+    "status": "לחימה עצימה ועימותים ישירים בין כוחות קרקעיים למרות הפסקת האש"
+   },
+   {
+    "name": "מחוז דניפרופטרובסק",
+    "status": "אוקראינה טוענת להדיפת כוחות רוסיים במסגרת פעולות התקפיות"
+   },
+   {
+    "name": "מחוז קורסק",
+    "status": "פגיעות אוויריות ואבדות בקרב אזרחים ביישוב לבגוב"
+   },
+   {
+    "name": "עורף אוקראינה (קייב, זפורוז'יה, חרקוב)",
+    "status": "מתקפות טילים וכלי טיס בלתי מאוישים על תשתיות חשמל וערים"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-01010045-01",
+    "title": "הפסקת אש בת יומיים לשנה החדשה נכנסה לתוקף לצד חילופי האשמות על הפרות",
+    "summary": "הפוגה של 48 שעות לרגל השנה החדשה החלה בין רוסיה לאוקראינה, תחת ניטור של פיקוד אירופה של צבא ארצות הברית. שני הצדדים דיווחו על הפרות, כאשר אוקראינה טענה לאלפי תקיפות והפגזות מצד רוסיה שגרמו לנפגעים, ורוסיה טענה מנגד להפרות אוקראיניות.",
+    "axis": "כללי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T23:01:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T01:08:01+00:00",
+    "last_update_at": "2026-12-31T22:45:18+00:00",
+    "what_is_not_verified": "היקף ההפרות המדויק ומידת השמירה של הצדדים על הפסקת האש שנויים במחלוקת בין הצדדים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "published_at": "2026-12-31T22:45:18+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50908",
+      "published_at": "2026-12-31T21:30:06+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4200821-war-update-96-combat-clashes-recorded-despite-ceasefire-most-on-pokrovsk-axis-general-staff.html",
+      "published_at": "2026-12-31T20:45:25+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T20:15:31+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070293/",
+      "published_at": "2026-12-31T18:37:00+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city",
+      "published_at": "2026-12-31T16:34:09+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+      "published_at": "2026-12-31T01:08:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "חרקוב, אוקראינה",
+      "lat": 49.9923,
+      "lon": 36.231
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01010045-02",
+    "title": "עסקת חילופי שבויים גדולה בין רוסיה לאוקראינה",
+    "summary": "רוסיה ואוקראינה ביצעו עסקת חילופי שבויים שבה שוחררו מאות אנשי צבא משני הצדדים, כאשר משרד ההגנה הרוסי אישר חילוף של 350 חיילים מכל צד.",
+    "axis": "כללי",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T01:08:01+00:00",
+    "last_update_at": "2026-12-31T23:29:00+00:00",
+    "what_is_not_verified": "המספר הכולל של השבויים שהוחלפו לאורך כל המבצע לפי הצהרות שונות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4200532-presumed-missing-for-nearly-two-years-ukrainian-soldier-returns-from-russian-captivity.html",
+      "published_at": "2026-12-31T23:29:00+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/r1xbm9xgqx",
+      "published_at": "2026-12-31T20:56:46+00:00"
+     },
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4200806-ukraine-conducts-largest-pow-swap-in-its-history-budanov.html",
+      "published_at": "2026-12-31T18:58:49+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/defense/2243961",
+      "published_at": "2026-12-31T15:58:42+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+      "published_at": "2026-12-31T01:08:01+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז מוסקבה, רוסיה",
+      "lat": 55.8858,
+      "lon": 37.4562
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01010045-03",
+    "title": "פגיעה קטלנית בעיר לבגוב במחוז קורסק שברוסיה",
+    "summary": "מתקפה אוקראינית על העיר לבגוב במחוז קורסק גרמה להרג של עשרות בני אדם ולפציעת עשרות נוספים ערב הפסקת האש.",
+    "axis": "מחוז קורסק",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T11:01:14+00:00",
+    "last_update_at": "2026-12-31T16:34:09+00:00",
+    "what_is_not_verified": "מספר ההרוגים המדויק (דיווחים נעים בין 21 ל-23 הרוגים)",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city",
+      "published_at": "2026-12-31T16:34:09+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/emergencies/2243899",
+      "published_at": "2026-12-31T11:01:14+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לבגוב, רוסיה",
+      "lat": 51.6907,
+      "lon": 35.284
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01010045-04",
+    "title": "מתקפות רוסיות על תשתיות אנרגיה באוקראינה ערב כניסת ההפוגה",
+    "summary": "צבא רוסיה שיגר מטחי טילים וכטב\"מים לעבר מתקני אנרגיה בערים שונות באוקראינה, מה שהוביל להפסקות חשמל נרחבות בבירה ובמחוזות נוספים.",
+    "axis": "עורף אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T23:18:16+00:00",
+    "last_update_at": "2026-12-31T22:45:18+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "published_at": "2026-12-31T22:45:18+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070293/",
+      "published_at": "2026-12-31T18:37:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/ukrainians-endure-mass-power-outages-on-new-years-eve-after-russia-pounds-energy-infrastructure-ahead-of-ceasefire/",
+      "published_at": "2026-12-31T14:46:52+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+      "published_at": "2026-12-31T01:08:01+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "published_at": "2026-12-30T23:18:16+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     },
+     {
+      "name": "זפורוז'יה, אוקראינה",
+      "lat": 47.8508,
+      "lon": 35.1183
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01010045-05",
+    "title": "הנשיא זלנסקי פיטר את ולרי זלוז'ני מתפקיד השגריר בבריטניה",
+    "summary": "צו נשיאותי באוקראינה הורה על שחרורו של ולרי זלוז'ני מתפקידו כשגריר המדינה בבריטניה וכנציג בארגון הימאות הבינלאומי, בעקבות מכתב התפטרות שהגיש קודם לכן.",
+    "axis": "מדיני",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T17:13:00+00:00",
+    "last_update_at": "2026-12-31T22:09:09+00:00",
+    "what_is_not_verified": "המניעים להגשת ההתפטרות שנויים במחלוקת בין לשכת הנשיא ליועצת התקשורת של זלוז'ני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/zelensky-formally-dismisses-zaluzhnyi-from-uk-ambassador-post/",
+      "published_at": "2026-12-31T22:09:09+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://tass.com/world/2243971",
+      "published_at": "2026-12-31T17:40:52+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070283/",
+      "published_at": "2026-12-31T17:13:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01010045-06",
+    "title": "הנשיא זלנסקי פיטר את ראש לשכת החקירות הממלכתית",
+    "summary": "נשיא אוקראינה פיטר את מנהל לשכת החקירות הממלכתית, אולכסיי סוחצ'וב, עם סיום כהונתו בת חמש השנים.",
+    "axis": "פנים אוקראינה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T18:32:58+00:00",
+    "last_update_at": "2026-12-31T18:40:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4200800-zelensky-dismisses-sbi-director-sukachov.html",
+      "published_at": "2026-12-31T18:40:00+00:00"
+     },
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/zelensky-dismisses-head-of-state-investigation-bureau/",
+      "published_at": "2026-12-31T18:32:58+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "קייב, אוקראינה",
+      "lat": 50.45,
+      "lon": 30.5241
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01010045-07",
+    "title": "חילופי דברים סביב תנאי ביטחון עתידיים וגבולות נאט\"ו",
+    "summary": "שר החוץ האוקראיני הציג ארבעה עקרונות לערבויות ביטחון למדינתו, בעוד שרי החוץ של פולין ואוקראינה דחו את דרישת רוסיה להחזרת נאט\"ו לגבולות 1997 והציעו שרוסיה תיסוג משטחים כבושים או תחזיר את הנשק הגרעיני.",
+    "axis": "מדיני ומשא ומתן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T17:05:00+00:00",
+    "last_update_at": "2026-12-31T18:27:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070289/",
+      "published_at": "2026-12-31T18:27:00+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070281/",
+      "published_at": "2026-12-31T17:05:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-01010045-08",
+    "title": "שבדיה הודיעה על המשך תמיכה ביטחונית באוקראינה כולל מטוסי קרב",
+    "summary": "בשיחה בין ראש ממשלת שבדיה לנשיא אוקראינה, גינה הבכיר השבדי את המתקפות הרוסיות, והנשיא האוקראיני ציין כי מטוסי קרב מסוג גריפן ישולבו בהגנה על המדינה.",
+    "axis": "סיוע צבאי",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T18:10:00+00:00",
+    "last_update_at": "2026-12-31T18:10:00+00:00",
+    "what_is_not_verified": "מועד מסירת המטוסים וכמותם אינם מצוינים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070287/",
+      "published_at": "2026-12-31T18:10:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-01010045-09",
+    "title": "קרבות עזים בגזרת פוקרובסק למרות ההכרזה על הפוגה",
+    "summary": "המטה הכללי של צבא אוקראינה דיווח על עשרות עימותים קרביים מול כוחות רוסים לאורך החזית, כאשר הלחימה העיקרית התמקדה בציר פוקרובסק.",
+    "axis": "ציר פוקרובסק",
+    "claim_type": "data",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T20:45:25+00:00",
+    "last_update_at": "2026-12-31T20:45:25+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-ato/4200821-war-update-96-combat-clashes-recorded-despite-ceasefire-most-on-pokrovsk-axis-general-staff.html",
+      "published_at": "2026-12-31T20:45:25+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "המספר המדויק של הנפגעים בתקיפה בלבגוב (21 או 23 הרוגים)",
+   "היקף ההפרות המדויק של הפסקת האש שדווח על ידי אוקראינה (כ-3,940 מקרים)",
+   "דיווח על השתתפות כוחות מודיעין אוקראיניים בלחימה בסודאן לצד המורדים",
+   "טענות הצדדים בנוגע לשיעור ההקפדה על נצירת האש בחזיתות"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0585,
+    "unit": "USD",
+    "change_pct": -0.11,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "עמידה ביעדי 'המבצע הצבאי המיוחד' והגנה על המולדת כפי שהצהיר פוטין",
+     "דרישה לאי-התרחבות נאט\"ו וחזרת הברית לגבולות 1997 לפי שר החוץ לברוב",
+     "הקפדה על הפסקת האש הזמנית עם נכונות להגיב על הפרות"
+    ],
+    "inferred": [
+     "שחיקת כושר העמידה של העורף האוקראיני באמצעות פגיעה במערך החשמל והאנרגיה",
+     "המשך לחץ צבאי לכיבוש שטחים נוספים במזרח אוקראינה"
+    ],
+    "forecast": [
+     "חידוש מתקפות טילים וכטב\"מים בהיקף נרחב עם תום 48 שעות ההפוגה",
+     "המשך מאמצי התקדמות קרקעיים בציר פוקרובסק ובחזית המזרחית"
+    ]
+   },
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "השגת ערבויות ביטחון מחייבות מארצות הברית, הצבת כוחות אירופיים והצטרפות לאיחוד האירופי",
+     "נסיגת רוסיה מכל השטחים הכבושים באוקראינה ובגיאורגיה",
+     "החזרת כלל השבויים מהשבי הרוסי"
+    ],
+    "inferred": [
+     "חיזוק מערך ההגנה האווירית ושימור התשתיות הלאומיות מפני קריסה בחורף",
+     "שימור הלגיטימציה הבינלאומית והמשך קבלת אספקת נשק מערבי מתקדם כדוגמת מטוסי קרב"
+    ],
+    "forecast": [
+     "קליטה והפעלה של אמצעי לחימה מערביים חדשים בשמי המדינה לחיזוק ההגנה",
+     "המשך גיוס תמיכה דיפלומטית לכפיית ערבויות ביטחון עתידיות במו\"מ"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2027-01-01T00:45:44+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+    "accessed_at": "2027-01-01T00:45:44+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/zelensky-dismisses-head-of-state-investigation-bureau/",
+    "accessed_at": "2027-01-01T00:45:44+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city",
+    "accessed_at": "2027-01-01T00:45:44+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070287/",
+    "accessed_at": "2027-01-01T00:45:44+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/world/2243971",
+    "accessed_at": "2027-01-01T00:45:44+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50908",
+    "accessed_at": "2027-01-01T00:45:44+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-ato/4200821-war-update-96-combat-clashes-recorded-despite-ceasefire-most-on-pokrovsk-axis-general-staff.html",
+    "accessed_at": "2027-01-01T00:45:44+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/r1xbm9xgqx",
+    "accessed_at": "2027-01-01T00:45:44+00:00"
+   }
+  ]
+ }
+}

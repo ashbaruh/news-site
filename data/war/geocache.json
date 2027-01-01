@@ -156,6 +156,10 @@
 24.7358,
 54.6852
 ],
+"al udeid air base, qatar": [
+25.1173,
+51.3222
+],
 "al wazi'iyah, yemen": [
 13.174,
 43.7298
@@ -1139,6 +1143,7 @@
 33.4588,
 36.2388
 ],
+"dawhet al-hoss, lebanon": null,
 "dawhet el hoss, lebanon": null,
 "dbayeh, lebanon": [
 33.9388,
@@ -2721,6 +2726,10 @@
 39.3014,
 -76.5888
 ],
+"midi, yemen": [
+16.172,
+42.8786
+],
 "mifdoun, lebanon": null,
 "millerovo, russia": [
 48.9196,
@@ -2748,6 +2757,10 @@
 ],
 "morozov plant, russia": null,
 "moscow oblast, russia": null,
+"moscow region, russia": [
+55.8858,
+37.4562
+],
 "moscow, russia": [
 55.7505,
 37.6175
@@ -3050,6 +3063,7 @@
 32.722
 ],
 "oman": null,
+"oman coast, oman": null,
 "oman coastal waters, oman": null,
 "omsk, russia": [
 54.9914,

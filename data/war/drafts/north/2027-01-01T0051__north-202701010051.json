@@ -1,0 +1,444 @@
+{
+ "status": "draft",
+ "received_sha256_12": "3772a605ebd0",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "verified": 1,
+   "shared_root": 4
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2027-01-01T00:51:33+00:00",
+  "window": {
+   "from": "2026-12-31T00:51:33+00:00",
+   "to": "2027-01-01T00:51:33+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "north-202701010051"
+  },
+  "summary": "הגזרה הצפונית מתאפיינת בערעור יציבות כפול בלבנון ובדרום סוריה מול פעילות צבאית ומדינית מוגברת של ישראל וארצות הברית. בתוך לבנון מחריף העימות הפנימי בין חזבאללה לצבא ולממשלה סביב דרישות לפירוק הארגון מנשקו, במקביל לתקיפות ישראליות ולפקיעת מנדט יוניפי\"ל בדרום המדינה. בסוריה מפעיל צה\"ל אמצעי לחץ ופשיטות באזורי דרעא וקוניטרה, בעוד הממשל בדמשק מקיים תיאום ביטחוני עם הקואליציה הבינלאומית ובוחן היתכנות למשא ומתן להסדרי גבול.",
+  "fronts": [
+   {
+    "name": "דרום לבנון וגבול ישראל-לבנון",
+    "status": "מתיחות צבאית גבוהה עקב תקיפות צה\"ל וסיום מנדט כוח יוניפי\"ל שמתחיל בנסיגה"
+   },
+   {
+    "name": "פנים לבנון (ביירות והבקאע)",
+    "status": "הסלמה אלימה בין תומכי חזבאללה למוסדות השלטון וצבא לבנון, כולל חסימות צירים ונפגעים"
+   },
+   {
+    "name": "דרום סוריה (דרעא וקוניטרה)",
+    "status": "פעילות קרקעית, מעצרים וארטילריה של כוחות צה\"ל באזורי החיץ ומול יישובים סוריים"
+   },
+   {
+    "name": "הציר המדיני דמשק-וושינגטון-ירושלים",
+    "status": "מגעים ותיאומים ביטחוניים מול הקואליציה לצד גישושים להסדר גבול ונסיגה תמורת ביטחון"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-01010051-01",
+    "title": "הפגנות חסימות כבישים והשלכת רימון לעבר חיילי צבא לבנון בביירות",
+    "summary": "תומכי חזבאללה חסמו צירים מרכזיים ברחבי ביירות ובפרבריה במחאה על כוונות השלטונות לפרק את הארגון מנשקו והעברת תיק משאית חומרי נפץ למועצה המשפטית. במהלך ניסיונות לפתיחת צירים ברחוב בליס בשכונת אל-חמרא הושלך רימון יד לעבר כוחות צבא לבנון, וכתוצאה מכך נפצעו חיילים ונרשמו עימותים שכללו שימוש בזיקוקים והבערת צמיגים.",
+    "axis": "לבנון - פנים וחיזבאללה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T12:19:34+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T12:19:34+00:00",
+    "last_update_at": "2026-12-31T22:44:33+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק בקרב חיילי צבא לבנון שנוי במחלוקת: בחלק מהדיווחים נמסר על עשרה פצועים והרוג אחד, ובאחרים על לפחות שישה-עשר פצועים בהם שניים במצב אנוש.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "fh_2ef04347ed72e43c",
+      "url": "https://www.newarab.com/news/hezbollah-blocks-beirut-roads-grenade-injures-16-soldiers",
+      "published_at": "2026-12-31T22:44:33+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_2ef04347ed72e43c",
+      "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-beirut-s-southern-suburbs/4177549",
+      "published_at": "2026-12-31T22:02:47+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_2ef04347ed72e43c",
+      "url": "https://t.me/alexmehacarmel/50905",
+      "published_at": "2026-12-31T19:39:12+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_2ef04347ed72e43c",
+      "url": "https://t.me/abualiexpress/136245",
+      "published_at": "2026-12-31T19:36:43+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_2ef04347ed72e43c",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-roads-fresh-disarmament-protest",
+      "published_at": "2026-12-31T18:11:01+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_2ef04347ed72e43c",
+      "url": "https://english.almanar.com.lb/article/170277/",
+      "published_at": "2026-12-31T17:42:02+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_166fefa20cb49b54",
+      "url": "https://english.almanar.com.lb/article/170197/",
+      "published_at": "2026-12-31T12:19:34+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01010051-02",
+    "title": "פשיטה צבאית ותקיפות של כוחות ישראליים במחוז דרעא בדרום-מערב סוריה",
+    "summary": "כוחות צה\"ל ביצעו פשיטה וחיפושים בכפר עבדין שבמערב מחוז דרעא, תוך ירי מקלעים ממסוקים, שימוש ברחפנים וירי ארטילרי מטנקים לעבר ואדי א-רקאד בעקבות טענה לפתיחה באש על סיור ישראלי. אזרח אחד נפצע ושניים נוספו ונלקחו על ידי הכוחות. משרד החוץ של סוריה גינה את האירועים וטען לתקיפות גם בכפרים סיידא אל-ג'ולאן ומעריה.",
+    "axis": "סוריה - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T23:35:59+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-30T23:35:59+00:00",
+    "last_update_at": "2026-12-31T16:16:00+00:00",
+    "what_is_not_verified": "הטענה הישראלית שלפיה סיור צבאי ספג אש קודם לפשיטה לא אומתה על ידי מקור עצמאי.",
+    "is_new_in_window": false,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/israeli-forces-injure-civilian-abduct-two-others-syria",
+      "published_at": "2026-12-31T13:49:39+00:00"
+     },
+     {
+      "source_id": "src_dailysabah",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israeli-attacks-on-southern-syria-urges-pullout",
+      "published_at": "2026-12-31T16:16:00+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50889",
+      "published_at": "2026-12-30T23:35:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרעא, סוריה",
+      "lat": 32.6228,
+      "lon": 36.1068
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01010051-03",
+    "title": "פקיעת מנדט כוח יוניפי\"ל בדרום לבנון ותחילת נסיגתו",
+    "summary": "כוח האו\"ם הזמני בלבנון מסיים רשמית את משימתו שנמשכה ארבעים ושמונה שנים עם פקיעת המנדט שלו בסוף דצמבר 2026. הכוח, הכולל אלפי חיילים הפרוסים בעשרות מוצבים, יחל בתהליך נסיגה מדורג ומסודר שיימשך במהלך שנת 2027, על רקע חששות מריק ביטחוני באזור הגבול ומתיחות מתמשכת בין ישראל לחזבאללה.",
+    "axis": "לבנון - ישראל / כוחות בינלאומיים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T07:50:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T07:50:00+00:00",
+    "last_update_at": "2026-12-31T15:20:25+00:00",
+    "what_is_not_verified": "קיימים הבדלים בנתונים בין המקורות לגבי מצבת כוח האדם של יוניפי\"ל (כ-7,000 או למעלה מ-8,000 חיילים ואזרחים).",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50898",
+      "published_at": "2026-12-31T15:20:25+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/guterres-praises-un-force-lebanon-its-mandate-ends",
+      "published_at": "2026-12-31T11:30:23+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136211",
+      "published_at": "2026-12-31T09:42:39+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon",
+      "published_at": "2026-12-31T08:55:37+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383968787",
+      "published_at": "2026-12-31T08:36:07+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
+      "published_at": "2026-12-31T07:50:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרום לבנון, לבנון",
+      "lat": 33.2481,
+      "lon": 35.5119
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01010051-04",
+    "title": "תקיפות אוויריות וסיכולים של ישראל בלבנון",
+    "summary": "מטוסי קרב ישראליים תקפו יעדים בכפר תבנית שבדרום לבנון. במקביל, סיעת חזבאללה בפרלמנט הלבנוני פרסמה הודעה רשמית שבה מנתה שורת פעולות סיכול ותקיפה ישראליות, בהן חיסול המפקד הצבאי מוחמד עלי שרף בדירת מגורים בדוחת אל-חוס בפאתי ביירות, פגיעה באוטובוס נוסעים באזור אל-בדאווי שבצפון לבנון, ותקיפות ברכס א-שערא ובבקעת הלבנון.",
+    "axis": "לבנון - ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T07:47:56+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T07:47:56+00:00",
+    "last_update_at": "2026-12-31T16:19:02+00:00",
+    "what_is_not_verified": "נסיבות הפגיעה באוטובוס הנוסעים בצפון לבנון; צבא לבנון הכחיש הימצאות אמצעי לחימה בתוכו בעוד ישראל תקפה אותו.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_985397de2728457a",
+      "url": "https://english.almanar.com.lb/article/170267/",
+      "published_at": "2026-12-31T16:19:02+00:00"
+     },
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "fh_985397de2728457a",
+      "url": "https://english.almanar.com.lb/article/170242/",
+      "published_at": "2026-12-31T15:09:06+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "fh_985397de2728457a",
+      "url": "https://t.me/abualiexpress/136202",
+      "published_at": "2026-12-31T07:47:56+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "כפר תבנית, לבנון",
+      "lat": 33.3519,
+      "lon": 35.5186
+     },
+     {
+      "name": "אל-בדאווי, לבנון",
+      "lat": 34.4459,
+      "lon": 35.8673
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01010051-05",
+    "title": "מגעים מדיניים וביטחוניים בסוריה מול ארה\"ב וישראל",
+    "summary": "משלחת צבא סוריה בראשות תת-אלוף ענאד א-דרוויש נפגשה עם סגן מפקד כוח המשימה של הקואליציה הבינלאומית לתיאום המאבק בטרור. במקביל מופעלים מאמצים אמריקניים בהובלת טראמפ לקידום הסדר ביטחוני בין ישראל למשטר אחמד א-שרע בסוריה, תוך דיונים על אפשרות לנסיגה ישראלית חלקית או חזרה לקווי 1974 תמורת הסדרי ביטחון.",
+    "axis": "סוריה - מדיני וביטחוני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T11:24:32+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T11:24:32+00:00",
+    "last_update_at": "2026-12-31T21:43:01+00:00",
+    "what_is_not_verified": "הדיווחים שלפיהם ראש ממשלת ישראל איזנקוט הסכים לדון בנסיגה חלקית משטחים תמורת ביטחון מבוססים על הדלפות ממקורות אמריקניים ואינם מאושררים רשמית.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_605591a8154e091a",
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22188264",
+      "published_at": "2026-12-31T21:43:01+00:00"
+     },
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "fh_605591a8154e091a",
+      "url": "https://www.aa.com.tr/en/middle-east/syrian-army-us-led-coalition-delegation-discuss-coordinating-counterterrorism-efforts/4177539",
+      "published_at": "2026-12-31T21:35:25+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "fh_605591a8154e091a",
+      "url": "https://www.walla.co.il/news/military/383968841",
+      "published_at": "2026-12-31T11:24:32+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דמשק, סוריה",
+      "lat": 33.5131,
+      "lon": 36.3096
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מספר הפצועים וההרוגים המדויק מקרב חיילי צבא לבנון בהשלכת הרימון ברחוב בליס בביירות",
+   "הטענה הישראלית כי סיור צבאי הותקף באש לפני הפשיטה על הכפר עבדין בסוריה",
+   "נכונות ראש ממשלת ישראל איזנקוט לדון בנסיגה חלקית משטחי סוריה כפי שדווח ממקורות אמריקניים",
+   "הדיווח הלבנוני על מתן אור ירוק אמריקני למבצע קרקעי ישראלי בעומק לבנון",
+   "הטענה להימצאות או היעדרות אמל\"ח באוטובוס שהותקף על ידי ישראל בצפון לבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.378,
+    "unit": "ILS",
+    "change_pct": 1.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "חזבאללה",
+    "declared": [
+     "שמירה על נשק הארגון ומעמדו ככוח מגן מול ישראל",
+     "סיכול החלטות ממשלת לבנון לפריקת נשקו והעמדת אנשיו לדין",
+     "המשך המאבק הצבאי נגד תקיפות צה\"ל בלבנון"
+    ],
+    "inferred": [
+     "הפעלת כוח אזרחי ואלים ברחובות ביירות כדי להרתיע את צבא לבנון והממשלה מצעדי אכיפה",
+     "שימור חופש הפעולה וההתחמשות למרות פגיעות קשות בפיקודו הבכיר"
+    ],
+    "forecast": [
+     "החרפת העימותים מול כוחות הביטחון הלבנוניים אם תוגבר האכיפה סביב פירוק הנשק",
+     "ניסיונות להוציא לפועל תגובות ממוקדות נגד פעילות צה\"ל בדרום לבנון"
+    ]
+   },
+   {
+    "actor": "מדינת ישראל",
+    "declared": [
+     "שמירה על אזור חיץ וביטחון הגבול בצפון",
+     "מניעת התעצמות מחדש של חזבאללה בדרום לבנון",
+     "סיכול איומי טרור במרחב הגבול עם סוריה"
+    ],
+    "inferred": [
+     "ניצול ואקום ביטחוני עם יציאת יוניפי\"ל להגברת חופש הפעולה ההתקפי בדרום לבנון",
+     "הפעלת מנופי לחץ צבאיים על השלטון החדש בדמשק כדי לעצב הסדר גבול נוח ונסיגה מותנית בהסדרי ביטחון"
+    ],
+    "forecast": [
+     "המשך פשיטות מקומיות בדרעא וקוניטרה לסיכול התארגנויות חמושות",
+     "הרחבת התקיפות בעומק לבנון אם ייכשלו המאמצים המקומיים לריסון חזבאללה"
+    ]
+   },
+   {
+    "actor": "ממשלת סוריה (משטר אחמד א-שרע)",
+    "declared": [
+     "דרישה לנסיגת כל כוחות ישראל משטחי סוריה שנכבשו ופנייה למועצת הביטחון",
+     "המשך המאבק הבינלאומי בארגוני הטרור בשיתוף הקואליציה",
+     "שיקום הכלכלה והסרת מכסים על ציוד חקלאי ותעשייתי"
+    ],
+    "inferred": [
+     "שאיפה לקבלת לגיטימציה בינלאומית והסרת סנקציות באמצעות שיתוף פעולה עם ארצות הברית",
+     "רצון להשיג נסיגה ישראלית באמצעות משא ומתן בתיווך אמריקני תוך הימנעות מהסלמה צבאית רחבה"
+    ],
+    "forecast": [
+     "המשך תיאום ביטחוני מול כוחות הקואליציה נגד דאעש",
+     "בחינת ערוצי הידברות עקיפים עם ישראל דרך וושינגטון להסדרת הגבול"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון וצבא לבנון",
+    "declared": [
+     "ביסוס הריבונות הממלכתית ואיסור על נשיאת נשק ללא רישוי",
+     "הכחשת הימצאות אמצעי לחימה במטרות אזרחיות שהותקפו",
+     "מניעת מלחמת אזרחים ושמירה על הסדר הציבורי"
+    ],
+    "inferred": [
+     "ניסיון לתמרן בין לחץ אמריקני וישראלי לפירוק חזבאללה לבין החשש מהתלקחות פנימית כוללת",
+     "היערכות לפריסת כוחות בדרום לבנון עם השלמת נסיגת יוניפי\"ל"
+    ],
+    "forecast": [
+     "המשך חיכוך מוגבל עם מפגיני חזבאללה תוך הימנעות משימוש בכוח קטלני נרחב",
+     "קושי גובר בשליטה על הביטחון בדרום ללא סיוע או כוח חיץ בינלאומי"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/170242/",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/guterres-praises-un-force-lebanon-its-mandate-ends",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/syrian-army-us-led-coalition-delegation-discuss-coordinating-counterterrorism-efforts/4177539",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   },
+   {
+    "source_id": "src_dailysabah",
+    "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israeli-attacks-on-southern-syria-urges-pullout",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22188264",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-roads-fresh-disarmament-protest",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/israeli-forces-injure-civilian-abduct-two-others-syria",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136202",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50898",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383968841",
+    "accessed_at": "2027-01-01T00:51:33+00:00"
+   }
+  ]
+ }
+}

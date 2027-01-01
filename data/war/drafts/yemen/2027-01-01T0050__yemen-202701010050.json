@@ -1,0 +1,316 @@
+{
+ "status": "draft",
+ "received_sha256_12": "940ecd6017a9",
+ "preview": {
+  "events": 5,
+  "levels": {
+   "shared_root": 4,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2027-01-01T00:50:25+00:00",
+  "window": {
+   "from": "2026-12-31T00:50:25+00:00",
+   "to": "2027-01-01T00:50:25+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202701010050"
+  },
+  "summary": "הלחימה בין כוחות הממשלה התימנית והקואליציה לבין החות'ים מחריפה ביבשה ובים, כאשר החות'ים מעמיקים את המצור וההפגזות במחוז תעז לצד פיזור מוקשים ימיים נסחפים בדרום הים האדום. במקביל נרשמה הסלמה בעימות מול סעודיה שכללה שיגור טילים וכלי טיס בלתי מאוישים לעבר יעדים בריאד ובמערב הממלכה. כוחות הקואליציה וממשלת תימן פועלים ליירוט האיומים באוויר ובים, ומנסים לקדם עריקה משורות החות'ים באמצעות חידוש הצעת חנינה.",
+  "fronts": [
+   {
+    "name": "חזית מחוז תעז",
+    "status": "קרבות עזים, מצור מתמשך, ירי צלפים מהר אל-ערוס והפגזות ארטילריות על אזרחים"
+   },
+   {
+    "name": "חזית דרום הים האדום",
+    "status": "איום על נתיבי השיט באמצעות מוקשים ימיים נסחפים וסירות נפץ, ופעולות סיכול של הקואליציה"
+   },
+   {
+    "name": "חזית סעודיה - תימן",
+    "status": "שיגור טילי שיוט, טילים בליסטיים וכטב\"מים לעבר ריאד ומערב הממלכה לצד יירוטים של הקואליציה"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-01010050-01",
+    "title": "יירוט טיל שיוט, כלי טיס בלתי מאוישים וסירת נפץ ששוגרו על ידי החות'ים לעבר סעודיה והים האדום",
+    "summary": "הקואליציה בראשות סעודיה הודיעה כי יירטה והשמידה טיל שיוט וכלי טיס בלתי מאויש ששוגרו לכיוון אזור ריאד, כלי טיס בלתי מאויש נוסף לעבר מערב הממלכה, וכן סירת נפץ בלתי מאוישת במרחב דרום הים האדום. בנוסף דווח על איום ויירוט טיל שכוון לעבר מגדל מסחרי בריאד.",
+    "axis": "סעודיה - תימן / ים סוף",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T10:18:59+00:00",
+    "last_update_at": "2026-12-31T21:58:05+00:00",
+    "what_is_not_verified": "האם הטיל שיורט בריאד הוא טיל שיוט או טיל בליסטי כפי שנטען בדיווחים מקבילים, ומידת הדיוק של הפגיעות.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones",
+      "published_at": "2026-12-31T21:58:05+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158702",
+      "published_at": "2026-12-31T21:01:55+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-threaten-riyadh-tower-saudi-downs-missile",
+      "published_at": "2026-12-31T10:18:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ריאד, סעודיה",
+      "lat": 24.6389,
+      "lon": 46.716
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-01010050-02",
+    "title": "איתור ונטרול מוקשים ימיים בדרום הים האדום ובסמוך לחופי תימן",
+    "summary": "הקואליציה בהובלת סעודיה הודיעה על איתור והסרה של עשרים ושישה מוקשים ימיים נסחפים בדרום הים האדום, והאשימה את החות'ים בהנחתם בנתיבי שיט בינלאומיים. במקביל דיווח חיל הים התימני על מציאת ארבעה מוקשים ימיים שנסחפו לחוף באי ליד נמל מידי.",
+    "axis": "הים האדום ומצר באב אל-מנדב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T15:04:30+00:00",
+    "last_update_at": "2026-12-31T15:53:21+00:00",
+    "what_is_not_verified": "האם ארבעת המוקשים שאותרו ליד מידי נכללים במניין עשרים ושישה המוקשים של הקואליציה.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-accuses-houthis-deploying-mines-red-sea",
+      "published_at": "2026-12-31T15:53:21+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136233",
+      "published_at": "2026-12-31T15:40:22+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/yemens-houthis-mining-red-sea-saudi-led-coalition-says",
+      "published_at": "2026-12-31T15:04:30+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מידי, תימן",
+      "lat": 16.172,
+      "lon": 42.8786
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-01010050-03",
+    "title": "הסלמת הלחימה, ירי צלפים והפגזות במחוז ובעיר תעז",
+    "summary": "לחימה כבדה נמשכת במחוז תעז הנתון במצור חות'י, כולל ירי צלפים לאחר השתלטות החות'ים על פסגת הר אל-ערוס, הפגזות ארטילריות על כפרים ובתי אזרחים בנפת משרעה וחדנאן, ופגיעה באמבולנס ובאזרחים שהביאה לנפגעים רבים.",
+    "axis": "פנים תימן - תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T08:52:15+00:00",
+    "last_update_at": "2026-12-31T20:14:10+00:00",
+    "what_is_not_verified": "מספר הנפגעים המדויק בהפגזות בתעז עקב נתונים שונים בדיווחים השונים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158701",
+      "published_at": "2026-12-31T20:14:10+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemen-taiz-residents-tormented-fear-snipers",
+      "published_at": "2026-12-31T17:30:24+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158687",
+      "published_at": "2026-12-31T15:45:17+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158681",
+      "published_at": "2026-12-31T15:23:43+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/irans-araghchi-warns-any-us-attack-threatens-entire-region",
+      "published_at": "2026-12-31T08:52:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-01010050-04",
+    "title": "ממשלת תימן חידשה את הצעת החנינה לפעילי חות'ים שיערקו",
+    "summary": "כוחות צבא ממשלת תימן חידשו את קריאתם ללוחמים בשורות החות'ים לנצל צו נשיאותי בדבר חנינה כללית ולערוק, על רקע הקרבות המתמשכים במחוז תעז.",
+    "axis": "פנים תימן - המאבק השלטוני",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T21:08:37+00:00",
+    "last_update_at": "2026-12-31T23:58:09+00:00",
+    "what_is_not_verified": "מידת ההיענות בפועל לקריאת החנינה בקרב לוחמי החות'ים.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors",
+      "published_at": "2026-12-31T23:58:09+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158703",
+      "published_at": "2026-12-31T21:08:37+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-01010050-05",
+    "title": "דרישת מזכ\"ל האו\"ם לשחרור עובדי סיוע ואו\"ם המוחזקים בידי החות'ים",
+    "summary": "מזכ\"ל האו\"ם דרש את שחרורם המיידי של אנשי צוות האו\"ם ועובדים הומניטריים המוחזקים במעצר על ידי המיליציה החות'ית.",
+    "axis": "הזירה הבינלאומית מול החות'ים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T21:57:37+00:00",
+    "last_update_at": "2026-12-31T21:57:37+00:00",
+    "what_is_not_verified": "מספר העובדים המוחזקים, מיקומם המדויק ומצבם הבריאותי.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158704",
+      "published_at": "2026-12-31T21:57:37+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "סוג הטיל ששוגר לעבר מגדל אל-מג'דול בריאד (טיל בליסטי לעומת טיל שיוט).",
+   "מספר הנפגעים הכולל בהפגזות בתעז (דיווח על חמישה נפגעים לעומת דיווח על הרוג ומעל חמישים פצועים).",
+   "האם ארבעת המוקשים שנמצאו באי ליד נמל מידי נכללים בתוך עשרים ושישה המוקשים שנטרלה הקואליציה."
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.378,
+    "unit": "ILS",
+    "change_pct": 1.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים",
+    "declared": [
+     "הטלת מצור ימי על סעודיה ומניעת פריקה וטעינה בנמליה",
+     "הפעלת לחץ ממוקד על סמלים כלכליים ותשתיות בסעודיה כדוגמת מגדלי מסחר בריאד",
+     "סולידריות עם הפלסטינים ברצועת עזה"
+    ],
+    "inferred": [
+     "שבירת הקיפאון הצבאי בתימן והכרעת המערכה על העיר תעז",
+     "שיבוש חופש השיט הבינלאומי כדי להעלות את מחיר ההתערבות הזרה נגדם"
+    ],
+    "forecast": [
+     "המשך ניסיונות פגיעה ביעדים אזרחיים וכלכליים בעומק סעודיה",
+     "החרפת האיום על ספינות סוחר בים האדום באמצעות מיקוש וסירות נפץ"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה וממשלת תימן",
+    "declared": [
+     "הגנה על ביטחון השייט, נתיבי המסחר העולמיים ושרשראות האספקה",
+     "מתן חנינה כללית ללוחמים שיתנתקו משורות החות'ים"
+    ],
+    "inferred": [
+     "בלימת התקדמות החות'ים בתעז ומניעת נפילת מוקדים אסטרטגיים לידיהם",
+     "הרתעת החות'ים מתקיפות עומק בשטח סעודיה וערעור הלכידות הפנימית של כוחותיהם"
+    ],
+    "forecast": [
+     "הגברת פעילות חיל הים לטיהור מוקשים ימיים בדרום הים האדום",
+     "המשך יירוטים והתקפות אוויריות נגד מטרות חות'יות בתגובה לשיגורים"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/yemen-taiz-residents-tormented-fear-snipers",
+    "accessed_at": "2027-01-01T00:50:25+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors",
+    "accessed_at": "2027-01-01T00:50:25+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/irans-araghchi-warns-any-us-attack-threatens-entire-region",
+    "accessed_at": "2027-01-01T00:50:25+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158704",
+    "accessed_at": "2027-01-01T00:50:25+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136233",
+    "accessed_at": "2027-01-01T00:50:25+00:00"
+   }
+  ]
+ }
+}

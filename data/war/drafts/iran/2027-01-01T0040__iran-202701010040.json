@@ -1,0 +1,474 @@
+{
+ "status": "draft",
+ "received_sha256_12": "4d322392af4b",
+ "preview": {
+  "events": 7,
+  "levels": {
+   "shared_root": 3,
+   "verified": 1,
+   "assessment": 1,
+   "initial": 2
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2027-01-01T00:40:46+00:00",
+  "window": {
+   "from": "2026-12-31T00:40:46+00:00",
+   "to": "2027-01-01T00:40:46+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202701010040"
+  },
+  "summary": "המתיחות הביטחונית בין ארצות הברית וישראל לבין איראן מחריפה על רקע דיונים בוושינגטון על חידוש תקיפות צבאיות, תנועות של כלי טיס צבאיים ודיווחים על פיצוצים ופגיעות במכליות נפט במפרץ. טהרן משמיעה אזהרות חריפות מפני מלחמה כוללת ומקדמת במקביל מהלכים דיפלומטיים אזוריים, בעוד בישראל נערכים למגוון תרחישי עימות.",
+  "fronts": [
+   {
+    "name": "המפרץ הפרסי ומצר הורמוז",
+    "status": "הסלמה הכוללת פיצוצים במכליות נפט ודיווחים על פגיעות בכלי שיט"
+   },
+   {
+    "name": "החזית האווירית והגרעינית באיראן",
+    "status": "דריכות גבוהה לקראת אפשרות של תקיפות אמריקאיות וישראליות נגד יעדים צבאיים ואתרי גרעין"
+   },
+   {
+    "name": "הזירה הצבאית בישראל",
+    "status": "היערכות להצטרפות לתקיפה או לבלימת מתקפת מנע איראנית"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-01010040-01",
+    "title": "דיווחים על פיצוצים בדרום איראן והכחשות הדדיות",
+    "summary": "נשמעו דיווחים על פיצוצים בבנדר עבאס, באי קשם ובבושהר בסמוך לבסיס חיל אוויר ולשדה תעופה. איראן וארצות הברית הכחישו כי בוצעו תקיפות באזור.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T23:25:59+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T23:25:59+00:00",
+    "last_update_at": "2027-01-01T00:34:07+00:00",
+    "what_is_not_verified": "קיומן של תקיפות בפועל והגורם המדויק לפיצוצים אינם מאומתים עקב הכחשות רשמיות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50911",
+      "published_at": "2027-01-01T00:34:07+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1404527",
+      "published_at": "2027-01-01T00:17:25+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22188416",
+      "published_at": "2027-01-01T00:00:03+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1404524",
+      "published_at": "2026-12-31T23:55:28+00:00"
+     },
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1404523",
+      "published_at": "2026-12-31T23:25:59+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בנדר עבאס, איראן",
+      "lat": 27.1842,
+      "lon": 56.2893
+     },
+     {
+      "name": "האי קשם, איראן",
+      "lat": 26.7687,
+      "lon": 55.8477
+     },
+     {
+      "name": "בושהר, איראן",
+      "lat": 28.9311,
+      "lon": 50.8458
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01010040-02",
+    "title": "פגיעות במכליות נפט במצר הורמוז ומול חופי עומאן",
+    "summary": "סוכנות הידיעות האיראנית דיווחה על שש מכליות נפט שעלו באש במצר הורמוז עקב פיצוצים ופגיעת מוקשים ימיים, במקביל לדיווח על מכלית שנפגעה מטיל מול חופי עומאן.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T20:27:15+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T20:27:15+00:00",
+    "last_update_at": "2027-01-01T00:00:03+00:00",
+    "what_is_not_verified": "זהות הטיל שפגע במכלית מול עומאן ופרטי המכליות במצר הורמוז מבוססים על דיווחי צדדים בלבד",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "fh_88bda717bd9f3ee3",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22188416",
+      "published_at": "2027-01-01T00:00:03+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_88bda717bd9f3ee3",
+      "url": "https://en.irna.ir/news/86364921/Six-more-violating-tankers-suffer-explosions-catch-fire-in-Strait",
+      "published_at": "2026-12-31T20:27:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מצר הורמוז",
+      "lat": 26.4494,
+      "lon": 56.2028
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01010040-03",
+    "title": "העברת מטוסי תדלוק אמריקאיים",
+    "summary": "מטוסי תדלוק של חיל האוויר האמריקאי נחתו בישראל לאחר שעזבו את בסיס חיל האוויר אל-עודייד בקטר.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T19:19:39+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T19:19:39+00:00",
+    "last_update_at": "2027-01-01T00:17:25+00:00",
+    "what_is_not_verified": "היעד המדויק של כלל המטוסים וכוונת המהלך המבצעי אינם מאומתים באופן עצמאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1404527",
+      "published_at": "2027-01-01T00:17:25+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136244",
+      "published_at": "2026-12-31T19:19:39+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בסיס אל-עודייד, קטר",
+      "lat": 25.1173,
+      "lon": 51.3222
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01010040-04",
+    "title": "אזהרות איראניות מפני תקיפה ומוכנות למלחמה",
+    "summary": "בכירים באיראן, בהם שר החוץ ודובר הצבא, הצהירו כי איראן ערוכה למלחמה ותגיב באופן מידי, נרחב ובלתי מוגבל על כל תוקפנות מצד ארצות הברית או ישראל.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T11:43:09+00:00",
+    "last_update_at": "2027-01-01T00:16:17+00:00",
+    "what_is_not_verified": "היקף המוכנות הצבאית בפועל של הכוחות האיראניים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_c8c926017b24099f",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "published_at": "2027-01-01T00:16:17+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "fh_c8c926017b24099f",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+      "published_at": "2027-01-01T00:00:00+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_c8c926017b24099f",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-immediate-and-unlimited-response-any-aggression",
+      "published_at": "2026-12-31T20:38:01+00:00"
+     },
+     {
+      "source_id": "src_mee",
+      "source_root_id": "fh_bb1561e005dd90b0",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
+      "published_at": "2026-12-31T20:13:06+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_ada1859a33b437ac",
+      "url": "https://en.irna.ir/news/86364853/Army-spokesperson-Iran-will-not-tolerate-a-limited-war-any",
+      "published_at": "2026-12-31T18:11:20+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "fh_c8c926017b24099f",
+      "url": "https://www.walla.co.il/news/military/383968855",
+      "published_at": "2026-12-31T12:13:09+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_c8c926017b24099f",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "published_at": "2026-12-31T11:43:09+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01010040-05",
+    "title": "דיונים בארצות הברית על תקיפה באיראן",
+    "summary": "פורסמו דיווחים לפיהם נשיא ארה\"ב טראמפ קיים פגישות ביטחוניות לבחינת תקיפות צבאיות מחודשות נגד יעדים באיראן, כולל מתקני גרעין, לצד מגעים עם משלחת ישראלית.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-30T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2026-12-31T10:45:47+00:00",
+    "last_update_at": "2026-12-31T20:13:06+00:00",
+    "what_is_not_verified": "ההחלטה הסופית של הממשל האמריקני לגבי פתיחה במבצע צבאי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
+      "published_at": "2026-12-31T20:13:06+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "published_at": "2026-12-31T17:05:15+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T12:33:17+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-mulling-new-attacks-iran-axios-and-nyt",
+      "published_at": "2026-12-31T11:30:23+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2026/12/trumps-hands-israel-alert-poised-join-us-strikes-iran",
+      "published_at": "2026-12-31T10:45:47+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מאר-א-לאגו, פלורידה, ארצות הברית",
+      "lat": 26.677,
+      "lon": -80.0379
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01010040-06",
+    "title": "ניסוי מוצלח במערכת כיפת ברזל",
+    "summary": "משרד הביטחון וחברת רפאל השלימו ניסוי במערכת כיפת ברזל שדימה התמודדות עם רקטות, כלי טיס בלתי מאוישים וטילי שיוט על בסיס לקחי מלחמה.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T08:58:24+00:00",
+    "last_update_at": "2026-12-31T08:58:24+00:00",
+    "what_is_not_verified": "מיקום הניסוי המדויק אינו מצוין בדיווח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383968788",
+      "published_at": "2026-12-31T08:58:24+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-01010040-07",
+    "title": "איראן יוזמת כינוס אזורי בטהרן",
+    "summary": "דובר משרד החוץ של איראן הודיע על כוונה לארח פסגה אזורית בטהרן בהשתתפות שרי חוץ ממדינות האזור כגון מצרים וסעודיה.",
+    "axis": "ישראל-ארה\"ב-איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2026-12-31T23:29:15+00:00",
+    "last_update_at": "2026-12-31T23:29:15+00:00",
+    "what_is_not_verified": "השתתפותם בפועל של כלל שרי החוץ המוזכרים בעיתון הכוויתי",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees",
+      "published_at": "2026-12-31T23:29:15+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהרן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "דיווחים על תקיפות מהאוויר בדרום איראן הוכחשו בידי וושינגטון וטהרן",
+   "מקור הפיצוצים שנשמעו בבנדר עבאס, קשם ובושהר נותר ללא הסבר מאומת",
+   "זהות הגורם ששיגר טיל לעבר מכלית הנפט מול חופי עומאן",
+   "טענות בדבר כוונת כוחות מיוחדים לפעול קרקעית באזור הר המכוש",
+   "פרטי המידע המודיעיני הישראלי בנוגע להעברת כטב\"מים איראניים לקובה"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.378,
+    "unit": "ILS",
+    "change_pct": 1.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "איראן",
+    "declared": [
+     "הגנה תקיפה על המולדת ואחדות לאומית מול האויב",
+     "מתן תגובה מידית, כואבת ובלתי מוגבלת לכל פעולה צבאית",
+     "קיום פסגה דיפלומטית אזורית בטהרן לקידום יוזמות מדיניות"
+    ],
+    "inferred": [
+     "הרתעת ארצות הברית מחידוש הלחימה באמצעות איום בפגיעה בנתיבי הנפט ובבסיסים אזוריים",
+     "מזעור פגיעות מערכי ההגנה האווירית והמתקנים התת-קרקעיים"
+    ],
+    "forecast": [
+     "המשך אכיפה נוקשה ויירוט של תנועת כלי שיט במצר הורמוז",
+     "הפעלת לחץ מדיני על מדינות שכנות כדי למנוע שימוש במרחבן לתקיפה"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "הכחשה רשמית של ביצוע תקיפות בדרום איראן",
+     "מניעת השגת יכולות נשק בלתי קונבנציונלי על ידי איראן"
+    ],
+    "inferred": [
+     "הפעלת לחץ צבאי ופסיכולוגי כדי לאלץ את טהרן לחזור לשולחן המשא ומתן",
+     "היערכות לפגיעה בתשתיות הגרעין והטילים אם ייחצו קווים אדומים"
+    ],
+    "forecast": [
+     "שימור פריסה רחבה של נושאות מטוסים ומטוסי תדלוק במרחב",
+     "המשך שקילת מועד הפעולה בהתאם לשיקולים פוליטיים וביטחוניים"
+    ]
+   },
+   {
+    "actor": "ישראל",
+    "declared": [
+     "השלמת ניסויים לשיפור מערכות ההגנה האווירית מפני מגוון איומים"
+    ],
+    "inferred": [
+     "היערכות להשתלבות בפעולה אמריקאית או לפעולה עצמאית נגד אתרי גרעין",
+     "שמירה על מוכנות גבוהה לספיגת תגובה או לסיכול מתקפת מנע איראנית"
+    ],
+    "forecast": [
+     "המשך תיאום מודיעיני ומבצעי הדוק עם הממשל האמריקאי",
+     "הגברת הכוננות של מערכי ההגנה האווירית ברחבי המדינה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/trumps-hands-israel-alert-poised-join-us-strikes-iran",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86364853/Army-spokesperson-Iran-will-not-tolerate-a-limited-war-any",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22188416",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1404527",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136244",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50911",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383968788",
+    "accessed_at": "2027-01-01T00:40:46+00:00"
+   }
+  ]
+ }
+}
