@@ -7,8 +7,8 @@
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2027-01-01T21:17:21+00:00",
-  "fetched_at": "2027-01-01T21:17:21+00:00"
+  "checked_at": "2027-01-01T22:17:48+00:00",
+  "fetched_at": "2027-01-01T22:17:48+00:00"
  },
  "animals": {
   "data": [
@@ -42,8 +42,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T21:17:31+00:00",
-  "fetched_at": "2027-01-01T21:17:31+00:00"
+  "checked_at": "2027-01-01T22:17:57+00:00",
+  "fetched_at": "2027-01-01T22:17:57+00:00"
  },
  "av_en": {
   "data": [
@@ -77,10 +77,10 @@
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T21:17:31+00:00",
-  "fetched_at": "2027-01-01T21:17:31+00:00"
+  "checked_at": "2027-01-01T22:17:57+00:00",
+  "fetched_at": "2027-01-01T22:17:57+00:00"
  },
- "generated_at": "2027-01-01T21:17:31+00:00",
+ "generated_at": "2027-01-01T22:17:57+00:00",
  "globes": {
   "data": {
    "top": [
@@ -224,8 +224,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T21:17:22+00:00",
-  "fetched_at": "2027-01-01T21:17:22+00:00"
+  "checked_at": "2027-01-01T22:17:48+00:00",
+  "fetched_at": "2027-01-01T22:17:48+00:00"
  },
  "ifa": {
   "data": [
@@ -1869,8 +1869,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T21:17:23+00:00",
-  "fetched_at": "2027-01-01T21:17:23+00:00"
+  "checked_at": "2027-01-01T22:17:49+00:00",
+  "fetched_at": "2027-01-01T22:17:49+00:00"
  },
  "tv": {
   "data": [
@@ -2332,7 +2332,7 @@
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2027-01-01T21:17:24+00:00",
+  "checked_at": "2027-01-01T22:17:52+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2554,23 +2554,17 @@
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T21:17:24+00:00",
-  "fetched_at": "2027-01-01T21:17:24+00:00"
+  "checked_at": "2027-01-01T22:17:52+00:00",
+  "fetched_at": "2027-01-01T22:17:52+00:00"
  },
  "ai": {
   "data": {
-   "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/claude-desktop-sift-chat-titles/",
-     "date": "2026-12-31T15:39:31+00:00",
-     "launch": false,
-     "title": "לא שוב! חוקר גילה עוד כלי מעקב בקלוד"
-    }
-   ],
-   "candidates": 7,
+   "news": [],
+   "candidates": 0,
    "failed_sources": [
-    "Anthropic"
+    "Anthropic",
+    "Google DeepMind",
+    "גיקטיים"
    ],
    "tools": [
     {
@@ -2584,7 +2578,7 @@
      "title": "TinyASR",
      "desc_en": "Live speech to text in 70+ languages, in your browser",
      "desc_he": "דיבור חי לטקסט ב-70+ שפות, בדפדפן שלך",
-     "likes": 111,
+     "likes": 112,
      "link": "https://huggingface.co/spaces/mrfakename/tinyasr"
     },
     {
@@ -2598,7 +2592,7 @@
      "title": "NeuTTS Mini 1",
      "desc_en": "Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.",
      "desc_he": "המרת טקסט לדיבור (TTS) מהירה במיוחד באמצעות מעבד: 9 שפות, שיבוט, חותמות זמן למילים.",
-     "likes": 149,
+     "likes": 151,
      "link": "https://huggingface.co/spaces/neuphonic/neutts-mini-1"
     },
     {
@@ -2646,8 +2640,8 @@
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T21:17:31+00:00",
-  "fetched_at": "2027-01-01T21:17:31+00:00"
+  "checked_at": "2027-01-01T22:17:57+00:00",
+  "fetched_at": "2027-01-01T22:17:57+00:00"
  },
  "abroad": {
   "data": {
@@ -2988,8 +2982,8 @@
    "europe": []
   },
   "ok": true,
-  "checked_at": "2027-01-01T21:17:27+00:00",
-  "fetched_at": "2027-01-01T21:17:27+00:00"
+  "checked_at": "2027-01-01T22:17:55+00:00",
+  "fetched_at": "2027-01-01T22:17:55+00:00"
  },
  "idf": {
   "data": [
@@ -3020,8 +3014,8 @@
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T21:17:28+00:00",
-  "fetched_at": "2027-01-01T21:17:28+00:00"
+  "checked_at": "2027-01-01T22:17:56+00:00",
+  "fetched_at": "2027-01-01T22:17:56+00:00"
  },
  "feed_health": {
   "ok": true,
@@ -3029,49 +3023,49 @@
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
     "newest": "2027-01-01T20:59:00+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2027-01-01T12:38:00+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2027-01-01T14:00:00+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2027-01-01T18:18:00+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2027-01-01T21:09:00+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "newest": "2027-01-01T22:54:00+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2027-01-01T19:12:00+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2027-01-01T20:23:00+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "newest": "2027-01-01T21:54:00+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2027-01-01T07:30:49+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
@@ -3083,7 +3077,7 @@
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-29T15:00:00+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3095,23 +3089,23 @@
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2027-01-01T19:30:23+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2027-01-01T17:12:27+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-31T06:15:00+00:00",
-    "seen_at": "2027-01-01T21:17:31+00:00",
+    "seen_at": "2027-01-01T22:17:57+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2027-01-01T21:17:31+00:00"
+  "checked_at": "2027-01-01T22:17:57+00:00"
  },
  "health_news": {
   "data": [
@@ -3267,7 +3261,7 @@
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T21:17:28+00:00",
-  "fetched_at": "2027-01-01T21:17:28+00:00"
+  "checked_at": "2027-01-01T22:17:56+00:00",
+  "fetched_at": "2027-01-01T22:17:56+00:00"
  }
 }
