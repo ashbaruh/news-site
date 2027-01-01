@@ -1,71 +1,31 @@
 /* נוצר אוטומטית ע"י tools/war_brief.py — עדכון ביניים, עד 3 ידיעות לזירה. לא לערוך ידנית. */
 window.DB = window.DB || {};
 window.DB.war_brief = {
- "slot": "2026-12-31T18:00:00+02:00",
- "generated_at": "2026-12-31T15:40:11+00:00",
+ "slot": "2027-01-01T04:00:00+02:00",
+ "generated_at": "2027-01-01T01:40:12+00:00",
  "model": "gemini-3.8-flash",
  "arenas": {
   "iran": {
    "events": [
     {
-     "id": "IRAN-12311540-01",
-     "title": "נשיא איראן טוען כי ארצו ניצבת בפני מלחמה כלכלית כוללת",
-     "summary": "הנשיא מסעוד פזשכיאן האשים את ארצות הברית בהתעלמות מהמשפט הבינלאומי וטען כי איראן מתמודדת עם מלחמה כלכלית רחבת היקף.",
-     "axis": "iran",
-     "claim_type": "statement",
+     "id": "IRAN-01010140-01",
+     "title": "פיצוצים ושריפות במכליות נפט במצר הורמוז",
+     "summary": "סוכנות הידיעות האיראנית דיווחה כי שש מכליות נפט נוספות עלו באש במצר הורמוז עקב פיצוצים ופגיעת מוקשים ימיים.",
+     "axis": "מצר הורמוז",
+     "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-31T14:25:27+00:00",
+     "occurred_at": "2026-12-31T20:27:15+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-31T14:25:27+00:00",
-     "last_update_at": "2026-12-31T15:02:36+00:00",
-     "what_is_not_verified": "לא אומתו באופן עצמאי האשמותיו של הנשיא או היקף המלחמה הכלכלית.",
+     "first_reported_at": "2026-12-31T20:27:15+00:00",
+     "last_update_at": "2026-12-31T20:27:15+00:00",
+     "what_is_not_verified": "פרטי הפגיעות המדויקים ונסיבותיהן אינם מאומתים ממקורות עצמאיים",
      "is_new_in_window": true,
      "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_middle_east_eye",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pezeshkian-says-iran-faces-full-scale-economic-war",
-       "published_at": "2026-12-31T15:02:36+00:00"
-      },
       {
        "source_id": "src_irna",
-       "source_root_id": "or_middle_east_eye",
-       "url": "https://en.irna.ir/news/86364639/Iranian-nation-will-never-bow-to-coercion-and-threats-says-Pezeshkian",
-       "published_at": "2026-12-31T14:25:27+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "גילאן, איראן",
-       "lat": 37.1516,
-       "lon": 49.639
-      },
-      {
-       "name": "רשת, איראן",
-       "lat": 37.2698,
-       "lon": 49.5895
-      }
-     ]
-    },
-    {
-     "id": "IRAN-12311540-02",
-     "title": "דיווח על פגיעה בלפחות 22 כלי שיט במצר הורמוז במהלך דצמבר",
-     "summary": "מרכז המידע הימי המשותף מסר כי נרשמו תקיפות נגד לפחות 22 כלי שיט במצר הורמוז מתחילת חודש דצמבר, והגדיר את רמת האיום כקריטית.",
-     "axis": "iran",
-     "claim_type": "data",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-31T14:18:16+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-31T14:18:16+00:00",
-     "last_update_at": "2026-12-31T14:18:16+00:00",
-     "what_is_not_verified": "זהות התוקפים ומספר הנפגעים או הנזקים המדויקים בכל כלי שיט.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
-       "source_root_id": "or_jmic",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/least-22-vessels-hit-strait-hormuz-attacks-december-began",
-       "published_at": "2026-12-31T14:18:16+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://en.irna.ir/news/86364921/Six-more-violating-tankers-suffer-explosions-catch-fire-in-Strait",
+       "published_at": "2026-12-31T20:27:15+00:00"
       }
      ],
      "places": [
@@ -77,30 +37,47 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "IRAN-12311540-03",
-     "title": "עיראק שילבה את גדודי חיזבאללה בארגון אל-חשד א-שעבי ושחררה בכירים",
-     "summary": "דובר צבא עיראק הודיע על מיזוג מיליציית גדודי חיזבאללה עיראק לתוך אל-חשד א-שעבי, במקביל לשחרור עשרות מבכירי המיליציה ממאסר.",
-     "axis": "iran",
-     "claim_type": "incident",
+     "id": "IRAN-01010140-02",
+     "title": "אזהרת צבא איראן מתגובה רחבה לכל תוקפנות",
+     "summary": "דובר צבא איראן הצהיר כי כל פעולה צבאית תיתקל בתגובה מידית וללא הגבלה, תוך דחיית התרחיש של מלחמה מוגבלת.",
+     "axis": "איראן מול ארה\"ב וישראל",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-31T00:00:00+00:00",
+     "occurred_at": "2026-12-31T20:38:01+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-31T13:50:56+00:00",
-     "last_update_at": "2026-12-31T13:52:41+00:00",
-     "what_is_not_verified": "מספר המשוחררים המדויק ופרטי המשא ומתן שהובילו לשחרורם ולשילובם.",
+     "first_reported_at": "2026-12-31T20:38:01+00:00",
+     "last_update_at": "2026-12-31T20:38:01+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_mee",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/136223",
-       "published_at": "2026-12-31T13:52:41+00:00"
-      },
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-immediate-and-unlimited-response-any-aggression",
+       "published_at": "2026-12-31T20:38:01+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "IRAN-01010140-03",
+     "title": "הכחשת דיווחים על תקיפות בדרום איראן",
+     "summary": "בכירים באיראן ובארצות הברית הכחישו דיווחים של כלי תקשורת זרים על אודות תקיפות שהתרחשו בדרום המדינה.",
+     "axis": "תקיפות באיראן",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2027-01-01T00:34:07+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2027-01-01T00:34:07+00:00",
+     "last_update_at": "2027-01-01T00:34:07+00:00",
+     "what_is_not_verified": "עצם קיום התקיפות הנטענות נותר לא מאומת נוכח ההכחשות ההדדיות",
+     "is_new_in_window": true,
+     "reports": [
       {
-       "source_id": "src_tg_abualiexpress",
+       "source_id": "src_tg_carmel",
        "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/136222",
-       "published_at": "2026-12-31T13:50:56+00:00"
+       "url": "https://t.me/alexmehacarmel/50911",
+       "published_at": "2027-01-01T00:34:07+00:00"
       }
      ],
      "places": []
@@ -110,17 +87,58 @@ window.DB.war_brief = {
   "north": {
    "events": [
     {
-     "id": "NORTH-12311540-01",
-     "title": "האו\"ם מודיע על סיום מנדט יוניפי\"ל ותחילת נסיגה מלבנון",
-     "summary": "דובר מזכ\"ל האו\"ם הודיע כי כוח יוניפי\"ל מסיים את מנדטו לאחר 48 שנות פעילות ויחל בנסיגה הדרגתית מלבנון שתימשך כשנה.",
-     "axis": "north",
+     "id": "NORTH-01010140-01",
+     "title": "השלכת רימון על חיילי צבא לבנון בהפגנות בביירות",
+     "summary": "חיילים מצבא לבנון נפצעו, ולפי חלק מהדיווחים נהרג אחד, בעקבות יידוי רימון במהלך חסימות כבישים של תומכי חזבאללה בביירות.",
+     "axis": "לבנון",
+     "claim_type": "incident",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-31T19:36:43+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-31T19:36:43+00:00",
+     "last_update_at": "2026-12-31T22:44:33+00:00",
+     "what_is_not_verified": "מספר הנפגעים המדויק וקיומו של הרוג אינם מאומתים באופן אחיד בין הדיווחים",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50905",
+       "published_at": "2026-12-31T19:39:12+00:00"
+      },
+      {
+       "source_id": "src_tg_abualiexpress",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/abualiexpress/136245",
+       "published_at": "2026-12-31T19:36:43+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/hezbollah-blocks-beirut-roads-grenade-injures-16-soldiers",
+       "published_at": "2026-12-31T22:44:33+00:00"
+      }
+     ],
+     "places": [
+      {
+       "name": "ביירות, לבנון",
+       "lat": 33.8892,
+       "lon": 35.5026
+      }
+     ]
+    },
+    {
+     "id": "NORTH-01010140-02",
+     "title": "היערכות כוח יוניפי\"ל לסיום המשימה בלבנון",
+     "summary": "כוח האו\"ם הזמני בלבנון נערך לפתוח בנסיגת כוחותיו בחודש ינואר לאחר עשרות שנות פעילות.",
+     "axis": "לבנון",
      "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-31T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-31T09:42:39+00:00",
+     "occurred_at": "2026-12-31T15:20:25+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-31T15:20:25+00:00",
      "last_update_at": "2026-12-31T15:20:25+00:00",
-     "what_is_not_verified": "לוח הזמנים המדויק של שלבי הנסיגה בפועל.",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
@@ -128,58 +146,29 @@ window.DB.war_brief = {
        "source_root_id": "or_unknown_origin",
        "url": "https://t.me/alexmehacarmel/50898",
        "published_at": "2026-12-31T15:20:25+00:00"
-      },
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/136211",
-       "published_at": "2026-12-31T09:42:39+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "NORTH-12311540-02",
-     "title": "דיווח על פשיטה ישראלית בכפר עבדין בדרום סוריה",
-     "summary": "לפי דיווח עיתונאי מקומי, כוחות ישראליים פשטו על כפר במחוז דרעא, ירו, פצעו אזרח ועצרו שני בני אדם.",
-     "axis": "north",
+     "id": "NORTH-01010140-03",
+     "title": "פגישת תיאום בין צבא סוריה לקואליציה הבינלאומית",
+     "summary": "משלחת מצבא סוריה נפגשה עם סגן מפקד כוח המשימה של הקואליציה בהובלת ארה\"ב כדי לדון בתיאום המאבק בטרור.",
+     "axis": "סוריה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-31T00:00:00+00:00",
+     "occurred_at": "2026-12-31T21:35:25+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-31T13:49:39+00:00",
-     "last_update_at": "2026-12-31T13:49:39+00:00",
-     "what_is_not_verified": "אין אישור ישראלי רשמי לדיווח או לזהות העצורים והפצוע.",
+     "first_reported_at": "2026-12-31T21:35:25+00:00",
+     "last_update_at": "2026-12-31T21:35:25+00:00",
+     "what_is_not_verified": "המיקום המדויק של הפגישה בתוך סוריה אינו מפורט",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_newarab",
-       "source_root_id": "or_the_new_arab",
-       "url": "https://www.newarab.com/news/israeli-forces-injure-civilian-abduct-two-others-syria",
-       "published_at": "2026-12-31T13:49:39+00:00"
-      }
-     ],
-     "places": []
-    },
-    {
-     "id": "NORTH-12311540-03",
-     "title": "ארצות הברית בירכה על הוצאת מערכת הנ\"מ הרוסית מטורקיה",
-     "summary": "שגריר ארצות הברית הודיע כי אנקרה הוציאה משטחה את מערכת ההגנה האווירית הרוסית אס-400 וציין כי יתבצע אימות אמריקאי להקלת הסנקציות.",
-     "axis": "north",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-31T12:27:52+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-31T12:27:52+00:00",
-     "last_update_at": "2026-12-31T12:27:52+00:00",
-     "what_is_not_verified": "היעד שאליו הועברה המערכת הרוסית ומועד השלמת הבדיקה האמריקאית.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_mee",
+       "source_id": "src_anadolu",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-welcomes-turkeys-removal-russian-weapon-system",
-       "published_at": "2026-12-31T12:27:52+00:00"
+       "url": "https://www.aa.com.tr/en/middle-east/syrian-army-us-led-coalition-delegation-discuss-coordinating-counterterrorism-efforts/4177539",
+       "published_at": "2026-12-31T21:35:25+00:00"
       }
      ],
      "places": []
@@ -189,94 +178,94 @@ window.DB.war_brief = {
   "ukraine": {
    "events": [
     {
-     "id": "UKRAINE-12311540-01",
-     "title": "חילופי שבויים בין רוסיה לאוקראינה והסכמה להמשכם בינואר",
-     "summary": "מאות שבויים הוחלפו בין הצדדים בחסות הפסקת אש זמנית לשנה החדשה, ונציג זכויות האדם של אוקראינה מסר על הסכמה עקרונית לסבב נוסף ב-7 בינואר.",
-     "axis": "ukraine",
-     "claim_type": "incident",
+     "id": "UKRAINE-01010140-01",
+     "title": "אוקראינה מדווחת על אלפי הפרות של הפסקת האש",
+     "summary": "המטה הכללי של אוקראינה דיווח על כמעט ארבעת אלפים הפרות של הפסקת האש על ידי רוסיה, שכללו תקיפות רחפנים והפגזות וגרמו לנפגעים.",
+     "axis": "אוקראינה מול רוסיה",
+     "claim_type": "data",
      "lifecycle": "active",
-     "occurred_at": "2026-12-31T00:00:00+00:00",
-     "is_ongoing": false,
-     "first_reported_at": "2026-12-31T13:47:00+00:00",
-     "last_update_at": "2026-12-31T14:55:56+00:00",
-     "what_is_not_verified": "מספרם המדויק של השבויים שהוחלפו בסבב הנוכחי.",
+     "occurred_at": "2026-12-31T18:37:00+00:00",
+     "is_ongoing": true,
+     "first_reported_at": "2026-12-31T18:37:00+00:00",
+     "last_update_at": "2026-12-31T21:30:06+00:00",
+     "what_is_not_verified": "נתוני ההפרות והנפגעים נמסרו מצד אחד בלבד ואינם מאומתים על ידי צד שלישי",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_bbc",
-       "source_root_id": "or_bbc",
-       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-31T14:55:56+00:00"
+       "source_id": "src_tg_carmel",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://t.me/alexmehacarmel/50908",
+       "published_at": "2026-12-31T21:30:06+00:00"
       },
       {
        "source_id": "src_pravda_ua",
-       "source_root_id": "or_bbc",
-       "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070250/",
-       "published_at": "2026-12-31T13:47:00+00:00"
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070293/",
+       "published_at": "2026-12-31T18:37:00+00:00"
       }
      ],
      "places": []
     },
     {
-     "id": "UKRAINE-12311540-02",
-     "title": "דיווח על הרוג ופצועים במתקפת כטב\"ם רוסי בחרקוב למרות הפסקת האש",
-     "summary": "רשויות מקומיות באוקראינה דיווחו כי כלי טיס בלתי מאויש רוסי פגע ברכב בחרקוב וגרם למותו של ילד ולפציעתם של אב וילד נוסף, לאחר תחילת הפסקת האש.",
-     "axis": "ukraine",
+     "id": "UKRAINE-01010140-02",
+     "title": "ביצוע חילופי שבויים רחבי היקף בין רוסיה לאוקראינה",
+     "summary": "רוסיה ואוקראינה ביצעו חילופי שבויים נרחבים בצל הפסקת האש לרגל השנה החדשה.",
+     "axis": "חילופי שבויים",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-31T13:34:51+00:00",
+     "occurred_at": "2026-12-31T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-31T13:34:51+00:00",
-     "last_update_at": "2026-12-31T14:55:56+00:00",
-     "what_is_not_verified": "תגובת הצד הרוסי להאשמה בהפרת הפסקת האש.",
+     "first_reported_at": "2026-12-31T18:58:49+00:00",
+     "last_update_at": "2026-12-31T20:15:31+00:00",
+     "what_is_not_verified": "המספר הכולל והמדויק של האנשים שהוחלפו לא נמסר במקורות",
      "is_new_in_window": true,
      "reports": [
       {
        "source_id": "src_bbc",
-       "source_root_id": "or_unknown_origin",
+       "source_root_id": "or_bbc",
        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-       "published_at": "2026-12-31T14:55:56+00:00"
+       "published_at": "2026-12-31T20:15:31+00:00"
       },
       {
        "source_id": "src_ukrinform",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4200695-child-killed-in-russian-drone-strike-on-kharkiv-two-injured.html",
-       "published_at": "2026-12-31T13:40:00+00:00"
-      },
-      {
-       "source_id": "src_kyivind",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
-       "published_at": "2026-12-31T13:34:51+00:00"
+       "source_root_id": "or_bbc",
+       "url": "https://www.ukrinform.net/rubric-society/4200806-ukraine-conducts-largest-pow-swap-in-its-history-budanov.html",
+       "published_at": "2026-12-31T18:58:49+00:00"
       }
      ],
-     "places": [
-      {
-       "name": "חרקוב, אוקראינה",
-       "lat": 49.9923,
-       "lon": 36.231
-      }
-     ]
+     "places": []
     },
     {
-     "id": "UKRAINE-12311540-03",
-     "title": "צבא אוקראינה טוען לשחרור מעל 1,200 קמ\"ר בשנת 2026",
-     "summary": "המטה הכללי של צבא אוקראינה הודיע כי כוחותיו השיבו לשליטתם יותר מ-1,200 קילומטרים רבועים של שטח במהלך השנה החולפת.",
-     "axis": "ukraine",
+     "id": "UKRAINE-01010140-03",
+     "title": "נשיא אוקראינה שחרר מתפקידם את מנהל לשכת החקירות ושגריר בבריטניה",
+     "summary": "הנשיא וולודימיר זלנסקי סיים את כהונתו של מנהל לשכת החקירות הממלכתית סוכצ'וב ושחרר רשמית את זלוז'ני מתפקידו כשגריר בבריטניה.",
+     "axis": "ממשל וביטחון באוקראינה",
      "claim_type": "statement",
      "lifecycle": "active",
      "occurred_at": "2026-12-31T00:00:00+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-31T15:24:00+00:00",
-     "last_update_at": "2026-12-31T15:24:00+00:00",
-     "what_is_not_verified": "אימות עצמאי של גודל השטח ששוחרר ומיקומיו המדויקים.",
+     "first_reported_at": "2026-12-31T18:32:58+00:00",
+     "last_update_at": "2026-12-31T22:09:09+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
+       "source_id": "src_kyivind",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/zelensky-formally-dismisses-zaluzhnyi-from-uk-ambassador-post/",
+       "published_at": "2026-12-31T22:09:09+00:00"
+      },
+      {
        "source_id": "src_ukrinform",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.ukrinform.net/rubric-ato/4200726-ukraines-defense-forces-liberate-over-1200-km2-in-2026-general-staff.html",
-       "published_at": "2026-12-31T15:24:00+00:00"
+       "url": "https://www.ukrinform.net/rubric-society/4200800-zelensky-dismisses-sbi-director-sukachov.html",
+       "published_at": "2026-12-31T18:40:00+00:00"
+      },
+      {
+       "source_id": "src_kyivind",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://kyivindependent.com/zelensky-dismisses-head-of-state-investigation-bureau/",
+       "published_at": "2026-12-31T18:32:58+00:00"
       }
      ],
      "places": []
@@ -286,59 +275,30 @@ window.DB.war_brief = {
   "yemen": {
    "events": [
     {
-     "id": "YEMEN-12311540-01",
-     "title": "הקואליציה בהובלת סעודיה טוענת לנטרול 26 מוקשים ימיים בים האדום",
-     "summary": "דובר הקואליציה הערבית מסר כי כוחות הצי זיהו ונטרלו 26 מוקשים ימיים נסחפים שפוזרו בידי החות'ים בנתיבי השיט בדרום הים האדום.",
-     "axis": "yemen",
-     "claim_type": "statement",
-     "lifecycle": "active",
-     "occurred_at": "2026-12-31T00:00:00+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-31T15:04:30+00:00",
-     "last_update_at": "2026-12-31T15:40:11+00:00",
-     "what_is_not_verified": "אימות עצמאי למספר המוקשים שנמצאו ולמקור פיזורם.",
-     "is_new_in_window": true,
-     "reports": [
-      {
-       "source_id": "src_tg_abualiexpress",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://t.me/abualiexpress/136233",
-       "published_at": "2026-12-31T15:40:22+00:00"
-      },
-      {
-       "source_id": "src_newarab",
-       "source_root_id": "or_unknown_origin",
-       "url": "https://www.newarab.com/news/yemens-houthis-mining-red-sea-saudi-led-coalition-says",
-       "published_at": "2026-12-31T15:04:30+00:00"
-      }
-     ],
-     "places": [
-      {
-       "name": "דרום הים האדום",
-       "lat": -9.4172,
-       "lon": 147.1352
-      }
-     ]
-    },
-    {
-     "id": "YEMEN-12311540-02",
-     "title": "הקואליציה יירטה טיל בליסטי ששוגר מתימן לעבר ריאד",
-     "summary": "הקואליציה בהובלת סעודיה הודיעה על השמדת טיל בליסטי ששיגרו החות'ים לעבר מגדל מסחרי בבירה ריאד, ללא נפגעים או נזק מדווחים.",
-     "axis": "yemen",
+     "id": "YEMEN-01010140-01",
+     "title": "יירוט טיל, כטב\"מים וסירה ממולכדת של החות'ים",
+     "summary": "הקואליציה בהובלת סעודיה הודיעה כי יירטה טיל שיוט ושני כטב\"מים שכוונו לעבר סעודיה, לצד השמדת סירת נפץ חות'ית.",
+     "axis": "החות'ים מול סעודיה",
      "claim_type": "incident",
      "lifecycle": "active",
-     "occurred_at": "2026-12-31T00:00:00+00:00",
+     "occurred_at": "2026-12-31T21:01:55+00:00",
      "is_ongoing": false,
-     "first_reported_at": "2026-12-31T10:18:59+00:00",
-     "last_update_at": "2026-12-31T10:18:59+00:00",
-     "what_is_not_verified": "אישור חות'י רשמי לירי לעבר המטרה הספציפית.",
+     "first_reported_at": "2026-12-31T21:01:55+00:00",
+     "last_update_at": "2026-12-31T21:58:05+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_newarab",
-       "source_root_id": "or_the_new_arab",
-       "url": "https://www.newarab.com/news/yemens-houthis-threaten-riyadh-tower-saudi-downs-missile",
-       "published_at": "2026-12-31T10:18:59+00:00"
+       "source_id": "src_mee",
+       "source_root_id": "or_x_mee",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones",
+       "published_at": "2026-12-31T21:58:05+00:00"
+      },
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_x_mee",
+       "url": "https://www.sabanew.net/viewstory/158702",
+       "published_at": "2026-12-31T21:01:55+00:00"
       }
      ],
      "places": [
@@ -350,24 +310,65 @@ window.DB.war_brief = {
      ]
     },
     {
-     "id": "YEMEN-12311540-03",
-     "title": "קריאה לפעולה באו\"ם בעקבות פגיעת החות'ים באזרחים בתעז",
-     "summary": "גושים פוליטיים ומקורות מקומיים בתימן דיווחו על ירי ארטילרי ורקטות של החות'ים על שכונות מגורים בתעז, שגרם למותם של שני בני אדם ולפציעת עשרות.",
-     "axis": "yemen",
-     "claim_type": "incident",
+     "id": "YEMEN-01010140-02",
+     "title": "הקואליציה נטרלה 26 מוקשים ימיים בדרום הים האדום",
+     "summary": "הקואליציה בראשות סעודיה טוענת כי איתרה וניטרלה עשרות מוקשים ימיים נסחפים שהפיצו החות'ים בנתיבי השיט הבינלאומיים.",
+     "axis": "הים האדום",
+     "claim_type": "statement",
      "lifecycle": "active",
-     "occurred_at": "2026-12-31T12:59:41+00:00",
-     "is_ongoing": true,
-     "first_reported_at": "2026-12-31T12:59:41+00:00",
-     "last_update_at": "2026-12-31T12:59:41+00:00",
-     "what_is_not_verified": "היקף הנפגעים המדויק ואימות עצמאי לחלקי התחמושת ששימשה לפגיעה.",
+     "occurred_at": "2026-12-31T00:00:00+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-31T15:04:30+00:00",
+     "last_update_at": "2026-12-31T15:53:21+00:00",
+     "what_is_not_verified": "אין אימות עצמאי מעבר להודעת הקואליציה על היקף פיזור המוקשים ונטרולם",
      "is_new_in_window": true,
      "reports": [
       {
-       "source_id": "src_aljazeera",
+       "source_id": "src_tg_abualiexpress",
        "source_root_id": "or_unknown_origin",
-       "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-       "published_at": "2026-12-31T12:59:41+00:00"
+       "url": "https://t.me/abualiexpress/136233",
+       "published_at": "2026-12-31T15:40:22+00:00"
+      },
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-accuses-houthis-deploying-mines-red-sea",
+       "published_at": "2026-12-31T15:53:21+00:00"
+      },
+      {
+       "source_id": "src_newarab",
+       "source_root_id": "or_unknown_origin",
+       "url": "https://www.newarab.com/news/yemens-houthis-mining-red-sea-saudi-led-coalition-says",
+       "published_at": "2026-12-31T15:04:30+00:00"
+      }
+     ],
+     "places": []
+    },
+    {
+     "id": "YEMEN-01010140-03",
+     "title": "חידוש קריאת ממשלת תימן לעריקת לוחמים חות'ים",
+     "summary": "כוחות ממשלת תימן חידשו את הצעת החנינה הכללית ללוחמים משורות החות'ים, במקביל ללחימה במחוז תעז.",
+     "axis": "הלחימה הפנימית בתימן",
+     "claim_type": "statement",
+     "lifecycle": "active",
+     "occurred_at": "2026-12-31T21:08:37+00:00",
+     "is_ongoing": false,
+     "first_reported_at": "2026-12-31T21:08:37+00:00",
+     "last_update_at": "2026-12-31T23:58:09+00:00",
+     "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+     "is_new_in_window": true,
+     "reports": [
+      {
+       "source_id": "src_mee",
+       "source_root_id": "or_mee",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors",
+       "published_at": "2026-12-31T23:58:09+00:00"
+      },
+      {
+       "source_id": "src_saba_aden",
+       "source_root_id": "or_mee",
+       "url": "https://www.sabanew.net/viewstory/158703",
+       "published_at": "2026-12-31T21:08:37+00:00"
       }
      ],
      "places": [
