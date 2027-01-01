@@ -8,12 +8,20 @@ window.DB.generated = {
    "effective_from": "2026-09-03",
    "previous_rate": 3.5
   },
-  "ok": true,
-  "checked_at": "2027-01-01T19:17:21+00:00",
+  "ok": false,
+  "error": "<urlopen error timed out>",
+  "checked_at": "2027-01-01T20:18:14+00:00",
   "fetched_at": "2027-01-01T19:17:21+00:00"
  },
  "animals": {
   "data": [
+   {
+    "title_en": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+    "title_he": "כדורי הפרווה והזעם הקטנים האלה מתרבים באנגליה בפעם הראשונה מזה מאה שנה",
+    "translated_by": "google",
+    "link": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+    "date": "2027-01-01T19:30:23+00:00"
+   },
    {
     "title_en": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
     "title_he": "תוכנית השיקום של הטבע מחזירה את הדרבן, חתול בר נדיר, למדבר הסעודי",
@@ -34,18 +42,11 @@ window.DB.generated = {
     "translated_by": "google",
     "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
     "date": "2026-12-24T16:30:59+00:00"
-   },
-   {
-    "title_en": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
-    "title_he": "הצגה מחדש של תנין בסכנת הכחדה נחגגת כ\"נס על האורינוקו\"",
-    "translated_by": "google",
-    "link": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
-    "date": "2026-12-18T14:00:32+00:00"
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T19:17:34+00:00",
-  "fetched_at": "2027-01-01T19:17:34+00:00"
+  "checked_at": "2027-01-01T20:18:22+00:00",
+  "fetched_at": "2027-01-01T20:18:22+00:00"
  },
  "av_en": {
   "data": [
@@ -79,10 +80,10 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T19:17:34+00:00",
-  "fetched_at": "2027-01-01T19:17:34+00:00"
+  "checked_at": "2027-01-01T20:18:22+00:00",
+  "fetched_at": "2027-01-01T20:18:22+00:00"
  },
- "generated_at": "2027-01-01T19:17:34+00:00",
+ "generated_at": "2027-01-01T20:18:22+00:00",
  "globes": {
   "data": {
    "top": [
@@ -92,9 +93,9 @@ window.DB.generated = {
      "date": "2027-01-01T18:00:00+00:00"
     },
     {
-     "title": "טראמפ שוחח עם רה\"מ, על רקע דיונים בארה\"ב לחידוש המלחמה",
+     "title": "כוננות שיא בישראל לקראת פעולה אפשרית באיראן",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569957",
-     "date": "2027-01-01T19:04:00+00:00"
+     "date": "2027-01-01T19:55:00+00:00"
     }
    ],
    "market": [
@@ -226,8 +227,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T19:17:22+00:00",
-  "fetched_at": "2027-01-01T19:17:22+00:00"
+  "checked_at": "2027-01-01T20:18:15+00:00",
+  "fetched_at": "2027-01-01T20:18:15+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1872,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T19:17:23+00:00",
-  "fetched_at": "2027-01-01T19:17:23+00:00"
+  "checked_at": "2027-01-01T20:18:15+00:00",
+  "fetched_at": "2027-01-01T20:18:15+00:00"
  },
  "tv": {
   "data": [
@@ -2334,7 +2335,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2027-01-01T19:17:25+00:00",
+  "checked_at": "2027-01-01T20:18:16+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2556,31 +2557,23 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T19:17:25+00:00",
-  "fetched_at": "2027-01-01T19:17:25+00:00"
+  "checked_at": "2027-01-01T20:18:16+00:00",
+  "fetched_at": "2027-01-01T20:18:16+00:00"
  },
  "ai": {
   "data": {
-   "news": [
-    {
-     "source": "גיקטיים",
-     "link": "https://www.geektime.co.il/claude-desktop-sift-chat-titles/",
-     "date": "2026-12-31T15:39:31+00:00",
-     "launch": false,
-     "title": "לא שוב! חוקר גילה עוד כלי מעקב בקלוד"
-    }
-   ],
-   "candidates": 7,
+   "news": [],
+   "candidates": 0,
    "failed_sources": [
     "Anthropic",
-    "Google DeepMind"
+    "גיקטיים"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 1775,
+     "likes": 1779,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
@@ -2608,7 +2601,7 @@ window.DB.generated = {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 128,
+     "likes": 129,
      "link": "https://huggingface.co/spaces/Zenx122/Krea2T-Revamped"
     },
     {
@@ -2619,25 +2612,18 @@ window.DB.generated = {
      "link": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental"
     },
     {
-     "title": "Viggle Turbo for Qwen-Image-2.1",
-     "desc_en": "6-step Qwen-Image-2.1, T2I + editing, vs-base comparison",
-     "desc_he": "6 שלבים Qwen-Image-2.1, T2I + עריכה, השוואה מול בסיס",
-     "likes": 519,
-     "link": "https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo"
-    },
-    {
-     "title": "PortraitOrbit — Hybrid Track 4 Studio",
-     "desc_en": "Animate a 3D portrait with Hybrid Track 4 in your browser",
-     "desc_he": "הנפשת דיוקן תלת מימד עם מסלול היברידי 4 בדפדפן שלך",
-     "likes": 103,
-     "link": "https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio"
-    },
-    {
      "title": "AI Study Guide Maker",
      "desc_en": "AI Study Guide Maker for notes, PDFs and lectures.",
      "desc_he": "AI Study Guide Maker להערות, קובצי PDF והרצאות.",
-     "likes": 215,
+     "likes": 216,
      "link": "https://huggingface.co/spaces/Lynote/ai-study-guide-maker"
+    },
+    {
+     "title": "Viggle Turbo for Qwen-Image-2.1",
+     "desc_en": "6-step Qwen-Image-2.1, T2I + editing, vs-base comparison",
+     "desc_he": "6 שלבים Qwen-Image-2.1, T2I + עריכה, השוואה מול בסיס",
+     "likes": 518,
+     "link": "https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo"
     },
     {
      "title": "SimReady GLB Viewer",
@@ -2645,16 +2631,32 @@ window.DB.generated = {
      "desc_he": "דפדף והקיף 2,595 דגמי SimReady המוכנים לאינטרנט",
      "likes": 77,
      "link": "https://huggingface.co/spaces/codepawl/simready-glb-viewer"
+    },
+    {
+     "title": "ActionMeshV2",
+     "desc_en": "Generate animated meshes from video",
+     "desc_he": "יצירת רשתות מונפשות מסרטון",
+     "likes": 193,
+     "link": "https://huggingface.co/spaces/facebook/ActionMeshV2"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-01T19:17:33+00:00",
-  "fetched_at": "2027-01-01T19:17:33+00:00"
+  "checked_at": "2027-01-01T20:18:20+00:00",
+  "fetched_at": "2027-01-01T20:18:20+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "זינוק של 21 מקומות: ענאן חלאילי סוחט מחמאות באנגליה",
+     "link": "https://sports.walla.co.il/item/3881243",
+     "date": "2027-01-01T21:09:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "ענאן חלאילי"
+     ]
+    },
     {
      "title": "דניאל פרץ שוב \"הכניס את עצמו לצרות\", והרצף השלילי נמשך",
      "link": "https://sports.walla.co.il/item/3881246",
@@ -2779,15 +2781,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דני אבדיה"
-     ]
-    },
-    {
-     "title": "בארצות הברית סימנו את המפתח של בן שרף לחזרה ל-NBA",
-     "link": "https://sports.walla.co.il/item/3881063",
-     "date": "2026-12-30T12:23:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "בן שרף"
      ]
     }
    ],
@@ -2991,8 +2984,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2027-01-01T19:17:28+00:00",
-  "fetched_at": "2027-01-01T19:17:28+00:00"
+  "checked_at": "2027-01-01T20:18:19+00:00",
+  "fetched_at": "2027-01-01T20:18:19+00:00"
  },
  "idf": {
   "data": [
@@ -3023,70 +3016,70 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T19:17:29+00:00",
-  "fetched_at": "2027-01-01T19:17:29+00:00"
+  "checked_at": "2027-01-01T20:18:19+00:00",
+  "fetched_at": "2027-01-01T20:18:19+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2027-01-01T19:04:00+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "newest": "2027-01-01T19:55:00+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
     "newest": "2027-01-01T12:38:00+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
     "newest": "2027-01-01T14:00:00+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2027-01-01T18:18:00+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2027-01-01T20:16:00+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "newest": "2027-01-01T21:09:00+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2027-01-01T19:12:00+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2027-01-01T18:27:00+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "newest": "2027-01-01T20:00:00+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2027-01-01T07:30:49+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-27T14:50:31+00:00",
-    "seen_at": "2027-01-01T18:17:24+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-29T15:00:00+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
@@ -3097,24 +3090,24 @@ window.DB.generated = {
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
-    "newest": "2026-12-30T16:30:14+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "newest": "2027-01-01T19:30:23+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2027-01-01T17:12:27+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2026-12-31T06:15:00+00:00",
-    "seen_at": "2027-01-01T19:17:34+00:00",
+    "seen_at": "2027-01-01T20:18:22+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2027-01-01T19:17:34+00:00"
+  "checked_at": "2027-01-01T20:18:22+00:00"
  },
  "health_news": {
   "data": [
@@ -3270,7 +3263,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-01T19:17:29+00:00",
-  "fetched_at": "2027-01-01T19:17:29+00:00"
+  "checked_at": "2027-01-01T20:18:20+00:00",
+  "fetched_at": "2027-01-01T20:18:20+00:00"
  }
 };
