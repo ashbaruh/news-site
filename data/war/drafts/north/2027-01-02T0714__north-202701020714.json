@@ -1,0 +1,467 @@
+{
+ "status": "draft",
+ "received_sha256_12": "36a4b92a7a47",
+ "preview": {
+  "events": 9,
+  "levels": {
+   "verified": 1,
+   "shared_root": 4,
+   "initial": 4
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "north",
+  "generated_at": "2027-01-02T07:14:26+00:00",
+  "window": {
+   "from": "2027-01-01T07:14:26+00:00",
+   "to": "2027-01-02T07:14:26+00:00"
+  },
+  "model": {
+   "name": "gemini-3.7-flash",
+   "run_id": "north-202701020714"
+  },
+  "summary": "הגזרה הצפונית ניצבת בדריכות גבוהה ברקע פתיחת מבצע ישראלי-אמריקאי נגד איראן, כאשר צה\"ל מעבה כוחות בגבול הצפון ותוקף יעדי חיזבאללה בדרום לבנון. במקביל בלבנון מתרחב הקרע הפנימי בין הממשלה לבין חיזבאללה, שמלווה בעימותים אלימים, הפגנות נגד הגבלת נשקו ומנוסת תושבים מהדרום. בדרום סוריה יורט כלי טיס בלתי מאויש ונשמעו פיצוצים, לצד מתיחות פוליטית וביטחונית של הממשל מול גורמים דרוזיים ושרידי המשטר הקודם.",
+  "fronts": [
+   {
+    "name": "גבול ישראל - לבנון",
+    "status": "חילופי אש מוגבלים, תקיפות צה\"ל נגד יעדי חיזבאללה, תגבור כוחות אוגדתיים והיערכות להסלמה רב-זירתית"
+   },
+   {
+    "name": "הזירה הפנים-לבנונית",
+    "status": "מחאות סוערות של חיזבאללה נגד הממשלה, עימותים אלימים עם כוחות הצבא בביירות וסגירת צירים"
+   },
+   {
+    "name": "דרום סוריה וישראל",
+    "status": "יירוט כלי טיס בלתי מאויש במחוז דרעא, דיווחי פיצוצים וסגירת המרחב האווירי"
+   },
+   {
+    "name": "פנים סוריה (א-סווידא וטרטוס)",
+    "status": "חיכוך פוליטי מול אוטונומיה דרוזית ומבצעי סיכול נגד תאי התנגדות למשטר החדש"
+   }
+  ],
+  "events": [
+   {
+    "id": "NORTH-01020714-01",
+    "title": "תקיפת צה\"ל והשמדת מבנה של חיזבאללה בכפר תבנית",
+    "summary": "כוחות צה\"ל תקפו והשמידו מבנה ששימש את פעילי ארגון חיזבאללה לאיום על כוחות צבא במרחב תבנית בדרום לבנון.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T21:42:41+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T21:42:41+00:00",
+    "last_update_at": "2027-01-01T21:44:11+00:00",
+    "what_is_not_verified": "היקף הנפגעים או פרטים נוספים על התקיפות הנמשכות במרחב",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136306",
+      "published_at": "2027-01-01T21:44:11+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25947",
+      "published_at": "2027-01-01T21:42:41+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תבנית, לבנון",
+      "lat": 33.1933,
+      "lon": 35.4118
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01020714-02",
+    "title": "עימותים ופציעת אנשי ביטחון בהפגנות תומכי חיזבאללה בביירות",
+    "summary": "עשרים וארבעה חיילים ואנשי כוחות ביטחון לבנוניים נפצעו, שניים מהם באורח קשה, במהלך הפגנות של תומכי חיזבאללה בביירות וסביבתה, שכללו חסימת צירים, הבערת צמיגים ושימוש בנשק וברימון יד.",
+    "axis": "לבנון - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2026-12-31T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T12:46:27+00:00",
+    "last_update_at": "2027-01-01T15:51:19+00:00",
+    "what_is_not_verified": "זהות כלל המעורבים בתקיפת החיילים מעבר לשני העצורים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests",
+      "published_at": "2027-01-01T15:51:19+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2027/01/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests",
+      "published_at": "2027-01-01T12:46:27+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "ביירות, לבנון",
+      "lat": 33.8892,
+      "lon": 35.5026
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01020714-03",
+    "title": "הפגנות חיזבאללה בדרום לבנון נגד החלטות הממשלה",
+    "summary": "תומכי חיזבאללה ומשלחת הנהגת הארגון באזור ג'בל עאמל ערכו עצרות מחאה תחת הכותרת יום שישי של זעם מול מסגדים בעיירות בדרום לבנון במחאה על צעדי הממשלה נגד פעילות הארגון.",
+    "axis": "לבנון - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T17:49:07+00:00",
+    "last_update_at": "2027-01-01T17:49:07+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almanar",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://english.almanar.com.lb/article/170777/",
+      "published_at": "2027-01-01T17:49:07+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "זיבקין, לבנון",
+      "lat": 33.1644,
+      "lon": 35.2665
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01020714-04",
+    "title": "תגבור כוחות צה\"ל בגבול הצפון",
+    "summary": "צה\"ל עיבה את פריסת כוחותיו בגבול לבנון באמצעות תגבור מפקדת אוגדה ושני צוותי קרב חטיבתיים, לצד עשרות אלפי חיילי מילואים שגויסו במסגרת ההיערכות למערכה רב-זירתית.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-02T01:07:02+00:00",
+    "last_update_at": "2027-01-02T03:54:34+00:00",
+    "what_is_not_verified": "המספר המדויק של חיילי המילואים שגויסו",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/syuwxjlmmg",
+      "published_at": "2027-01-02T03:54:34+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383969044",
+      "published_at": "2027-01-02T01:07:02+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-01020714-05",
+    "title": "תחילת נסיגה מדורגת של כוח יוניפי\"ל מדרום לבנון",
+    "summary": "כוח שמירת השלום של האו\"ם בדרום לבנון פתח בתהליך צמצום כוחות ונסיגה הדרגתית של שבעת אלפים וחמש מאות חייליו, שיימשך לאורך שנת 2027 עד לסיומו הרשמי של המנדט.",
+    "axis": "ישראל - לבנון",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T09:28:48+00:00",
+    "last_update_at": "2027-01-01T15:47:41+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/un-peacekeeping-force-in-southern-lebanon-begins-troop-drawdown-withdrawal-/4178175",
+      "published_at": "2027-01-01T15:47:41+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+      "published_at": "2027-01-01T09:28:48+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "NORTH-01020714-06",
+    "title": "הפלת כלי טיס בלתי מאויש בדרום סוריה",
+    "summary": "מערכות ההגנה האווירית של ישראל יירטו כלי טיס בלתי מאויש שזהותו אינה ידועה במרחב מחוז דרעא בדרום סוריה, שם דווח גם על פיצוץ רב עוצמה.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T21:09:38+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T21:09:38+00:00",
+    "last_update_at": "2027-01-01T21:53:02+00:00",
+    "what_is_not_verified": "שיוך כלי הטיס הבלתי מאויש והסיבה המדויקת לפיצוץ בנווה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136308",
+      "published_at": "2027-01-01T21:53:02+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/50931",
+      "published_at": "2027-01-01T21:17:45+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95592",
+      "published_at": "2027-01-01T21:09:38+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דרעא, סוריה",
+      "lat": 32.6228,
+      "lon": 36.1068
+     },
+     {
+      "name": "נווה, סוריה",
+      "lat": 32.8909,
+      "lon": 36.0397
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01020714-07",
+    "title": "מבצע ביטחוני וסיכול חוליה במחוז טרטוס בסוריה",
+    "summary": "כוחות הביטחון בסוריה הודיעו כי סיכלו מזימת פיגוע לכבוד השנה החדשה מצד חוליה המקושרת לשרידי משטר אסד, תוך הריגת שני חשודים ומעצר שניים נוספים במערב מחוז טרטוס.",
+    "axis": "סוריה - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T19:39:20+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T19:39:20+00:00",
+    "last_update_at": "2027-01-01T19:39:20+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_anadolu",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aa.com.tr/en/middle-east/syria-says-it-foiled-new-year-attack-plot-by-cell-linked-to-assad-regime-remnants/4178294",
+      "published_at": "2027-01-01T19:39:20+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טרטוס, סוריה",
+      "lat": 34.8936,
+      "lon": 35.8852
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01020714-08",
+    "title": "הנפת דגל בעל מאפיינים ישראליים במחוז א-סווידא בסוריה",
+    "summary": "בא-סווידא הונף דגל בעל פסים כחולים וכוכבים על ידי ארגון המשמר הלאומי הדרוזי, מהלך שעורר גינוי חריף מצד מושל המחוז בממשל הסורי וקריאה של הדרוזים לישראל לעמוד בהתחייבויותיה.",
+    "axis": "סוריה - פנים",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T19:26:10+00:00",
+    "last_update_at": "2027-01-01T19:26:10+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/r13ivdhg7l",
+      "published_at": "2027-01-01T19:26:10+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "א-סווידא, סוריה",
+      "lat": 32.7094,
+      "lon": 36.5687
+     }
+    ]
+   },
+   {
+    "id": "NORTH-01020714-09",
+    "title": "סגירת המרחב האווירי בסוריה",
+    "summary": "סוריה סגרה את המרחב האווירי שלה בעקבות חידוש התקיפות הנרחבות באזור וחילופי האש בין ישראל, ארצות הברית ואיראן.",
+    "axis": "ישראל - סוריה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T22:04:51+00:00",
+    "last_update_at": "2027-01-01T22:04:51+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/iran-vows-crushing-response-us-israel-strike-cities",
+      "published_at": "2027-01-01T22:04:51+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "אמיתות תיעוד הטילים שנצפו כביכול מעל דיר א-זור בסוריה בדרכם לאיראן",
+   "זהות המפעיל של כלי הטיס הבלתי מאויש שיורט במחוז דרעא שבדרום סוריה",
+   "היקף הנפגעים בתקיפות חיל האוויר הישראלי בדרום לבנון"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.378,
+    "unit": "ILS",
+    "change_pct": 1.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "פגיעה ביכולות ההתעצמות וההצטיידות של חיזבאללה ומניעת איומים על כוחות צה\"ל תוך מחויבות להסכמים",
+     "שלילת נסיגת כוחות מגבול סוריה והבהרה שהמלחמה טרם הסתיימה ומטרותיה טרם הושגו"
+    ],
+    "inferred": [
+     "הרתעת חיזבאללה מהצטרפות לתגובה האיראנית על מבצע ברית אמת",
+     "שימור חופש פעולה התקפי בלבנון ובסוריה לצד מוכנות להתרחבות המערכה ללחימה רב-זירתית"
+    ],
+    "forecast": [
+     "המשך תקיפות ממוקדות של יעדי חיזבאללה בדרום לבנון והגברת הכוננות לאורך הגבולות לקראת אפשרות לירי תגובה"
+    ]
+   },
+   {
+    "actor": "חיזבאללה",
+    "declared": [
+     "המשך קמפיין ההפגנות נגד החלטות ממשלת לבנון הפוגעות בנשק ההתנגדות ובפעיליה",
+     "מחאה על התעלמות הרשויות בלבנון מפעולות צה\"ל והפרות הריבונות"
+    ],
+    "inferred": [
+     "הפעלת לחץ אזרחי וצבאי על ממשלת לבנון כדי למנוע את פירוקו מנשק והעמדת אנשיו לדין",
+     "שמירה על עמימות בנוגע לאופן ולאופי המעורבות בתגובה על תקיפת איראן"
+    ],
+    "forecast": [
+     "החרפת הפעולות האזרחיות והעימותים עם כוחות הביטחון בלבנון, לצד שקילת חידוש האש לעבר ישראל בהתאם להנחיות מאיראן"
+    ]
+   },
+   {
+    "actor": "ממשלת לבנון",
+    "declared": [
+     "קריאה לחיזבאללה שלא להיגרר לפעולה צבאית נגד ישראל",
+     "איסור על פעילותו הצבאית של חיזבאללה, העמדה לדין של מבריחי אמל\"ח והפגנת אפס סובלנות לפגיעה בכוחות הביטחון"
+    ],
+    "inferred": [
+     "ניסיון למנוע גרירת לבנון להרס נוסף במלחמה אזורית ולבסס ריבונות ומונופול ממלכתי על הנשק",
+     "הישענות על דיפלומטיה להרגעת המצב הביטחוני והסתמכות על תמיכה בין-לאומית"
+    ],
+    "forecast": [
+     "המשך ניסיונות בלימת ההפגנות של חיזבאללה בביירות תוך הימנעות מהידרדרות למלחמת אזרחים כוללת"
+    ]
+   },
+   {
+    "actor": "השלטון החדש בסוריה",
+    "declared": [
+     "סיכול פעילות טרור של נאמני משטר אסד וקביעה כי לא ניתן להקים מדינות בלתי תלויות בתפירת דגלים בא-סווידא",
+     "אכיפת השימוש במטבע המקומי וסגירת מוסדות רפואיים שאינם מורשים"
+    ],
+    "inferred": [
+     "ביסוס משילות ומרכזיות שלטונית במחוזות השונים ומניעת מגמות בדלניות דרוזיות",
+     "מניעת שימוש בשטח המדינה לצורכי עימות אזורי ושמירה על יציבות פנימית"
+    ],
+    "forecast": [
+     "המשך פעולות ביטחוניות נגד תאים חמושים וניסיון להכיל את הדרישות לאוטונומיה בדרום המדינה"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almanar",
+    "url": "https://english.almanar.com.lb/article/170777/",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2027/01/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   },
+   {
+    "source_id": "src_anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/syria-says-it-foiled-new-year-attack-plot-by-cell-linked-to-assad-regime-remnants/4178294",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/iran-vows-crushing-response-us-israel-strike-cities",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136308",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50931",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25947",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95592",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383969044",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/r13ivdhg7l",
+    "accessed_at": "2027-01-02T07:14:26+00:00"
+   }
+  ]
+ }
+}

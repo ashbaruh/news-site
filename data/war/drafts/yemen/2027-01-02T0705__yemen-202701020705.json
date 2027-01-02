@@ -1,0 +1,286 @@
+{
+ "status": "draft",
+ "received_sha256_12": "a805753bbe43",
+ "preview": {
+  "events": 4,
+  "levels": {
+   "shared_root": 3,
+   "initial": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "yemen",
+  "generated_at": "2027-01-02T07:05:45+00:00",
+  "window": {
+   "from": "2027-01-01T07:05:45+00:00",
+   "to": "2027-01-02T07:05:45+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "yemen-202701020705"
+  },
+  "summary": "בזירה התימנית נמשכת הלחימה הפנימית בין החות'ים לבין הממשלה המוכרת והקואליציה, תוך החרפת הפגיעות באזורי מגורים ובמוסדות דת ורפואה במחוזות תעז ולחג'. במקביל, העימות האזורי מתבטא בסיכול אמצעי לחימה ימיים בלתי מאוישים של החות'ים בדרום הים האדום ובטענות לתקיפות אוויריות סעודיות בעומק השטח שבשליטת המורדים בצפון המדינה. המתיחות בזירה נותרת גבוהה על רקע המצור המתמשך על תעז והמשך האיום על נתיבי השיט הבינלאומיים.",
+  "fronts": [
+   {
+    "name": "דרום הים האדום ומצר באב אל-מנדב",
+    "status": "פעילות סיכול ימית מול כלי שיט ממולכדים של החות'ים"
+   },
+   {
+    "name": "חזית מחוז תעז",
+    "status": "מצור חות'י מתמשך, ירי ארטילרי על מסגדים ומוסדות אזרחיים"
+   },
+   {
+    "name": "חזית מחוז לחג'",
+    "status": "תקיפות פח\"ע ופגיעה בבתי תושבים באל-מוסיימיר"
+   },
+   {
+    "name": "צפון תימן (עמראן וצנעא)",
+    "status": "מתיחות אווירית וטענות לתקיפות מצד הקואליציה בהובלת סעודיה"
+   }
+  ],
+  "events": [
+   {
+    "id": "YEMEN-01020705-01",
+    "title": "טענה לתקיפה אווירית סעודית במפעל מלט מצפון לצנעא",
+    "summary": "כלי תקשורת של החות'ים טענו כי תקיפה של חיל האוויר הסעודי פגעה במבני מגורים של מפעל מלט במחוז עמראן והביאה למותם של אחד-עשר בני אדם ולפציעת שבעה-עשר. תיעוד המקום אומת גאוגרפית, אך סעודיה לא הגיבה לדיווח ומועד הצילום המקורי לא אומת.",
+    "axis": "חזית תימן-סעודיה",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T19:18:10+00:00",
+    "last_update_at": "2027-01-01T23:46:31+00:00",
+    "what_is_not_verified": "האחריות הסעודית לתקיפה, מועד האירוע המדויק ומספר הנפגעים שדווח על ידי החות'ים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2027/01/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa",
+      "published_at": "2027-01-01T23:46:31+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/11-killed-saudi-airstrike-north-sanaa-houthi-media",
+      "published_at": "2027-01-01T19:18:10+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "עמראן, תימן",
+      "lat": 15.6628,
+      "lon": 43.943
+     },
+     {
+      "name": "צנעא, תימן",
+      "lat": 15.3539,
+      "lon": 44.2059
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-01020705-02",
+    "title": "סיכול סירה ממולכדת של החות'ים בדרום הים האדום",
+    "summary": "כוחות הקואליציה הודיעו על השמדת כלי שיט בלתי מאויש וממולכד שהופעל בידי החות'ים, ועל סיכול פעולה עוינת מתוכננת במרחב הימי של דרום הים האדום.",
+    "axis": "זירת הים האדום ומצר באב אל-מנדב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T20:04:49+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T20:04:49+00:00",
+    "last_update_at": "2027-01-01T20:04:49+00:00",
+    "what_is_not_verified": "פרטי היעד של הסירה הממולכדת והמיקום המדויק שבו סוכלה הפעולה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158737",
+      "published_at": "2027-01-01T20:04:49+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "YEMEN-01020705-03",
+    "title": "הפגזת מסגדים בתעז במהלך תפילת יום שישי",
+    "summary": "הפגזה ארטילרית שיוחסה לחות'ים פגעה בשלושה מסגדים בעיר תעז, בהם מסגד עוקבה, בזמן תפילות יום השישי, וגרמה לעשרות נפגעים, מתוכם לפחות תשעה-עשר פצועים והרוגים. המעשה עורר גינויים מגורמי ממשל מקומיים וממועצת שרי הפנים הערבים.",
+    "axis": "פנים תימן - חזית תעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T09:16:45+00:00",
+    "last_update_at": "2027-01-01T21:50:55+00:00",
+    "what_is_not_verified": "מניין הנפגעים הכולל המדויק וזהות היחידה היורה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158741",
+      "published_at": "2027-01-01T21:50:55+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158732",
+      "published_at": "2027-01-01T17:30:31+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158727",
+      "published_at": "2027-01-01T14:46:40+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158725",
+      "published_at": "2027-01-01T14:21:17+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158720",
+      "published_at": "2027-01-01T13:34:26+00:00"
+     },
+     {
+      "source_id": "src_newarab",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.newarab.com/news/uk-withdraws-iran-staff-amid-war-fears-israel-kills-20-gaza",
+      "published_at": "2027-01-01T09:16:45+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   },
+   {
+    "id": "YEMEN-01020705-04",
+    "title": "התקפות חות'יות על ריכוזי אוכלוסייה ומוסדות במחוזות לחג' ותעז",
+    "summary": "גורמי שלטון מקומיים דיווחו על פגיעות של החות'ים בבתי אזרחים באל-מוסיימיר שבמחוז לחג' שגרמו לנפגעים, על תקיפת מרכז לטיפול בגידולים בתעז, וכן על תקיפת תושבים וחטיפת שני אזרחים בכפר לַכְּסַר באזור א-שמאיתין.",
+    "axis": "פנים תימן - חזיתות לחג' ותעז",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T20:52:28+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T20:52:28+00:00",
+    "last_update_at": "2027-01-01T22:21:07+00:00",
+    "what_is_not_verified": "פרטי הנפגעים והנזקים המדויקים במוקדי התקיפה השונים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158743",
+      "published_at": "2027-01-01T22:21:07+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158740",
+      "published_at": "2027-01-01T21:15:00+00:00"
+     },
+     {
+      "source_id": "src_saba_aden",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.sabanew.net/viewstory/158738",
+      "published_at": "2027-01-01T20:52:28+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לחג', תימן",
+      "lat": 13.0578,
+      "lon": 44.8836
+     },
+     {
+      "name": "תעז, תימן",
+      "lat": 13.5752,
+      "lon": 44.0215
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "טענת החות'ים בדבר תקיפה אווירית של הקואליציה הסעודית במפעל מלט במחוז עמראן",
+   "מספר ההרוגים והפצועים שדווחו במפעל המלט בעמראן (11 הרוגים ו-17 פצועים)",
+   "תאריך הצילום של הסרטון שהופץ מעמראן",
+   "מספר הנפגעים המדויק מפגיעת הארטילריה במסגדים בעיר תעז",
+   "זהות היחידות החות'יות המבצעות של תקיפות הסירות בים האדום והפשיטות בלחג'"
+  ],
+  "map": {
+   "confidence": "low",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.378,
+    "unit": "ILS",
+    "change_pct": 1.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "החות'ים (אנצאר אללה)",
+    "declared": [
+     "המשך המערכה נגד כוחות הקואליציה והממשלה בתימן",
+     "שליטה במרחב הצפוני והידוק המצור על תעז"
+    ],
+    "inferred": [
+     "הפעלת לחץ צבאי ופסיכולוגי על אוכלוסיות מקומיות בתימן לביסוס אחיזה קרקעית",
+     "שימור יכולות שיבוש וטרור ימי בדרום הים האדום כמנוף לחץ אזורי"
+    ],
+    "forecast": [
+     "המשך שימוש בארטילריה ובכטב\"מים נגד יעדים פנים-תימניים",
+     "ניסיונות חוזרים להוצאת פיגועים ימיים באמצעות סירות נפץ בדרום הים האדום"
+    ]
+   },
+   {
+    "actor": "הקואליציה בהובלת סעודיה וממשלת תימן",
+    "declared": [
+     "סיכול פעולות עוינות ואיומי טרור בים האדום",
+     "הגנה על אזרחים וסיום המצור החות'י על העיר תעז"
+    ],
+    "inferred": [
+     "הגבלת חופש הפעולה הימי והצבאי של החות'ים לאורך החוף ובנתיבי השיט",
+     "פגיעה בריכוזי שליטה ותשתיות של החות'ים להפחתת יכולות השיגור והמתקפה"
+    ],
+    "forecast": [
+     "המשך מאמצי סיכול ימיים ומודיעיניים מוגברים במרחב הים האדום",
+     "תגובות באש וחיזוק קווי ההגנה סביב תעז ולחג'"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2027/01/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa",
+    "accessed_at": "2027-01-02T07:05:45+00:00"
+   },
+   {
+    "source_id": "src_newarab",
+    "url": "https://www.newarab.com/news/uk-withdraws-iran-staff-amid-war-fears-israel-kills-20-gaza",
+    "accessed_at": "2027-01-02T07:05:45+00:00"
+   },
+   {
+    "source_id": "src_saba_aden",
+    "url": "https://www.sabanew.net/viewstory/158738",
+    "accessed_at": "2027-01-02T07:05:45+00:00"
+   }
+  ]
+ }
+}

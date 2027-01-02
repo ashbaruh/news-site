@@ -1,0 +1,598 @@
+{
+ "status": "draft",
+ "received_sha256_12": "e932b90fe606",
+ "preview": {
+  "events": 11,
+  "levels": {
+   "verified": 2,
+   "shared_root": 4,
+   "initial": 4,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "iran",
+  "generated_at": "2027-01-02T06:59:28+00:00",
+  "window": {
+   "from": "2027-01-01T06:59:28+00:00",
+   "to": "2027-01-02T06:59:28+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "iran-202701020659"
+  },
+  "summary": "העימות הישיר בין ארצות הברית וישראל לבין איראן הסלים בחדות עם פתיחת מבצע תקיפות אוויריות נרחב על מטרות צבאיות, אתרי גרעין, מערכי טילים והנהגת המשטר בעשרות מוקדים באיראן. בתגובה, איראן שיגרה מטחי טילים לעבר שטח ישראל, פגעה על פי טענותיה במטרות בעומאן ואיימה בהרחבת המלחמה אל מעבר לגבולותיה. במקביל, ישראל מתגברת כוחות בכלל הגזרות לקראת אפשרות של עימות רב-זירתי כולל.",
+  "fronts": [
+   {
+    "name": "חזית איראן - ישראל וארצות הברית",
+    "status": "לחימה פעילה ותקיפות הדדיות בעומק השטחים"
+   },
+   {
+    "name": "חזית מפרץ הורמוז ועומאן",
+    "status": "פגיעות בפועל, שימוש בחימוש כבד ויירוט רסיסים"
+   },
+   {
+    "name": "גבולות ישראל (לבנון ופיקודים נוספים)",
+    "status": "כוננות שיא ועיבוי כוחות מחשש להתרחבות המערכה"
+   }
+  ],
+  "events": [
+   {
+    "id": "IRAN-01020659-01",
+    "title": "פתיחת מבצע תקיפות נרחב של ארצות הברית וישראל באיראן",
+    "summary": "ארצות הברית וישראל פתחו במבצע משותף שכלל תקיפות מן האוויר, טילים וכטב\"מים נגד שורת יעדים, בהם מערכי טילים בליסטיים, מערכות הגנה, אתרי גרעין ויעדים צבאיים בערים רבות ברחבי איראן.",
+    "axis": "ישראל וארצות הברית מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-02T01:23:00+00:00",
+    "last_update_at": "2027-01-02T06:53:12+00:00",
+    "what_is_not_verified": "היקף הנזק הכולל במוקדי התקיפה השונים טרם אומת במלואו מעבר להצהרות הצדדים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:53:12+00:00"
+     },
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25972",
+      "published_at": "2027-01-02T05:01:18+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "published_at": "2027-01-02T04:41:36+00:00"
+     },
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383969057",
+      "published_at": "2027-01-02T02:32:32+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "published_at": "2027-01-02T02:04:40+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136388",
+      "published_at": "2027-01-02T01:23:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "טהראן, איראן",
+      "lat": 35.6893,
+      "lon": 51.3896
+     },
+     {
+      "name": "אספהאן, איראן",
+      "lat": 32.6708,
+      "lon": 51.665
+     },
+     {
+      "name": "שיראז, איראן",
+      "lat": 29.606,
+      "lon": 52.5378
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01020659-02",
+    "title": "הטלת פצצת ענק אמריקנית במצר הורמוז",
+    "summary": "ארצות הברית הודיעה כי הטילה פצצה כבדה מדגם מסוים על אי במצר הורמוז במסגרת גל התקיפות.",
+    "axis": "ארצות הברית מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T06:21:36+00:00",
+    "last_update_at": "2027-01-02T06:53:23+00:00",
+    "what_is_not_verified": "שם האי המדויק ותוצאות הפגיעה בפועל",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "published_at": "2027-01-02T06:53:23+00:00"
+     },
+     {
+      "source_id": "src_bbc",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:21:36+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-01020659-03",
+    "title": "תקיפת אתר הגרעין בפורדו",
+    "summary": "ארגון האנרגיה האטומית של איראן דיווח כי אתר הגרעין בפורדו הותקף בתקיפות המשותפות, וציין כי אין סכנה לזיהום קרינתי בעקבות זאת.",
+    "axis": "ישראל וארצות הברית מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T06:17:40+00:00",
+    "last_update_at": "2027-01-02T06:46:30+00:00",
+    "what_is_not_verified": "רמת הנזק הפנימי והמבני למתקן מעבר להודעת הארגון האיראני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "fh_b38c33ce831d6800",
+      "url": "https://www.al-monitor.com/originals/2027/01/un-watchdog-iaea-seeks-nuclear-safety-information-iran",
+      "published_at": "2027-01-02T06:46:30+00:00"
+     },
+     {
+      "source_id": "src_irna",
+      "source_root_id": "fh_b38c33ce831d6800",
+      "url": "https://en.irna.ir/news/86365825/Iran-s-Fordow-nuclear-site-targeted-in-US-Israeli-attack",
+      "published_at": "2027-01-02T06:17:40+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "פורדו, איראן",
+      "lat": 34.8842,
+      "lon": 50.9974
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01020659-04",
+    "title": "שיגור טילים מאיראן לעבר ישראל והמזרח התיכון",
+    "summary": "צה\"ל זיהה שיגור טילים מאיראן לעבר שטח ישראל ופרסם הנחיות כניסה למרחבים מוגנים, במקביל לדיווחים על ירי טילים איראני לעבר יעדים נוספים באזור.",
+    "axis": "איראן מול ישראל",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T04:04:03+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-02T04:04:03+00:00",
+    "last_update_at": "2027-01-02T05:28:21+00:00",
+    "what_is_not_verified": "מספר הטילים ששוגרו וכמות היירוטים או הפגיעות",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tg_idf",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/idf_telegram/25973",
+      "published_at": "2027-01-02T05:28:21+00:00"
+     },
+     {
+      "source_id": "src_aljazeera",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+      "published_at": "2027-01-02T04:35:53+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202701029854",
+      "published_at": "2027-01-02T04:04:03+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-01020659-05",
+    "title": "טענת משמרות המהפכה לפגיעה במתקנים בעומאן ונפילת שרידים במדינה",
+    "summary": "משמרות המהפכה של איראן טענו כי השמידו מתקני מכ\"ם ותקשורת לוויינית בעומאן, בעוד סוכנות הידיעות של עומאן דיווחה על פגיעת רסיסים ועצמים במספר אתרים במדינה.",
+    "axis": "איראן מול מדינות המפרץ",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T06:57:07+00:00",
+    "last_update_at": "2027-01-02T06:57:07+00:00",
+    "what_is_not_verified": "מידת הנזק המדויקת למתקני המכ\"ם והתקשורת בעומאן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-projectiles-hit-oman-sites-irgc-claims-radar-facilities-destroyed",
+      "published_at": "2027-01-02T06:57:07+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-01020659-06",
+    "title": "דיווחים על פגיעה בבכירים בהנהגה ובמערך הביטחון האיראני",
+    "summary": "פורסמו דיווחים והצהרות על תקיפות שכוונו נגד המנהיג העליון מג'תבא ח'אמנאי, מפקד משמרות המהפכה, וכן על מותם של הדיפלומט עלי באקרי כני, בכיר המודיעין אחמד עבדאללהזאדה וסעיד ג'לילי, לצד ניסיון חיסול שנטען שנכשל נגד אברהים עזיזי.",
+    "axis": "ישראל וארצות הברית מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T01:28:28+00:00",
+    "last_update_at": "2027-01-02T06:27:45+00:00",
+    "what_is_not_verified": "גורלו ומצב בריאותו של המנהיג מג'תבא ח'אמנאי, וכן אימות עצמאי ומוחלט למותם של כלל האישים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202701025928",
+      "published_at": "2027-01-02T06:27:45+00:00"
+     },
+     {
+      "source_id": "src_france24",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "published_at": "2027-01-02T04:41:36+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/alexmehacarmel/51017",
+      "published_at": "2027-01-02T04:06:25+00:00"
+     },
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192969",
+      "published_at": "2027-01-02T04:03:23+00:00"
+     },
+     {
+      "source_id": "src_tg_lelotsenzura",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/lelotsenzura/95653",
+      "published_at": "2027-01-02T03:32:48+00:00"
+     },
+     {
+      "source_id": "src_tg_abualiexpress",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://t.me/abualiexpress/136389",
+      "published_at": "2027-01-02T01:28:28+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-01020659-07",
+    "title": "נפגעים בתקיפות במחוז פארס באיראן",
+    "summary": "סגן מושל מחוז פארס באיראן דיווח כי לפחות שלושה עשר בני אדם נהרגו ויותר מעשרים נפצעו בתקיפות אמריקניות-ישראליות באזור מוקדם בבוקר.",
+    "axis": "ישראל וארצות הברית מול איראן",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T06:44:25+00:00",
+    "last_update_at": "2027-01-02T06:44:25+00:00",
+    "what_is_not_verified": "זהות ההרוגים (אזרחים או אנשי כוחות הביטחון)",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_mee",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/fars-province-deputy-governor-says-13-killed-us-israeli-attacks",
+      "published_at": "2027-01-02T06:44:25+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "מחוז פארס, איראן",
+      "lat": 28.6693,
+      "lon": 54.0642
+     }
+    ]
+   },
+   {
+    "id": "IRAN-01020659-08",
+    "title": "הערכות מודיעין אמריקניות בדבר פיתוח נשק כימי ופנטניל באיראן",
+    "summary": "ראשי המודיעין בארצות הברית הצהירו כי איראן האיצה פיתוח ראשי קרב וטילים לנשיאת חומרים כימיים, ובמסמכים נטען גם לניסיונות איראניים לחמש חומרים נרקוטיים לפיזור אווירי.",
+    "axis": "ארצות הברית מול איראן",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T04:33:38+00:00",
+    "last_update_at": "2027-01-02T06:49:53+00:00",
+    "what_is_not_verified": "קיומה של תוכנית מבצעית מוכחת לפריסת נשק זה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1404837",
+      "published_at": "2027-01-02T06:49:53+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2027/01/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development",
+      "published_at": "2027-01-02T06:46:30+00:00"
+     },
+     {
+      "source_id": "src_iranintl",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.iranintl.com/en/202701026769",
+      "published_at": "2027-01-02T06:22:19+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2027/01/irans-effort-weaponize-fentanyl-started-after-february-us-israeli-attacks-sources",
+      "published_at": "2027-01-02T05:46:27+00:00"
+     },
+     {
+      "source_id": "src_ynet",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ynet.co.il/news/article/s1pwzlug7e",
+      "published_at": "2027-01-02T04:33:38+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-01020659-09",
+    "title": "פניית סבא\"א לאיראן בנוגע לבטיחות מתקני הגרעין",
+    "summary": "הסוכנות הבינלאומית לאנרגיה אטומית הודיעה כי פנתה לרשויות באיראן בבקשה לקבל מידע על בטיחות וביטחון הגרעין בעקבות התקיפות וטרם נענתה.",
+    "axis": "הזירה הבינלאומית מול איראן",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-02T06:46:30+00:00",
+    "last_update_at": "2027-01-02T06:46:52+00:00",
+    "what_is_not_verified": "מצב הבטיחות העדכני של כלל מתקני הגרעין באיראן",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_maariv",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.maariv.co.il/breaking-news/article-1404835",
+      "published_at": "2027-01-02T06:46:52+00:00"
+     },
+     {
+      "source_id": "src_almonitor",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.al-monitor.com/originals/2027/01/un-watchdog-iaea-seeks-nuclear-safety-information-iran",
+      "published_at": "2027-01-02T06:46:30+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-01020659-10",
+    "title": "היערכות צה\"ל למערכה רב-זירתית ותגבור כוחות",
+    "summary": "בעקבות פתיחת סבב הלחימה מול איראן, צה\"ל נערך למערכה רב-זירתית ועיבה כוחות בפיקודי הצפון, הדרום והמרכז, כולל תגבור חטיבות ומפקדות בגבול לבנון.",
+    "axis": "ישראל מול איראן ושלוחותיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-02T01:07:02+00:00",
+    "last_update_at": "2027-01-02T01:07:02+00:00",
+    "what_is_not_verified": "מיקומי היערכות מדויקים של כלל הכוחות המתגברים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_walla",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.walla.co.il/news/military/383969044",
+      "published_at": "2027-01-02T01:07:02+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "IRAN-01020659-11",
+    "title": "התרעת איום אווירי בעיר לימסול בקפריסין",
+    "summary": "תושבי העיר לימסול בקפריסין נקראו לתפוס מחסה ולהתרחק מחלונות בעקבות התרעת חירום על איום אווירי, אשר הוסרה כעבור שבע עשרה דקות בלא פירוט מקור האיום.",
+    "axis": "העימות האזורי הרחב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T05:57:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T05:57:00+00:00",
+    "last_update_at": "2027-01-02T05:57:00+00:00",
+    "what_is_not_verified": "מקור האיום האווירי שהפעיל את ההתרעה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_israelhayom",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22193086",
+      "published_at": "2027-01-02T05:57:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "לימסול, קפריסין",
+      "lat": 34.6853,
+      "lon": 33.0333
+     }
+    ]
+   }
+  ],
+  "not_verified": [
+   "מצבו וגורלו המדויק של המנהיג העליון של איראן מג'תבא ח'אמנאי",
+   "מידת הנזק המבני המדויק באתר הגרעין בפורדו",
+   "טענת משמרות המהפכה בדבר השמדת מתקני מכ\"ם בעומאן",
+   "מספר הנפגעים הכולל ומותם של כל הבכירים שדווח כי נהרגו בתקיפות",
+   "מקור האיום האווירי שהוביל להתרעה בלימסול בקפריסין"
+  ],
+  "map": {
+   "confidence": "medium",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "דולר/שקל",
+    "value": 3.378,
+    "unit": "ILS",
+    "change_pct": 1.66,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "ישראל",
+    "declared": [
+     "תקיפת מערך הטילים הבליסטיים ומערכות ההגנה של איראן",
+     "פגיעה באתרי גרעין וביעדים צבאיים הקשורים להתעצמות האיראנית"
+    ],
+    "inferred": [
+     "סיכול צמרת ההנהגה האיראנית ושיבוש יכולות התגובה של המשטר",
+     "מניעת איום קיומי מבוסס נשק גרעיני ובלתי קונבנציונלי"
+    ],
+    "forecast": [
+     "המשך דריכות גבוהה והגנה מפני מטחי טילים איראניים",
+     "אפשרות להרחבת הפעילות הצבאית לזירות נוספות אם שלוחות איראן יצטרפו"
+    ]
+   },
+   {
+    "actor": "ארצות הברית",
+    "declared": [
+     "פגיעה ביכולות צבאיות וטרור איראניות",
+     "בלימת האצת פיתוח נשק כימי וראשי קרב"
+    ],
+    "inferred": [
+     "הפלת שלטון אנשי הדת בטהראן באמצעות פגיעה במנהיגיו",
+     "יצירת לחץ צבאי מרבי לפני שינויים פוליטיים פנימיים בוושינגטון"
+    ],
+    "forecast": [
+     "המשך הפעלת חימוש כבד נגד תשתיות אסטרטגיות",
+     "התמודדות עם לחצים פוליטיים מבית לעצירת המערכה"
+    ]
+   },
+   {
+    "actor": "איראן",
+    "declared": [
+     "הנחתת מכה חסרת תקדים על היריב",
+     "כפיית מלחמה מעבר לגבולות המדינה בסיוע כוחות ההתנגדות",
+     "מימוש הזכות להגנה עצמית ושמירה על הריבונות"
+    ],
+    "inferred": [
+     "שמירה על שרידות המשטר וההנהגה מול מתקפת עריפה",
+     "גביית מחיר ישיר מארצות הברית ומבעלות בריתה באזור להרתעה"
+    ],
+    "forecast": [
+     "המשך שיגור טילים וכטב\"מים לעבר יעדים ישראליים ואזוריים",
+     "הפעלת גורמי ציר נוספים ברחבי המזרח התיכון"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_aljazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_almonitor",
+    "url": "https://www.al-monitor.com/originals/2027/01/un-watchdog-iaea-seeks-nuclear-safety-information-iran",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_bbc",
+    "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_france24",
+    "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_iranintl",
+    "url": "https://www.iranintl.com/en/202701026769",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_irna",
+    "url": "https://en.irna.ir/news/86365825/Iran-s-Fordow-nuclear-site-targeted-in-US-Israeli-attack",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_israelhayom",
+    "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22193086",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_maariv",
+    "url": "https://www.maariv.co.il/breaking-news/article-1404835",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_mee",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/fars-province-deputy-governor-says-13-killed-us-israeli-attacks",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_tg_abualiexpress",
+    "url": "https://t.me/abualiexpress/136389",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/51017",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_tg_idf",
+    "url": "https://t.me/idf_telegram/25973",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_tg_lelotsenzura",
+    "url": "https://t.me/lelotsenzura/95653",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_walla",
+    "url": "https://www.walla.co.il/news/military/383969044",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   },
+   {
+    "source_id": "src_ynet",
+    "url": "https://www.ynet.co.il/news/article/s1pwzlug7e",
+    "accessed_at": "2027-01-02T06:59:28+00:00"
+   }
+  ]
+ }
+}

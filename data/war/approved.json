@@ -591,7 +591,10 @@
   "drafts/iran/2027-01-01T1828__iran-202701011828.json",
   "drafts/north/2027-01-01T1842__north-202701011842.json",
   "drafts/ukraine/2027-01-01T1835__ukraine-202701011835.json",
-  "drafts/yemen/2027-01-01T1841__yemen-202701011841.json"
+  "drafts/yemen/2027-01-01T1841__yemen-202701011841.json",
+  "drafts/iran/2027-01-02T0659__iran-202701020659.json",
+  "drafts/north/2027-01-02T0714__north-202701020714.json",
+  "drafts/ukraine/2027-01-02T0700__ukraine-202701020700.json"
  ],
  "auto": [
   "drafts/iran/2026-09-19T1041__iran-202609191041.json",
@@ -1161,6 +1164,9 @@
   "drafts/iran/2027-01-01T1828__iran-202701011828.json",
   "drafts/north/2027-01-01T1842__north-202701011842.json",
   "drafts/ukraine/2027-01-01T1835__ukraine-202701011835.json",
-  "drafts/yemen/2027-01-01T1841__yemen-202701011841.json"
+  "drafts/yemen/2027-01-01T1841__yemen-202701011841.json",
+  "drafts/iran/2027-01-02T0659__iran-202701020659.json",
+  "drafts/north/2027-01-02T0714__north-202701020714.json",
+  "drafts/ukraine/2027-01-02T0700__ukraine-202701020700.json"
  ]
 }

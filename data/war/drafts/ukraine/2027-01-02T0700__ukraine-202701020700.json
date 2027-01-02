@@ -1,0 +1,457 @@
+{
+ "status": "draft",
+ "received_sha256_12": "5a0041769cff",
+ "preview": {
+  "events": 10,
+  "levels": {
+   "initial": 8,
+   "shared_root": 1,
+   "assessment": 1
+  },
+  "note": "כך האתר יחשב את רמות האימות. לאשר? הוסף את השם ל-data/war/approved.json"
+ },
+ "analysis": {
+  "contract_version": 1,
+  "arena": "ukraine",
+  "generated_at": "2027-01-02T07:00:45+00:00",
+  "window": {
+   "from": "2027-01-01T07:00:45+00:00",
+   "to": "2027-01-02T07:00:45+00:00"
+  },
+  "model": {
+   "name": "gemini-3.8-flash",
+   "run_id": "ukraine-202701020700"
+  },
+  "summary": "הפסקת האש בת 48 השעות לרגל השנה החדשה פגה, כאשר שני הצדדים מאשימים זה את זה באלפי הפרות ורוסיה חידשה מתקפות כטב\"מים וטילים רחבות היקף לעבר ערי אוקראינה. במקביל, כוחות ההגנה האווירית של רוסיה בלמו מטחי כטב\"מים אוקראיניים בשטחה, וביבשה נמשכו ניסיונות הסתננות וקרבות טיהור מקומיים בצפון-מזרח ובמזרח אוקראינה. לקראת הפוגה נוספת המתוכננת לחג המולד האורתודוקסי, המגעים הדיפלומטיים נותרים שבירים בצל שחיקת התמיכה המערבית והחרפת הרטוריקה הצבאית.",
+  "fronts": [
+   {
+    "name": "ציר דונצק (סלוביאנסק, קונסטנטינובקה, דוברופיליה)",
+    "status": "חיכוך מתמשך, עשרות עימותים ודיווחים על ניסיונות הסתננות רוסיים"
+   },
+   {
+    "name": "ציר חרקוב (הופטיבקה, בלקליה)",
+    "status": "פעילות טיהור נגד כוחות חי\"ר שהסתננו ליישובי גבול ותקיפות מהאוויר לעבר יעדים אזרחיים"
+   },
+   {
+    "name": "ציר סומי",
+    "status": "פגיעות של חימוש רוסי במבני מגורים ותשתיות אזרחיות עם נפגעים"
+   },
+   {
+    "name": "חזית הדרום (חולאיפולה)",
+    "status": "עימותים והפגזות נקודתיות במסגרת תקריות קו המגע"
+   },
+   {
+    "name": "עורף רוסיה (בלגורוד, קורסק, בריאנסק)",
+    "status": "יירוטים נרחבים של עשרות כטב\"מים והפגזות ארטילריות"
+   }
+  ],
+  "events": [
+   {
+    "id": "UKRAINE-01020700-01",
+    "title": "מתקפת טילים וכטב\"מים רוסית נרחבת על אוקראינה בתום הפסקת האש",
+    "summary": "רוסיה שיגרה טילי אוויר-קרקע ו-107 כלי טיס בלתי מאוישים, בהם כטב\"מי שאהד סילוניים, אל עבר שטח אוקראינה. מערכות ההגנה יירטו או שיבשו עשרות מהם ונרשמו פגיעות במספר מוקדים.",
+    "axis": "מתקפות אוויריות והגנה אווירית",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T06:00:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-02T06:27:00+00:00",
+    "last_update_at": "2027-01-02T06:27:00+00:00",
+    "what_is_not_verified": "המספר המדויק של הטילים ששוגרו לא צוין בדיווח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070418/",
+      "published_at": "2027-01-02T06:27:00+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-01020700-02",
+    "title": "יירוט עשרות כטב\"מים אוקראיניים מעל שטח רוסיה",
+    "summary": "מערכות ההגנה האווירית של רוסיה יירטו והשמידו 91 כלי טיס בלתי מאוישים אוקראיניים בעלי כנף קבועה מעל אזורים שונים במדינה במהלך שעות הלילה.",
+    "axis": "הגנה אווירית ברוסיה",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T06:00:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T06:28:25+00:00",
+    "last_update_at": "2027-01-02T06:28:25+00:00",
+    "what_is_not_verified": "פירוט האזורים המדויקים ברוסיה שבהם בוצעו היירוטים לא נמסר בהודעה הקצרה",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_53d0dbd3a159294c",
+      "url": "https://tass.com/defense/2244265",
+      "published_at": "2027-01-02T06:28:25+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-01020700-03",
+    "title": "האשמות הדדיות באלפי הפרות במהלך הפסקת האש של השנה החדשה",
+    "summary": "עם סיום הפוגת 48 השעות, הצבא האוקראיני דיווח על כמעט עשרת אלפים הפרות מצד רוסיה שהובילו ל-16 הרוגים ועשרות פצועים, בעוד משרד ההגנה הרוסי טען ליותר מארבעת אלפים הפרות מצד אוקראינה.",
+    "axis": "הפסקת אש ומגעים דיפלומטיים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T13:26:36+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T13:26:36+00:00",
+    "last_update_at": "2027-01-02T05:08:41+00:00",
+    "what_is_not_verified": "אין אימות עצמאי ובלתי תלוי להיקף ההפרות ולנתוני הנפגעים שכל צד ייחס לשני",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "fh_9b221fd40f742395",
+      "url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
+      "published_at": "2027-01-02T05:08:41+00:00"
+     },
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "fh_9b221fd40f742395",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070411/",
+      "published_at": "2027-01-02T04:12:00+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_9b221fd40f742395",
+      "url": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends",
+      "published_at": "2027-01-02T00:12:06+00:00"
+     },
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_9b221fd40f742395",
+      "url": "https://tass.com/defense/2244141",
+      "published_at": "2027-01-01T21:25:26+00:00"
+     },
+     {
+      "source_id": "src_tg_carmel",
+      "source_root_id": "fh_9b221fd40f742395",
+      "url": "https://t.me/alexmehacarmel/50928",
+      "published_at": "2027-01-01T21:02:33+00:00"
+     },
+     {
+      "source_id": "src_meduza",
+      "source_root_id": "fh_9b221fd40f742395",
+      "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+      "published_at": "2027-01-01T16:07:02+00:00"
+     },
+     {
+      "source_id": "src_guardian",
+      "source_root_id": "fh_9b221fd40f742395",
+      "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+      "published_at": "2027-01-01T13:26:36+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סלוביאנסק, אוקראינה",
+      "lat": 48.8523,
+      "lon": 37.6058
+     },
+     {
+      "name": "קונסטנטינובקה, אוקראינה",
+      "lat": 48.5349,
+      "lon": 37.6924
+     },
+     {
+      "name": "חולאיפולה, אוקראינה",
+      "lat": 47.6655,
+      "lon": 36.2657
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01020700-04",
+    "title": "פגיעה במבני מגורים ובאזרחים בעיר סומי",
+    "summary": "תקיפה רוסית פגעה בבניין מגורים רב-קומות ובמבנים נוספים בסומי, וגרמה לפציעת שלושה בני אדם, בהם נער, לצד נזק כבד למבנים ולכלי רכב.",
+    "axis": "תקיפות בעורף",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T00:02:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T00:02:00+00:00",
+    "last_update_at": "2027-01-02T00:02:00+00:00",
+    "what_is_not_verified": "סוג החימוש שפגע במבנה המגורים לא צוין במפורש",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070406/",
+      "published_at": "2027-01-02T00:02:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "סומי, אוקראינה",
+      "lat": 50.912,
+      "lon": 34.8028
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01020700-05",
+    "title": "תקיפת מתחם עסקי אזרחי בעיר בלקליה",
+    "summary": "מתקפה רוסית כוונה נגד בית עסק אזרחי באחת משכונות העיר בלקליה שבמחוז חרקוב וגרמה להתלקחות שרפה במקום ללא נפגעים בנפש.",
+    "axis": "תקיפות בעורף",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T02:08:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T02:08:00+00:00",
+    "last_update_at": "2027-01-02T02:08:00+00:00",
+    "what_is_not_verified": "סוג כלי הנשק ששימש לתקיפה אינו מפורט",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070409/",
+      "published_at": "2027-01-02T02:08:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "בלקליה, אוקראינה",
+      "lat": 49.4521,
+      "lon": 36.8398
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01020700-06",
+    "title": "הסתננות כוחות רוסיים בסמוך לדוברופיליה במחוז דונצק",
+    "summary": "קבוצת מעקב צבאית אוקראינית זיהתה חדירה והסתננות של כוחות רוסיים באזור הסמוך לדוברופיליה, לאחר לחימה ממושכת לטיהור האזור בחודשים שקדמו לכך.",
+    "axis": "חזית המזרח",
+    "claim_type": "assessment",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T20:14:00+00:00",
+    "is_ongoing": true,
+    "first_reported_at": "2027-01-01T20:14:00+00:00",
+    "last_update_at": "2027-01-01T20:14:00+00:00",
+    "what_is_not_verified": "היקף הכוח המסתנן ומידת השליטה שלו בשטח לא פורטו בדיווח",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_deepstate",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070399/",
+      "published_at": "2027-01-01T20:14:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דוברופיליה, אוקראינה",
+      "lat": 48.4683,
+      "lon": 37.0903
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01020700-07",
+    "title": "קרבות טיהור בכפר הגבול הופטיבקה במחוז חרקוב",
+    "summary": "יחידות צבא אוקראיניות פעלו לטיהור כוחות חי\"ר רוסיים שהסתננו לשליש משטח כפר הגבול הופטיבקה, תוך שמירה על עמדות אוקראיניות ומניעת כיבוש מלא של היישוב.",
+    "axis": "חזית חרקוב",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T18:51:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T18:51:00+00:00",
+    "last_update_at": "2027-01-01T18:51:00+00:00",
+    "what_is_not_verified": "משך הזמן המדויק של השלמת מבצע הטיהור לא הוגדר עד תום",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_pravda_ua",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070395/",
+      "published_at": "2027-01-01T18:51:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "הופטיבקה, אוקראינה",
+      "lat": 50.333,
+      "lon": 36.2789
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01020700-08",
+    "title": "גזר דין של 15 שנות מאסר שלא בפניו למנהיג הבדלני בדונצק",
+    "summary": "בית משפט גזר 15 שנות מאסר והחרמת רכוש על דניס פושילין בגין פעילות שיתוף פעולה וארגון בחירות בלתי חוקיות בשטחים הכבושים במחוז דונצק.",
+    "axis": "צעדים משפטיים ושלטוניים",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-02T02:35:00+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-02T02:35:00+00:00",
+    "last_update_at": "2027-01-02T02:35:00+00:00",
+    "what_is_not_verified": "לא צוין — יש להתייחס כלא מאומת.",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_ukrinform",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://www.ukrinform.net/rubric-society/4200959-dpr-leader-pushilin-sentenced-in-absentia-to-15-years-for-organizing-sham-elections-in-ukraine.html",
+      "published_at": "2027-01-02T02:35:00+00:00"
+     }
+    ],
+    "places": [
+     {
+      "name": "דונצק, אוקראינה",
+      "lat": 48.0159,
+      "lon": 37.8013
+     }
+    ]
+   },
+   {
+    "id": "UKRAINE-01020700-09",
+    "title": "מעצר חשודה בניסיון להרעלת חיילים אוקראינים",
+    "summary": "שירות הביטחון של אוקראינה עצר עובדת בית קפה בחשד שגויסה בידי רוסיה להחדיר רעל כימי למשקאות של לובשי מדים.",
+    "axis": "ביטחון פנים וסיכול ריגול",
+    "claim_type": "incident",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T13:47:52+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T13:47:52+00:00",
+    "last_update_at": "2027-01-01T13:47:52+00:00",
+    "what_is_not_verified": "סוג הרעל הכימי והמועד שבו נועדה ההרעלה להתבצע אינם מצוינים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_kyivind",
+      "source_root_id": "or_unknown_origin",
+      "url": "https://kyivindependent.com/sbu-arrests-barista-allegedly-recruited-by-russia-to-poison-ukrainian-soldiers-coffee/",
+      "published_at": "2027-01-01T13:47:52+00:00"
+     }
+    ],
+    "places": []
+   },
+   {
+    "id": "UKRAINE-01020700-10",
+    "title": "התרעת רוסיה כלפי הולנד בנוגע למעורבות חברה ביטחונית בלחימה",
+    "summary": "שגריר רוסיה הזהיר כי פעילות אנשי חברה ביטחונית הולנדית בהקשר של תקיפות בשטח רוסיה עלולה להפוך את המדינה לצד בעימות, על רקע היעדר צעדים משפטיים נגדם בהולנד.",
+    "axis": "דיפלומטיה בינלאומית",
+    "claim_type": "statement",
+    "lifecycle": "active",
+    "occurred_at": "2027-01-01T12:34:26+00:00",
+    "is_ongoing": false,
+    "first_reported_at": "2027-01-01T12:34:26+00:00",
+    "last_update_at": "2027-01-01T12:34:26+00:00",
+    "what_is_not_verified": "היקף ואופי המעורבות של עובדי החברה בפועל בתקיפות אינם מאומתים",
+    "is_new_in_window": true,
+    "reports": [
+     {
+      "source_id": "src_tass",
+      "source_root_id": "fh_d5fcf658031d0bb5",
+      "url": "https://tass.com/politics/2244097",
+      "published_at": "2027-01-01T12:34:26+00:00"
+     }
+    ],
+    "places": []
+   }
+  ],
+  "not_verified": [
+   "טענות הצדדים על המספר המדויק של הפרות הפסקת האש (9,775 מול 4,007)",
+   "מספרי האבדות הכוללים של חיילים רוסים המוצגים בדיווחי הצבא האוקראיני",
+   "מספר טילי השיוט שרוסיה שיגרה במתקפה הלילית של ה-2 בינואר",
+   "הדיווחים על היקף ואופי מעורבות מודיעין צבאי אוקראיני בלחימה בסודאן"
+  ],
+  "map": {
+   "confidence": "high",
+   "is_assessment": true,
+   "note": "הערכה אנליטית מבוססת דיווחים — לא קו שליטה מאומת בשטח.",
+   "layers": []
+  },
+  "economy": [
+   {
+    "indicator": "אירו/דולר",
+    "value": 1.0585,
+    "unit": "USD",
+    "change_pct": -0.11,
+    "source_id": "src_ecb",
+    "as_of": "2026-12-31T15:00:00+00:00"
+   }
+  ],
+  "strategic_goals": [
+   {
+    "actor": "אוקראינה",
+    "declared": [
+     "הגנה על הריבונות והתושבים מפני תוקפנות רוסית",
+     "עמידה בהסדרי הפסקת האש והגבלת הפעילות לתגובה בלבד",
+     "העמדה לדין של משתפי פעולה עם הכיבוש הרוסי"
+    ],
+    "inferred": [
+     "שימור הלגיטימציה הבינלאומית והבטחת המשך הסיוע הצבאי מאירופה ומארה\"ב",
+     "פגיעה במערכי העורף הרוסיים באמצעות כטב\"מים ארוכי טווח כדי לייצר מאזן הרתעה",
+     "מניעת קריסת קווי ההגנה בדונבאס תוך טיהור נקודתי של הסתננויות"
+    ],
+    "forecast": [
+     "המשך הישענות על יירוט אווירי ושילוב מערכות הגנה חדשות נגד כטב\"מים סילוניים",
+     "ניסיון להחזיק מעמד לקראת הפסקת האש הבאה המתוכננת ל-6-7 בינואר"
+    ]
+   },
+   {
+    "actor": "רוסיה",
+    "declared": [
+     "בלימת תקיפות אוקראיניות על שטחה והגנה על גבולותיה",
+     "מימוש יעדי המבצע וקידום שינויים פוליטיים וטריטוריאליים בשטחים שסופחו"
+    ],
+    "inferred": [
+     "התשת התשתיות האזרחיות והמורל האוקראיני באמצעות מטחי כטב\"מים מסיביים",
+     "משיכת זמן מתוך ציפייה לדעיכת הסיוע הצבאי והכלכלי מהמערב ועליית כוחות פוליטיים אוהדים באירופה",
+     "הפעלת לחץ רצוף לאורך קו המגע כדי לנצל פרצות מקומיות בהגנה האוקראינית"
+    ],
+    "forecast": [
+     "החרפת התקיפות האוויריות עם סיום חלונות ההפוגה",
+     "המשך מאמצי הסתננות קרקעיים מוגבלים בגזרות דונצק וחרקוב"
+    ]
+   }
+  ],
+  "sources_cited": [
+   {
+    "source_id": "src_guardian",
+    "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+    "accessed_at": "2027-01-02T07:00:45+00:00"
+   },
+   {
+    "source_id": "src_kyivind",
+    "url": "https://kyivindependent.com/sbu-arrests-barista-allegedly-recruited-by-russia-to-poison-ukrainian-soldiers-coffee/",
+    "accessed_at": "2027-01-02T07:00:45+00:00"
+   },
+   {
+    "source_id": "src_meduza",
+    "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+    "accessed_at": "2027-01-02T07:00:45+00:00"
+   },
+   {
+    "source_id": "src_pravda_ua",
+    "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070395/",
+    "accessed_at": "2027-01-02T07:00:45+00:00"
+   },
+   {
+    "source_id": "src_tass",
+    "url": "https://tass.com/politics/2244097",
+    "accessed_at": "2027-01-02T07:00:45+00:00"
+   },
+   {
+    "source_id": "src_tg_carmel",
+    "url": "https://t.me/alexmehacarmel/50928",
+    "accessed_at": "2027-01-02T07:00:45+00:00"
+   },
+   {
+    "source_id": "src_ukrinform",
+    "url": "https://www.ukrinform.net/rubric-society/4200959-dpr-leader-pushilin-sentenced-in-absentia-to-15-years-for-organizing-sham-elections-in-ukraine.html",
+    "accessed_at": "2027-01-02T07:00:45+00:00"
+   }
+  ]
+ }
+}
