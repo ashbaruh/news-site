@@ -284,6 +284,10 @@
 ],
 "al-nashma, al-ma’afer, taiz, yemen": null,
 "al-nashma, taiz, yemen": null,
+"al-qa'im, iraq": [
+34.3958,
+40.9944
+],
 "al-qantara, lebanon": [
 33.2589,
 35.459
@@ -450,6 +454,10 @@
 "arnoun, lebanon": [
 33.334,
 35.5273
+],
+"arnoun-tibnit, lebanon": [
+33.341,
+35.5141
 ],
 "arsal, lebanon": [
 34.1473,
@@ -1654,6 +1662,10 @@
 "homs, syria": [
 34.7333,
 36.7167
+],
+"hoptivka, ukraine": [
+50.333,
+36.2789
 ],
 "hormuz island, iran": [
 27.068,
