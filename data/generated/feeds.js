@@ -9,8 +9,8 @@ window.DB.generated = {
    "previous_rate": 3.5
   },
   "ok": true,
-  "checked_at": "2027-01-02T11:17:42+00:00",
-  "fetched_at": "2027-01-02T11:17:42+00:00"
+  "checked_at": "2027-01-02T12:17:15+00:00",
+  "fetched_at": "2027-01-02T12:17:15+00:00"
  },
  "animals": {
   "data": [
@@ -44,8 +44,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-02T11:17:54+00:00",
-  "fetched_at": "2027-01-02T11:17:54+00:00"
+  "checked_at": "2027-01-02T12:17:24+00:00",
+  "fetched_at": "2027-01-02T12:17:24+00:00"
  },
  "av_en": {
   "data": [
@@ -79,17 +79,17 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-02T11:17:54+00:00",
-  "fetched_at": "2027-01-02T11:17:54+00:00"
+  "checked_at": "2027-01-02T12:17:24+00:00",
+  "fetched_at": "2027-01-02T12:17:24+00:00"
  },
- "generated_at": "2027-01-02T11:17:54+00:00",
+ "generated_at": "2027-01-02T12:17:24+00:00",
  "globes": {
   "data": {
    "top": [
     {
-     "title": "צה\"ל: פתחנו בתקיפה נרחבת בנתנז; בישראל מעריכים שחמינאי חוסל",
+     "title": "צה\"ל: פתחנו בתקיפה נרחבת בנתנז; שיגורים מאיראן למרכז ושרון הארץ",
      "link": "https://www.globes.co.il/news/article.aspx?did=1001569957",
-     "date": "2027-01-02T11:10:00+00:00"
+     "date": "2027-01-02T12:14:00+00:00"
     },
     {
      "title": "הכלכלן הבכיר בטוח: אל תסתכלו על התגובה הראשונה בשווקים",
@@ -99,9 +99,9 @@ window.DB.generated = {
    ],
    "market": [
     {
-     "title": "הכלכלן הבכיר בטוח: אל תסתכלו על התגובה הראשונה בשווקים",
-     "link": "https://www.globes.co.il/news/article.aspx?did=1001570005",
-     "date": "2027-01-02T10:44:00+00:00"
+     "title": "אחרי שזינק ב־48% בשנה: האם מחיר הנפט בדרך ל־100 דולר לחבית?",
+     "link": "https://www.globes.co.il/news/article.aspx?did=1001570002",
+     "date": "2027-01-02T09:29:00+00:00"
     },
     {
      "title": "המהלך שעשוי להוציא את טראמפ מהמלחמה - או יבעיר את האזור כולו",
@@ -226,8 +226,8 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-02T11:17:44+00:00",
-  "fetched_at": "2027-01-02T11:17:44+00:00"
+  "checked_at": "2027-01-02T12:17:16+00:00",
+  "fetched_at": "2027-01-02T12:17:16+00:00"
  },
  "ifa": {
   "data": [
@@ -1871,8 +1871,8 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-02T11:17:45+00:00",
-  "fetched_at": "2027-01-02T11:17:45+00:00"
+  "checked_at": "2027-01-02T12:17:16+00:00",
+  "fetched_at": "2027-01-02T12:17:16+00:00"
  },
  "tv": {
   "data": [
@@ -2334,7 +2334,7 @@ window.DB.generated = {
   ],
   "ok": false,
   "error": "מבנה הדף השתנה — לא נמצאו שידורים",
-  "checked_at": "2027-01-02T11:17:47+00:00",
+  "checked_at": "2027-01-02T12:17:18+00:00",
   "fetched_at": "2026-12-24T12:17:29+00:00"
  },
  "ligat_haal": {
@@ -2556,51 +2556,58 @@ window.DB.generated = {
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-02T11:17:47+00:00",
-  "fetched_at": "2027-01-02T11:17:47+00:00"
+  "checked_at": "2027-01-02T12:17:18+00:00",
+  "fetched_at": "2027-01-02T12:17:18+00:00"
  },
  "ai": {
   "data": {
-   "news": [],
-   "candidates": 0,
+   "news": [
+    {
+     "source": "גיקטיים",
+     "link": "https://www.geektime.co.il/israel-national-cyber-directorate-ai-attacks-warning-brit-emet/",
+     "date": "2027-01-02T09:11:41+00:00",
+     "launch": false,
+     "title": "מבצע \"ברית אמת\": מערך הסייבר מזהיר משיא במתקפות AI"
+    }
+   ],
+   "candidates": 5,
    "failed_sources": [
-    "Anthropic",
-    "גיקטיים"
+    "Anthropic"
    ],
    "tools": [
     {
      "title": "Local LLM Leaderboard",
      "desc_en": "Quants and fine-tunes of open models on agentic benchmarks",
      "desc_he": "כמויות וכיוונים עדינים של דגמים פתוחים על אמות מידה אגנטיות",
-     "likes": 1816,
+     "likes": 1819,
      "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
     },
     {
      "title": "TinyASR",
      "desc_en": "Live speech to text in 70+ languages, in your browser",
      "desc_he": "דיבור חי לטקסט ב-70+ שפות, בדפדפן שלך",
-     "likes": 114,
+     "likes": 115,
      "link": "https://huggingface.co/spaces/mrfakename/tinyasr"
     },
     {
      "title": "Harness Leaderboard",
      "desc_en": "Which coding-agent harness should you use for your model?",
      "desc_he": "באיזו רתמה של סוכן קידוד כדאי להשתמש עבור הדגם שלך?",
-     "likes": 1218,
+     "likes": 1220,
      "link": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
     },
     {
      "title": "NeuTTS Mini 1",
      "desc_en": "Ultra-fast CPU TTS: 9 languages, cloning, word timestamps.",
      "desc_he": "המרת טקסט לדיבור (TTS) מהירה במיוחד באמצעות מעבד: 9 שפות, שיבוט, חותמות זמן למילים.",
-     "likes": 158,
+     "likes": 159,
      "link": "https://huggingface.co/spaces/neuphonic/neutts-mini-1"
     },
     {
      "title": "Krea 2 Turbo Revamped: Image Editor",
      "desc_en": "Edit one image from a prompt. Keep the look consistent.",
      "desc_he": "ערוך תמונה אחת מתוך הנחיה. שמור על המראה עקבי.",
-     "likes": 134,
+     "likes": 135,
      "link": "https://huggingface.co/spaces/Zenx122/Krea2T-Revamped"
     },
     {
@@ -2614,39 +2621,48 @@ window.DB.generated = {
      "title": "Viggle Turbo for Qwen-Image-2.1",
      "desc_en": "6-step Qwen-Image-2.1, T2I + editing, vs-base comparison",
      "desc_he": "6 שלבים Qwen-Image-2.1, T2I + עריכה, השוואה מול בסיס",
-     "likes": 527,
+     "likes": 528,
      "link": "https://huggingface.co/spaces/Viggle/Qwen-Image-2.1-viggle-turbo"
     },
     {
      "title": "AI Study Guide Maker",
      "desc_en": "AI Study Guide Maker for notes, PDFs and lectures.",
      "desc_he": "AI Study Guide Maker להערות, קובצי PDF והרצאות.",
-     "likes": 219,
+     "likes": 220,
      "link": "https://huggingface.co/spaces/Lynote/ai-study-guide-maker"
     },
     {
      "title": "GNM Face Expression Editor",
      "desc_en": "Swap a person in, then pull their face into expression",
      "desc_he": "החלף אדם, ואז הוסף הבעה לפנים שלו",
-     "likes": 78,
+     "likes": 79,
      "link": "https://huggingface.co/spaces/linoyts/gnm-face-expression-editor"
     },
     {
      "title": "SimReady GLB Viewer",
      "desc_en": "Browse and orbit 2,595 web-ready SimReady models",
      "desc_he": "דפדף והקיף 2,595 דגמי SimReady המוכנים לאינטרנט",
-     "likes": 78,
+     "likes": 79,
      "link": "https://huggingface.co/spaces/codepawl/simready-glb-viewer"
     }
    ]
   },
   "ok": true,
-  "checked_at": "2027-01-02T11:17:53+00:00",
-  "fetched_at": "2027-01-02T11:17:53+00:00"
+  "checked_at": "2027-01-02T12:17:24+00:00",
+  "fetched_at": "2027-01-02T12:17:24+00:00"
  },
  "abroad": {
   "data": {
    "items": [
+    {
+     "title": "ארסנל רוצה לברוח בקרב הקצוות, חלאילי ימשיך בהרכב פאלאס?",
+     "link": "https://sports.walla.co.il/item/3881288",
+     "date": "2027-01-02T12:12:00+00:00",
+     "source": "וואלה",
+     "players": [
+      "ענאן חלאילי"
+     ]
+    },
     {
      "title": "פורטלנד מבשלת מהלך חדש, ומגנה על \"השקר\" סביב דני אבדיה",
      "link": "https://sports.walla.co.il/item/3881274",
@@ -2771,15 +2787,6 @@ window.DB.generated = {
      "source": "וואלה",
      "players": [
       "דני אבדיה"
-     ]
-    },
-    {
-     "title": "קייס גאנם מועמד למכבי חיפה, שיחות ראשונות כבר החלו",
-     "link": "https://sports.walla.co.il/item/3881169",
-     "date": "2026-12-31T18:05:00+00:00",
-     "source": "וואלה",
-     "players": [
-      "קייס גאנם"
      ]
     }
    ],
@@ -2983,8 +2990,8 @@ window.DB.generated = {
    "europe": []
   },
   "ok": true,
-  "checked_at": "2027-01-02T11:17:51+00:00",
-  "fetched_at": "2027-01-02T11:17:51+00:00"
+  "checked_at": "2027-01-02T12:17:20+00:00",
+  "fetched_at": "2027-01-02T12:17:20+00:00"
  },
  "idf": {
   "data": [
@@ -3015,98 +3022,98 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-02T11:17:51+00:00",
-  "fetched_at": "2027-01-02T11:17:51+00:00"
+  "checked_at": "2027-01-02T12:17:21+00:00",
+  "fetched_at": "2027-01-02T12:17:21+00:00"
  },
  "feed_health": {
   "ok": true,
   "data": {
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2": {
     "label": "גלובס",
-    "newest": "2027-01-02T11:10:00+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "newest": "2027-01-02T12:14:00+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585": {
     "label": "גלובס",
-    "newest": "2027-01-02T10:44:00+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "newest": "2027-01-01T12:38:00+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=1225": {
     "label": "גלובס",
-    "newest": "2027-01-02T09:08:00+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "newest": "2027-01-02T09:29:00+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/13444": {
     "label": "וואלה ישראלים ב-NBA",
     "newest": "2027-01-02T08:51:00+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/316": {
     "label": "וואלה כדורגל עולמי",
-    "newest": "2027-01-02T11:33:00+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "newest": "2027-01-02T13:02:00+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://rss.walla.co.il/feed/156": {
     "label": "וואלה כדורגל ישראלי",
     "newest": "2027-01-02T11:00:00+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://www.one.co.il/rss": {
     "label": "ONE",
-    "newest": "2027-01-02T11:03:00+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "newest": "2027-01-02T11:45:00+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/news/military": {
     "label": "וואלה צבא וביטחון",
     "newest": "2027-01-02T10:23:31+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://deepmind.google/blog/rss.xml": {
     "label": "Google DeepMind",
     "newest": "2026-12-27T14:50:31+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://blog.google/technology/ai/rss/": {
     "label": "Google",
     "newest": "2026-12-29T15:00:00+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://www.geektime.co.il/feed/": {
     "label": "גיקטיים",
-    "newest": "2027-01-02T09:11:41+00:00",
-    "seen_at": "2027-01-02T10:17:33+00:00",
+    "newest": "2027-01-02T12:04:38+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://www.goodnewsnetwork.org/category/news/animals/feed/": {
     "label": "Good News Network",
     "newest": "2027-01-01T19:30:23+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://www.whathifi.com/feeds.xml": {
     "label": "What Hi-Fi?",
     "newest": "2027-01-01T17:12:27+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    },
    "https://www.walla.co.il/rss/feed/healthy/health-news": {
     "label": "וואלה חדשות בריאות",
     "newest": "2027-01-02T10:32:49+00:00",
-    "seen_at": "2027-01-02T11:17:54+00:00",
+    "seen_at": "2027-01-02T12:17:24+00:00",
     "stuck": false
    }
   },
-  "checked_at": "2027-01-02T11:17:54+00:00"
+  "checked_at": "2027-01-02T12:17:24+00:00"
  },
  "health_news": {
   "data": [
@@ -3262,7 +3269,7 @@ window.DB.generated = {
    }
   ],
   "ok": true,
-  "checked_at": "2027-01-02T11:17:52+00:00",
-  "fetched_at": "2027-01-02T11:17:52+00:00"
+  "checked_at": "2027-01-02T12:17:21+00:00",
+  "fetched_at": "2027-01-02T12:17:21+00:00"
  }
 };
